@@ -6,11 +6,11 @@ lead: "\"We are in a situation where inventory of the 'Ishikari region 32GB Linu
 category: dev-tool
 tags: [hosting, vps, small-business, api, security, data-center, ai]
 publishedAt: "2026-10-13"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-10-13"
 expires:
-  - date: "2026-11-30"
-    claim: "Tight stock of the 4 GB, 8 GB and 16 GB plans in the Ishikari region and their replenishment (the notice still said \"within this month\" with no completion notice when checked on November 2, 2026)"
+  - date: "2027-01-31"
+    claim: "The tight stock and replenishment of the Ishikari 4GB, 8GB and 16GB plans (the notice still says \"within this month,\" and no completion notice as of December 15, 2026)"
 serviceUrl: "https://vps.sakura.ad.jp/"
 # Affiliate link placeholder: SAKURA internet runs its affiliate program through A8.net (https://www.sakura.ad.jp/function/affiliate/,
 # checked 2026-10-13). Flat rewards per Sakura VPS contract: 585 yen (512 plan), 800 (1G), 1,580 (2G), 3,200 (4G), 6,400 (8G),
@@ -115,7 +115,7 @@ sources:
     accessedAt: "2026-10-13"
   - label: "VPS News: Low inventory in the Sakura VPS Ishikari region (2026-10-02, note added 2026-10-15)"
     url: "https://vps.sakura.ad.jp/contents/info/ik01-stock-2026-1002/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "VPS column: Troubled by foreign cloud bills? (2026-03-05)"
     url: "https://vps.sakura.ad.jp/contents/column/advantage-vps-costs/"
     accessedAt: "2026-10-13"
@@ -225,7 +225,7 @@ The sentence in the 401 body is word for word the translation that Django REST f
 ## Three regions, three price tags
 
 :::fact
-The pricing and specifications page (checked 2026-10-13) says servers can be placed in Tokyo, Osaka or Ishikari and shows prices for each plan by switching between regions. All three data centers are run by the company itself, with engineers on site monitoring them 24 hours a day, 365 days a year, and the home page introduces Ishikari as a "location resilient to disasters." According to the earnings presentation for the first quarter of the fiscal year ending March 2027, the Ishikari data center uses cooling that takes advantage of Hokkaido's cold climate (direct outside-air cooling in Buildings 1 and 2, indirect outside-air cooling in Building 3 and liquid cooling in the container-type facility) and continues to run on 100% renewable energy. The earnings summary for the same quarter gives infrastructure reinforcement at the Ishikari data center, among other things, as the main reason total assets grew. NFS and the Windows Server plans cost the same regardless of region. The October 2 notice said "we are in a situation where inventory of the 'Ishikari region 32GB Linux plan' is tight," that new orders, scale-ups and other procedures requiring inventory might not be possible, and that other plans in Ishikari might also run tight. The company plans to replenish inventory, but because of equipment procurement and other factors, "it may take two weeks to a month for the inventory situation to improve," and the notice said orders could be placed in the Tokyo and Osaka regions. The notice has since been rewritten: the version checked on October 20, 2026 opens with "Added October 15, 2026: the tight inventory of the 32GB Linux plan in the Ishikari region has been resolved," while its body now names the "Ishikari region 4GB, 8GB, 16GB and 32GB Linux plans" as tight and says replenishment is planned "within this month" (the body's list of affected plans still includes 32 GB). When checked on November 2, 2026, the notice's text and addendum had not changed, and the VPS news index showed no notice announcing that replenishment was complete.
+The pricing and specifications page (checked 2026-10-13) says servers can be placed in Tokyo, Osaka or Ishikari and shows prices for each plan by switching between regions. All three data centers are run by the company itself, with engineers on site monitoring them 24 hours a day, 365 days a year, and the home page introduces Ishikari as a "location resilient to disasters." According to the earnings presentation for the first quarter of the fiscal year ending March 2027, the Ishikari data center uses cooling that takes advantage of Hokkaido's cold climate (direct outside-air cooling in Buildings 1 and 2, indirect outside-air cooling in Building 3 and liquid cooling in the container-type facility) and continues to run on 100% renewable energy. The earnings summary for the same quarter gives infrastructure reinforcement at the Ishikari data center, among other things, as the main reason total assets grew. NFS and the Windows Server plans cost the same regardless of region. The October 2 notice said "we are in a situation where inventory of the 'Ishikari region 32GB Linux plan' is tight," that new orders, scale-ups and other procedures requiring inventory might not be possible, and that other plans in Ishikari might also run tight. The company plans to replenish inventory, but because of equipment procurement and other factors, "it may take two weeks to a month for the inventory situation to improve," and the notice said orders could be placed in the Tokyo and Osaka regions. The notice has since been rewritten: the version checked on October 20, 2026 opens with "Added October 15, 2026: the tight inventory of the 32GB Linux plan in the Ishikari region has been resolved," while its body now names the "Ishikari region 4GB, 8GB, 16GB and 32GB Linux plans" as tight and says replenishment is planned "within this month" (the body's list of affected plans still includes 32 GB). When checked on November 2 and again on December 15, 2026, the notice's text and addendum had not changed, and the VPS news index (seven posts after October 2 as of December 15) showed no notice announcing that replenishment was complete. What the stock looks like now cannot be read from the notices.
 :::
 
 | Plan (monthly billing, tax included) | Ishikari | Osaka | Tokyo | Tokyo vs. Ishikari (this site's calculation) |

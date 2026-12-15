@@ -6,7 +6,7 @@ lead: "Read down the pay-as-you-go column of Firebase's pricing page and you kee
 category: dev-tool
 tags: [baas, backend, database, nosql, google-cloud, serverless, ai-agent, gemini]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 serviceUrl: "https://firebase.google.com/"
 # Affiliate link placeholder: no public affiliate program for Firebase was found (checked
@@ -20,8 +20,8 @@ origin: "US"
 heroTheme: "firebase"
 scores: { product: 4.5, ux: 4.0, tech: 4.5, business: 4.0 }
 expires:
-  - date: "2026-11-02"
-    claim: "Check that automatic App Check enforcement for Firebase AI Logic began on November 2, 2026 as announced and that the delay option is unchanged"
+  - date: "2027-01-21"
+    claim: "That temporarily unenforcing or delaying App Check for Firebase AI Logic ends on January 21, 2027, when Firebase automatically re-enforces it"
   - date: "2027-02-01"
     claim: "Check whether spend caps are still in public preview and whether Firestore, Realtime Database or Cloud Storage have joined the eligible services"
   - date: "2027-03-22"
@@ -155,7 +155,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Firebase docs: Firebase AI Logic FAQ (automatic App Check enforcement)"
     url: "https://firebase.google.com/docs/ai-logic/faq-and-troubleshooting"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Firebase docs: Develop with AI assistance"
     url: "https://firebase.google.com/docs/ai-assistance"
     accessedAt: "2026-11-02"
@@ -310,7 +310,7 @@ The current state of AI products, from the official docs (accessed 2026-11-02):
 | Genkit | Google's open-source AI framework (TypeScript, Go, Python, Dart) | The old docs URL redirects to genkit.dev. Repository genkit-ai/genkit, Apache-2.0, 6,563 stars |
 | Firebase Studio | A browser-based development environment | New workspaces and signups stopped on June 22, 2026. Ends March 22, 2027 |
 
-AI Logic announced that it would automatically enforce App Check from November 2, 2026. Requests without a valid App Check token are blocked, including those from released app versions (the console can temporarily delay this). The official explanation is that this protects the Gemini API when apps access it directly. The name of the target changed too: following the renaming of Vertex AI, it is now the "Agent Platform Gemini API." The SDKs' old `vertexAI` initialization syntax was deprecated in August 2026 and removed in October. Imagen models shut down on August 17, 2026 and were removed from the SDKs and docs.
+On November 2, 2026, AI Logic automatically enforced App Check in all projects (FAQ, checked 2026-12-15). Requests without a valid App Check token are blocked, including those from released app versions. The console can temporarily unenforce it, and projects that set a delay before November 2 can keep pushing the date back, but both only until January 21, 2027, when Firebase re-enforces App Check automatically and it can no longer be turned off. The official explanation is that this protects the Gemini API when apps access it directly. The name of the target changed too: following the renaming of Vertex AI, it is now the "Agent Platform Gemini API." The SDKs' old `vertexAI` initialization syntax was deprecated in August 2026 and removed in October. Imagen models shut down on August 17, 2026 and were removed from the SDKs and docs.
 :::
 
 ## Business model

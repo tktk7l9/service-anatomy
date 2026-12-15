@@ -5,13 +5,13 @@ lead: "Open Muumuu Domain's terms of service, and Article 2 says the service use
 slugA: "muumuu-domain"
 slugB: "onamae"
 publishedAt: "2026-10-13"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-10-13"
 expires:
-  - date: "2026-10-31"
-    claim: "Both services' October adjustment fee of 25.50% and the prices that include it (.com renewals at 2,168 and 1,767 yen, Domain Protection at about 1,353 yen a year)"
-  - date: "2026-10-31"
-    claim: "Onamae.com's REST API for Rental Server Basic (planned for around October 2026) and the absence of a launch notice"
+  - date: "2026-12-31"
+    claim: "December's service maintenance adjustment fees (26.50% at Muumuu Domain; Onamae.com still at the 25.50% set in October) and the .com renewals including them (2,185 yen and 1,767 yen)"
+  - date: "2027-01-31"
+    claim: "The absence of a launch notice for Onamae.com's REST API for Rental Server Basic (planned for around October 2026)"
 sources:
   - label: "Muumuu Domain official: Home page (5.6 million total registrations, 620+ TLDs)"
     url: "https://muumuu-domain.com/"
@@ -94,6 +94,15 @@ sources:
   - label: "Onamae.com news: REST API and MCP server planned for the rental server (2026-05-22)"
     url: "https://www.onamae.com/news/article/11421"
     accessedAt: "2026-10-13"
+  - label: "Muumuu Domain news: Service maintenance adjustment fee for December 2026 (2026-11-30)"
+    url: "https://muumuu-domain.com/information/news/5973"
+    accessedAt: "2026-12-15"
+  - label: "Onamae.com news: Orders resumed, and an apology for the long suspension (2026-11-13)"
+    url: "https://www.onamae.com/news/article/11652"
+    accessedAt: "2026-12-15"
+  - label: "Onamae.com news: [Onamae.com Rental Server] Report of unauthorized access and service resumption (2026-12-15)"
+    url: "https://www.onamae.com/news/article/11709"
+    accessedAt: "2026-12-15"
   - label: "Onamae.com news: List of 2026 news posts"
     url: "https://www.onamae.com/news/list/?y=2026"
     accessedAt: "2026-10-13"
@@ -157,7 +166,7 @@ Looking only at the first year, Onamae.com's 1 yen stands out, but it is limited
 ## Adjustment fee: the same rates, different switch times
 
 :::fact
-According to Muumuu Domain's December 26, 2022 news post, the company introduced a "service maintenance adjustment fee" of about 10% to 20% on bills for new registrations, renewals and transfers from 00:00 on February 1, 2023, citing soaring domestic electricity prices, the weakening yen and higher wholesale prices for domains, and planned to review it every one to three months. Onamae.com's September 4, 2026 news post says that, "in view of rising prices of various kinds," it temporarily charges a fixed percentage on the applicable fees from February 1, 2023. For 2026, Muumuu Domain's news posts set the rate at 27.00% for August, 26.25% for September, 25.50% for October and 26.25% for November, each switching at 00:00 on the 1st of the month and applied to the tax-excluded domain price. Onamae.com's news posts set the rate for domains (including options) at 27.00% from 12:00 on August 3, 26.25% from 12:00 on September 1 and 25.50% from 12:00 on October 1, each citing changes in exchange rates as the main factor, and say that bills incurred between 00:00 and 12:00 on the day of a change are calculated at the previous rate. In other words, from 00:00 to 12:00 on October 1, the rate was 25.50% at Muumuu Domain and 26.25% at Onamae.com. In this site's own observation (2026-10-13), both services' price tables load with the checkbox for including the fee (Muumuu Domain's "include the service maintenance adjustment fee," Onamae.com's "service maintenance adjustment fee included") unchecked, and show amounts without the fee. At October's rate, a one-year .com renewal including the fee was 2,168 yen according to the data embedded in Muumuu Domain's price list page, and 1,767 yen at Onamae.com by this site's calculation of adding 25.50% to the 1,408 yen for holders of four or fewer. Muumuu Domain's rose to 2,181 yen at November's 26.25% (checked 2026-11-02).
+According to Muumuu Domain's December 26, 2022 news post, the company introduced a "service maintenance adjustment fee" of about 10% to 20% on bills for new registrations, renewals and transfers from 00:00 on February 1, 2023, citing soaring domestic electricity prices, the weakening yen and higher wholesale prices for domains, and planned to review it every one to three months. Onamae.com's September 4, 2026 news post says that, "in view of rising prices of various kinds," it temporarily charges a fixed percentage on the applicable fees from February 1, 2023. For 2026, Muumuu Domain's news posts set the rate at 27.00% for August, 26.25% for September, 25.50% for October, 26.25% for November and 26.50% for December, each switching at 00:00 on the 1st of the month and applied to the tax-excluded domain price. Onamae.com's news posts set the rate for domains (including options) at 27.00% from 12:00 on August 3, 26.25% from 12:00 on September 1 and 25.50% from 12:00 on October 1, each citing changes in exchange rates as the main factor, and say that bills incurred between 00:00 and 12:00 on the day of a change are calculated at the previous rate. This site found no later revision of the rate in Onamae.com's news list up to December 15. In other words, from 00:00 to 12:00 on October 1, the rate was 25.50% at Muumuu Domain and 26.25% at Onamae.com. In this site's own observation (2026-10-13), both services' price tables load with the checkbox for including the fee (Muumuu Domain's "include the service maintenance adjustment fee," Onamae.com's "service maintenance adjustment fee included") unchecked, and show amounts without the fee. At October's rate, a one-year .com renewal including the fee was 2,168 yen according to the data embedded in Muumuu Domain's price list page, and 1,767 yen at Onamae.com by this site's calculation of adding 25.50% to the 1,408 yen for holders of four or fewer. Muumuu Domain's rose to 2,181 yen at November's 26.25% (checked 2026-11-02) and to 2,185 yen at December's 26.50% (checked 2026-12-15). Onamae.com appears to have stayed at 25.50% in December, so its figure remains 1,767 yen.
 :::
 
 | Service maintenance adjustment fee | Muumuu Domain | Onamae.com |
@@ -166,9 +175,12 @@ According to Muumuu Domain's December 26, 2022 news post, the company introduced
 | August 2026 | 27.00% (from 00:00 on August 1) | 27.00% (from 12:00 on August 3) |
 | September 2026 | 26.25% (from 00:00 on September 1) | 26.25% (from 12:00 on September 1) |
 | October 2026 | 25.50% (from 00:00 on October 1) | 25.50% (from 12:00 on October 1) |
+| November 2026 | 26.25% (from 00:00 on November 1) | No revision announced |
+| December 2026 | 26.50% (from 00:00 on December 1) | No revision announced (checked 2026-12-15) |
 | Reason given in news posts | Changes in exchange rates, etc. (at introduction: electricity prices, weak yen, higher wholesale prices) | Main factor: changes in exchange rates (introduction: "rising prices of various kinds") |
 | Price list default view | Fee not included | Fee not included |
 | .com renewal (with October's fee) | 2,168 yen | 1,767 yen (this site's calculation) |
+| .com renewal (with December's fee) | 2,185 yen | 1,767 yen (this site's calculation) |
 
 :::guess
 The two services' rates went through the same values from August to October 2026. Combined with the fact that Muumuu Domain's terms name Onamae.com as a registrar, Muumuu Domain appears to pass the rate set by the upstream company almost directly into its customers' prices. The switch times differ, however: Muumuu Domain switched at 00:00 on the 1st each time and Onamae.com at 12:00, and in August the gap was two and a half days. In months when the rate falls, as in September and October, Muumuu Domain has the lower rate for the 12 hours until Onamae.com switches. Because both price lists show amounts without the fee by default, a comparison that lines up only the numbers in the tables needs care, since a gap of about a quarter remains between them and what is actually paid.
@@ -194,13 +206,13 @@ Protective options are priced differently too. Article 27 of Muumuu Domain's ter
 | Option making setting changes subject to approval | Domain lock, 1,320 yen a year | Domain Protection, 1,078 yen a year (plus the adjustment fee) |
 
 :::guess
-Both read as mechanisms that switch a contract from collecting a standalone domain renewal fee to collecting the monthly fee of a server (and, at Muumuu Domain, of Google Workspace). Muumuu Domain also accepts Google Workspace and includes .co.jp, which appears designed to open the free-domain terms to businesses that want to set up a corporate domain and email together, even without a server. Onamae.com limits free renewal to two domains and the second to a .com taken with the following month's coupon, which reads as limiting free domains to those used with the server. For protective options, Muumuu Domain is cheaper for the Whois proxy. The approval-based option is cheaper at Onamae.com on the displayed prices, but because Onamae.com also adds the adjustment fee to options, October's 25.50% brings it to about 1,353 yen a year (this site's calculation), above Muumuu Domain's 1,320 yen.
+Both read as mechanisms that switch a contract from collecting a standalone domain renewal fee to collecting the monthly fee of a server (and, at Muumuu Domain, of Google Workspace). Muumuu Domain also accepts Google Workspace and includes .co.jp, which appears designed to open the free-domain terms to businesses that want to set up a corporate domain and email together, even without a server. Onamae.com limits free renewal to two domains and the second to a .com taken with the following month's coupon, which reads as limiting free domains to those used with the server. For protective options, Muumuu Domain is cheaper for the Whois proxy. The approval-based option is cheaper at Onamae.com on the displayed prices, but because Onamae.com also adds the adjustment fee to options, the 25.50% in effect since October brings it to about 1,353 yen a year (this site's calculation), above Muumuu Domain's 1,320 yen.
 :::
 
 ## Entry points for AI agents: an MCP server already open, and one announced
 
 :::fact
-According to GMO Pepabo's press release of October 7, 2026, Muumuu Domain started offering a remote MCP server on March 31, 2026, "the first among domestic domain registration services," made "Muumuu Domain API v2" generally available in May, and added an AI assistant, "Muumuu Domain Concierge," to its control panel in June. Since September 30, the remote MCP server has been listed as a "verified" connector in the "Connectors Directory" of Anthropic's Claude, and payment for domain purchases is confirmed by users themselves on Muumuu Domain's site. The MCP page claims "Japan's first domain MCP server," covers everything from domain search and registration to DNS settings with 11 tools, and says the MCP server itself is free to use while registering and renewing domains costs the regular prices. According to Onamae.com's reseller program page, automating domain registration, renewal, information changes and other procedures through the API is limited to businesses with an Advanced Partner contract; the API specification is handed over after a non-disclosure agreement is signed, and a 100,000-yen deposit is charged when a partner contract is completed. According to a May 22, 2026 news post, Onamae.com plans to offer a "REST API" for "Onamae.com Rental Server Basic" that lets external applications handle server information, domains, subdomains, free SSL, DNS records, mail accounts, mail filtering and WordPress settings around October 2026 (it says the timing and content may change without notice), and also plans an "MCP server" for connecting with AI services, with the timing to be announced later. The headlines in Onamae.com's list of 2026 news posts (262 items), checked by this site on October 13, 2026, included none announcing the launch of an API or MCP server.
+According to GMO Pepabo's press release of October 7, 2026, Muumuu Domain started offering a remote MCP server on March 31, 2026, "the first among domestic domain registration services," made "Muumuu Domain API v2" generally available in May, and added an AI assistant, "Muumuu Domain Concierge," to its control panel in June. Since September 30, the remote MCP server has been listed as a "verified" connector in the "Connectors Directory" of Anthropic's Claude, and payment for domain purchases is confirmed by users themselves on Muumuu Domain's site. The MCP page claims "Japan's first domain MCP server," covers everything from domain search and registration to DNS settings with 11 tools, and says the MCP server itself is free to use while registering and renewing domains costs the regular prices. According to Onamae.com's reseller program page, automating domain registration, renewal, information changes and other procedures through the API is limited to businesses with an Advanced Partner contract; the API specification is handed over after a non-disclosure agreement is signed, and a 100,000-yen deposit is charged when a partner contract is completed. According to a May 22, 2026 news post, Onamae.com plans to offer a "REST API" for "Onamae.com Rental Server Basic" that lets external applications handle server information, domains, subdomains, free SSL, DNS records, mail accounts, mail filtering and WordPress settings around October 2026 (it says the timing and content may change without notice), and also plans an "MCP server" for connecting with AI services, with the timing to be announced later. The headlines in Onamae.com's list of 2026 news posts (262 items), checked by this site on October 13, 2026, included none announcing the launch of an API or MCP server. Nor did the posts from late October onward when checked on December 15; in that time Onamae.com stopped taking orders, including new domain registrations and transfers, from October 24 to November 13 after unauthorized access to its Desktop Cloud, and stopped all of its rental server's web servers after unauthorized access on December 12 (according to its news posts).
 :::
 
 | Item | Muumuu Domain | Onamae.com |

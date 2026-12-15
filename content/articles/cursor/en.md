@@ -6,8 +6,11 @@ lead: "An AI code editor could have shipped faster as a plugin. Cursor chose the
 category: dev-tool
 tags: [ai, code-editor, vscode, developer-tools, funding]
 publishedAt: "2026-07-20"
-updatedAt: "2026-10-03"
+updatedAt: "2026-12-15"
 lastVerified: "2026-10-02"
+expires:
+  - date: "2027-01-31"
+    claim: "Whether Cursor's docs keep listing OpenAI models (the GPT-6 family), how access works after OpenAI's proposed November 12 end date, and the outcome of the talks"
 serviceUrl: "https://cursor.com/"
 vendor: "Anysphere, Inc. (acquired by SpaceX in August 2026)"
 origin: "US"
@@ -47,7 +50,7 @@ techStack:
   - layer: "Third-party models (Other Models pool)"
     name: "Anthropic / OpenAI / Google"
     confidence: confirmed
-    evidence: "The official Models & Pricing docs state Cursor supports frontier models from OpenAI, Anthropic, Google, SpaceXAI, and more (checked 2026-10-02). OpenAI is reported to be ending its access on 2026-11-12"
+    evidence: "The official Models & Pricing docs state Cursor supports frontier models from OpenAI, Anthropic, Google, SpaceXAI, and more (checked 2026-10-02). OpenAI was reported to be ending its access on 2026-11-12, but OpenAI models were still listed when checked on 2026-12-15"
     evidenceUrl: "https://cursor.com/docs/models-and-pricing"
   - layer: "Delivery infrastructure"
     name: "Vercel + Next.js"
@@ -154,7 +157,7 @@ Per the official pricing page and docs (checked October 2026), the plans are a f
 :::
 
 :::fact
-Per CNBC (August 29, 2026), after the acquisition closed OpenAI announced it would end access to its models through Cursor, with a proposed shutoff date of November 12, 2026. Cursor's CEO said OpenAI models serve about 5% of Cursor user traffic and that the company is talking with OpenAI to resolve the matter. According to the same article, an Anthropic co-founder posted that Anthropic will continue to support Claude models in Cursor. As of October 2, 2026, the official docs still list OpenAI models.
+Per CNBC (August 29, 2026), after the acquisition closed OpenAI announced it would end access to its models through Cursor, with a proposed shutoff date of November 12, 2026. Cursor's CEO said OpenAI models serve about 5% of Cursor user traffic and that the company is talking with OpenAI to resolve the matter. According to the same article, an Anthropic co-founder posted that Anthropic will continue to support Claude models in Cursor. As of October 2, 2026, the official docs still listed OpenAI models. When checked on December 15, after the proposed date, the models and pricing docs still listed OpenAI models, including the GPT-6 family (such as GPT-6.3 Astra), and we found no announcement of the outcome of the talks on Cursor's blog or changelog.
 :::
 
 :::guess

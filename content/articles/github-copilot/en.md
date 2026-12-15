@@ -6,7 +6,7 @@ lead: "\"A quick chat question and a multi-hour autonomous coding session can co
 category: dev-tool
 tags: [ai, developer-tools, code-assistant, coding-agent, github, usage-based-pricing]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 serviceUrl: "https://github.com/features/copilot"
 vendor: "GitHub, Inc. (owned by Microsoft)"
@@ -129,7 +129,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "GitHub Docs: About GitHub Copilot Fusion"
     url: "https://docs.github.com/en/copilot/concepts/models/copilot-fusion"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "GitHub Changelog: Route and orchestrate models with GitHub Copilot Fusion (2026-10-28)"
     url: "https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion/"
     accessedAt: "2026-11-02"
@@ -173,10 +173,10 @@ sources:
     url: "https://github.com/microsoft/vscode-copilot-chat"
     accessedAt: "2026-11-02"
 expires:
-  - date: "2026-11-30"
-    claim: "The 30% model-cost discount on Copilot Fusion for paid plans (through November 30, 2026). Check what applies after it ends"
   - date: "2026-12-31"
     claim: "The flex allotments of Pro, Pro+ and Max (500, 3,100 and 10,000 credits). They are described as variable, so check the current amounts"
+  - date: "2026-12-31"
+    claim: "The 30% model-cost discount on Copilot Fusion for paid plans (extended from November 30 to December 31, checked 2026-12-15). Check what applies after it ends"
   - date: "2027-03-31"
     claim: "GitHub's migration to a multi-region deployment in Azure (expected to finish early next year). Check whether it has finished"
 ---
@@ -249,7 +249,7 @@ Other companies' agents run in the same place. Agent HQ was announced on October
 :::
 
 :::fact
-Copilot Fusion became generally available on October 28, 2026. The docs call it a runtime model router and orchestrator that picks one of three execution patterns per prompt: Single, where one model finishes the task; Cascade, where an efficient model drafts and a judge accepts it or escalates to a stronger model; and Critique, where several models critique a draft in parallel and the original model revises it. Effort levels are Standard, High and Max; High and Max are not included in Free, Student or Pro. There is no separate Fusion charge; you pay the standard rate for each model used. Paid plans get a 30% discount on model costs through November 30, 2026. The docs warn that discarding a draft does not undo file changes that draft already made.
+Copilot Fusion became generally available on October 28, 2026. The docs call it a runtime model router and orchestrator that picks one of three execution patterns per prompt: Single, where one model finishes the task; Cascade, where an efficient model drafts and a judge accepts it or escalates to a stronger model; and Critique, where several models critique a draft in parallel and the original model revises it. Effort levels are Standard, High and Max; High and Max are not included in Free, Student or Pro. There is no separate Fusion charge; you pay the standard rate for each model used. Paid plans get a 30% discount on model costs, now through December 31, 2026, extended from the original November 30 (checked 2026-12-15). The docs warn that discarding a draft does not undo file changes that draft already made.
 
 GitHub's changelog says Fusion Max scored 60 on the Artificial Analysis Coding Agent Index, within two points of Claude Code with Opus 5.5 Max, at about half the average API cost per task and about 40% less time. On the earnings call (October 28, 2026), CEO Nadella said it delivers frontier-level quality "up to 40 percent faster, and at up to 77 percent lower cost." Both are the vendor's own figures, and the changelog page gives no detailed methodology.
 :::
