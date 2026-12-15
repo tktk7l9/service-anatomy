@@ -5,11 +5,13 @@ lead: "When choosing a tool for sending email, the first question is not the pri
 slugA: "beehiiv"
 slugB: "mailchimp"
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 expires:
   - date: "2026-12-31"
     claim: "Mailchimp's limited-time offers (15% off the first 12 months at 10,000+ contacts, the 14-day free trial), which state no end date"
+  - date: "2027-03-31"
+    claim: "Whether Intuit's sale of Mailchimp to Bending Spoons (expected to close early in 2027) has closed"
 sources:
   - label: "beehiiv: Markdown version of Pricing (price table, features by plan, FAQ)"
     url: "https://www.beehiiv.com/pricing.md"
@@ -38,6 +40,9 @@ sources:
   - label: "Mailchimp: USD view of the pricing data (estimates converted from JPY)"
     url: "https://mailchimp.com/forms/pricing/?currency=USD"
     accessedAt: "2026-11-02"
+  - label: "Intuit: First-quarter fiscal 2027 results and agreement to sell Mailchimp to Bending Spoons (2026-11-19)"
+    url: "https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons"
+    accessedAt: "2026-12-15"
   - label: "Mailchimp Help: About Mailchimp Pricing Plans"
     url: "https://mailchimp.com/help/about-mailchimp-pricing-plans/"
     accessedAt: "2026-11-02"
@@ -161,7 +166,7 @@ From here on is our reading of the price lists and conditions above. It does not
 ## Why the designs differ
 
 :::fact
-According to [our beehiiv article](/en/articles/beehiiv), beehiiv was founded in 2021 by early Morning Brew staff, and its About page cites over 170,000 publications and 129 employees. According to [our Mailchimp article](/en/articles/mailchimp), Mailchimp began in 2001 as an email service for small businesses and was bought by Intuit in 2021 for about $12 billion.
+According to [our beehiiv article](/en/articles/beehiiv), beehiiv was founded in 2021 by early Morning Brew staff, and its About page cites over 170,000 publications and 129 employees. According to [our Mailchimp article](/en/articles/mailchimp), Mailchimp began in 2001 as an email service for small businesses and was bought by Intuit in 2021 for about $12 billion. On November 19, 2026, Intuit announced a definitive agreement to sell Mailchimp to Bending Spoons for about $3.68 billion, expected to close early in calendar 2027 (Intuit's results release, checked 2026-12-15).
 :::
 
 :::guess

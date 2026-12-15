@@ -5,11 +5,13 @@ lead: "メールを送る道具を選ぶとき、最初に聞くべきなのは�
 slugA: "beehiiv"
 slugB: "mailchimp"
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 expires:
   - date: "2026-12-31"
     claim: "Mailchimpの期間限定の提供（連絡先1万以上で最初の12か月15%引き、14日間の無料トライアル）。終了日の記載がない"
+  - date: "2027-03-31"
+    claim: "IntuitからBending Spoonsへの Mailchimp の売却（2027年の早い時期に完了見込み）が完了したか"
 sources:
   - label: "beehiiv: PricingのMarkdown版（料金表・プランごとの機能・FAQ）"
     url: "https://www.beehiiv.com/pricing.md"
@@ -38,6 +40,9 @@ sources:
   - label: "Mailchimp: 料金データのUSD表示（JPYからの換算の見積もり）"
     url: "https://mailchimp.com/forms/pricing/?currency=USD"
     accessedAt: "2026-11-02"
+  - label: "Intuit: 2027年度第1四半期の決算とMailchimpのBending Spoonsへの売却合意（2026-11-19）"
+    url: "https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons"
+    accessedAt: "2026-12-15"
   - label: "Mailchimpヘルプ: About Mailchimp Pricing Plans"
     url: "https://mailchimp.com/help/about-mailchimp-pricing-plans/"
     accessedAt: "2026-11-02"
@@ -161,7 +166,7 @@ AIの入口は設計が違う。beehiivのMCPはFreeで読み取り、Liteで作
 ## なぜ設計が違うのか
 
 :::fact
-[beehiivの解剖記事](/ja/articles/beehiiv)によれば、beehiivはMorning Brewの初期メンバーが2021年に創業し、Aboutは17万超のパブリケーションと129人の社員を掲げる。[Mailchimpの解剖記事](/ja/articles/mailchimp)によれば、Mailchimpは2001年に小さな事業者向けのメールサービスとして始まり、2021年にIntuitが約120億ドルで買収した。
+[beehiivの解剖記事](/ja/articles/beehiiv)によれば、beehiivはMorning Brewの初期メンバーが2021年に創業し、Aboutは17万超のパブリケーションと129人の社員を掲げる。[Mailchimpの解剖記事](/ja/articles/mailchimp)によれば、Mailchimpは2001年に小さな事業者向けのメールサービスとして始まり、2021年にIntuitが約120億ドルで買収した。Intuitは2026年11月19日、MailchimpをBending Spoonsに約36億8,000万ドルで売る最終合意を発表し、取引は2027年の早い時期に完了する見込みとしている（Intuitの決算発表、2026-12-15確認）。
 :::
 
 :::guess

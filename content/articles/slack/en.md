@@ -6,15 +6,15 @@ lead: "On Slack's Free plan, past conversations you can no longer see are not go
 category: saas
 tags: [business-chat, collaboration, b2b, salesforce, ai-agent, api-platform, hack, vitess]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 expires:
-  - date: "2026-11-30"
-    claim: "The pricing page's \"50% off for 3 months\" offer for new teams (described as limited-time, with no end date stated)"
-  - date: "2026-11-30"
-    claim: "The pricing FAQ's statement that Slackbot will soon be available to try on all plans, and the Slackbot limits page (15 messages a week and so on)"
-  - date: "2026-11-30"
-    claim: "Statements treating Salesforce's fiscal 2027 second quarter as the latest (the third-quarter results date could not be confirmed as of 2026-11-02)"
+  - date: "2027-01-31"
+    claim: "The pricing page's \"50% off for 3 months\" offer for new teams (described as limited-time, with no end date stated; still shown on 2026-12-15)"
+  - date: "2027-01-31"
+    claim: "The pricing FAQ's statement that Slackbot will soon be available to try on all plans, and the Slackbot limits page (15 messages a week and so on; unchanged on 2026-12-15)"
+  - date: "2027-03-15"
+    claim: "Statements treating Salesforce's fiscal 2027 third quarter as the latest (replace the figures and outlook once full-year results are out)"
 serviceUrl: "https://slack.com/intl/ja-jp/"
 # Affiliate link placeholder: the official pages read on 2026-11-02 show a partner program in the
 # site navigation but no consumer affiliate program. If the owner joins one, copy the ad code as
@@ -69,7 +69,7 @@ techStack:
 sources:
   - label: "Slack: Pricing plans (Japan)"
     url: "https://slack.com/intl/ja-jp/pricing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Slack Help Center: Slack plans and features"
     url: "https://slack.com/intl/ja-jp/help/articles/115003205446"
     accessedAt: "2026-11-02"
@@ -99,7 +99,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Slack Help Center: Slackbot limits and credit usage"
     url: "https://slack.com/intl/ja-jp/help/articles/53579676130195"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Salesforce: General availability of Slackbot (2026-01-13)"
     url: "https://www.salesforce.com/news/press-releases/2026/01/13/slackbot-announcement/"
     accessedAt: "2026-11-02"
@@ -130,6 +130,9 @@ sources:
   - label: "Salesforce: Q2 fiscal 2027 earnings press release (2026-08-26)"
     url: "https://s205.q4cdn.com/626266368/files/doc_financials/2027/q2/CRM-Q2-FY27-Earnings-Press-Release.pdf"
     accessedAt: "2026-11-02"
+  - label: "Salesforce: Third quarter fiscal 2027 results press release (2026-12-02)"
+    url: "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
+    accessedAt: "2026-12-15"
   - label: "Salesforce: Definitive agreement to acquire Slack (2020-12-01)"
     url: "https://www.salesforce.com/news/press-releases/2020/12/01/salesforce-definitive-agreement-update/"
     accessedAt: "2026-11-02"
@@ -200,7 +203,7 @@ The official pricing page (accessed 2026-11-02) shows the prices below. Accordin
 | Business+ | ¥2,160 | ¥1,920 | Unlimited | Advanced AI features |
 | Enterprise+ | Not shown | ¥5,760 | Unlimited | Enterprise-grade AI features |
 
-Monthly Pro and Business+ also show a limited-time offer of 50% off for three months when bought online within seven days of creating a team (annual billing and Enterprise+ are excluded). Enterprise+ is bought through sales.
+Monthly Pro and Business+ also show (still on 2026-12-15) a limited-time offer of 50% off for three months when bought online within seven days of creating a team (annual billing and Enterprise+ are excluded). Enterprise+ is bought through sales.
 :::
 
 :::pull
@@ -267,7 +270,7 @@ According to the developer changelog, in 2026 Slack has been adding pieces that 
 :::
 
 :::fact
-According to Salesforce's earnings release for the second quarter of fiscal 2027 (May to July 2026), revenue was $11.345 billion, up 11% year on year. Slack's revenue is not disclosed separately. The disclosure categories were revised in the first quarter of fiscal 2027, and Slack now sits within "Agentforce Apps" ($7.193 billion in the second quarter, up 8% in constant currency) alongside Agentforce Sales, Agentforce Service and others. For the quarter, the company said Slack delivered its fastest quarterly Net New Annual Order Value growth since acquisition and that Slackbot users grew over 150% quarter on quarter. Agentforce annual recurring revenue exceeded $1.5 billion, up over 240% year on year, but the definition includes Slackbot and Headless 360 from the second quarter. Agentic Work Units delivered across Agentforce and Slack reached 7.0 billion to date, with 3.2 billion in the second quarter. Full-year revenue guidance is $46.1 billion to $46.4 billion.
+According to Salesforce's earnings release for the second quarter of fiscal 2027 (May to July 2026), revenue was $11.345 billion, up 11% year on year. Slack's revenue is not disclosed separately. The disclosure categories were revised in the first quarter of fiscal 2027, and Slack now sits within "Agentforce Apps" ($7.193 billion in the second quarter, up 8% in constant currency) alongside Agentforce Sales, Agentforce Service and others. For the quarter, the company said Slack delivered its fastest quarterly Net New Annual Order Value growth since acquisition and that Slackbot users grew over 150% quarter on quarter. Agentforce annual recurring revenue exceeded $1.5 billion, up over 240% year on year, but the definition includes Slackbot and Headless 360 from the second quarter. Agentic Work Units delivered across Agentforce and Slack reached 7.0 billion to date, with 3.2 billion in the second quarter. Full-year revenue guidance at the second quarter was $46.1 billion to $46.4 billion. According to the earnings release for the third quarter (August to October 2026) on December 2, revenue was $11.6 billion, up 13% year on year (including $470 million from the acquired Informatica). The company said Slack new logos grew 41% year on year and that Slackbot passed 2 million monthly active users, up 75% quarter on quarter. Agentic Work Units are now given as 15.2 billion to date "across the Salesforce Platform," with 7.2 billion in the third quarter, and from this quarter they include the Fin and Qualified agents. Full-year revenue guidance was raised to $46.25 billion to $46.40 billion.
 :::
 
 :::guess

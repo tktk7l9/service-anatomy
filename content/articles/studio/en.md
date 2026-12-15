@@ -6,7 +6,7 @@ lead: "Studio's help center contains a line that is hard to forget. Designs, pag
 category: saas
 tags: [website-builder, no-code, design-tool, cms, hosting, ai]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 serviceUrl: "https://studio.design/ja"
 vendor: "Studio, Inc."
@@ -14,12 +14,12 @@ origin: "JP"
 heroTheme: "studio"
 scores: { product: 4.0, ux: 4.0, tech: 3.5, business: 3.5 }
 expires:
-  - date: "2026-11-15"
-    claim: "Follow-ups to the October 2026 unauthorized access: affected counts, the secondary-damage investigation, the cause and prevention measures, the opening of joint reporting to the Personal Information Protection Commission, and the custom-proxy old-key replacement deadline"
   - date: "2026-12-31"
     claim: "Studio.Drop being an invite-only closed beta, and the 14-day free trial of Studio.Assistant"
   - date: "2027-01-31"
     claim: "The plan to end, around the end of January 2027, the switch back from the new hosting base to the old one and support-desk handling of the old base"
+  - date: "2027-03-31"
+    claim: "Further follow-ups on the October 2026 unauthorized access, and whether the outside vulnerability assessments planned twice a year from 2027 take place"
 techStack:
   - layer: "Cloud platform"
     name: "Google Cloud"
@@ -194,7 +194,10 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Studio: Unauthorized access information portal"
     url: "https://studio.design/ja/security/notice/2026-10-incident"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
+  - label: "Studio official: Report of findings on the information leak from unauthorized access (2026-12-09, Japanese)"
+    url: "https://studio.design/ja/whats-new/unauthorized-access-2026-10-report"
+    accessedAt: "2026-12-15"
   - label: "Studio: Apology and requests on the unauthorized access (first report, 2026-10-16)"
     url: "https://studio.design/ja/whats-new/unauthorized-access-2026-10"
     accessedAt: "2026-11-02"
@@ -334,11 +337,11 @@ According to Studio's first report (October 16, 2026) and its portal, between Se
 :::
 
 :::fact
-Studio says the information that may have been exposed, for all registered users, includes account data (user name, email address, hashed password and so on), design editor and CMS content, form submissions, live preview URLs, API keys and tokens registered for outside services, passwords for protected pages, Google Sheets integration credentials, and custom proxy keys. Data that was stored encrypted may also have been read, it explains, because the keys needed to decrypt it were read in the same access. By its account, the credentials the third party obtained included write permission, but a review of operation logs found no record of customer data being altered or deleted. As of our reading on 2026-11-02, the counts, the secondary-damage findings, and the cause and prevention measures were still to come, and the company was arranging for an outside specialist to investigate the cause.
+Studio says the information that may have been exposed, for all registered users, includes account data (user name, email address, hashed password and so on), design editor and CMS content, form submissions, live preview URLs, API keys and tokens registered for outside services, passwords for protected pages, Google Sheets integration credentials, and custom proxy keys. Data that was stored encrypted may also have been read, it explains, because the keys needed to decrypt it were read in the same access. By its account, the credentials the third party obtained included write permission, but a review of operation logs found no record of customer data being altered or deleted. On December 9 the company published its findings, saying the outside specialist's investigation had finished on December 4 (read 2026-12-15). The records that may have been exposed number 947,355 registered users including those who had left, 1,653 people whose card details such as the last four digits remained from an older payment system used in 2018 and 2019, 53,252 applicants for early access to its AI site-building feature "Studio AI" (for that file, a record of third-party access was found), and 8,166 people who submitted forms on sites the company runs. The direct cause was an undisclosed vulnerability in a mechanism that relays requests to outside services, which the third party used to obtain credentials for its cloud environment. It also names as factors that those credentials were not scoped finely enough, so they reached the database and other credentials, and that monitoring able to catch misuse of legitimate credentials early was lacking, so detection took about two weeks. As secondary damage, it found for one customer that data in a connected outside service may have been viewed and traces of attempts from its environment to access that customer's systems (with no record showing a successful intrusion), and no other misuse. As prevention, it finished checking for the same kind of vulnerability, minimizing access rights and strengthening monitoring and logging by November, has offered two-factor login since October 28, and plans outside vulnerability assessments twice a year from 2027.
 :::
 
 :::fact
-On form responses, Studio does not notify submitters directly and asks site operators to do so. It explains that it stores this information under consignment from operators, and that the legal framework also has the operator inform the individual. For reports to the Personal Information Protection Commission it has arranged a joint-filing route with the commission, with applications due to open in early November. On October 21 it ran emergency maintenance after advance notice of critical PHP vulnerabilities. Contrary to its earlier notice, form submissions on published sites and other functions also stopped from 22:26 until 4:05 the next morning. It says this was a decision to stop traffic that could be used in an attack and that no damage was found. Separately, in February 2026 it disclosed that CMS API responses had included editors' email addresses and similar data from December 13, 2024 to February 17, 2026.
+On form responses, Studio does not notify submitters directly and asks site operators to do so. It explains that it stores this information under consignment from operators, and that the legal framework also has the operator inform the individual. For reports to the Personal Information Protection Commission it arranged a joint-filing route with the commission, took applications from November 4 to 18, and submitted them to the commission on December 9 together with its findings. For custom proxies, old keys are now disabled by the company once a customer swaps in the new key and tells it so, with the swap due within 30 days of receiving the October 16 email. On October 21 it ran emergency maintenance after advance notice of critical PHP vulnerabilities. Contrary to its earlier notice, form submissions on published sites and other functions also stopped from 22:26 until 4:05 the next morning. It says this was a decision to stop traffic that could be used in an attack and that no damage was found. Separately, in February 2026 it disclosed that CMS API responses had included editors' email addresses and similar data from December 13, 2024 to February 17, 2026.
 :::
 
 :::guess
@@ -392,4 +395,4 @@ On Studio Store, 100% of paid template sales go to the seller (per the help cent
 Passing on template sales and paying half of the first year for free templates does not look like a design for earning store fees. It looks like paying customer-acquisition costs to the people who bring in monthly subscribers. Absorbing gaz brought production work inside and points the same way. Because there is no export, a site delivered on Studio will in principle keep being updated on Studio, so subscriptions appear to accumulate as creators multiply. That is also why the response to the October incident is likely to matter to creators who have to explain it to their own clients, and not only to end users.
 :::
 
-Build no way out and take on the servers. On that promise, Studio has rebuilt its base, removed its traffic limits and widened its entrance with AI. The same promise also means answering for everything held in one place. The cause and prevention measures still to come will be the first material for reading this company's next ten years.
+Build no way out and take on the servers. On that promise, Studio has rebuilt its base, removed its traffic limits and widened its entrance with AI. The same promise also means answering for everything held in one place. The cause and prevention measures set out in December will be the first material for reading this company's next ten years.

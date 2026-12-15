@@ -5,15 +5,15 @@ lead: "社内のチャットを入れようとする会社が最後に迷うの�
 slugA: "chatwork"
 slugB: "slack"
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 expires:
-  - date: "2026-11-15"
-    claim: "kubellの2026年12月期第2四半期を最新とする記述（第3四半期の決算は第三者の予定表で11月中旬。正式な日付は未確認）"
-  - date: "2026-11-30"
-    claim: "Slackの料金ページの新規チーム向け「3か月間50%オフ」（期間限定と書かれ、終了日の記載はない）"
-  - date: "2026-11-30"
-    claim: "Slackbotの提供範囲と回数の記述（料金ページFAQは、まもなく全プランで試せるようになると書く）"
+  - date: "2027-01-31"
+    claim: "Slackの料金ページの新規チーム向け「3か月間50%オフ」（期間限定と書かれ、終了日の記載はない。2026-12-15の確認でも表示）"
+  - date: "2027-01-31"
+    claim: "Slackbotの提供範囲と回数の記述（料金ページFAQは、まもなく全プランで試せるようになると書く。2026-12-15の確認でも同じ）"
+  - date: "2027-02-20"
+    claim: "kubellの2026年12月期第3四半期を最新とする記述（通期の決算が出たら差し替える）"
 sources:
   - label: "Chatwork公式: 料金プラン"
     url: "https://go.chatwork.com/ja/price/"
@@ -30,9 +30,12 @@ sources:
   - label: "株式会社kubell: 2026年12月期 第2四半期 決算説明資料（2026-08-14）"
     url: "https://contents.xj-storage.jp/xcontents/AS04681/c5c169ad/7c90/4228/b376/4749c88551d5/140120260814520629.pdf"
     accessedAt: "2026-11-02"
+  - label: "kubell: 2026年12月期 第3四半期 決算説明資料（2026-11-13）"
+    url: "https://contents.xj-storage.jp/xcontents/AS04681/7ee07ed3/f3d0/41d8/836b/9073d88cc292/140120261113579448.pdf"
+    accessedAt: "2026-12-15"
   - label: "Slack公式: 料金プラン（日本）"
     url: "https://slack.com/intl/ja-jp/pricing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Slackヘルプセンター: Slack のフリープランの機能制限"
     url: "https://slack.com/intl/ja-jp/help/articles/27204752526611"
     accessedAt: "2026-11-02"
@@ -50,7 +53,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Slackヘルプセンター: Slackbot の制限とクレジットの使用"
     url: "https://slack.com/intl/ja-jp/help/articles/53579676130195"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Slackヘルプセンター: Slack のデータレジデンシー機能"
     url: "https://slack.com/intl/ja-jp/help/articles/360035633934"
     accessedAt: "2026-11-02"
@@ -85,7 +88,7 @@ sources:
 | Slack ビジネスプラス | 1,920円 | 2,160円 |
 | Slack Enterprise+ | 5,760円 | 表示なし |
 
-Chatworkは、プロフェッショナルの最小ユーザー数を5ユーザーとしている。スタンダードの注記に最小人数は見当たらず、kubellの決算説明資料は最低利用人数を1人に変更したと説明している。Slackのプロとビジネスプラスの月払いには、チーム作成から7日以内の購入で3か月間50%オフになる期間限定オファーの表示がある。
+Chatworkは、プロフェッショナルの最小ユーザー数を5ユーザーとしている。スタンダードの注記に最小人数は見当たらず、kubellの決算説明資料は最低利用人数を1人に変更したと説明している。Slackのプロとビジネスプラスの月払いには、チーム作成から7日以内の購入で3か月間50%オフになる期間限定オファーの表示がある（2026-12-15の確認でも表示されていた）。
 :::
 
 :::fact
@@ -191,7 +194,7 @@ Slackのデータレジデンシー機能は、東京を保管地、大阪をバ
 ## なぜ線の引き方が違うのか
 
 :::fact
-kubellの決算説明資料（2026-08-14）によれば、2026年6月末のChatworkの課金IDは84.9万、ARPUは734.5円で、kubellの2026年4〜6月の売上高のうちSaaSドメインは前年同期比+5.0%、チャット経由で業務を請け負うBPaaSドメインは+84.0%だった。Salesforceの決算資料によれば、Slackの売上は単独で開示されず、SlackbotはAgentforceのARRに含まれる。
+kubellの決算説明資料（2026-11-13）によれば、2026年9月末のChatworkの課金IDは85.4万（前年同期比+2.4%）、ARPUは747.1円（同+3.0%）で、kubellの2026年7〜9月の売上高のうちSaaSドメインは前年同期比+4.9%、チャット経由で業務を請け負うBPaaSドメインは+66.4%だった（6月末は課金ID84.9万、ARPU734.5円、4〜6月はSaaS+5.0%、BPaaS+84.0%）。同じ資料は、フィッシング詐欺の影響で課金IDの解約率が1.20%とやや上がったとしている。Salesforceの決算資料によれば、Slackの売上は単独で開示されず、SlackbotはAgentforceのARRに含まれる。
 :::
 
 :::guess

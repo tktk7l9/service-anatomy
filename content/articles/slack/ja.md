@@ -6,15 +6,15 @@ lead: "Slackのフリープランで見えなくなった過去の会話は、�
 category: saas
 tags: [business-chat, collaboration, b2b, salesforce, ai-agent, api-platform, hack, vitess]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 expires:
-  - date: "2026-11-30"
-    claim: "料金ページの新規チーム向け「3か月間50%オフ」（期間限定と書かれ、終了日の記載はない）"
-  - date: "2026-11-30"
-    claim: "料金ページFAQの「まもなく全プランでSlackbotを試せるようになる」と、Slackbotの制限ページの内容（週15通など）"
-  - date: "2026-11-30"
-    claim: "Salesforceの2027年度第2四半期を最新とする記述（第3四半期の決算日は2026-11-02時点で確認できなかった）"
+  - date: "2027-01-31"
+    claim: "料金ページの新規チーム向け「3か月間50%オフ」（期間限定と書かれ、終了日の記載はない。2026-12-15の確認でも表示）"
+  - date: "2027-01-31"
+    claim: "料金ページFAQの「まもなく全プランでSlackbotを試せるようになる」と、Slackbotの制限ページの内容（週15通など。2026-12-15の確認でも同じ）"
+  - date: "2027-03-15"
+    claim: "Salesforceの2027年度第3四半期を最新とする記述（通期の決算が出たら数字と見通しを差し替える）"
 serviceUrl: "https://slack.com/intl/ja-jp/"
 # Affiliate link placeholder: the official pages read on 2026-11-02 show a partner program in the
 # site navigation but no consumer affiliate program. If the owner joins one, copy the ad code as
@@ -69,7 +69,7 @@ techStack:
 sources:
   - label: "Slack公式: 料金プラン（日本）"
     url: "https://slack.com/intl/ja-jp/pricing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Slackヘルプセンター: Slack の料金プラン & 機能"
     url: "https://slack.com/intl/ja-jp/help/articles/115003205446"
     accessedAt: "2026-11-02"
@@ -99,7 +99,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Slackヘルプセンター: Slackbot の制限とクレジットの使用"
     url: "https://slack.com/intl/ja-jp/help/articles/53579676130195"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Salesforce: Slackbotの一般提供の発表（2026-01-13）"
     url: "https://www.salesforce.com/news/press-releases/2026/01/13/slackbot-announcement/"
     accessedAt: "2026-11-02"
@@ -130,6 +130,9 @@ sources:
   - label: "Salesforce: 2027年度第2四半期 決算プレスリリース（2026-08-26）"
     url: "https://s205.q4cdn.com/626266368/files/doc_financials/2027/q2/CRM-Q2-FY27-Earnings-Press-Release.pdf"
     accessedAt: "2026-11-02"
+  - label: "Salesforce: 2027年度第3四半期の決算プレスリリース（2026-12-02）"
+    url: "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
+    accessedAt: "2026-12-15"
   - label: "Salesforce: Slack買収の最終合意（2020-12-01）"
     url: "https://www.salesforce.com/news/press-releases/2020/12/01/salesforce-definitive-agreement-update/"
     accessedAt: "2026-11-02"
@@ -200,7 +203,7 @@ Slackの会社概要（2026-11-02閲覧・時点の記載なし）は、有料�
 | ビジネスプラス | ￥2,160 | ￥1,920 | 無制限 | 高度なAI機能 |
 | Enterprise+ | 表示なし | ￥5,760 | 無制限 | エンタープライズグレードのAI機能 |
 
-プロとビジネスプラスの月払いには、チーム作成から7日以内にオンラインで購入すると3か月間50%オフになる期間限定オファーが表示されている（年払いとEnterprise+は対象外）。Enterprise+は営業担当者への問い合わせで購入する。
+プロとビジネスプラスの月払いには、チーム作成から7日以内にオンラインで購入すると3か月間50%オフになる期間限定オファーが表示されている（年払いとEnterprise+は対象外。2026-12-15の確認でも表示されていた）。Enterprise+は営業担当者への問い合わせで購入する。
 :::
 
 :::pull
@@ -267,7 +270,7 @@ Slackの開発者向け変更履歴（2025-05-29）によれば、Marketplaceの
 :::
 
 :::fact
-Salesforceの2027年度第2四半期（2026年5〜7月）の決算プレスリリースによれば、売上高は113億4,500万ドルで前年同期比11%増。Slackの売上は単独で開示されていない。2027年度第1四半期に開示区分が改められ、SlackはAgentforce Sales、Agentforce Serviceなどと同じ「Agentforce Apps」（第2四半期71億9,300万ドル、為替一定で8%増）に含まれる。同社はこの四半期について、Slackの正味新規年間受注額（NNAOV）の伸びが買収以来で最も速く、Slackbotの利用者が前四半期比で150%超増えたと説明した。Agentforceの年間経常収益（ARR）は15億ドル超で前年同期比240%超増だが、第2四半期からSlackbotとHeadless 360を含む定義になっている。AgentforceとSlack全体で提供したAgentic Work Unitsは累計70億、第2四半期に32億。通期の売上高予想は461億〜464億ドルだ。
+Salesforceの2027年度第2四半期（2026年5〜7月）の決算プレスリリースによれば、売上高は113億4,500万ドルで前年同期比11%増。Slackの売上は単独で開示されていない。2027年度第1四半期に開示区分が改められ、SlackはAgentforce Sales、Agentforce Serviceなどと同じ「Agentforce Apps」（第2四半期71億9,300万ドル、為替一定で8%増）に含まれる。同社はこの四半期について、Slackの正味新規年間受注額（NNAOV）の伸びが買収以来で最も速く、Slackbotの利用者が前四半期比で150%超増えたと説明した。Agentforceの年間経常収益（ARR）は15億ドル超で前年同期比240%超増だが、第2四半期からSlackbotとHeadless 360を含む定義になっている。AgentforceとSlack全体で提供したAgentic Work Unitsは累計70億、第2四半期に32億。第2四半期時点の通期の売上高予想は461億〜464億ドルだった。12月2日の第3四半期（2026年8〜10月）の決算プレスリリースによれば、売上高は116億ドルで前年同期比13%増（買収したInformaticaの4億7,000万ドルを含む）。同社は、Slackの新規顧客数が前年同期比41%増え、Slackbotの月間アクティブユーザーが200万を超えて前四半期比75%増えたと説明した。Agentic Work Unitsは「Salesforce Platform全体」で累計152億、第3四半期に72億とされ、この四半期からFinとQualifiedのエージェントの分も含む。通期の売上高予想は462億5,000万〜464億ドルに引き上げられた。
 :::
 
 :::guess
