@@ -6,11 +6,8 @@ lead: "\"Add the domain example.com and install WordPress\" — in May 2026, Xse
 category: dev-tool
 tags: [hosting, wordpress, api, mcp, small-business]
 publishedAt: "2026-09-28"
-updatedAt: "2026-10-13"
+updatedAt: "2026-12-15"
 lastVerified: "2026-09-28"
-expires:
-  - date: "2026-11-04"
-    claim: "The up-to-30%-off campaign prices (until 17:00 on November 4) and Standard at 693 yen a month on a 36-month contract"
 serviceUrl: "https://www.xserver.ne.jp/"
 # Affiliate link placeholder: the owner must join the Xserver program on A8.net
 # (see https://www.xserver.ne.jp/affiliate.php — flat reward per contract by plan) before enabling this block.
@@ -238,7 +235,7 @@ The official MCP server on npm, xserver-mcp, was registered on April 22, 2026, a
 Xserver's revenue rests on shared hosting fees. Its pricing stands out in two ways: the longer you prepay, the lower the monthly price, and campaigns run almost constantly.
 
 :::fact
-According to the pricing page (as of September 28, 2026), there is no setup fee, and the monthly price including tax for Standard is ¥1,320 on a 3-month contract, ¥1,100 on 12 months, and ¥990 on 36 months. On a 36-month contract, Premium is ¥1,980 and Business ¥3,960, with 500GB, 600GB, and 700GB of NVMe disk respectively. The whole contract period is paid up front, and every plan comes with a 10-day free trial. From September 7 to October 5, 2026, a campaign refunded half the fee on new contracts of 12 months or longer (an effective ¥495 a month for Standard on a 36-month contract). According to the pricing page (checked 2026-10-13), campaign prices of up to 30% off then applied from 17:00 on October 5 to 17:00 on November 4, 2026, bringing Standard on a 36-month contract to ¥693 a month (regularly ¥990). For new contracts, custom domains stay free for as long as the contract lasts: one on a 12-month Standard contract, two on Standard contracts of 24 months or more, and two on every Premium or Business contract. From December 2025, Xserver ended the discount it had given to 1-, 3-, and 6-month auto-renewals, and told customers that switching to 12 months or longer would keep their monthly price unchanged.
+According to the pricing page (as of September 28, 2026), there is no setup fee, and the monthly price including tax for Standard is ¥1,320 on a 3-month contract, ¥1,100 on 12 months, and ¥990 on 36 months. On a 36-month contract, Premium is ¥1,980 and Business ¥3,960, with 500GB, 600GB, and 700GB of NVMe disk respectively. The whole contract period is paid up front, and every plan comes with a 10-day free trial. From September 7 to October 5, 2026, a campaign refunded half the fee on new contracts of 12 months or longer (an effective ¥495 a month for Standard on a 36-month contract). After that, campaign prices of up to 30% off applied from 17:00 on October 5 to 17:00 on November 4, 2026, bringing Standard on a 36-month contract to ¥693 a month (pricing page, checked 2026-10-13). When checked on December 15, 2026, neither the pricing page nor the top page showed a campaign, and the regular price table above applied. For new contracts, custom domains stay free for as long as the contract lasts: one on a 12-month Standard contract, two on Standard contracts of 24 months or more, and two on every Premium or Business contract. From December 2025, Xserver ended the discount it had given to 1-, 3-, and 6-month auto-renewals, and told customers that switching to 12 months or longer would keep their monthly price unchanged.
 :::
 
 :::fact

@@ -6,11 +6,8 @@ lead: "On April 16, 2026, Xserver published the main operations of its control p
 category: dev-tool
 tags: [hosting, wordpress, small-business, php, api, mcp]
 publishedAt: "2026-10-11"
-updatedAt: "2026-10-11"
+updatedAt: "2026-12-15"
 lastVerified: "2026-10-11"
-expires:
-  - date: "2026-11-04"
-    claim: "Xserver's up-to-30%-off campaign prices (until 17:00 on November 4)"
 serviceUrl: "https://www.shin-server.jp/"
 # Affiliate link placeholder: Shin Rental Server runs two referral routes (checked 2026-10-11).
 # (1) ASP: https://www.shin-server.jp/affiliate/ says it promotes through A8.net and Moshimo Affiliate
@@ -228,7 +225,7 @@ Xserver's name remains all over the API, the MCP server and the skill: the key p
 ## Parts that overlap with Xserver, price tags set apart
 
 :::fact
-According to Xserver's official news, the XServer API launched on April 16, 2026 for Xserver and XServer Business. Shin Rental Server's "Shin Account API" launched six days later, on April 22, with an announcement whose text is almost the same apart from the service names and whose list of available APIs has the same 14 items. Xserver published its MCP server and CLI on May 12, and according to the news index Shin Rental Server published its own on the same day, May 12. According to the XServer API manual, keys start with the same `xs_`, and the rate limits are 60 a minute, 10,000 a day and 5 concurrent for Standard, 120, 30,000 and 10 for Premium, and 300, 100,000 and 20 for Business, the same numbers that Shin's manual gives for Basic, Standard and Premium (Shin's API reference gives different numbers). Xserver's server specification list gives the guaranteed resources on servers from sv13001 onward as 6 virtual cores and 8 GB of memory for Standard, 8 cores and 12 GB for Premium, and 10 cores and 16 GB for Business. Shin's regular plans also have 6 cores and 8 GB, 8 cores and 12 GB, and 10 cores and 16 GB, and Shin's business plan page says that, unlike the regular plans, the business plans guarantee resource values per plan. Differences remain. Xserver has a remote version of its MCP server (`https://api.xserver.ne.jp/mcp`) that works with no installation on the device and no API key. Xserver's pricing page (checked 2026-10-11) was applying campaign prices of up to 30% off from 17:00 on October 5 to 17:00 on November 4, 2026, cutting Standard on a 36-month contract from 990 yen to 693 yen.
+According to Xserver's official news, the XServer API launched on April 16, 2026 for Xserver and XServer Business. Shin Rental Server's "Shin Account API" launched six days later, on April 22, with an announcement whose text is almost the same apart from the service names and whose list of available APIs has the same 14 items. Xserver published its MCP server and CLI on May 12, and according to the news index Shin Rental Server published its own on the same day, May 12. According to the XServer API manual, keys start with the same `xs_`, and the rate limits are 60 a minute, 10,000 a day and 5 concurrent for Standard, 120, 30,000 and 10 for Premium, and 300, 100,000 and 20 for Business, the same numbers that Shin's manual gives for Basic, Standard and Premium (Shin's API reference gives different numbers). Xserver's server specification list gives the guaranteed resources on servers from sv13001 onward as 6 virtual cores and 8 GB of memory for Standard, 8 cores and 12 GB for Premium, and 10 cores and 16 GB for Business. Shin's regular plans also have 6 cores and 8 GB, 8 cores and 12 GB, and 10 cores and 16 GB, and Shin's business plan page says that, unlike the regular plans, the business plans guarantee resource values per plan. Differences remain. Xserver has a remote version of its MCP server (`https://api.xserver.ne.jp/mcp`) that works with no installation on the device and no API key. Xserver's pricing page (checked 2026-10-11) was applying campaign prices of up to 30% off from 17:00 on October 5 to 17:00 on November 4, 2026, cutting Standard on a 36-month contract from 990 yen to 693 yen. That campaign ended on November 4 as scheduled, and when checked on December 15, 2026, Xserver's pricing page showed no campaign.
 :::
 
 | Monthly price, 36-month contract (tax included, regular price) | Shin Rental Server | Xserver |
