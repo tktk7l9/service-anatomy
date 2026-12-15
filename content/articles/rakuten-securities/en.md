@@ -1,12 +1,12 @@
 ---
 service: "Rakuten Securities"
 title: "Over 90% of Fund Savers Pay Through Rakuten — Rakuten Securities, With 14.39 Million Accounts, Filled the Zero-Commission Gap With Balance Income, Is 49% Owned by Mizuho Securities and Moved Under Rakuten Bank in October 2026"
-description: "Rakuten Securities made Japanese stock trading commissions free in October 2023. By the end of June 2026 it had 14.39 million accounts and ¥58.7 trillion in client assets, and in January to September 2026 it posted ¥165.9 billion in operating revenue and ¥55.0 billion in operating income. A dissection, from earnings documents and official pages, of the entry point where 93.1% of fund savers use a Rakuten Group payment method, the SOR and R-Cross conditions on the Zero Course, Mizuho Securities' 49% stake, the October 2026 fintech reorganization, a revenue mix with 44.1% from financial income, the compensation policy after the 2025 unauthorized access cases, and an Oracle Exadata and hybrid cloud foundation."
+description: "Rakuten Securities made Japanese stock trading commissions free in October 2023. By the end of June 2026 it had 14.39 million accounts and ¥58.7 trillion in client assets, and in January to September 2026 it posted ¥165.9 billion in operating revenue and ¥55.0 billion in operating income. A dissection, from earnings documents and official pages, of the entry point where 93.1% of fund savers use a Rakuten Group payment method, the SOR and R-Cross conditions on the Zero Course, Mizuho Securities' 49% stake, the October 2026 fintech reorganization, a revenue mix with 44.1% from financial income, the compensation policy after the 2025 unauthorized access cases, the November 2026 leak of about 4.41 million records of personal information from a staging environment, and an Oracle Exadata and hybrid cloud foundation."
 lead: "What sets Rakuten Securities apart is less its low fees than the route money takes into an account. People invest monthly on a Rakuten Card, buy with Rakuten points and link balances to Rakuten Bank. Of those with a fund savings plan, 93.1% use one of the Rakuten Group payment methods. At the same time, Mizuho Securities holds 49% of the shares, and the holding company became a consolidated subsidiary of Rakuten Bank in October 2026. This is a dissection, from public documents, of what a broker that made Japanese stock commissions free earns from and who now owns it. It explains how the business works and does not recommend any financial product or account."
 category: consumer-app
 tags: [fintech, securities, investing, nisa, points, cloud]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 serviceUrl: "https://www.rakuten-sec.co.jp/"
 # Affiliate link placeholder: the official page (https://www.rakuten-sec.co.jp/web/service/affiliate.html)
@@ -150,13 +150,34 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Rakuten Securities: Money Bridge (bank link)"
     url: "https://www.rakuten-sec.co.jp/web/bank/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Rakuten Securities: Compensation policy for unauthorized access from phishing and similar fraud (2025-07-25, updated 2026-02-18)"
     url: "https://www.rakuten-sec.co.jp/web/info/info20250725-04.html"
     accessedAt: "2026-11-02"
   - label: "Rakuten Securities: Possible leak of customer information through unauthorized access at an external service provider (2026-10-31)"
     url: "https://www.rakuten-sec.co.jp/web/info/info20261031-01.html"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
+  - label: "Rakuten Securities: Possible leak of email addresses due to unauthorized access at a contractor (2026-11-05)"
+    url: "https://www.rakuten-sec.co.jp/web/info/info20261105-01.html"
+    accessedAt: "2026-12-15"
+  - label: "Rakuten Securities: Apology and notice on the possible leak of customer information (2026-11-17)"
+    url: "https://www.rakuten-sec.co.jp/web/info/info20261117-02.html"
+    accessedAt: "2026-12-15"
+  - label: "Rakuten Securities: Apology and notice on the leak of customer information, second report (2026-11-24)"
+    url: "https://www.rakuten-sec.co.jp/web/info/info20261124-04.html"
+    accessedAt: "2026-12-15"
+  - label: "Rakuten Securities: Background of the customer information leak and next steps, third report (2026-12-04)"
+    url: "https://www.rakuten-sec.co.jp/web/info/info20261204-02.html"
+    accessedAt: "2026-12-15"
+  - label: "Rakuten Securities: Information leak following unauthorized access to the outsourced service KARTE (2026-12-10)"
+    url: "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html"
+    accessedAt: "2026-12-15"
+  - label: "Rakuten Securities: Progress on the customer information leak and response to customers, fourth report (2026-12-11)"
+    url: "https://www.rakuten-sec.co.jp/web/info/info20261211-05.html"
+    accessedAt: "2026-12-15"
+  - label: "Rakuten Securities: Notice of postponed launch of 23-hour US stock trading (updated 2026-11-27)"
+    url: "https://www.rakuten-sec.co.jp/web/info/info20261001-02.html"
+    accessedAt: "2026-12-15"
   - label: "Rakuten Securities: Passkey authentication (FIDO2)"
     url: "https://www.rakuten-sec.co.jp/web/security/passkey/"
     accessedAt: "2026-11-02"
@@ -173,16 +194,16 @@ sources:
     url: "https://www.rakuten-sec.co.jp/web/service/affiliate.html"
     accessedAt: "2026-11-02"
 expires:
-  - date: "2026-11-30"
-    claim: "Re-check the Money Bridge preferential rates (0.58% and 0.52% a year as of November 2, 2026)."
-  - date: "2026-11-30"
-    claim: "Check for updates on the unauthorized access at NTT Data's contractor (announced October 31, 2026; 362 cases; under investigation)."
-  - date: "2026-12-06"
-    claim: "Check whether 23-hour US stock trading (planned for December 6, 2026, US time) has begun."
   - date: "2026-12-31"
     claim: "Check the Rakuten Black Card rate change for card investing (up to 3.2% from January 2027 purchases) and how far mandatory passkeys have progressed."
   - date: "2026-12-31"
     claim: "Rewrite the Kodomo NISA statements once it starts in January 2027."
+  - date: "2027-01-31"
+    claim: "Re-check the Money Bridge preferential rates (0.58% and 0.52% a year as of November 2, 2026; the same rates were shown on December 15, 2026)."
+  - date: "2027-02-28"
+    claim: "Check for updates on the November 2026 data leak (the investigation team's findings, disciplinary action, how the ¥2,000 apology is paid) and on the KARTE, Minkabu and NTT Data contractor incidents."
+  - date: "2027-03-31"
+    claim: "Check when 23-hour US stock trading starts (postponed in a notice on November 27, 2026, with no new date)."
   - date: "2027-05-31"
     claim: "Check whether the premium membership service Star CLUB (full launch planned for next spring) has begun."
 ---
@@ -219,7 +240,7 @@ The core of the Rakuten Securities experience sits before the trading screen: a 
 - **Points vary by card type**. The points guide lists 0.5% for Rakuten Card, 0.75% for the Gold card, 1% for the Premium card and 2% for the Black card. For funds with an agent fee of 0.4% a year or more including tax, cards other than Black also earn 1%. A notice of September 28, 2026 says that from January 2027 purchases the Black card will earn 3.2% if the previous year's shopping spend was ¥4 million or more and 2.0% if it was less.
 - **Points buy a wide range of products**. Points earned across Rakuten Group can be used at one point to the yen to buy funds, Japanese stocks (cash), US stocks (yen settlement) and binary options. The point program page says 95% of customers choose the Rakuten Point course. The results briefing says 63.8% of active accounts earned or used points.
 - **Using the broker feeds back into shopping rewards**. Buying ¥30,000 or more of funds a month with points adds 0.5x to Rakuten Ichiba's SPU reward program, and US stocks (yen settlement) add another 0.5x on the same condition. The Rakuten Point course and Money Bridge must both be set. Investing and shopping sit inside the same membership ladder.
-- **Give bank balances a reason through interest**. Money Bridge, which links accounts with Rakuten Bank, had 6.8 million users, a 47.7% usage rate and ¥6.6 trillion in those users' ordinary deposits (results briefing). The official page says the preferential rate as of November 2, 2026 was 0.58% a year on deposits up to ¥10 million and 0.52% a year above that (both before tax).
+- **Give bank balances a reason through interest**. Money Bridge, which links accounts with Rakuten Bank, had 6.8 million users, a 47.7% usage rate and ¥6.6 trillion in those users' ordinary deposits (results briefing). The official page says the preferential rate as of November 2, 2026 was 0.58% a year on deposits up to ¥10 million and 0.52% a year above that (both before tax). When checked on December 15, 2026, the page still showed the same rates "as of November 2, 2026."
 - **Add small-money entry points**. Kabu Mini, for odd-lot trading, is used by 37.2% of those trading Japanese stocks in cash. Kabu Pita, a NISA-only service launched in July 2025, lets customers specify amounts from ¥100 in ¥1 steps. In January to June 2026, 82.9% of new account holders said they had no investing experience.
 
 :::fact
@@ -227,7 +248,7 @@ The condition for free trading differs in form from its rival's. The official fe
 :::
 
 :::fact
-In NISA, the official page says trading commissions are free on Japanese stocks and ETFs, US stocks and overseas ETFs (Chinese and ASEAN stocks are not covered, and Kabu Mini and Kabu Pita carry a separate spread). In taxable accounts, US stocks cost 0.495% of the trade value including tax, capped at US$22 including tax. Buying in yen adds a 25 sen per dollar foreign exchange fee built into the rate. Using the Japan Securities Dealers Association's tally of ten brokers as of the end of June 2026, the company shows a share of 39.9% of NISA accounts and 38.7% of purchases. NISA purchases in January to June 2026 were about ¥4.0 trillion, 68% of it in the growth quota. For Kodomo NISA, which starts in January 2027, the company said it would begin accepting account applications in October 2026.
+In NISA, the official page says trading commissions are free on Japanese stocks and ETFs, US stocks and overseas ETFs (Chinese and ASEAN stocks are not covered, and Kabu Mini and Kabu Pita carry a separate spread). In taxable accounts, US stocks cost 0.495% of the trade value including tax, capped at US$22 including tax. The company had planned to start "23-hour US stock trading," from 11:00 to 10:00 the next morning Japan time, alongside the extended hours at major US exchanges (announced as starting December 6, 2026, US time), but on November 27 it announced that the launch was postponed and said it would give the new start date later. Buying in yen adds a 25 sen per dollar foreign exchange fee built into the rate. Using the Japan Securities Dealers Association's tally of ten brokers as of the end of June 2026, the company shows a share of 39.9% of NISA accounts and 38.7% of purchases. NISA purchases in January to June 2026 were about ¥4.0 trillion, 68% of it in the growth quota. For Kodomo NISA, which starts in January 2027, the company said it would begin accepting account applications in October 2026.
 :::
 
 :::guess
@@ -272,6 +293,28 @@ Desktop trading tools come as separate products. The official site says MARKETSP
 Taken together, the six business database sets and the use of Exadata for core databases suggest that customer balances and orders appear to be processed across several sets rather than one giant database. The basis for the split is not published, so this remains a guess. The job posting's wording suggests a move toward a two-layer structure that protects core reliability with databases closer to on-premises while building new services on cloud and containers. With Japanese stock trading value up 133.3% year on year to ¥180.4 trillion in April to June 2026, updating the foundation is presumed to be less about adding features than about coping with ever-growing load.
 :::
 
+## The November 2026 data leak
+
+:::fact
+According to a notice dated November 17, 2026, the company detected possible unauthorized third-party access to some of its systems on November 16, cut off access and made fixes, and its investigation found that some information managed in a system in a test environment may have been leaked on November 11. The same notice says more than 90% of customers who log in daily use passkey authentication. According to the second report on November 24, personal information including names, names in kana, dates of birth, addresses and phone numbers leaked for about 4.41 million records: about 3.22 million accounts held by customers and about 1.19 million records on people who never opened an account (the company says some may be duplicates). Product-level asset information leaked for about 1.68 million, self-reported income for about 14,000 and self-reported assets for about 2.71 million; income and assets were only the selected bracket numbers, without detailed amounts. Leaks limited to branch and customer codes and login IDs covered about 11.98 million accounts. The company says no leak of login passwords or trading PINs, and no unauthorized access or trading in customer accounts, has been confirmed.
+:::
+
+:::fact
+The third report on December 4 explains how it happened. For tests ahead of an update to its core database (mainly to strengthen preparedness for wide-area disasters), the company had stored production data without masking, the process that replaces names and other fields with different values, in a verification database in its staging environment. Unauthorized access to an API supplied by an outside vendor in the staging environment began on October 27, 2026; the attacker got inside on November 8, and customer information was taken out on November 11 and November 15 to 16. In part of the staging environment, the setting that blocks access not routed through the WAF had been missed, and an SQL injection exploiting a vulnerability in the API planted a malicious program. Monitoring and firewall settings in staging were not at production level, and the exception application that internal rules require for using unmasked production data had not been filed. The company says no intrusion into the core database in production has been confirmed. On November 20 it set up an investigation team led by Rakuten Bank and Rakuten Group, with Mizuho Financial Group and outside experts also taking part.
+:::
+
+:::fact
+According to the fourth report on December 11, about 2.71 million customers whose personal information leaked together with at least one of product-level asset information, declared income or declared assets will receive a cash equivalent of ¥2,000 each as an apology. The company is monitoring the dark web around the clock and says that, at the time of the report, no leaked information attributable to the incident had been found there. To prevent a recurrence it has shut down its staging environments entirely for now, banned the direct use of production data in all staging environments, and said it will consider keeping only the minimum information needed, including on people who never opened an account or have closed theirs. It says it will report separately on disciplinary action for the executives and staff involved once the investigation results are in.
+:::
+
+:::fact
+Incidents through outside contractors continued in the same period. On November 5 the company announced that the email delivery contractor of Minkabu The Infonoid, which provides its "economic indicator alert emails," had been accessed without authorization and that 2,109 subscribers' email addresses may have leaked (the service was stopped on October 28). On December 10 it announced that Plaid's KARTE, used for on-site messaging and campaigns, had been accessed without authorization and that up to about 64,000 hashed branch and customer codes and up to about 1.568 million records of age bracket, age, gender, birth year and month and similar data had leaked. It says no contact details or information identifying individuals were included. For the NTT Data contractor matter announced on October 31, the notice page showed no update when checked on December 15, 2026.
+:::
+
+:::guess
+Read together, the reports suggest the core of the incident lies less in an unusual attack than in placing the same data as production in an environment protected less well than production. The company explains that it judged unmasked data necessary to make results and performance match before and after the test, and updating a core database is unavoidable work in itself. Even so, the release of about 4.41 million records at once, including people who never opened an account, can be read as showing that the amount of information held, not only the size of balances, is itself a risk. The fourth report's reference to how it holds information on non-account holders and former customers is presumably a response to that. The mandatory passkeys built up after the 2025 unauthorized access protect logins, and sat in a different place from the route of this leak.
+:::
+
 ## Business model
 
 Rakuten Securities' revenue divides broadly into flow, tied to trading, and stock, tied to balances. The company publishes figures on this split itself.
@@ -312,4 +355,4 @@ Mizuho's 49% appears to mean more than an added source of capital. Rakuten gathe
 The strength and weakness of this model sit in the same place. Riding Rakuten's payment network brings monthly investing in automatically and builds balances, and that is how stock revenue reached nearly 90% of selling and administrative expenses. But close to half of financial income is tied to margin trading, and the 2026 numbers were made with the Nikkei near record highs and the Bank of Japan raising rates. Some of the appeal can also change with a single condition inside Rakuten Group, such as a card's point rate. Monthly investing kept growing after the 2022 point rate revision, which shows resilience, but how much margin balances and financial income would survive a cold market is presumed to be untested.
 :::
 
-Rakuten Securities looks less like a brokerage than like the department of the Rakuten ecosystem that handles where spare money goes. People pay by card, buy with points, park cash at the bank and find a balance building up. On top of that, commissions went to zero and profit rose. On the capital side, though, this company no longer belongs to Rakuten alone. Mizuho's advisers and underwriting and Rakuten Bank's deposits have entered the same picture. After free trading, the question is who, inside this tangled ownership, ends up looking after customers' money all the way through.
+Rakuten Securities looks less like a brokerage than like the department of the Rakuten ecosystem that handles where spare money goes. People pay by card, buy with points, park cash at the bank and find a balance building up. On top of that, commissions went to zero and profit rose. On the capital side, though, this company no longer belongs to Rakuten alone. Mizuho's advisers and underwriting and Rakuten Bank's deposits have entered the same picture. In the November 2026 data leak, the team looking into the cause brought together Rakuten Group, Rakuten Bank and Mizuho Financial Group. After free trading, the question is who, inside this tangled ownership, ends up looking after customers' money and data all the way through.
