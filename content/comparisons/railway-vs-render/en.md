@@ -5,13 +5,13 @@ lead: "When choosing a PaaS where connecting GitHub is enough to run an app, Rai
 slugA: "railway"
 slugB: "render"
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 expires:
-  - date: "2026-11-30"
-    claim: "What the two comparison pages say (Railway's last updated 2026-10-30, Render's dated 2026-05-06) and Render's migration credits. Comparison pages change often, so check at month end"
   - date: "2026-12-31"
     claim: "Render Sandboxes being in public beta, and both companies' sandbox pricing"
+  - date: "2027-01-31"
+    claim: "What the two comparison pages say (Railway's last updated 2026-10-30, Render's dated 2026-05-06; same versions on 2026-12-15) and Render's migration credits"
 sources:
   - label: "Railway official: Pricing"
     url: "https://railway.com/pricing"
@@ -63,7 +63,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Railway docs: Railway vs Render (last updated 2026-10-30)"
     url: "https://docs.railway.com/platform/compare-to-render.md"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Railway official blog: Incident Report: May 19, 2026 - GCP Account Suspension"
     url: "https://blog.railway.com/p/incident-report-may-19-2026-gcp-account-outage"
     accessedAt: "2026-11-02"
@@ -75,7 +75,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Render official: Pricing"
     url: "https://render.com/pricing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Render Changelog: Updated plans for Render workspaces (2026-04-23)"
     url: "https://render.com/changelog/updated-plans-for-render-workspaces.md"
     accessedAt: "2026-11-02"
@@ -105,7 +105,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Render official: Render vs Railway (2026-05-06)"
     url: "https://render.com/articles/render-vs-railway.md"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Render docs: Migrate from Railway to Render"
     url: "https://render.com/docs/migrate-from-railway.md"
     accessedAt: "2026-11-02"
@@ -251,7 +251,7 @@ Railway holds its own cost of goods and carries the operational weight that come
 
 ## How to read each other's comparison pages
 
-Both official comparison pages are useful, but what they say about the other side needs discounting. On the date of this article we found the following mismatches. Neither suggests bad intent; they look like examples of competitor information falling behind updates.
+Both official comparison pages are useful, but what they say about the other side needs discounting. On the date of this article we found the following mismatches (when checked on 2026-12-15, both comparison pages were still the same versions). Neither suggests bad intent; they look like examples of competitor information falling behind updates.
 
 :::fact
 - Railway's comparison page (last updated 2026-10-30) lists a fixed monthly fee per team member among Render's costs. According to Render's pricing page and Changelog, seat fees ended in April 2026 and seats are unlimited on Pro and above.

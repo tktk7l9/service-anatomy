@@ -6,7 +6,7 @@ lead: "In his first blog post, Resend's founder called the company \"a next-gene
 category: dev-tool
 tags: [email-api, transactional-email, developer-experience, react, open-source, aws, ai-agent, deliverability]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 serviceUrl: "https://resend.com/"
 # Affiliate link placeholder: Resend has no public affiliate or referral program (checked
@@ -18,12 +18,12 @@ serviceUrl: "https://resend.com/"
 #   url: "https://<resend-referral-link>"
 #   program: "Resend"
 expires:
-  - date: "2026-11-30"
-    claim: "Live figures on the official Resend Forge page (last 7 days as of 2026-11-02: median time to acceptance 0.8s on Forge vs 1.5s on the legacy engine, 94.48% vs 91.09% delivered within 5 seconds, and so on). They update hourly, so re-take them"
   - date: "2026-12-31"
     claim: "Forge does not yet support open and click tracking, and domains with tracking enabled are routed to the legacy engine (the FAQ's \"Not yet\"). Check whether it does now"
   - date: "2026-12-31"
     claim: "The 2026 plan stated in the December 2025 \"1,000,000 users\" post (extending the support SLA to Asia-Pacific time zones). Check whether it happened"
+  - date: "2027-01-31"
+    claim: "Live figures on the official Resend Forge page (last 7 days as of 2026-12-15: median time to acceptance 0.7s on Forge vs 1.3s on the legacy engine, 95.61% vs 93.63% delivered within 5 seconds, and so on). They update hourly, so re-take them"
 vendor: "Plus Five Five, Inc. (Resend)"
 origin: "US"
 heroTheme: "resend"
@@ -258,11 +258,11 @@ The official DNS setup guide (Cloudflare) lists the records for verifying a doma
 :::
 
 :::fact
-The Forge product page shows live figures for the last 7 days, updated hourly. When this site fetched it on 2026-11-02, the median time from API call to acceptance by the receiver across all providers was 1.5 seconds on the legacy engine ("including the third-party provider") and 0.8 seconds on Forge; for Google 1.4 vs 0.7 seconds, for Outlook 3.0 vs 2.2, and for Apple 4.9 vs 4.8. The share delivered within 5 seconds was 94.48% on Forge vs 91.09% on legacy, and within 3 minutes 99.97% vs 98.59%. The official blog says hundreds of customers have sent more than 10 million emails through Forge in the last few months. To use Forge you add one CNAME record in the domain's settings, and once automated checks establish you as a good sender you are moved over, with no code changes. If Forge has an incident, delivery falls back to the legacy engine automatically, and domains with open or click tracking enabled are still sent through the legacy engine.
+The Forge product page shows live figures for the last 7 days, updated hourly. When this site fetched it on 2026-11-02, the median time from API call to acceptance by the receiver across all providers was 1.5 seconds on the legacy engine ("including the third-party provider") and 0.8 seconds on Forge; for Google 1.4 vs 0.7 seconds, for Outlook 3.0 vs 2.2, and for Apple 4.9 vs 4.8. The share delivered within 5 seconds was 94.48% on Forge vs 91.09% on legacy, and within 3 minutes 99.97% vs 98.59%. In the last 7 days as re-taken on 2026-12-15, the median across all providers was 1.3 seconds on legacy vs 0.7 on Forge; Google 1.2 vs 0.6, Yahoo 1.7 vs 1.2 and Outlook 3.1 vs 2.4, while Apple was slower on Forge at 4.8 vs 5.3. Within 5 seconds it was 95.61% on Forge vs 93.63% on legacy, and within 3 minutes 99.94% vs 98.25%; the page says Forge has been sending hundreds of thousands of emails every day for the past few months. The official blog says hundreds of customers have sent more than 10 million emails through Forge in the last few months. To use Forge you add one CNAME record in the domain's settings, and once automated checks establish you as a good sender you are moved over, with no code changes. If Forge has an incident, delivery falls back to the legacy engine automatically, and domains with open or click tracking enabled are still sent through the legacy engine.
 :::
 
 :::guess
-Putting the DNS records next to the subprocessor list, the sending part of Resend's "legacy engine" appears to be Amazon SES. Read that way, Resend's technology over three years concentrated not on sending itself but on the layers before and after it: before, React Email, the API, the SDKs and templates; after, webhooks, bounce reasons, spam complaints, delivery metrics and the dashboard. Forge is presumably an attempt to replace the last borrowed piece beneath those layers. A 0.7-second cut in the median matters for the emails users are waiting on, such as password resets and login links, and being able to tune each receiver's settings directly appears to be a lever that rented infrastructure did not offer. Owning the IPs also means owning, directly, the responsibility for stopping senders who would pollute the pool. The October 2025 commitment of $3M over three years to make email safer, and the Forge page's line that "a shared pool is only as good as its worst tenant," can be read as preparation for taking that on.
+Putting the DNS records next to the subprocessor list, the sending part of Resend's "legacy engine" appears to be Amazon SES. Read that way, Resend's technology over three years concentrated not on sending itself but on the layers before and after it: before, React Email, the API, the SDKs and templates; after, webhooks, bounce reasons, spam complaints, delivery metrics and the dashboard. Forge is presumably an attempt to replace the last borrowed piece beneath those layers. A 0.6- to 0.7-second cut in the median matters for the emails users are waiting on, such as password resets and login links, and being able to tune each receiver's settings directly appears to be a lever that rented infrastructure did not offer. Owning the IPs also means owning, directly, the responsibility for stopping senders who would pollute the pool. The October 2025 commitment of $3M over three years to make email safer, and the Forge page's line that "a shared pool is only as good as its worst tenant," can be read as preparation for taking that on.
 :::
 
 :::fact

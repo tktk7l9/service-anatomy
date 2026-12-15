@@ -5,13 +5,13 @@ lead: "「GitHubをつなげばアプリが動く」PaaSを選ぶとき、Railwa
 slugA: "railway"
 slugB: "render"
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 expires:
-  - date: "2026-11-30"
-    claim: "両社の比較ページの記述（Railwayの最終更新2026-10-30、Renderの2026-05-06）と、Renderの移行クレジットの案内。比較ページは更新が多いので月末に確認する"
   - date: "2026-12-31"
     claim: "Render Sandboxesがパブリックベータであること、両社のサンドボックスの料金"
+  - date: "2027-01-31"
+    claim: "両社の比較ページの記述（Railwayの最終更新2026-10-30、Renderの2026-05-06。2026-12-15の確認でも同じ版）と、Renderの移行クレジットの案内"
 sources:
   - label: "Railway公式: 料金ページ"
     url: "https://railway.com/pricing"
@@ -63,7 +63,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Railway公式ドキュメント: Railway vs Render（最終更新2026-10-30）"
     url: "https://docs.railway.com/platform/compare-to-render.md"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Railway公式ブログ: Incident Report: May 19, 2026 - GCP Account Suspension"
     url: "https://blog.railway.com/p/incident-report-may-19-2026-gcp-account-outage"
     accessedAt: "2026-11-02"
@@ -75,7 +75,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Render公式: 料金ページ"
     url: "https://render.com/pricing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Render Changelog: Updated plans for Render workspaces（2026-04-23）"
     url: "https://render.com/changelog/updated-plans-for-render-workspaces.md"
     accessedAt: "2026-11-02"
@@ -105,7 +105,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Render公式: Render vs Railway（2026-05-06）"
     url: "https://render.com/articles/render-vs-railway.md"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Render公式ドキュメント: Migrate from Railway to Render"
     url: "https://render.com/docs/migrate-from-railway.md"
     accessedAt: "2026-11-02"
@@ -251,7 +251,7 @@ Railwayは原価を自分で握り、そのぶん運用の重さを背負う。R
 
 ## 互いの比較ページをどう読むか
 
-両社の公式の比較ページは参考になるが、相手側の記述は割り引いて読む必要がある。この記事の閲覧日に、次の食い違いを確認した。どちらも悪意を示すものではなく、競合の情報が更新に追いついていない例とみられる。
+両社の公式の比較ページは参考になるが、相手側の記述は割り引いて読む必要がある。この記事の閲覧日に、次の食い違いを確認した（2026-12-15に確かめた時点でも、両社の比較ページは同じ版のままだった）。どちらも悪意を示すものではなく、競合の情報が更新に追いついていない例とみられる。
 
 :::fact
 - Railwayの比較ページ（最終更新2026-10-30）は、Renderの費用としてチームメンバーごとの固定月額を挙げている。Renderの料金ページとChangelogによれば、席課金は2026年4月に廃止され、Pro以上の席は無制限だ。

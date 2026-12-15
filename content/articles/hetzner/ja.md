@@ -6,11 +6,11 @@ lead: "Hetznerの料金表には割引がない。学生割引も、再販業者
 category: dev-tool
 tags: [cloud, hosting, vps, dedicated-server, data-sovereignty]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 expires:
-  - date: "2026-11-30"
-    claim: "Cost-Optimized（CX・CAX）の全プランが料金ページで「not available」と表示されている状態"
+  - date: "2027-01-31"
+    claim: "Cost-Optimized（CX・CAX）の全プランが料金ページで「not available」と表示されている状態（2026-12-15の確認でも同じ）"
   - date: "2027-02-28"
     claim: "新本社Hetzner Campusの土木工事が2027年2月までに完了する予定（開業は2030年初めの予定）"
 serviceUrl: "https://www.hetzner.com/cloud/"
@@ -67,10 +67,10 @@ techStack:
 sources:
   - label: "Hetzner公式: Cloud（クラウドの概要・ロケーション・SLA）"
     url: "https://www.hetzner.com/cloud/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Hetzner公式: Cost-Optimized（CX・CAXの料金表）"
     url: "https://www.hetzner.com/cloud/cost-optimized/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Hetzner公式: Regular Performance（CPXの料金表・地域別の転送量）"
     url: "https://www.hetzner.com/cloud/regular-performance/"
     accessedAt: "2026-11-02"
@@ -196,7 +196,7 @@ HetznerのUXは、親切さよりも「仕組みが読めること」を優先�
 - **時間課金と月額上限の二本立て**。各プランには時間単価と月額上限があり、請求は「時間単価×使った時間」と「月額上限」の低い方になる。ただし時間は切り上げで、数分だけ作ったサーバーも1時間分かかる。課金FAQはその理由を「作成した時点でシステムに負荷をかけたから」と説明する。電源を切っていても、資源を確保し続けているので課金は止まらない。止めるならスナップショットを取って削除するよう勧めている。
 - **転送量は地域ごとにまったく違う**。料金表によれば、EU内のサーバーには少なくとも20TBの転送量が含まれ、米国は1TBから、シンガポールは0.5TBからだ。米国とシンガポール、それにEUの専有vCPUの上位プランでは、プランが大きいほど含まれる量が増える。課金されるのは送信だけで、受信と、同じネットワークゾーン内のHetzner Cloud同士、プライベートネットワーク、Hetznerの専用サーバーやWebホスティングとの通信は無料だ。超過分は100MB単位で切り上げて請求され、含まれる量の75%と100%に達した時点で通知が来る。ただし通知は上限ではなく、遅れても届かなくても超過分は請求されると明記している。
 - **IPv4は別の部品**。クラウドサーバーには公開IPアドレスが含まれず、Primary IPとして付け外しする。IPv6は無料、IPv4は月0.50ユーロ（税別）。料金表の価格はIPv4込みの表示になっている。IPv4なしでプライベートネットワークだけのサーバーも作れる。
-- **「注文できないことがある」を正直に書く**。一般FAQは、特定のロケーションで空きがない場合や、安定のために一部の利用者に新規作成を一時的に制限する場合があると書く。制限中は新しいサーバーの作成、リスケール、他アカウントへの移動ができず、「翌日にまた試して」と案内している。2026年11月2日に当サイトが見た料金ページでは、旧世代のハードウェアを使うCost-Optimized（CX・CAX）の全プランに「not available」の表示が付き、概要ページのCost-Optimizedの枠にも「Currently not available」と出ていた。
+- **「注文できないことがある」を正直に書く**。一般FAQは、特定のロケーションで空きがない場合や、安定のために一部の利用者に新規作成を一時的に制限する場合があると書く。制限中は新しいサーバーの作成、リスケール、他アカウントへの移動ができず、「翌日にまた試して」と案内している。2026年11月2日に当サイトが見た料金ページでは、旧世代のハードウェアを使うCost-Optimized（CX・CAX）の全プランに「not available」の表示が付き、概要ページのCost-Optimizedの枠にも「Currently not available」と出ていた。12月15日の確認でも表示は変わらず、Cost-Optimizedのページの作成ボタンには「This product is currently unavailable. Please check back later.」と出ていた。
 - **言語と通貨は欧米向け**。公式サイトの言語はドイツ語・英語・フランス語・スペイン語で、日本語ページはない。アカウントの通貨はユーロか米ドルで、作成後は変えられない。支払いはVISA・Mastercard・AMEX・UnionPayのカード、SEPA口座引き落とし（ユーロのみ）、銀行振込、PayPalで、暗号資産は受け付けない。登録時にはVPNやフリーメールの利用を避けるよう案内している。
 
 :::fact

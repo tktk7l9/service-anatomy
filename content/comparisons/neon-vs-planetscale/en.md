@@ -1,24 +1,24 @@
 ---
 title: "Neon vs PlanetScale: Serverless Postgres with a Free Tier vs Fixed-Size Postgres Clusters from $5 — Pricing, Branching, High Availability and Regions Compared"
-description: "A comparison of Neon and PlanetScale based only on the two companies' official pages (read on 2026-11-02). Neon gives 100 free projects and bills paid usage from $0.106 per CU-hour, with compute dropping to zero when idle. PlanetScale has no free tier and charges a monthly price per cluster: single-node Postgres from $5 a month, a 3-node high-availability cluster from $15. The article also compares what a branch contains, how each builds high availability, the ceilings as you grow, whether there is a Tokyo region, and how each talks about the other, and explains which kind of workload fits which."
+description: "A comparison of Neon and PlanetScale based only on the two companies' official pages (read on 2026-11-02; Neon's pricing re-checked on 2026-12-15). Neon gives 100 free projects and bills paid usage from $0.106 per CU-hour, with compute dropping to zero when idle. PlanetScale has no free tier and charges a monthly price per cluster: single-node Postgres from $5 a month, a 3-node high-availability cluster from $15. The article also compares what a branch contains, how each builds high availability, the ceilings as you grow, whether there is a Tokyo region, and how each talks about the other, and explains which kind of workload fits which."
 lead: "When you pick a managed Postgres, Neon and PlanetScale often end up side by side. Both sell \"real Postgres\" together with branching, but their bills are built in almost opposite ways. Neon measures the time your compute runs and charges nothing for compute while it is idle. PlanetScale sets a monthly price by the size of the box you pick and recommends a production-ready setup from the start. This article rereads both companies' official pages on November 2, 2026, lines up free tiers, pricing, branching, high availability, regions and how each describes the other, and works out who each one suits."
 slugA: "neon"
 slugB: "planetscale"
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 expires:
-  - date: "2026-11-30"
-    claim: "The Neon Lakebase figures on PlanetScale's Benchmarks page (about 12,500 QPS and $2,768 a month) and the limits of Neon's Free plan (1 GB per project, 20 GB per account, 5 GB of transfer). Comparisons and limits change often, so check at month end"
   - date: "2026-12-31"
     claim: "PlanetScale's Neki being in platform preview (a Beta Feature with no SLA), and Postgres read-only regions being \"coming soon\""
+  - date: "2027-01-31"
+    claim: "The Neon Lakebase figures on PlanetScale's Benchmarks page (about 12,500 QPS and $2,768 a month; unchanged on 2026-12-15) and, on Neon's pricing page (updated 2026-12-14), the Free plan limits, the transfer rate ($0.09 per GB) and the workload estimates. Comparisons and limits change often, so check at month end"
 sources:
-  - label: "Neon: Pricing (last updated 2026-10-31)"
+  - label: "Neon: Pricing (last updated 2026-12-14)"
     url: "https://neon.com/pricing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Neon docs: Plans"
     url: "https://neon.com/docs/introduction/plans"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Neon docs: Regions"
     url: "https://neon.com/docs/introduction/regions"
     accessedAt: "2026-11-02"
@@ -75,7 +75,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "PlanetScale: Benchmarks"
     url: "https://planetscale.com/benchmarks"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "PlanetScale blog: PlanetScale forever (2024-03-06)"
     url: "https://planetscale.com/blog/planetscale-forever"
     accessedAt: "2026-11-02"
@@ -95,7 +95,7 @@ sources:
 ## How the pricing is built
 
 :::fact
-The table below rearranges, item by item, what is written on Neon's pricing page (last updated 2026-10-31) and on PlanetScale's pricing page, pricing.md and pricing docs (all read on 2026-11-02). All amounts are in US dollars, and PlanetScale prices are for AWS Northern Virginia (us-east-1). Both offer custom Enterprise contracts; the table shows standard self-serve pricing.
+The table below rearranges, item by item, what is written on Neon's pricing page (last updated 2026-12-14, read on 2026-12-15) and on PlanetScale's pricing page, pricing.md and pricing docs (all read on 2026-11-02). All amounts are in US dollars, and PlanetScale prices are for AWS Northern Virginia (us-east-1). Both offer custom Enterprise contracts; the table shows standard self-serve pricing.
 
 | Item | Neon | PlanetScale |
 | --- | --- | --- |
@@ -105,7 +105,7 @@ The table below rearranges, item by item, what is written on Neon's pricing page
 | Smallest high-availability setup | Storage is spread across multiple availability zones on every plan ("high availability without standbys") | Three nodes: one primary and two replicas. $15 a month for PS-5, $30 for PS-10 on Arm |
 | Storage | $0.35 per GB-month on paid plans, no cap | 10 GB included with each cluster. Beyond that, billed per instance; the public API rate is $0.125 per GB-month in Virginia (an HA cluster pays for three) |
 | Restoring the past | History window of 6 hours on Free, up to 7 days on Launch, up to 30 days on Scale. Instant restore is $0.20 per GB-month | Automatic backups every 12 hours. Backup storage up to twice the disk size included, then $0.023 per GB-month |
-| Outbound transfer | 5 GB per project on Free; 500 GB per project included on paid plans, then $0.10 per GB | 100 GB a month on production branches, 10 GB on PS-5 and development branches, then a regional rate |
+| Outbound transfer | 5 GB per project on Free; 500 GB per project included on paid plans, then $0.09 per GB ($0.10 when read in November 2026) | 100 GB a month on production branches, 10 GB on PS-5 and development branches, then a regional rate |
 | Development branches | 10 per project included on Free and Launch, 25 on Scale. Extras are $1.50 per branch-month (prorated hourly) | A Postgres development branch (PS-DEV) is $5 a month each, billed only while it runs. Default limit of 100 |
 | Spend notifications | Email at 80% and 100% of a monthly threshold on Launch and Scale | Email to administrators at 75% and 100% of a monthly budget |
 | Postgres versions | 14 to 18 (18.6, 17.11, 16.15, 15.19 and 14.24 as of August 2026) | 17.11 and 18.6 |
@@ -123,13 +123,13 @@ Read as a whole, Neon's pricing appears shaped so that "the longer it sits idle,
 ## The cost of starting small
 
 :::fact
-Neon's pricing page lists typical monthly costs for representative workloads. "Intermittent load" (140 CU-hours and 1 GB; scales to zero when idle and runs at 0.25 to 2 CU when active) is $15 a month on Launch; "Low load" (190 CU-hours and 5 GB; scale-to-zero disabled, mostly at 0.25 CU) is $22; "Medium load" (720 CU-hours and 10 GB) is $80. On the Free plan, running out of CU-hours or transfer suspends compute for the rest of the month, and going over 1 GB of storage blocks writes, but none of these limits delete data. Neon does not pause Free projects for inactivity: compute scales to zero after five minutes and comes back on the next query, typically within a few hundred milliseconds.
+Neon's pricing page (updated December 14, 2026) lists five estimates of the monthly cost of a whole backend: Postgres, Auth, Object Storage, Functions and egress. The Postgres compute and storage part is $15.19 for "Low load" (a side project or MVP: 1 GB, active about nine hours a day mostly at 0.25 to 1 CU and scaling to zero when idle, 140 CU-hours a month), $21.89 for "Intermittent load" (a SaaS with paying users: 5 GB, always on, mostly at 0.25 CU, 190 CU-hours) and $79.82 for "Medium load" (an AI agent app with a backend per user: 100 databases, 10 GB and 720 CU-hours in total); with Auth, egress and the rest, the totals on Launch are $16, $26 and $94 a month. In the version this site read on November 2, 2026, the 140-CU-hour example was named "Intermittent load" and the 190-CU-hour one "Low load." On the Free plan, running out of CU-hours or transfer suspends compute for the rest of the month, and going over 1 GB of storage blocks writes, but none of these limits delete data. Neon does not pause Free projects for inactivity: compute scales to zero after five minutes and comes back on the next query, typically within a few hundred milliseconds.
 
 On PlanetScale, single-node PS-5 is $5 a month and PS-10 is $10 on Arm, including 10 GB of storage and, for PS-5, 10 GB of transfer a month. The official blog (2025-11-14) calls single-node databases "production-ready" and "a cost-effective option for startups, side projects, proof of concepts, or development." A 3-node high-availability cluster is $15 a month for PS-5 and $30 for PS-10 on Arm. According to the docs, billing applies at the database level, and sizes larger than PS-160 and M-320 are unavailable until you have paid an invoice of at least $100.
 :::
 
 :::fact
-The gap is large when you have many small databases. In an example on Neon's pricing page, 100 tenants on Launch, each with its own project running at 0.25 CU for about an hour a day and storing 150 MB, use about 750 CU-hours and 15 GB, roughly $85 a month in total, or about $0.85 per tenant. On PlanetScale, giving each of 100 databases the smallest single node costs $5 × 100, or $500 a month (this site's arithmetic, assuming storage and transfer stay within the included amounts). The other way around, for one database that runs 24 hours a day, Neon's "Low load" estimate is $22 a month, while a PlanetScale PS-10 single node is $10.
+The gap is large when you have many small databases. In an example on Neon's pricing page, 100 tenants on Launch, each with its own project running at 0.25 CU for about an hour a day and storing 150 MB, use about 750 CU-hours and 15 GB, roughly $85 a month in total, or about $0.85 per tenant. On PlanetScale, giving each of 100 databases the smallest single node costs $5 × 100, or $500 a month (this site's arithmetic, assuming storage and transfer stay within the included amounts). The other way around, for one database that runs 24 hours a day, the Postgres part of Neon's "Intermittent load" estimate is $21.89 a month, while a PlanetScale PS-10 single node is $10.
 :::
 
 :::guess
