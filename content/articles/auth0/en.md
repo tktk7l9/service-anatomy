@@ -6,11 +6,11 @@ lead: "Auth0's pricing page lists a free plan for up to 25,000 monthly active us
 category: dev-tool
 tags: [authentication, identity, oauth, developer-tools, ai-agent]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 expires:
-  - date: "2026-11-30"
-    claim: "Statements that treat Okta's Q2 FY2027 results (quarter ended July 2026) as the latest (replace the figures and outlook once the Q3 results are released)"
+  - date: "2027-03-15"
+    claim: "Statements that treat Okta's Q3 FY2027 results (quarter ended October 2026) as the latest (replace the figures and outlook once full-year results are released)"
   - date: "2027-04-30"
     claim: "The statement that Hooks reach end of life on April 30, 2027 (check the official deprecations and migrations page for date changes and what happens afterwards)"
   - date: "2028-01-31"
@@ -90,6 +90,9 @@ sources:
   - label: "Okta investor relations: Q2 fiscal year 2027 results (2026-08-26)"
     url: "https://investor.okta.com/news-and-events/news-releases/news-details/2026/Okta-Announces-Second-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx"
     accessedAt: "2026-11-02"
+  - label: "Okta: Third quarter fiscal year 2027 financial results (2026-12-01)"
+    url: "https://investor.okta.com/news-and-events/news-releases/news-details/2026/Okta-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx"
+    accessedAt: "2026-12-15"
   - label: "Auth0 Docs: Universal Login"
     url: "https://auth0.com/docs/authenticate/login/auth0-universal-login"
     accessedAt: "2026-11-02"
@@ -145,7 +148,7 @@ According to Auth0's official blog, Auth0 was co-founded in early 2013 by its CE
 :::
 
 :::fact
-Okta does not break out Auth0's numbers in its results. According to its March 4, 2026 release, total revenue for the fiscal year ended January 31, 2026 was $2.919 billion (up 12% year over year), free cash flow was $863 million (30% of revenue), and GAAP net income was $235 million; the same release lists "Customer Identity Cloud" among its products. According to its August 26, 2026 release, revenue for the second quarter of fiscal 2027 (ended July 31, 2026) was $805 million (up 11%), of which subscription revenue was $793 million (up 12%), and remaining performance obligations (RPO) stood at $4.858 billion (up 17%). The CFO said that "steady momentum from core Okta workforce and customer identity drove ACV acceleration in both businesses." Full-year revenue guidance is $3.216 billion to $3.226 billion.
+Okta does not break out Auth0's numbers in its results. According to its March 4, 2026 release, total revenue for the fiscal year ended January 31, 2026 was $2.919 billion (up 12% year over year), free cash flow was $863 million (30% of revenue), and GAAP net income was $235 million; the same release lists "Customer Identity Cloud" among its products. According to its August 26, 2026 release, revenue for the second quarter of fiscal 2027 (ended July 31, 2026) was $805 million (up 11%), of which subscription revenue was $793 million (up 12%), and remaining performance obligations (RPO) stood at $4.858 billion (up 17%). The CFO said that "steady momentum from core Okta workforce and customer identity drove ACV acceleration in both businesses." Full-year revenue guidance at the second quarter was $3.216 billion to $3.226 billion. According to its December 1, 2026 release, third-quarter revenue (ended October 31, 2026) was $834 million (up 12%), of which subscription revenue was $819 million (up 13%), RPO was $5.019 billion (up 17%), and GAAP operating income was $103 million (12% of revenue). The CEO said every layer of the IT stack is becoming agentic and that Okta helps make every identity, from humans to AI agents, discoverable and governable. Full-year revenue guidance was raised to $3.241 billion to $3.245 billion (up 11%), with a decision to shift professional services to partners expected to weigh about one point on revenue growth.
 :::
 
 :::pull

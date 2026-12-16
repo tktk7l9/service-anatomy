@@ -5,11 +5,11 @@ lead: "Set out to rent a VPS with 2 GB of memory and ConoHa VPS's price list sho
 slugA: "conoha-vps"
 slugB: "sakura-vps"
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 expires:
-  - date: "2026-11-30"
-    claim: "Sakura VPS's stock notice for the Ishikari region (no completion notice when checked on November 2, 2026)"
+  - date: "2027-01-31"
+    claim: "Sakura VPS's notice about tight stock in the Ishikari region (no completion notice as of December 15, 2026)"
 sources:
   - label: "ConoHa VPS official: Pricing and specifications (hourly billing, Matome-Toku)"
     url: "https://vps.conoha.jp/pricing/"
@@ -28,7 +28,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "VPS News: Low stock in the Sakura VPS Ishikari region (2026-10-02, addendum 10-15)"
     url: "https://vps.sakura.ad.jp/contents/info/ik01-stock-2026-1002/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
 ---
 
 [ConoHa VPS](/en/articles/conoha-vps) and [Sakura VPS](/en/articles/sakura-vps) both rent out virtual servers with root access in Japan. Laying the two anatomy articles side by side, the differences show less in the server parts than in what the price is measured by, whether you choose a location, and how the promise for downtime is written.
@@ -60,7 +60,7 @@ ConoHa appears to fit its price tag to the length of use, taking short stays on 
 ## Location and stock: Sakura's regions and a stock notice
 
 :::fact
-Sakura VPS's pricing and specifications page shows Tokyo above Ishikari for the same plan. Billed monthly, 2 GB costs 1,738 yen in Ishikari, 1,848 yen in Osaka and 1,958 yen in Tokyo. An October 2, 2026 notice says stock of the 4 GB, 8 GB, 16 GB and 32 GB Linux plans in the Ishikari region is tight and that new orders or plan changes may not be possible depending on the situation. An addendum at the top dated October 15 says the 32 GB shortage was resolved; replenishment is still described as "within this month," and when checked on November 2, 2026 no notice announcing its completion could be found. The notice says the Tokyo and Osaka regions can be ordered.
+Sakura VPS's pricing and specifications page shows Tokyo above Ishikari for the same plan. Billed monthly, 2 GB costs 1,738 yen in Ishikari, 1,848 yen in Osaka and 1,958 yen in Tokyo. An October 2, 2026 notice says stock of the 4 GB, 8 GB, 16 GB and 32 GB Linux plans in the Ishikari region is tight and that new orders or plan changes may not be possible depending on the situation. An addendum at the top dated October 15 says the 32 GB shortage was resolved; replenishment is still described as "within this month," and when checked on November 2 and December 15, 2026 no notice announcing its completion could be found. The notice says the Tokyo and Osaka regions can be ordered.
 :::
 
 :::guess

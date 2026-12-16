@@ -6,8 +6,11 @@ lead: "拡張機能として作れば早かったはずのAIコードエディ�
 category: dev-tool
 tags: [ai, code-editor, vscode, developer-tools, funding]
 publishedAt: "2026-07-20"
-updatedAt: "2026-10-03"
+updatedAt: "2026-12-15"
 lastVerified: "2026-10-02"
+expires:
+  - date: "2027-01-31"
+    claim: "CursorのドキュメントにOpenAIのモデル（GPT-6系）が載り続けているか。OpenAIが提案した11月12日の終了日のあとの扱いと、協議の結果"
 serviceUrl: "https://cursor.com/"
 vendor: "Anysphere, Inc.（2026年8月にSpaceXが買収）"
 origin: "US"
@@ -47,7 +50,7 @@ techStack:
   - layer: "他社モデル（Other Models枠）"
     name: "Anthropic / OpenAI / Google"
     confidence: confirmed
-    evidence: "公式ドキュメントのModels & Pricingに、OpenAI・Anthropic・Google・SpaceXAIなどのフロンティアモデルに対応すると明記（2026-10-02確認）。OpenAIは2026年11月12日に提供を終える予定と報じられている"
+    evidence: "公式ドキュメントのModels & Pricingに、OpenAI・Anthropic・Google・SpaceXAIなどのフロンティアモデルに対応すると明記（2026-10-02確認）。OpenAIは2026年11月12日に提供を終える予定と報じられたが、2026-12-15の確認でもOpenAIのモデルが掲載されている"
     evidenceUrl: "https://cursor.com/docs/models-and-pricing"
   - layer: "配信基盤"
     name: "Vercel + Next.js"
@@ -154,7 +157,7 @@ CNBC（2026年4月21日）によれば、SpaceXは同日、Cursorを年内に600
 :::
 
 :::fact
-CNBC（2026年8月29日）によれば、OpenAIは買収完了後に、Cursor経由での自社モデルの提供を終了すると発表し、終了予定日を2026年11月12日とした。CursorのCEOは、OpenAIのモデルが占めるのは利用トラフィックの約5%で、解決に向けてOpenAIと協議していると述べている。同記事によれば、Anthropicの共同創業者はClaudeの提供を続けると投稿した。2026年10月2日時点の公式ドキュメントには、OpenAIのモデルも引き続き掲載されている。
+CNBC（2026年8月29日）によれば、OpenAIは買収完了後に、Cursor経由での自社モデルの提供を終了すると発表し、終了予定日を2026年11月12日とした。CursorのCEOは、OpenAIのモデルが占めるのは利用トラフィックの約5%で、解決に向けてOpenAIと協議していると述べている。同記事によれば、Anthropicの共同創業者はClaudeの提供を続けると投稿した。2026年10月2日時点の公式ドキュメントには、OpenAIのモデルも引き続き掲載されていた。提案日を過ぎた12月15日の確認でも、モデルと料金のドキュメントにはGPT-6系（GPT-6.3 Astraなど）を含むOpenAIのモデルが並んでおり、協議の結果を伝える発表は、Cursorのブログと変更履歴には見当たらなかった。
 :::
 
 :::guess

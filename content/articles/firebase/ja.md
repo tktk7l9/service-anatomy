@@ -6,7 +6,7 @@ lead: "Firebaseの料金ページで従量プランの列を読んでいくと�
 category: dev-tool
 tags: [baas, backend, database, nosql, google-cloud, serverless, ai-agent, gemini]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 serviceUrl: "https://firebase.google.com/"
 # Affiliate link placeholder: no public affiliate program for Firebase was found (checked
@@ -20,8 +20,8 @@ origin: "US"
 heroTheme: "firebase"
 scores: { product: 4.5, ux: 4.0, tech: 4.5, business: 4.0 }
 expires:
-  - date: "2026-11-02"
-    claim: "Firebase AI Logicのリクエストに対するApp Checkの自動適用が2026年11月2日に予告どおり始まったか、延期の扱いが変わっていないか"
+  - date: "2027-01-21"
+    claim: "App Checkの適用を一時的に外す・自動適用を遅らせる扱いが2027年1月21日で終わり、自動で再び適用されること"
   - date: "2027-02-01"
     claim: "spend capsが公開プレビューのままか、対象サービスにFirestore・Realtime Database・Cloud Storageが加わっていないか"
   - date: "2027-03-22"
@@ -155,7 +155,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Firebase公式ドキュメント: Firebase AI Logic FAQ（App Checkの自動適用）"
     url: "https://firebase.google.com/docs/ai-logic/faq-and-troubleshooting"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Firebase公式ドキュメント: Develop with AI assistance"
     url: "https://firebase.google.com/docs/ai-assistance"
     accessedAt: "2026-11-02"
@@ -310,7 +310,7 @@ AIに関しては、「Firebase」の名前が付くものと付かないもの�
 | Genkit | GoogleのオープンソースのAIフレームワーク（TypeScript、Go、Python、Dart） | 旧ドキュメントのURLは genkit.dev へ移動。リポジトリは genkit-ai/genkit、Apache-2.0、スター6,563 |
 | Firebase Studio | ブラウザの開発環境 | 2026年6月22日に新規作成と登録を停止。2027年3月22日に終了 |
 
-AI Logicは2026年11月2日から、App Checkを自動で適用すると予告している。有効なApp Checkトークンのないリクエストは遮断され、公開済みのアプリ版も対象になる（コンソールで一時的に遅らせることはできる）。公式はこの変更を、アプリから直接呼ばれるGemini APIを守るためのものと説明している。呼び出し先の名称も変わり、Vertex AIの改名に合わせて「Agent Platform Gemini API」となった。SDKの旧 `vertexAI` の初期化構文は2026年8月に非推奨になり、10月に削除された。Imagenのモデルは2026年8月17日に終了し、SDKとドキュメントから消された。
+AI Logicは2026年11月2日、すべてのプロジェクトでApp Checkを自動で適用した（FAQ、2026-12-15確認）。有効なApp Checkトークンのないリクエストは遮断され、公開済みのアプリ版も対象になる。コンソールで一時的に適用を外すことはでき、11月2日より前に延期を設定していたプロジェクトは適用日をずらし続けられるが、どちらも2027年1月21日までで、その日に自動で再び適用され、以後は外せない。公式はこの変更を、アプリから直接呼ばれるGemini APIを守るためのものと説明している。呼び出し先の名称も変わり、Vertex AIの改名に合わせて「Agent Platform Gemini API」となった。SDKの旧 `vertexAI` の初期化構文は2026年8月に非推奨になり、10月に削除された。Imagenのモデルは2026年8月17日に終了し、SDKとドキュメントから消された。
 :::
 
 ## ビジネスモデル

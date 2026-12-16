@@ -5,7 +5,7 @@ lead: "Choosing an AI coding tool used to come down to the editor and how smart 
 slugA: "cursor"
 slugB: "github-copilot"
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 sources:
   - label: "Cursor: Pricing (The X Subscription plans and prices)"
@@ -13,7 +13,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Cursor Docs: Models & Pricing"
     url: "https://cursor.com/docs/models-and-pricing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Cursor Docs: Legacy Cursor plans (old plans and mapping)"
     url: "https://cursor.com/docs/account/pricing/legacy-cursor-plans"
     accessedAt: "2026-11-02"
@@ -40,7 +40,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Cursor Blog index (2026-08-14 Cursor is now a part of SpaceX)"
     url: "https://cursor.com/blog"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "CNBC: OpenAI to end model access to Cursor (2026-08-29)"
     url: "https://www.cnbc.com/2026/08/29/openai-cursor-spacex-model-access.html"
     accessedAt: "2026-11-02"
@@ -58,7 +58,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "GitHub Docs: About GitHub Copilot Fusion"
     url: "https://docs.github.com/en/copilot/concepts/models/copilot-fusion"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "GitHub Docs: About Copilot cloud agent"
     url: "https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent"
     accessedAt: "2026-11-02"
@@ -96,12 +96,12 @@ sources:
     url: "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4"
     accessedAt: "2026-11-02"
 expires:
-  - date: "2026-11-12"
-    claim: "OpenAI's proposed end date for model access through Cursor (November 12, 2026). Check whether access stopped and how Cursor lists OpenAI models"
-  - date: "2026-11-30"
-    claim: "Copilot's 30% model-cost discount on Fusion (through November 30, 2026). Check what applies after it ends"
   - date: "2026-12-31"
     claim: "Copilot's Pro, Pro+ and Max flex allotments are described as variable. Check the current amounts and the comparison table"
+  - date: "2026-12-31"
+    claim: "Copilot's 30% model-cost discount on Fusion (extended to December 31). Check what applies after it ends"
+  - date: "2027-01-31"
+    claim: "Whether Cursor's docs keep listing OpenAI models (the GPT-6 family), how access works after OpenAI's proposed November 12 end date, and the outcome of the talks"
 ---
 
 [Cursor](/en/articles/cursor) and [GitHub Copilot](/en/articles/github-copilot) are often compared on the same shelf, but in 2026 both rebuilt their price lists into new shapes. Copilot moved its billing unit from requests to tokens in June. Cursor began selling to new customers in October through the same subscription as Grok and X. This piece reads both companies' official pages on November 2, 2026 and lays out the numbers and conditions as written. We are not reporting on long-term hands-on use; we are comparing public price lists and documentation. Prices have moved a lot in recent months, so check the official pages before you subscribe.
@@ -157,11 +157,11 @@ When token rates match, the price gap moves from the tokens to whose models the 
 :::fact
 According to Cursor's docs, Auto has three modes, Cost, Balance and Intelligence, and individual plans have only Cost. Cost bills as a Cursor-model request from the weekly pool whichever model serves it. Cursor Router on Teams and Enterprise may also pick third-party models, in which case prepaid credit pays.
 
-Copilot's Fusion picks among the Single, Cascade and Critique execution patterns per prompt and offers Standard, High and Max effort levels, with High and Max at Pro+ and up. You pay the standard rate for each model used, and paid plans get a 30% discount through November 30, 2026. Free and Student use auto selection only and cannot pick models. The model range varies by plan; Claude Opus 5.5 and GPT-5.6 Sol start at Pro+.
+Copilot's Fusion picks among the Single, Cascade and Critique execution patterns per prompt and offers Standard, High and Max effort levels, with High and Max at Pro+ and up. You pay the standard rate for each model used, and paid plans get a 30% discount, now through December 31, 2026, extended from the original November 30 (checked 2026-12-15). Free and Student use auto selection only and cannot pick models. The model range varies by plan; Claude Opus 5.5 and GPT-5.6 Sol start at Pro+.
 :::
 
 :::fact
-On Cursor's side, the relationship with OpenAI is in motion. According to CNBC (August 29, 2026), OpenAI announced it would end access to its models through Cursor after the acquisition and proposed November 12, 2026 as the shutoff date. Cursor's CEO said OpenAI models serve about 5% of user traffic and that the companies were talking. As of November 2, 2026, Cursor's docs still list OpenAI models, including the GPT-5.6 family, with many older models hidden by default. We could not confirm what will happen after the proposed date.
+On Cursor's side, the relationship with OpenAI is in motion. According to CNBC (August 29, 2026), OpenAI announced it would end access to its models through Cursor after the acquisition and proposed November 12, 2026 as the shutoff date. Cursor's CEO said OpenAI models serve about 5% of user traffic and that the companies were talking. As of November 2, 2026, Cursor's docs still list OpenAI models, including the GPT-5.6 family, with many older models hidden by default. When checked on December 15, after the proposed date had passed, Cursor's models and pricing docs still listed OpenAI models, including the GPT-6 family (such as GPT-6.3 Astra), so on paper they remain selectable. We found no announcement of the outcome of the talks on Cursor's blog or changelog.
 
 Copilot's plan comparison page lists models from Anthropic, OpenAI, Microsoft, Google, xAI and Moonshot. How each provider's models are hosted and treated for training is set out by provider on the official hosting page.
 :::
@@ -219,7 +219,7 @@ What follows is our reading of the tables above. It does not rank the products; 
 - People centered on Grok 4.7 or Composer 2.5 who want agents inside the editor are likely to get more from Cursor's pool. Those who already use X benefits or Grok products also gain from consolidating. Plus excludes Cloud Agents, though, so Premium or above is needed.
 - Teams keeping code on GitLab, Bitbucket or Azure DevOps may find Cursor Cloud Agents' coverage decisive.
 - Organizations already on GitHub Enterprise are likely to value running Copilot's seats, pooled credits, policies and audit logs together. On seat price alone, Business at $19 a month is below Cursor's minimum Teams seat at $30. The allowances differ, though, so seat price alone cannot settle it.
-- Cursor users whose work depends on OpenAI models should probably check what happens around the proposed November 12, 2026 date before deciding.
+- Cursor users whose work depends on OpenAI models should probably weigh the fact that neither company has officially explained why access continued past the proposed November 12 date or what comes next.
 - Existing Cursor legacy-plan users should note that switching is optional and described as permanent.
 :::
 

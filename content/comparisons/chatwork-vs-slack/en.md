@@ -5,15 +5,15 @@ lead: "A company bringing in a work chat in Japan often ends up asking the same 
 slugA: "chatwork"
 slugB: "slack"
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 expires:
-  - date: "2026-11-15"
-    claim: "Statements treating kubell's second quarter of the fiscal year ending December 2026 as the latest (a third-party calendar shows third-quarter results in mid-November; the exact date is unconfirmed)"
-  - date: "2026-11-30"
-    claim: "The \"50% off for 3 months\" offer for new teams on Slack's pricing page (described as limited-time, with no end date stated)"
-  - date: "2026-11-30"
-    claim: "Statements on Slackbot availability and message counts (the pricing FAQ says it will soon be available to try on all plans)"
+  - date: "2027-01-31"
+    claim: "The \"50% off for 3 months\" offer for new teams on Slack's pricing page (described as limited-time, with no end date stated; still shown on 2026-12-15)"
+  - date: "2027-01-31"
+    claim: "Statements on Slackbot availability and message counts (the pricing FAQ says it will soon be available to try on all plans; unchanged on 2026-12-15)"
+  - date: "2027-02-20"
+    claim: "Statements treating kubell's third quarter of the fiscal year ending December 2026 as the latest (replace once full-year results are out)"
 sources:
   - label: "Chatwork: Pricing plans"
     url: "https://go.chatwork.com/ja/price/"
@@ -30,9 +30,12 @@ sources:
   - label: "kubell Co., Ltd.: Q2 FY2026 results presentation (2026-08-14)"
     url: "https://contents.xj-storage.jp/xcontents/AS04681/c5c169ad/7c90/4228/b376/4749c88551d5/140120260814520629.pdf"
     accessedAt: "2026-11-02"
+  - label: "kubell: Results presentation for Q3 of the fiscal year ending December 2026 (2026-11-13, Japanese)"
+    url: "https://contents.xj-storage.jp/xcontents/AS04681/7ee07ed3/f3d0/41d8/836b/9073d88cc292/140120261113579448.pdf"
+    accessedAt: "2026-12-15"
   - label: "Slack: Pricing plans (Japan)"
     url: "https://slack.com/intl/ja-jp/pricing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Slack Help Center: Feature limitations on the free version of Slack"
     url: "https://slack.com/intl/ja-jp/help/articles/27204752526611"
     accessedAt: "2026-11-02"
@@ -50,7 +53,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Slack Help Center: Slackbot limits and credit usage"
     url: "https://slack.com/intl/ja-jp/help/articles/53579676130195"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Slack Help Center: Slack data residency"
     url: "https://slack.com/intl/ja-jp/help/articles/360035633934"
     accessedAt: "2026-11-02"
@@ -85,7 +88,7 @@ The table below rearranges Chatwork's and Slack's pricing pages (both accessed 2
 | Slack Business+ | ¥1,920 | ¥2,160 |
 | Slack Enterprise+ | ¥5,760 | Not shown |
 
-Chatwork sets a minimum of five users for Professional. No minimum appears in the notes for Standard, and kubell's results presentation says the minimum was changed to one. Monthly Slack Pro and Business+ show a limited-time offer of 50% off for three months if bought within seven days of creating a team.
+Chatwork sets a minimum of five users for Professional. No minimum appears in the notes for Standard, and kubell's results presentation says the minimum was changed to one. Monthly Slack Pro and Business+ show (still on 2026-12-15) a limited-time offer of 50% off for three months if bought within seven days of creating a team.
 :::
 
 :::fact
@@ -191,7 +194,7 @@ From here on, this is this site's reading of the price lists and conditions abov
 ## Why the lines are drawn differently
 
 :::fact
-According to kubell's results presentation (2026-08-14), Chatwork had 849,000 paying IDs and ARPU of ¥734.5 at the end of June 2026, and in kubell's April to June 2026 revenue the SaaS domain grew 5.0% year on year while the BPaaS domain, which takes on work through the chat, grew 84.0%. According to Salesforce's earnings materials, Slack's revenue is not disclosed separately, and Slackbot is included in Agentforce ARR.
+According to kubell's results presentation (2026-11-13), Chatwork had 854,000 paying IDs (up 2.4% year on year) and ARPU of ¥747.1 (up 3.0%) at the end of September 2026, and in kubell's July to September 2026 revenue the SaaS domain grew 4.9% year on year while the BPaaS domain, which takes on work through the chat, grew 66.4% (at the end of June: 849,000 paying IDs and ARPU of ¥734.5; April to June: SaaS up 5.0%, BPaaS up 84.0%). The same presentation says the churn rate of paying IDs rose slightly to 1.20% because of phishing scams. According to Salesforce's earnings materials, Slack's revenue is not disclosed separately, and Slackbot is included in Agentforce ARR.
 :::
 
 :::guess

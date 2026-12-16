@@ -5,11 +5,8 @@ lead: "XServer Inc. sells two shared hosting services from the same head office 
 slugA: "shin-rental-server"
 slugB: "xserver"
 publishedAt: "2026-10-11"
-updatedAt: "2026-10-11"
+updatedAt: "2026-12-15"
 lastVerified: "2026-10-11"
-expires:
-  - date: "2026-11-04"
-    claim: "Xserver's up-to-30%-off campaign (until 17:00 on November 4) and the October 11 price comparison"
 sources:
   - label: "Shin Rental Server official: Home page"
     url: "https://www.shin-server.jp/"
@@ -137,7 +134,7 @@ The same figure of 6 cores and 8 GB is written as a guarantee by Xserver and as 
 ## Price: Shin's regular price is slightly higher, and on October 11 only Xserver was discounted
 
 :::fact
-According to Shin Rental Server's pricing page (checked 2026-10-11), the monthly price on a 36-month contract is 1,078 yen for Basic, 2,002 yen for Standard and 4,004 yen for Premium, and the new-contract and renewal tables show the same amounts. According to its news index, six campaigns ran from December 26, 2025 to October 7, 2026, and from the second on, each was announced on the day the previous one ended; the page for the last one, "up to half-price cashback," said it had ended. According to Xserver's pricing page (checked the same day), the regular monthly price on a 36-month contract is 990 yen for Standard, 1,980 yen for Premium and 3,960 yen for Business, and campaign prices of 693 yen, 1,386 yen and 2,772 yen applied from 17:00 on October 5 to 17:00 on November 4, 2026. On 12-month contracts, the regular 1,100, 2,200 and 4,400 yen became 990, 1,980 and 3,960 yen. Both require the full contract length to be paid up front, and neither charges a setup fee.
+According to Shin Rental Server's pricing page (checked 2026-10-11), the monthly price on a 36-month contract is 1,078 yen for Basic, 2,002 yen for Standard and 4,004 yen for Premium, and the new-contract and renewal tables show the same amounts. According to its news index, six campaigns ran from December 26, 2025 to October 7, 2026, and from the second on, each was announced on the day the previous one ended; the page for the last one, "up to half-price cashback," said it had ended. According to Xserver's pricing page (checked the same day), the regular monthly price on a 36-month contract is 990 yen for Standard, 1,980 yen for Premium and 3,960 yen for Business, and campaign prices of 693 yen, 1,386 yen and 2,772 yen applied from 17:00 on October 5 to 17:00 on November 4, 2026. That campaign ended on November 4 as scheduled, and when checked on December 15, 2026, Xserver's pricing page showed no campaign. On 12-month contracts, the regular 1,100, 2,200 and 4,400 yen became 990, 1,980 and 3,960 yen. Both require the full contract length to be paid up front, and neither charges a setup fee.
 :::
 
 | 36-month contract (tax included, monthly equivalent) | Shin Rental Server | Xserver |

@@ -6,13 +6,13 @@ lead: "In November 2021, Render launched free web services. Almost a year later 
 category: dev-tool
 tags: [paas, hosting, kubernetes, indie-dev]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 expires:
-  - date: "2026-11-30"
-    claim: "The pricing page's startup credits (up to $100K) and migration credits (up to $10K). No end date is stated, so check at month end"
   - date: "2026-12-31"
     claim: "Render Sandboxes being in public beta, with its beta pricing and limits, and the status of the remaining features the February 2026 announcement placed in the coming months (object storage, shared filesystem, AI gateway)"
+  - date: "2027-01-31"
+    claim: "The pricing page's startup credits (up to $100K) and migration credits (up to $10K) (unchanged on 2026-12-15; no end date is stated)"
 serviceUrl: "https://render.com/"
 vendor: "Render Inc."
 origin: "US"
@@ -91,7 +91,7 @@ techStack:
 sources:
   - label: "Render official: Pricing"
     url: "https://render.com/pricing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Render official blog: Better pricing for fast-growing teams (2026-04-23)"
     url: "https://render.com/blog/better-pricing-for-fast-growing-teams.md"
     accessedAt: "2026-11-02"
@@ -345,7 +345,7 @@ Dropping seat fees reads less as a price cut than as moving the axis of revenue.
 :::
 
 :::fact
-The pricing page offers up to $100K in credits to VC-funded startups. The official startups page shows tiers such as $10K for startups with under $1M in funding and $25K for $1M or more, with credits valid for one year from approval. Separately, Render offers up to $10K in migration credits for moving production infrastructure, with Heroku, Railway, Vercel, Fly, AWS, and GCP among the source options. The official docs also include a guide for migrating from Railway. As of 2026-11-02 we could not find a public affiliate program from Render.
+The pricing page offers up to $100K in credits to VC-funded startups. The official startups page shows tiers such as $10K for startups with under $1M in funding and $25K for $1M or more, with credits valid for one year from approval. Separately, Render offers up to $10K in migration credits for moving production infrastructure, with Heroku, Railway, Vercel, Fly, AWS, and GCP among the source options (both offers on the pricing page showed the same amounts, with no end date, when checked on 2026-12-15). The official docs also include a guide for migrating from Railway. As of 2026-11-02 we could not find a public affiliate program from Render.
 :::
 
 :::guess

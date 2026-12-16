@@ -5,7 +5,7 @@ lead: "Rakuten Securities and SBI Securities are the first two names people put 
 slugA: "rakuten-securities"
 slugB: "sbi-securities"
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 sources:
   - label: "Rakuten Securities: Q3 FY12/2026 results notice (2026-10-29)"
@@ -55,13 +55,25 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Rakuten Securities: Money Bridge (bank link)"
     url: "https://www.rakuten-sec.co.jp/web/bank/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Rakuten Securities: Compensation policy for unauthorized access from phishing and similar fraud (2025-07-25, updated 2026-02-18)"
     url: "https://www.rakuten-sec.co.jp/web/info/info20250725-04.html"
     accessedAt: "2026-11-02"
   - label: "Rakuten Securities: Possible leak of customer information through unauthorized access at an external service provider (2026-10-31)"
     url: "https://www.rakuten-sec.co.jp/web/info/info20261031-01.html"
     accessedAt: "2026-11-02"
+  - label: "Rakuten Securities: Apology and notice on the possible leak of customer information (2026-11-17)"
+    url: "https://www.rakuten-sec.co.jp/web/info/info20261117-02.html"
+    accessedAt: "2026-12-15"
+  - label: "Rakuten Securities: Apology and notice on the leak of customer information, second report (2026-11-24)"
+    url: "https://www.rakuten-sec.co.jp/web/info/info20261124-04.html"
+    accessedAt: "2026-12-15"
+  - label: "Rakuten Securities: Background of the customer information leak and next steps, third report (2026-12-04)"
+    url: "https://www.rakuten-sec.co.jp/web/info/info20261204-02.html"
+    accessedAt: "2026-12-15"
+  - label: "Rakuten Securities: Progress on the customer information leak and response to customers, fourth report (2026-12-11)"
+    url: "https://www.rakuten-sec.co.jp/web/info/info20261211-05.html"
+    accessedAt: "2026-12-15"
   - label: "Rakuten Group: Effectiveness of the fintech reorganization and recording of income tax expense (2026-10-01)"
     url: "https://corp.rakuten.co.jp/news/press/2026/1001_11.html"
     accessedAt: "2026-11-02"
@@ -99,10 +111,12 @@ sources:
     url: "https://faq.sbisec.co.jp/answer/6937e6e3b14749ed0cd6062a/"
     accessedAt: "2026-11-02"
 expires:
-  - date: "2026-11-30"
-    claim: "Check the Money Bridge preferential rate (as of November 2, 2026) and updates on the unauthorized access at NTT Data's contractor."
   - date: "2026-12-31"
     claim: "Re-check the Rakuten Black Card rate change for card investing (up to 3.2% from January 2027 purchases)."
+  - date: "2027-01-31"
+    claim: "Re-check the Money Bridge preferential rate (the rate as of November 2, 2026 was still shown on December 15, 2026)."
+  - date: "2027-02-28"
+    claim: "Check for updates on Rakuten Securities' November 2026 data leak (the investigation team's findings, disciplinary action, how the ¥2,000 apology is paid)."
 ---
 
 [Rakuten Securities](/en/articles/rakuten-securities) and [SBI Securities](/en/articles/sbi-securities) look startlingly alike when you lay only the fee tables side by side. Japanese stock commissions are ¥0, US stocks cost 0.495% including tax with a $22 cap, and the buyer's margin rate is 2.80% a year. Years of competition have made the numbers converge. What is worth comparing is less the rates than the conditions for reaching zero, the card and point camps, and how each writes about incidents. This article sets out what both companies' official pages and earnings documents said when we read them on November 2, 2026. We have not opened accounts or used either service. Fees and conditions change, so always check the official pages before applying. Investing can lead to losses through price movements, and this article does not recommend investing.
@@ -181,7 +195,7 @@ Rakuten also offers Rakuten Pay balance payment (up to ¥50,000 a month, 0.5%). 
 :::
 
 :::fact
-What points can buy is also described differently. Rakuten's page says Rakuten points can buy funds, Japanese stocks (cash), US stocks (yen settlement) and binary options at one point to the yen, and that buying ¥30,000 or more a month of funds or US stocks with points lifts the Rakuten Ichiba SPU rate. SBI's page says points can be used to buy and regularly invest in funds and Japanese stocks. On bank links, Rakuten's Money Bridge applied 0.58% a year to ordinary deposits up to ¥10 million as of November 2, 2026.
+What points can buy is also described differently. Rakuten's page says Rakuten points can buy funds, Japanese stocks (cash), US stocks (yen settlement) and binary options at one point to the yen, and that buying ¥30,000 or more a month of funds or US stocks with points lifts the Rakuten Ichiba SPU rate. SBI's page says points can be used to buy and regularly invest in funds and Japanese stocks. On bank links, Rakuten's Money Bridge applied 0.58% a year to ordinary deposits up to ¥10 million as of November 2, 2026 (the same rate was shown when checked on December 15, 2026).
 :::
 
 :::guess
@@ -196,6 +210,8 @@ Rakuten Securities' compensation policy (2025-07-25, updated 2026-02-18) sets ou
 The difference lies in how each treats the period after authentication was strengthened. SBI Securities introduced passkeys on October 25, 2025 and states that, for damage occurring on or after October 26, 2025, it changed its policy to decide whether and how to compensate after examining each case, according to ID and password management and use of security features. Rakuten Securities introduced passkeys across all channels on October 26, 2025 and has been making them mandatory in stages since June 2026, and once a passkey is set the old login can no longer be used alongside it. SBI's FAQ says passkeys are in principle mandatory from June 30, 2026, but that login by username and password remains possible, with prompts shown until a passkey is set.
 
 Rakuten Securities announced on October 31, 2026 that, through unauthorized access at the contractor of an external service provider, information on some customers who bought "digital benefit bonds," 362 cases in total, may have been taken. It says its own systems were not the target.
+
+Then on November 17, 2026, Rakuten Securities announced that customer information may have leaked through unauthorized access to its own test environment. Its second report on November 24 put the leak of personal information such as names, addresses and phone numbers at about 4.41 million records (including about 1.19 million on people who never opened an account), and leaks limited to branch and customer codes and login IDs at about 11.98 million accounts. The third report on December 4 named as causes the storing of unmasked production data in a verification database in the staging environment, a missed setting that should have blocked access not routed through the WAF, and SQL injection against an API; the fourth report on December 11 said about 2.71 million customers will receive a cash equivalent of ¥2,000 each. The company says no leak of login passwords or trading PINs, and no unauthorized trading in customer accounts, has been confirmed. The details are in [our Rakuten Securities article](/en/articles/rakuten-securities).
 :::
 
 ## Parents and partners

@@ -6,11 +6,13 @@ lead: "\"Read ConoHa WING's SKILL.md and follow the instructions to set it up\" 
 category: dev-tool
 tags: [hosting, wordpress, small-business, ai, php]
 publishedAt: "2026-09-30"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-09-30"
 expires:
-  - date: "2026-11-05"
-    claim: "The Start Support Campaign WING Pack price (Basic at 659 yen a month, up to 54% off, new sign-ups by 16:00 on November 5, 2026)"
+  - date: "2027-01-15"
+    claim: "The WING Pack price without a campaign (Basic at ¥968 a month on a 36-month contract, 33% off the regular rate, checked 2026-12-15)"
+  - date: "2027-01-31"
+    claim: "Follow-ups on the December 2026 shutdown of every server (the route and cause of the intrusion, and whether and how far ConoHa WING's data was accessed)"
 serviceUrl: "https://www.conoha.jp/wing/"
 affiliate:
   url: "https://af.moshimo.com/af/c/click?a_id=5828003&p_id=2312&pc_id=4967&pl_id=30490"
@@ -82,7 +84,16 @@ sources:
     accessedAt: "2026-09-30"
   - label: "ConoHa WING: Pricing (Japanese; WING Pack, pay-as-you-go, business plans)"
     url: "https://www.conoha.jp/pricing/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
+  - label: "ConoHa news: Notice and apology regarding the WING service shutdown (2026-12-14)"
+    url: "https://www.conoha.jp/wing/news/?ap=2015055098"
+    accessedAt: "2026-12-15"
+  - label: "ConoHa news: Report of unauthorized access and WING service resumption (2026-12-15)"
+    url: "https://www.conoha.jp/wing/news/?ap=2015055103"
+    accessedAt: "2026-12-15"
+  - label: "Onamae.com news: [Onamae.com Rental Server] Report of unauthorized access and service resumption (2026-12-15)"
+    url: "https://www.onamae.com/news/article/11709"
+    accessedAt: "2026-12-15"
   - label: "ConoHa WING: Site publishing skill (Japanese; supported agents, Python 3.8, FAQ on deletion)"
     url: "https://www.conoha.jp/function/skills/"
     accessedAt: "2026-09-30"
@@ -157,7 +168,7 @@ sources:
     accessedAt: "2026-09-30"
 ---
 
-When someone in Japan compares rental servers before starting a blog, ConoHa WING comes up next to [Xserver](/en/articles/xserver). It is run by GMO Internet, Inc., a company listed on the Tokyo Stock Exchange Prime market that also runs a domain registrar business and ConoHa VPS. Launched in 2018 under a "fastest in Japan" banner, the service still keeps hourly billing, a rarity among shared servers, while putting the campaign price of its 36-month prepaid "WING Pack" (¥659 a month for Basic as of November 2, 2026) front and center. And in 2026 it opened a door for AI agents — through FTPS rather than an API.
+When someone in Japan compares rental servers before starting a blog, ConoHa WING comes up next to [Xserver](/en/articles/xserver). It is run by GMO Internet, Inc., a company listed on the Tokyo Stock Exchange Prime market that also runs a domain registrar business and ConoHa VPS. Launched in 2018 under a "fastest in Japan" banner, the service still keeps hourly billing, a rarity among shared servers, while putting the discounted price of its 36-month prepaid "WING Pack" front and center (Basic was ¥659 a month during a campaign as of November 2, 2026, and ¥968 with no campaign running as of December 15). And in 2026 it opened a door for AI agents — through FTPS rather than an API.
 
 ## Service overview
 
@@ -223,12 +234,22 @@ The September intrusion notice describes "malicious programs planted" in web spa
 Within GMO Internet, the shape of the AI-agent entrance differs by product. ConoHa VPS shipped a remote MCP server in July 2026, a Claude connector on August 12 and a ChatGPT plugin on September 1, letting agents start, stop, restart and reconfigure servers. What ConoHa WING published is far narrower: a skill that places static files over FTPS. On a shared server, whatever an API exposes is also the blast radius for other subscribers, and most users have no server expertise; the likely reasoning is to carve out only the operations that cannot break anything and ship those first. It is the opposite choice from Xserver, which opened WordPress installs and DNS through a REST API and an MCP server.
 :::
 
+## December 2026: every server stopped
+
+:::fact
+According to ConoHa's news posts (checked 2026-12-15), around 19:50 on December 12, 2026 the company detected unauthorized third-party access to another rental server service it manages, and to prevent further damage and determine the scope it stopped every ConoHa WING server from around 13:20 on December 13. Sending and receiving mail resumed at 19:00 that day, but website display, SSH and FTP, webmail, phpMyAdmin and the control panel stayed down. A December 15 post says that from that evening service would resume in stages after restoring the latest backups taken before the detection onto newly built server environments and confirming they are safe, and asks customers to check their sites after the restart and re-apply changes if needed. It says no traces of unauthorized access to the mail servers and no leak of personal information it holds have been confirmed, while the route and cause of the intrusion, and whether and how far third parties accessed data on ConoHa WING's servers, are still under investigation. On the same December 15, the same company's Onamae.com reported unauthorized access to some web servers of "お名前.com レンタルサーバー" (Onamae.com Rental Server), all of its web servers stopped from the same time, and a restart by the same procedure.
+:::
+
+:::guess
+Stopping every server even though the intrusion hit another service suggests that ConoHa WING shares parts of its operations or platform with the company's other rental servers. The "fastest in Japan" speed is built on the same company's platform, so outages and intrusions can also spread across service names.
+:::
+
 ## Business model
 
 ConoHa WING earns from shared-server fees, and its pricing has two legs: the hourly "regular rate" and the prepaid long-term "WING Pack".
 
 :::fact
-According to the pricing page as of September 30, 2026, the regular rate is ¥2.5 an hour on Basic with a monthly cap of ¥1,452, ¥4.4 an hour on Standard capped at ¥2,640, and ¥8.8 an hour on Premium capped at ¥5,280 (all including tax). There is no setup fee and no free-domain benefit on this rate. The WING Pack is a long-term discount paid up front for the whole term; as of September 30, Basic on a 36-month contract was ¥649 a month (55% off the regular rate, a campaign price for new sign-ups by 16:00 on October 7, 2026). When checked on October 13, the "Website Creation Support Campaign" running until 16:00 on October 22 had Basic at ¥678 a month (53% off). According to the pricing and campaign pages (checked 2026-11-02), the current "Start Support Campaign" puts the monthly equivalent on a 36-month contract at ¥659 on Basic (54% off the regular rate), ¥1,925 on Standard and ¥3,850 on Premium for new sign-ups by 16:00 on November 5, 2026, while a three-month contract on Basic is ¥1,331, only 8% off. Up to two domains stay free for as long as the contract runs (the second from eight TLDs: .online, .space, .website, .tech, .site, .fun, .tokyo and .shop). The WING Pack cannot be cancelled mid-term and is not available in monthly installments. The business plans, which guarantee memory and vCPU, are ¥1,331 a month on Biz Light (26% off the regular rate), ¥2,844 on Biz Standard and ¥5,687 on Biz Advance over 36 months, with regular rates of ¥3.1, ¥6.1 and ¥12.1 an hour. The discounts are smaller than on the personal plans; a three-month Biz Light contract is only 6% off. The SLA guarantees 99.99% monthly uptime, crediting 10% of the monthly fee as service credit below 99.99% and 30% below 99.9%.
+According to the pricing page as of September 30, 2026, the regular rate is ¥2.5 an hour on Basic with a monthly cap of ¥1,452, ¥4.4 an hour on Standard capped at ¥2,640, and ¥8.8 an hour on Premium capped at ¥5,280 (all including tax). There is no setup fee and no free-domain benefit on this rate. The WING Pack is a long-term discount paid up front for the whole term; as of September 30, Basic on a 36-month contract was ¥649 a month (55% off the regular rate, a campaign price for new sign-ups by 16:00 on October 7, 2026). When checked on October 13, the "Website Creation Support Campaign" running until 16:00 on October 22 had Basic at ¥678 a month (53% off). According to the pricing and campaign pages (checked 2026-11-02), the "Start Support Campaign" running at that time put the monthly equivalent on a 36-month contract at ¥659 on Basic (54% off the regular rate), ¥1,925 on Standard and ¥3,850 on Premium for new sign-ups by 16:00 on November 5, 2026, while a three-month contract on Basic is ¥1,331, only 8% off. That campaign ended as scheduled; when checked on December 15, 2026, the pricing page showed no campaign, and the monthly equivalent on a 36-month contract was ¥968 on Basic (33% off the regular rate), with Standard at ¥1,925 and Premium at ¥3,850, the same as during the campaign. Up to two domains stay free for as long as the contract runs (the second from eight TLDs: .online, .space, .website, .tech, .site, .fun, .tokyo and .shop). The WING Pack cannot be cancelled mid-term and is not available in monthly installments. The business plans, which guarantee memory and vCPU, are ¥1,331 a month on Biz Light (26% off the regular rate), ¥2,844 on Biz Standard and ¥5,687 on Biz Advance over 36 months, with regular rates of ¥3.1, ¥6.1 and ¥12.1 an hour. The discounts are smaller than on the personal plans; a three-month Biz Light contract is only 6% off. The SLA guarantees 99.99% monthly uptime, crediting 10% of the monthly fee as service credit below 99.99% and 30% below 99.9%.
 :::
 
 :::fact

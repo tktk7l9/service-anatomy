@@ -1,17 +1,17 @@
 ---
 title: "NordVPN vs Surfshark — Two VPNs in One Group Part Ways on the Device Limit, Where the Renewal Price Sits, the Governing Law and the Code They Publish"
-description: "A comparison of Nord Security's NordVPN and Surfshark B.V.'s Surfshark using the official legal pages, help center, pricing pages, announcements and GitHub that could be read on November 2, 2026. The two companies joined one group in 2022 and both describe independent brands. Renewal amounts read as a fixed per-country table from 21,960 yen a year for NordVPN Basic (tax extra), and 12,451 yen a year for Surfshark Starter (excluding tax) in the data embedded in its pricing page. NordVPN allows 10 simultaneous devices, while Surfshark promises unlimited ones. Our requests to nordvpn.com were refused by a Cloudflare challenge, so the first-term prices on NordVPN's official site cannot be compared."
+description: "A comparison of Nord Security's NordVPN and Surfshark B.V.'s Surfshark using the official legal pages, help center, pricing pages, announcements and GitHub that could be read on November 2, 2026. The two companies joined one group in 2022 and both describe independent brands. Renewal amounts read as a fixed per-country table from 21,960 yen a year for NordVPN Basic (tax extra), and 12,783 yen a year for Surfshark Starter (excluding tax, fetched December 15) in the data embedded in its pricing page. NordVPN allows 10 simultaneous devices, while Surfshark promises unlimited ones. Our requests to nordvpn.com were refused by a Cloudflare challenge, so the first-term prices on NordVPN's official site cannot be compared."
 lead: "\"NordVPN or Surfshark?\" looks like a choice between rivals, but it is also a choice between two brands of one group. Both say they have been run separately since becoming one group in 2022. Lining up the official documents, the differences show in the yearly renewal amount, the number of devices at once, the governing law and the code shown to third parties."
 slugA: "nordvpn"
 slugB: "surfshark"
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 expires:
-  - date: "2026-11-30"
-    claim: "The \"Black Friday\" label on Surfshark's pricing page seen on November 2, 2026, the 24-month plan prices (8,046 yen for 27 months of Starter or One, 16,146 yen for One+) and the renewal amounts in the embedded data (Starter 12,451 yen, One 15,603 yen, One+ 18,755 yen). An observation to re-check"
   - date: "2026-12-31"
     claim: "The yearly amounts in the Japan row of NordVPN's renewal price page (last updated 2026-06-10) and the in-app purchases shown on the Japanese App Store. Observed 2026-11-02"
+  - date: "2027-01-31"
+    claim: "The \"limited-time deal\" label seen on Surfshark's pricing page on December 15, 2026, the 24-month plan prices (8,586 yen for 27 months of Starter or One, 16,146 yen for One+) and the renewal amounts in the embedded data (Starter 12,783 yen, One 16,019 yen, One+ 22,491 yen). Re-check as observations"
 sources:
   - label: "Nord Account: Subscription Renewal Prices (updated 2026-06-10)"
     url: "https://my.nordaccount.com/legal/pricing/"
@@ -66,7 +66,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Surfshark official: Plans and pricing (Japanese)"
     url: "https://surfshark.com/ja/pricing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Surfshark official: Billing practices, currency policy and renewal prices (Japanese)"
     url: "https://surfshark.com/ja/terms-of-service/pricing"
     accessedAt: "2026-11-02"
@@ -132,21 +132,21 @@ They can be chosen as separate brands, but they belong to the same group. Switch
 ## Pricing: the renewal gap, and what could be read
 
 :::fact
-NordVPN's renewal price page (updated June 10, 2026) gives one-year renewal amounts for Japan of 21,960 yen for Basic, 23,640 yen for Standard, 28,320 yen for Plus, 34,680 yen for Complete, 42,720 yen for Ultra and 45,960 yen for Complete Max (tax extra). In the data embedded in the HTML of Surfshark's pricing page (fetched 2026-11-02), the renewal field reads 12,451 yen for Starter, 15,603 yen for One and 18,755 yen for One+ (excluding tax), and these amounts do not appear in the body of the pricing page. That day, under a "Black Friday" label, Surfshark's 24-month plans with 3 added months came to 8,046 yen for 27 months of Starter or One and 16,146 yen for One+ (excluding tax). NordVPN's first-term prices on its web pricing page could not be read. The Japanese App Store lists 12-month plans at 11,800 and 9,300 yen and 1-month plans at 2,100 and 1,350 yen, without explaining the conditions. Surfshark's 1-month Starter plan is 2,898 yen on the web. Both say they send a notice 30 days before renewal (except 1-month plans), and both say the displayed renewal prices may be subject to A/B price testing.
+NordVPN's renewal price page (updated June 10, 2026) gives one-year renewal amounts for Japan of 21,960 yen for Basic, 23,640 yen for Standard, 28,320 yen for Plus, 34,680 yen for Complete, 42,720 yen for Ultra and 45,960 yen for Complete Max (tax extra). In the data embedded in the HTML of Surfshark's pricing page (fetched 2026-12-15), the renewal field reads 12,783 yen for Starter, 16,019 yen for One and 22,491 yen for One+ (excluding tax), and these amounts do not appear in the body of the pricing page (12,451, 15,603 and 18,755 yen in the copy fetched on November 2). That day, under a "limited-time deal" label, Surfshark's 24-month plans with 3 added months came to 8,586 yen for 27 months of Starter or One and 16,146 yen for One+ (excluding tax); in the "Black Friday" sale on November 2, Starter and One were 8,046 yen. NordVPN's first-term prices on its web pricing page could not be read. The Japanese App Store lists 12-month plans at 11,800 and 9,300 yen and 1-month plans at 2,100 and 1,350 yen, without explaining the conditions. Surfshark's 1-month Starter plan is 2,898 yen on the web. Both say they send a notice 30 days before renewal (except 1-month plans), and both say the displayed renewal prices may be subject to A/B price testing.
 :::
 
 | Excl. tax | NordVPN (Basic) | Surfshark (Starter) |
 | --- | --- | --- |
-| One-year renewal | 21,960 yen (1,830 yen a month) | 12,451 yen (about 1,038 yen a month) |
-| One-year renewal, top tier | Complete Max 45,960 yen | One+ 18,755 yen |
-| First term of the long plan (web) | Not read | 8,046 yen for 27 months |
+| One-year renewal | 21,960 yen (1,830 yen a month) | 12,783 yen (about 1,065 yen a month) |
+| One-year renewal, top tier | Complete Max 45,960 yen | One+ 22,491 yen |
+| First term of the long plan (web) | Not read | 8,586 yen for 27 months |
 | Where the renewal amount sits | Fixed per-country table (legal page) | A script-drawn table on another page, and data embedded in the pricing page |
 | Money-back guarantee | 30 days from first purchase | 30 days from first purchase |
 
 Monthly figures are our calculation. Surfshark's renewal amounts are values we read from the embedded data and can change with the time of fetching. NordVPN's App Store amounts are not in the table because the page does not state their tax treatment.
 
 :::guess
-From what could be read, Surfshark costs less at the stage of paying year after year, and the gap between Basic and Starter comes to 9,509 yen a year (our calculation). But the contents differ and the tier names do not line up. On the other hand, NordVPN's fixed table appears easier to verify. Surfshark's amount has moved with the time of fetching, so the reliable moment for a user to learn it is likely to be the pre-renewal email and the account screen.
+From what could be read, Surfshark costs less at the stage of paying year after year, and the gap between Basic and Starter comes to 9,177 yen a year (our calculation). But the contents differ and the tier names do not line up. On the other hand, NordVPN's fixed table appears easier to verify. Surfshark's amount has moved with the time of fetching, so the reliable moment for a user to learn it is likely to be the pre-renewal email and the account screen.
 :::
 
 ## Devices and use from Japan

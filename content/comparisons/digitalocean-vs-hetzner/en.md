@@ -5,15 +5,15 @@ lead: "When an indie developer or small team rents a first server, DigitalOcean 
 slugA: "digitalocean"
 slugB: "hetzner"
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 expires:
-  - date: "2026-11-30"
-    claim: "Hetzner's Cost-Optimized (CX and CAX) plans shown as \"not available,\" and the introductory $0.00/hour price for IPv4 on DigitalOcean v5 Droplets"
+  - date: "2027-01-31"
+    claim: "Hetzner's Cost-Optimized (CX and CAX) showing \"not available\" and DigitalOcean's v5 Droplet IPv4 at the introductory $0.00 an hour (both unchanged on 2026-12-15)"
 sources:
   - label: "DigitalOcean official: Droplet Pricing (plan prices, transfer, per-second billing, FAQ)"
     url: "https://www.digitalocean.com/pricing/droplets"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "DigitalOcean docs: Bandwidth Billing (pooled transfer and overage)"
     url: "https://docs.digitalocean.com/platform/billing/bandwidth/"
     accessedAt: "2026-11-02"
@@ -28,10 +28,10 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Hetzner official: Cloud (overview, locations)"
     url: "https://www.hetzner.com/cloud/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Hetzner official: Cost-Optimized (CX and CAX price list)"
     url: "https://www.hetzner.com/cloud/cost-optimized/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Hetzner official: Regular Performance (CPX price list, traffic by region)"
     url: "https://www.hetzner.com/cloud/regular-performance/"
     accessedAt: "2026-11-02"
@@ -98,7 +98,7 @@ According to Hetzner's pricing pages, cloud servers in the EU include at least 2
 :::
 
 :::fact
-IP addresses are handled differently too. DigitalOcean's pricing FAQ says Bundled Plans include a public IPv4 address at no extra cost, while IPv4 on v5 Droplets is billed as its own line item at an introductory price of currently $0.00 an hour, subject to change under its Terms of Service. Hetzner's docs say cloud servers do not include public IPs; you add them as Primary IPs. IPv6 is free and IPv4 costs €0.50 a month (excl. VAT), and you can create servers without IPv4.
+IP addresses are handled differently too. DigitalOcean's pricing FAQ says Bundled Plans include a public IPv4 address at no extra cost, while IPv4 on v5 Droplets is billed as its own line item at an introductory price of currently $0.00 an hour, subject to change under its Terms of Service (unchanged when checked on 2026-12-15). Hetzner's docs say cloud servers do not include public IPs; you add them as Primary IPs. IPv6 is free and IPv4 costs €0.50 a month (excl. VAT), and you can create servers without IPv4.
 :::
 
 :::guess
@@ -143,7 +143,7 @@ What follows is our reading of the price lists and conditions above. It is not a
 - **Services hosted in the EU that send a lot of data out** (media delivery, downloads, off-site backups) are likely to fit Hetzner's price list. Each EU server includes 20 TB, and overage is listed at €1.00 per TB. DigitalOcean's comparable plans include around 4,000 GiB, with overage at $0.01 per GiB.
 - **Small production servers that need dedicated CPU** come out with a lower figure on Hetzner's CCX13 in every region. DigitalOcean's smallest General Purpose Droplet is $63 with 25 GiB of SSD.
 - **VMs you spin up for minutes and destroy** (CI, testing, short batches) waste less on rounding with DigitalOcean's per-second billing. Hetzner bills a full hour from the moment you create a server.
-- **A throwaway VM where 512 MiB is enough** has its smallest entry point in DigitalOcean's $4 Droplet. Hetzner's smallest class, Cost-Optimized, showed as unavailable to order on November 2, 2026.
+- **A throwaway VM where 512 MiB is enough** has its smallest entry point in DigitalOcean's $4 Droplet. Hetzner's smallest class, Cost-Optimized, showed as unavailable to order on November 2, 2026, and was still unavailable when checked on December 15.
 - **If you want servers near users in the US, UK, Canada, India or Australia,** DigitalOcean has more regions to choose from. Hetzner has two US locations, where shared-vCPU prices are higher than in the EU and traffic starts at 1 TB.
 - **If you want a whole physical server,** Hetzner rents dedicated servers by the month in Germany and Finland. DigitalOcean's pricing page offers Droplets, which are virtual machines.
 - **If you want to be billed in US dollars,** both can do it, but Hetzner's currency is fixed when you create the account. For European businesses paying expenses in euros, a Hetzner EUR account with SEPA direct debit is likely the more natural fit.

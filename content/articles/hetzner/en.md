@@ -6,11 +6,11 @@ lead: "Hetzner's price list has no discounts. No student pricing, no reseller ra
 category: dev-tool
 tags: [cloud, hosting, vps, dedicated-server, data-sovereignty]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 expires:
-  - date: "2026-11-30"
-    claim: "All Cost-Optimized (CX and CAX) plans shown as \"not available\" on the pricing page"
+  - date: "2027-01-31"
+    claim: "Every Cost-Optimized plan (CX and CAX) showing \"not available\" on the pricing pages (unchanged on 2026-12-15)"
   - date: "2027-02-28"
     claim: "Civil engineering for the new Hetzner Campus headquarters scheduled to finish by February 2027 (opening planned for early 2030)"
 serviceUrl: "https://www.hetzner.com/cloud/"
@@ -67,10 +67,10 @@ techStack:
 sources:
   - label: "Hetzner official: Cloud (overview, locations, SLA)"
     url: "https://www.hetzner.com/cloud/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Hetzner official: Cost-Optimized (CX and CAX price list)"
     url: "https://www.hetzner.com/cloud/cost-optimized/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Hetzner official: Regular Performance (CPX price list, traffic by region)"
     url: "https://www.hetzner.com/cloud/regular-performance/"
     accessedAt: "2026-11-02"
@@ -196,7 +196,7 @@ Hetzner's UX puts "rules you can read" ahead of hand-holding. Pricing, billing a
 - **Hourly billing with a monthly cap.** Every plan has an hourly rate and a monthly price cap, and you pay whichever is lower: hourly rate times hours used, or the cap. Hours are rounded up, though, so a server that exists for a few minutes is billed for a full hour; the billing FAQ explains that creating it "placed an additional load on our systems." Billing does not stop when a server is powered off, because its resources stay allocated. To stop paying, Hetzner suggests taking a snapshot and deleting the server.
 - **Included traffic differs sharply by region.** Per the price list, servers in the EU include at least 20 TB of traffic, US servers start at 1 TB and Singapore at 0.5 TB. In the US and Singapore, and for the larger dedicated vCPU plans in the EU, bigger plans include more. Only outgoing traffic is billed. Incoming traffic is free, as is traffic to other Hetzner Cloud servers in the same network zone, over private networks, and to Hetzner dedicated servers or web hosting. Overage is billed in 100 MB blocks, rounded up, and you are notified at 75% and 100% of the included amount — but the docs are explicit that these notifications are not a cap, and overage is billed even if a notification arrives late or not at all.
 - **IPv4 is a separate component.** Cloud servers do not include public IP addresses; you attach and detach them as Primary IPs. IPv6 is free; IPv4 costs €0.50 a month (excl. VAT). The prices on the plan pages are shown including IPv4. You can also create servers with no public IP and only a private network.
-- **It is upfront that you sometimes cannot order.** The general FAQ says a location may have no free capacity, or new server creation may be temporarily restricted for some customers to keep the platform stable. While restricted, you cannot create new servers, rescale, or move servers to other accounts, and the advice is to try again the next day. On November 2, 2026, the pricing pages we checked showed "not available" on every Cost-Optimized plan (CX and CAX), the line that runs on older hardware generations, and the Cost-Optimized card on the overview page read "Currently not available."
+- **It is upfront that you sometimes cannot order.** The general FAQ says a location may have no free capacity, or new server creation may be temporarily restricted for some customers to keep the platform stable. While restricted, you cannot create new servers, rescale, or move servers to other accounts, and the advice is to try again the next day. On November 2, 2026, the pricing pages we checked showed "not available" on every Cost-Optimized plan (CX and CAX), the line that runs on older hardware generations, and the Cost-Optimized card on the overview page read "Currently not available." The display was unchanged when checked on December 15, and the create button on the Cost-Optimized page read "This product is currently unavailable. Please check back later."
 - **Languages and currencies are aimed at Europe and North America.** The site comes in German, English, French and Spanish. An account is billed in euros or US dollars, and the currency cannot be changed after the account is created. Payment is by card (VISA, Mastercard, AMEX, UnionPay), SEPA direct debit (EUR accounts only), bank transfer or PayPal; cryptocurrency is not accepted. At sign-up, Hetzner asks you to avoid VPNs and free email addresses where possible.
 
 :::fact

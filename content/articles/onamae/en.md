@@ -6,13 +6,13 @@ lead: "On Onamae.com's home page, a large \"1 yen\" sits next to .com and .jp. R
 category: dev-tool
 tags: [domains, hosting, small-business, security, subscription]
 publishedAt: "2026-10-11"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-10-11"
 expires:
-  - date: "2026-10-31"
-    claim: "October's 25.50% service maintenance adjustment fee and the renewal table that includes it"
-  - date: "2026-11-30"
-    claim: "The 100% transfer-fee cashback campaign (until 12:00 on November 30)"
+  - date: "2026-12-31"
+    claim: "The 25.50% service maintenance adjustment fee (from 12:00 on October 1; no revision found in the news posts up to December 15) and the renewal price table that includes it"
+  - date: "2027-01-31"
+    claim: "Findings on the unauthorized access to Rental Server (December 12, 2026: the route in, and whether customer data was accessed) and follow-ups on Desktop Cloud's alternative service, compensation and task force"
 serviceUrl: "https://www.onamae.com/"
 # Affiliate link placeholder: Onamae.com runs its affiliate program through two ASPs, A8.net and
 # ValueCommerce (https://www.onamae.com/clever/affiliate/, checked 2026-10-11: register with either
@@ -130,6 +130,27 @@ sources:
   - label: "Onamae.com News: Service maintenance adjustment fee at 25.50% from October 1 (2026-09-25)"
     url: "https://www.onamae.com/news/article/11547"
     accessedAt: "2026-10-11"
+  - label: "Onamae.com News: Apology and notice regarding unauthorized third-party access to Desktop Cloud (2026-10-21)"
+    url: "https://www.onamae.com/news/article/11584"
+    accessedAt: "2026-12-15"
+  - label: "Onamae.com News: On the cyberattack against the Desktop Cloud service (4th report, 2026-10-24)"
+    url: "https://www.onamae.com/news/article/11598"
+    accessedAt: "2026-12-15"
+  - label: "Onamae.com News: [All services] Service maintenance (2026-10-24, addendum November 13)"
+    url: "https://www.onamae.com/news/article/11600"
+    accessedAt: "2026-12-15"
+  - label: "Onamae.com News: Current response to the unauthorized access to Desktop Cloud (15th report, 2026-10-29)"
+    url: "https://www.onamae.com/news/article/11623"
+    accessedAt: "2026-12-15"
+  - label: "Onamae.com News: Orders resumed, and an apology for the long suspension (2026-11-13)"
+    url: "https://www.onamae.com/news/article/11652"
+    accessedAt: "2026-12-15"
+  - label: "Onamae.com News: Joint establishment of a Desktop Cloud governance review task force (2026-11-27)"
+    url: "https://www.onamae.com/news/article/11677"
+    accessedAt: "2026-12-15"
+  - label: "Onamae.com News: [Onamae.com Rental Server] Report of unauthorized access and service resumption (2026-12-15)"
+    url: "https://www.onamae.com/news/article/11709"
+    accessedAt: "2026-12-15"
   - label: "Onamae.com News: Service maintenance adjustment fee at 26.25% from September 1 (2026-08-25)"
     url: "https://www.onamae.com/news/article/11506"
     accessedAt: "2026-10-11"
@@ -182,7 +203,7 @@ According to the notice under the Specified Commercial Transactions Act (as of 2
 :::
 
 :::fact
-According to the price list and the home page (checked 2026-10-11, tax included), registering .com or .net costs one yen, limited to "one per person," and 750 yen applies to the second and later ones and to anyone who has bought one for one yen before. The same one-yen terms cover 24 items, including .jp in roman letters (1,860 yen from the second), .jp in Japanese (1,160 yen), .org (860 yen), .shop (280 yen), .xyz (220 yen), .online (60 yen) and .tokyo (80 yen). According to the renewal price page, a one-year renewal costs 1,408 yen for .com, 1,628 yen for .net, 3,124 yen for .jp and 7,678 yen for .co.jp (all for customers holding four domains or fewer, that is, the base price on the renewal price page without the discounts labeled "5個以上保有の方" (holders of five or more) and so on), and according to the price list a .com transfer costs 1,012 yen. From 12:00 on October 1, 2026, a 25.50% "service maintenance adjustment fee" is added to the displayed prices for domains (including options). Domains can be paid for by credit card, bank transfer or convenience store, and according to the Specified Commercial Transactions Act notice convenience store payment carries a fee of 165 yen. Whois privacy costs 1,078 yen a year per domain and is free when ordered together with a new registration. Ordering a rental server at the same time makes domain registration one yen, and the first domain, if it is one of the eligible domains such as .com and .jp, renews free while the server is in use (if the server is cancelled within 12 months of a free renewal, the actual renewal fee is charged). For a second domain, free renewal applies only to a .com registered within the validity period of a coupon worth the .com registration fee, sent the following month, and added to the server; using the coupon on anything other than .com does not qualify. The rental server RS plan costs 2,398 yen a month, with the first month free and no setup fee.
+According to the price list and the home page (checked 2026-10-11, tax included), registering .com or .net costs one yen, limited to "one per person," and 750 yen applies to the second and later ones and to anyone who has bought one for one yen before. The same one-yen terms cover 24 items, including .jp in roman letters (1,860 yen from the second), .jp in Japanese (1,160 yen), .org (860 yen), .shop (280 yen), .xyz (220 yen), .online (60 yen) and .tokyo (80 yen). According to the renewal price page, a one-year renewal costs 1,408 yen for .com, 1,628 yen for .net, 3,124 yen for .jp and 7,678 yen for .co.jp (all for customers holding four domains or fewer, that is, the base price on the renewal price page without the discounts labeled "5個以上保有の方" (holders of five or more) and so on), and according to the price list a .com transfer costs 1,012 yen. From 12:00 on October 1, 2026, a 25.50% "service maintenance adjustment fee" is added to the displayed prices for domains (including options); this site found no later revision of the rate in the news list up to December 15. Domains can be paid for by credit card, bank transfer or convenience store, and according to the Specified Commercial Transactions Act notice convenience store payment carries a fee of 165 yen. Whois privacy costs 1,078 yen a year per domain and is free when ordered together with a new registration. Ordering a rental server at the same time makes domain registration one yen, and the first domain, if it is one of the eligible domains such as .com and .jp, renews free while the server is in use (if the server is cancelled within 12 months of a free renewal, the actual renewal fee is charged). For a second domain, free renewal applies only to a .com registered within the validity period of a coupon worth the .com registration fee, sent the following month, and added to the server; using the coupon on anything other than .com does not qualify. The rental server RS plan costs 2,398 yen a month, with the first month free and no setup fee.
 :::
 
 :::pull
@@ -221,7 +242,7 @@ www.onamae.com sits behind Cloudflare, and among the pages this site requested, 
 ## One yen in year one, and a year two that moves with holdings and exchange rates
 
 :::fact
-According to the renewal price page (checked 2026-10-11, tax included), one-year renewal prices fall in four tiers by the number of domains held: .com costs 1,408 yen for four or fewer, 1,375 yen for five or more, 1,342 yen for 11 or more and 1,287 yen for 31 or more. .net and .org go from 1,628 yen down to 1,507 yen, .jp from 3,124 yen to 3,091 yen, and .co.jp from 7,678 yen to 4,125 yen. .xyz (2,013 yen), .shop (6,688 yen) and .online (5,040 yen) have no tiers. The transfer campaign page (checked 2026-11-02) says that from 12:00 on October 30 to 12:00 on November 30, 2026, transferring .com, .net or general-use and prefecture-type .jp domains from a domestic provider earns a 100% cashback of the transfer fee and a two-year extension of the expiry date (one year on completion and one more the following month; for .jp, only the extension granted the following month; paid by credit card, up to 10 domains per person during the period; the previous run until October 30 offered three years), and it tells "those holding 31 or more domains" that renewal costs get cheaper as the count grows. On the service maintenance adjustment fee added to these prices, the September 4, 2026 news post says that "in view of the surge in various prices," it has been charged temporarily since February 1, 2023. The home page notes that the rate "differs every month," and the news posts set it at 27.00% from 12:00 on August 3, 2026, 26.25% from 12:00 on September 1 and 25.50% from 12:00 on October 1, all naming "fluctuations in exchange rates" as the main factor and stating that charges incurred between 0:00 and 12:00 on the day of a change are calculated at the previous rate.
+According to the renewal price page (checked 2026-10-11, tax included), one-year renewal prices fall in four tiers by the number of domains held: .com costs 1,408 yen for four or fewer, 1,375 yen for five or more, 1,342 yen for 11 or more and 1,287 yen for 31 or more. .net and .org go from 1,628 yen down to 1,507 yen, .jp from 3,124 yen to 3,091 yen, and .co.jp from 7,678 yen to 4,125 yen. .xyz (2,013 yen), .shop (6,688 yen) and .online (5,040 yen) have no tiers. The transfer campaign page (checked 2026-11-02) says that from 12:00 on October 30 to 12:00 on November 30, 2026, transferring .com, .net or general-use and prefecture-type .jp domains from a domestic provider earns a 100% cashback of the transfer fee and a two-year extension of the expiry date (one year on completion and one more the following month; for .jp, only the extension granted the following month; paid by credit card, up to 10 domains per person during the period; the previous run until October 30 offered three years), and it told "those holding 31 or more domains" that renewal costs get cheaper as the count grows. Until 16:00 on November 13 within that period, as described below, transfers to Onamae.com were not being accepted at all. On the service maintenance adjustment fee added to these prices, the September 4, 2026 news post says that "in view of the surge in various prices," it has been charged temporarily since February 1, 2023. The home page notes that the rate "differs every month," and the news posts set it at 27.00% from 12:00 on August 3, 2026, 26.25% from 12:00 on September 1 and 25.50% from 12:00 on October 1, all naming "fluctuations in exchange rates" as the main factor and stating that charges incurred between 0:00 and 12:00 on the day of a change are calculated at the previous rate.
 :::
 
 | Domain (tax included) | First registration | Second and later | One-year renewal (four or fewer held) | Transfer | Renewal with the 25.50% surcharge |
@@ -238,6 +259,20 @@ In the rightmost column, .xyz, .shop and .online show the price list's "include 
 
 :::guess
 There are 24 one-yen items, and even a domain like .online, whose second and later registrations cost 60 yen, renews at 5,040 yen a year. This appears to be a design that gathers members and domains with a cheap first year and recovers the cost through renewals from year two onward. Renewal prices that fall in four tiers by the number of domains held, together with the transfer pitch aimed at holders of 31 or more, read as an effort to gather businesses that hold domains in bulk and keep them from leaving. That the gap between four or fewer and 31 or more held exceeds 3,500 yen for .co.jp presumably also reflects pricing with web production firms and others managing many domains in mind. The service maintenance adjustment fee, though described as "temporary," has continued since February 2023 and is revised every month with exchange rate fluctuations as the main factor. It presumably passes changes in procurement costs, which appear to be priced in foreign currencies, on to customers without rewriting the listed prices; because the price list's default view shows amounts without the fee, comparisons that quote only the table's numbers appear to need care about the gap with the amount actually paid.
+:::
+
+## Autumn 2026: unauthorized access and suspended orders
+
+:::fact
+According to Onamae.com's news posts (checked 2026-12-15, as are the following), on October 20, 2026 it confirmed that a third party had placed an unauthorized program in some server environments of "お名前.com デスクトップクラウド" (Onamae.com Desktop Cloud), which rents out Windows desktop environments, and put the number of servers possibly affected at 26,739. It began stopping the servers of every plan from 4:00 on October 21, and its fourth report on October 24 said the service's system had a security problem, that it had confirmed unauthorized access and that customer information had been taken out, and that some customers had reported transactions they did not recognize in their trading accounts. The same report promised a flat 5,000 yen of consolation money to every current customer, an alternative service on an independent cloud platform, free for six months, instead of restarting the compromised platform as it was, and compensation for realized losses from transactions the company recognizes as caused by the unauthorized access. On October 28 it set up the "GMOサイバー犯罪撲滅・懸賞金" (GMO cybercrime bounty) with rewards of up to 1 million US dollars in total for information leading to the culprits, and on November 27 it announced a jointly established task force to review governance.
+:::
+
+:::fact
+The effects reached domain orders as well. From 13:40 on October 24, procedures related to ordering were stopped across all Onamae.com services as maintenance; new orders through the API resumed around 13:35 on November 5, and new domain registrations, transfers to Onamae.com and orders for Rental Server Basic and other services resumed at 16:00 on November 13. That day's post explained that orders had been stopped after the unauthorized access to Desktop Cloud to carry out security checks and preventive measures, and apologized for the long suspension of new domain and rental server orders (an addendum says rental server orders were stopped again from 18:00 on November 14). A December 15 post says that on December 12 a third party gained unauthorized access to some web servers of "お名前.com レンタルサーバー" (Onamae.com Rental Server), that all web servers were stopped from around 13:20 on December 13, and that from the evening of December 15 service would resume in stages on newly built environments restored from backups taken before 19:50 on December 12, when the access was detected. It says no traces of unauthorized access to the mail servers and no leak of personal information it holds have been confirmed, while the route and cause of the intrusion, and whether and how far data on customers' web and database servers was accessed, are still under investigation.
+:::
+
+:::guess
+That a registrar claiming the No. 1 share in Japan stopped taking new domain registrations and transfers for about three weeks after an intrusion into a desktop service with little to do with domains appears to suggest that its design, with ordering and member accounts shared across all services, widened the scope of the checks.
 :::
 
 ## Business model

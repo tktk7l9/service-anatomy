@@ -6,7 +6,7 @@ lead: "「手軽な質問と数時間の自律コーディングが、利用者�
 category: dev-tool
 tags: [ai, developer-tools, code-assistant, coding-agent, github, usage-based-pricing]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 serviceUrl: "https://github.com/features/copilot"
 vendor: "GitHub, Inc.（Microsoft傘下）"
@@ -129,7 +129,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "GitHub公式ドキュメント: About GitHub Copilot Fusion"
     url: "https://docs.github.com/en/copilot/concepts/models/copilot-fusion"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "GitHub Changelog: Route and orchestrate models with GitHub Copilot Fusion（2026-10-28）"
     url: "https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion/"
     accessedAt: "2026-11-02"
@@ -173,10 +173,10 @@ sources:
     url: "https://github.com/microsoft/vscode-copilot-chat"
     accessedAt: "2026-11-02"
 expires:
-  - date: "2026-11-30"
-    claim: "有料プランのCopilot Fusionのモデル費用30%割引（2026年11月30日まで）。終了後の扱いを確認する"
   - date: "2026-12-31"
     claim: "Pro・Pro+・Maxのフレックス枠（500・3,100・10,000クレジット）。可変とされているので現在の枠を確認する"
+  - date: "2026-12-31"
+    claim: "有料プランのCopilot Fusionのモデル費用30%割引（11月30日までから12月31日までに延長、2026-12-15確認）。終了後の扱いを確認する"
   - date: "2027-03-31"
     claim: "GitHubのAzureマルチリージョン展開への移行（来年初めに完了見込み）。完了したかを確認する"
 ---
@@ -249,7 +249,7 @@ CopilotのUXの論点は、画面の出来よりも、利用者がコストを�
 :::
 
 :::fact
-Copilot Fusionは2026年10月28日に一般提供となった。ドキュメントは「ランタイムのモデルルーター兼オーケストレーター」と説明し、プロンプトごとに3つの実行パターンから選ぶ。1つのモデルが完結させるSingle、効率のよいモデルの下書きを判定役が受け入れるか強いモデルへ回すCascade、下書きを複数モデルが並行して批評し元のモデルが直すCritiqueである。努力量はStandard・High・Maxで、HighとMaxはFree・Student・Proには含まれない。Fusion自体の料金はなく、使ったモデルごとの標準料金を払う。有料プランには2026年11月30日までモデル費用の30%割引がある。下書きを捨てても、その下書きがすでに加えたファイル変更は元に戻らないと注意書きがある。
+Copilot Fusionは2026年10月28日に一般提供となった。ドキュメントは「ランタイムのモデルルーター兼オーケストレーター」と説明し、プロンプトごとに3つの実行パターンから選ぶ。1つのモデルが完結させるSingle、効率のよいモデルの下書きを判定役が受け入れるか強いモデルへ回すCascade、下書きを複数モデルが並行して批評し元のモデルが直すCritiqueである。努力量はStandard・High・Maxで、HighとMaxはFree・Student・Proには含まれない。Fusion自体の料金はなく、使ったモデルごとの標準料金を払う。有料プランにはモデル費用の30%割引があり、期限は当初の2026年11月30日から12月31日に延びた（2026-12-15確認）。下書きを捨てても、その下書きがすでに加えたファイル変更は元に戻らないと注意書きがある。
 
 GitHubのChangelogは、Fusion MaxがArtificial AnalysisのCoding Agent Indexで60点を記録し、Opus 5.5 MaxのClaude Codeとの差は2点以内で、タスクあたりの平均API費用はおよそ半分、時間は約40%短いと書いている。Nadella CEOは決算説明会（2026年10月28日）で、フロンティア級の品質を「最大40%速く、最大77%低いコストで」提供すると述べた。どちらも提供元の数字で、Changelogのページには測定方法の詳細はない。
 :::

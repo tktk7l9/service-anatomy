@@ -5,15 +5,15 @@ lead: "個人開発者や小さなチームが最初の1台を借りるとき、
 slugA: "digitalocean"
 slugB: "hetzner"
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 expires:
-  - date: "2026-11-30"
-    claim: "HetznerのCost-Optimized（CX・CAX）が「not available」表示で、DigitalOceanのv5 DropletのIPv4が導入価格の0.00ドル/時である状態"
+  - date: "2027-01-31"
+    claim: "HetznerのCost-Optimized（CX・CAX）が「not available」表示で、DigitalOceanのv5 DropletのIPv4が導入価格の0.00ドル/時である状態（2026-12-15の確認でも同じ）"
 sources:
   - label: "DigitalOcean公式: Droplet Pricing（プランごとの価格・転送量・秒課金・FAQ）"
     url: "https://www.digitalocean.com/pricing/droplets"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "DigitalOceanドキュメント: Bandwidth Billing（転送量の合算と超過料金）"
     url: "https://docs.digitalocean.com/platform/billing/bandwidth/"
     accessedAt: "2026-11-02"
@@ -28,10 +28,10 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Hetzner公式: Cloud（クラウドの概要・ロケーション）"
     url: "https://www.hetzner.com/cloud/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Hetzner公式: Cost-Optimized（CX・CAXの料金表）"
     url: "https://www.hetzner.com/cloud/cost-optimized/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Hetzner公式: Regular Performance（CPXの料金表・地域別の転送量）"
     url: "https://www.hetzner.com/cloud/regular-performance/"
     accessedAt: "2026-11-02"
@@ -98,7 +98,7 @@ Hetznerの料金ページによれば、EUのクラウドサーバーには少�
 :::
 
 :::fact
-IPアドレスの扱いも違う。DigitalOceanの料金ページのFAQによれば、Bundledプランには公開IPv4が追加料金なしで含まれ、v5 DropletのIPv4は別の明細行になり、その導入価格は現在1時間0.00ドルだが、利用規約に従って変更されうると書かれている。Hetznerのドキュメントによれば、クラウドサーバーには公開IPが含まれず、Primary IPとして付ける。IPv6は無料、IPv4は月0.50ユーロ（税別）で、IPv4を付けずにサーバーを作ることもできる。
+IPアドレスの扱いも違う。DigitalOceanの料金ページのFAQによれば、Bundledプランには公開IPv4が追加料金なしで含まれ、v5 DropletのIPv4は別の明細行になり、その導入価格は現在1時間0.00ドルだが、利用規約に従って変更されうると書かれている（2026-12-15の確認でも同じ記載）。Hetznerのドキュメントによれば、クラウドサーバーには公開IPが含まれず、Primary IPとして付ける。IPv6は無料、IPv4は月0.50ユーロ（税別）で、IPv4を付けずにサーバーを作ることもできる。
 :::
 
 :::guess
@@ -143,7 +143,7 @@ Hetznerの価格の考え方を説明する公式ドキュメントは、値段�
 - **EUに置き、送信量が大きいサービス**（配信、ダウンロード、外部へのバックアップ）は、Hetznerの料金表が当てはまりやすいとみられる。EUでは1台に20TBが含まれ、超過も1TBあたり1.00ユーロと表示されている。DigitalOceanは同じ形のプランで4,000GiB前後で、超過は1GiBあたり0.01ドルになる。
 - **CPUを専有したい本番の小さなサーバー**は、どの地域でもHetznerのCCX13の数字が小さい。DigitalOceanのGeneral Purposeの最小構成は63ドルで、SSDは25GiBだ。
 - **数分だけ立てて消す使い方**（CI、検証、短いバッチ）は、秒課金のDigitalOceanのほうが端数の無駄が出にくい。Hetznerは作った時点で1時間分かかる。
-- **512MiBで足りる試し用のVM**は、DigitalOceanの月4ドルが最も小さい入口になる。Hetznerの最小クラスであるCost-Optimizedは、2026年11月2日時点で注文できない表示だった。
+- **512MiBで足りる試し用のVM**は、DigitalOceanの月4ドルが最も小さい入口になる。Hetznerの最小クラスであるCost-Optimizedは、2026年11月2日時点で注文できない表示で、12月15日の確認でも変わっていなかった。
 - **米国・英国・カナダ・インド・オーストラリアの利用者の近くに置きたい場合**は、DigitalOceanのほうがリージョンの選択肢が多い。Hetznerの米国拠点は2か所で、共有vCPUの価格はEUより高く、転送量も1TBからだ。
 - **物理サーバーを丸ごと借りたい場合**は、Hetznerがドイツとフィンランドで専用サーバーを月額で貸している。DigitalOceanの料金ページが案内するのは仮想マシンのDropletだ。
 - **請求を米ドルに統一したい場合**はどちらも可能だが、Hetznerはアカウント作成時に選んだ通貨を後から変えられない。ユーロで経費を払う欧州の事業者には、SEPA引き落としが使えるHetznerのユーロ建てアカウントが合いやすいとみられる。

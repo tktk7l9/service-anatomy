@@ -1,18 +1,18 @@
 ---
 service: "Mailchimp"
 title: "Bought for $12 Billion, Moved From Growing to Earning — Dissecting Mailchimp, Which Makes $1.27 Billion at a 47.5% Margin on a Price List That Counts Even Unsubscribed Contacts"
-description: "Mailchimp is the email marketing platform founded in Atlanta in 2001 and bought by Intuit for about $12 billion in 2021. Its price depends on how many contacts you store, and unsubscribed people count. In Intuit's fiscal 2026 disclosures, revenue was $1.272 billion, down 1%, and segment operating income was $604 million, a 47.5% margin. Since August 2026 it has been a separate reportable segment, with fiscal 2027 revenue guided flat to down 1% and higher effective prices expected to offset increased churn. From the official pricing data, help center, developer docs, Intuit's results and Investor Day material, and our own header observations, we dissect the contact-based meter, how Omnivore and domain authentication guard delivery, the Transactional product that still carries the Mandrill name, and a management agenda now titled 'Monetize the base'."
+description: "Mailchimp is the email marketing platform founded in Atlanta in 2001 and bought by Intuit for about $12 billion in 2021. Its price depends on how many contacts you store, and unsubscribed people count. In Intuit's fiscal 2026 disclosures, revenue was $1.272 billion, down 1%, and segment operating income was $604 million, a 47.5% margin. Since August 2026 it has been a separate reportable segment, with fiscal 2027 revenue guided flat to down 1% and higher effective prices expected to offset increased churn, and on November 19 Intuit announced an agreement to sell it to Bending Spoons for about $3.68 billion. From the official pricing data, help center, developer docs, Intuit's results and Investor Day material, and our own header observations, we dissect the contact-based meter, how Omnivore and domain authentication guard delivery, the Transactional product that still carries the Mandrill name, and a management agenda now titled 'Monetize the base'."
 lead: "Mailchimp's help center says the contact count that sets your monthly price includes people who have unsubscribed. In 2021 Intuit paid about $12 billion for this company and said it would sit at the center of small business growth. Five years later, in 2026, the heading in Intuit's investor material reads 'Managing Mailchimp for stable top line and improved profitability'. Revenue is flat and the margin is 47.5%. Using only public information, the price list, the delivery machinery, the developer APIs and the financial disclosures, we look at where that change shows up in the product."
 category: saas
 tags: [email-marketing, marketing-automation, saas, intuit, transactional-email, deliverability]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 expires:
-  - date: "2026-11-19"
-    claim: "Intuit's fiscal 2027 Mailchimp revenue guidance ($1,256 million to $1,266 million), which the first-quarter results on November 19 may update"
   - date: "2026-12-31"
     claim: "Mailchimp's limited-time offers (15% off the first 12 months at 10,000+ contacts, the 14-day free trial, generative AI at no additional cost, 50% off Transactional at 1M+ emails for 12 months), none of which states an end date"
+  - date: "2027-03-31"
+    claim: "Whether the sale from Intuit to Bending Spoons (expected to close early in 2027) has closed, and what happens to pricing, the brand and Intuit's disclosures afterward"
 serviceUrl: "https://mailchimp.com/"
 # Affiliate link placeholder: Mailchimp & Co (https://mailchimp.com/andco/, checked 2026-11-02) is a
 # free program for agencies and freelancers. The page says members can "earn commission", and the
@@ -187,6 +187,9 @@ sources:
   - label: "Intuit IR: Fourth Quarter and Full Year Fiscal 2026 Results (2026-08-25)"
     url: "https://investors.intuit.com/news-events/press-releases/detail/1320/intuit-reports-fourth-quarter-and-full-year-fiscal-2026-results-sets-fiscal-2027-guidance"
     accessedAt: "2026-11-02"
+  - label: "Intuit: First-quarter fiscal 2027 results and agreement to sell Mailchimp to Bending Spoons (2026-11-19)"
+    url: "https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons"
+    accessedAt: "2026-12-15"
   - label: "Intuit IR: Q4 FY26 Earnings Script (2026-08-25)"
     url: "https://investors.intuit.com/_assets/_622200c7c84d6028edc9773ada09f18b/intuit/db/946/10378/webcast_transcript/Q4+FY26+Earnings+Script.pdf"
     accessedAt: "2026-11-02"
@@ -296,13 +299,13 @@ Intuit's September 17, 2026 Investor Day material and the accompanying fact shee
 | 2026 | $1.272 billion | $604 million | 47% | $1,278 |
 
 :::fact
-The August 25, 2026 results say Intuit began managing Mailchimp as a separate operating segment from Global Business Solutions on August 1, 2026, and will report it separately from fiscal 2027. Fiscal 2027 revenue guidance is $1,256 million to $1,266 million, down 1% to flat. The earnings script says fourth-quarter revenue was down slightly and that in fiscal 2027 higher effective prices should offset increased churn, adding that the focus is on maximizing its value and delivering strong profitability. Investor Day lists fiscal 2027 priorities as dedicated accountability through standalone reporting, "Monetize the base" (conversion, expansion, value-based pricing and retention of high-value customers), and go-to-market spend governed by unit economics to expand margin and cash. Another slide cites 9% growth in high-value new bookings MRR from Sales-Assisted Mid Market, and 35% growth in SMS paid customers, who spend 11% more on average. The next results are scheduled for November 19, 2026.
+The August 25, 2026 results say Intuit began managing Mailchimp as a separate operating segment from Global Business Solutions on August 1, 2026, and will report it separately from fiscal 2027. Fiscal 2027 revenue guidance is $1,256 million to $1,266 million, down 1% to flat. The earnings script says fourth-quarter revenue was down slightly and that in fiscal 2027 higher effective prices should offset increased churn, adding that the focus is on maximizing its value and delivering strong profitability. Investor Day lists fiscal 2027 priorities as dedicated accountability through standalone reporting, "Monetize the base" (conversion, expansion, value-based pricing and retention of high-value customers), and go-to-market spend governed by unit economics to expand margin and cash. Another slide cites 9% growth in high-value new bookings MRR from Sales-Assisted Mid Market, and 35% growth in SMS paid customers, who spend 11% more on average. According to the first-quarter results (August to October 2026) released on November 19, Mailchimp revenue was $313 million, down 1% year on year, and the fiscal 2027 revenue guidance stayed at $1.256 billion to $1.266 billion. In the same release Intuit announced a definitive agreement to sell Mailchimp to Bending Spoons for about $3.68 billion ($3.31 billion in cash and $368 million in Bending Spoons stock). The deal is expected to close early in calendar 2027, subject to regulatory approvals and other conditions; Intuit plans to use the cash to buy back its shares within fiscal 2027, and its guidance excludes the sale. It says the sale sharpens its focus on an AI-driven strategy covering everything from winning customers to getting paid.
 :::
 
 :::guess
 Dividing revenue by ARPC gives an average of roughly 1 million customers in fiscal 2026, above the 800,000 paid customers cited in 2021. Most of the 11 million to 14 million in official copy therefore appears to be unpaid or past users. Flat ARPC alongside flat revenue suggests inflow and outflow are not changing much, with price increases cancelled out by churn. Intuit's "higher effective prices offset increased churn" seems to say exactly that.
 
-It is too early to call this a failure, though. A business that grew 20% in 2020 has stopped growing, but it earns over $600 million in segment profit, and the value of connecting it to QuickBooks, the point of the deal, cannot be measured by this segment alone. The vision of covering everything from finding customers to getting paid was repeated in the January 2025 leadership announcement. Even so, the 2026 language has clearly shifted from investing to recovering. The $12 billion price is about 9.4 times the $1.272 billion in revenue. If management's focus moves from growth to cash, the question becomes a race between the size of price increases and the speed of churn.
+It is too early to call this a failure, though. A business that grew 20% in 2020 has stopped growing, but it earns over $600 million in segment profit, and the value of connecting it to QuickBooks, the point of the deal, cannot be measured by this segment alone. The vision of covering everything from finding customers to getting paid was repeated in the January 2025 leadership announcement. Even so, the 2026 language has clearly shifted from investing to recovering. The $12 billion price is about 9.4 times the $1.272 billion in revenue. The roughly $3.68 billion sale price is about 30% of the purchase price and about 2.9 times fiscal 2026 revenue (this site's calculation). If management's focus moves from growth to cash, the question becomes a race between the size of price increases and the speed of churn.
 :::
 
 ## Business model
@@ -319,4 +322,4 @@ A contact-based price list raises revenue automatically as lists grow, and count
 The reputation safeguards also fit the model. On shared sending infrastructure, one bad sender can lower delivery for everyone, so Omnivore and the authentication requirements protect users and, at the same time, are a cost of protecting delivery quality, the thing being sold.
 :::
 
-Mailchimp started as an email tool for small shops and, after a $12 billion acquisition, has become a mature business with a 47.5% margin. A meter that runs on contacts and safeguards that stop sends before they go are strengths built over 25 years. The open question, under a policy of earning from the base, is how far prices can rise before customers leave. The answer will appear quarter by quarter in the fiscal 2027 disclosures of a newly standalone segment.
+Mailchimp started as an email tool for small shops and, after a $12 billion acquisition, has become a mature business with a 47.5% margin. A meter that runs on contacts and safeguards that stop sends before they go are strengths built over 25 years. The open question, under a policy of earning from the base, is how far prices can rise before customers leave. Before showing the answer in its own disclosures, Intuit chose in November 2026 to sell it to Bending Spoons for about 30% of what it paid. The answer will come from the next owner.

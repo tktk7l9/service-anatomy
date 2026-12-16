@@ -5,15 +5,15 @@ lead: "When you build a website without code, Studio and Webflow are both on the
 slugA: "studio"
 slugB: "webflow"
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 expires:
-  - date: "2026-11-15"
-    claim: "Follow-ups to Studio's October 2026 unauthorized access (affected counts, secondary damage, cause and prevention measures)"
   - date: "2026-12-31"
     claim: "The availability status of Studio.Drop (closed beta) and Source by Webflow (limited research preview)"
   - date: "2027-01-31"
     claim: "Studio's plan to end the switch back from the new hosting base to the old one around the end of January 2027"
+  - date: "2027-03-31"
+    claim: "Further follow-ups on Studio's October 2026 unauthorized access, and the outside vulnerability assessments planned twice a year from 2027"
 sources:
   - label: "Studio: Pricing"
     url: "https://studio.design/ja/pricing"
@@ -80,7 +80,10 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Studio: Unauthorized access information portal"
     url: "https://studio.design/ja/security/notice/2026-10-incident"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
+  - label: "Studio official: Report of findings on the information leak from unauthorized access (2026-12-09, Japanese)"
+    url: "https://studio.design/ja/whats-new/unauthorized-access-2026-10-report"
+    accessedAt: "2026-12-15"
   - label: "Studio: Apology and requests on the unauthorized access (first report, 2026-10-16)"
     url: "https://studio.design/ja/whats-new/unauthorized-access-2026-10"
     accessedAt: "2026-11-02"
@@ -190,11 +193,11 @@ Studio's security page describes a Google Cloud setup across Tokyo and Iowa regi
 :::
 
 :::fact
-On October 16, 2026, Studio disclosed that a third party had gained unauthorized access to its cloud environment and that, for all users, account data, design and CMS content, form submissions, API keys for outside services and more may have been exposed. It says it has not confirmed that anything was actually taken but is treating it as taken. The vulnerability has been fixed; as of our reading on 2026-11-02, the counts, the secondary-damage findings, and the cause and prevention measures were still to come. We did not research past security incidents at Webflow for this comparison, so this is not a like-for-like judgment of the two.
+On October 16, 2026, Studio disclosed that a third party had gained unauthorized access to its cloud environment and that, for all users, account data, design and CMS content, form submissions, API keys for outside services and more may have been exposed. It says it has not confirmed that anything was actually taken but is treating it as taken. The vulnerability has been fixed, and its December 9 findings (read 2026-12-15) put the registered users whose data may have been exposed at 947,355 including those who had left, and explain the cause as a vulnerability in a mechanism relaying requests to outside services, over-broad permissions on the credentials obtained, and insufficient monitoring. As secondary damage it found, for one customer, that data in a connected outside service may have been viewed, and nothing else. We did not research past security incidents at Webflow for this comparison, so this is not a like-for-like judgment of the two.
 :::
 
 :::guess
-Whichever you choose, collecting personal data through forms means the responses are stored in the service provider's environment. In Studio's case, responses sent while saving was disabled and external embeds such as Google Forms were said to be out of scope. For a site that handles a lot of personal data, it may be worth considering not storing responses, or using a dedicated form service, on either platform. Existing Studio users should confirm they have changed passwords and API keys as the official guidance asks. Anyone choosing now would do well to include the cause and prevention measures, once published, in their decision.
+Whichever you choose, collecting personal data through forms means the responses are stored in the service provider's environment. In Studio's case, responses sent while saving was disabled and external embeds such as Google Forms were said to be out of scope. For a site that handles a lot of personal data, it may be worth considering not storing responses, or using a dedicated form service, on either platform. Existing Studio users should confirm they have changed passwords and API keys as the official guidance asks. Anyone choosing now would do well to include the cause and prevention measures set out in December (minimized permissions, stronger monitoring, two-factor login, and outside assessments twice a year from 2027) in their decision.
 :::
 
 ## Which fits whom

@@ -5,7 +5,7 @@ lead: "AIコーディングツールを選ぶとき、かつての比較軸は�
 slugA: "cursor"
 slugB: "github-copilot"
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-15"
 lastVerified: "2026-11-02"
 sources:
   - label: "Cursor公式: Pricing（X Subscriptionのプランと価格）"
@@ -13,7 +13,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Cursor公式ドキュメント: Models & Pricing"
     url: "https://cursor.com/docs/models-and-pricing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "Cursor公式ドキュメント: Legacy Cursor plans（旧プランと対応表）"
     url: "https://cursor.com/docs/account/pricing/legacy-cursor-plans"
     accessedAt: "2026-11-02"
@@ -40,7 +40,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Cursor公式ブログ一覧（2026-08-14 Cursor is now a part of SpaceX）"
     url: "https://cursor.com/blog"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "CNBC: OpenAIがCursorへのモデル提供を終了すると発表（2026-08-29）"
     url: "https://www.cnbc.com/2026/08/29/openai-cursor-spacex-model-access.html"
     accessedAt: "2026-11-02"
@@ -58,7 +58,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "GitHub公式ドキュメント: About GitHub Copilot Fusion"
     url: "https://docs.github.com/en/copilot/concepts/models/copilot-fusion"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-15"
   - label: "GitHub公式ドキュメント: About Copilot cloud agent"
     url: "https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent"
     accessedAt: "2026-11-02"
@@ -96,12 +96,12 @@ sources:
     url: "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4"
     accessedAt: "2026-11-02"
 expires:
-  - date: "2026-11-12"
-    claim: "OpenAIが提案したCursor経由のモデル提供の終了日（2026年11月12日）。実際に止まったか、CursorのモデルでOpenAIの掲載がどうなったかを確認する"
-  - date: "2026-11-30"
-    claim: "CopilotのFusionのモデル費用30%割引（2026年11月30日まで）。終了後の扱いを確認する"
   - date: "2026-12-31"
     claim: "CopilotのPro・Pro+・Maxのフレックス枠は可変とされている。現在の枠と比較表を確認する"
+  - date: "2026-12-31"
+    claim: "CopilotのFusionのモデル費用30%割引（12月31日までに延長）。終了後の扱いを確認する"
+  - date: "2027-01-31"
+    claim: "CursorのドキュメントにOpenAIのモデル（GPT-6系）が載り続けているか。OpenAIが提案した11月12日の終了日のあとの扱いと、両社の協議の結果"
 ---
 
 [Cursor](/ja/articles/cursor)と[GitHub Copilot](/ja/articles/github-copilot)は、同じ棚に並べて比べられることが多い。ただし2026年に入って、両方の料金表が別の形へ作り変えられた。Copilotは6月に、リクエスト数からトークンへ課金の単位を移した。Cursorは10月に、新規の顧客にはGrokとXと同じ購読を販売する形になった。この記事は、両社の公式ページを2026年11月2日に読み、書かれている数字と条件を並べる。当サイトは両製品を長期間使い込んだ体験を書いているのではなく、公開されている料金表とドキュメントを突き合わせている。料金はこの数か月で大きく動いているので、契約の前に必ず公式ページを確認してほしい。
@@ -157,11 +157,11 @@ Cursorの自社枠のモデルの単価は、週次の枠を超えた場合に�
 :::fact
 Cursorのドキュメントによれば、Autoには費用重視のCost、バランスのBalance、知能重視のIntelligenceの3つがあり、個人プランはCostだけを持つ。Costは、どのモデルが応答しても自社枠のリクエストとして週次の枠から差し引かれる。TeamsとEnterpriseのCursor Routerは他社モデルも選ぶことがあり、その場合は前払いクレジットで支払う。
 
-CopilotのFusionは、Single・Cascade・Critiqueの実行パターンをプロンプトごとに選び、StandardとHighとMaxの努力量を選べる。HighとMaxはPro+以上である。使ったモデルごとの標準料金を払い、2026年11月30日までは有料プランに30%の割引がある。Free・Studentは自動選択のみで、モデルは自分で選べない。Copilotのモデルの範囲はプランによって異なり、Claude Opus 5.5やGPT-5.6 SolはPro+以上である。
+CopilotのFusionは、Single・Cascade・Critiqueの実行パターンをプロンプトごとに選び、StandardとHighとMaxの努力量を選べる。HighとMaxはPro+以上である。使ったモデルごとの標準料金を払い、有料プランには30%の割引がある（期限は当初の2026年11月30日から12月31日に延びた。2026-12-15確認）。Free・Studentは自動選択のみで、モデルは自分で選べない。Copilotのモデルの範囲はプランによって異なり、Claude Opus 5.5やGPT-5.6 SolはPro+以上である。
 :::
 
 :::fact
-Cursor側では、OpenAIとの関係が動いている。CNBC（2026年8月29日）によれば、OpenAIは買収後にCursor経由の自社モデルの提供を終えると発表し、終了日として2026年11月12日を提案した。CursorのCEOは、OpenAIのモデルは利用トラフィックの約5%で、解決に向けて協議中だと述べた。2026年11月2日時点のCursorのドキュメントには、GPT-5.6系を含むOpenAIのモデルが引き続き掲載されており、旧世代のモデルの多くは既定で非表示とされている。当サイトはこの提案日以降どうなるかを確認できていない。
+Cursor側では、OpenAIとの関係が動いている。CNBC（2026年8月29日）によれば、OpenAIは買収後にCursor経由の自社モデルの提供を終えると発表し、終了日として2026年11月12日を提案した。CursorのCEOは、OpenAIのモデルは利用トラフィックの約5%で、解決に向けて協議中だと述べた。2026年11月2日時点のCursorのドキュメントには、GPT-5.6系を含むOpenAIのモデルが引き続き掲載されており、旧世代のモデルの多くは既定で非表示とされている。提案日を過ぎた12月15日に確かめたCursorのモデルと料金のドキュメントにも、GPT-6系（GPT-6.3 Astraなど）を含むOpenAIのモデルが並び、ドキュメントの上では引き続き選べる。協議の結果を伝える発表は、Cursorのブログと変更履歴には見当たらなかった。
 
 Copilotのプラン比較ページには、Anthropic、OpenAI、Microsoft、Google、xAI、Moonshotのモデルが並ぶ。Copilotの他社モデルにおける学習の扱いやホスティングは、公式のホスティングページに提供元ごとに書かれている。
 :::
@@ -219,7 +219,7 @@ Cursorのヘルプは個人向けPrivacy Modeの既定を明記していない�
 - Grok 4.7やComposer 2.5を中心に、エディタの中でエージェントを動かしたい人は、Cursorの枠が効きやすいとみられる。Xの特典やGrokの製品を使う人なら、まとめる利点もある。ただしPlusにCloud Agentsは含まれず、Premium以上が必要になる。
 - GitLab、Bitbucket、Azure DevOpsにコードを置くチームは、Cursor Cloud Agentsの対応範囲が決め手になりやすい。
 - 既にGitHub Enterpriseを使う組織は、Copilotの席料とプール型のクレジット、ポリシー、監査ログの一体運用が利点になりそうだ。チームの席料だけを見ても、Business月19ドルはCursorのTeams最小の月30ドルを下回る。ただし枠の中身が違うので、席料だけの比較では判断できない。
-- OpenAIのモデルに依存する業務があるCursor利用者は、2026年11月12日の提案日の扱いを確認してから判断したほうがよいと考えられる。
+- OpenAIのモデルに依存する業務があるCursor利用者は、11月12日の提案日を過ぎても提供が続いている理由と今後の扱いが公式に示されていない点を踏まえて判断したほうがよいと考えられる。
 - 既存のCursorの旧プラン利用者は、切り替えが任意で、切り替えると戻れないとされている点に注意が必要だ。
 :::
 
