@@ -6,8 +6,8 @@ lead: "「example.comというドメインを追加して、WordPressをイン�
 category: dev-tool
 tags: [hosting, wordpress, api, mcp, small-business]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-15"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.xserver.ne.jp/"
 # Affiliate link placeholder: the owner must join the Xserver program on A8.net
 # (see https://www.xserver.ne.jp/affiliate.php — flat reward per contract by plan) before enabling this block.
@@ -85,7 +85,7 @@ sources:
     accessedAt: "2026-09-28"
   - label: "W3Techs: 日本にサーバーを置くWebサイトのホスティング事業者シェア"
     url: "https://w3techs.com/technologies/segmentation/sl-jp-/web_hosting"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "エックスサーバー公式: トップページ（導入企業・運用サイト数・自社バックボーン）"
     url: "https://www.xserver.ne.jp/"
     accessedAt: "2026-09-28"
@@ -183,7 +183,7 @@ sources:
 :::
 
 :::fact
-公式サイトは「国内シェアNo.1」「導入企業26万社」「運用サイト数250万件」を掲げる。シェアの根拠として、コーポレートサイトはW3Techsの2026年6月時点の調べを挙げ、WordPressサイトに限ったシェアNo.1についてはDataprovider.comの2025年6月の調べ（国内のWordPressサイトのDNSのNSを集計）を挙げている。当サイトが2026年9月28日に確認したW3Techsの集計では、日本にサーバーを置くWebサイトのうち、XServerが30.4%、GMOインターネットグループが25.8%、さくらが19.0%を占めていた。
+公式サイトは「国内シェアNo.1」「導入企業26万社」「運用サイト数250万件」を掲げる。シェアの根拠として、コーポレートサイトはW3Techsの2026年6月時点の調べを挙げ、WordPressサイトに限ったシェアNo.1についてはDataprovider.comの2025年6月の調べ（国内のWordPressサイトのDNSのNSを集計）を挙げている。当サイトが2026年9月28日に確認したW3Techsの集計では、日本にサーバーを置くWebサイトのうち、XServerが30.4%、GMOインターネットグループが25.8%、さくらが19.0%を占めていた。2026年12月21日に見直すと、XServerは31.6%に伸び、GMOインターネットグループは25.4%、さくらは19.3%だった。
 :::
 
 :::pull
@@ -227,7 +227,7 @@ sources:
 :::
 
 :::fact
-npmに公開されている公式MCPサーバー xserver-mcp は、2026年4月22日に登録され、9月8日に1.5.0が出ている。ライセンスはMITで、保守者のアドレスは developer@xserver.co.jp。マニュアルには、Cursor・Claude Desktop・VS Code（GitHub Copilot）・Claude Code・Codexそれぞれの設定例が並ぶ。MCPサーバーから使える機能はXServer APIの公開範囲と同じで、ドメイン・サブドメイン・無料SSL・DNSレコード・メールアカウント・WordPressのインストール・MySQL・FTP・SSH鍵・Cron・PHPバージョン・アクセスログとエラーログの取得までをカバーする。
+npmに公開されている公式MCPサーバー xserver-mcp は、2026年4月22日に登録され、9月8日に1.5.0、10月20日に1.6.0、10月26日に1.6.1が出ている（2026年12月21日時点の最新は1.6.1）。ライセンスはMITで、保守者のアドレスは developer@xserver.co.jp。マニュアルには、Cursor・Claude Desktop・VS Code（GitHub Copilot）・Claude Code・Codexそれぞれの設定例が並ぶ。MCPサーバーから使える機能はXServer APIの公開範囲と同じで、ドメイン・サブドメイン・無料SSL・DNSレコード・メールアカウント・WordPressのインストール・MySQL・FTP・SSH鍵・Cron・PHPバージョン・アクセスログとエラーログの取得までをカバーする。
 :::
 
 ## ビジネスモデル
