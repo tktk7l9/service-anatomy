@@ -6,7 +6,7 @@ lead: "Stripeの製品を画面で見たことがある人は少ない。開発�
 category: saas
 tags: [payments, fintech, api, ruby, developer-experience, merchant-of-record, sales-tax, ai-agent]
 publishedAt: "2026-07-21"
-updatedAt: "2026-11-03"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-03"
 serviceUrl: "https://stripe.com/"
 expires:
@@ -160,6 +160,12 @@ sources:
   - label: "Stripe公式ブログ: Claimable sandboxes: Frictionless Stripe accounts for agents（2026-10-29）"
     url: "https://stripe.dev/blog/claimable-sandboxes-frictionless-stripe-accounts-for-agents"
     accessedAt: "2026-11-03"
+  - label: "Stripe ニュースルーム: Introducing Stripe Treasury for agents（2026-10-21）"
+    url: "https://stripe.com/newsroom/news/treasury-for-agents"
+    accessedAt: "2026-12-21"
+  - label: "Stripe ニュースルーム: Stripe and Anthropic help entrepreneurs run their business inside Claude Duet（2026-10-21）"
+    url: "https://stripe.com/newsroom/news/anthropic-and-stripe"
+    accessedAt: "2026-12-21"
 ---
 
 Stripeはオンライン決済のインフラを提供する。2010年にアイルランド出身のPatrick・John Collison兄弟が米国で創業し、「インターネットのGDPを増やす」をミッションに掲げる。エンドユーザーがStripeの画面を見ることはほとんどない。ECサイトやSaaSの決済ボタンの裏側で、APIとして動くのがこの会社の製品だ。その製品の範囲が、2026年に大きく広がった。決済の部品を売る会社が、税とチャージバックと購入者の問い合わせを丸ごと引き受ける「売り手」にもなり、従量課金の計測、AIモデルへの振り分け、中小企業向けの融資まで買い足している。
@@ -249,6 +255,10 @@ Managed Paymentsを作っているのは、2024年にStripeが買収したLemon 
 
 :::guess
 Stripeが自分で売り手になる道を選んだのは、部品の料金表の弱点を、部品の束で埋めるためとみられる。標準のStripeでは、税の登録と申告は売り手の仕事として残り、Stripe Taxは計算や申告の道具にとどまる。その手間を嫌う小さなチームは、PaddleやLemon SqueezyのようなMoRを選んできた。Lemon Squeezyはもともと決済をStripeで処理していたので、Stripeから見れば、自社の上に載っていた「束ねる層」を買い取り、自社の製品として作り直したことになる。Managed Paymentsが取引単位で選べる形をとるのは、既存の利用者が一部の市場や商品だけを任せられるようにして、Stripeの部品と束を同じアカウントの中で並べるためと推測される。日本の国内取引が対象外であることは、日本の開発者にとっては、国内の売上の消費税を自分で扱う前提が変わらないことを意味する。
+:::
+
+:::fact
+公式のニュースルーム（2026-12-21確認）によれば、Stripeは2026年10月21日、スタートアップがChatGPTやClaudeなどのエージェントに残高の確認、請求書の支払い、口座間の送金、通貨の両替をさせられる「Stripe Treasury for agents」を発表し、エージェントにカードを作らせる機能や利用上限の設定も近く加えるとした。同じ日、AnthropicのClaude Duet（研究プレビュー）に、購入のたびに利用者の承認を取って仮想カードで払うLinkのエージェント向けウォレットと、請求書や支払いリンクの送付・返金ができるStripeのMCPサーバーを提供すると発表した。9月30日に合意したParafinの買収について、ニュースルームに完了の発表は見当たらない（同日の確認）。
 :::
 
 :::guess
