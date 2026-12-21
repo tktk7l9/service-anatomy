@@ -6,8 +6,8 @@ lead: "On April 16, 2026, Xserver published the main operations of its control p
 category: dev-tool
 tags: [hosting, wordpress, small-business, php, api, mcp]
 publishedAt: "2026-10-11"
-updatedAt: "2026-12-15"
-lastVerified: "2026-10-11"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.shin-server.jp/"
 # Affiliate link placeholder: Shin Rental Server runs two referral routes (checked 2026-10-11).
 # (1) ASP: https://www.shin-server.jp/affiliate/ says it promotes through A8.net and Moshimo Affiliate
@@ -82,7 +82,7 @@ sources:
     accessedAt: "2026-10-11"
   - label: "Shin Rental Server official: Pricing (price tables for new contracts and renewals)"
     url: "https://www.shin-server.jp/service/price.php"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-21"
   - label: "Shin Rental Server official: Features (EPYC, all-NVMe, Shin Cloud API, free domain perks)"
     url: "https://www.shin-server.jp/service/feature.php"
     accessedAt: "2026-10-11"
@@ -173,6 +173,9 @@ sources:
   - label: "Xserver official manual: XServer MCP Server, remote version"
     url: "https://www.xserver.ne.jp/manual/man_tool_mcp_remote.php"
     accessedAt: "2026-10-11"
+  - label: "Shin Rental Server: News (Japanese)"
+    url: "https://www.shin-server.jp/news/"
+    accessedAt: "2026-12-21"
 ---
 
 Shin Rental Server is a Japanese shared hosting service for WordPress blogs and small business websites. It is run by XServer Inc., the same company behind [Xserver](/en/articles/xserver), dissected on this site, and it lines up XPageSpeed and the Xwrite WordPress theme, both developed by Xserver, and X Accelerator, whose effect was measured on Xserver's servers; the API and MCP server added in 2026 also arrived in step with the parent service. Even so, the plan names, the amount of disk, the price tags and the referral programs are designed separately. On the comparison shelf where [ConoHa WING](/en/articles/conoha-wing), [mixhost](/en/articles/mixhost), [ColorfulBox](/en/articles/colorfulbox), [Lolipop!](/en/articles/lolipop) and [Sakura Rental Server](/en/articles/sakura-rental-server) sit, the same company has placed a second product.
@@ -205,6 +208,10 @@ Shin Rental Server's experience adds two banners, no restriction on content genr
 - **The MCP server runs on your own PC.** According to the MCP Server manual, Shin Cloud MCP Server runs on the user's PC as `npx -y shincloud-mcp`, requires Node.js 18 or later and an API key, and cannot be used from browser versions of AI chat. Ordering a new server, which costs money, is disabled by default; it runs only after both a permission on the API key and an environment variable are set, and only when the user reviews the order and its tax-included total and explicitly approves it. Xserver has a remote version that works from a Claude connector with no installation on the device and no API key, but the Shin manual describes only the method that runs locally.
 - **How to read the price tag depends on when you look.** The pricing page shows two tables, for new contracts and for renewals, but as of October 11, 2026 they showed the same amounts, and no two-tier pricing that is cheap in the first term and rises from year two was visible. As shown below, however, campaigns for new contracts ran almost continuously for more than nine months, so the effective price depends on when you sign up.
 - **Some numbers differ from page to page.** The feature list and the terms of service give the free trial as 10 days, while the site creation and publishing skill page mentions a "14-day free trial period." The features page says "any two" domains are free, while the feature list gives "one" for the regular plans and the home page shows two as a perk of the business plans. For the database, the feature list says MariaDB 10.11 and the feature list on the business plan page says 10.5. For API rate limits, the manual and the feature list give Premium 300 requests a minute, 100,000 a day and 20 concurrent connections, while the API reference's table gives Premium 120, 30,000 and 10 and puts 300, 100,000 and 20 on the Business row. Before signing up, it is worth checking which number applies to your own contract.
+
+:::fact
+According to the official news list (checked December 21, 2026), the period since October has brought security notices and small feature additions. On October 21 it announced safety measures for PHP vulnerabilities and a temporary, preventive suspension of the official site and admin screens. It added passkey sign-in to Shin Account on November 11, released an official Android mail app on November 16, and temporarily disabled HTTP/2 on November 19 as a measure against nginx vulnerabilities. On December 15, one-click WordPress installation and migration gained support for WordPress 7.2. The pricing page checked the same day shows the standard plans' monthly equivalents unchanged since October, and no price revision or time-limited campaign appears in the news for this period.
+:::
 
 ## Tech stack
 
