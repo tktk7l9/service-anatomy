@@ -2,12 +2,12 @@
 service: "Mistral AI"
 title: "Give Away the Weights, Sell Where They Run — How Mistral AI Earns From \"Sovereign AI\""
 description: "Mistral AI, the French AI lab, publishes the weights of its main models under Apache 2.0 and a modified MIT license — and in September 2026 announced a €3 billion raise at a valuation above €21 billion. Vibe (the agent formerly called Le Chat), a pay-as-you-go API, region-pinned inference, and its own compute platform: a dissection, from public sources, of where a lab that gives its weights away actually makes money."
-lead: "Mistral AI's pricing page answers one question plainly: yes, you can self-host its models anywhere. Mistral Large 3 and Small 4 are published under Apache 2.0, and the newest Medium 3.5 under a modified MIT license (which excludes companies with more than $20 million in monthly revenue; they need a separate commercial license). Yet in September 2026 the company announced a €3 billion Series D at a valuation above €21 billion. What does a company sell when its core product can be downloaded? This dissects it from the official site, the documentation, and observed response headers."
+lead: "Mistral AI's pricing page answers one question plainly: yes, you can self-host its models anywhere. Small 4 is published under Apache 2.0 and Medium 3.5 under a modified MIT license (which excludes companies with more than $20 million in monthly revenue; they need a separate commercial license), and the top-end Large 4, released in October, also ships its weights under a modified-MIT license of Mistral's own. Yet in September 2026 the company announced a €3 billion Series D at a valuation above €21 billion. What does a company sell when its core product can be downloaded? This dissects it from the official site, the documentation, and observed response headers."
 category: ai-tool
 tags: [ai-assistant, llm, api, open-source, sovereign-ai, coding-agent]
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-06"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://mistral.ai/"
 vendor: "Mistral AI SAS"
 origin: "FR"
@@ -17,7 +17,7 @@ techStack:
   - layer: "Foundation models"
     name: "Mistral Medium 3.5 / Large 3 / Small 4 (open weights)"
     confidence: confirmed
-    evidence: "Verified on the official model list (2026-10-01) that Mistral Large 3 and Small 4 carry an \"Apache 2.0\" label and Medium 3.5 a \"Modified MIT\" label. The LICENSE file of Medium 3.5 excludes companies with more than $20 million in monthly revenue and directs them to a commercial license (checked on Hugging Face, 2026-10-02)"
+    evidence: "Verified on the official model list (2026-10-01) that Mistral Large 3 and Small 4 carry an \"Apache 2.0\" label and Medium 3.5 a \"Modified MIT\" label. The LICENSE file of Medium 3.5 excludes companies with more than $20 million in monthly revenue and directs them to a commercial license (checked on Hugging Face, 2026-10-02). As of 2026-12-21 the official docs list Large 4 (v26.10), under the Mistral Ecosystem Open Weight License, as the current Large"
     evidenceUrl: "https://mistral.ai/models/"
   - layer: "Compute"
     name: "Mistral Compute (NVIDIA GB200 / GB300)"
@@ -106,6 +106,15 @@ sources:
   - label: "Wikipedia: Mistral AI (seed through Series B amounts and valuations, partnership reporting aggregated)"
     url: "https://en.wikipedia.org/wiki/Mistral_AI"
     accessedAt: "2026-10-01"
+  - label: "Mistral docs: Mistral Large (Large 4, parameters, license, API pricing)"
+    url: "https://docs.mistral.ai/models/mistral-large/"
+    accessedAt: "2026-12-21"
+  - label: "Mistral: open weights for Le Chonk (Large 4)"
+    url: "https://mistral.ai/news/mistral-large-4-oss/"
+    accessedAt: "2026-12-21"
+  - label: "SiliconANGLE: Mistral announces Nano and Flash, the first two Mistral 5 AI family models (2026-12-17)"
+    url: "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/"
+    accessedAt: "2026-12-21"
 ---
 
 ## Service overview
@@ -141,7 +150,7 @@ On training use of data, the "Model training" row of the pricing table shows "Op
 ::techstack
 
 :::fact
-On models, from the official model list and announcements: Mistral Large 3 (announced December 2, 2025) is a sparse mixture-of-experts with 41B active and 675B total parameters, released in base and instruct versions under Apache 2.0. Mistral Small 4 (announced March 16, 2026) has 119B total parameters and is under Apache 2.0. Mistral Medium 3.5 (announced May 22, 2026) is a 128B dense model whose weights are on Hugging Face under a modified MIT license. That license says its rights cannot be exercised if the global consolidated revenue of a company (or of one's employer) exceeded $20 million in the preceding month, and directs such companies to request a commercial license from Mistral or to use its hosted services (LICENSE file on Hugging Face, checked 2026-10-02). The pricing page FAQ likewise answers "you can self-host our models anywhere" and then adds that open-weight models are Apache 2.0 licensed for research and individual use, while commercial deployments require a Mistral license with separate terms for derivatives and production use. The company reports that Medium 3.5 scores 77.6% on SWE-Bench Verified and can be self-hosted on as few as four GPUs (both are Mistral's own published figures; we did not reproduce them). The model list also includes models labeled "Premier," such as OCR 4.1 and Codestral, and Voxtral TTS under CC BY-NC 4.0 — not everything is open on the same terms.
+On models, from the official model list and announcements: Mistral Large 3 (announced December 2, 2025) is a sparse mixture-of-experts with 41B active and 675B total parameters, released in base and instruct versions under Apache 2.0. Mistral Small 4 (announced March 16, 2026) has 119B total parameters and is under Apache 2.0. Mistral Medium 3.5 (announced May 22, 2026) is a 128B dense model whose weights are on Hugging Face under a modified MIT license. That license says its rights cannot be exercised if the global consolidated revenue of a company (or of one's employer) exceeded $20 million in the preceding month, and directs such companies to request a commercial license from Mistral or to use its hosted services (LICENSE file on Hugging Face, checked 2026-10-02). The pricing page FAQ likewise answers "you can self-host our models anywhere" and then adds that open-weight models are Apache 2.0 licensed for research and individual use, while commercial deployments require a Mistral license with separate terms for derivatives and production use. The company reports that Medium 3.5 scores 77.6% on SWE-Bench Verified and can be self-hosted on as few as four GPUs (both are Mistral's own published figures; we did not reproduce them). The model list also includes models labeled "Premier," such as OCR 4.1 and Codestral, and Voxtral TTS under CC BY-NC 4.0 — not everything is open on the same terms. Since then, Mistral Large 4 (nicknamed Le Chonk) arrived as a public preview on October 6, 2026, and by December 21 the official docs list it as the generally available Large. It is a mixture-of-experts model with 1,050B total and 52B active parameters and a one-million-token context, priced per million tokens at $0.70 input, $0.07 cached input and $2.10 output. Its weights are on Hugging Face under the "Mistral Ecosystem Open-Weight License," a modified MIT license that requires a separate commercial license from businesses offering the model as a service. On December 17 Mistral previewed Nano and Flash, the first models of the next generation, "Mistral 5." According to SiliconANGLE (2026-12-17), Nano has 95B total and 7B active parameters and Flash 422B total and 24B active, and both were built with NVIDIA from pre-training onward.
 :::
 
 :::fact
