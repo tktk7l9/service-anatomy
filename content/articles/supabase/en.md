@@ -6,8 +6,8 @@ lead: "Supabase's official architecture document carries an unusual declaration:
 category: dev-tool
 tags: [database, postgres, open-source, backend, baas]
 publishedAt: "2026-07-21"
-updatedAt: "2026-11-02"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://supabase.com/"
 vendor: "Supabase Inc."
 origin: "US"
@@ -62,6 +62,9 @@ sources:
   - label: "Supabase official GitHub: supabase/supabase (verified 110K+ stars)"
     url: "https://github.com/supabase/supabase"
     accessedAt: "2026-09-28"
+  - label: "Supabase (PR Newswire): Supabase announces $150M in new funding and Turso acquisition (2026-10-02)"
+    url: "https://www.prnewswire.com/news-releases/supabase-announces-150m-in-new-funding-and-turso-acquisition-302896752.html"
+    accessedAt: "2026-12-21"
 ---
 
 ## Service overview
@@ -69,7 +72,7 @@ sources:
 Supabase is a backend-as-a-service that bills itself as the open-source alternative to Firebase. It provides the full kit an application backend needs — database, auth, storage, realtime, edge functions — in a form that sets up in minutes. At the center sits not a proprietary database but PostgreSQL itself, forty years old and counting.
 
 :::fact
-Per official announcements, Supabase raised $500 million on June 4, 2026, led by GIC at a $10 billion pre-money valuation, with Stripe participating for the second time. Developers number roughly 10 million — double the count from eight months earlier — database creation grew 600% year over year, and more than 60% of new databases are launched by "some sort of AI tool." Eight months before that, the October 2025 Series E raised $100 million at $5 billion; four months before that, the Series D raised $200 million at $2 billion. The valuation multiplied five-fold in about a year.
+Per official announcements, Supabase raised $500 million on June 4, 2026, led by GIC at a $10 billion pre-money valuation, with Stripe participating for the second time. Developers number roughly 10 million — double the count from eight months earlier — database creation grew 600% year over year, and more than 60% of new databases are launched by "some sort of AI tool." Eight months before that, the October 2025 Series E raised $100 million at $5 billion; four months before that, the Series D raised $200 million at $2 billion. The valuation multiplied five-fold in about a year. On October 2, 2026, four months after the Series F, Supabase raised another $150 million, again led by GIC (valuation not disclosed; including employee liquidity), and announced the acquisition of Turso, a platform that provides large numbers of low-cost databases for agentic workloads. Turso keeps operating, and its founder Glauber Costa joins as Head of Agentic Services. The same release puts developers at more than 13 million, says Supabase is adding more than 1 million users and 4 million databases a month, and that 70% of new databases are created by agents or AI-driven tools.
 :::
 
 :::pull
