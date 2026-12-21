@@ -23,6 +23,9 @@ sources:
   - label: "Wikipedia: Perplexity AI（Cometブラウザ・資金調達推移の集約）"
     url: "https://en.wikipedia.org/wiki/Perplexity_AI"
     accessedAt: "2026-09-28"
+  - label: "TechCrunch: Perplexity raises at $35B valuation with participation from Nvidia（2026-12-14）"
+    url: "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+    accessedAt: "2026-12-21"
 ---
 
 [Perplexity](/ja/articles/perplexity)は、リンク一覧ではなく引用付きの回答を返す「答えエンジン」として、Google検索という巨人の存在意義そのものに挑んでいる。それなのに、Perplexity自身のAPIドキュメントを読むと、ルーティング先の1つとして挑んでいる相手——Google——の名前が並ぶ。
@@ -52,7 +55,7 @@ Perplexityのユーザーは、Google検索を経由せずに情報へたどり�
 :::
 
 :::guess
-Perplexityがブラウザという入り口をゼロから作らなければならないのは、検索エンジンでもOSでもデバイスでも配信網を持たない独立系企業だからだと考えられる。Cometは、Googleがすでに持っている「ユーザーが最初に開く画面」という資産を、後発が獲得するための唯一の現実的な手段とみられる。対してGeminiは、[Geminiの記事](/ja/articles/gemini)で見た「チップも配信網も自社所有」という構造の一部として、新しいアプリを作る必要すらなく既存製品への機能追加だけで数十億人に届く。Perplexityが評価額212億ドル(2026年初頭)という独立企業としての資金調達を積み重ねてこの差を埋めようとしているのに対し、GeminiはAlphabetという親会社の既存の配信網と資本を前提にできる——同じAI競争の中で、必要な投資の性質がまったく異なっている。
+Perplexityがブラウザという入り口をゼロから作らなければならないのは、検索エンジンでもOSでもデバイスでも配信網を持たない独立系企業だからだと考えられる。Cometは、Googleがすでに持っている「ユーザーが最初に開く画面」という資産を、後発が獲得するための唯一の現実的な手段とみられる。対してGeminiは、[Geminiの記事](/ja/articles/gemini)で見た「チップも配信網も自社所有」という構造の一部として、新しいアプリを作る必要すらなく既存製品への機能追加だけで数十億人に届く。Perplexityが評価額212億ドル(2026年初頭)、2026年12月には350億ドル（CEOのLinkedIn投稿を伝えたTechCrunchの報道。調達額は非公表）という独立企業としての資金調達を積み重ねてこの差を埋めようとしているのに対し、GeminiはAlphabetという親会社の既存の配信網と資本を前提にできる——同じAI競争の中で、必要な投資の性質がまったく異なっている。
 :::
 
 Perplexityは、壊しにいく相手のモデルを自社製品の一部として使いながら、その相手が既に持っている配信網だけは自力で作らなければならない。機械比較で重なるのは、Perplexityがルーティング先として扱うGeminiモデルの1件だけで、チップ・配信網・課金基盤といった残りの層は重ならない。両社が同じ市場で、モデル・配信網という異なるレイヤーに異なる立ち位置で臨んでいるからだ。PerplexityとGeminiの解剖から見えるのは、AI企業同士の競合が、技術的な協力と体験層での対立を同時に抱えながら進む、単純な敵対関係には収まらない構図である。

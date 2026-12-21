@@ -23,6 +23,9 @@ sources:
   - label: "Wikipedia: Perplexity AI (Comet browser, funding trajectory aggregated)"
     url: "https://en.wikipedia.org/wiki/Perplexity_AI"
     accessedAt: "2026-09-28"
+  - label: "TechCrunch: Perplexity raises at $35B valuation with participation from Nvidia (2026-12-14)"
+    url: "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+    accessedAt: "2026-12-21"
 ---
 
 [Perplexity](/en/articles/perplexity) challenges the very reason Google Search exists — an "answer engine" that returns a cited answer instead of a list of links. And yet Perplexity's own API documentation lists, among its routing destinations, the name of the giant it's challenging: Google.
@@ -52,7 +55,7 @@ Per the [Perplexity](/en/articles/perplexity) dissection, its Chromium-based bro
 :::
 
 :::guess
-Perplexity having to build a browser — an entry point — from scratch likely reflects being an independent company with no search engine, OS, or device to serve as distribution. Comet plausibly represents the only realistic path for a later entrant to claim the asset Google already owns: the screen a user opens first. Gemini, by contrast, as part of the "owns its own chips and distribution" structure described in the [Gemini dissection](/en/articles/gemini), reaches billions of people just by adding features to existing products, with no need to build a new app at all. Perplexity is trying to close that gap through capital raised as an independent company — a $21.2 billion valuation as of early 2026 — while Gemini can draw on parent Alphabet's existing distribution and balance sheet. Within the same AI race, the kind of investment each side needs is fundamentally different.
+Perplexity having to build a browser — an entry point — from scratch likely reflects being an independent company with no search engine, OS, or device to serve as distribution. Comet plausibly represents the only realistic path for a later entrant to claim the asset Google already owns: the screen a user opens first. Gemini, by contrast, as part of the "owns its own chips and distribution" structure described in the [Gemini dissection](/en/articles/gemini), reaches billions of people just by adding features to existing products, with no need to build a new app at all. Perplexity is trying to close that gap through capital raised as an independent company — a $21.2 billion valuation as of early 2026, and $35 billion in December 2026 (per TechCrunch, reporting the CEO's LinkedIn post; the amount raised was not disclosed) — while Gemini can draw on parent Alphabet's existing distribution and balance sheet. Within the same AI race, the kind of investment each side needs is fundamentally different.
 :::
 
 Perplexity uses the model of the company it's trying to break as part of its own product, while having to build, entirely on its own, the one thing that company already owns: distribution. The mechanical comparison overlaps on exactly one item — the Gemini models Perplexity routes to — while the remaining layers (chips, distribution, billing) don't overlap at all. That reflects the two companies occupying different positions on different layers, models and distribution, within the same market. What this dissection of Perplexity and Gemini reveals is a rivalry between AI companies that carries technical cooperation and experiential competition at the same time — something too complicated for simple hostility to explain.
