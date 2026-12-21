@@ -71,6 +71,9 @@ sources:
   - label: "Fast Company: Anthropic's first day of trading (2026-11-19)"
     url: "https://www.fastcompany.com/91645598/anthropic-ipo-what-time-trading-start-stock-price-live-update"
     accessedAt: "2026-12-21"
+  - label: "Anthropic official: closing of the IPO (2026-11-20, option exercise, proceeds, concurrent private placement)"
+    url: "https://www.anthropic.com/news/ipo-close"
+    accessedAt: "2026-12-21"
 ---
 
 ## Service overview
@@ -82,7 +85,7 @@ Anthropic's official presence today is split across two domains — anthropic.co
 :::
 
 :::fact
-According to Anthropic's official announcement (November 18, 2026), Anthropic, PBC priced the initial public offering of its Class A common stock at $83.00 per share. The offering is 980,000,000 shares (956,351,354 sold by the company and 23,648,646 by selling stockholders), and the underwriters have an option to buy up to 147,000,000 more. The shares are listed on the Nasdaq Global Select Market under the symbol "ANT" and began trading on November 19, 2026. The offered shares times the price come to about $81.3 billion (our calculation). Per Fast Company, the stock opened at $111.50 on the first day and closed at $97.17, 17% above the offering price.
+According to Anthropic's official announcement (November 18, 2026), Anthropic, PBC priced the initial public offering of its Class A common stock at $83.00 per share. The offering is 980,000,000 shares (956,351,354 sold by the company and 23,648,646 by selling stockholders), and the underwriters have an option to buy up to 147,000,000 more. The shares are listed on the Nasdaq Global Select Market under the symbol "ANT" and began trading on November 19, 2026. Its closing announcement on November 20 says the underwriters exercised their option in full, bringing the offering to 1,127,000,000 shares and about $93.5 billion in gross proceeds (about $91.6 billion to Anthropic, before discounts and expenses). At the same time it sold 313,253,007 unlisted Class N shares at the same $83 to seven companies for about $26.0 billion, for combined gross proceeds of about $119.5 billion. Per Fast Company, the stock opened at $111.50 on the first day and closed at $97.17, 17% above the offering price.
 :::
 
 :::pull
