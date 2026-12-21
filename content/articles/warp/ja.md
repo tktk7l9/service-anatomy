@@ -91,7 +91,7 @@ techStack:
 sources:
   - label: "Warp公式: トップページ（現在の位置づけ）"
     url: "https://www.warp.dev/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-21"
   - label: "Warp公式ブログ: Introducing Warp（公開ベータと2,300万ドルの調達・2022-04-05）"
     url: "https://www.warp.dev/blog/introducing-warp"
     accessedAt: "2026-10-01"
@@ -191,7 +191,7 @@ sources:
 
 ## サービス解説
 
-Warpは、macOS・Windows・Linuxで動くターミナルと、その中で動くコーディングエージェント、そしてクラウドでエージェントをまとめて走らせる基盤からなる製品群だ。当サイトが確認したトップページ（2026-10-01）のタイトルは「The Open Platform for Automating Development」で、製品として「Factories」「Terminal」「Agent CLI」の3つを並べている。
+Warpは、macOS・Windows・Linuxで動くターミナルと、その中で動くコーディングエージェント、そしてクラウドでエージェントをまとめて走らせる基盤からなる製品群だ。当サイトが確認したトップページ（2026-10-01）のタイトルは「The Open Platform for Automating Development」で、製品として「Factories」「Terminal」「Agent CLI」の3つを並べている。2026年12月21日に見直すと、タイトルは「Open Infrastructure for Cloud Software Factories」、見出しは「The software factory infrastructure platform」に変わっていた（3つの製品の並びは同じ）。
 
 :::fact
 Wikipediaによれば、Warpは2020年6月にザック・ロイドが創業した。Warpのプレスリリース（2026-02-10）は、ロイドをGoogle スプレッドシートとGoogle ドキュメント群の元エンジニアリング責任者と紹介し、本拠をニューヨークとしている。利用規約に書かれた運営法人は Denver Technologies, Inc.（d/b/a Warp.dev）だ。公式ブログによれば、2022年4月5日にMac向けの公開ベータを始め、2024年2月にLinux版を出し、2025年の年次まとめはWindows版を同年2月に出したと書いている。

@@ -91,7 +91,7 @@ techStack:
 sources:
   - label: "Warp: home page (current positioning)"
     url: "https://www.warp.dev/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-21"
   - label: "Warp blog: Introducing Warp (public beta and $23M in funding, 2022-04-05)"
     url: "https://www.warp.dev/blog/introducing-warp"
     accessedAt: "2026-10-01"
@@ -191,7 +191,7 @@ A terminal is a tool developers open every day and almost never pay for. One shi
 
 ## What It Is
 
-Warp is a family of products: a terminal for macOS, Windows and Linux, a coding agent that runs inside it, and infrastructure for running many agents in the cloud. On the home page as we observed it (2026-10-01), the title reads "The Open Platform for Automating Development," and three products are listed: Factories, Terminal and Agent CLI.
+Warp is a family of products: a terminal for macOS, Windows and Linux, a coding agent that runs inside it, and infrastructure for running many agents in the cloud. On the home page as we observed it (2026-10-01), the title reads "The Open Platform for Automating Development," and three products are listed: Factories, Terminal and Agent CLI. When we checked again on 2026-12-21, the title had become "Open Infrastructure for Cloud Software Factories" and the headline "The software factory infrastructure platform" (the same three products are listed).
 
 :::fact
 According to Wikipedia, Warp was founded in June 2020 by Zach Lloyd. Warp's press release (2026-02-10) describes Lloyd as the former engineering lead for Google Sheets and the Google Docs suite, and says the company is based in New York. The operating entity named in the terms of service is Denver Technologies, Inc. (d/b/a Warp.dev). According to the official blog, the public beta for Mac opened on April 5, 2022 and the Linux version shipped in February 2024; the company's 2025 year-in-review says the Windows version launched in February 2025.
