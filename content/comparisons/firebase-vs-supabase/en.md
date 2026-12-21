@@ -5,7 +5,7 @@ lead: "When you want an app backend without running one yourself, Firebase and S
 slugA: "firebase"
 slugB: "supabase"
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-02"
 expires:
   - date: "2027-02-01"
@@ -103,6 +103,9 @@ sources:
   - label: "GitHub: supabase/supabase"
     url: "https://github.com/supabase/supabase"
     accessedAt: "2026-11-02"
+  - label: "Supabase (PR Newswire): Supabase announces $150M in new funding and Turso acquisition (2026-10-02)"
+    url: "https://www.prnewswire.com/news-releases/supabase-announces-150m-in-new-funding-and-turso-acquisition-302896752.html"
+    accessedAt: "2026-12-21"
 ---
 
 [Firebase](/en/articles/firebase) and [Supabase](/en/articles/supabase) are both listed as ways to get an app backend without running servers. Supabase keeps an official comparison page of its own, and its architecture document says it "is not a 1-to-1 mapping of Firebase." The feature names are alike, but read the rows of the price lists and the billing units turn out to be different things. This article reads both companies' official pages on November 2, 2026 and lines up the numbers and conditions as written. We have not operated either service for this piece; we are comparing public pricing pages and documentation. Prices change, so check the official pages before you choose. Amounts are in US dollars as shown, and tax treatment could not be read from the amounts on either price list. Supabase's comparison page is written by a competitor, so we rely on it only where Supabase describes its own product.
@@ -224,7 +227,7 @@ Items that depend on distance from Japan and on where things run:
 :::
 
 :::fact
-Firebase includes products absent from Supabase's price list. Crashlytics, Cloud Messaging, A/B Testing, Remote Config and App Distribution serve mobile app operations, most at no cost. In 2026 Firebase also announced the end of Firebase Studio (March 22, 2027), Extensions (March 31, 2027), Firebase ML (June 15, 2027) and Test Lab (September 30, 2027). It says core services such as Firestore, Authentication and App Hosting are not affected. Supabase announced in June 2026 a $500 million Series F at a $10 billion pre-money valuation and nearly 10 million developers.
+Firebase includes products absent from Supabase's price list. Crashlytics, Cloud Messaging, A/B Testing, Remote Config and App Distribution serve mobile app operations, most at no cost. In 2026 Firebase also announced the end of Firebase Studio (March 22, 2027), Extensions (March 31, 2027), Firebase ML (June 15, 2027) and Test Lab (September 30, 2027). It says core services such as Firestore, Authentication and App Hosting are not affected. Supabase announced in June 2026 a $500 million Series F at a $10 billion pre-money valuation and nearly 10 million developers. On October 2, 2026 it raised another $150 million, again led by GIC, announced the acquisition of Turso, and put developers at more than 13 million.
 :::
 
 :::guess
