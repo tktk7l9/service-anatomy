@@ -6,8 +6,8 @@ lead: "Qiitaの画面には、記事を売るボタンも、書き手に贈る�
 category: media
 tags: [tech-blog, community, markdown, ruby-on-rails, react, aws, advertising, ai]
 publishedAt: "2026-10-06"
-updatedAt: "2026-10-20"
-lastVerified: "2026-10-06"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://qiita.com/"
 # Affiliate link placeholder: no public affiliate or referral program was found for Qiita or
 # Qiita Team (checked 2026-10-06 on qiita.com/about, business.qiita.com and the Qiita Team
@@ -117,6 +117,9 @@ sources:
   - label: "GitHub: increments/qiita-markdown"
     url: "https://github.com/increments/qiita-markdown"
     accessedAt: "2026-10-06"
+  - label: "PR TIMES（エイチームホールディングス）: 「Qiita Advent Calendar 2026」開催決定（2026-06-29）"
+    url: "https://prtimes.jp/main/html/rd/p/000002767.000001348.html"
+    accessedAt: "2026-12-21"
 ---
 
 Qiitaは、エンジニアが技術の知識を記事にして共有するサービスだ。2011年に公開され、日本のエンジニアが「調べたら出てくる場所」として長く使われてきた。後発の[Zenn](/ja/articles/zenn)が書き手に売上を返す仕組みを看板にしたのに対し、Qiitaは15年間、書き手にも読み手にも課金していない。お金を払うのは、エンジニアに届きたい企業だ。
@@ -175,6 +178,10 @@ Qiita for Business（2026-10-06時点）は、企業向けのメニューとし�
 
 :::fact
 親会社エイチームホールディングスの2026年7月期の通期決算説明会（2026年9月4日、書き起こし）によれば、同社の売上高は229億9,700万円で、セグメントはデジタルマーケティングとエンターテインメントの2つだ。同説明会は、グループ入りしたヘッドレスCMSのmicroCMS社が伸びている理由の一つに「当社が運営するエンジニアコミュニティサイト『Qiita（キータ）』でのプロモーションを強化していること」を挙げている。Qiita単体の売上高や利益は、同説明会では開示されていない。
+:::
+
+:::fact
+企業がエンジニアの注目を買う場として、年末の「Qiita Advent Calendar」がある。エイチームホールディングスのプレスリリース（2026-06-29）によれば、16回目となる2026年版は特設サイトを10月30日に開き、記事の投稿期間は12月1日〜25日、受賞の発表は2027年1月22日の予定。同じリリースは、2025年版の参加者が1万人超、記事が2.3万本超でいずれも過去最多だったこと、AI・機械学習・データサイエンス分野のカレンダー参加者が537人（前年比246%）に増えたこと、協賛企業の賞品が総額200万円分だったことを挙げ、2026年版の協賛企業を募っている。
 :::
 
 :::guess
