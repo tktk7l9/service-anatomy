@@ -6,8 +6,11 @@ lead: "Someone using an app built with Lovable doesn't necessarily ever visit Lo
 category: dev-tool
 tags: [ai, app-builder, vibe-coding, supabase, developer-tools]
 publishedAt: "2026-07-23"
-updatedAt: "2026-10-03"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
+expires:
+  - date: "2026-12-31"
+    claim: "The claim that adding a first mobile app is free up to 20 credits until the end of the year (check the terms after the deadline, then rewrite or remove it)"
 serviceUrl: "https://lovable.dev/"
 vendor: "Lovable Labs Incorporated"
 origin: "SE"
@@ -127,6 +130,9 @@ sources:
   - label: "Wikipedia: Lovable (company) (rebrand history from GPT Engineer, Supabase integration, March 2025 security vulnerability reporting aggregated)"
     url: "https://en.wikipedia.org/wiki/Lovable_(company)"
     accessedAt: "2026-10-02"
+  - label: "TechCrunch: Lovable now lets you vibe code native iOS and Android apps (2026-12-17)"
+    url: "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+    accessedAt: "2026-12-21"
 ---
 
 ## Service overview
@@ -135,6 +141,10 @@ Lovable generates a complete full-stack web app from conversational prompts alon
 
 :::fact
 Per Lovable's official blog, following an additional $15 million raise led by Creandum in February 2025, the company raised a $200 million Series A on July 17, 2025 at an $1.8 billion valuation — the blog itself describes this as "just eight months after launch." Six days later, on July 23, it announced both a $100 million ARR milestone and its autonomous build feature, Lovable Agent. On December 18, 2025 it raised a $330 million Series B at a $6.6 billion valuation. On August 12, 2026, it raised a $400 million Series C at a $13.3 billion valuation, led by Menlo Ventures and co-led by the Scaleup Europe Fund managed by EQT. Per the same announcement, over 60 million projects have been created since the November 2024 launch, and Lovable-built apps receive over 900 million visits a month. Acquisitions have continued as well: the official blog announced the acquisition of Molnett in November 2025 and of Sutro on September 18, 2026, with Sutro's founder and three engineers joining. Per aggregated Wikipedia reporting, headcount stood at roughly 120 as of 2025, and the Series C announcement sets out a plan to grow the team to roughly 450 this year.
+:::
+
+:::fact
+According to TechCrunch (2026-12-17), Lovable now lets users build native iOS and Android apps by conversation, not just web apps. The apps are built with Expo and React Native and are available on every plan. The same flow covers the app-store steps, from signing certificates, store listings and screenshots to privacy information and a test account for reviewers, and Lovable fixes issues when reviewers' feedback is pasted in. Native apps use the same credits as web apps, and until the end of the year adding a first mobile app is free, up to 20 credits, once per account.
 :::
 
 :::pull

@@ -6,8 +6,11 @@ lead: "Lovableで作ったアプリの利用者は、Lovableのサイトを訪�
 category: dev-tool
 tags: [ai, app-builder, vibe-coding, supabase, developer-tools]
 publishedAt: "2026-07-23"
-updatedAt: "2026-10-03"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
+expires:
+  - date: "2026-12-31"
+    claim: "年末まで最初のモバイルアプリの追加が20クレジットまで無料とする記述（期限後に条件を確認し、記述を直すか消す）"
 serviceUrl: "https://lovable.dev/"
 vendor: "Lovable Labs Incorporated"
 origin: "SE"
@@ -127,6 +130,9 @@ sources:
   - label: "Wikipedia: Lovable (company)（GPT Engineerからの改名史・Supabase連携・2025年3月のセキュリティ脆弱性報道の集約）"
     url: "https://en.wikipedia.org/wiki/Lovable_(company)"
     accessedAt: "2026-10-02"
+  - label: "TechCrunch: Lovable now lets you vibe code native iOS and Android apps（2026-12-17）"
+    url: "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+    accessedAt: "2026-12-21"
 ---
 
 ## サービス解説
@@ -135,6 +141,10 @@ Lovableは、会話形式のプロンプトからフルスタックのWebアプ�
 
 :::fact
 Lovable公式ブログによれば、2025年2月にCreandumがリードする1,500万ドルの追加資金調達を経て、同年7月17日にはシリーズAで2億ドルを調達し評価額18億ドルに達した——公式ブログ自身が「ローンチからわずか8ヶ月」と表現している。6日後の7月23日には、ARR1億ドル到達と自律型ビルド機能「Lovable Agent」の発表が同時に行われた。同年12月18日にはシリーズBで3億3,000万ドルを調達し、評価額は66億ドルになった。2026年8月12日にはシリーズCで4億ドルを調達し、評価額は133億ドルになった（Menlo Venturesがリード、EQTが運用するScaleup Europe Fundが共同リード）。同じ発表によれば、2024年11月の公開以降に作られたプロジェクトは6,000万件を超え、Lovable製アプリへの訪問は月9億回を超える。買収も続いており、公式ブログは2025年11月にMolnett、2026年9月18日にSutroの買収を発表した。Sutroからは創業者と3人のエンジニアが加わる。Wikipediaの集約情報によれば、2025年時点の従業員数は120人程度とされ、シリーズCの発表は年内にチームを約450人へ広げる計画を示している。
+:::
+
+:::fact
+TechCrunch（2026-12-17）によれば、LovableはWebアプリに加えて、iOSとAndroidのネイティブアプリも会話で作れるようにした。アプリはExpoとReact Nativeで作られ、全プランで使える。署名用の証明書、ストアの掲載情報とスクリーンショット、プライバシー情報、審査用のテストアカウントといったストア申請の手順までを同じ流れで扱い、審査の指摘を貼り付ければLovableが直す。消費するのはWebアプリと同じクレジットで、年末までは最初のモバイルアプリの追加が1アカウント1回・20クレジットまで無料とされる。
 :::
 
 :::pull
