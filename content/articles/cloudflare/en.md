@@ -1,13 +1,13 @@
 ---
 service: "Cloudflare"
 title: "The Internet's Bedrock — What Cloudflare Is, the Name That Appears in About 40% of the Services We've Dissected"
-description: "Cloudflare started as a CDN, replaced NGINX with a home-built Rust proxy, and stacked V8-isolate serverless on top. A dissection of the 'invisible infrastructure' that appears in the techStack of 22 of our 54 dissected services (as of September 28, 2026, its own article included) and that now serves this site too, using official engineering blogs and earnings releases."
-lead: "Across the 54 services this site has dissected, the same name appears in 22 techStacks (as of September 28, 2026, its own article included) — Cloudflare. It was also the single shared technology in our Notion vs. Obsidian comparison. This company spreads beneath individual services like a geological layer. What is it made of, and how does it make money? This time, we dig into the bedrock itself."
+description: "Cloudflare started as a CDN, replaced NGINX with a home-built Rust proxy, and stacked V8-isolate serverless on top. A dissection of the 'invisible infrastructure' that appears in the techStack of 60 of our 137 dissected services (as of December 21, 2026, its own article included) and that now serves this site too, using official engineering blogs and earnings releases."
+lead: "Across the 137 services this site has dissected, the same name appears in 60 techStacks (as of December 21, 2026, its own article included) — Cloudflare. It was also the single shared technology in our Notion vs. Obsidian comparison. This company spreads beneath individual services like a geological layer. What is it made of, and how does it make money? This time, we dig into the bedrock itself."
 category: dev-tool
 tags: [cdn, edge-computing, rust, serverless, security]
 publishedAt: "2026-07-21"
-updatedAt: "2026-11-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.cloudflare.com/"
 vendor: "Cloudflare, Inc."
 origin: "US"
@@ -54,29 +54,32 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Cloudflare official: the global network (348 cities; 95% within 50ms)"
     url: "https://www.cloudflare.com/network/"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Cloudflare IR: Q4 and fiscal year 2025 results press release (Form 8-K Exhibit 99.1, 2026-02-10)"
     url: "https://cloudflare.net/files/doc_financials/2025/q4/Q4-25-Exhibit-99-1_FINAL.pdf"
     accessedAt: "2026-11-03"
   - label: "Cloudflare IR: Q2 2026 results press release (Form 8-K Exhibit 99.1, 2026-08-06 — $696.1M revenue, +36% YoY)"
     url: "https://cloudflare.net/files/doc_financials/2026/q2/Q2-26-Exhibit-99-1.pdf"
     accessedAt: "2026-11-03"
+  - label: "Cloudflare official press release: Q3 2026 results ($782.5M revenue, +39% YoY, 2026-11-05)"
+    url: "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-third-quarter-2026-financial-results/"
+    accessedAt: "2026-12-21"
 ---
 
 ## Service overview
 
 Cloudflare is the network service that stands in front of websites and APIs. Founded in 2009 and listed on the NYSE in 2019 (ticker: NET), it began with CDN, DDoS protection, and DNS, and has grown into an edge platform spanning serverless compute (Workers) and object storage (R2).
 
-Cloudflare holds a special place for this site, too. It appears in the techStack of 22 of the 54 services we've dissected (as of September 28, 2026, its own article included; 12 of 25 when this article first ran in July 2026), and it was the single technology shared by both sides of our Notion vs. Obsidian comparison. This site itself moved from Vercel to Cloudflare Workers on September 12, 2026, and is now served from this layer. Dig into individual services and this layer keeps showing up — this article's subject is the layer itself.
+Cloudflare holds a special place for this site, too. It appears in the techStack of 60 of the 137 services we've dissected (as of December 21, 2026, its own article included; 22 of 54 on September 28, 2026, and 12 of 25 when this article first ran in July 2026), and it was the single technology shared by both sides of our Notion vs. Obsidian comparison. This site itself moved from Vercel to Cloudflare Workers on September 12, 2026, and is now served from this layer. Dig into individual services and this layer keeps showing up — this article's subject is the layer itself.
 
 :::fact
-Per the official earnings release (February 10, 2026), fiscal year 2025 revenue was $2,167.9 million, up 30% year over year. The full-year GAAP operating loss was $207.2 million (9.6% of revenue), while non-GAAP operating income was $303.9 million (14.0%). For Q4 alone, revenue was $614.5 million, the GAAP operating loss was $49.2 million (8% of revenue), and non-GAAP operating income was $89.6 million (14.6%). Q4 included the largest contract in company history, averaging $42.5 million per year, and remaining performance obligations grew 48% year over year as the shift to large contracts continues. Per the Q2 2026 earnings release (August 6, 2026), quarterly revenue was $696.1 million, up 36% year over year, and full-year revenue guidance is $2,864.0 to $2,870.0 million. The network spans 348 cities in 100+ countries (official network page, checked September 28, 2026), within 50 milliseconds of 95% of the world's Internet-connected population.
+Per the official earnings release (February 10, 2026), fiscal year 2025 revenue was $2,167.9 million, up 30% year over year. The full-year GAAP operating loss was $207.2 million (9.6% of revenue), while non-GAAP operating income was $303.9 million (14.0%). For Q4 alone, revenue was $614.5 million, the GAAP operating loss was $49.2 million (8% of revenue), and non-GAAP operating income was $89.6 million (14.6%). Q4 included the largest contract in company history, averaging $42.5 million per year, and remaining performance obligations grew 48% year over year as the shift to large contracts continues. Per the Q2 2026 earnings release (August 6, 2026), quarterly revenue was $696.1 million, up 36% year over year, and full-year revenue guidance is $2,864.0 to $2,870.0 million. The Q3 2026 release that followed (November 5, 2026) reported quarterly revenue of $782.5 million, up 39% year over year, a GAAP operating loss of $67.9 million (8.7% of revenue) and non-GAAP operating income of $137.1 million (17.5%), and raised full-year revenue guidance to $2,963.0 to $2,964.0 million. The network spans 348 cities in 100+ countries (official network page, checked September 28, 2026), within 50 milliseconds of 95% of the world's Internet-connected population.
 :::
 
 Correction (September 28, 2026). The first version presented the Q4-only operating figures (a GAAP operating loss of $49.2 million and non-GAAP operating income of $89.6 million) as fiscal year 2025 figures, which was wrong. They have been replaced with the full-year figures, and the Q4 figures are now given as quarterly figures.
 
 :::pull
-A name that appears in 22 of 54 dissections is no longer "a service" — it is closer to the ground the other services stand on.
+A name that appears in 60 of 137 dissections is no longer "a service" — it is closer to the ground the other services stand on.
 :::
 
 ::scorecard
@@ -114,4 +117,4 @@ Per the official earnings release, fiscal 2025 revenue of $2,167.9 million (up 3
 Continuing to invest through GAAP losses looks like a bet on the nature of infrastructure: once you become the bedrock, you cannot be swapped out. Maximize the base with a free plan, strengthen threat detection with the observed traffic, and use that credibility to win enterprise security and network budgets — to keep a loop where scale itself becomes product quality, expanding the surface beats near-term operating profit. The 48% growth in remaining performance obligations suggests the strategy is crystallizing into large contracts — and also, one suspects, that a head-on collision with the major clouds is drawing closer.
 :::
 
-A name that surfaced 22 times across 54 dissections is becoming less of a structure on the internet and more of its ground. Abandon NGINX and build your own; abandon containers and choose isolates — the obsession with staying light enough to remain the ground is the consistent theme of this company's engineering. Next time a dissection turns up a cf-ray header, this is the layer spreading underneath.
+A name that surfaced 60 times across 137 dissections is becoming less of a structure on the internet and more of its ground. Abandon NGINX and build your own; abandon containers and choose isolates — the obsession with staying light enough to remain the ground is the consistent theme of this company's engineering. Next time a dissection turns up a cf-ray header, this is the layer spreading underneath.
