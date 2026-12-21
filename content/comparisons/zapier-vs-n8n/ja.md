@@ -62,6 +62,9 @@ sources:
   - label: "GitHub: n8n-io/n8n Security Advisories"
     url: "https://github.com/n8n-io/n8n/security/advisories"
     accessedAt: "2026-10-06"
+  - label: "n8n公式ドキュメント: v3.0 breaking changes"
+    url: "https://docs.n8n.io/changelog/v30-breaking-changes"
+    accessedAt: "2026-12-21"
 ---
 
 [Zapier](/ja/articles/zapier)と[n8n](/ja/articles/n8n)は、同じ仕事をする。アプリとアプリをつなぎ、条件で分岐し、AIを呼び、人の手を減らす。Zapierは2012年に米国で公開され、n8nは2019年にベルリンでリポジトリが作られた。2本の解剖記事を重ねると、違いは機能の一覧ではなく、数え方と置き場所に出ている。
@@ -143,7 +146,7 @@ Zapierの公式Security & Complianceページ（2026年10月6日確認）によ�
 
 | 項目 | Zapier | n8n |
 | --- | --- | --- |
-| 動く場所 | Zapierのクラウドのみ（米国のAWS） | n8n Cloud、または自分のサーバー（Docker、npm） |
+| 動く場所 | Zapierのクラウドのみ（米国のAWS） | n8n Cloud、または自分のサーバー（Docker。npmでの導入は2026年11月の3.x安定版で終了） |
 | ソースコード | 非公開（連携キットとMCP・SDKのみ公開） | 公開（Sustainable Use License＋.eeはEnterprise License） |
 | 自分のインフラで動かす選択肢 | なし | あり（Community・Business・Enterprise） |
 | 脆弱性情報の公開 | Security & Complianceページに監査と認証の記載 | GitHub Security Advisoriesで個別に公開（2026年に196件） |

@@ -62,6 +62,9 @@ sources:
   - label: "GitHub: n8n-io/n8n Security Advisories"
     url: "https://github.com/n8n-io/n8n/security/advisories"
     accessedAt: "2026-10-06"
+  - label: "n8n docs: v3.0 breaking changes"
+    url: "https://docs.n8n.io/changelog/v30-breaking-changes"
+    accessedAt: "2026-12-21"
 ---
 
 [Zapier](/en/articles/zapier) and [n8n](/en/articles/n8n) do the same job. They connect one app to another, branch on conditions, call AI, and reduce manual work. Zapier launched in the United States in 2012; n8n's repository was created in Berlin in 2019. Laying the two anatomy articles over each other, the difference shows up not in the feature list but in how they count and where they run.
@@ -143,7 +146,7 @@ According to Zapier's official Security & Compliance page (checked October 6, 20
 
 | Item | Zapier | n8n |
 | --- | --- | --- |
-| Where it runs | Zapier's cloud only (AWS, United States) | n8n Cloud or your own server (Docker, npm) |
+| Where it runs | Zapier's cloud only (AWS, United States) | n8n Cloud or your own server (Docker; npm installs ended with the 3.x stable release in November 2026) |
 | Source code | Closed (only the integration kit, MCP and SDK are public) | Published (Sustainable Use License; .ee under the Enterprise License) |
 | Run on your own infrastructure | No | Yes (Community, Business, Enterprise) |
 | Vulnerability disclosure | Audits and certifications listed on the Security & Compliance page | Individual GitHub Security Advisories (196 in 2026) |
