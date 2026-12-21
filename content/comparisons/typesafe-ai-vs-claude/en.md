@@ -79,7 +79,7 @@ This relationship looks closer to a division of labor than to competition. As th
 The two companies also differ in what can be checked from the outside.
 
 :::fact
-According to the [Claude](/en/articles/claude) dissection, anyone can use Claude starting from a free plan, with five tiers for individuals, teams, and enterprises plus usage-based API pricing. Anthropic is a public benefit corporation with roughly 2,500 employees and a reported valuation of $965 billion as of May 2026. According to the [TypeSafe AI](/en/articles/typesafe-ai) dissection, Jev opened in early access on September 15, 2026, with developers invited from a waitlist. Input is text only and the context length is 64k tokens. Investor names, the amount raised, headcount, and the model's architecture are not public. This site has not been able to try Jev either.
+According to the [Claude](/en/articles/claude) dissection, anyone can use Claude starting from a free plan, with six tiers for individuals, teams, and enterprises (as of December 2026) plus usage-based API pricing. Anthropic is a public benefit corporation with roughly 2,500 employees and a reported valuation of $965 billion as of May 2026. According to the [TypeSafe AI](/en/articles/typesafe-ai) dissection, Jev opened in early access on September 15, 2026, with developers invited from a waitlist. Input is text only and the context length is 64k tokens. Investor names, the amount raised, headcount, and the model's architecture are not public. This site has not been able to try Jev either.
 :::
 
 :::fact
