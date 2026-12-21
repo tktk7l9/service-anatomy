@@ -6,8 +6,8 @@ lead: "Bitwardenの公式ブログは、2022年に1億ドルの出資を受け�
 category: saas
 tags: [password-manager, security, open-source, end-to-end-encryption, azure, rust, ai-agent]
 publishedAt: "2026-10-10"
-updatedAt: "2026-10-10"
-lastVerified: "2026-10-10"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://bitwarden.com/"
 # Affiliate link placeholder: no public affiliate program was found (https://bitwarden.com/affiliates/
 # returned 404 on 2026-10-10; https://bitwarden.com/partners/become-a-partner/ offers only MSP,
@@ -71,7 +71,7 @@ sources:
     accessedAt: "2026-10-10"
   - label: "Bitwarden: Pricing"
     url: "https://bitwarden.com/pricing/"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-21"
   - label: "Bitwarden: 料金（日本語版）"
     url: "https://bitwarden.com/ja-jp/pricing/"
     accessedAt: "2026-10-10"
@@ -132,6 +132,12 @@ sources:
   - label: "Bitwarden Contributing Docs: Web Clients Architecture"
     url: "https://contributing.bitwarden.com/architecture/clients/"
     accessedAt: "2026-10-10"
+  - label: "Bitwarden公式ブログ: Delivering post-quantum cryptography（2026-12-07）"
+    url: "https://bitwarden.com/blog/delivering-post-quantum-cryptography/"
+    accessedAt: "2026-12-21"
+  - label: "Bitwarden公式ブログ（記事一覧）"
+    url: "https://bitwarden.com/blog/"
+    accessedAt: "2026-12-21"
 ---
 
 Bitwardenは、パスワードやパスキー、カード番号などを暗号化して預かり、ブラウザの拡張機能、デスクトップ、スマートフォンのあいだで同期するパスワード管理サービスだ。当サイトが解剖した[1Password](/ja/articles/1password)と同じ市場にいるが、立ち位置は対照的で、無料プランで台数も件数も無制限に使え、ソースコードはすべてGitHubで公開され、自分のサーバーに置くこともできる。日本語のサイトと料金ページもある。その会社が2026年、有料プランの値段を改め、AIエージェントに資格情報を渡す仕組みをオープンソースで出した。
@@ -174,6 +180,10 @@ GitHubのbitwarden/serverのREADME（2026-10-10確認）によれば、サーバ
 
 :::fact
 公式のセキュリティ白書によれば、クラウドのデータベースはMicrosoft Azureの上にあり、Azureの保存時の暗号化TDEを設定し、データの処理と保存にはMicrosoftが管理するAzure Kubernetes Serviceなどを使う。セキュリティFAQは、クラウドのサーバーを米国とEUのMicrosoft Azureに置くと書く。白書は、端の側でWAFとDDoS対策、キャッシュを担うCDNを使うと書くが、事業者の名前は出していない。当サイトの実観測（2026-10-10）では、vault.bitwarden.com と vault.bitwarden.eu はAzure Storageに特有のx-ms-request-idとx-ms-versionのヘッダーを返し、api.bitwarden.com は1分あたりのレート制限のヘッダーを返した。公式ブログ（2025-08-14）によれば、会社はCure53やInsight Risk Consultingのような外部の専門家による年次のセキュリティ監査を、サーバー、Webアプリケーション、各クライアント、ソースコードに対して行い、HackerOneのバグ報奨金プログラムも運営する。コンプライアンスのページは、Web、ブラウザ拡張、デスクトップの各クライアントと中核のアプリケーションやライブラリに対するソースコードの監査と侵入テストを毎年行うと書き、SOC 2 Type IIとSOC 3、ISO 27001、HIPAAへの対応を掲げる。
+:::
+
+:::fact
+公式ブログ（2026年12月7日）によれば、保管庫の項目は端末上でAES-256（AES-256-CBC-HMAC）で暗号化してからサーバーへ送り、共有や緊急アクセス、アカウント復旧での鍵の受け渡しにはRSA（RSA-OAEP）を使っている。耐量子暗号への切り替えとして、署名のML-DSA（FIPS 204）をリリース2026.11.0から新しいアカウントに入れ、既存のアカウントと組織には2027年に広げる。共有と緊急アクセスの鍵交換は、従来の暗号と組み合わせたML-KEM（FIPS 203）に2027年に移し、既存のアカウントは利用者や管理者の操作なしに自動で切り替わるとしている。すべてのクライアントは、オープンソースのRustの暗号ライブラリを共有する。同じ年の11月18日にはWindowsとmacOSの標準のパスキー機能との連携と、Windows HelloやTouch IDでのログインを発表した。
 :::
 
 :::guess
