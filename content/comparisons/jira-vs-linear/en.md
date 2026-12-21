@@ -5,7 +5,7 @@ lead: "This site's dissection of Linear opens with the line that people open Jir
 slugA: "jira"
 slugB: "linear"
 publishedAt: "2026-10-07"
-updatedAt: "2026-10-07"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-07"
 sources:
   - label: "Atlassian: Jira pricing"
@@ -50,6 +50,9 @@ sources:
   - label: "Linear official blog: Styling Linear for the future with StyleX (2026-08-26)"
     url: "https://linear.app/now/styling-linear-for-the-future-stylex"
     accessedAt: "2026-10-07"
+  - label: "Atlassian: Announces First Quarter Fiscal Year 2027 Results (Business Wire, 2026-11-05)"
+    url: "https://www.morningstar.com/news/business-wire/20261105890344/atlassian-announces-first-quarter-fiscal-year-2027-results"
+    accessedAt: "2026-12-21"
 ---
 
 [Jira](/en/articles/jira) and [Linear](/en/articles/linear) are often mentioned side by side as tools for software teams to track issues. Jira launched in 2002 and spread on the flexibility to mirror any organization's process. Linear writes to a local database first and syncs afterwards, and has sold the speed of an action that is finished the moment you click. Putting the two dissections side by side, the difference lies not in the number of features but in what each adapts to the customer and what each asks the customer to adapt to.
@@ -62,6 +65,10 @@ Atlassian, which sells Jira, is listed and does not disclose Jira's revenue on i
 
 :::fact
 According to Atlassian's earnings release (2026-08-06), revenue for the fiscal year ended June 2026 was $6.572 billion (up 26%) and Subscription ARR $6.606 billion (up 23%); its software is used by more than 350,000 customers, and 57,334 customers have more than $10,000 in Cloud ARR. The shareholder letter attributes cloud growth to seat expansion in Jira and Confluence. On March 11, 2026, Atlassian announced a reduction of about 10% of its workforce (about 1,600 employees) to self-fund further investment in AI and enterprise sales. According to Linear's official blog (2026-08-26), Linear passed $100 million in ARR in 2026, more than 40,000 companies pay for it, net revenue retention is 177%, and it is cash-flow positive with more cash in the bank than everything it has raised. The same post announced a $99 million tender offer at a $2.5 billion valuation, letting current and former employees sell part of their equity, and said Linear is hiring for more than 30 open roles.
+:::
+
+:::fact
+For the following quarter, according to the November 5, 2026 earnings release (distributed by Business Wire), Atlassian's revenue for the first quarter of the fiscal year ending June 2027 (July–September) was $1.772 billion (up 24% year over year), with cloud at $1.302 billion (up 31%) and subscription ARR at $6.812 billion (up 23%). The full-year outlook now expects Data Center to decline about 16.0%. The table below keeps the full-year (fiscal 2026) figures.
 :::
 
 | Item | Jira (Atlassian) | Linear |
