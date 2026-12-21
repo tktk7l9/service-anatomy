@@ -6,8 +6,11 @@ lead: "More than half of the sole proprietors who file their taxes with cloud so
 category: saas
 tags: [accounting, small-business, fintech, azure, mcp]
 publishedAt: "2026-09-29"
-updatedAt: "2026-09-29"
-lastVerified: "2026-09-29"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
+expires:
+  - date: "2027-03-15"
+    claim: "The first-year campaign (Self and Basic free, Total half price in the first year) for applications through March 15, 2027 (check the next period and conditions on the pricing page)"
 serviceUrl: "https://www.yayoi-kk.co.jp/shinkoku/aoiroshinkoku/"
 affiliate:
   url: "https://af.moshimo.com/af/c/click?a_id=5825559&p_id=914&pc_id=1138&pl_id=12106"
@@ -174,7 +177,7 @@ According to Yayoi's notice (2025-09-01), Yayoi Blue Return Online revised its p
 :::
 
 :::fact
-For comparison, freee's official pricing page lists its Standard plan for sole proprietors, which can file consumption-tax returns, at ¥23,760 a year before tax, and its Starter plan, which cannot, at ¥11,760. According to Money Forward Cloud's notice (2026-09-24), its Personal plan, which can file consumption-tax returns, goes from ¥15,360 to ¥22,560 a year before tax for renewals from December 1, 2026.
+For comparison, freee's official pricing page lists its Standard plan for sole proprietors, which can file consumption-tax returns, at ¥23,760 a year before tax, and its Starter plan, which cannot, at ¥11,760. According to Money Forward Cloud's notice (2026-09-24), its Personal plan, which can file consumption-tax returns, went up from ¥15,360 to ¥22,560 a year before tax for renewals from December 1, 2026.
 :::
 
 :::guess
