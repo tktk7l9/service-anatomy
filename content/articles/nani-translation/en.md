@@ -6,8 +6,8 @@ lead: "Instead of a machine that returns a translation and nothing else, it repr
 category: ai-tool
 tags: [ai, translation, electron, nextjs, indie-dev]
 publishedAt: "2026-07-16"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://nani.now/ja"
 vendor: "Kioku LLC"
 origin: "JP"
@@ -62,10 +62,16 @@ techStack:
 sources:
   - label: "Nani Translate official site (features)"
     url: "https://nani.now/ja/about"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Nani Translate pricing page (Free / PRO)"
     url: "https://nani.now/ja/pricing"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
+  - label: "Nani Translate changelog"
+    url: "https://nani.now/ja/changelog"
+    accessedAt: "2026-12-21"
+  - label: "Nani Translate blog: 2026 roadmap (2026-01-12)"
+    url: "https://nani.now/en/blog/2026-roadmap"
+    accessedAt: "2026-12-21"
   - label: "Zenn: the tech behind Nani Translate (by developer catnose)"
     url: "https://zenn.dev/catnose99/articles/nani-translate"
     accessedAt: "2026-09-28"
@@ -82,6 +88,10 @@ Nani Translate is an AI translation tool from Kioku LLC. Alongside the web versi
 
 :::fact
 According to the official site, the main features are: (1) translations in multiple tones (casual/formal, etc.), (2) nuance explanations with example sentences, (3) AI proofreading, (4) screenshot and image translation, and (5) locally-stored translation history. The free plan covers basic translation, proofreading, and image translation; the PRO plan (¥1,000/month, ¥12,000/year) unlocks higher-grade models, a 100,000-character limit for long texts, and over 2 million tokens per month.
+:::
+
+:::fact
+The changelog shows steady small improvements through September–December 2026: pinned translation history (September), per-language reading guides such as romaji, pinyin, or IPA (October), translating selected text on the Mac by pressing ⌘C twice (November), more natural AI pronunciation (December 10), and a setting that shows word and phrase notes only for a language you are learning (December 18). The app interface added Traditional Chinese, Spanish, and French. Platforms are still the web version plus macOS/Windows apps; the roadmap published in January 2026 lists mobile apps and PDF translation as being explored, possibly not in 2026. As of December 21, 2026, the changelog records no pricing change.
 :::
 
 Down to the name — "Nani?" is the Japanese equivalent of "wait, what?" — it is designed less as a tool and more as a companion.
