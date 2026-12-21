@@ -1,13 +1,13 @@
 ---
 service: "ElevenLabs"
-title: "声をAPIにした会社 — ElevenLabsは75ミリ秒の音声合成と「声の持ち主への報酬」で、評価額110億ドルに届いた"
-description: "テキスト読み上げ・文字起こし・吹き替え・音声エージェントを1つにまとめたAI音声のElevenLabs。ポーランド出身の2人が2022年に創業し、2026年2月に評価額110億ドル、同年4月にARR5億ドルを超えた。約75ミリ秒で話し始めるAPI、LLMの出力を流し込めるWebSocket、人間が確認した声だけを並べて持ち主に現金を払うVoice Library、1年間22%のアフィリエイトまでを、公式ブログ・料金ページ・ドキュメント・採用ページから解剖する。"
-lead: "APIの料金表には「1,000文字あたり0.04ドル」「約75ミリ秒」と並ぶ。声のマーケットには「人間が確認したプロの声だけを載せる」と書き、使われた分は声の持ち主にStripe経由で現金を払う。創業から4年足らずで評価額110億ドル、ARR5億ドル超に達したElevenLabsは、開発者の道具であり、声優の取引所であり、企業のコールセンターでもある。その設計と稼ぎ方を解剖する。"
+title: "声をAPIにした会社 — ElevenLabsは100ミリ秒の音声合成と「声の持ち主への報酬」で、評価額220億ドルに届いた"
+description: "テキスト読み上げ・文字起こし・吹き替え・音声エージェントを1つにまとめたAI音声のElevenLabs。ポーランド出身の2人が2022年に創業し、2026年2月に評価額110億ドル、同年4月にARR5億ドルを超え、9月には評価額220億ドルとなった。約100ミリ秒で話し始めるAPI、LLMの出力を流し込めるWebSocket、人間が確認した声だけを並べて持ち主に現金を払うVoice Library、1年間22%のアフィリエイトまでを、公式ブログ・料金ページ・ドキュメント・採用ページから解剖する。"
+lead: "APIの料金表には「1,000文字あたり0.04ドル」「約100ミリ秒」と並ぶ。声のマーケットには「人間が確認したプロの声だけを載せる」と書き、使われた分は声の持ち主にStripe経由で現金を払う。創業から4年足らずで評価額220億ドル、ARR5億ドル超に達したElevenLabsは、開発者の道具であり、声優の取引所であり、企業のコールセンターでもある。その設計と稼ぎ方を解剖する。"
 category: ai-tool
 tags: [ai-voice, text-to-speech, api, voice-agents, creator-economy]
 publishedAt: "2026-09-28"
-updatedAt: "2026-10-06"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://elevenlabs.io/"
 # Affiliate link placeholder: the owner must sign up for the ElevenLabs affiliate program
 # (https://elevenlabs.io/affiliates, managed on PartnerStack) before enabling this block.
@@ -21,9 +21,9 @@ heroTheme: "elevenlabs"
 scores: { product: 4.5, ux: 4.0, tech: 4.5, business: 4.5 }
 techStack:
   - layer: "音声モデル"
-    name: "Eleven v3 / Multilingual v2 / Flash v2.5 / Scribe v2 (in-house)"
+    name: "Eleven v4 / Eleven v3 / Multilingual v2 / Flash v2.5 / Scribe v3 (in-house)"
     confidence: confirmed
-    evidence: "公式ドキュメントのモデル一覧に、70以上の言語に対応するEleven v3、約75ミリ秒のFlash v2.5、90以上の言語を文字起こしするScribe v2などを明記"
+    evidence: "公式ドキュメントのモデル一覧に、90以上の言語に対応する最上位のEleven v4、70以上の言語のEleven v3、遅延の中央値約100ミリ秒のFlash v2.5、90以上の言語を文字起こしするScribe v3などを明記（2026-12-21確認）"
     evidenceUrl: "https://elevenlabs.io/docs/overview/models"
   - layer: "GPU・クラウド"
     name: "Google Cloud G4 VM (NVIDIA RTX PRO 6000 Blackwell)"
@@ -69,6 +69,9 @@ techStack:
     confidence: likely
     evidence: "当サイトの観測（2026-09-28）で、公式サイトの画像URLが eleven-public-cdn.elevenlabs.io/payloadcms/ 配下にあり、Content-Security-Policy の frame-ancestors に payload.elevenlabs.io が許可されている。公式の明言は見当たらない"
 sources:
+  - label: "ElevenLabs公式ブログ: 3億ドルの従業員テンダーオファー、評価額220億ドル（2026-09-30）"
+    url: "https://elevenlabs.io/blog/tender-22bn"
+    accessedAt: "2026-12-21"
   - label: "ElevenLabs公式ブログ: 5億ドルのシリーズD、評価額110億ドル（2026-02-04）"
     url: "https://elevenlabs.io/blog/series-d"
     accessedAt: "2026-09-28"
@@ -92,13 +95,13 @@ sources:
     accessedAt: "2026-09-28"
   - label: "ElevenLabs公式: 料金ページ（ElevenAPI）"
     url: "https://elevenlabs.io/pricing/api"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "ElevenLabs公式: 料金ページ（ElevenAgents・通話分単位の課金）"
     url: "https://elevenlabs.io/pricing/agents"
     accessedAt: "2026-09-28"
   - label: "ElevenLabs公式ドキュメント: Models"
     url: "https://elevenlabs.io/docs/overview/models"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "ElevenLabs公式APIリファレンス: WebSocketによるテキスト逐次入力の音声合成"
     url: "https://elevenlabs.io/docs/api-reference/text-to-speech/v-1-text-to-speech-voice-id-stream-input"
     accessedAt: "2026-09-28"
@@ -155,6 +158,8 @@ Wikipediaによれば、ElevenLabsは2022年に、元Googleのエンジニアだ
 
 :::fact
 シリーズDの公式発表は、2025年を「3億3,000万ドル超のARR」で終えたと書いた。2026年5月5日の公式ブログは2025年末のARRを3億5,000万ドルとし、2026年の最初の4か月でARR5億ドルを超えたと発表している。同じ記事によれば、従業員は50か国以上に530人で、成長を牽引したのはカスタマーサポート・営業・採用などに音声エージェントを導入する企業だという。この記事はシリーズDの3回目のクローズにあたり、投資家にはBlackRockなどの機関投資家のほか、NVIDIA・Santander・Deutsche Telekomといった事業会社、俳優のジェイミー・フォックスらが加わった。シリーズDの発表は顧客として、Deutsche Telekom・Revolut・Meta・Epic Games・Duolingo・NVIDIAなどの名前を挙げている。
+
+2026年9月30日の公式ブログは、WellingtonとT. Rowe Priceが主導した3億ドルの従業員向けテンダーオファー（株式の売却機会）を完了し、評価額が2月のシリーズDの2倍にあたる220億ドルになったと発表した。同じ記事によれば、売上に占めるエンタープライズの比率は55%、音声エージェントの週あたり会話数は2月の3倍の1,500万件超、従業員は800人超に増えている。
 :::
 
 :::pull
@@ -167,7 +172,7 @@ Wikipediaによれば、ElevenLabsは2022年に、元Googleのエンジニアだ
 
 ElevenLabsのUXは、「開発者には速さ、クリエイターには選択肢、声の持ち主には報酬」という3方向に設計されている。
 
-- **話し始めるまでの速さを数字で約束する**。公式のモデル一覧は、Flash v2.5の遅延を「約75ミリ秒」、会話向けのEleven v3 Conversationalを「約280ミリ秒」と明記する。品質重視のv3と速さ重視のFlashを並べ、用途で選ばせる。
+- **話し始めるまでの速さを数字で約束する**。公式のモデル一覧は、Flash v2.5とEleven v4 Turboの遅延を「約100ミリ秒」、会話向けのEleven v3 Conversationalを「約165ミリ秒」と明記する（いずれもアプリとネットワークの遅延を除いた中央値）。品質重視のv4・v3と速さ重視のFlash・Turboを並べ、用途で選ばせる。
 - **LLMの出力をそのまま流し込める**。WebSocketのエンドポイントは、テキストを少しずつ送りながら音声を受け取れ、文字ごとの開始時刻と長さ（alignment）も返す。LLMが文章を書き終えるのを待たずに読み上げ始め、字幕や口の動きを合わせる、という音声エージェントの定番の作りがAPIの形に組み込まれている。
 - **AIエージェントが読みやすい入口を用意する**。公式サイトはllms.txtを置き、`Accept: text/markdown` を付けて取得すると、ナビゲーションを除いたMarkdownを返す。OAuthで接続するホスト型のMCPサーバーもあり、Claude CodeやCursorなどから音声生成やエージェントの設定変更を呼べる。
 - **1つのクレジットを全製品で使い回す**。料金ページによれば、月額プランのクレジットは読み上げ・文字起こし・音楽・吹き替えなどで共有され、使わなかった分は最大2か月（月の割当の2倍まで）繰り越せる。ただしダウングレードや解約をすると未使用分は失われる。
@@ -213,4 +218,4 @@ ElevenLabsの収益は、個人・チーム向けの月額サブスクリプシ�
 Voice Libraryの報酬は、声の複製で仕事を奪われかねない側の人に、供給者として稼ぐ道を用意する仕組みでもある。人間が確認した声だけを載せ、持ち主が公開の止め方を選べるようにしているのは、声の権利をめぐる反発を和らげつつ、他社にない声の品ぞろえを集めるためとみられる。同じように、YouTuberやブロガーに12か月22%を払うアフィリエイトは、声を使う側のクリエイター自身を販売網に変える。開発者向けの道具、声優の取引所、企業の電話窓口という性格の違う3つの事業が、1つの音声モデルの上で互いの入口になっている、というのが当サイトの見立てだ。
 :::
 
-ElevenLabsが売っているのは、合成音声の「品質」だけではない。75ミリ秒で話し始める速さ、LLMの出力を流し込める形、声の持ち主が報われる市場、そして通話1分という企業が比べやすい単位——声が関わる場面ごとに、使う側が迷わない入口を1つずつ用意してきた。AIが話すことが特別でなくなったとき、どの声で話すかを握っている会社が強い。ElevenLabsはその場所を、4年足らずで取りにいった。
+ElevenLabsが売っているのは、合成音声の「品質」だけではない。約100ミリ秒で話し始める速さ、LLMの出力を流し込める形、声の持ち主が報われる市場、そして通話1分という企業が比べやすい単位——声が関わる場面ごとに、使う側が迷わない入口を1つずつ用意してきた。AIが話すことが特別でなくなったとき、どの声で話すかを握っている会社が強い。ElevenLabsはその場所を、4年足らずで取りにいった。
