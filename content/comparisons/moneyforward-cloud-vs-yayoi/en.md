@@ -1,16 +1,19 @@
 ---
 title: "Money Forward Cloud vs. Yayoi Compared — Tax-Return Software Priced by Features, or Priced by Support"
 description: "A comparison of two Japanese tax-return tools for sole proprietors and freelancers: Money Forward Cloud Tax Return and Yayoi (Yayoi Blue Return Online / Yayoi White Return Online). From the official pages as of October 1, 2026: plan names and prices (first year vs. year two onward), bank-feed import, e-Tax filing, smartphone apps, invoice-system and consumption-tax support, and support channels — plus why the two price lists are cut so differently."
-lead: "For the lowest plan that can file a consumption-tax return, the annual price before tax is ¥11,800 at Yayoi, with the first year free, and ¥15,360 at Money Forward, rising to ¥22,560 from December 1, 2026. But the two companies are not putting different prices on the same thing. Money Forward splits its plans by features; Yayoi splits them by support. Which one fits depends on which side of that cut your own situation falls."
+lead: "For the lowest plan that can file a consumption-tax return, the annual price before tax is ¥11,800 at Yayoi, with the first year free, and ¥22,560 at Money Forward, up from ¥15,360 since the December 1, 2026 revision (existing contracts move at their first renewal on or after that date). But the two companies are not putting different prices on the same thing. Money Forward splits its plans by features; Yayoi splits them by support. Which one fits depends on which side of that cut your own situation falls."
 slugA: "moneyforward-cloud"
 slugB: "yayoi"
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-02"
+expires:
+  - date: "2027-03-15"
+    claim: "Yayoi's first-year free campaign (free in the first year) for applications through March 15, 2027 (check the next period and conditions on the pricing page)"
 sources:
   - label: "Money Forward Cloud Tax Return: pricing (Japanese)"
     url: "https://biz.moneyforward.com/tax_return/price/"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-21"
   - label: "Money Forward Cloud support: partial revision of pricing (effective December 1, 2026 and June 1, 2027) (Japanese)"
     url: "https://biz.moneyforward.com/support/plan/news/20260924.html"
     accessedAt: "2026-10-01"
@@ -52,7 +55,7 @@ Three Japan-specific terms appear throughout. A "blue return" (aoiro shinkoku) i
 :::fact
 According to the Money Forward Cloud Tax Return pricing page, there are three plans for individuals, and all listed prices exclude tax. According to the company's notice, base fees for paid sole-proprietor contracts are revised on December 1, 2026; for contracts already in force on that date, the revised fees apply from the renewal that falls on or after December 1.
 
-| Plan | Annual billing (now) | Annual billing (from December 1, 2026) | Monthly billing (now → revised) |
+| Plan | Annual billing (before the revision) | Annual billing (from December 1, 2026) | Monthly billing (before → revised) |
 | --- | --- | --- | --- |
 | Personal Mini | ¥10,800/year | ¥10,800/year (unchanged) | ¥1,280 → ¥1,680 |
 | Personal | ¥15,360/year | ¥22,560/year | ¥1,680 → ¥2,880 |
@@ -78,7 +81,7 @@ According to the Yayoi White Return Online pricing page, the Free plan offers "a
 :::
 
 :::pull
-For the lowest plan that can file a consumption-tax return, the annual price before tax is ¥11,800 for Yayoi's Self plan (free in the first year) and ¥15,360 for Money Forward's Personal plan, which becomes ¥22,560 from December 1, 2026.
+For the lowest plan that can file a consumption-tax return, the annual price before tax is ¥11,800 for Yayoi's Self plan (free in the first year) and ¥22,560 for Money Forward's Personal plan (¥15,360 before the December 1, 2026 revision).
 :::
 
 Yayoi's first-year price is what applies when the campaign conditions are met. The regular annual fee starts in year two, so the "from the second year" column is the closer picture when comparing. With Money Forward, following the example in the notice, a contract taken on annual billing before December 1 moves to the revised fee at its renewal one year later.
