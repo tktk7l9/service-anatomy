@@ -1,12 +1,12 @@
 ---
 service: "Sentry"
 title: "Sentryはなぜ「SDKはMIT・本体はFSL」なのか — エラー監視の定番が、ソースを公開したまま競合の再販だけを止める仕組みと料金の作り方"
-description: "エラー監視・トレース・セッションリプレイのSaaS、Sentry。2008年のDjangoの小さなコードから始まり、累計2億1,700万ドルを調達した会社は、サーバーのソースをすべてGitHubに置いたまま、2019年にBSL、2023年に自作のFunctional Source License（FSL）へ切り替えた。SDKはMITのまま残し、本体だけ「競合する商用利用」を2年間禁じる線引きと、イベント量で課金するTeam月29ドルからの料金、1人月40ドルのAI（Seer）、Rust製のRelayとClickHouseの構成を、公式ブログ・ライセンス本文・ドキュメントから解剖する。"
+description: "エラー監視・トレース・セッションリプレイのSaaS、Sentry。2008年のDjangoの小さなコードから始まり、累計2億1,700万ドルを調達した会社は、サーバーのソースをすべてGitHubに置いたまま、2019年にBSL、2023年に自作のFunctional Source License（FSL）へ切り替えた。SDKはMITのまま残し、本体だけ「競合する商用利用」を2年間禁じる線引きと、イベント量で課金するTeam月29ドルからの料金、クレジットで従量課金するAI（Seer）、Rust製のRelayとClickHouseの構成を、公式ブログ・ライセンス本文・ドキュメントから解剖する。"
 lead: "Sentryのサーバーのコードは、今もGitHubで誰でも読める。社内で動かすのも自由だ。ただし、それを使ってSentryと同じサービスを売ることは、公開から2年間だけ禁じられている。一方で、アプリに組み込むSDKはMITライセンスのままで、他社が「Sentry SDKをそのまま使える」と宣伝することも妨げない。開発者に入口を開いたまま、出口の再販だけを止める——エラー監視の定番になった会社の、ライセンスと料金の設計を解剖する。"
 category: dev-tool
 tags: [observability, error-tracking, monitoring, licensing, open-source]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-02"
 serviceUrl: "https://sentry.io/"
 vendor: "Functional Software, Inc. (dba Sentry)"
@@ -109,10 +109,10 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Sentry公式: 料金ページ（プラン・含まれる量・追加料金）"
     url: "https://sentry.io/pricing/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-21"
   - label: "Sentryドキュメント: Pricing & Billing（カテゴリ別単価・PAYG予算・Seerの料金・税）"
     url: "https://docs.sentry.io/pricing/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-21"
   - label: "Sentry公式ブログ: Another year, another $1,000,000 to Open Source maintainers（2026-10-21）"
     url: "https://blog.sentry.io/another-year-another-1-000-000-to-open-source-maintainers/"
     accessedAt: "2026-11-02"
@@ -216,7 +216,7 @@ Sentryの収益は、プランの月額と、イベントの量に応じた課�
 :::
 
 :::fact
-同じドキュメントによれば、Seerは「アクティブなコントリビューター1人あたり月40ドル」で既存の契約に追加し、PAYG予算とは別の月額として請求される。アクティブなコントリビューターとは、Seerを有効にしたリポジトリに月2件以上のプルリクエストを出した人で、人数は毎月数え直す。GitHubの [bot] アカウントは数えない。2026年1月より前の旧Seerは、契約あたり月20ドルに25ドル分のクレジットが付き、修正の実行1回1.00ドルといった従量課金だったが、2026年1月以降は新規には提供されない。
+2026-11-02時点の同じドキュメントによれば、Seerは「アクティブなコントリビューター1人あたり月40ドル」で既存の契約に追加し、PAYG予算とは別の月額として請求される。アクティブなコントリビューターとは、Seerを有効にしたリポジトリに月2件以上のプルリクエストを出した人で、人数は毎月数え直す。GitHubの [bot] アカウントは数えない。2026年1月より前の旧Seerは、契約あたり月20ドルに25ドル分のクレジットが付き、修正の実行1回1.00ドルといった従量課金だったが、2026年1月以降は新規には提供されない。2026-12-21に確認した料金ページとドキュメント（最終更新12月18日）は、この人数課金を載せていない。Seerはクレジットの従量課金になり、Team・Business・Enterpriseの有料プランには請求期間ごとに5ドル分のSeerクレジットが付き、それを超える分は1クレジット0.01ドルで、LLMのトークン費用に5%を上乗せした額だと書く。追加のクレジットは自動チャージ（残高5ドル以下で補充）で買え、繰り越せるが購入から12か月で失効し、1日の上限に達するとSeerはその日止まる。PAYG予算と別の月額として請求される点は変わらない。
 :::
 
 :::fact

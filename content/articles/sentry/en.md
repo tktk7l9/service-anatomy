@@ -1,12 +1,12 @@
 ---
 service: "Sentry"
 title: "Why Sentry's SDKs Are MIT but Its Server Is Under the FSL — How the Error-Tracking Standard Publishes Its Source, Blocks Resellers, and Prices by Event Volume"
-description: "Sentry is the error tracking, tracing, and session replay SaaS that began as a small piece of Django code in 2008 and has raised $217M in total. It still keeps its server source on GitHub, but moved it to the Business Source License in 2019 and to its own Functional Source License (FSL) in 2023. A look, from Sentry's blog, the license text, and its docs, at how it keeps the SDKs MIT while barring competing commercial use of the server for two years, its volume-based pricing from $29/month on Team, Seer AI at $40 per active contributor, and an architecture built on Rust-based Relay, Kafka, and ClickHouse."
+description: "Sentry is the error tracking, tracing, and session replay SaaS that began as a small piece of Django code in 2008 and has raised $217M in total. It still keeps its server source on GitHub, but moved it to the Business Source License in 2019 and to its own Functional Source License (FSL) in 2023. A look, from Sentry's blog, the license text, and its docs, at how it keeps the SDKs MIT while barring competing commercial use of the server for two years, its volume-based pricing from $29/month on Team, Seer AI billed in usage credits, and an architecture built on Rust-based Relay, Kafka, and ClickHouse."
 lead: "Sentry's server code is still on GitHub for anyone to read, and you are free to run it inside your company. What you cannot do, for two years after each release, is use it to sell the same service. The SDKs you embed in your app, meanwhile, remain MIT-licensed, and nothing stops a competitor from advertising that it accepts Sentry SDKs as-is. Keep the front door open to developers, block only resale on the way out: this is a look at how the error-tracking standard designed its license and its pricing."
 category: dev-tool
 tags: [observability, error-tracking, monitoring, licensing, open-source]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-02"
 serviceUrl: "https://sentry.io/"
 vendor: "Functional Software, Inc. (dba Sentry)"
@@ -109,10 +109,10 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Sentry official: pricing page (plans, included volume, add-on rates)"
     url: "https://sentry.io/pricing/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-21"
   - label: "Sentry docs: Pricing & Billing (per-category rates, PAYG budget, Seer pricing, taxes)"
     url: "https://docs.sentry.io/pricing/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-21"
   - label: "Sentry blog: Another year, another $1,000,000 to Open Source maintainers (2026-10-21)"
     url: "https://blog.sentry.io/another-year-another-1-000-000-to-open-source-maintainers/"
     accessedAt: "2026-11-02"
@@ -216,7 +216,7 @@ According to the pricing docs (accessed 2026-11-02), usage beyond the included v
 :::
 
 :::fact
-The same docs say Seer is added to an existing subscription at "$40 per active contributor per month" and billed as its own monthly charge, separate from the PAYG budget. An active contributor is anyone who makes two or more pull requests to a Seer-enabled repository in a month, and counts reset monthly; GitHub [bot] accounts are excluded. Legacy Seer, before January 2026, was $20/month per subscription with $25 of credits and usage-based charges such as $1.00 per Issue Fix run; as of January 2026 it is no longer offered as an add-on.
+As of 2026-11-02, the same docs said Seer is added to an existing subscription at "$40 per active contributor per month" and billed as its own monthly charge, separate from the PAYG budget. An active contributor is anyone who makes two or more pull requests to a Seer-enabled repository in a month, and counts reset monthly; GitHub [bot] accounts are excluded. Legacy Seer, before January 2026, was $20/month per subscription with $25 of credits and usage-based charges such as $1.00 per Issue Fix run; as of January 2026 it is no longer offered as an add-on. When checked on 2026-12-21, the pricing page and the docs (last updated December 18) no longer list per-contributor pricing. Seer is now billed in usage credits: the paid Team, Business and Enterprise plans include $5 of Seer credit each billing cycle, usage beyond it costs $0.01 per credit, and the docs say Sentry adds a 5% markup to the underlying LLM provider's token cost. Extra credit can be bought with auto-reload (topped up when the balance is at or below $5), carries over but expires 12 months after purchase, and Seer pauses for the day when a daily limit is reached. It is still billed as its own monthly charge, separate from the PAYG budget.
 :::
 
 :::fact
