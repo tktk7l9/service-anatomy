@@ -5,8 +5,11 @@ lead: "freee splits its plans by whether you can file consumption tax. Yayoi giv
 slugA: "freee"
 slugB: "yayoi"
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-02"
+expires:
+  - date: "2027-03-15"
+    claim: "Yayoi's first-year free campaign (free in the first year) for applications through March 15, 2027 (check the next period and conditions on the pricing page)"
 sources:
   - label: "freee official: pricing plans for sole proprietors"
     url: "https://www.freee.co.jp/personal-business/accounting/pricing/"

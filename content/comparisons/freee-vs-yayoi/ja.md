@@ -5,8 +5,11 @@ lead: "freeeは消費税申告ができるかどうかでプランを分け、�
 slugA: "freee"
 slugB: "yayoi"
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-02"
+expires:
+  - date: "2027-03-15"
+    claim: "弥生の初年度無償キャンペーン（初年度0円）を2027年3月15日までの申し込み分とする記述（料金ページで次の期間と条件を確認する）"
 sources:
   - label: "freee公式: 個人事業主向け料金プラン"
     url: "https://www.freee.co.jp/personal-business/accounting/pricing/"
