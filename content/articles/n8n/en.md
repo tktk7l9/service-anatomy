@@ -6,8 +6,8 @@ lead: "The n8n pricing page says that pricing is based on workflow executions, r
 category: saas
 tags: [automation, no-code, ai, open-source, mcp, self-hosted, ai-agent, typescript]
 publishedAt: "2026-10-06"
-updatedAt: "2026-10-06"
-lastVerified: "2026-10-06"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://n8n.io/"
 # Affiliate link placeholder: n8n runs its own public affiliate program
 # (https://n8n.io/affiliates/; 30% of n8n Cloud referrals for 12 months, payouts via
@@ -111,6 +111,12 @@ sources:
   - label: "GitHub Security Advisory GHSA-v4pr-fm98-w9pg: Unauthenticated File Access via Improper Webhook Request Handling (CVE-2026-21858)"
     url: "https://github.com/n8n-io/n8n/security/advisories/GHSA-v4pr-fm98-w9pg"
     accessedAt: "2026-10-06"
+  - label: "n8n docs: v3.0 breaking changes"
+    url: "https://docs.n8n.io/changelog/v30-breaking-changes"
+    accessedAt: "2026-12-21"
+  - label: "AlternativeTo: n8n v3 has been released as the new stable release (2026-12-03)"
+    url: "https://alternativeto.net/news/2026/12/n8n-v3-has-been-released-as-the-workflow-automation-platform-s-new-stable-release/"
+    accessedAt: "2026-12-21"
 ---
 
 n8n is a workflow tool for building business automations and AI agents by connecting nodes. It plays in the same market as [Make](/en/articles/make) and [Zapier](/en/articles/zapier), but differs in publishing its source code and letting you run it free on your own server. The "runs free" part gathered 200,000 GitHub stars and 1.7 million monthly active builders; the "we run it for you" part and the "features for large companies" part are the revenue.
@@ -149,6 +155,10 @@ The n8n experience is built so you can move between low-code "connect the nodes"
 
 :::fact
 The n8n-io/n8n repository on GitHub (as of 2026-10-06) has 206,731 stars and 61,008 forks, its main language is TypeScript, and its description reads "Fair-code workflow automation platform with native AI capabilities. 400+ integrations." The latest release is n8n@2.41.7 from October 5, 2026. The root package.json requires Node.js 24 or later and pnpm 12.4.2 or later and builds with Turborepo. The dependencies in packages/cli/package.json include Express, the in-workspace @n8n/typeorm, pg, sqlite3, bull, ioredis, @modelcontextprotocol/sdk, isolated-vm, prom-client, Sentry, PostHog, RudderStack, libraries for SAML (samlify), OIDC (openid-client), and LDAP (ldapts), and @n8n_io/license-sdk. The catalog in pnpm-workspace.yaml pins langchain 1.2.30, @langchain/core 1.2.8, @langchain/langgraph 1.0.2, vue ^3.5.13, vite ^8.0.2, and express 5.1.0.
+:::
+
+:::fact
+n8n 3.0, released as a beta in October 2026, became stable with 3.4.1 (November 26, 2026), according to the official breaking-changes page. According to AlternativeTo (2026-12-03), 3.4.1 became the default on Cloud, Docker Hub and GitHub from December 1; new features will ship only on 3.x, 2.x moves to maintenance with security and critical fixes until at least December 1, 2027, and 1.x support ends on January 31, 2027. The main breaking changes in 3.0 are self-hosting limited to Docker (npm and `npx n8n` installs are no longer supported), removal of old nodes such as Function, Cron, Interval and the legacy OpenAI node, and safer defaults such as encryption-key rotation, a larger SSRF block list and an enforced Content Security Policy; the upgrade is one-way, so rolling back requires restoring a full backup.
 :::
 
 :::fact
