@@ -6,8 +6,8 @@ lead: "「月299円」と大きく書かれた料金の下に、小さく「48�
 category: dev-tool
 tags: [hosting, website-builder, ai, mcp, small-business, vibe-coding]
 publishedAt: "2026-09-30"
-updatedAt: "2026-09-30"
-lastVerified: "2026-09-30"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.hostinger.com/"
 # Affiliate link placeholder: Hostinger runs its own public affiliate program
 # (https://www.hostinger.com/affiliates, tracked on affiliates.hostinger.com;
@@ -123,6 +123,15 @@ sources:
   - label: "GitHub: hostinger/fireactions"
     url: "https://github.com/hostinger/fireactions"
     accessedAt: "2026-09-30"
+  - label: "Hostinger公式ブログ: Hostinger Creditsの開始（2026-11-10）"
+    url: "https://www.hostinger.com/blog/hostinger-credits-launch/"
+    accessedAt: "2026-12-21"
+  - label: "Hostinger公式ブログ: Hostinger Headlessの開始（2026-11-27）"
+    url: "https://www.hostinger.com/blog/hostinger-headless-launch/"
+    accessedAt: "2026-12-21"
+  - label: "Hostinger公式ブログ: GPUホスティングの開始（2026-12-16）"
+    url: "https://www.hostinger.com/blog/gpu-hosting-launch/"
+    accessedAt: "2026-12-21"
 ---
 
 Hostingerは、日本ではまだ知名度の低いレンタルサーバー会社だ。だが世界では、2025年に460万件の顧客と2億7,540万ユーロの売上を持ち、4年連続で50%以上伸びている。売っているのは、月数百円のレンタルサーバーと、その上に載せたAIのサイト作成ツールとエージェントだ。安売りに見える料金の裏に、現金を先に集め、紹介者に厚く払い、更新で回収する設計がある。
@@ -184,6 +193,10 @@ AI Builderの中身は、公式ブログの製品アップデート一覧から�
 
 :::fact
 2026年2月23日の公式決算ブログによれば、売上は2022年の6,960万ユーロ（前年比64%増）、2023年の1億1,020万ユーロ（57%増）、2024年の1億8,240万ユーロ（65%増）、2025年の2億7,540万ユーロ（51%増）と推移し、2022〜2025年の年平均成長率は58%。顧客数は150万件（2022年）から240万件、350万件、460万件（2025年・35%増）へ増えた。2023年に初めてEBITDAで240万ユーロの黒字を出した。2025年末時点でAI Builderの利用者は80万人以上、メールマーケティングのHostinger Reachの利用者は12月時点で15万人。NPSは+59。CEOのDaugirdas Jankus氏は「顧客はインフラやツールを管理したいのではなく、事業を営みたいのだ」と述べている。
+:::
+
+:::fact
+2026年の秋以降、Hostingerはホスティング以外の売り物を短い間隔で足している。公式ブログによれば、11月10日には「Hostinger Credits」を始め、AIでのサイト作成（AI Builder）、マーケティングのReach、業務を代行するHostinger Agent、GPUの利用を1つの残高で払えるようにした。目安は1,000クレジットで10ドルで、約150のAIモデルを1つのキーで呼べる「AI Router」を通じて、CursorなどHostinger外のツールからもこの残高を使える。11月27日にはAIコーディングツールで作ったプロジェクトを公開する「Hostinger Headless」を、12月16日には時間単位でNVIDIAのGPUを借りられるGPUホスティングを世界向けに始めた。GPUは1時間0.42ドルからで、米国と欧州の提携データセンターで動き、8月のベータ以降、11月30日までに3,400超の顧客が借りたという。
 :::
 
 :::fact
