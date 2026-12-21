@@ -185,7 +185,7 @@ Placing the assistant inside existing apps and making the agent work as a WhatsA
 ::techstack
 
 :::fact
-Models are released in two different ways. The flagship Muse Spark is served through the Meta Model API, while the official documentation says Muse Glimmer "takes a different path: you download the open weights and run it on your own hardware." Glimmer is under Apache 2.0; the earlier Llama models are distributed under per-generation licenses and use policies. The CEO letter (July 30, 2025) says the benefits of superintelligence should be shared broadly, while adding that Meta will need to be "careful about what we choose to open source." The Japanese announcement of Muse Spark says open-sourcing is being considered for the future.
+Models are released in two different ways. The flagship Muse Spark is served through the Meta Model API, while the official documentation says Muse Glimmer "takes a different path: you download the open weights and run it on your own hardware." Glimmer is under Apache 2.0; the earlier Llama models are distributed under per-generation licenses and use policies. The CEO letter (July 30, 2025) says the benefits of superintelligence should be shared broadly, while adding that Meta will need to be "careful about what we choose to open source." The Japanese announcement of Muse Spark says open-sourcing is being considered for the future. On October 15, 2026, Muse Spark's weights were published on Hugging Face as Muse Spark Open, under Meta's own Muse Model License rather than Apache 2.0.
 :::
 
 :::fact
@@ -197,7 +197,7 @@ On compute, the official post places Meta's own MTIA chips "at the center" of it
 :::
 
 :::guess
-Shipping the flagship as a closed API while releasing a small model under the most permissive license appears to be an adjustment from the Llama-era approach of distributing everything as weights. The division of roles is presumably this: widen the developer base by making a small local model the default, and recover the cost of the compute-heavy top model through the API and Meta's own products. Meta has not published concrete criteria for which models it will release in the future, so it is not possible to tell from outside whether this line is fixed.
+Shipping the flagship as a closed API while releasing a small model under the most permissive license appears to be an adjustment from the Llama-era approach of distributing everything as weights. The division of roles is presumably this: widen the developer base by making a small local model the default, and recover the cost of the compute-heavy top model through the API and Meta's own products. Publishing Muse Spark's weights right after the higher-end Muse Wonder arrived in October can also be read as a line of the form "the newest flagship goes out through the API, and the previous flagship is handed out as weights." Meta has not published concrete criteria for which models it will release in the future, so it is not possible to tell from outside whether this line is fixed.
 :::
 
 ## Business model
