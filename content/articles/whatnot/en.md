@@ -6,8 +6,8 @@ lead: "The biggest weakness of secondhand e-commerce was that photos and text co
 category: consumer-app
 tags: [live-shopping, marketplace, collectibles, e-commerce, creator-economy]
 publishedAt: "2026-07-23"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.whatnot.com/"
 vendor: "Whatnot Inc."
 origin: "US"
@@ -33,13 +33,16 @@ techStack:
 sources:
   - label: "Wikipedia: Whatnot (founding history, funding trajectory, gross merchandise value, category expansion, market share aggregated)"
     url: "https://en.wikipedia.org/wiki/Whatnot"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Press report, Fortune: Whatnot Series G ($545 million, $20 billion valuation, August 7, 2026)"
     url: "https://fortune.com/2026/08/07/ai-obsessed-silicon-valley-live-commerce-platform-whatnot-new-funding-round-20-billion/"
     accessedAt: "2026-09-28"
   - label: "Press report, Tubefilter: Whatnot Series G (lead investors, 2025 gross merchandise value)"
     url: "https://www.tubefilter.com/2026/08/07/whatnot-series-g-funding-round-545-million-live-shopping/"
     accessedAt: "2026-09-28"
+  - label: "Whatnot official blog: Black Friday Weekend Live (2026-11-17; 0% commission and other offers)"
+    url: "https://blog.teamwhatnot.com/unitedstates/blackfridayweekendlive"
+    accessedAt: "2026-12-21"
 ---
 
 ## Service overview
@@ -82,7 +85,7 @@ The Shopify integration looks aimed at connecting the livestream sales channel t
 Whatnot's revenue is reported to rest on seller commissions and influencer/brand collaborations.
 
 :::fact
-Per aggregated Wikipedia reporting, Whatnot's revenue comes from seller fees and collaborations with influencers and brands. Gross merchandise value grew from $3 billion in 2024 to over $8 billion in 2025, while valuation more than doubled in the same window, from $4.97 billion (2025 Series E) to $11.5 billion (that October's Series F). Per press reports, the Series G in August 2026 took the valuation to $20 billion. It reportedly holds roughly 60% of the live commerce market across North America and Europe, establishing itself as the category leader.
+Per aggregated Wikipedia reporting, Whatnot's revenue comes from seller fees and collaborations with influencers and brands. Gross merchandise value grew from $3 billion in 2024 to over $8 billion in 2025, while valuation more than doubled in the same window, from $4.97 billion (2025 Series E) to $11.5 billion (that October's Series F). Per press reports, the Series G in August 2026 took the valuation to $20 billion. It reportedly holds roughly 60% of the live commerce market across North America and Europe, establishing itself as the category leader. Per the same aggregated reporting, in September 2026 Whatnot revised its commission rates, lowering them for sellers who pass monthly sales thresholds starting at $15,000. For the Black Friday weekend of November 27–30, 2026, its official blog announced 0% commission on Black Friday, 0% for eligible small sellers on Saturday, and half-price commission on Sunday and Monday.
 :::
 
 :::guess

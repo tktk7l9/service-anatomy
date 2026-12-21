@@ -6,8 +6,8 @@ lead: "中古品ECの最大の弱点は、写真とテキストだけでは「�
 category: consumer-app
 tags: [live-shopping, marketplace, collectibles, e-commerce, creator-economy]
 publishedAt: "2026-07-23"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.whatnot.com/"
 vendor: "Whatnot Inc."
 origin: "US"
@@ -33,13 +33,16 @@ techStack:
 sources:
   - label: "Wikipedia: Whatnot（創業史・資金調達推移・流通総額・カテゴリ拡張・市場シェアの集約）"
     url: "https://en.wikipedia.org/wiki/Whatnot"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "報道 Fortune: WhatnotのシリーズG（5億4,500万ドル・評価額200億ドル・2026年8月7日）"
     url: "https://fortune.com/2026/08/07/ai-obsessed-silicon-valley-live-commerce-platform-whatnot-new-funding-round-20-billion/"
     accessedAt: "2026-09-28"
   - label: "報道 Tubefilter: WhatnotのシリーズG（主導投資家・2025年の流通総額）"
     url: "https://www.tubefilter.com/2026/08/07/whatnot-series-g-funding-round-545-million-live-shopping/"
     accessedAt: "2026-09-28"
+  - label: "Whatnot公式ブログ: Black Friday Weekend Live（2026-11-17・手数料0%などの施策）"
+    url: "https://blog.teamwhatnot.com/unitedstates/blackfridayweekendlive"
+    accessedAt: "2026-12-21"
 ---
 
 ## サービス解説
@@ -82,7 +85,7 @@ Shopifyとの連携は、ライブ配信という販売チャネルを、出品�
 Whatnotの収益は、出品者からの販売手数料と、インフルエンサー・ブランドとの協業が柱とされる。
 
 :::fact
-Wikipediaの集約情報によれば、Whatnotの収益は出品者向けの手数料と、インフルエンサー・ブランドとの協業から得られるとされる。流通総額は2024年の30億ドルから2025年の80億ドル超へと拡大し、同時期に評価額も49.7億ドル（2025年シリーズE）から115億ドル（同年10月シリーズF）へと数ヶ月で倍以上になった。報道によれば、2026年8月のシリーズGで評価額は200億ドルに達した。北米・欧州のライブコマース市場において約6割のシェアを持つとされ、最大手としての地位を確立している。
+Wikipediaの集約情報によれば、Whatnotの収益は出品者向けの手数料と、インフルエンサー・ブランドとの協業から得られるとされる。流通総額は2024年の30億ドルから2025年の80億ドル超へと拡大し、同時期に評価額も49.7億ドル（2025年シリーズE）から115億ドル（同年10月シリーズF）へと数ヶ月で倍以上になった。報道によれば、2026年8月のシリーズGで評価額は200億ドルに達した。北米・欧州のライブコマース市場において約6割のシェアを持つとされ、最大手としての地位を確立している。同じ集約情報によれば、2026年9月には手数料率を改め、月の売上が1万5,000ドルからの基準を超えた出品者の率を下げた。2026年11月27〜30日のブラックフライデーの週末には、ブラックフライデー当日の手数料を0%、土曜は対象の小規模出品者を0%、日曜と月曜を半額にする施策を公式ブログで告知している。
 :::
 
 :::guess
