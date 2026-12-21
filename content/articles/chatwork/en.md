@@ -6,8 +6,8 @@ lead: "The SaaS domain that includes Chatwork now accounts for only 76% of kubel
 category: saas
 tags: [business-chat, small-business, b2b, bpaas, scala, php, kubernetes, ai]
 publishedAt: "2026-10-06"
-updatedAt: "2026-11-02"
-lastVerified: "2026-10-06"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://go.chatwork.com/ja/"
 # Affiliate link placeholder: the official site shows only a reseller program (distributors and
 # sales partners at https://go.chatwork.com/ja/partner/, checked 2026-10-06), not a consumer
@@ -91,6 +91,9 @@ sources:
   - label: "GitHub: chatwork/api"
     url: "https://github.com/chatwork/api"
     accessedAt: "2026-10-06"
+  - label: "kubell Inc.: Q3 FY2026 earnings release (2026-11-13, Japanese)"
+    url: "https://www2.jpx.co.jp/disc/44480/140120261113579368.pdf"
+    accessedAt: "2026-12-21"
 ---
 
 Chatwork is a Japanese business chat built to move work communication from email to chat. Group chats, tasks, files and video calls share one screen, and you can talk with people outside your company. Like [Cybozu kintone](/en/articles/cybozu-kintone) and [SmartHR](/en/articles/smarthr), it has worked its way into the middle of small and medium-sized businesses' daily work, yet in 2024 its operator took the word Chatwork out of its company name. The chat is now both a product and a window for taking on work.
@@ -104,7 +107,7 @@ According to kubell's company introduction (as of 2026-10-06), the company was f
 :::
 
 :::fact
-According to the earnings presentation for the second quarter of the fiscal year ending December 2026 (released August 14, 2026), at the end of June 2026 kubell group services were used by 1.004 million companies (up 7.3% year on year), Chatwork had 8.231 million registered IDs (up 6.2%) and 849,000 paying IDs (up 3.3%), and average revenue per paying ID (ARPU) was ¥734.5 (up 1.8%). The paying-ID churn rate rose to 1.17%, which the company attributes to phishing scams. Company-wide ARR (annual recurring revenue) was ¥10.23 billion (up 17.3%), of which the SaaS domain was ¥7.92 billion (up 6.4%) and the BPaaS domain ¥2.31 billion (up 80.9%).
+According to the earnings presentation for the second quarter of the fiscal year ending December 2026 (released August 14, 2026), at the end of June 2026 kubell group services were used by 1.004 million companies (up 7.3% year on year), Chatwork had 8.231 million registered IDs (up 6.2%) and 849,000 paying IDs (up 3.3%), and average revenue per paying ID (ARPU) was ¥734.5 (up 1.8%). The paying-ID churn rate rose to 1.17%, which the company attributes to phishing scams. Company-wide ARR (annual recurring revenue) was ¥10.23 billion (up 17.3%), of which the SaaS domain was ¥7.92 billion (up 6.4%) and the BPaaS domain ¥2.31 billion (up 80.9%). According to the earnings release for the following third quarter (published November 13, 2026), revenue for January to September was ¥8.07 billion (up 16.2% year on year) and operating profit ¥826 million (up 201.2%); at the end of September there were 854,000 paid IDs and ARPU was ¥747.1, up 5,000 IDs and ¥12.6 from the end of June.
 :::
 
 :::pull

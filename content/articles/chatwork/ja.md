@@ -6,8 +6,8 @@ lead: "Chatworkを含むSaaSドメインの売上は、もうkubellの売上の7
 category: saas
 tags: [business-chat, small-business, b2b, bpaas, scala, php, kubernetes, ai]
 publishedAt: "2026-10-06"
-updatedAt: "2026-11-02"
-lastVerified: "2026-10-06"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://go.chatwork.com/ja/"
 # Affiliate link placeholder: the official site shows only a reseller program (distributors and
 # sales partners at https://go.chatwork.com/ja/partner/, checked 2026-10-06), not a consumer
@@ -91,6 +91,9 @@ sources:
   - label: "GitHub: chatwork/api"
     url: "https://github.com/chatwork/api"
     accessedAt: "2026-10-06"
+  - label: "株式会社kubell: 2026年12月期 第3四半期 決算短信（2026-11-13）"
+    url: "https://www2.jpx.co.jp/disc/44480/140120261113579368.pdf"
+    accessedAt: "2026-12-21"
 ---
 
 Chatworkは、仕事の連絡をメールからチャットに移すための国産ビジネスチャットだ。グループチャット、タスク、ファイル、ビデオ通話を1つの画面に持ち、社外の人ともつながれる。[サイボウズのkintone](/ja/articles/cybozu-kintone)や[SmartHR](/ja/articles/smarthr)と同じく中小企業の業務の真ん中に入り込んできたが、2024年に運営会社は社名からChatworkを外した。チャットは今、商品であると同時に、業務を請け負う窓口になりつつある。
@@ -104,7 +107,7 @@ kubellの会社紹介資料（2026-10-06時点）によれば、同社は2004年
 :::
 
 :::fact
-2026年12月期第2四半期の決算説明資料（2026年8月14日公表）によれば、2026年6月末時点で、kubellグループのサービスの導入社数は100.4万社（前年同期比+7.3%）、Chatworkの登録ID数は823.1万（同+6.2%）、課金ID数は84.9万（同+3.3%）、課金IDあたりの平均単価（ARPU）は734.5円（同+1.8%）だった。課金IDの解約率は、フィッシング詐欺の影響で1.17%に上がったとしている。全社のARR（年間経常収益）は102.3億円（同+17.3%）で、うちSaaSドメインが79.2億円（同+6.4%）、BPaaSドメインが23.1億円（同+80.9%）。
+2026年12月期第2四半期の決算説明資料（2026年8月14日公表）によれば、2026年6月末時点で、kubellグループのサービスの導入社数は100.4万社（前年同期比+7.3%）、Chatworkの登録ID数は823.1万（同+6.2%）、課金ID数は84.9万（同+3.3%）、課金IDあたりの平均単価（ARPU）は734.5円（同+1.8%）だった。課金IDの解約率は、フィッシング詐欺の影響で1.17%に上がったとしている。全社のARR（年間経常収益）は102.3億円（同+17.3%）で、うちSaaSドメインが79.2億円（同+6.4%）、BPaaSドメインが23.1億円（同+80.9%）。続く第3四半期の決算短信（2026年11月13日公表）によれば、1〜9月の売上高は80.7億円（前年同期比+16.2%）、営業利益は8.26億円（同+201.2%）で、9月末の課金ID数は85.4万、ARPUは747.1円と、6月末からそれぞれ0.5万IDと12.6円増えた。
 :::
 
 :::pull
