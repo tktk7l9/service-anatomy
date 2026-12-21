@@ -6,8 +6,8 @@ lead: "A year after proudly announcing AI could handle the work of 700 customer 
 category: saas
 tags: [fintech, bnpl, ai, customer-service, ipo]
 publishedAt: "2026-07-20"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.klarna.com/"
 vendor: "Klarna Group plc"
 origin: "SE"
@@ -25,6 +25,9 @@ techStack:
     evidence: "Our own HTTP header observation (via: CloudFront, x-amz-cf-pop / server: envoy; 2026-09-28) confirmed delivery of the corporate site. The 2026-07-20 observation showed server: AmazonS3; this time Envoy answered behind CloudFront"
     evidenceUrl: "https://www.klarna.com/"
 sources:
+  - label: "Business Wire (via TT): Klarna reports third quarter 2026 results (2026-11-17)"
+    url: "https://via.tt.se/pressmeddelande/4645698/klarna-reports-third-quarter-2026-results?publisherId=259167"
+    accessedAt: "2026-12-21"
   - label: "Klarna official press release: AI assistant handles the work of 700 employees in one month (2024-02-27)"
     url: "https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/"
     accessedAt: "2026-09-28"
@@ -93,7 +96,7 @@ Per its official IR release (February 2026), full-year 2025 revenue was $3.5 bil
 :::
 
 :::fact
-Per its later official IR release (August 18, 2026), second-quarter 2026 (three months) revenue was $1.042 billion (up 27% year over year), adjusted operating income was $91 million (up 214%), and IFRS net income was $9 million (versus a $53 million loss a year earlier). Adjusted operating income for the first half of 2026 was $159 million, already above the $65 million for all of 2025. At the same time, the company guided third-quarter 2026 adjusted operating income to $5–15 million, calling Q3 its "investment quarter."
+Per its later official IR release (August 18, 2026), second-quarter 2026 (three months) revenue was $1.042 billion (up 27% year over year), adjusted operating income was $91 million (up 214%), and IFRS net income was $9 million (versus a $53 million loss a year earlier). Adjusted operating income for the first half of 2026 was $159 million, already above the $65 million for all of 2025. At the same time, the company guided third-quarter 2026 adjusted operating income to $5–15 million, calling Q3 its "investment quarter." The actual third quarter of 2026 (announced November 17, 2026) brought GMV of $36.1 billion (up 10% year over year; up 24% in the US) and revenue of $1,009 million (up 12%). Adjusted operating income came in at $21 million, above that guidance, while IFRS showed a net loss of $65 million (a $30 million improvement on a year earlier). Active consumers reached 122 million (up 7%) and merchants 1.35 million (up 59%), and provisions for credit losses were 0.56% of GMV (versus 0.72% a year earlier). Full-year 2026 adjusted operating income guidance was reiterated at $280–$300 million.
 :::
 
 :::guess
