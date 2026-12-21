@@ -6,8 +6,8 @@ lead: "On September 24, 2026, Money Forward announced a price revision for sole 
 category: saas
 tags: [accounting, small-business, fintech, ruby-on-rails, mcp]
 publishedAt: "2026-09-28"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://biz.moneyforward.com/tax_return/"
 affiliate:
   url: "https://af.moshimo.com/af/c/click?a_id=5824839&p_id=888&pc_id=1087&pl_id=11753"
@@ -48,6 +48,9 @@ techStack:
     confidence: likely
     evidence: "Our own observation (2026-09-28): the app host accounting.moneyforward.com, the login host id.moneyforward.com and the MCP host beta.mcp.developers.biz.moneyforward.com all CNAME to cdn.cloudflare.net and return server: cloudflare and cf-ray (NRT). accounting and id also return the x-runtime header that Rack (Rails) adds, which suggests Rails answering behind Cloudflare"
 sources:
+  - label: "logmi Finance: Money Forward Q3 FY11/2026 results briefing (2026-10-15)"
+    url: "https://finance.logmi.jp/articles/385932"
+    accessedAt: "2026-12-21"
   - label: "Money Forward, Inc.: FY11/2026 2Q (interim) consolidated financial results (Japanese, 2026-07-13)"
     url: "https://contents.xj-storage.jp/xcontents/AS71106/eee10499/1dac/4664/9aa5/229eaf8de8d0/140120260713592274.pdf"
     accessedAt: "2026-09-28"
@@ -149,7 +152,7 @@ The supplemental data shows that the number of paying sole proprietors jumps eve
 :::
 
 :::fact
-According to the official support site's notice (2026-09-24), prices for sole proprietors change for contracts renewed on or after December 1, 2026. The Personal plan goes from ¥15,360 to ¥22,560 a year and from ¥1,680 to ¥2,880 a month. Personal Mini goes from ¥1,280 to ¥1,680 a month, while its ¥10,800 annual price stays the same. Personal Plus goes from ¥35,760 to ¥38,160 a year. Corporate plans change on June 1, 2027: Small Business from ¥5,980 to ¥6,980 a month and Business from ¥7,980 to ¥8,980 a month (all excluding tax, monthly billing; the Solo Corporation plan keeps its monthly price, with only its annual price rising from ¥29,760 to ¥35,760). The earnings presentation says that after the June 2025 price revision in the SMB segment, churn came in below expectations and the ARR impact landed at +¥2.4B, above the initial estimate.
+According to the official support site's notice (2026-09-24), prices for sole proprietors change for contracts renewed on or after December 1, 2026. The Personal plan goes from ¥15,360 to ¥22,560 a year and from ¥1,680 to ¥2,880 a month. Personal Mini goes from ¥1,280 to ¥1,680 a month, while its ¥10,800 annual price stays the same. Personal Plus goes from ¥35,760 to ¥38,160 a year. Corporate plans change on June 1, 2027: Small Business from ¥5,980 to ¥6,980 a month and Business from ¥7,980 to ¥8,980 a month (all excluding tax, monthly billing; the Solo Corporation plan keeps its monthly price, with only its annual price rising from ¥29,760 to ¥35,760). The earnings presentation says that after the June 2025 price revision in the SMB segment, churn came in below expectations and the ARR impact landed at +¥2.4B, above the initial estimate. At its Q3 results briefing on October 15, 2026 (transcript on logmi Finance), the company reported SaaS ARR of ¥48.65B (up 30% year on year) and more than 500,000 paying customers across sole proprietors and corporations. It expects the price changes for sole proprietors (December 2026) and corporations (June 2027) to add at least ¥2.5B to ARR by May 2028, once they have fully rolled through, split roughly evenly between the two.
 :::
 
 :::guess
