@@ -6,8 +6,8 @@ lead: "Until September 12, 2026, the pages of this site were delivered from Verc
 category: dev-tool
 tags: [hosting, nextjs, serverless, rust, ai]
 publishedAt: "2026-07-21"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://vercel.com/"
 vendor: "Vercel Inc."
 origin: "US"
@@ -55,10 +55,13 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Vercel official docs: Global network and regions (126 PoPs, 19 regions)"
     url: "https://vercel.com/docs/regions"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Vercel official blog: Fluid compute takes any shape (2026-09-01, a trillion requests a month)"
     url: "https://vercel.com/blog/fluid-compute-takes-any-shape"
     accessedAt: "2026-09-28"
+  - label: "Vercel official blog (post index: November–December 2026 posts on faster builds, a Japan country manager and more)"
+    url: "https://vercel.com/blog"
+    accessedAt: "2026-12-21"
 ---
 
 ## Service overview
@@ -89,7 +92,7 @@ Vercel's UX aims to make deployment disappear as a concept. Its audience is deve
 ::techstack
 
 :::fact
-Vercel's infrastructure consists of 126 PoPs and 19 compute regions (official docs, checked September 28, 2026; the figure when this article first ran in July 2026 was 20), and the internal names in the official region list match AWS region identifiers. The execution platform is Fluid compute, announced February 2025: in place of single-invocation serverless billing, one instance handles many requests concurrently — a "mini-server" model the company says cuts compute costs by up to 85%. Per the official blog (September 1, 2026), Fluid compute now runs over 15 million builds a day, 25 million sandboxes a week, and a trillion requests a month. On the build side, Rust-based Turbopack became the default bundler with Next.js 16.
+Vercel's infrastructure consists of 126 PoPs and 19 compute regions (official docs, rechecked December 21, 2026; the figure when this article first ran in July 2026 was 20), and the internal names in the official region list match AWS region identifiers. The execution platform is Fluid compute, announced February 2025: in place of single-invocation serverless billing, one instance handles many requests concurrently — a "mini-server" model the company says cuts compute costs by up to 85%. Per the official blog (September 1, 2026), Fluid compute now runs over 15 million builds a day, 25 million sandboxes a week, and a trillion requests a month. On the build side, Rust-based Turbopack became the default bundler with Next.js 16. A December 16, 2026 blog post reports that patching the Linux kernel made build cache initialization 99% faster, so builds start 2.3 seconds sooner on average.
 :::
 
 :::guess
@@ -101,7 +104,7 @@ Fluid compute reads as a response to AI workloads breaking the serverless billin
 Vercel's revenue is hosting subscriptions plus usage-based billing, climbing from the free Hobby tier through Pro to enterprise contracts.
 
 :::fact
-The Series F post names the uses of the new capital: scaling v0 (UI generation from natural language), the AI Gateway, the AI SDK, and AI Sandbox — an official repositioning from "the company for web pages" to "the platform for AI applications," with the AI SDK's 3.2 million weekly downloads and Next.js's 500 million annual downloads presented as its footing.
+The Series F post names the uses of the new capital: scaling v0 (UI generation from natural language), the AI Gateway, the AI SDK, and AI Sandbox — an official repositioning from "the company for web pages" to "the platform for AI applications," with the AI SDK's 3.2 million weekly downloads and Next.js's 500 million annual downloads presented as its footing. In Japan, the official blog announced on November 23, 2026 that Kazunari Hanao had joined as Country Manager.
 :::
 
 :::guess

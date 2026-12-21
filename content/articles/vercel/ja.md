@@ -6,8 +6,8 @@ lead: "このサイトのページは2026年9月12日まで、Vercelのサーバ
 category: dev-tool
 tags: [hosting, nextjs, serverless, rust, ai]
 publishedAt: "2026-07-21"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://vercel.com/"
 vendor: "Vercel Inc."
 origin: "US"
@@ -55,10 +55,13 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Vercel公式ドキュメント: Global network and regions（126 PoP・19リージョン）"
     url: "https://vercel.com/docs/regions"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Vercel公式ブログ: Fluid compute takes any shape（2026-09-01・月1兆リクエスト）"
     url: "https://vercel.com/blog/fluid-compute-takes-any-shape"
     accessedAt: "2026-09-28"
+  - label: "Vercel公式ブログ（記事一覧: 2026年11〜12月のビルドの高速化・日本のカントリーマネージャー就任ほか）"
+    url: "https://vercel.com/blog"
+    accessedAt: "2026-12-21"
 ---
 
 ## サービス解説
@@ -89,7 +92,7 @@ VercelのUXは「デプロイという概念を消す」ことに向けられて
 ::techstack
 
 :::fact
-Vercelのインフラは126のPoPと19のコンピュートリージョンで構成され（公式ドキュメント・2026年9月28日確認。初出の2026年7月時点の記載は20）、公式ドキュメントのリージョン一覧の内部名称はAWSリージョン名と一致する。実行基盤は2025年2月発表のFluid computeで、単発呼び出しで課金される従来型サーバーレスに代えて、1インスタンスが多数のリクエストを並行処理する「ミニサーバー」型を採用し、コンピュートコストを最大85%削減すると公表。公式ブログ（2026年9月1日）によれば、Fluid computeは1日1,500万回超のビルド、週2,500万のサンドボックス、月1兆のリクエストを動かしている。ビルド側はRust製のTurbopackがNext.js 16から既定のバンドラになっている。
+Vercelのインフラは126のPoPと19のコンピュートリージョンで構成され（公式ドキュメント・2026年12月21日に再確認。初出の2026年7月時点の記載は20）、公式ドキュメントのリージョン一覧の内部名称はAWSリージョン名と一致する。実行基盤は2025年2月発表のFluid computeで、単発呼び出しで課金される従来型サーバーレスに代えて、1インスタンスが多数のリクエストを並行処理する「ミニサーバー」型を採用し、コンピュートコストを最大85%削減すると公表。公式ブログ（2026年9月1日）によれば、Fluid computeは1日1,500万回超のビルド、週2,500万のサンドボックス、月1兆のリクエストを動かしている。ビルド側はRust製のTurbopackがNext.js 16から既定のバンドラになっている。2026年12月16日の公式ブログは、Linuxカーネルに手を入れてビルドキャッシュの初期化を99%速め、ビルドの開始が平均2.3秒早くなったと報告している。
 :::
 
 :::guess
@@ -101,7 +104,7 @@ Fluid computeは、AIワークロードの登場でサーバーレスの課金�
 Vercelの収益はホスティングのサブスクリプションと従量課金で、無料のHobbyからPro、そしてエンタープライズ契約へと階段が続く。
 
 :::fact
-Series F発表では、調達資金の使途としてv0（自然言語からのUI生成）・AI Gateway・AI SDK・AI Sandboxの拡大が明記され、「Webページを作る会社」から「AIアプリの基盤」への転換が公式に打ち出されている。AI SDKの週間320万ダウンロードとNext.jsの12ヶ月5億ダウンロードが、その転換の足場として提示されている。
+Series F発表では、調達資金の使途としてv0（自然言語からのUI生成）・AI Gateway・AI SDK・AI Sandboxの拡大が明記され、「Webページを作る会社」から「AIアプリの基盤」への転換が公式に打ち出されている。AI SDKの週間320万ダウンロードとNext.jsの12ヶ月5億ダウンロードが、その転換の足場として提示されている。日本では2026年11月23日、Kazunari Hanao氏がカントリーマネージャーに就いたと公式ブログで発表した。
 :::
 
 :::guess
