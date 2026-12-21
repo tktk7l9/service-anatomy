@@ -6,11 +6,11 @@ lead: "Open Google Workspace's pricing page and the switch labeled \"年間プ�
 category: saas
 tags: [productivity, groupware, email, ai, google, small-business, security, subscription]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-15"
-lastVerified: "2026-10-13"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 expires:
   - date: "2026-12-31"
-    claim: "The affiliate program's Japan rates (the July 2026 rate sheet, updated quarterly; still the July sheet when checked on November 2, 2026)"
+    claim: "The affiliate program's Japan rates (the July 2026 rate sheet, updated quarterly; still the July sheet when checked on December 21, 2026)"
   - date: "2026-12-31"
     claim: "The 25% first-year discount when signing up through Muumuu Domain (the page's headline says \"実質半年間50%OFF\" until December 31) and the comparison that uses it"
 serviceUrl: "https://workspace.google.com/intl/ja/"
@@ -122,13 +122,13 @@ sources:
     accessedAt: "2026-10-13"
   - label: "Google Workspace Affiliate Program: Commission Rates by Country (Last Updated: July 2026, PDF)"
     url: "https://storage.googleapis.com/workspace-affiliate/country-list/current_rates.pdf"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-21"
   - label: "Google Workspace Affiliate Program: terms (Japanese, PDF)"
     url: "https://storage.googleapis.com/workspace-affiliate/terms/affiliate_program_terms_ja.pdf"
     accessedAt: "2026-10-13"
   - label: "Google Workspace Admin Help: Compare Flexible and Annual/Fixed-Term payment plans"
     url: "https://support.google.com/a/answer/1247360?hl=ja"
-    accessedAt: "2026-10-13"
+    accessedAt: "2026-12-21"
   - label: "Google Workspace Admin Help: Business editions"
     url: "https://support.google.com/a/answer/13062337?hl=ja"
     accessedAt: "2026-10-13"
@@ -183,6 +183,9 @@ sources:
   - label: "Muumuu Domain official: Google Workspace (25% off the first year, Google Cloud certified partner)"
     url: "https://muumuu-domain.com/lp/google-workspace"
     accessedAt: "2026-11-02"
+  - label: "Alphabet: Q3 2026 earnings release (2026-10-28, PDF)"
+    url: "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/2026q3-alphabet-earnings-release.pdf"
+    accessedAt: "2026-12-21"
 ---
 
 Google Workspace is Google LLC's bundle of apps for work. It packs Gmail on your own domain, Calendar, Drive, Meet, Docs, Sheets and Slides, together with Gemini's assistant, Gemini Notebook, Vids for video and Studio for automation, into one contract sold per user per month. This site has dissected the AI side built into Workspace in [Gemini](/en/articles/gemini), and another tool for working documents in [Notion](/en/articles/notion). Workspace takes Gmail and Drive, which Google also offers to the general public for free, adds a custom domain, administration, storage and AI usage limits, and puts a price on each seat. Getting a custom domain was covered in this site's dissections of [Onamae.com](/en/articles/onamae) and [Muumuu Domain](/en/articles/muumuu-domain). This article dissects, from public information alone, how the price list is built, the AI folded into the seat, the doors opened to referrers and resellers, and the revenue placed inside Google Cloud's numbers.
@@ -255,7 +258,7 @@ Discount rates that change from one fetch to the next, with labels in the embedd
 Workspace appears to make money mainly from a monthly fee for each user's seat and from add-ons that raise AI usage limits. The pricing page also lists Google Meet hardware, Chrome Enterprise, Voice and AppSheet as add-ons that can be purchased separately, and its Enterprise column mentions Assured Controls and AI classification add-ons. In Alphabet's earnings, its revenue is included in the Google Cloud segment and is not shown on its own.
 
 :::fact
-According to Alphabet's earnings release for the second quarter of 2026, published on July 22, 2026, Google Cloud segment revenues rose from $13,624 million in the same quarter a year earlier to $24,768 million (up 82%), and operating income from $2,826 million to $8,814 million, lifting the operating margin from 20.7% to 35.6% (this site's calculation). The release describes Google Cloud as including "infrastructure and platform services, applications, and other products and services for enterprise customers," and says it "generates services revenues primarily from consumption-based fees and subscriptions received for Google Cloud Platform services, Google Workspace communication and collaboration tools, and other enterprise services," and "product revenues primarily from the sale of TPU systems." Workspace revenue is not shown on its own, and the release says the growth was "led by an increase in Google Cloud Platform (GCP) across enterprise AI Solutions and enterprise AI Infrastructure, as well as core GCP services." In his remarks the same day, the CEO said Gemini "is deeply integrated across all of our Cloud products including Gemini Enterprise, data analytics, cybersecurity, and Google Workspace." According to a January 15, 2025 post on the Updates blog, as Google included AI in the Business and Enterprise plans, it stopped selling the Gemini Business, Gemini Enterprise, AI Meetings & Messaging and AI Security add-ons and applied updated pricing to new customers from January 16, 2025. On February 5, 2026, it added the "AI Expanded Access" add-on for Business Standard and Plus and Enterprise Standard and Plus, sitting between the standard offering and the top-tier AI Ultra Access (formerly Google AI Ultra for Business), and said that from March 1, 2026 customers would need this add-on to keep higher access to advanced image and video generation. According to the Admin Help, resellers can manage subscriptions and billing on a customer's behalf, and prices for Enterprise and other services apply to purchases from Google's sales representatives and resellers. The referral program's agreement is with Google Asia Pacific Pte. Ltd. and excludes resellers' customers from eligible referrals, while the affiliate program's agreement is with Google LLC.
+According to Alphabet's earnings release for the second quarter of 2026, published on July 22, 2026, Google Cloud segment revenues rose from $13,624 million in the same quarter a year earlier to $24,768 million (up 82%), and operating income from $2,826 million to $8,814 million, lifting the operating margin from 20.7% to 35.6% (this site's calculation). In the third-quarter release published on October 28, revenues rose from $15,157 million to $30,709 million (up 103%) and operating income from $3,594 million to $11,121 million, an operating margin of 36.2% (this site's calculation); the release says the growth was led by Google Cloud Platform across enterprise AI infrastructure and enterprise AI solutions, with TPU system sales also contributing meaningfully. The release describes Google Cloud as including "infrastructure and platform services, applications, and other products and services for enterprise customers," and says it "generates services revenues primarily from consumption-based fees and subscriptions received for Google Cloud Platform services, Google Workspace communication and collaboration tools, and other enterprise services," and "product revenues primarily from the sale of TPU systems." Workspace revenue is not shown on its own, and the release says the growth was "led by an increase in Google Cloud Platform (GCP) across enterprise AI Solutions and enterprise AI Infrastructure, as well as core GCP services." In his remarks the same day, the CEO said Gemini "is deeply integrated across all of our Cloud products including Gemini Enterprise, data analytics, cybersecurity, and Google Workspace." According to a January 15, 2025 post on the Updates blog, as Google included AI in the Business and Enterprise plans, it stopped selling the Gemini Business, Gemini Enterprise, AI Meetings & Messaging and AI Security add-ons and applied updated pricing to new customers from January 16, 2025. On February 5, 2026, it added the "AI Expanded Access" add-on for Business Standard and Plus and Enterprise Standard and Plus, sitting between the standard offering and the top-tier AI Ultra Access (formerly Google AI Ultra for Business), and said that from March 1, 2026 customers would need this add-on to keep higher access to advanced image and video generation. According to the Admin Help, resellers can manage subscriptions and billing on a customer's behalf, and prices for Enterprise and other services apply to purchases from Google's sales representatives and resellers. The referral program's agreement is with Google Asia Pacific Pte. Ltd. and excludes resellers' customers from eligible referrals, while the affiliate program's agreement is with Google LLC.
 :::
 
 :::guess
