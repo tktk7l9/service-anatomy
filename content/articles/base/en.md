@@ -1,13 +1,13 @@
 ---
 service: "BASE"
 title: "Where Does a \"Free Until You Sell\" Online Store Make Its Money? — BASE's Fee Design, and Swapping Out 2012-Era PHP in Production"
-description: "BASE is a Japanese online-store builder with no setup fee and no monthly fee. We dissect a business with 2.6 million shops opened and ¥169.9B in annual GMV — from fees charged only when something sells, to a re-architecture that replaces a CakePHP 2 monolith from 2012 by running old and new code side by side, to a product classifier trained on a million listings — using its earnings materials and official product team blog."
+description: "BASE is a Japanese online-store builder with no setup fee and no monthly fee. We dissect a business with 2.7 million shops opened and ¥169.9B in annual GMV — from fees charged only when something sells, to a re-architecture that replaces a CakePHP 2 monolith from 2012 by running old and new code side by side, to a product classifier trained on a million listings — using its earnings materials and official product team blog."
 lead: "BASE's pricing page says its Standard plan is \"free until you sell.\" A month with no sales costs nothing. So where does the company make money? In payments. It takes a small cut of many small sales by individuals and tiny teams, then stacks financing and a shopping app on top of those payments. Together with how it keeps 2012-era PHP running while replacing its insides, we dissect the infrastructure behind Japan's small online shops."
 category: saas
 tags: [e-commerce, small-business, fintech, php, aws]
 publishedAt: "2026-09-28"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://thebase.com/"
 # Affiliate link placeholder: BASE has no classic ASP program confirmed from a primary source.
 # Its official partner program "BASE Partners" (https://partners.thebase.com/) pays sales-linked
@@ -74,12 +74,15 @@ sources:
   - label: "BASE, Inc.: Supplementary material on the capital and business alliance with SBI Holdings (Japanese, 2026-08-28)"
     url: "https://contents.xj-storage.jp/xcontents/AS08546/2e2f2b40/d5ff/46a3/8f61/f2419318c952/140120260828528137.pdf"
     accessedAt: "2026-09-28"
+  - label: "SBI Holdings: Notice of the results of the tender offer for shares of BASE, Inc. (Japanese, 2026-10-22)"
+    url: "https://www.sbigroup.co.jp/news/pdf/2026/1022_a.pdf"
+    accessedAt: "2026-12-21"
   - label: "BASE official site (top page: shops opened and pricing illustration)"
     url: "https://thebase.com/"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "BASE official: Pricing plans and fees (Japanese)"
     url: "https://thebase.com/price/"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "BASE Product Team Blog: Is there still work to do if you join BASE now? (Japanese, 2024-12)"
     url: "https://devblog.thebase.in/entry/base-todo-2025"
     accessedAt: "2026-09-28"
@@ -113,7 +116,7 @@ BASE lets anyone in Japan open an online store that costs nothing until somethin
 BASE is a service for individuals and small teams to build an online store and sell their products. It bundles store design, payments, and product management in one place, and lets shops add features such as lottery sales and newsletters through "BASE Apps" extensions. The BASE group also runs the payments API PAY.JP, the financing service YELL BANK, and the shopping app PAY ID.
 
 :::fact
-According to the business plan and growth potential material (2026-03), BASE, Inc. was founded on December 11, 2012, and had 394 consolidated employees at the end of December 2025. The BASE business recorded ¥169.9 billion in GMV (order basis) for FY2025.12. A company survey in the same material (November 2025) found that 71.5% of shops opened on BASE are run by individuals, 77.4% are run by a single person, 82.7% use social media, and for 47.1% the online store is not their main business. The official site's top page displays "2.6 million shops" opened (as of 2026-09-28).
+According to the business plan and growth potential material (2026-03), BASE, Inc. was founded on December 11, 2012, and had 394 consolidated employees at the end of December 2025. The BASE business recorded ¥169.9 billion in GMV (order basis) for FY2025.12. A company survey in the same material (November 2025) found that 71.5% of shops opened on BASE are run by individuals, 77.4% are run by a single person, 82.7% use social media, and for 47.1% the online store is not their main business. The official site's top page displays "2.7 million shops" opened (as of 2026-12-21).
 :::
 
 :::fact
@@ -164,7 +167,7 @@ Rather than throwing out the 2012 code and rewriting it, BASE chose to run old a
 BASE earns mainly from fees proportional to its shops' sales. It makes money not from monthly fees, but from what sells.
 
 :::fact
-According to the official pricing page (as of 2026-09-28), the Standard plan has no setup fee and no monthly fee, and charges a 3.6% + ¥40 payment fee plus a 3% service fee on each sale. The Growth plan costs ¥16,580 a month (the monthly equivalent when paid annually; ¥19,980 when paid monthly), with a 2.9% payment fee and no service fee. On both plans, 1% is added when the buyer pays with PayPay, Amazon Pay, or PayPal. Orders placed through the PAY ID shopping app carry a 3.6% + ¥40 payment fee and a 5.9% service fee. The pricing page's Q&A says costs arise only "when a product sells and when sales are paid out," and according to the business plan material, withdrawing sales carries a ¥250 transfer request fee (plus a ¥500 handling fee if the amount is under ¥20,000).
+According to the official pricing page (as of 2026-12-21), the Standard plan has no setup fee and no monthly fee, and charges a 3.6% + ¥40 payment fee plus a 3% service fee on each sale. The Growth plan costs ¥16,580 a month (the monthly equivalent when paid annually; ¥19,980 when paid monthly), with a 2.9% payment fee and no service fee. On both plans, 1% is added when the buyer pays with PayPay, Amazon Pay, or PayPal. Orders placed through the PAY ID shopping app carry a 3.6% + ¥40 payment fee and a 5.9% service fee. The pricing page's Q&A says costs arise only "when a product sells and when sales are paid out," and according to the business plan material, withdrawing sales carries a ¥250 transfer request fee (plus a ¥500 handling fee if the amount is under ¥20,000).
 :::
 
 :::guess
@@ -176,11 +179,15 @@ According to the Q2 earnings presentation and Q&A (2026-08-25), the BASE busines
 :::
 
 :::fact
-According to the supplementary material on the capital and business alliance with SBI Holdings (2026-08-28), SBINM LLC, a wholly owned subsidiary of SBI Holdings, is running a tender offer (still open as of 2026-09-28) from August 31 to September 30, 2026 to acquire up to 20.00% of BASE's shares at ¥340 per share. BASE expressed support for the offer and left the decision to tender to shareholders. The aim is to make BASE an equity-method affiliate of SBI Holdings, and BASE plans to stay listed on the TSE Growth Market. The alliance plans to explore turning SBI group characters and content into products through BASE's commerce and payments, and jointly developing fintech businesses that combine commerce and finance.
+According to the supplementary material on the capital and business alliance with SBI Holdings (2026-08-28), SBINM LLC, a wholly owned subsidiary of SBI Holdings, launched a tender offer alongside the alliance to acquire up to 20.00% of BASE's shares at ¥340 per share. BASE expressed support for the offer and left the decision to tender to shareholders. The aim was to make BASE an equity-method affiliate of SBI Holdings, with BASE staying listed on the TSE Growth Market. The alliance plans to explore turning SBI group characters and content into products through BASE's commerce and payments, and jointly developing fintech businesses that combine commerce and finance.
+:::
+
+:::fact
+According to SBI Holdings' notice of the tender offer results (2026-10-22), the offer, extended to October 21, 2026, drew 90,944 shares, leaving SBINM with 0.08% of the voting rights after settlement. It fell short of the 20.00% cap, so BASE does not become an equity-method affiliate. SBI says it will discuss with BASE how to handle the capital and business alliance agreement signed on August 28, 2026.
 :::
 
 :::fact
 According to an announcement on BASE U (2024-10), BASE runs an official partner program, BASE Partners, launched in October 2020, which had more than 2,000 partners as of October 2024. Companies, organizations, and sole proprietors can join, and partners receive sales-linked incentives and perks they can pass on to shop owners.
 :::
 
-Take nothing until it sells. Then take a little from each sale, and raise the take rate by stacking payments, financing, an app, and cross-border sales on top of those transactions. The caution of swapping out 2012-era PHP while it runs in production, and the move to expand payments and finance with SBI, rest on the same premise: never stop a small shop's sales.
+Take nothing until it sells. Then take a little from each sale, and raise the take rate by stacking payments, financing, an app, and cross-border sales on top of those transactions. The caution of swapping out 2012-era PHP while it runs in production, and the attempt to expand payments and finance with SBI, rest on the same premise: never stop a small shop's sales.
