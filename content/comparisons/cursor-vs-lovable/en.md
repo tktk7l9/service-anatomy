@@ -5,9 +5,12 @@ lead: "Cursor borrowed an editor, VS Code, and built an AI model on top of it. L
 slugA: "cursor"
 slugB: "lovable"
 publishedAt: "2026-07-23"
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-02"
 sources:
+  - label: "SpaceXSI official: Cursor is now Grok Build (2026-11-30, the renaming to Grok Build)"
+    url: "https://grok.com/news/cursor-is-now-grok-build"
+    accessedAt: "2026-12-21"
   - label: "Cursor official blog: Cursor is now a part of SpaceX (2026-08-14 — acquisition by SpaceX completed)"
     url: "https://cursor.com/blog/joining-spacex"
     accessedAt: "2026-10-02"
@@ -47,6 +50,8 @@ sources:
 ---
 
 [Cursor](/en/articles/cursor) and [Lovable](/en/articles/lovable) both grew, at strikingly similar speed, in the same market — having AI build an app from conversation or code. Yet a mechanical comparison of their tech stacks finds just one shared entry: Anthropic, a provider of AI models. And where each chose to bring a layer in-house, on top of an otherwise borrowed foundation, points in completely different directions. In August 2026 that difference showed up in ownership too: Cursor was acquired by SpaceX.
+
+Update (2026-12-21): On November 30, 2026, Cursor was merged with SpaceXSI's coding products and renamed **Grok Build** (SpaceXSI's official blog). The old cursor.com pricing page and docs redirect to grok.com and docs.grok.com. The comparison below reflects what we read on October 2, and keeps the name Cursor as it was then.
 
 ## Same strategy, different layer brought in-house
 

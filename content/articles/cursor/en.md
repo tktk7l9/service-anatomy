@@ -1,18 +1,15 @@
 ---
 service: "Cursor"
 title: "Why Fork Instead of Copy — The Design Call Behind Cursor's Reported $2B Annualized Revenue in About 13 Months"
-description: "Cursor, the AI code editor born from forking VS Code, dissected: the editor-level AI integration that a plugin API couldn't achieve, its own fast code-editing model, the roughly 13 months from over $100M in recurring revenue (January 2025, official) to a reported $2B in annualized revenue (February 2026), and its acquisition by SpaceX in August 2026 — from official sources."
+description: "Cursor, the AI code editor born from forking VS Code, dissected: the editor-level AI integration that a plugin API couldn't achieve, its own fast code-editing model, the roughly 13 months from over $100M in recurring revenue (January 2025, official) to a reported $2B in annualized revenue (February 2026), its acquisition by SpaceX in August 2026, and its renaming to Grok Build that November — from official sources."
 lead: "An AI code editor could have shipped faster as a plugin. Cursor chose the detour of forking VS Code from scratch instead. That detour bought the freedom to embed AI deep inside the editor. Recurring revenue passed $100 million in January 2025 (official announcement), and annualized revenue was reported to have reached $2 billion in February 2026. We dissect the design philosophy of leaning on VS Code's assets while building proprietary infrastructure on top."
 category: dev-tool
 tags: [ai, code-editor, vscode, developer-tools, funding]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-15"
-lastVerified: "2026-10-02"
-expires:
-  - date: "2027-01-31"
-    claim: "Whether Cursor's docs keep listing OpenAI models (the GPT-6 family), how access works after OpenAI's proposed November 12 end date, and the outcome of the talks"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://cursor.com/"
-vendor: "Anysphere, Inc. (acquired by SpaceX in August 2026)"
+vendor: "Anysphere, Inc. (acquired by SpaceX in August 2026; renamed Grok Build in November)"
 origin: "US"
 heroTheme: "cursor"
 scores: { product: 4.5, ux: 4.0, tech: 4.5, business: 4.0 }
@@ -20,8 +17,8 @@ techStack:
   - layer: "Editor foundation"
     name: "VS Code (based on Code - OSS)"
     confidence: confirmed
-    evidence: "Cursor's official documentation states 'Cursor is based upon the VS Code codebase,' and offers bulk migration of extensions, themes, settings, and keybindings (re-checked 2026-10-02)"
-    evidenceUrl: "https://cursor.com/docs/configuration/migrations/vscode"
+    evidence: "The official documentation of Grok Build (formerly Cursor) states 'Grok Build is based upon the VS Code codebase,' and offers bulk migration of extensions, themes, settings, and keybindings (re-checked 2026-12-21; the old cursor.com/docs URLs redirect here)"
+    evidenceUrl: "https://docs.grok.com/build/agents-window/configuration/migrations/vscode"
   - layer: "Code-editing model"
     name: "Fast Apply (fine-tuned Llama-3-70B + speculative decoding)"
     confidence: confirmed
@@ -35,8 +32,8 @@ techStack:
   - layer: "In-house coding model"
     name: "Composer 2.5"
     confidence: confirmed
-    evidence: "The official Models & Pricing docs list Composer 2.5 as an in-house model in the 'Cursor Models' pool (checked 2026-10-02). The original Composer was described on the official blog (2025-10-29) as '4x faster than similarly intelligent models'"
-    evidenceUrl: "https://cursor.com/docs/models-and-pricing"
+    evidence: "The official Models & Pricing docs list Composer 2.5 as a SpaceXSI model (checked 2026-12-21; on 2026-10-02 it sat in the 'Cursor Models' pool). The original Composer was described on the official blog (2025-10-29) as '4x faster than similarly intelligent models'"
+    evidenceUrl: "https://docs.grok.com/build/agents-window/models-and-pricing"
   - layer: "Base model under Composer"
     name: "Kimi K2.5 (Moonshot AI)"
     confidence: confirmed
@@ -45,13 +42,13 @@ techStack:
   - layer: "Group frontier models"
     name: "Grok (4.7 / 4.6 / 4.5)"
     confidence: confirmed
-    evidence: "The official docs place Grok 4.7, 4.6 and 4.5 in the same 'Cursor Models' pool as Composer 2.5 and call Grok and Composer 'first-party Cursor models' (checked 2026-10-02). The official blog (2026-08-12) describes Grok 4.6 as released together with SpaceXAI"
-    evidenceUrl: "https://cursor.com/docs/models-and-pricing"
+    evidence: "The official Models & Pricing docs list Grok 4.7, 4.6 and 4.5 as SpaceXSI models alongside Composer 2.5 (checked 2026-12-21; on 2026-10-02 the docs called Grok and Composer 'first-party Cursor models'). The official blog (2026-08-12) describes Grok 4.6 as released together with SpaceXAI"
+    evidenceUrl: "https://docs.grok.com/build/agents-window/models-and-pricing"
   - layer: "Third-party models (Other Models pool)"
     name: "Anthropic / OpenAI / Google"
     confidence: confirmed
-    evidence: "The official Models & Pricing docs state Cursor supports frontier models from OpenAI, Anthropic, Google, SpaceXAI, and more (checked 2026-10-02). OpenAI was reported to be ending its access on 2026-11-12, but OpenAI models were still listed when checked on 2026-12-15"
-    evidenceUrl: "https://cursor.com/docs/models-and-pricing"
+    evidence: "The official Models & Pricing docs list OpenAI's GPT-6 family, Anthropic's Claude 5 family, Google's Gemini 4 family and others (checked 2026-12-21). They are available on Premium and higher plans, paid at API list price from prepaid credit. OpenAI had announced the end of its access, but reached a new agreement with SpaceX on 2026-12-02"
+    evidenceUrl: "https://docs.grok.com/build/agents-window/models-and-pricing"
   - layer: "Delivery infrastructure"
     name: "Vercel + Next.js"
     confidence: likely
@@ -84,12 +81,18 @@ sources:
   - label: "Cursor official blog: Series B (2025-01-16 — $105M raised, over $100M in recurring revenue)"
     url: "https://cursor.com/blog/series-b"
     accessedAt: "2026-10-02"
-  - label: "Cursor official: Pricing (plans and prices)"
-    url: "https://cursor.com/pricing"
-    accessedAt: "2026-10-02"
-  - label: "Cursor official docs: Models & Pricing (model list, usage pools, plan prices)"
-    url: "https://cursor.com/docs/models-and-pricing"
-    accessedAt: "2026-10-02"
+  - label: "SpaceXSI official: Cursor is now Grok Build (2026-11-30, the renaming to Grok Build)"
+    url: "https://grok.com/news/cursor-is-now-grok-build"
+    accessedAt: "2026-12-21"
+  - label: "OpenAI official: Our decision on Cursor following its acquisition by SpaceX (2026-08-28, with the update on the new agreement of 12-02)"
+    url: "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/"
+    accessedAt: "2026-12-21"
+  - label: "Grok official: Pricing (X Subscription plans and prices; where the old cursor.com/pricing redirects)"
+    url: "https://grok.com/pricing"
+    accessedAt: "2026-12-21"
+  - label: "Grok Build official docs: Models & Pricing (model list and usage pools)"
+    url: "https://docs.grok.com/build/agents-window/models-and-pricing"
+    accessedAt: "2026-12-21"
   - label: "Cursor official blog: Introducing Cursor 2.0 and Composer (2025-10-29)"
     url: "https://cursor.com/blog/2-0"
     accessedAt: "2026-10-02"
@@ -99,9 +102,9 @@ sources:
   - label: "Cursor official docs: Cloud Agents (formerly Background Agents)"
     url: "https://cursor.com/docs/cloud-agent"
     accessedAt: "2026-10-02"
-  - label: "Cursor official docs: VS Code Migration (on the codebase foundation)"
-    url: "https://cursor.com/docs/configuration/migrations/vscode"
-    accessedAt: "2026-10-02"
+  - label: "Grok Build official docs: VS Code Migration (on the codebase it is built on)"
+    url: "https://docs.grok.com/build/agents-window/configuration/migrations/vscode"
+    accessedAt: "2026-12-21"
   - label: "Fireworks AI official blog: Fast Apply (speculative decoding technical detail, 2024-06)"
     url: "https://fireworks.ai/blog/cursor"
     accessedAt: "2026-10-02"
@@ -111,10 +114,10 @@ Building it as a plugin would have shipped months faster. Cursor chose the detou
 
 ## What the service is
 
-Cursor is a code editor with AI integrated deep into the editor itself. It is built by Anysphere, Inc., a company founded by four MIT graduates, and has been part of SpaceX since August 2026.
+Cursor is a code editor with AI integrated deep into the editor itself. It is built by Anysphere, Inc., a company founded by four MIT graduates, and has been part of SpaceX since August 2026. On November 30, 2026 it was merged with SpaceXSI's coding products and renamed **Grok Build**. Where this article tells the story from before the renaming, it uses the old name, Cursor.
 
 :::fact
-Per Cursor's official documentation, Cursor is built on the VS Code codebase (the open-source Code - OSS), with bulk migration available for existing VS Code extensions, themes, settings, and keybindings. Per the official blog, ARR had passed $500 million at the June 2025 Series C, when over half of the Fortune 500, including NVIDIA, Uber, and Adobe, were using it. Five months later, the Series D post (November 2025) reported over $1 billion in annualized revenue and a team of more than 300. On August 14, 2026, the official blog announced that Cursor had officially been acquired by SpaceX. As of October 2026 the copyright notice on the official site still reads "Anysphere, Inc."
+Per Cursor's official documentation, Cursor is built on the VS Code codebase (the open-source Code - OSS), with bulk migration available for existing VS Code extensions, themes, settings, and keybindings. Per the official blog, ARR had passed $500 million at the June 2025 Series C, when over half of the Fortune 500, including NVIDIA, Uber, and Adobe, were using it. Five months later, the Series D post (November 2025) reported over $1 billion in annualized revenue and a team of more than 300. On August 14, 2026, the official blog announced that Cursor had officially been acquired by SpaceX. Per SpaceXSI's official blog (November 30, 2026), Cursor became the Grok Build desktop app, and SpaceXSI's Grok Build TUI became its terminal companion. The IDE, agent sessions and third-party models are said to keep working as before, and from December 7 the mention in apps such as Slack changed from @Cursor to @Build. The Grok Build docs also state that "Grok Build is based upon the VS Code codebase."
 :::
 
 :::pull
@@ -130,14 +133,14 @@ Cursor's UX pulls off two seemingly contradictory experiences at once: familiari
 - **Migration cost engineered to zero.** VS Code extensions, settings, and keybindings carry over directly, so existing users switch with no relearning cost — an official tool erasing what is usually the biggest switching cost in the editor market.
 - **Features only possible because it's built into the editor.** Tab completion and Shadow Workspace (generating suggestions out of view) reach into territory a plugin API's permissions can't touch. The detour of forking translates directly into feature differentiation.
 - **Friction with the existing VS Code extension ecosystem is also reported.** Compatibility issues stemming from the fork, and community concern about "fragmenting the VS Code ecosystem," are cited repeatedly as the cost of this strategy.
-- **Agentification has pushed the experience beyond the editor.** The official site now introduces Cursor as a "coding agent," and the product spans the desktop editor, a CLI that runs in the terminal, Cloud Agents (formerly Background Agents) that run in isolated VMs in the cloud, an iOS app, and Bugbot for code review. The UX battlefield is moving from single-shot completions to handing over multi-step work and reviewing the result.
+- **Agentification has pushed the experience beyond the editor.** The official site now introduces Cursor as a "coding agent," and the product spans the desktop editor, a CLI that runs in the terminal, Cloud Agents (formerly Background Agents) that run in isolated VMs in the cloud, an iOS app, and Bugbot for code review. The UX battlefield is moving from single-shot completions to handing over multi-step work and reviewing the result. The renaming announcement put the Agents Window, rewritten as the main interface for working with agents, into open beta, describing it as designed for managing dozens or hundreds of agents in parallel and no longer built on the IDE's VS Code internals.
 
 ## Tech stack
 
 ::techstack
 
 :::fact
-Per Fireworks AI's official blog (June 2024), Cursor's code-editing feature "Fast Apply" served a fine-tuned Llama-3-70B via speculative decoding, reaching roughly 1,000 tokens/sec — about a 13x speedup over standard inference. The official Cursor blog (October 2025) describes Composer, its first in-house coding model, as 4x faster than similarly intelligent models. As of October 2026, the official docs group Composer 2.5 and Grok 4.7, 4.6 and 4.5 into a first-party pool called "Cursor Models," and offer third-party models from Anthropic, OpenAI, Google and others in an "Other Models" pool. Per SpaceX's Form S-1 (filed May 2026), under an agreement dated April 19, 2026, SpaceX provides Cursor with GPU cluster compute capacity and the two collaborate to improve existing models, including Grok.
+Per Fireworks AI's official blog (June 2024), Cursor's code-editing feature "Fast Apply" served a fine-tuned Llama-3-70B via speculative decoding, reaching roughly 1,000 tokens/sec — about a 13x speedup over standard inference. The official Cursor blog (October 2025) describes Composer, its first in-house coding model, as 4x faster than similarly intelligent models. As of October 2026, the official docs grouped Composer 2.5 and Grok 4.7, 4.6 and 4.5 into a first-party pool called "Cursor Models," and offered third-party models from Anthropic, OpenAI, Google and others in an "Other Models" pool. In the December docs, after the renaming, Composer 2.5 and Grok are listed as SpaceXSI models, and third-party models are used on Premium and higher plans. Per SpaceX's Form S-1 (filed May 2026), under an agreement dated April 19, 2026, SpaceX provides Cursor with GPU cluster compute capacity and the two collaborate to improve existing models, including Grok.
 :::
 
 :::guess
@@ -153,15 +156,15 @@ Per the official blog, recurring revenue exceeded $100 million in January 2025, 
 
 Per CNBC (April 21, 2026), SpaceX announced that day that it had obtained the right to buy Cursor for $60 billion later in the year, or to pay $10 billion for the work the two were doing together. SpaceX's Form S-1 describes those terms as payment in Class A common stock based on an implied equity value of $60 billion, with a $1.5 billion termination fee and an $8.5 billion deferred services fee if the deal did not go ahead. The official Cursor blog announced the completion of the acquisition on August 14, 2026.
 
-Per the official pricing page and docs (checked October 2026), the plans are a free Hobby tier; Pro ($20/month), Pro Plus ($60/month) and Ultra ($200/month) for individuals; Teams (Standard at $40 per user per month, Premium at $120); and a custom-priced Enterprise plan. Each plan includes a set amount of model usage, with on-demand usage beyond that billed at API rates. Usage is split into a first-party "Cursor Models" pool and a third-party "Other Models" pool, and Start, a plan for India at ₹649 per month, covers only the first-party pool.
+When checked in October 2026, the plans were a free Hobby tier; Pro ($20/month), Pro Plus ($60/month) and Ultra ($200/month) for individuals; Teams (Standard at $40 per user per month, Premium at $120); and a custom-priced Enterprise plan. The old cursor.com/pricing now redirects to grok.com/pricing, and Grok Build is sold as part of The X Subscription (checked 2026-12-21): Free ($0/month, with limited agent use), Plus ($8/month), Premium ($30/month, 4x the usage of Plus, with cloud agents and automations), Super ($100/month, 15x) and Ultra ($200/month, 50x), plus a custom-priced Enterprise plan. SpaceXSI's models draw on a weekly usage pool on the paid plans, while third-party models are available on Premium and higher at API list price, paid from prepaid credit. Free and Plus do not include third-party models.
 :::
 
 :::fact
-Per CNBC (August 29, 2026), after the acquisition closed OpenAI announced it would end access to its models through Cursor, with a proposed shutoff date of November 12, 2026. Cursor's CEO said OpenAI models serve about 5% of Cursor user traffic and that the company is talking with OpenAI to resolve the matter. According to the same article, an Anthropic co-founder posted that Anthropic will continue to support Claude models in Cursor. As of October 2, 2026, the official docs still listed OpenAI models. When checked on December 15, after the proposed date, the models and pricing docs still listed OpenAI models, including the GPT-6 family (such as GPT-6.3 Astra), and we found no announcement of the outcome of the talks on Cursor's blog or changelog.
+Per CNBC (August 29, 2026), after the acquisition closed OpenAI announced it would end access to its models through Cursor, with a proposed shutoff date of November 12, 2026. Cursor's CEO said OpenAI models serve about 5% of Cursor user traffic and that the company is talking with OpenAI to resolve the matter. According to the same article, an Anthropic co-founder posted that Anthropic will continue to support Claude models in Cursor. As of October 2, 2026, the official docs still listed OpenAI models. Per the updates added to OpenAI's announcement, OpenAI temporarily extended access on November 12 and reached a new agreement with SpaceX on December 2. Under it, OpenAI models stay available in Grok Build and access to the Astra models expands, with stronger protections on how the models and their outputs may be used. When checked on December 21, the Grok Build docs listed the GPT-6 family up to GPT-6.3 Astra.
 :::
 
 :::guess
-In its Form S-1, SpaceX frames the deal as an extension of its strategy to vertically integrate compute infrastructure, models, and applications, and says it expects data from coding workflows to enhance the training of its models, including Grok. For Cursor, the parent's compute and the first-party models may offer a way to lower the cost base of an inference-heavy AI application. A pricing design that gives the first-party pool (Grok and Composer) more included usage, and exempts first-party models from the per-token rate charged on Teams plans, is likely intended to steer usage toward models that cost Cursor less to serve. At the same time, the neutrality of being able to pick models from other providers has been part of Cursor's value. With Grok inside the same group, relationships with model providers are likely to be more complicated than before the acquisition, and how far Cursor can remain "the editor where you can choose any model" looks like the thing to watch.
+In its Form S-1, SpaceX frames the deal as an extension of its strategy to vertically integrate compute infrastructure, models, and applications, and says it expects data from coding workflows to enhance the training of its models, including Grok. For Cursor, the parent's compute and the first-party models may offer a way to lower the cost base of an inference-heavy AI application. A pricing design that gives the first-party pool (Grok and Composer) more included usage, and exempts first-party models from the per-token rate charged on Teams plans, is likely intended to steer usage toward models that cost Cursor less to serve. At the same time, the neutrality of being able to pick models from other providers has been part of Cursor's value. With Grok inside the same group, relationships with model providers are likely to be more complicated than before the acquisition. Limiting third-party models to Premium and higher plans after the renaming also appears consistent with steering usage toward the group's own models. How far it can remain "the editor where you can choose any model" looks like the thing to watch.
 :::
 
-Choosing to fork rather than plug in — a seemingly roundabout technical decision — is what made room to build AI deep into the editor. On top of it, per official announcements, annualized revenue grew from over $100 million to over $1 billion in ten months. Having grown up on "borrow the foundation, build only the differentiator," Cursor now sits inside a parent that owns compute and models — a new stage for testing how far that strategy can carry it.
+Choosing to fork rather than plug in — a seemingly roundabout technical decision — is what made room to build AI deep into the editor. On top of it, per official announcements, annualized revenue grew from over $100 million to over $1 billion in ten months. Having grown up on "borrow the foundation, build only the differentiator," Cursor, now renamed Grok Build, sits inside a parent that owns compute and models — a new stage for testing how far that strategy can carry it.

@@ -5,9 +5,12 @@ lead: "CursorはVS Codeというエディタを借りて、そこにAIモデル�
 slugA: "cursor"
 slugB: "lovable"
 publishedAt: "2026-07-23"
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-02"
 sources:
+  - label: "SpaceXSI公式: Cursor is now Grok Build（2026-11-30・Grok Buildへの改称）"
+    url: "https://grok.com/news/cursor-is-now-grok-build"
+    accessedAt: "2026-12-21"
   - label: "Cursor公式ブログ: Cursor is now a part of SpaceX（2026-08-14・SpaceXによる買収完了）"
     url: "https://cursor.com/blog/joining-spacex"
     accessedAt: "2026-10-02"
@@ -47,6 +50,8 @@ sources:
 ---
 
 [Cursor](/ja/articles/cursor)と[Lovable](/ja/articles/lovable)は、どちらも「会話やコードでAIにアプリを作らせる」という同じ市場で、驚くほど似た速度で急成長した2社だ。それでも技術構成を機械比較して重なるのは、AIモデルの提供元であるAnthropicの1つだけだ。そして、2社が「借り物の基盤の上で、どの層だけは自社で作り込むか」という選択をした先が、まったく違う。2026年8月にはその違いが資本の面にも表れ、CursorはSpaceXに買収された。
+
+追記（2026-12-21）: Cursorは2026年11月30日に、SpaceXSIのコーディング製品とまとめられて**Grok Build**に改称された（SpaceXSIの公式ブログ）。旧cursor.comの料金ページとドキュメントは、grok.comとdocs.grok.comへ転送される。以下の比較は10月2日に読んだ内容で、名前はその時点のCursorのままにしている。
 
 ## 同じ戦略、内製化した層が違う
 

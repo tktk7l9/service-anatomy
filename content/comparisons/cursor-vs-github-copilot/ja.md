@@ -5,9 +5,15 @@ lead: "AIコーディングツールを選ぶとき、かつての比較軸は�
 slugA: "cursor"
 slugB: "github-copilot"
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-02"
 sources:
+  - label: "SpaceXSI公式: Cursor is now Grok Build（2026-11-30・Grok Buildへの改称）"
+    url: "https://grok.com/news/cursor-is-now-grok-build"
+    accessedAt: "2026-12-21"
+  - label: "OpenAI公式: Our decision on Cursor following its acquisition by SpaceX（2026-08-28・12-02の新たな合意の追記を含む）"
+    url: "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/"
+    accessedAt: "2026-12-21"
   - label: "Cursor公式: Pricing（X Subscriptionのプランと価格）"
     url: "https://cursor.com/pricing"
     accessedAt: "2026-11-02"
@@ -100,11 +106,11 @@ expires:
     claim: "CopilotのPro・Pro+・Maxのフレックス枠は可変とされている。現在の枠と比較表を確認する"
   - date: "2026-12-31"
     claim: "CopilotのFusionのモデル費用30%割引（12月31日までに延長）。終了後の扱いを確認する"
-  - date: "2027-01-31"
-    claim: "CursorのドキュメントにOpenAIのモデル（GPT-6系）が載り続けているか。OpenAIが提案した11月12日の終了日のあとの扱いと、両社の協議の結果"
 ---
 
 [Cursor](/ja/articles/cursor)と[GitHub Copilot](/ja/articles/github-copilot)は、同じ棚に並べて比べられることが多い。ただし2026年に入って、両方の料金表が別の形へ作り変えられた。Copilotは6月に、リクエスト数からトークンへ課金の単位を移した。Cursorは10月に、新規の顧客にはGrokとXと同じ購読を販売する形になった。この記事は、両社の公式ページを2026年11月2日に読み、書かれている数字と条件を並べる。当サイトは両製品を長期間使い込んだ体験を書いているのではなく、公開されている料金表とドキュメントを突き合わせている。料金はこの数か月で大きく動いているので、契約の前に必ず公式ページを確認してほしい。
+
+追記（2026-12-21）: Cursorは2026年11月30日に、SpaceXSIのコーディング製品とまとめられて**Grok Build**に改称された（SpaceXSIの公式ブログ）。旧cursor.comの料金ページとドキュメントは、grok.comとdocs.grok.comへ転送される。以下の比較は11月2日に読んだ内容で、名前はその時点のCursorのままにしている。
 
 ## 料金を並べる
 
@@ -161,7 +167,7 @@ CopilotのFusionは、Single・Cascade・Critiqueの実行パターンをプロ�
 :::
 
 :::fact
-Cursor側では、OpenAIとの関係が動いている。CNBC（2026年8月29日）によれば、OpenAIは買収後にCursor経由の自社モデルの提供を終えると発表し、終了日として2026年11月12日を提案した。CursorのCEOは、OpenAIのモデルは利用トラフィックの約5%で、解決に向けて協議中だと述べた。2026年11月2日時点のCursorのドキュメントには、GPT-5.6系を含むOpenAIのモデルが引き続き掲載されており、旧世代のモデルの多くは既定で非表示とされている。提案日を過ぎた12月15日に確かめたCursorのモデルと料金のドキュメントにも、GPT-6系（GPT-6.3 Astraなど）を含むOpenAIのモデルが並び、ドキュメントの上では引き続き選べる。協議の結果を伝える発表は、Cursorのブログと変更履歴には見当たらなかった。
+Cursor側では、OpenAIとの関係が動いている。CNBC（2026年8月29日）によれば、OpenAIは買収後にCursor経由の自社モデルの提供を終えると発表し、終了日として2026年11月12日を提案した。CursorのCEOは、OpenAIのモデルは利用トラフィックの約5%で、解決に向けて協議中だと述べた。2026年11月2日時点のCursorのドキュメントには、GPT-5.6系を含むOpenAIのモデルが引き続き掲載されており、旧世代のモデルの多くは既定で非表示とされている。OpenAIの発表に追記された経過によれば、OpenAIは11月12日に提供を一時的に延長し、12月2日にSpaceXと新たに合意した。新しい合意では、OpenAIのモデルを使い続けられ、Astraのモデルへのアクセスも広がる。
 
 Copilotのプラン比較ページには、Anthropic、OpenAI、Microsoft、Google、xAI、Moonshotのモデルが並ぶ。Copilotの他社モデルにおける学習の扱いやホスティングは、公式のホスティングページに提供元ごとに書かれている。
 :::
@@ -219,7 +225,7 @@ Cursorのヘルプは個人向けPrivacy Modeの既定を明記していない�
 - Grok 4.7やComposer 2.5を中心に、エディタの中でエージェントを動かしたい人は、Cursorの枠が効きやすいとみられる。Xの特典やGrokの製品を使う人なら、まとめる利点もある。ただしPlusにCloud Agentsは含まれず、Premium以上が必要になる。
 - GitLab、Bitbucket、Azure DevOpsにコードを置くチームは、Cursor Cloud Agentsの対応範囲が決め手になりやすい。
 - 既にGitHub Enterpriseを使う組織は、Copilotの席料とプール型のクレジット、ポリシー、監査ログの一体運用が利点になりそうだ。チームの席料だけを見ても、Business月19ドルはCursorのTeams最小の月30ドルを下回る。ただし枠の中身が違うので、席料だけの比較では判断できない。
-- OpenAIのモデルに依存する業務があるCursor利用者は、11月12日の提案日を過ぎても提供が続いている理由と今後の扱いが公式に示されていない点を踏まえて判断したほうがよいと考えられる。
+- OpenAIのモデルに依存する業務があるCursor（Grok Build）利用者にとっては、12月2日の新しい合意で提供が続くことになった。ただし改称後の料金では他社のモデルはPremium以上でしか使えないため、プランと合わせて確かめたほうがよいと考えられる。
 - 既存のCursorの旧プラン利用者は、切り替えが任意で、切り替えると戻れないとされている点に注意が必要だ。
 :::
 

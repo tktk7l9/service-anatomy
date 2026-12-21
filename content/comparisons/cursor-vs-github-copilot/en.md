@@ -5,9 +5,15 @@ lead: "Choosing an AI coding tool used to come down to the editor and how smart 
 slugA: "cursor"
 slugB: "github-copilot"
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-02"
 sources:
+  - label: "SpaceXSI official: Cursor is now Grok Build (2026-11-30, the renaming to Grok Build)"
+    url: "https://grok.com/news/cursor-is-now-grok-build"
+    accessedAt: "2026-12-21"
+  - label: "OpenAI official: Our decision on Cursor following its acquisition by SpaceX (2026-08-28, with the update on the new agreement of 12-02)"
+    url: "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/"
+    accessedAt: "2026-12-21"
   - label: "Cursor: Pricing (The X Subscription plans and prices)"
     url: "https://cursor.com/pricing"
     accessedAt: "2026-11-02"
@@ -100,11 +106,11 @@ expires:
     claim: "Copilot's Pro, Pro+ and Max flex allotments are described as variable. Check the current amounts and the comparison table"
   - date: "2026-12-31"
     claim: "Copilot's 30% model-cost discount on Fusion (extended to December 31). Check what applies after it ends"
-  - date: "2027-01-31"
-    claim: "Whether Cursor's docs keep listing OpenAI models (the GPT-6 family), how access works after OpenAI's proposed November 12 end date, and the outcome of the talks"
 ---
 
 [Cursor](/en/articles/cursor) and [GitHub Copilot](/en/articles/github-copilot) are often compared on the same shelf, but in 2026 both rebuilt their price lists into new shapes. Copilot moved its billing unit from requests to tokens in June. Cursor began selling to new customers in October through the same subscription as Grok and X. This piece reads both companies' official pages on November 2, 2026 and lays out the numbers and conditions as written. We are not reporting on long-term hands-on use; we are comparing public price lists and documentation. Prices have moved a lot in recent months, so check the official pages before you subscribe.
+
+Update (2026-12-21): On November 30, 2026, Cursor was merged with SpaceXSI's coding products and renamed **Grok Build** (SpaceXSI's official blog). The old cursor.com pricing page and docs redirect to grok.com and docs.grok.com. The comparison below reflects what we read on November 2, and keeps the name Cursor as it was then.
 
 ## The pricing, side by side
 
@@ -161,7 +167,7 @@ Copilot's Fusion picks among the Single, Cascade and Critique execution patterns
 :::
 
 :::fact
-On Cursor's side, the relationship with OpenAI is in motion. According to CNBC (August 29, 2026), OpenAI announced it would end access to its models through Cursor after the acquisition and proposed November 12, 2026 as the shutoff date. Cursor's CEO said OpenAI models serve about 5% of user traffic and that the companies were talking. As of November 2, 2026, Cursor's docs still list OpenAI models, including the GPT-5.6 family, with many older models hidden by default. When checked on December 15, after the proposed date had passed, Cursor's models and pricing docs still listed OpenAI models, including the GPT-6 family (such as GPT-6.3 Astra), so on paper they remain selectable. We found no announcement of the outcome of the talks on Cursor's blog or changelog.
+On Cursor's side, the relationship with OpenAI is in motion. According to CNBC (August 29, 2026), OpenAI announced it would end access to its models through Cursor after the acquisition and proposed November 12, 2026 as the shutoff date. Cursor's CEO said OpenAI models serve about 5% of user traffic and that the companies were talking. As of November 2, 2026, Cursor's docs still list OpenAI models, including the GPT-5.6 family, with many older models hidden by default. Per the updates added to OpenAI's announcement, OpenAI temporarily extended access on November 12 and reached a new agreement with SpaceX on December 2, under which OpenAI models stay available and access to the Astra models expands.
 
 Copilot's plan comparison page lists models from Anthropic, OpenAI, Microsoft, Google, xAI and Moonshot. How each provider's models are hosted and treated for training is set out by provider on the official hosting page.
 :::
@@ -219,7 +225,7 @@ What follows is our reading of the tables above. It does not rank the products; 
 - People centered on Grok 4.7 or Composer 2.5 who want agents inside the editor are likely to get more from Cursor's pool. Those who already use X benefits or Grok products also gain from consolidating. Plus excludes Cloud Agents, though, so Premium or above is needed.
 - Teams keeping code on GitLab, Bitbucket or Azure DevOps may find Cursor Cloud Agents' coverage decisive.
 - Organizations already on GitHub Enterprise are likely to value running Copilot's seats, pooled credits, policies and audit logs together. On seat price alone, Business at $19 a month is below Cursor's minimum Teams seat at $30. The allowances differ, though, so seat price alone cannot settle it.
-- Cursor users whose work depends on OpenAI models should probably weigh the fact that neither company has officially explained why access continued past the proposed November 12 date or what comes next.
+- For Cursor (Grok Build) users whose work depends on OpenAI models, the December 2 agreement keeps access going. Since the post-renaming plans only include third-party models from Premium up, it is probably worth checking the plan as well.
 - Existing Cursor legacy-plan users should note that switching is optional and described as permanent.
 :::
 
