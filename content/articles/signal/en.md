@@ -6,8 +6,8 @@ lead: "What Signal can hand a court subpoena is an account registration date and
 category: consumer-app
 tags: [messaging, encryption, privacy, nonprofit, open-source]
 publishedAt: "2026-07-21"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://signal.org/"
 vendor: "Signal Technology Foundation"
 origin: "US"
@@ -53,13 +53,22 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Signal official: Government Requests (full subpoena responses published — only registration date and last connection date available)"
     url: "https://signal.org/bigbrother/"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Signal official blog: phone number privacy and usernames"
     url: "https://signal.org/blog/phone-number-privacy-usernames/"
     accessedAt: "2026-09-28"
   - label: "Signal official blog: Signal Protocol and Post-Quantum Ratchets (SPQR, Triple Ratchet, 2025-10-02)"
     url: "https://signal.org/blog/spqr/"
     accessedAt: "2026-09-28"
+  - label: "Signal official blog: Signal is Serious About Protecting Your Privacy (defences against OS AI agents, 2026-11-20)"
+    url: "https://signal.org/blog/protecting-your-privacy/"
+    accessedAt: "2026-12-21"
+  - label: "Help Net Security: Signal blocks AI assistants from peeking at your private messages (2026-11-23)"
+    url: "https://www.helpnetsecurity.com/2026/11/23/signal-blocks-ai-assistants-screenshots/"
+    accessedAt: "2026-12-21"
+  - label: "Signal official blog (post index: 2026 posts on pinned messages, Automatic Key Verification and more)"
+    url: "https://signal.org/blog/"
+    accessedAt: "2026-12-21"
 ---
 
 ## Service overview
@@ -67,7 +76,7 @@ sources:
 Signal is a messenger with end-to-end encryption as the default. It is operated by the Signal Technology Foundation, a 501(c)(3) nonprofit with no advertising and no investors, funded by donations. Messages, calls, profiles, group data, contacts — the design goal is that the operator itself can access none of it.
 
 :::fact
-Signal's official government-requests page publishes the subpoenas and search warrants it has received, with its responses, in full — from the first documented case in 2016 to a 2026 grand jury subpoena. It states that due to end-to-end encryption and data minimization, all Signal can provide under legal compulsion is the date and time an account registered and the last date it connected. Operating costs are also disclosed on the official blog (November 2023). As of 2023, annual costs were $1.3M for storage, $2.9M for servers, $2.8M for bandwidth and about $6M for SMS registration — about $14M for infrastructure in total — plus about $19M in labor for roughly 50 full-time staff. On top of that, the blog projects Signal will need roughly $50 million a year to operate by 2025.
+Signal's official government-requests page publishes the subpoenas and search warrants it has received, with its responses, in full — from the first documented case in 2016 to grand jury subpoenas from the US District Court for the District of Columbia in March and November 2026. It states that due to end-to-end encryption and data minimization, all Signal can provide under legal compulsion is the date and time an account registered and the last date it connected. Operating costs are also disclosed on the official blog (November 2023). As of 2023, annual costs were $1.3M for storage, $2.9M for servers, $2.8M for bandwidth and about $6M for SMS registration — about $14M for infrastructure in total — plus about $19M in labor for roughly 50 full-time staff. On top of that, the blog projects Signal will need roughly $50 million a year to operate by 2025.
 :::
 
 :::pull
@@ -87,12 +96,16 @@ Signal's UX aims to make security something you never have to think about. Encry
 - **It is gradually letting go of the phone number.** With usernames, conversations can start without revealing a number — rebalancing the ease of contact-book sync against the exposure of a personal identifier.
 - **The cost of metadata minimization shows.** Read receipts and profile sync sometimes behave more conservatively than competitors; the design of not-having occasionally surfaces as a lag in convenience.
 
+:::fact
+In a November 20, 2026 blog post, Signal announced defences against AI agents built into operating systems. According to Help Net Security, on iOS 27 a new "Block Siri AI" setting stops screenshots inside the app so Siri's AI cannot read messages, and on Android Signal turns on its "Screen security" setting automatically when an AI assistant such as Gemini tries to read the screen. On macOS, where the operating system offers no reliable way to block this, it advises excluding Signal in the Siri settings. President Meredith Whittaker wrote that AI agents integrated into the OS without such safeguards represent "an existential threat to privacy at the application layer."
+:::
+
 ## Tech stack
 
 ::techstack
 
 :::fact
-In September 2023, Signal upgraded its key agreement to PQXDH, layering post-quantum CRYSTALS-Kyber over the existing X25519 curve so that an attacker must defeat both to compute keys — a preemptive move against Harvest Now, Decrypt Later attacks that collect ciphertext today for future quantum decryption. In October 2025 the official blog went further, announcing a gradual rollout of the "Triple Ratchet," which runs a post-quantum Sparse Post-Quantum Ratchet (SPQR, using ML-KEM 768 for key encapsulation) alongside the existing Double Ratchet and mixes both keys — extending quantum resistance from the initial key agreement to the keys that keep updating throughout a conversation. The implementations are public: libsignal, the cryptographic core shared across clients, is written in Rust, and Signal-Server in Java, both verifiable on the official GitHub.
+In September 2023, Signal upgraded its key agreement to PQXDH, layering post-quantum CRYSTALS-Kyber over the existing X25519 curve so that an attacker must defeat both to compute keys — a preemptive move against Harvest Now, Decrypt Later attacks that collect ciphertext today for future quantum decryption. In October 2025 the official blog went further, announcing a gradual rollout of the "Triple Ratchet," which runs a post-quantum Sparse Post-Quantum Ratchet (SPQR, using ML-KEM 768 for key encapsulation) alongside the existing Double Ratchet and mixes both keys — extending quantum resistance from the initial key agreement to the keys that keep updating throughout a conversation. In August 2026 it added "Automatic Key Verification," which checks that no unexpected party sits in an end-to-end encrypted session, alongside comparing safety numbers. The implementations are public: libsignal, the cryptographic core shared across clients, is written in Rust, and Signal-Server in Java, both verifiable on the official GitHub.
 :::
 
 :::guess
