@@ -5,11 +5,11 @@ lead: "When you pick a managed Postgres, Neon and PlanetScale often end up side 
 slugA: "neon"
 slugB: "planetscale"
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-02"
 expires:
-  - date: "2026-12-31"
-    claim: "PlanetScale's Neki being in platform preview (a Beta Feature with no SLA), and Postgres read-only regions being \"coming soon\""
+  - date: "2027-01-31"
+    claim: "That PlanetScale's Neki is in platform preview (a beta feature with no SLA). Still in preview in the docs on 2026-12-21"
   - date: "2027-01-31"
     claim: "The Neon Lakebase figures on PlanetScale's Benchmarks page (about 12,500 QPS and $2,768 a month; unchanged on 2026-12-15) and, on Neon's pricing page (updated 2026-12-14), the Free plan limits, the transfer rate ($0.09 per GB) and the workload estimates. Comparisons and limits change often, so check at month end"
 sources:
@@ -66,7 +66,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "PlanetScale docs: Neki"
     url: "https://planetscale.com/docs/neki"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-21"
   - label: "PlanetScale docs: Migrate from Neon to PlanetScale"
     url: "https://planetscale.com/docs/postgres/imports/neon"
     accessedAt: "2026-11-02"

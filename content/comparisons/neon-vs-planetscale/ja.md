@@ -5,11 +5,11 @@ lead: "マネージドのPostgresを選ぶとき、NeonとPlanetScaleは名前�
 slugA: "neon"
 slugB: "planetscale"
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-02"
 expires:
-  - date: "2026-12-31"
-    claim: "PlanetScaleのNekiがプラットフォームプレビュー（ベータ機能・SLAなし）であること、Postgresの読み取り専用リージョンが「近日提供」であること"
+  - date: "2027-01-31"
+    claim: "PlanetScaleのNekiがプラットフォームプレビュー（ベータ機能・SLAなし）であること。2026-12-21のドキュメントでもプレビューのまま"
   - date: "2027-01-31"
     claim: "PlanetScaleのBenchmarksページにあるNeon Lakebaseの数字（約1万2,500QPS・月2,768ドル。2026-12-15の確認でも同じ）と、Neonの料金ページ（2026-12-14更新）のFreeの上限・通信の単価（1GB 0.09ドル）・負荷の目安。比較や上限は更新が多いので月末に確認する"
 sources:
@@ -66,7 +66,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "PlanetScale公式ドキュメント: Neki"
     url: "https://planetscale.com/docs/neki"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-21"
   - label: "PlanetScale公式ドキュメント: Migrate from Neon to PlanetScale"
     url: "https://planetscale.com/docs/postgres/imports/neon"
     accessedAt: "2026-11-02"
