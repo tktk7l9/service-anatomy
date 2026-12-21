@@ -6,8 +6,8 @@ lead: "ノートPCを閉じたら、6時間走らせていたエージェント�
 category: dev-tool
 tags: [ai, terminal, rust, open-source, developer-tools]
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-02"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://herdr.dev/"
 vendor: "Herdr, Inc."
 origin: "TR"
@@ -140,7 +140,7 @@ sources:
     accessedAt: "2026-10-01"
   - label: "GitHub: herdrdev/herdr のリリース一覧"
     url: "https://github.com/herdrdev/herdr/releases"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-21"
   - label: "GitHub: herdrdev/herdr v0.9.3 の Cargo.toml"
     url: "https://raw.githubusercontent.com/herdrdev/herdr/v0.9.3/Cargo.toml"
     accessedAt: "2026-10-10"
@@ -170,7 +170,7 @@ Herdrは、AIコーディングエージェント向けの端末ワークスペ�
 そのうえで、同じガイドはtmuxとの違いを「マウス優先で、エージェントを認識する」ことだと説明する。画面全体がクリックでき、ペインの中のエージェントを見つけて、その状態をサイドバーに表示する。あわせて、スクリプトやエージェント自身が叩けるCLIとローカルのソケットAPIを持つ。
 
 :::fact
-公開リポジトリ herdrdev/herdr は2026年3月27日に作られ、同じ日に v0.1.0 が出た。GitHubのAPIによれば、2026年10月1日（UTC）時点でスターは41,769、フォークは3,230、ライセンスはApache 2.0、主言語はRust。リリースは事前公開版を含めて94件、そのうち安定版は59件で、最新は2026年9月29日の v0.9.3。公式サイトのトップページは「これまでのインストール1,191,376件」「コミュニティのプラグイン1,445件」「標準で検出するエージェントCLI 22種」と表示している（インストール件数の数え方は書かれていない）。
+公開リポジトリ herdrdev/herdr は2026年3月27日に作られ、同じ日に v0.1.0 が出た。GitHubのAPIによれば、2026年10月1日（UTC）時点でスターは41,769、フォークは3,230、ライセンスはApache 2.0、主言語はRust。リリースは事前公開版を含めて94件、そのうち安定版は59件で、最新は2026年9月29日の v0.9.3。公式サイトのトップページは「これまでのインストール1,191,376件」「コミュニティのプラグイン1,445件」「標準で検出するエージェントCLI 22種」と表示している（インストール件数の数え方は書かれていない）。2026年12月21日に見直すと、安定版の最新は10月14日の v0.9.5 で、前日の v0.9.4 の修正版だった。v0.9.4 のリリースノートは、GitHubから入れたプラグインを更新する `herdr plugin update`、Windowsの通知センターに残ってクリックでペインへ飛ぶ通知、LinuxとmacOSで起動したシェルを閉じてもサーバーが止まらない変更を挙げる。その後は12月5日付の事前公開版が出ている。
 :::
 
 :::fact

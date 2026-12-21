@@ -6,8 +6,8 @@ lead: "You close the laptop and the agent that had been running for six hours is
 category: dev-tool
 tags: [ai, terminal, rust, open-source, developer-tools]
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-02"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://herdr.dev/"
 vendor: "Herdr, Inc."
 origin: "TR"
@@ -140,7 +140,7 @@ sources:
     accessedAt: "2026-10-01"
   - label: "GitHub: herdrdev/herdr releases"
     url: "https://github.com/herdrdev/herdr/releases"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-21"
   - label: "GitHub: herdrdev/herdr v0.9.3 Cargo.toml"
     url: "https://raw.githubusercontent.com/herdrdev/herdr/v0.9.3/Cargo.toml"
     accessedAt: "2026-10-10"
@@ -170,7 +170,7 @@ Herdr is a terminal workspace manager for AI coding agents. Its official guide f
 On top of that, the same guide describes the difference from tmux as being "mouse-first and agent-aware": the whole UI is clickable, and Herdr finds agents inside panes and shows their state in a sidebar. It also has a CLI and a local socket API that scripts and the agents themselves can call.
 
 :::fact
-The public repository herdrdev/herdr was created on March 27, 2026, and v0.1.0 shipped the same day. According to the GitHub API, as of October 1, 2026 (UTC) it has 41,769 stars and 3,230 forks, is licensed under Apache 2.0, and is primarily Rust. There are 94 releases including previews, 59 of them stable, the latest being v0.9.3 on September 29, 2026. The home page of the official site shows "1,191,376 installs to date", "1,445 community plugins", and "22 agent CLIs detected" (how installs are counted is not stated).
+The public repository herdrdev/herdr was created on March 27, 2026, and v0.1.0 shipped the same day. According to the GitHub API, as of October 1, 2026 (UTC) it has 41,769 stars and 3,230 forks, is licensed under Apache 2.0, and is primarily Rust. There are 94 releases including previews, 59 of them stable, the latest being v0.9.3 on September 29, 2026. The home page of the official site shows "1,191,376 installs to date", "1,445 community plugins", and "22 agent CLIs detected" (how installs are counted is not stated). When we checked again on December 21, 2026, the latest stable release was v0.9.5 on October 14, a hotfix for v0.9.4 the day before. The v0.9.4 notes list `herdr plugin update` for plugins installed from GitHub, Windows notifications that stay in Notification Center and jump to their pane when clicked, and a change so that on Linux and macOS closing the launching shell no longer stops the server. A preview build dated December 5 has followed.
 :::
 
 :::fact
