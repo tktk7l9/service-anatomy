@@ -5,8 +5,8 @@ lead: "両記事のtechStackを機械照合すると、共有される技術はA
 slugA: "figma"
 slugB: "canva"
 publishedAt: "2026-07-21"
-updatedAt: "2026-11-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 sources:
   - label: "Figma公式ブログ: How Figma's multiplayer technology works（OT/CRDT不採用・Rust自作プロトコル）"
     url: "https://www.figma.com/blog/how-figmas-multiplayer-technology-works/"
