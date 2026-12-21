@@ -6,8 +6,8 @@ lead: "On beehiiv's pricing page, moving the subscriber slider makes an average 
 category: saas
 tags: [newsletter, creator-economy, saas, advertising, subscription, mcp, aws]
 publishedAt: "2026-10-11"
-updatedAt: "2026-10-11"
-lastVerified: "2026-10-11"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.beehiiv.com/"
 # Affiliate link placeholder: the beehiiv Partner Program (https://www.beehiiv.com/partners, checked
 # 2026-10-11) pays up to 60% of the revenue from each referred paying customer, monthly, for a full
@@ -96,7 +96,7 @@ sources:
     accessedAt: "2026-10-11"
   - label: "beehiiv official: Markdown twin of Pricing (price table by subscriber count, features by plan)"
     url: "https://www.beehiiv.com/pricing.md"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-21"
   - label: "beehiiv official: About (founders, headcount, Q2 2026 figures)"
     url: "https://www.beehiiv.com/about"
     accessedAt: "2026-10-11"
@@ -194,7 +194,7 @@ According to the About page (checked 2026-10-11), beehiiv was founded in 2021 by
 :::
 
 :::fact
-According to the pricing page (checked 2026-10-11, US dollars), the default view is "up to 1,000 subscribers, billed annually": Free is $0, Lite $49 a month, Pro $95 a month, and Enterprise custom. According to the page's Markdown twin (/pricing.md), monthly billing at the same 1,000 tier is $59 for Lite and $109 for Pro, and the annual totals are $588 for Lite and $1,140 for Pro. Prices rise with subscriber tiers: Free goes up to 2,500 subscribers, Lite is sold up to the 100,000 tier ($399 a month billed annually, $469 monthly), and Pro up to the 250,000+ tier ($869 and $999 respectively). The FAQ says yearly billing saves up to 20% over monthly, but the price table works out to 13% to 17%. According to the same FAQ, every plan includes unlimited email sends, and beehiiv takes 0% of paid subscription and digital product revenue: writers keep what they earn minus [Stripe](/en/articles/stripe)'s standard processing fee of 2.9% + $0.30 per transaction. Lite adds the ad network, paid subscriptions, automations and MCP write access; Pro adds removal of beehiiv branding, AI bot control, the Send API and up to 10 publications; Enterprise adds SSO (SAML), dedicated IPs, a no-training and zero-retention setting, and bring-your-own AI model keys. The Markdown twin notes that the Ad Network and Recommendations added on Lite are "not in trial; not in all regions." A product update on August 20, 2026 called the upper plan "Max," but the plans listed on the pricing page on 2026-10-11 were Free, Lite, Pro and Enterprise.
+According to the pricing page (checked 2026-10-11, US dollars), the default view is "up to 1,000 subscribers, billed annually": Free is $0, Lite $49 a month, Pro $95 a month, and Enterprise custom. According to the page's Markdown twin (/pricing.md), monthly billing at the same 1,000 tier is $59 for Lite and $109 for Pro, and the annual totals are $588 for Lite and $1,140 for Pro. Prices rise with subscriber tiers: Free goes up to 2,500 subscribers, Lite is sold up to the 100,000 tier ($399 a month billed annually, $469 monthly), and Pro up to the 250,000+ tier ($869 and $999 respectively). The FAQ says yearly billing saves up to 20% over monthly, but the price table works out to 13% to 17%. According to the same FAQ, every plan includes unlimited email sends, and beehiiv takes 0% of paid subscription and digital product revenue: writers keep what they earn minus [Stripe](/en/articles/stripe)'s standard processing fee of 2.9% + $0.30 per transaction. Lite adds the ad network, paid subscriptions, automations and MCP write access; Pro adds removal of beehiiv branding, AI bot control, the Send API and up to 10 publications; Enterprise adds SSO (SAML), dedicated IPs, a no-training and zero-retention setting, and bring-your-own AI model keys. The Markdown twin notes that the Ad Network and Recommendations added on Lite are "not in trial; not in all regions." A product update on August 20, 2026 called the upper plan "Max," but the plans listed on the pricing page on 2026-10-11 were Free, Lite, Pro and Enterprise. Rechecked on December 21, 2026, /pricing.md showed the same prices and subscriber tiers, with "Community" and "beehiiv Agent (Write Access)" added as new items in the Lite feature list. In the comparison table, write access for the beehiiv Agent is available on Lite and above, not on Free.
 :::
 
 :::pull
