@@ -89,6 +89,12 @@ sources:
   - label: "Meta IR: Meta Reports Third Quarter 2026 Results (2026-10-21)"
     url: "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
     accessedAt: "2026-12-21"
+  - label: "Meta AI Research Blog: Introducing Muse Wonder (2026-10-12)"
+    url: "https://research.meta.ai/blog/muse-wonder"
+    accessedAt: "2026-12-21"
+  - label: "Hugging Face: Muse-Spark-Open-816B-A42B (2026-10-15, Muse Model License)"
+    url: "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B"
+    accessedAt: "2026-12-21"
 ---
 
 [Meta AI](/en/articles/meta-ai) and [xAI](/en/articles/xai) (which has gone by "SpaceXAI" since July 2026) share a lot on the surface. Neither is a standalone AI company; each is part of a large listed parent. Each has its own social network and puts its conversational AI inside it. And each is building compute measured in gigawatts.
@@ -188,7 +194,7 @@ The shape of each price list seems to reflect each company's situation. Meta's C
 On releasing model weights, neither company is at "everything" or "nothing."
 
 :::fact
-Meta has released the weights of the 30B-parameter Muse Glimmer under the Apache 2.0 licence (official blog, August 10, 2026; the Hugging Face listing also shows apache-2.0). For the earlier Llama models, the developer site lists a licence and use policy per generation for Llama 4, the Llama 3 series and Llama 2; they are distributed under their own licences rather than Apache 2.0. The flagship Muse Spark is offered through the API, and its weights are not released.
+Meta has released the weights of the 30B-parameter Muse Glimmer under the Apache 2.0 licence (official blog, August 10, 2026; the Hugging Face listing also shows apache-2.0). For the earlier Llama models, the developer site lists a licence and use policy per generation for Llama 4, the Llama 3 series and Llama 2; they are distributed under their own licences rather than Apache 2.0. Muse Spark's weights followed on October 15, 2026, as Muse Spark Open (816 billion parameters in total, 42 billion active per token) on Hugging Face, under Meta's own Muse Model License rather than Apache 2.0. The higher-end Muse Wonder, announced on October 12, is offered through the API and other products, and its weights are not released.
 :::
 
 :::fact
@@ -196,7 +202,7 @@ xAI has released the code and weights of Grok-1 under the Apache 2.0 licence (xa
 :::
 
 :::guess
-Side by side, both companies appear to have settled on a similar shape: the newest flagship goes out through the API, and something else is handed out as weights. What differs is the choice of what to hand out. Meta distributes a small current model distilled from its flagship, under one of the most permissive kinds of licence. What xAI distributes are models from earlier generations: Grok-1 under Apache 2.0 and Grok 2 under a conditional licence. Which policy counts as more open presumably depends on the yardstick — permissiveness of the licence, recency of the model, or size.
+Side by side, both companies appear to have settled on a similar shape: the newest flagship goes out through the API, and something else is handed out as weights. What differs is the choice of what to hand out. Meta distributes a small current model distilled from its flagship under one of the most permissive kinds of licence, and right after the higher-end Muse Wonder arrived it also began handing out the weights of its previous flagship, Muse Spark, under its own licence. What xAI distributes are models from earlier generations: Grok-1 under Apache 2.0 and Grok 2 under a conditional licence. Which policy counts as more open presumably depends on the yardstick — permissiveness of the licence, recency of the model, or size.
 :::
 
 ## Where you can use it — inside existing apps, and in Japan

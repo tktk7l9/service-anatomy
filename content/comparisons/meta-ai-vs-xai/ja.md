@@ -89,6 +89,12 @@ sources:
   - label: "Meta IR: Meta Reports Third Quarter 2026 Results（2026-10-21）"
     url: "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
     accessedAt: "2026-12-21"
+  - label: "Meta AI Research Blog: Introducing Muse Wonder（2026-10-12）"
+    url: "https://research.meta.ai/blog/muse-wonder"
+    accessedAt: "2026-12-21"
+  - label: "Hugging Face: Muse-Spark-Open-816B-A42B（2026-10-15・Muse Model License）"
+    url: "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B"
+    accessedAt: "2026-12-21"
 ---
 
 [Meta AI](/ja/articles/meta-ai)と[xAI](/ja/articles/xai)（2026年7月から「SpaceXAI」を名乗る）には、外形の共通点が多い。どちらも単独のAI企業ではなく、上場した大きな親会社の一部だ。どちらも自社のSNSを持ち、対話AIをその中に置いている。そしてどちらも、ギガワット単位の計算資源を建てている。
@@ -188,7 +194,7 @@ Grokについて、公式FAQは、有料プランの週単位の利用枠を使�
 モデルの重みの公開は、両社とも「全部」でも「ゼロ」でもない。
 
 :::fact
-Metaは、30Bパラメータの「Muse Glimmer」の重みをApache 2.0ライセンスで公開している（公式ブログ、2026年8月10日。Hugging Faceの掲載情報もapache-2.0）。従来のLlamaは、開発者サイトにLlama 4・3系・2の世代ごとのライセンスと利用ポリシーが並び、Apache 2.0ではない独自のライセンスで配布されている。主力のMuse SparkはAPIで提供され、重みは公開されていない。
+Metaは、30Bパラメータの「Muse Glimmer」の重みをApache 2.0ライセンスで公開している（公式ブログ、2026年8月10日。Hugging Faceの掲載情報もapache-2.0）。従来のLlamaは、開発者サイトにLlama 4・3系・2の世代ごとのライセンスと利用ポリシーが並び、Apache 2.0ではない独自のライセンスで配布されている。Muse Sparkの重みも、2026年10月15日に「Muse Spark Open」（総8,160億パラメータ、1トークンあたり420億）としてHugging Faceで公開された。ライセンスはApache 2.0ではなく、独自のMuse Model Licenseだ。10月12日に発表された上位のMuse WonderはAPIなどで提供され、重みは公開されていない。
 :::
 
 :::fact
@@ -196,7 +202,7 @@ xAIは、Grok-1のコードと重みをApache 2.0ライセンスで公開して�
 :::
 
 :::guess
-並べると、両社とも「最新の主力モデルはAPIで出し、それ以外を重みで配る」という点では似た形に落ち着いているとみられる。違いは配るものの選び方だ。Metaは主力から蒸留した小型の現行モデルを、最も緩い部類のライセンスで配っている。xAIが配っているのは過去の世代のモデルで、Grok-1はApache 2.0、Grok 2は条件付きのライセンスだ。どちらの方針がより開かれているかは、何を基準にするか（ライセンスの緩さ、モデルの新しさ、規模）で答えが変わると考えられる。
+並べると、両社とも「最新の主力モデルはAPIで出し、それ以外を重みで配る」という点では似た形に落ち着いているとみられる。違いは配るものの選び方だ。Metaは主力から蒸留した小型の現行モデルを最も緩い部類のライセンスで配り、上位のMuse Wonderが出た直後には、一つ前の主力だったMuse Sparkの重みも独自のライセンスで配り始めた。xAIが配っているのは過去の世代のモデルで、Grok-1はApache 2.0、Grok 2は条件付きのライセンスだ。どちらの方針がより開かれているかは、何を基準にするか（ライセンスの緩さ、モデルの新しさ、規模）で答えが変わると考えられる。
 :::
 
 ## どこで使えるか — 既存アプリの中、そして日本
