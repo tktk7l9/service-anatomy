@@ -6,8 +6,8 @@ lead: "\"Read ConoHa WING's SKILL.md and follow the instructions to set it up\" 
 category: dev-tool
 tags: [hosting, wordpress, small-business, ai, php]
 publishedAt: "2026-09-30"
-updatedAt: "2026-12-15"
-lastVerified: "2026-09-30"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 expires:
   - date: "2027-01-15"
     claim: "The WING Pack price without a campaign (Basic at ¥968 a month on a 36-month contract, 33% off the regular rate, checked 2026-12-15)"
@@ -166,6 +166,9 @@ sources:
   - label: "W3Techs: Web hosting provider share among sites hosted in Japan"
     url: "https://w3techs.com/technologies/segmentation/sl-jp-/web_hosting"
     accessedAt: "2026-09-30"
+  - label: "GMO Internet Group: Q3 FY2026 earnings report (Japanese, 2026-11-13)"
+    url: "https://www2.jpx.co.jp/disc/94490/140120261112577527.pdf"
+    accessedAt: "2026-12-21"
 ---
 
 When someone in Japan compares rental servers before starting a blog, ConoHa WING comes up next to [Xserver](/en/articles/xserver). It is run by GMO Internet, Inc., a company listed on the Tokyo Stock Exchange Prime market that also runs a domain registrar business and ConoHa VPS. Launched in 2018 under a "fastest in Japan" banner, the service still keeps hourly billing, a rarity among shared servers, while putting the discounted price of its 36-month prepaid "WING Pack" front and center (Basic was ¥659 a month during a campaign as of November 2, 2026, and ¥968 with no campaign running as of December 15). And in 2026 it opened a door for AI agents — through FTPS rather than an API.
@@ -179,7 +182,7 @@ According to the GMO Internet Group press release, ConoHa WING launched on Septe
 :::
 
 :::fact
-According to the company overview on the official site (checked 2026-10-13), GMO Internet, Inc. was founded on September 8, 1999, trades as ticker 4784 on the TSE Prime market, has capital of ¥10.69 billion and is led by President and CEO Tadashi Ito (the spelling in the company's English corporate profile). Headcount at the end of June 2026 was 2,405 consolidated and 1,127 standalone, and the principal shareholder is GMO Internet Group, Inc. Its businesses are the infrastructure trio of domains, cloud and rental servers, and internet access, plus advertising and media. The FY2026 Q2 earnings presentation puts first-half revenue of the "domain and rental server business", which includes the GPU cloud, at ¥11.5 billion (+18.1% year on year) with operating profit of ¥3.10 billion (+73.6%), and the company's total domestic contracts at 13.7 million as of the end of June 2026.
+According to the company overview on the official site (checked 2026-10-13), GMO Internet, Inc. was founded on September 8, 1999, trades as ticker 4784 on the TSE Prime market, has capital of ¥10.69 billion and is led by President and CEO Tadashi Ito (the spelling in the company's English corporate profile). Headcount at the end of June 2026 was 2,405 consolidated and 1,127 standalone, and the principal shareholder is GMO Internet Group, Inc. Its businesses are the infrastructure trio of domains, cloud and rental servers, and internet access, plus advertising and media. The FY2026 Q2 earnings presentation puts first-half revenue of the "domain and rental server business", which includes the GPU cloud, at ¥11.5 billion (+18.1% year on year) with operating profit of ¥3.10 billion (+73.6%), and the company's total domestic contracts at 13.7 million as of the end of June 2026. The Q3 FY2026 earnings report of the parent, GMO Internet Group (2026-11-13), puts July–September revenue of the cloud and rental server (hosting) business, which includes ConoHa, at ¥7.21 billion (up 21.6% year on year), while contracts at the end of the quarter fell to 1.05 million (down 3.0%). On those figures, revenue per contract rose as the count shrank.
 :::
 
 :::fact
