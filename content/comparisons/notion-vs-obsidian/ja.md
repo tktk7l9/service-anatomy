@@ -5,8 +5,8 @@ lead: "Notionはノートを預かることで1億ユーザーのSaaSを建て�
 slugA: "notion"
 slugB: "obsidian"
 publishedAt: "2026-07-21"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 sources:
   - label: "Notion公式ブログ: Herding elephants — 全要素をブロックとしてPostgresに格納（2021）"
     url: "https://www.notion.com/blog/sharding-postgres-at-notion"
@@ -22,10 +22,10 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Obsidian About（チーム規模・理念・資金方針）"
     url: "https://obsidian.md/about"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Obsidian Pricing（SyncのE2E暗号化・課金構造）"
     url: "https://obsidian.md/pricing"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
 ---
 
 [Notion](/ja/articles/notion)と[Obsidian](/ja/articles/obsidian)は、どちらも「ノート」を扱う。カテゴリは同じ生産性ツールで、タグにはどちらもnote-takingが付いている。だが両記事のtechStackを機械的に突き合わせると、重なった技術は1つだけだった——Cloudflare。それもノートを支える技術ではなく、両社の公式サイトを配信する層で観測されたものだ。同じものを扱う2つのプロダクトが、技術の中身ではほぼ完全にすれ違っている。
@@ -48,7 +48,7 @@ Obsidianの技術リストにはサーバーサイドがほとんど登場しな
 10人に満たないチーム規模は、この設計の帰結とみられる。預からなければ、スケールに比例して膨らむサーバーサイドの複雑さが発生せず、組織を大きくする理由そのものが生まれにくい。逆にNotionは、預かるからこそ全文検索・共同編集・AIといった「データを横断する価値」を作れる。データの置き場所の選択が、提供できる価値の種類と組織の形まで、同時に決めていたとみられる。
 :::
 
-訂正（2026年9月28日）。初版ではObsidianのチームを「約10人」と書いていたが、公式Aboutページに掲載されているメンバーは2026年9月28日時点で7名（共同創業者2名、CEO、エンジニアリング担当3名、カスタマーサクセス担当1名）だった。本文の人数の記述を、この掲載に合わせて改めた。両記事のtechStackで共有される技術がCloudflareの1つだけという照合結果は、同日の再観測でも変わっていない。
+訂正（2026年9月28日）。初版ではObsidianのチームを「約10人」と書いていたが、公式Aboutページに掲載されているメンバーは2026年9月28日時点で7名（共同創業者2名、CEO、エンジニアリング担当3名、カスタマーサクセス担当1名）だった。本文の人数の記述を、この掲載に合わせて改めた。両記事のtechStackで共有される技術がCloudflareの1つだけという照合結果は、同日の再観測でも変わっていない。2026年12月21日に再確認した際も、Aboutページの掲載は同じ7名で（ほかに事務所の猫が載っている）、「投資家ではなく利用者に100%支えられている」という記述と、Syncのエンドツーエンド暗号化（AES-256）の説明も変わっていなかった。
 
 ## ビジネスモデルは置き場所に従う
 
