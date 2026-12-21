@@ -6,8 +6,8 @@ lead: "Netlifyの公式ブログ（2026年9月22日）によれば、直近の1�
 category: dev-tool
 tags: [hosting, jamstack, serverless, edge, ai-agent, deno, aws]
 publishedAt: "2026-10-11"
-updatedAt: "2026-10-11"
-lastVerified: "2026-10-11"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.netlify.com/"
 # Affiliate link placeholder: Netlify Partners (https://www.netlify.com/partners/, checked 2026-10-11)
 # pays Ecosystem Partners a 20% revenue share for up to 12 months on eligible self-serve new business
@@ -83,7 +83,7 @@ sources:
     accessedAt: "2026-10-11"
   - label: "Netlify公式: Pricing（Free / Personal / Pro / Enterpriseとクレジットの単価）"
     url: "https://www.netlify.com/pricing/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-21"
   - label: "Netlify公式: About（創業年・本社・プレスリリース一覧）"
     url: "https://www.netlify.com/about/"
     accessedAt: "2026-10-11"
@@ -171,6 +171,9 @@ sources:
   - label: "Cloudflare Docs: How Workers works（V8のisolate）"
     url: "https://developers.cloudflare.com/workers/reference/how-workers-works/"
     accessedAt: "2026-10-11"
+  - label: "Netlify公式プレスリリース: AIでアプリを作る新しい体験とARR1億3,000万ドル見込み（2026-11-18）"
+    url: "https://www.netlify.com/press/netlify-unveils-new-ai-app-building-experience-as-annual-recurring-revenue-approaches-130-million"
+    accessedAt: "2026-12-21"
 ---
 
 Netlifyは、Gitリポジトリをつなぐか、フォルダを放り込むだけで、ビルドから世界への配信までを終わらせるWebアプリのホスティングプラットフォームだ。当サイトが解剖した[Vercel](/ja/articles/vercel)と同じ市場にいて、2020年のプレスリリースでは自らを、Gitのワークフローと、自らが先駆けとなったJamstackの構成に基づく開発のプラットフォームと紹介している。違いは、VercelがNext.jsという自前のフレームワークを入口に持つのに対し、Netlifyは入口になる自前のフレームワークを持たず、どのフレームワークでも同じように動かすことを売りにしてきた点にある。2023年にはGatsbyを買収したが、Gatsbyはオープンソースのまま維持すると表明し、ドキュメントはNext.js、Astro、SvelteKitなど多くのフレームワークの設定を並べる。2025年から2026年にかけて、その会社は料金、実行基盤、ソースコードの置き場所、そして「誰が作るのか」を立て続けに作り直した。
@@ -236,6 +239,11 @@ Netlifyの体験は、「デプロイを考えずに済むこと」を10年か�
 | Agent Runners | 2025年10月 | 850万人超 |
 | Observability・AI Gateway | 2025年12月 | 900万人超 |
 | netlify.new | 2026年3月 | 1,000万人超の開発者とチーム |
+| AIでアプリを作る新しい体験 | 2026年11月 | 週100万件超の新規プロジェクト、1日最大10万件の登録 |
+
+:::fact
+2026年11月18日のプレスリリースによれば、Netlifyは2026年末にARRが約1億3,000万ドルに達する見込みだとした。同じ発表で、作りたいアプリを言葉で説明し、対応するAIエージェントで作って試せる新しい体験を、Agent Runnersの上に作り直したと説明する。リアルタイムの通信や長く動く処理を扱う「Netlify Server」（すでに1万台超が稼働、デプロイのプレビューごとに専用の環境）と、Notion・Stripe・Airtable・Linearなど150を超える連携の「Netlify Connectors」が加わり、多くの新規利用者から順に提供されている。直近6か月で「AIでの開発は初めて」と答える利用者は400%超増えたという。
+:::
 
 :::guess
 発表ごとに数え方（開発者だけか、チームを含むか、累計か）は揃っていないが、2023年の300万人から2025年3月の600万人まで2年かかった数字が、そこから1年で1,000万人に届いたのは、Boltのような生成ツールから流れ込む、自分でコードを書かない利用者の分とみられる。この層は無料プランに留まりやすく、1人あたりの売上は小さいと推測されるが、Netlifyがクレジット制に移り、新規プロジェクトを非公開を既定にし、Agent Runnersの推論をクレジットで課金するのは、この層の「試す」行為そのものを課金の単位に変える設計と読める。Gitホストを経由しないプロジェクトが93%という数字は、GitHubと並んで立つ会社から、GitHubの前に立つ会社へ位置が変わったことを示しているとみられる。一方で、Agent RunnersがGit接続ではGitHubにしか対応していないことからは、エージェントのための統合がまだ最大手の1社から順に進んでいる段階だと推測される。

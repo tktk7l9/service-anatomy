@@ -6,8 +6,8 @@ lead: "According to Netlify's official blog (September 22, 2026), in the past mo
 category: dev-tool
 tags: [hosting, jamstack, serverless, edge, ai-agent, deno, aws]
 publishedAt: "2026-10-11"
-updatedAt: "2026-10-11"
-lastVerified: "2026-10-11"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.netlify.com/"
 # Affiliate link placeholder: Netlify Partners (https://www.netlify.com/partners/, checked 2026-10-11)
 # pays Ecosystem Partners a 20% revenue share for up to 12 months on eligible self-serve new business
@@ -83,7 +83,7 @@ sources:
     accessedAt: "2026-10-11"
   - label: "Netlify official: Pricing (Free / Personal / Pro / Enterprise and credit rates)"
     url: "https://www.netlify.com/pricing/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-21"
   - label: "Netlify official: About (founding year, headquarters, press release list)"
     url: "https://www.netlify.com/about/"
     accessedAt: "2026-10-11"
@@ -171,6 +171,9 @@ sources:
   - label: "Cloudflare Docs: How Workers works (V8 isolates)"
     url: "https://developers.cloudflare.com/workers/reference/how-workers-works/"
     accessedAt: "2026-10-11"
+  - label: "Netlify press release: new AI app-building experience as ARR approaches $130 million (2026-11-18)"
+    url: "https://www.netlify.com/press/netlify-unveils-new-ai-app-building-experience-as-annual-recurring-revenue-approaches-130-million"
+    accessedAt: "2026-12-21"
 ---
 
 Netlify is a hosting platform for web applications that takes a connected Git repository, or simply a folder dropped onto it, through build and global delivery. It competes in the same market as [Vercel](/en/articles/vercel), dissected on this site, and its 2020 press release described it as a web development platform "based on Git workflows and the modern JAMstack web architecture it pioneered." The difference is that Vercel owns a framework, Next.js, as its front door, while Netlify has no framework of its own as a front door and has sold the promise that every framework runs the same way. It acquired Gatsby in 2023 but pledged to keep Gatsby open source, and its documentation lists setups for many frameworks, including Next.js, Astro and SvelteKit. Between 2025 and 2026, the company rebuilt its pricing, its execution layer, where source code lives, and who does the building, one after another.
@@ -236,6 +239,11 @@ According to the press release (2025-03-26), more than one million sites generat
 | Agent Runners | October 2025 | more than 8.5 million |
 | Observability and AI Gateway | December 2025 | more than 9 million |
 | netlify.new | March 2026 | more than 10 million developers and teams |
+| A new AI app-building experience | November 2026 | over 1 million new projects a week, up to 100,000 sign-ups a day |
+
+:::fact
+In a press release dated November 18, 2026, Netlify said it expects ARR of about $130 million by the end of 2026. The same release describes a new experience, rebuilt on Agent Runners, in which users describe an app, build it with supported AI agents and preview the result. It adds "Netlify Server" for real-time connections and longer-running tasks (more than 10,000 already running, with a server environment for each deploy preview) and "Netlify Connectors," over 150 integrations including Notion, Stripe, Airtable and Linear, and is available to most new users first, with a gradual rollout. Users who describe themselves as "new to AI building" grew more than 400% over the last six months, it says.
+:::
 
 :::guess
 The announcements do not count the same way (developers only, teams included, or cumulative), but a count that took two years to go from 3 million in 2023 to 6 million in March 2025, and then one year to reach 10 million, appears to reflect users who do not write code themselves, arriving from generation tools such as Bolt. This group presumably stays on the free plan and brings little revenue per person, but Netlify's move to credits, private-by-default projects and credit-billed inference in Agent Runners reads as a design that turns the act of "trying" itself into the unit of billing. The 93% figure for projects that bypass a Git host suggests the company's position has shifted from standing beside GitHub to standing in front of it. On the other hand, that Agent Runners support only GitHub among Git connections suggests the integrations built for agents are still being rolled out one major provider at a time.
