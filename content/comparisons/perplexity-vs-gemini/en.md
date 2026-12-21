@@ -13,7 +13,7 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Perplexity official API documentation: Agent API Models (eight Gemini models listed)"
     url: "https://docs.perplexity.ai/docs/agent-api/models"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Google DeepMind official: Gemini model page"
     url: "https://deepmind.google/models/gemini/"
     accessedAt: "2026-09-28"
@@ -30,7 +30,7 @@ sources:
 ## Selling the model of the company you're trying to break
 
 :::fact
-Per the [Perplexity](/en/articles/perplexity) dissection, its official API documentation states the Agent API provides third-party models from OpenAI, Anthropic, Google, xAI, and others at each model's published rates. Its model list includes eight Google models, such as Gemini 3.1 Pro and Gemini 3.8 Flash (verified September 28, 2026). Per the [Gemini](/en/articles/gemini) dissection, Google publishes its own model lineup — Gemini 4 Carbon, Neon, Hydrogen, and more — on Google DeepMind's official page (checked December 21, 2026; on September 28 it listed Gemini 3.8 Flash, Gemini 3.1 Pro, and more).
+Per the [Perplexity](/en/articles/perplexity) dissection, its official API documentation states the Agent API provides third-party models from OpenAI, Anthropic, Google, xAI, and others at each model's published rates. Its model list included eight Google models, such as Gemini 3.1 Pro and Gemini 3.8 Flash (verified September 28, 2026). The list on December 21, 2026 still has eight, now Gemini 4 Argon, Carbon, Hydrogen and Neon, Gemini Helium, and Gemini 3.8, 3.7 and 3.6 Flash. Per the [Gemini](/en/articles/gemini) dissection, Google publishes its own model lineup — Gemini 4 Carbon, Neon, Hydrogen, and more — on Google DeepMind's official page (checked December 21, 2026; on September 28 it listed Gemini 3.8 Flash, Gemini 3.1 Pro, and more).
 :::
 
 A Perplexity user comes to Perplexity precisely to reach information without going through Google Search. And yet, underneath the answer it generates, that same user can choose to run the query on a model Google itself built. Rivalry and dependency coexist inside the same product.
