@@ -6,8 +6,8 @@ lead: "Sansan's earnings presentation still uses the phrase \"from analog to dig
 category: saas
 tags: [saas, b2b, ai, accounting, aws, azure, google-cloud, postgres]
 publishedAt: "2026-10-07"
-updatedAt: "2026-10-07"
-lastVerified: "2026-10-07"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://jp.sansan.com/"
 # Affiliate link placeholder: no public affiliate program for Sansan, Bill One or Eight was found
 # (checked 2026-10-07). Bill One runs a partner program for companies by inquiry
@@ -95,6 +95,9 @@ sources:
   - label: "Bill One: Partner program"
     url: "https://bill-one.com/partner-program/"
     accessedAt: "2026-10-07"
+  - label: "logmi Finance: Sansan results briefing for the first quarter of the fiscal year ending May 2027 (2026-10-09, Japanese)"
+    url: "https://finance.logmi.jp/385894"
+    accessedAt: "2026-12-21"
 ---
 
 Sansan is a service for companies that lets everyone share who met whom, simply by scanning business cards. Today it calls itself a "business database" that holds not just cards but emails, meeting notes and company information. The same company runs "Bill One," which receives invoices on a customer's behalf and turns them into data, "Contract One" for contracts, and "Eight," a business card app for individuals. Like [SmartHR](/en/articles/smarthr) and [freee](/en/articles/freee), dissected on this site, it is SaaS that moves Japanese office work still tied to paper and manual entry into the cloud, but Sansan stands out for keeping the work of turning paper into data in-house.
@@ -162,6 +165,10 @@ According to the earnings summary and presentation (2026-07-13), revenue for the
 
 :::fact
 According to the same presentation, the company forecasts revenue of ¥63.706–65.319 billion (up 18.5–21.5%) and adjusted operating income of ¥12.741–14.696 billion (a 20.0–22.5% margin) for the fiscal year ending May 2027, expecting Bill One to be profitable for the full year. Its policy for the three years from the fiscal year ending May 2027 to May 2029 is a revenue CAGR of 16–20% and an adjusted operating margin of 25–30% in the year ending May 2029, aiming for 40% or more in the long run. It paid its first dividend for the fiscal year ended May 2026 (¥2.5 per share at year end) and bought back about ¥2 billion of its own shares between May 20 and June 18, 2026. The Bill One product site describes two partner programs: "referral partners," who only introduce customers, and "resale partners," who buy at wholesale prices and resell.
+:::
+
+:::fact
+According to logmi Finance's transcript of the results briefing for the first quarter of the fiscal year ending May 2027 (June–August 2026, held October 9, 2026), revenue rose 20.1% year over year and adjusted operating profit 328.3%, and consolidated ARR was about ¥52.1 billion at the end of August 2026. "Sansan" revenue grew 9.8%, paid contracts 13.7%, and monthly churn was 0.54% (trailing 12-month average). Bill One revenue grew 34.4%, its August MRR was about ¥1.311 billion (up 33.0%), paid contracts reached 5,468 (up 28.6%) and monthly churn was 0.33%; Bill One turned a quarterly profit, about ¥198 million, for the first time. Eight revenue grew 32.6%. The full-year outlook was left unchanged.
 :::
 
 :::guess
