@@ -180,11 +180,11 @@
     "fetchedAt": "2026-08-06"
   },
   "daycity": {
-    "url": "https://theday.city/ja/",
+    "url": "https://daycity.app/ja/",
     "title": "DayCity - 手のひらに、世界の都市を",
     "description": "天気と時間で表情を変える、手のひらの箱庭。いま世界で起きている景色が、あなたのホーム画面に届きます。",
-    "image": "https://theday.city/images/og-image-ja.png",
-    "fetchedAt": "2026-08-06"
+    "image": "https://daycity.app/images/og-image-ja.png",
+    "fetchedAt": "2026-12-21"
   },
   "deepl": {
     "url": "https://www.deepl.com/ja/translator",
