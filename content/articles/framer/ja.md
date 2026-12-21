@@ -6,8 +6,8 @@ lead: "Framerの共同創業者Jorn van Dijkは、2026年のSXSWでこう振り�
 category: saas
 tags: [website-builder, no-code, design-tool, react, ai, aws]
 publishedAt: "2026-09-29"
-updatedAt: "2026-09-29"
-lastVerified: "2026-09-29"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.framer.com/"
 # Affiliate link placeholder: the owner must join the Framer Creator Program
 # (https://www.framer.com/creators, affiliate links run on Dub) before enabling this block.
@@ -75,7 +75,7 @@ sources:
     accessedAt: "2026-09-29"
   - label: "Framer公式: 料金ページ"
     url: "https://www.framer.com/pricing"
-    accessedAt: "2026-09-29"
+    accessedAt: "2026-12-21"
   - label: "Framer公式ブログ: Traffic-aware Pre-Rendering（2025-10-22）"
     url: "https://www.framer.com/blog/dynamic-optimization/"
     accessedAt: "2026-09-29"
@@ -115,6 +115,12 @@ sources:
   - label: "Webflow公式ブログ: Webflow makes GSAP 100% free（比較用）"
     url: "https://webflow.com/blog/gsap-becomes-free"
     accessedAt: "2026-09-29"
+  - label: "Framer公式ブログ: 記事一覧（2026年10〜12月の投稿）"
+    url: "https://www.framer.com/ja/blog/"
+    accessedAt: "2026-12-21"
+  - label: "Framer公式: External agents（Framer MCP）"
+    url: "https://www.framer.com/agents/external"
+    accessedAt: "2026-12-21"
 ---
 
 デザインツールの多くは、作ったものを別の誰かに渡すところで役目を終える。画面の案はエンジニアが組み直し、動く試作品は本番のコードにはならない。Framerは長くその「渡す前」の道具だったが、伸びが止まったところで、渡さずにそのまま公開する道具へ作り直した。キャンバスで並べた要素が、そのままReactで動く本番のサイトになる。Framerの特徴は、その変換をデザイナーから見えない場所で引き受け、配信とAIまでを1つの製品に抱え込んでいることだ。
@@ -149,6 +155,10 @@ FramerのUXは、「デザインツールの操作感のまま、公開までの
 
 :::fact
 公式エンジニアリングブログ（2026-06-16）によれば、AIエージェントが1ページを丸ごと作るのにかかる時間はおよそ40〜100秒で、GPT-5.5を使うとトークン代はページ全体の生成で約3ドル、中程度の修正で約0.5ドルかかる。初期のテスターの中には、公開できるサイト全体を作り上げるまでに最大300ドル分を使った例もあった。2026-07-21の記事は、避けられるキャッシュの取りこぼしをゼロにし、進行管理のためだけの手順を省き、診断結果の量を30〜45%減らすなどして、1セッションの平均コストを40〜48%下げたと報告している。
+:::
+
+:::fact
+2026年の秋以降、FramerはAIの入口を自社のキャンバスの外にも広げている。公式ブログには、Claude・Cursor・GrokなどのAIツールをMCPでFramerにつなぐ手順（11月10日）、Slackのエージェントからサイトを管理する使い方（11月24日）、ConnectorsとAutomationsの使い方（11月30日）、ChatGPTとCodexからFramerのサイトを作って公開する方法（12月18日）が続けて載った。External agentsのページによれば、Framer MCPはOAuthで接続するリモートサーバーで、承認したエージェントはそのアカウントの権限でキャンバス・コンポーネント・CMSを扱える。変更は公開を指示するまでプロジェクトやブランチの中にとどまり、ローカルのCLI（@framer/agent）は廃止されてMCPに置き換わる。2026年12月の料金ページでは、プランごとにAutomationsの上限（Free 1・Basic 3・Pro 10）も並ぶ。
 :::
 
 ## 技術構成
