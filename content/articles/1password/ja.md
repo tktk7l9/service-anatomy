@@ -1,13 +1,13 @@
 ---
 service: "1Password"
-title: "サーバーが盗まれても解けない金庫 — 1Passwordは「2つ目の鍵」とRustの共通コアで、14年の自己資金経営からARR4億ドルの企業向けセキュリティへ進んだ"
-description: "パスワード管理の1Password。カナダで2005年に生まれ、14年間外部資本なしで経営したあと、2019年から計3回の調達で評価額68億ドルに達し、2025年11月にARR4億ドルを超えた。サーバーに渡さない128ビット超の「Secret Key」、全プラットフォームで共有するRustのコア、AWS Auroraに置く暗号文、.envに平文を書かせないCLIとSSHエージェント、WebAssemblyで動くSDK、そして25%のアフィリエイトまでを、公式のセキュリティ白書・ブログ・開発者ドキュメント・採用ページから解剖する。"
+title: "サーバーが盗まれても解けない金庫 — 1Passwordは「2つ目の鍵」とRustの共通コアで、14年の自己資金経営からARR5億ドルの企業向けセキュリティへ進んだ"
+description: "パスワード管理の1Password。カナダで2005年に生まれ、14年間外部資本なしで経営したあと、2019年から計3回の調達で評価額68億ドルに達し、2025年11月にARR4億ドル、2026年10月に5億ドルを超えた。サーバーに渡さない128ビット超の「Secret Key」、全プラットフォームで共有するRustのコア、AWS Auroraに置く暗号文、.envに平文を書かせないCLIとSSHエージェント、WebAssemblyで動くSDK、そして25%のアフィリエイトまでを、公式のセキュリティ白書・ブログ・開発者ドキュメント・採用ページから解剖する。"
 lead: "1Passwordのセキュリティ白書には、悪意のあるデータベース管理者がサーバーの端末に座り、テーブル名とカラム名の一覧を手にしている——という最悪の想定がそのまま書いてある。それでも金庫は開かない、と白書は続ける。鍵の半分は利用者の端末にしか存在しないからだ。個人向けのパスワード管理アプリから始まった1Passwordは、この設計を土台に、開発者のシークレット、社員の端末、AIエージェントの資格情報までを守る企業向けの事業へ広がった。その設計と稼ぎ方を解剖する。"
 category: saas
 tags: [password-manager, security, developer-tools, rust, end-to-end-encryption]
 publishedAt: "2026-09-28"
-updatedAt: "2026-10-10"
-lastVerified: "2026-10-10"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://1password.com/"
 # Affiliate link placeholder: the owner must join the 1Password affiliate program
 # (https://1password.com/affiliate, run on Commission Junction / CJ) before enabling this block.
@@ -111,7 +111,7 @@ sources:
     accessedAt: "2026-09-28"
   - label: "1Password公式: 料金ページ（個人・ファミリー）"
     url: "https://1password.com/pricing/password-manager"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-21"
   - label: "1Password公式: 料金ページ（Teams Starter Pack・Business）"
     url: "https://1password.com/business-pricing"
     accessedAt: "2026-10-10"
@@ -130,6 +130,12 @@ sources:
   - label: "Bitwarden公式ブログ: Bitwarden launches enhanced premium plan（比較用・2026年1月のPremiumの料金改定・2026-01-21）"
     url: "https://bitwarden.com/blog/bitwarden-launches-enhanced-premium-plan/"
     accessedAt: "2026-10-10"
+  - label: "1Password公式プレスリリース: ARR5億ドル突破（2026-10-22）"
+    url: "https://1password.com/press/2026/october/1password-surpasses-500-million-arr"
+    accessedAt: "2026-12-21"
+  - label: "1Password公式ブログ: 2026年11月のセキュリティインシデントについて（2026-11-25、12-17更新）"
+    url: "https://1password.com/blog/update-on-nov-2026-security-incident"
+    accessedAt: "2026-12-21"
 ---
 
 パスワード管理アプリは、全部の鍵を1か所に集める道具だ。便利さと引き換えに、その1か所が破られたら終わる。1Passwordはこの弱点に、「提供元のサーバーが丸ごと盗まれても、金庫は開かない」という設計で答えてきた。そして同じ設計を、開発者のAPIキーや社員の端末、AIエージェントの資格情報を守る商売にまで広げている。
@@ -144,6 +150,10 @@ sources:
 
 :::fact
 2025年11月6日の公式プレスリリースによれば、1PasswordはARR（年間経常収益）4億ドルを超え、フリーキャッシュフローは黒字を保っている。法人顧客は18万社で、Fortune 100の30%超、Forbes AI 50の3分の2超が含まれ、収益の75%超が法人から来る。守っている資格情報は人間と機械のものを合わせて13億件超、利用する開発者は世界で100万人超という。買収では、2024年2月に端末の健全性を確かめるKolide（Kolideの公式ブログ）を、2025年1月にSaaSの利用実態とアクセスを管理するTrelica（1Passwordの公式ブログ）を傘下に入れ、これらがXAMの土台になった。
+:::
+
+:::fact
+2026年10月22日の公式プレスリリースによれば、ARRは5億ドルを超えた。2026会計年度の第3四半期のARRの伸びは前年同期比で約90%、法人顧客は20万社超で、ARRの75%超を法人が占め、Forbes AI 50の85%が使う。グロスの継続率は90%超、フリーキャッシュフローの利益率は2桁としている。開発者とAI向けのセキュリティ機能は法人アカウントの16%で使われ、人ではないID（機械の利用者）の月間アクティブ数は前年同期比で500%増えた。企業向けの金庫が守る資格情報と秘密情報は16億件超。
 :::
 
 :::pull
@@ -164,6 +174,10 @@ sources:
 
 :::fact
 公式ブログによれば、2023年9月29日、1Passwordは自社のOktaの管理画面で不審な操作を検知し、すぐに止めて調査した。原因はOktaのサポートシステムの侵害で、攻撃者はサポート用にやりとりされたHARファイルを悪用していた。1Passwordは同年10月、利用者のデータや社内外のほかのシステムが侵害された形跡はなかったと結論づけている。Wikipediaによれば、1Password 8では金庫を手元に保存する選択肢がなくなり、批判を受けた。
+:::
+
+:::fact
+公式ブログ（2026年11月25日公開、12月17日に根本原因の分析を追記）によれば、1Passwordは2026年11月19日、従業員の業務用GitHubアカウントに攻撃者が入った兆候を受けて調査を始めた。攻撃者はそのアカウントからバックエンドのサービスに不正なコードを入れ、一部の顧客の管理用データ（氏名、メールアドレス、アカウントとユーザーのID、作成日時と最終サインイン日時、公開鍵、SRPのパラメーターなど）を取得した。招待・プロビジョニング・アカウント復旧のメールに含まれるトークンも一部で漏れたが、同社はそれだけでは使えないとし、確認コードを6桁の数字から10文字の英数字に延ばした。非公開リポジトリのソースコードも複製され、CI/CDに置かれたインフラの秘密情報は入れ替えられた。同社は、金庫の中身と、それを守る鍵、アカウント復旧の鍵、アプリとブラウザー拡張は影響を受けておらず、アカウントのパスワードとSecret Keyはそもそも保存していないと説明する。影響を受けた顧客には12月1日までに個別に通知した。
 :::
 
 ## 技術構成
