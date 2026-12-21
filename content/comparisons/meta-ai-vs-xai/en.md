@@ -17,7 +17,7 @@ sources:
   - label: "SEC: Space Exploration Technologies Corp. Form S-1 (filed 2026-05-20 — AI segment results, COLOSSUS, the Anthropic agreement, paying subscribers; as verified in this site's xAI article on 2026-10-01)"
     url: "https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm"
     accessedAt: "2026-10-01"
-  - label: "Meta Model API docs: Pricing and rate limits (Standard and Contributor tier prices)"
+  - label: "Meta Model API docs: Pricing and rate limits (Standard-mode prices, end of the Contributor mode)"
     url: "https://dev.meta.ai/docs/pricing-rate-limits"
     accessedAt: "2026-12-21"
   - label: "SpaceXAI docs: Models (context length and API price per model)"
