@@ -6,8 +6,8 @@ lead: "当サイトが解剖してきたSaaSは、ほぼ例外なくAWSかGoogle
 category: saas
 tags: [no-code, groupware, kubernetes, on-premises, b2b]
 publishedAt: "2026-07-21"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://kintone.cybozu.co.jp/"
 vendor: "サイボウズ株式会社"
 origin: "JP"
@@ -53,6 +53,9 @@ sources:
   - label: "サイボウズ公式IR: 2025年12月期 事業ダイジェスト（売上高374.3億円・前年比26.1%増・営業利益101億円）"
     url: "https://cybozu.co.jp/company/ir/meeting/pdf/2512_02.pdf"
     accessedAt: "2026-09-28"
+  - label: "サイボウズ公式IR: IRグループ面談資料（2026-08-27・2026年12月期上期 売上高207.8億円・kintone契約4.2万社）"
+    url: "https://cybozu.co.jp/assets_2026/pdf/ir/event/2608_01.pdf"
+    accessedAt: "2026-12-21"
   - label: "Cybozu Inside Out: サイボウズのKubernetes基盤「Neco」の紹介（2025-04-11）"
     url: "https://blog.cybozu.io/entry/2025/04/11/112000"
     accessedAt: "2026-07-21"
@@ -82,6 +85,8 @@ sources:
 
 :::fact
 公式IR資料によれば、2025年12月期の連結売上高は374.3億円（前年比26.1%増）、営業利益は101億円（同106.4%増）と、増収に対して利益がほぼ倍増した。決算説明会の報道によれば、kintoneの売上は216.9億円（同33.9%増）で契約社数は3万9,000社を突破（公式IRのビジネスハイライトは、国内・海外を合算した2025年12月末の契約社数を4万1,000社とする）。顧客規模別のMRR構成は従業員99名以下が39.1%、100〜999名が33.7%、1,000名以上が27.2%と、特定セグメントに依存しない分散が示された。
+
+2026年8月27日のIRグループ面談資料によれば、2026年12月期上期（1〜6月）の連結売上高は207.8億円（前年同期比16.1%増）、営業利益は59.6億円（同15.5%増）。kintoneの上期売上は122.4億円（同19.1%増）、契約社数は国内・海外合算で4万2,000社（国内は2026年6月に4万社を突破）となり、2026年6月には「kintone AI」が正式リリースされた。
 :::
 
 :::pull

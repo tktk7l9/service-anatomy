@@ -6,8 +6,8 @@ lead: "Nearly every SaaS this site has dissected sits on AWS or Google Cloud. Cy
 category: saas
 tags: [no-code, groupware, kubernetes, on-premises, b2b]
 publishedAt: "2026-07-21"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://kintone.cybozu.co.jp/"
 vendor: "サイボウズ株式会社"
 origin: "JP"
@@ -53,6 +53,9 @@ sources:
   - label: "Cybozu official IR: fiscal 2025 business digest (revenue ¥37.43B, +26.1% YoY; operating profit ¥10.1B)"
     url: "https://cybozu.co.jp/company/ir/meeting/pdf/2512_02.pdf"
     accessedAt: "2026-09-28"
+  - label: "Cybozu official IR: IR group meeting deck (2026-08-27; H1 FY2026 revenue ¥20.78B, 42,000 kintone contracts)"
+    url: "https://cybozu.co.jp/assets_2026/pdf/ir/event/2608_01.pdf"
+    accessedAt: "2026-12-21"
   - label: "Cybozu Inside Out: introducing Neco, Cybozu's Kubernetes platform (2025-04-11)"
     url: "https://blog.cybozu.io/entry/2025/04/11/112000"
     accessedAt: "2026-07-21"
@@ -82,6 +85,8 @@ Cybozu, founded in 1997, is a groupware company whose flagship is now kintone �
 
 :::fact
 Per official IR materials, consolidated revenue for the fiscal year ending December 2025 was ¥37.43 billion (up 26.1% year over year), with operating profit of ¥10.1 billion — up 106.4%, nearly doubling. Per coverage of the earnings briefing, kintone revenue reached ¥21.69 billion (up 33.9%) with contracts surpassing 39,000 companies (the official IR business highlights put contracts at 41,000 as of the end of December 2025, combining Japan and overseas). The MRR mix by customer size — 39.1% under 100 employees, 33.7% from 100–999, 27.2% at 1,000+ — shows a base no longer dependent on any single segment.
+
+Per the IR group meeting deck of August 27, 2026, consolidated revenue for the first half of fiscal 2026 (January–June) was ¥20.78 billion (up 16.1% year over year) with operating profit of ¥5.96 billion (up 15.5%). kintone's first-half revenue was ¥12.24 billion (up 19.1%), contracts reached 42,000 companies across Japan and overseas (Japan alone passed 40,000 in June 2026), and "kintone AI" became generally available in June 2026.
 :::
 
 :::pull
