@@ -6,41 +6,41 @@ slugA: "smarthr"
 slugB: "cybozu-kintone"
 publishedAt: "2026-07-21"
 updatedAt: "2026-12-21"
-lastVerified: "2026-09-28"
+lastVerified: "2026-12-21"
 sources:
   - label: "SmartHR official tech blog: unifying on Rails and React (2023-12-25)"
     url: "https://tech.smarthr.jp/entry/2023/12/25/120000"
-    accessedAt: "2026-07-21"
+    accessedAt: "2026-12-21"
   - label: "SmartHR official tech blog: upgrading the largest Rails app to Ruby 3.4 + YJIT (2025-08-20)"
     url: "https://tech.smarthr.jp/entry/2025/08/20/142858"
-    accessedAt: "2026-07-21"
+    accessedAt: "2026-12-21"
   - label: "Cybozu Inside Out: introducing Neco, Cybozu's Kubernetes platform (2025-04-11)"
     url: "https://blog.cybozu.io/entry/2025/04/11/112000"
-    accessedAt: "2026-07-21"
+    accessedAt: "2026-12-21"
   - label: "Cybozu official IR: fiscal 2025 business digest (revenue ¥37.43B, +26.1% YoY)"
     url: "https://cybozu.co.jp/company/ir/meeting/pdf/2512_02.pdf"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Mynavi News: Cybozu fiscal 2025 earnings briefing (39,000 customers; MRR mix by customer size; 2026-02-25)"
     url: "https://news.mynavi.jp/techplus/article/20260225-4165084/"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Cybozu official announcement: kintone on AWS launched for the US (2019-09-09)"
     url: "https://topics.cybozu.co.jp/news/2019/09/09-8487.html"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Cybozu Inside Out: US kintone after completing its AWS migration (2020-07-02)"
     url: "https://blog.cybozu.io/entry/2020/07/02/000000"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Cybozu Inside Out: kintone's generative AI features and system overview (2025-01-22; Amazon Bedrock)"
     url: "https://blog.cybozu.io/entry/2025/01/22/112000"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Google Cloud official blog: SmartHR's full migration to Google Cloud (2022-04-27; Cloud Run / App Engine / Cloud SQL)"
     url: "https://cloud.google.com/blog/ja/topics/customers/smarthr-full-migration-to-google-cloud?hl=ja"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "SmartHR official press release: ARR passes ¥30B (2026-07-07)"
     url: "https://smarthr.co.jp/news/press/20260707/"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "SmartHR official: #1 share for seven consecutive years, registered companies pass 80,000 (2026-04-28)"
     url: "https://smarthr.jp/release/20260428/"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Cybozu official IR: IR group meeting deck (2026-08-27; H1 FY2026 revenue ¥20.78B, 42,000 kintone contracts)"
     url: "https://cybozu.co.jp/assets_2026/pdf/ir/event/2608_01.pdf"
     accessedAt: "2026-12-21"
@@ -49,7 +49,7 @@ sources:
 [SmartHR](/en/articles/smarthr) and [Cybozu's kintone](/en/articles/cybozu-kintone) are both commonly described as Japan-born business SaaS. Yet cross-referencing both articles' techStack turns up not a single shared technology token — a zero-overlap matchup alongside X vs. Bluesky. In Figma vs. Canva, fixing gaps in the individual articles' techStack surfaced two shared technologies (AWS and Amazon S3). Here, we audited both articles' records and filled the gaps, and there is still no overlap. This time, the infrastructure choices for each company's core domestic service sit at opposite poles.
 
 :::fact
-Per SmartHR's official tech blog, the backend is standardized on Ruby on Rails, the frontend on React/TypeScript (with Next.js being introduced), the database is Google Cloud SQL, and the platform is Google Cloud. Per Google Cloud's official customer story (April 2022), web servers run on Cloud Run and asynchronous jobs on App Engine. In August 2025 the company announced upgrading its largest Rails application to Ruby 3.4 with YJIT. Cybozu, by contrast, leases racks in data centers across eastern and western Japan and runs the domestic kintone atop Neco, a home-built Kubernetes platform spanning thousands of servers. kintone.com for the US completed its migration to AWS in June 2020, and generative AI inference uses Amazon Bedrock. Even after adding these to both articles' techStack and re-running the cross-reference on September 28, 2026, not a single technology token overlaps, at any layer.
+Per SmartHR's official tech blog, the backend is standardized on Ruby on Rails, the frontend on React/TypeScript (with Next.js being introduced), the database is Google Cloud SQL, and the platform is Google Cloud. Per Google Cloud's official customer story (April 2022), the frontend runs on Cloud Run, and the backend that handles heavy asynchronous work such as importing employee data and generating documents runs on the App Engine flexible environment. In August 2025 the company announced upgrading its largest Rails application to Ruby 3.4 with YJIT. Cybozu, by contrast, leases racks in data centers across eastern and western Japan and runs the domestic kintone atop Neco, a home-built Kubernetes platform spanning thousands of servers. kintone.com for the US completed its migration to AWS in June 2020, and generative AI inference uses Amazon Bedrock. Even after adding these to both articles' techStack and re-running the cross-reference on September 28, 2026, not a single technology token overlaps, at any layer.
 :::
 
 :::pull
@@ -73,7 +73,7 @@ This fork appears to come down to a difference in what kind of reassurance each 
 SmartHR keeps deepening within the addressable market of a single workflow — HR and labor. kintone, within the broad definition of business apps, has spread its MRR mix almost evenly across large, mid-size, and small companies.
 
 :::fact
-Per Cybozu's official IR materials and coverage of its earnings briefing, kintone's revenue for fiscal 2025 grew 33.9% year over year, with contracts surpassing 39,000 companies, and its MRR mix by customer size is well balanced — 39.1% under 100 employees, 33.7% from 100–999, 27.2% at 1,000+. Per the IR group meeting deck of August 27, 2026, kintone's revenue for the first half of fiscal 2026 (January–June) was ¥12.24 billion (up 19.1% year over year), with contracts at 42,000 companies across Japan and overseas (Japan alone passed 40,000 in June 2026). Consolidated operating profit for the company nearly doubled, up 106.4%. SmartHR, per its official announcements, passed ¥20 billion in ARR in April 2025 and ¥30 billion in July 2026, with registered companies exceeding 80,000 in April 2026.
+Per Cybozu's official IR materials and coverage of its earnings briefing, kintone's revenue for fiscal 2025 grew 33.9% year over year, with contracts surpassing 39,000 companies, and its MRR mix by customer size is well balanced — 39.1% under 100 employees, 33.7% from 100–999, 27.2% at 1,000+ (the IR group meeting deck of August 27, 2026 gives 38.0%, 34.5% and 27.5% as of June 30, 2026). Per the IR group meeting deck of August 27, 2026, kintone's revenue for the first half of fiscal 2026 (January–June) was ¥12.24 billion (up 19.1% year over year), with contracts at 42,000 companies across Japan and overseas (Japan alone passed 40,000 in June 2026). Consolidated operating profit for the company nearly doubled, up 106.4%. SmartHR, per its official announcements, passed ¥20 billion in ARR in April 2025 and ¥30 billion in July 2026, with registered companies exceeding 80,000 in April 2026.
 :::
 
 :::guess
