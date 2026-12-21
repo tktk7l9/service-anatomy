@@ -19,7 +19,7 @@ sources:
     accessedAt: "2026-10-01"
   - label: "Meta Model API docs: Pricing and rate limits (Standard and Contributor tier prices)"
     url: "https://dev.meta.ai/docs/pricing-rate-limits"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-21"
   - label: "SpaceXAI docs: Models (context length and API price per model)"
     url: "https://docs.grok.com/developers/models"
     accessedAt: "2026-10-02"
@@ -162,24 +162,25 @@ The page description of the Meta AI assistant page (checked October 2, 2026) cal
 For Grok, the official FAQ says that after the weekly usage pool of a paid plan is used up, chat and voice remain available within free-tier limits. The App Store (US) listing for Grok (checked October 2, 2026) shows in-app purchases of SuperGrok Lite $10.00, SuperGrok $30.00, SuperGrok Plus $100.00 and SuperGrok Heavy $300.00; the Japanese App Store shows, in the same order, ¥1,500, ¥5,000, ¥15,000 and ¥50,000 (the listings do not state a billing period). X's in-app purchases are X Premium Basic $4.00, X Premium $11.00 and X Premium Plus $50.00 per month in the US, and ¥450, ¥1,270 and ¥8,000 per month in Japan. App Store prices may differ from web prices, and this site has not been able to confirm web prices on grok.com.
 :::
 
-Next, the developer API. Both companies publish US dollar prices per 1 million tokens in their official docs (checked October 2, 2026).
+Next, the developer API. Both companies publish US dollar prices per 1 million tokens in their official docs (Meta checked December 21, 2026; SpaceXAI checked October 2).
 
 | Model (condition) | Input | Cached input | Output |
 | --- | --- | --- | --- |
-| Meta: Muse Spark 1.1–1.3 (Standard tier) | $1.25 | $0.15 | $4.25 |
-| Meta: Muse Spark 1.2 and 1.3 (Contributor tier) | $0.10 | $0.002 | $0.20 |
+| Meta: Muse Wonder (Standard mode) | $4.00 | $0.20 | $20.00 |
+| Meta: Muse Spark 1.1–1.3 (Standard mode) | $1.25 | $0.15 | $4.25 |
+| Meta: Muse Ember 1.1 (Standard mode) | $0.07 | $0.002 | $0.35 |
 | SpaceXAI: grok-4.7 (prompt under 200k tokens) | $2.00 | $0.50 | $6.00 |
 | SpaceXAI: grok-4.7 (prompt of 200k tokens or more) | $4.00 | $1.00 | $12.00 |
 | SpaceXAI: grok-4.3 (prompt under 200k tokens) | $1.25 | $0.20 | $2.50 |
 
 :::fact
-The differing conditions are written on the price lists. Meta's Contributor tier is a discount in exchange for permission to use prompts and completions to train future Meta models; the Standard tier states they are not used for training. SpaceXAI's Security FAQ says API requests and responses are stored for 30 days and are not used for training without explicit permission. For grok-4.7, once a prompt reaches 200k tokens, all tokens in that request are billed at the higher rate. Context length is 500k tokens for grok-4.7 and 1M tokens for grok-4.3; for Muse Spark, the official blog states 1 million tokens. SpaceXAI also lists rates for priority processing (2x) and for an endpoint that processes in the United States (1.1x).
+The differing conditions are written on the price lists. Meta had a "Contributor" mode that offered Muse Spark 1.2 and 1.3 at $0.10 input and $0.20 output in exchange for permission to use prompts and completions to train future Meta models; according to the pricing page it was removed from the Model API and Muse Code pay-as-you-go on December 16, 2026. SpaceXAI's Security FAQ says API requests and responses are stored for 30 days and are not used for training without explicit permission. For grok-4.7, once a prompt reaches 200k tokens, all tokens in that request are billed at the higher rate. Context length is 500k tokens for grok-4.7 and 1M tokens for grok-4.3; for Muse Spark, the official blog states 1 million tokens. SpaceXAI also lists rates for priority processing (2x) and for an endpoint that processes in the United States (1.1x).
 :::
 
 This table simply lines up published unit prices. Model performance, and the number of tokens the same job needs, are not in it, so it cannot tell you which is cheaper for a given task. Both companies publish benchmark results as their own announcements; this site has not confirmed third-party reproduction and leaves them out of this comparison.
 
 :::guess
-The shape of each price list seems to reflect each company's situation. Meta's Contributor tier is one 12.5th of the Standard input price (this site's calculation, 1.25 ÷ 0.10), and what is given in return is data usable for training. That looks like a design that puts developer adoption and training data ahead of API revenue. SpaceXAI's price list attaches multipliers to conditions such as long context, priority processing and processing region, which presumably brings the price closer to the amount of compute used. For a company that also rents compute to outsiders, reflecting the cost of compute in the price can be read as a natural way of thinking.
+The shape of each price list seems to reflect each company's situation. Meta's Contributor mode, offered until December 16, was one 12.5th of the Standard input price (this site's calculation, 1.25 ÷ 0.10), and what was given in return was data usable for training. That looks like it was a design that put developer adoption and training data ahead of API revenue. The December price list, which drops it and puts the higher-end Muse Wonder and the lightweight Muse Ember in Standard mode, can be read as a shift toward selling the API on unit price, though Meta has not said why. SpaceXAI's price list attaches multipliers to conditions such as long context, priority processing and processing region, which presumably brings the price closer to the amount of compute used. For a company that also rents compute to outsiders, reflecting the cost of compute in the price can be read as a natural way of thinking.
 :::
 
 ## What each releases — weights and licences
