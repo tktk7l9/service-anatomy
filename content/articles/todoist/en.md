@@ -6,8 +6,8 @@ lead: "Type a task name into Todoist together with \"every other Tuesday\", \"#W
 category: productivity
 tags: [task-management, productivity, sync-engine, python, voice-ai]
 publishedAt: "2026-09-28"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.todoist.com/"
 # Affiliate link placeholder: the owner must join the Todoist affiliate program
 # (https://www.todoist.com/channelpartners, run on PartnerStack) before enabling this block.
@@ -90,7 +90,7 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Todoist: About us (founder, 108 people, 38 countries, remote since 2011)"
     url: "https://www.todoist.com/about-us"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Todoist: Channel Partners (up to 25%, PartnerStack, grown without VC funding)"
     url: "https://www.todoist.com/channelpartners"
     accessedAt: "2026-09-28"
@@ -99,7 +99,7 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Todoist: Pricing"
     url: "https://www.todoist.com/pricing"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Todoist Help: Use Quick Add (#, %, p1–p3, natural-language dates)"
     url: "https://www.todoist.com/help/articles/use-task-quick-add-in-todoist-va4Lhpzz"
     accessedAt: "2026-09-28"
@@ -217,7 +217,7 @@ Ramble's audio goes through Doist's backend to Gemini 2.5 Flash Live rather than
 Todoist's revenue comes from subscriptions to Pro for individuals and Business for teams. It is classic freemium: start people on the free Beginner plan, then move the heavy users to paid.
 
 :::fact
-According to the official pricing page (viewed from Japan on September 28, 2026), Pro costs ¥672 per user per month billed yearly (¥8,064 a year) or ¥894 monthly, and Business costs ¥960 per user per month billed yearly (¥11,520 a year) plus local tax, or ¥1,280 monthly. In US dollars, Pro is $5 a month billed yearly ($60) or $7 monthly, and Business is $8 a month billed yearly ($96) or $10 monthly. Pro includes 300 projects, the calendar layout, task durations, 150 filter views, full activity history, the AI-powered Task Assist, and unlimited Ramble. Business adds a shared team workspace, up to 500 team projects, up to 1,000 members and guests, roles and permissions, and centralized billing, and is SOC 2 Type II compliant.
+According to the official pricing page (viewed from Japan on September 28, 2026), Pro costs ¥672 per user per month billed yearly (¥8,064 a year) or ¥894 monthly, and Business costs ¥960 per user per month billed yearly (¥11,520 a year) plus local tax, or ¥1,280 monthly. In US dollars, Pro is $5 a month billed yearly ($60) or $7 monthly, and Business is $8 a month billed yearly ($96) or $10 monthly, unchanged when we checked again on December 21, 2026. The free Beginner plan includes 10 AI-powered task capture sessions a month. Pro includes 300 projects, the calendar layout, task durations, 150 filter views, full activity history, the AI-powered Task Assist, and unlimited Ramble. Business adds a shared team workspace, up to 500 team projects, up to 1,000 members and guests, roles and permissions, and centralized billing, and is SOC 2 Type II compliant.
 :::
 
 :::fact
