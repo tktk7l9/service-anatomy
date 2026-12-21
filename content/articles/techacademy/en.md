@@ -6,8 +6,8 @@ lead: "In 2016 United, a listed company that grew up in advertising, took full o
 category: consumer-app
 tags: [online-learning, programming-school, mentoring, b2b, nuxt, ruby-on-rails]
 publishedAt: "2026-09-30"
-updatedAt: "2026-09-30"
-lastVerified: "2026-09-30"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://techacademy.jp/"
 # Affiliate link placeholder: the owner must join the TechAcademy program on Moshimo Affiliate
 # (third-party ASP listings report it there alongside A8.net and ValueCommerce; self-purchase is not
@@ -59,7 +59,7 @@ techStack:
 sources:
   - label: "TechAcademy official: top page"
     url: "https://techacademy.jp/"
-    accessedAt: "2026-09-30"
+    accessedAt: "2026-12-21"
   - label: "TechAcademy official: course list (application-suspended notice)"
     url: "https://techacademy.jp/course"
     accessedAt: "2026-09-30"
@@ -140,7 +140,7 @@ According to United's timely disclosure of December 24, 2025, the company decide
 :::
 
 :::fact
-In our own observation of the official site on 2026-09-30, the top page, the course list and each course detail page displayed a notice that applications are suspended and will be announced again when they resume, and the price table for the First Side-Job course showed the amount for each of the 8-, 12- and 16-week plans as a blank "-円（税込）". In the Internet Archive, the course list captured on November 16, 2025 has no such notice, while the capture of February 6, 2026 does. As of the same day, the operating-company page still listed Brewus, Inc. as the company and United Inc. as its parent.
+In our own observation of the official site on 2026-09-30, the top page, the course list and each course detail page displayed a notice that applications are suspended and will be announced again when they resume, and the price table for the First Side-Job course showed the amount for each of the 8-, 12- and 16-week plans as a blank "-円（税込）". In the Internet Archive, the course list captured on November 16, 2025 has no such notice, while the capture of February 6, 2026 does. As of the same day, the operating-company page still listed Brewus, Inc. as the company and United Inc. as its parent. When we checked the top page again on December 21, 2026, the same suspension notice was still there, with no date for resuming, and the copyright line still read "© 2026 Brewus,Inc."
 :::
 
 :::pull

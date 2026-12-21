@@ -6,8 +6,8 @@ lead: "2016年、広告事業で育った上場企業ユナイテッドは、オ
 category: consumer-app
 tags: [online-learning, programming-school, mentoring, b2b, nuxt, ruby-on-rails]
 publishedAt: "2026-09-30"
-updatedAt: "2026-09-30"
-lastVerified: "2026-09-30"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://techacademy.jp/"
 # Affiliate link placeholder: the owner must join the TechAcademy program on Moshimo Affiliate
 # (third-party ASP listings report it there alongside A8.net and ValueCommerce; self-purchase is not
@@ -59,7 +59,7 @@ techStack:
 sources:
   - label: "テックアカデミー公式: トップページ"
     url: "https://techacademy.jp/"
-    accessedAt: "2026-09-30"
+    accessedAt: "2026-12-21"
   - label: "テックアカデミー公式: コース紹介（申し込み停止の表示）"
     url: "https://techacademy.jp/course"
     accessedAt: "2026-09-30"
@@ -140,7 +140,7 @@ sources:
 :::
 
 :::fact
-当サイトが2026-09-30に公式サイトを実観測したところ、トップページとコース紹介ページ、各コースの詳細ページに「お申し込みを停止しております。再開の際には改めてご案内いたします。」という表示があり、はじめての副業コースの料金表は8週間・12週間・16週間の各プランとも金額が「-円（税込）」と空欄になっていた。Internet Archive の保存では、2025年11月16日のコース紹介ページには停止の表示がなく、2026年2月6日の保存には表示がある。運営会社ページは同日時点で、会社名を株式会社ブリューアス、親会社をユナイテッド株式会社と記載したままだった。
+当サイトが2026-09-30に公式サイトを実観測したところ、トップページとコース紹介ページ、各コースの詳細ページに「お申し込みを停止しております。再開の際には改めてご案内いたします。」という表示があり、はじめての副業コースの料金表は8週間・12週間・16週間の各プランとも金額が「-円（税込）」と空欄になっていた。Internet Archive の保存では、2025年11月16日のコース紹介ページには停止の表示がなく、2026年2月6日の保存には表示がある。運営会社ページは同日時点で、会社名を株式会社ブリューアス、親会社をユナイテッド株式会社と記載したままだった。2026年12月21日に見直したトップページにも同じ停止の表示が残り、再開の時期は示されていない。著作権表示は「© 2026 Brewus,Inc.」のままだった。
 :::
 
 :::pull
