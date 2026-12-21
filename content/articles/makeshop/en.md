@@ -6,7 +6,7 @@ lead: "makeshop's pricing page says the \"sales fee is ¥0.\" However much sales
 category: saas
 tags: [e-commerce, b2b, payments, php, go, graphql, aws, mcp]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-13"
 expires:
   - date: "2026-12-31"
@@ -193,6 +193,12 @@ sources:
   - label: "Smarty official site (PHP Template Engine)"
     url: "https://www.smarty.net/"
     accessedAt: "2026-10-13"
+  - label: "GMO MakeShop news: Information leak from unauthorized access to an external mail delivery service (2026-11-05, updated 12-08)"
+    url: "https://www.makeshop.co.jp/news/info/2026-11-05_2/"
+    accessedAt: "2026-12-21"
+  - label: "GMO MakeShop news: Information leak from unauthorized access to the external service KARTE (2026-11-30)"
+    url: "https://www.makeshop.co.jp/news/info/2026-11-30/"
+    accessedAt: "2026-12-21"
 ---
 
 makeshop is one of the veterans among Japan's e-commerce site builders. It started in earnest in November 2004 with a ¥500-a-month plan, and its annual GMV, ¥98.2 billion in 2012, grew to ¥380.4 billion in 2025. The company history says it launched a lineup that included a free monthly plan in 2005, yet every plan on the pricing page in October 2026 is a monthly-fee plan. How does a cart that takes no sales fee make money, and how is it being rebuilt?
@@ -240,6 +246,10 @@ According to the post of 2025-01-17, recently launched services are mostly built
 
 :::guess
 makeshop appears to be running two generations side by side. Smarty, which the Premium plan page names, is a template engine whose official site carries "PHP Template Engine" as its title, and part of the payment service was moved to Fargate as a PHP and Apache container, so the legacy platform, storefront included, is presumably written in PHP. Around it, the admin console, the checkout, batch processing and the public API appear to have been moved one at a time to newer components built with Go or GraphQL. The announced shutdown of the legacy API (later postponed), the old-versus-new payment checks and the release of the MCP server read as parts of the same move of external touchpoints over to the next generation. Letting AI agents rewrite shop data presumably requires authentication that can narrow permissions per shop with tokens rather than fixed keys, and the MCP server presumably sits on top of the next-generation API. The line it draws — turning away what appear to be training crawlers in robots.txt while opening an entrance to the admin console for the AI agents shop owners use — also looks consistent as a design that chooses whom to hand data to.
+:::
+
+:::fact
+According to the news page (checked 2026-12-21), two external services used by GMO MakeShop suffered unauthorized access in autumn 2026. The first was Arara's mail delivery service "Arara Message," used by Mail Delivery Plus, MakeRepeater byGMO and makeshop CRM byGMO: following Arara's report of November 2, the company said about 12.6 million email addresses of members and orderers (from July 1 to October 28, 2026; about 40,000 for the CRM) and the email addresses of shops registered in the admin panel were taken, while passwords and credit card information were not involved. A December 2 update said delivery would resume in stages from the week of December 21, and a December 8 update said Arara had filed its final report with the Personal Information Protection Commission on December 4. The second was PLAID's "KARTE," which the admin panel used to show notices and surveys to shops: after unauthorized access on November 13, the company said 33 shop IDs (32 shops) were confirmed leaked and 293 (279 shops) possibly leaked, and that email addresses, member and orderer data, login passwords and card information had not been linked to KARTE. Both notices say no unauthorized access to makeshop itself has been confirmed.
 :::
 
 ## ¥380.4 billion in GMV, broken down
