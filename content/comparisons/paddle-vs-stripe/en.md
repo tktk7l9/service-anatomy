@@ -5,9 +5,11 @@ lead: "Start selling software or SaaS to customers abroad and, before the card f
 slugA: "paddle"
 slugB: "stripe"
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-02"
 expires:
+  - date: "2027-01-03"
+    claim: "The revised Paddle Master Services Agreement (announced 2026-12-03, applying from 2027-01-03). Check the version in force for how usage-based products are handled and its last-updated date"
   - date: "2027-03-31"
     claim: "Paddle's announcement (2026-10-20) that native Usage-Based Billing enters private preview in early 2027"
 sources:
@@ -80,6 +82,9 @@ sources:
   - label: "Stripe Newsroom: Stripe 2025 annual letter (2026-02)"
     url: "https://stripe.com/newsroom/news/stripe-2025-update"
     accessedAt: "2026-11-02"
+  - label: "Paddle: Terms log of changes (2026-12-03, applies from 2027-01-03)"
+    url: "https://www.paddle.com/legal/terms-log-of-changes-03-12-2026"
+    accessedAt: "2026-12-21"
 ---
 
 [Paddle](/en/articles/paddle) and [Stripe](/en/articles/stripe) both come up as "what you use to bill for SaaS or apps." But the role each takes on is not the same. Paddle becomes the seller by reselling the developer's product, so tax, chargebacks and buyers' questions land on Paddle first. In Stripe's default setup the seller is the developer; Stripe processes the payment and hands over components for tax calculation and billing. Now that Stripe has launched Managed Payments, which takes on the role of seller as a merchant of record (MoR), the axis of comparison has moved from "what's the rate" to "who takes on how much." This piece reads both companies' official pricing pages, terms and docs as of November 2, 2026 and sets out what they say. We have not signed up for and used either service. Prices and conditions change, so always check the official pages before you sign up. Sales tax, VAT and consumption tax treatment differs from business to business, and nothing here is tax advice.
@@ -88,6 +93,8 @@ sources:
 
 :::fact
 Paddle's terms (last updated October 6, 2026) state that the seller appoints Paddle as the non-exclusive reseller of its product, and that the reseller structure is what allows Paddle to handle sales tax collection, reporting and remittance and to deduct sales tax from sales proceeds and remit it. Paddle also reserves the right, as merchant of record, to set the price at which the product is offered. The help center describes Paddle as an authorized reseller rather than a "payment provider." According to Paddle's page for buyers, the buyer is purchasing from Paddle, and Paddle's name appears on the card statement.
+
+A revision of these terms has been announced. According to Paddle's log of changes dated December 3, 2026, the revised agreement that applies from January 3, 2027 covers products priced by usage or credits, requires sellers to provide accurate and current usage data, and clarifies when Paddle may reject or suspend a product, hold payments, or suspend or terminate an account. No fee change is announced.
 :::
 
 :::fact
