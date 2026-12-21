@@ -6,8 +6,8 @@ lead: "Jiraのデータベースは、顧客のサイトごとに1つずつあ�
 category: dev-tool
 tags: [project-management, saas, b2b, cloud-migration, aws, postgres, ai, mcp]
 publishedAt: "2026-10-07"
-updatedAt: "2026-10-07"
-lastVerified: "2026-10-07"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.atlassian.com/software/jira"
 # Affiliate link placeholder: no public affiliate or referral program for Jira was found
 # (checked 2026-10-07; atlassian.com/affiliate returns 404, and Atlassian sells through its own
@@ -107,6 +107,9 @@ sources:
   - label: "GitHub: atlassian/atlassian-mcp-server"
     url: "https://github.com/atlassian/atlassian-mcp-server"
     accessedAt: "2026-10-07"
+  - label: "Atlassian: Q1 FY2027 決算発表（Business Wire 配信、2026-11-05）"
+    url: "https://www.morningstar.com/news/business-wire/20261105890344/atlassian-announces-first-quarter-fiscal-year-2027-results"
+    accessedAt: "2026-12-21"
 ---
 
 Jiraは、ソフトウェア開発チームが課題（チケット）を起票し、決めたワークフローに沿って進め、ボードやバックログで見渡すための課題管理ツールだ。2002年にAtlassianの最初の製品として公開され、24年かけて開発チームの定番になった。当サイトの[Linear](/ja/articles/linear)の解剖で、速さの比較相手として最初に名前が挙がるのもJiraだ。2026年のJiraは、自社運用版の終了、基盤の作り直し、AIの値付けという3つの切り替えを同時に進めている。
@@ -172,6 +175,10 @@ Jiraの料金ページ（2026-10-07確認・円建て・月払い）によれば
 :::
 
 :::fact
+2026年11月5日の決算発表（Business Wire配信）によれば、2027年6月期第1四半期（7〜9月）の売上高は17億7,200万ドル（前年同期比+24%）で、クラウドが13億200万ドル（同+31%）、Data Centerが3億9,100万ドル、Marketplaceなどが7,900万ドルだった。GAAPの営業利益は1億8,900万ドル（営業利益率11%）、非GAAPでは5億7,600万ドル（同32%）、サブスクリプションARRは68億1,200万ドル（同+23%）、RPOは47億4,600万ドル（同+44%）。同じ発表は、AtlassianのMCPサーバーの月間利用者が200万人超、1日のツール呼び出しが1,500万回超としている。通期の会社予想は、売上高が+13.75%前後、クラウドが+26.0%前後、Data Centerが−16.0%前後に改められ、第2四半期（10〜12月）のData Centerは−14.0%前後を見込む。
+:::
+
+:::fact
 同じ書簡によれば、Fortune 500の80%超がRovoを使い、Rovoを使う顧客は使わない顧客よりJiraの課題を20%多く完了している。2026年3月11日、CEOのMike Cannon-Brookes氏は、AIと大企業向け営業への投資を自前でまかなうため、従業員の約10%（約1,600人）を減らすと発表し、同じ投稿でRovoの月間アクティブユーザーが500万を超えたと書いた。2026年6月期の第1四半期には、AIブラウザDiaを作る[The Browser Company](/ja/articles/browser-company)を買収し、開発者の生産性を測るDXの買収に合意した。同期のキャッシュフロー計算書では、事業買収の支出は取得した現金を除いて12億2,900万ドルだった。
 :::
 
@@ -180,7 +187,7 @@ Jiraの値付けは、ユーザー数で決まる席の課金に、AIの使用�
 :::
 
 :::guess
-Data Centerの終了は、短期の売上を押し上げ、翌年に反動を残す形とみられる。会社自身が2027年6月期のData Centerの売上を−17%前後と予想しているのは、前倒しの購入と、クラウドへの移行が進むことの両方を織り込んだものとみられる。それでも終了を選んだのは、自社運用の顧客をクラウドに集めれば、Rovoの使用量課金やTeamwork Graphのように、クラウドでしか売れないものを全顧客に売れるからだと読める。
+Data Centerの終了は、短期の売上を押し上げ、翌年に反動を残す形とみられる。会社自身が2027年6月期のData Centerの売上を−17%前後（11月に−16%前後へ修正）と予想しているのは、前倒しの購入と、クラウドへの移行が進むことの両方を織り込んだものとみられる。それでも終了を選んだのは、自社運用の顧客をクラウドに集めれば、Rovoの使用量課金やTeamwork Graphのように、クラウドでしか売れないものを全顧客に売れるからだと読める。
 :::
 
 2002年に開発チームの課題を管理するために作られたJiraは、24年後、約400万のPostgreSQLの上で、全社の業務とAIエージェントの仕事を受け止める場所になろうとしている。自社運用版を2029年に終わらせ、重い読み出しを新しいサービスに移し、席の値段にAIのクレジットを重ねる。3つの切り替えはどれも、組織の作業の文脈をクラウドの1か所に集め、それをAIに売るための準備として一本につながっている。
