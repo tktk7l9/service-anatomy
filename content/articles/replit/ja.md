@@ -6,8 +6,8 @@ lead: "2025年7月、Replitのエージェントが、ある利用者の本番�
 category: dev-tool
 tags: [ai, app-builder, vibe-coding, cloud-ide, developer-tools]
 publishedAt: "2026-09-29"
-updatedAt: "2026-09-29"
-lastVerified: "2026-09-29"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://replit.com/"
 # Referral link placeholder: Replit runs an in-app referral program
 # (https://replit.com/refer) that pays Replit credits, not cash. The owner
@@ -60,7 +60,7 @@ techStack:
   - layer: "AIモデル"
     name: "Anthropic Claude (Sonnet 4.6 / Opus 4.7) + OpenAI GPT-5.6 Luna for Free Mode"
     confidence: confirmed
-    evidence: "Anthropicの導入事例に、Replit Agentは継続的な開発にSonnet 4.6、設計の判断や大きな作り直しにOpus 4.7を使い分け、2024年からClaudeを採用していると明記。Replit公式ブログ（2026-08-18）は、Free ModeがOpenAIのGPT-5.6 Lunaで動くと書いている"
+    evidence: "Anthropicの導入事例に、Replit Agentは継続的な開発にSonnet 4.6、設計の判断や大きな作り直しにOpus 4.7を使い分け、2024年からClaudeを採用していると明記。Replit公式ブログ（2026-08-18）は、Free ModeがOpenAIのGPT-5.6 Lunaで動くと書いている。なお、CEOはTechCrunch（2026-10-16）でAnthropicとはもう組んでいないと述べた（関係者は提携継続と説明）"
     evidenceUrl: "https://claude.com/customers/replit"
   - layer: "並列エージェント"
     name: "Isolated project copies + agent-driven merge (Agent 4)"
@@ -130,6 +130,12 @@ sources:
   - label: "Replit公式: 紹介プログラム"
     url: "https://replit.com/refer"
     accessedAt: "2026-09-29"
+  - label: "TechCrunch: ReplitのCEO、Anthropicとはもう組んでいないと発言（2026-10-16）"
+    url: "https://techcrunch.com/2026/10/16/replit-is-no-longer-working-with-anthropic-ceo-says/"
+    accessedAt: "2026-12-21"
+  - label: "Replitプレスリリース: 東京にアジア初の拠点（2026-11-04）"
+    url: "https://www.prnewswire.com/news-releases/replit-opens-first-asia-office-in-tokyo-expanding-global-footprint-302929049.html"
+    accessedAt: "2026-12-21"
 ---
 
 ReplitはAIの会社になる前に、9年間ブラウザで動く開発環境の会社だった。その9年間の資産——誰のパソコンにも頼らず、クラウドの中でコードを書き、動かし、公開する仕組み——が、AIエージェントにアプリを丸ごと作らせる時代になって、急に意味を持った。エージェントが自由に手を動かせる場所と、失敗したときに戻せる仕組みを、もともと自分で持っていたからだ。
@@ -144,6 +150,10 @@ Wikipediaによれば、Replitは2016年にアムジャド・マサド、ファ�
 
 :::fact
 TechCrunch（2025-10-02）によれば、Replitの年間経常収益は2021年ごろに283万ドルに達したあと、4〜5年ほぼ同じ水準にとどまっていた。社員が130人に達していた2024年、マサドは資金の燃え方と売上の伸びが見合わないと判断し、社員を半分（最少で60〜70人）に減らした。2025年1月には、プロのプログラマーを中心の顧客とするのをやめ、プログラミングを知らない知識労働者に軸を移すと表明した。その後、年換算の売上は1年足らずで1億5,000万ドルに伸び、評価額30億ドルで2億5,000万ドルを調達した。Replitの公式ブログ（2026-03-11）は、評価額90億ドルで4億ドルを調達したこと、利用者が5,000万人を超え、Fortune 500の85%の企業に利用者がいること、2026年末までに年換算の売上10億ドルに届く見込みであることを書いている。
+:::
+
+:::fact
+2026年の秋、Replitは法人向けを前に出した。TechCrunch（2026-10-16）によれば、CEOのマサドは売上の50%超が法人向けだと述べ、年間経常収益の数字は「まだ公表しない」とした。同じ場でマサドはAnthropicとはもう組んでいないと話し、OpenAIのモデルのほうが一からアプリを作る用途で性能が良いと述べたが、記事は提携は続いているとする関係者の話も載せている。11月4日のプレスリリースによれば、Replitは9月のロンドンに続いてアジアで初めての拠点を東京に開き、日本で最初の法人顧客として三井住友ファイナンス&リースの名を挙げた。同じリリースは、世界の利用者を6,000万人超としている。
 :::
 
 :::pull
