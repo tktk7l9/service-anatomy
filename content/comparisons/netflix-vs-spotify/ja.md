@@ -5,27 +5,27 @@ lead: "Netflixは自社製CDNアプライアンスを1,000超のISPに無償で�
 slugA: "netflix"
 slugB: "spotify"
 publishedAt: "2026-07-21"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 sources:
   - label: "Netflix公式: Open Connect（ISP向け自社CDNプログラム）"
     url: "https://openconnect.netflix.com/en/"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Netflix公式テックブログ: The Netflix Simian Army（Chaos Monkeyの原典・2011）"
     url: "https://netflixtechblog.com/the-netflix-simian-army-16e57fbab116"
     accessedAt: "2026-07-21"
   - label: "Spotify公式エンジニアリングブログ: Views from the Cloud — クラウド移行の歴史（2016年開始・2018年データセンター全廃）"
     url: "https://engineering.atspotify.com/2019/12/views-from-the-cloud-a-history-of-spotifys-journey-to-the-cloud-part-1-2"
-    accessedAt: "2026-07-21"
+    accessedAt: "2026-12-21"
   - label: "Spotify公式エンジニアリングブログ: Fleet-first mindsetへの転換（2023-04・数千リポジトリ自動一斉変更）"
     url: "https://engineering.atspotify.com/2023/04/spotifys-shift-to-a-fleet-first-mindset-part-1"
-    accessedAt: "2026-07-21"
+    accessedAt: "2026-12-21"
   - label: "Spotify公式エンジニアリングブログ: 2025年4月16日の障害のインシデント報告（2025-05-09・境界でEnvoy Proxyを使用）"
     url: "https://engineering.atspotify.com/2025/05/incident-report-spotify-outage-on-april-16-2025"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "InfoQ（報道）: Netflixのゼロ設定サービスメッシュ（2023-09・Envoyの採用）"
     url: "https://www.infoq.com/news/2023/09/zero-config-service-mesh-netflix"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
 ---
 
 [Netflix](/ja/articles/netflix)と[Spotify](/ja/articles/spotify)は、ストリーミングという同じ動詞を、動画と音楽という別の名詞に適用した2社だ。両記事のtechStackを機械照合すると、共有される技術トークンは1つ——Envoyだけだった。Spotifyは公式のインシデント報告でネットワーク境界にEnvoy Proxyを使うと明記している。Netflixは、当サイトが実際にリクエストを送って観測したレスポンスヘッダーと報道が根拠のlikely評価だ。示し合わせたはずのない2社が、同じ答えに独立して辿り着いていた。
@@ -44,7 +44,7 @@ Netflixは制御系（会員管理・推薦・課金）をAWSに預ける一方�
 
 Netflixの技術リストは二層構造だ。数千のオートスケーリンググループを回すAWSの上に、会員データと推薦ロジックという「複雑だが軽い」ワークロードを乗せ、動画という「単純だが重い」ワークロードだけを自社のOpen Connectで運ぶ。当サイトの実観測でも、netflix.comへのリクエストのviaヘッダーにAWSのインスタンスIDと東京のインターネットエクスチェンジに置かれた自社機器のホスト名が1行で並ぶ。
 
-Spotifyの技術リストには、この種の使い分けが存在しない。公式エンジニアリングブログは、2016年に始まったクラウド移行を「オンプレミスの複雑さから逃れるため」と説明し、2018年には自社データセンターを完全に畳んだ。イベント配信基盤も自社運用のKafkaからGoogle Cloud Pub/Subへ置き換えられ、2017年2月に旧システムは廃止された。音声というデータの性質上、Netflixの動画ほど転送コストが支配的にならないことが、この「全部委任」を可能にした条件と見られる。
+Spotifyの技術リストには、この種の使い分けが存在しない。公式エンジニアリングブログは、2016年に始まったクラウド移行の理由を、大規模なデータセンターの運用を抱えず、エンジニアがより上位の仕事に集中するためと説明し、2018年には自社データセンターを完全に畳んだ。イベント配信基盤も自社運用のKafkaからGoogle Cloud Pub/Subへ置き換えられ、2017年2月に旧システムは廃止された。音声というデータの性質上、Netflixの動画ほど転送コストが支配的にならないことが、この「全部委任」を可能にした条件と見られる。
 
 :::guess
 2社の分岐は、扱うメディアの物理的な重さの違いに帰着するとみられる。動画は1タイトルあたりのデータ量が音声の何十倍にもなり、クラウドの転送課金では採算が合わない規模に達しやすい。Netflixが配信網だけを自作するのは、この一点にコストが集中しているからで、逆に言えばそれ以外の層は素直にクラウドに委ねている。Spotifyは音声という軽いペイロードのおかげで、この種の妥協なしに「全部委任」を選べた。メディアの物理的性質が、インフラの意思決定をほぼ決定していると推測される。
