@@ -6,8 +6,8 @@ lead: "毎年3月、freeeの個人事業主ユーザーは一気に増え、6月
 category: saas
 tags: [accounting, small-business, fintech, ruby-on-rails, mcp]
 publishedAt: "2026-09-28"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.freee.co.jp/"
 # Affiliate link placeholder: the owner must join the freee affiliate program via an ASP
 # (A8.net or Moshimo Affiliate; see https://www.freee.co.jp/affiliate/) before enabling this block.
@@ -53,7 +53,7 @@ techStack:
   - layer: "AIエージェント連携"
     name: "freee-mcp (TypeScript, MCP server)"
     confidence: confirmed
-    evidence: "公式GitHubリポジトリに、freee会計・人事労務・請求書など12のAPIと電子契約をAIエージェントから操作できる公式MCPサーバーとAgent Skillsで、TypeScript製・Apache-2.0・OAuth 2.0 + PKCE認証と明記。Remote MCPのURLも公開"
+    evidence: "公式GitHubリポジトリに、freee会計・人事労務・請求書など14のAPIと電子契約をAIエージェントから操作できる公式MCPサーバーとAgent Skillsで、TypeScript製・Apache-2.0・OAuth 2.0 + PKCE認証と明記。Remote MCPのURLも公開"
     evidenceUrl: "https://github.com/freee/freee-mcp"
   - layer: "社内AI基盤"
     name: "LiteLLM on AWS"
@@ -65,6 +65,9 @@ techStack:
     confidence: likely
     evidence: "当サイトの実観測（www.freee.co.jp・2026-09-28）で、DNSはAkamaiのedgekey.netへのCNAMEで akamai-grn ヘッダーが返り、同時に x-amz-cf-pop（NRT）と x-amz-server-side-encryption も返る。Akamaiを前段に、CloudFront経由でS3のコンテンツを配信している構成とみられる。製品本体（secure.freee.co.jp）の配信構成とは別物の可能性がある"
 sources:
+  - label: "フリー株式会社: 2027年6月期 第1四半期決算短信〔日本基準〕(連結)（2026-11-11）"
+    url: "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261111/20261111573673.pdf"
+    accessedAt: "2026-12-21"
   - label: "フリー株式会社: 2026年6月期 決算説明資料（2026-08-13）"
     url: "https://contents.xj-storage.jp/xcontents/AS08692/97bc7144/e317/47ab/926b/998554b4c0e4/20260814105745837s.pdf"
     accessedAt: "2026-09-28"
@@ -91,7 +94,7 @@ sources:
     accessedAt: "2026-09-28"
   - label: "GitHub: freee/freee-mcp（公式MCPサーバー）"
     url: "https://github.com/freee/freee-mcp"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "freee公式: 個人事業主向け料金プラン"
     url: "https://www.freee.co.jp/personal-business/accounting/pricing/"
     accessedAt: "2026-09-28"
@@ -142,7 +145,7 @@ freeeのUXは「簿記を知らない人が、経理を意識せずに申告ま�
 :::
 
 :::fact
-公式のGitHubリポジトリによれば、freee-mcpはTypeScriptで書かれたApache-2.0のオープンソースで、freee会計・人事労務・請求書・工数管理・販売など12のAPIと電子契約の、合計515操作をAIエージェントから呼び出せる。MCPサーバーがOAuth 2.0 + PKCEでの認証とOpenAPIスキーマによるリクエスト検証を受け持ち、Agent SkillsがAPIリファレンスと操作レシピを必要な分だけAIのコンテキストに注入する二段構えになっている。成長可能性資料によれば、freee-mcpの利用実績がある事業所数（累計）は、2026年3月の約0.5万社から6月には約1.8万社に増え、公開APIは380本を超える。
+公式のGitHubリポジトリによれば、freee-mcpはTypeScriptで書かれたApache-2.0のオープンソースで、freee会計・人事労務・請求書・工数管理・販売・固定資産・申告など14のAPIと電子契約の、合計642操作をAIエージェントから呼び出せる（2026年12月18日時点のREADME。9月28日時点では12のAPI・515操作）。MCPサーバーがOAuth 2.0 + PKCEでの認証とOpenAPIスキーマによるリクエスト検証を受け持ち、Agent SkillsがAPIリファレンスと操作レシピを必要な分だけAIのコンテキストに注入する二段構えになっている。成長可能性資料によれば、freee-mcpの利用実績がある事業所数（累計）は、2026年3月の約0.5万社から6月には約1.8万社に増え、公開APIは380本を超える。
 :::
 
 :::guess
@@ -154,7 +157,7 @@ freeeのUXは「簿記を知らない人が、経理を意識せずに申告ま�
 freeeの収益の柱は、月額・年額のサブスクリプションと、法人カードなど取引量に比例する手数料型の収益だ。
 
 :::fact
-決算短信（2026-08-13）によれば、2026年6月期の売上高は424.4億円（前期比27.6%増）、営業利益は10.9億円（同78.6%増）、株式報酬などを除いた調整後営業利益は26.6億円（同41.3%増）。決算説明資料によれば、ARR約436億円のうち法人が347.8億円、個人事業主が88.2億円で、手数料型のトランザクションARRは法人向けクレジットカード事業の拡大で前年比65.4%増えた。2027年6月期は売上高522億円（2026年6月期のプラットフォーム事業売上高比23.0%増）、調整後営業利益率11%を目指すとしている。
+決算短信（2026-08-13）によれば、2026年6月期の売上高は424.4億円（前期比27.6%増）、営業利益は10.9億円（同78.6%増）、株式報酬などを除いた調整後営業利益は26.6億円（同41.3%増）。決算説明資料によれば、ARR約436億円のうち法人が347.8億円、個人事業主が88.2億円で、手数料型のトランザクションARRは法人向けクレジットカード事業の拡大で前年比65.4%増えた。2027年6月期は売上高522億円（2026年6月期のプラットフォーム事業売上高比23.0%増）、調整後営業利益率11%を目指すとしている。その最初の四半期にあたる2027年6月期第1四半期（2026年7〜9月、決算短信は2026年11月11日）の売上高は120.3億円（前年同期比23.5%増）、営業利益は7.6億円（同180.6%増）、調整後営業利益は14.9億円（同115.5%増）で、9月末のプラットフォームARRは452.7億円（前年同期末比21.9%増）、有料課金ユーザー企業数は69万4,707件（同11.2%増）だった。
 :::
 
 :::fact
