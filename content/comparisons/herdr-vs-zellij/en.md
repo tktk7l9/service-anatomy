@@ -5,7 +5,7 @@ lead: "Herdr's official comparison page puts Zellij in the same column as tmux a
 slugA: "herdr"
 slugB: "zellij"
 publishedAt: "2026-10-02"
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-02"
 sources:
   - label: "Herdr: Compare (comparison matrix and one-line contrasts)"
@@ -101,6 +101,9 @@ sources:
   - label: "Zellij FAQ (maintenance, the statement that it stays free)"
     url: "https://zellij.dev/faq/"
     accessedAt: "2026-10-02"
+  - label: "Zellij 0.46 release post (built-in terminal, attention inbox, session previews, 2026-11-11)"
+    url: "https://zellij.dev/news/terminal-inbox-session-previews/"
+    accessedAt: "2026-12-21"
 ---
 
 [Herdr](/en/articles/herdr) and [Zellij](/en/articles/zellij) both run inside the terminal you already have and manage panes and tabs. Both are written in Rust. In both, a background server owns the real terminal processes, and the screen is only a client attached to it. That much is the same. The difference is who each one assumes is sitting in front of those terminals. This piece lines up the two dissections and both projects' public material; it is not the result of this site using them side by side.
@@ -137,6 +140,10 @@ Zellij's official FAQ lists, among its features, a status bar that shows the ava
 
 :::guess
 What Herdr's matrix calls "terminal scripting" appears to be fairly close to Zellij's CLI since 0.44.0. Reading the screen, sending keys and waiting for a change exist on both sides. The difference is presumably whether the server itself holds the meaning on top of that: "this is an agent, and it is waiting for permission". In Zellij, that interpretation seems to be left to external tools or plugins. How much of it Zellij intends to hold on the server side in the future cannot be told from the public material this site read.
+:::
+
+:::fact
+After this comparison was written, Zellij's 0.46.0 release post (2026-11-11) said the session manager gained an "attention inbox" that gathers the panes, tabs and sessions needing attention. Programs signal it with the OSC 7501 escape sequence, and the post names coding agents as the main motivation. The same release added a tray icon with a colour-coded count of what is waiting.
 :::
 
 ## Both put in writing what comes back after a restart
@@ -198,7 +205,7 @@ The choice of entry point appears to connect to what each plans to sell next. Ze
 The numbers were retrieved from the GitHub API on 2 October 2026 (UTC).
 
 :::fact
-herdrdev/herdr was created on 27 March 2026 and has 41,854 stars and 3,240 forks under Apache 2.0. It has 94 releases, 59 of them not marked as pre-releases, the latest being v0.9.3 on 29 September 2026. zellij-org/zellij was created on 1 September 2020 and has 35,623 stars and 1,472 forks under MIT. It has 71 releases, the latest being v0.45.1 on 28 August 2026. Counting only from 27 March 2026, when Herdr's first version came out, Zellij published five stable releases (v0.44.1 through v0.45.1) and Herdr published 59.
+herdrdev/herdr was created on 27 March 2026 and has 41,854 stars and 3,240 forks under Apache 2.0. It has 94 releases, 59 of them not marked as pre-releases, the latest being v0.9.3 on 29 September 2026. zellij-org/zellij was created on 1 September 2020 and has 35,623 stars and 1,472 forks under MIT. It has 71 releases, the latest being v0.45.1 on 28 August 2026. Counting only from 27 March 2026, when Herdr's first version came out, Zellij published five stable releases (v0.44.1 through v0.45.1) and Herdr published 59. Checking again on 21 December 2026, Herdr's latest stable release had become v0.9.5 on 14 October, and Zellij had tagged v0.46.0 on 11 November, then v0.46.1 (the star and fork counts are still the October figures).
 :::
 
 :::fact
