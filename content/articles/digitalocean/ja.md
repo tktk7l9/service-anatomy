@@ -6,8 +6,8 @@ lead: "月4ドル・1 vCPUの仮想マシン。DigitalOceanは、AWSの管理画
 category: dev-tool
 tags: [cloud, hosting, vps, ai-inference, indie-dev]
 publishedAt: "2026-09-28"
-updatedAt: "2026-11-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.digitalocean.com/"
 # affiliate: TODO(owner) — join the DigitalOcean Affiliate Program (via CJ) first, then uncomment and paste the tracking URL (same URL in en.md).
 #   url: "https://REPLACE-WITH-CJ-TRACKING-URL"
@@ -64,6 +64,9 @@ sources:
   - label: "DigitalOcean投資家向けサイト: 2026年第2四半期決算の発表（2026-08-04）"
     url: "https://investors.digitalocean.com/news/news-details/2026/DigitalOcean-Announces-Second-Quarter-2026-Financial-Results/default.aspx"
     accessedAt: "2026-11-03"
+  - label: "Business Wire（Morningstar掲載）: DigitalOcean 2026年第3四半期決算の発表（2026-11-03）"
+    url: "https://www.morningstar.com/news/business-wire/20261103378444/digitalocean-announces-third-quarter-2026-financial-results"
+    accessedAt: "2026-12-21"
   - label: "DigitalOcean公式エンジニアリングブログ: Under the Hood: Serving Kimi K3（2026-07-30更新）"
     url: "https://www.digitalocean.com/blog/serving-kimi-k3-inference-engine"
     accessedAt: "2026-09-28"
@@ -122,6 +125,8 @@ DigitalOceanの収益は、Droplet・データベース・ストレージ・GPU�
 
 :::fact
 2026年第2四半期（2026年8月4日発表）の売上は2億8,100万ドルで前年比29%増。ARRは11億2,500万ドル、そのうちAI顧客のARRは2億3,400万ドルで212%増えた。月8万3,333ドル超（年換算100万ドル超）を使う顧客からの売上は全体の23%を占め、214%増。同四半期にはAIネイティブ企業との間で初めて年間9桁ドル規模の契約（複数）を結び、加重平均の契約期間は1.6年から3年超に延びた。残存履行義務（RPO）は前年同期の7,100万ドルから8億9,400万ドルへ拡大し、2026年通期の売上見通しは11億7,000万〜11億8,000万ドル（30〜31%増）に引き上げられた。なお2025年第4四半期から、月500ドル以下しか使わない利用者（旧称Builders）は顧客数の集計から外されている。
+
+続く2026年第3四半期（2026年11月3日発表）の売上は3億2,100万ドルで前年比40%増と、成長が加速した。ARRは12億8,500万ドル（40%増）、AI顧客のARRは3億7,600万ドル（288%増）。年換算100万ドル超の顧客からの売上は全体の30%（273%増）に達した。RPOは8億ドルで、うち3億4,500万ドルが今後12か月に計上される見込み。2028年分のデータセンター容量20MWを追加で確保して合計約180MWとし、設備拡張のために7億8,500万ドルの機器リース枠を設けた。2026年通期の売上見通しは12億800万〜12億1,100万ドル（約34%増）へ再び引き上げられた。
 :::
 
 :::fact
