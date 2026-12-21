@@ -5,7 +5,7 @@ lead: "Better Stack's official docs say you can keep using your existing Sentry 
 slugA: "better-stack"
 slugB: "sentry"
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-02"
 sources:
   - label: "Better Stack official: pricing (free tier, Responder, regional rates for errors and session replay, telemetry bundles)"
@@ -31,7 +31,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Sentry docs: Pricing & Billing (per-category rates, PAYG budget, what happens over quota, Seer pricing)"
     url: "https://docs.sentry.io/pricing/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-21"
   - label: "Sentry docs: Data Storage Location (US and EU)"
     url: "https://docs.sentry.io/organization/data-storage-location/"
     accessedAt: "2026-11-02"
@@ -122,7 +122,7 @@ For an organization that cannot let data leave its own facilities, or that needs
 ## What happens after the error
 
 :::fact
-According to Better Stack's pricing page, a Responder ("Incidents + Telemetry") includes on-call scheduling, and the on-call and incident management rows list "unlimited phone call alerts" and "unlimited SMS." One status page is included on the free tier. Its error tracking page lists creating tickets in Linear or Jira, escalating to the on-call person, and acknowledging or resolving errors from Slack and Microsoft Teams, and says its AI SRE "never takes any automated actions without your approval." According to Sentry's homepage, Seer uses logs, commits, traces, and stack traces to explain "why your code failed, not just where," generates merge-ready patches, and checks pull requests against error and performance history to catch regressions before they ship. Per the pricing docs, Seer costs $40 per active contributor per month (anyone who opens two or more pull requests in a month to a Seer-enabled repository), billed separately from the PAYG budget.
+According to Better Stack's pricing page, a Responder ("Incidents + Telemetry") includes on-call scheduling, and the on-call and incident management rows list "unlimited phone call alerts" and "unlimited SMS." One status page is included on the free tier. Its error tracking page lists creating tickets in Linear or Jira, escalating to the on-call person, and acknowledging or resolving errors from Slack and Microsoft Teams, and says its AI SRE "never takes any automated actions without your approval." According to Sentry's homepage, Seer uses logs, commits, traces, and stack traces to explain "why your code failed, not just where," generates merge-ready patches, and checks pull requests against error and performance history to catch regressions before they ship. On 2026-11-02 the pricing docs put Seer at $40 per active contributor per month (anyone who opens two or more pull requests in a month to a Seer-enabled repository). The pricing page and docs checked on 2026-12-21 (last updated December 18) no longer list per-contributor pricing: Seer is billed in usage credits instead. The paid Team, Business and Enterprise plans include $5 of Seer credit each billing cycle, usage beyond that costs $0.01 per credit, and the docs say Sentry adds a 5% markup to the underlying LLM token cost. It is still billed separately from the PAYG budget.
 :::
 
 :::guess
