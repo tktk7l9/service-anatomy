@@ -6,8 +6,8 @@ lead: "\"Google isn't the place for reliable cloud compute\" — in December 202
 category: dev-tool
 tags: [paas, hosting, bare-metal, rust, indie-dev]
 publishedAt: "2026-09-28"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://railway.com/"
 # Affiliate link placeholder: the owner must join the Railway affiliate program
 # (https://railway.com/affiliate-program — the referral link is issued from the workspace
@@ -89,12 +89,24 @@ sources:
   - label: "Railway official blog: Incident Report: May 19, 2026 - GCP Account Suspension"
     url: "https://blog.railway.com/p/incident-report-may-19-2026-gcp-account-outage"
     accessedAt: "2026-09-28"
+  - label: "Railway official blog: Preliminary Report: Oct 21st Security Incident (2026-10-22)"
+    url: "https://blog.railway.com/p/preliminary-report-october-security-incident"
+    accessedAt: "2026-12-21"
+  - label: "Railway official blog: Bulletin: Compensation for unauthorized AI usage (2026-11-12)"
+    url: "https://blog.railway.com/p/bulletin-compensation"
+    accessedAt: "2026-12-21"
+  - label: "CSO Online: Hackers stole AI credentials to get $740,000 in free compute; Railway picked up the bill (2026-11-11)"
+    url: "https://www.csoonline.com/article/4247578/hackers-stole-ai-credentials-to-get-740000-in-free-compute-railway-picked-up-the-bill.html"
+    accessedAt: "2026-12-21"
+  - label: "Railway official blog (post index: Railway Websites, Sandboxes and other December 2026 announcements)"
+    url: "https://blog.railway.com/"
+    accessedAt: "2026-12-21"
   - label: "Railway official blog: How to build a 30M RPS CDN in 30 days with Rust and WASM (2026-06-04)"
     url: "https://blog.railway.com/p/railway-cdn"
     accessedAt: "2026-09-28"
   - label: "Railway official: Pricing"
     url: "https://railway.com/pricing"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Railway docs: Regions"
     url: "https://docs.railway.com/deployments/regions.md"
     accessedAt: "2026-09-28"
@@ -137,7 +149,7 @@ A developer cloud where you "just push code and it runs" (a PaaS) is, from the u
 Railway is a developer cloud that brings up web apps, APIs, message queues, databases, and scheduled jobs from a GitHub repository, a local directory, or a Docker image. According to the official docs, services in the same project are automatically joined to a private network, and services and environments are managed from the project's default view, the "canvas."
 
 :::fact
-According to the official blog, Railway raised a $100M Series B on January 22, 2026. According to SiliconANGLE, the round was led by TQ Ventures with FPV Ventures, Redpoint, and Unusual Ventures participating, and the company is led by founder and CEO Jake Cooper. The official blog put users at "2 million, and counting" and customers at "tens of thousands of companies, from small mom and pop shops to Fortune 500s." In a Latent Space interview published on May 20, 2026, Cooper said "We're 35 people right now. It's very small," and, asked whether that team was already supporting three million, replied "We're adding 100,000 users a week right now."
+According to the official blog, Railway raised a $100M Series B on January 22, 2026. According to SiliconANGLE, the round was led by TQ Ventures with FPV Ventures, Redpoint, and Unusual Ventures participating, and the company is led by founder and CEO Jake Cooper. The official blog put users at "2 million, and counting" and customers at "tens of thousands of companies, from small mom and pop shops to Fortune 500s." In a Latent Space interview published on May 20, 2026, Cooper said "We're 35 people right now. It's very small," and, asked whether that team was already supporting three million, replied "We're adding 100,000 users a week right now." Railway's official incident report in October 2026 refers to its "5 million existing users."
 :::
 
 :::fact
@@ -181,6 +193,10 @@ According to a June 4, 2026 official blog post, Railway spent 30 days building i
 According to the official incident report, monitoring detected API health-check failures at 22:10 UTC on May 19, 2026, and the cause was that Google Cloud had incorrectly suspended Railway's production account as part of an automated action. The dashboard, API, control plane, databases, and Google Cloud-hosted compute went down. Workloads on Railway Metal and AWS burst-cloud environments kept running, but because the edge proxies populated their routing tables from a Google Cloud-hosted control plane API, once the cache expired they started returning 404s across all regions. The incident was fully resolved at 07:58 UTC on May 20. To prevent a recurrence, Railway said it is immediately removing the hard Google Cloud dependency from its network control plane and will extend database shards across AWS and Metal, and that it is planning to take Google Cloud off the data plane's hot path and keep it only for secondary/failover use.
 :::
 
+:::fact
+In October 2026 the problem was a breach, not an outage. According to the official preliminary report, the response began with an abnormal-latency page at 13:58 UTC on October 20; the attacker attempted privilege escalation in the build infrastructure, obtained CI credentials, and decrypted artifacts that held additional API access. Some of the customer environment variables Railway stores encrypted were decrypted; at most 1.85% of all workspaces (about 100,000) may have been affected. The attacker was shut out at 09:25 UTC on October 21; builds and deployments were halted in the meantime, but running services stayed online. According to CSO Online, stolen AI provider keys were used to run up at least about $740,000 in tokens, and on November 12 Railway said it would cover the spend that providers do not refund. Its remediation includes shutting down the compromised internal tooling and rolling every key, bringing forward single-tenant build environments, and adding a way to revoke app permissions in bulk.
+:::
+
 :::guess
 The outage appears to show that the middle of a move off the cloud is the most fragile point. Even with most compute moved onto its own racks, as long as the brain that distributes routing tables stays on one cloud, a single account suspension at that one provider can stop everything. Railway publishing its CDN post the month after the outage and promising to decouple the control plane reads as part of a plan to remove the remaining dependencies one by one. In our observation (2026-09-28), railway.com and the docs were answered by Railway's own Hikari (from the hnd1 point of presence, presumably Tokyo), while the public API at backboard.railway.com sat behind Cloudflare. How much to bring in-house, and where, appears to be still mid-migration.
 :::
@@ -190,7 +206,7 @@ The outage appears to show that the middle of a move off the cloud is the most f
 Railway earns revenue two ways: a monthly minimum fee and per-second usage billing for the compute actually consumed.
 
 :::fact
-According to the pricing page, after a free trial with a one-time $5 credit for 30 days, there is a Free plan ($1 of usage per month), Hobby ($5 per month including $5 of usage), Pro ($20 per month including $20 of usage), and custom-priced Enterprise. Usage rates are $0.00000772 per vCPU-second (about $20 per vCPU over a 30-day month), $0.00000386 per GB-second of memory (about $10 per GB over 30 days), $0.00000006 per GB-second for volumes (about $0.15 per GB over 30 days), and $0.05 per GB of egress.
+According to the pricing page, there is a Free plan (a 30-day trial with higher limits and $5 of credit, then $5 of usage credit every month; idle services sleep and wake on request), Hobby ($5 per month including $5 of usage), Pro ($20 per month including $20 of usage), and custom-priced Enterprise (checked December 21, 2026; when we checked on September 28, the Free plan included $1 of usage per month). Usage rates are $0.00000772 per vCPU-second (about $20 per vCPU over a 30-day month), $0.00000386 per GB-second of memory (about $10 per GB over 30 days), $0.00000006 per GB-second for volumes (about $0.15 per GB over 30 days), $0.05 per GB of egress, and $0.015 per GB-month for object storage (with free egress). Static sites are free on every plan and are served from Railway's own CDN. According to the official blog, Railway announced this free static hosting, "Railway Websites," on December 10, 2026, and "Sandboxes," Linux VMs for AI agent workloads, the next day.
 :::
 
 :::fact
@@ -202,7 +218,7 @@ According to the official site, Railway's affiliate program pays 15% of every in
 :::
 
 :::guess
-A PaaS is fundamentally a business of reselling resources rented from a cloud with a markup, so most of its cost of goods is written on someone else's invoice. By replacing that cost with its own racks, Railway appears to be trying to build a structure where even fine-grained per-second pricing leaves a margin. The affiliate program and template kickbacks both pay in proportion to usage, which reads as a mechanism for turning referrers and template authors into drivers of growth. For 35 people to handle 100,000 signups a week, leaning on developers' own content and templates rather than advertising seems the rational choice. But the May 2026 outage showed that the company now carries reliability as well as cost on its own shoulders. Where it draws the line between what it owns and what it leaves to others is likely to shape how it is judged from here.
+A PaaS is fundamentally a business of reselling resources rented from a cloud with a markup, so most of its cost of goods is written on someone else's invoice. By replacing that cost with its own racks, Railway appears to be trying to build a structure where even fine-grained per-second pricing leaves a margin. The affiliate program and template kickbacks both pay in proportion to usage, which reads as a mechanism for turning referrers and template authors into drivers of growth. For 35 people to handle 100,000 signups a week, leaning on developers' own content and templates rather than advertising seems the rational choice. But the May 2026 outage showed that the company now carries reliability as well as cost on its own shoulders, and the October breach added the protection of customers' secrets, and compensation for the AI fraud their leak enabled. Where it draws the line between what it owns and what it leaves to others is likely to shape how it is judged from here.
 :::
 
 Behind "just push code and it runs," Railway has taken on the work of a cloud provider one piece at a time — dual power feeds for racks, zero-downtime CDN upgrades, a redundant control plane. Whether a 35-person PaaS that stepped off rented foundations can earn the cost structure and trust to match that weight looks set to be a bellwether for what developer clouds become next.
