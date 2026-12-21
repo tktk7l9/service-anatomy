@@ -6,8 +6,8 @@ lead: "PayPayの年次報告書には、創業から2024年3月期まで毎年�
 category: consumer-app
 tags: [fintech, payments, mobile-app, points, ipo, microservices, rust, kafka]
 publishedAt: "2026-10-07"
-updatedAt: "2026-10-07"
-lastVerified: "2026-10-07"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://paypay.ne.jp/"
 # Affiliate link placeholder: the official site shows no consumer affiliate program for the PayPay
 # app (checked 2026-10-07 on paypay.ne.jp and the merchant pages). Third-party affiliate directories
@@ -74,7 +74,7 @@ sources:
     accessedAt: "2026-10-07"
   - label: "PayPay（加盟店向け）: 費用と振込サイクル"
     url: "https://paypay.ne.jp/store/cost/"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-21"
   - label: "PayPayからのお知らせ: 他社クレジットカード継続利用の方法について（2026-07-01）"
     url: "https://paypay.ne.jp/notice/20260701/c-card_voucher/"
     accessedAt: "2026-10-07"
@@ -90,6 +90,9 @@ sources:
   - label: "PayPay（Speaker Deck）: TiDB at PayPay : Why we chose & How we operate（2020-06-26）"
     url: "https://speakerdeck.com/paypay/tidb-at-paypay-why-we-chose-and-how-we-operate"
     accessedAt: "2026-10-07"
+  - label: "ケータイ Watch: PayPay 2027年3月期第2四半期決算（2026-11-04）"
+    url: "https://k-tai.watch.impress.co.jp/docs/news/2153395.html"
+    accessedAt: "2026-12-21"
 ---
 
 PayPayは、スマートフォンでQRコードを読み取るか見せるかして支払う決済アプリだ。2018年に始まり、街の小さな店から公共料金の請求書まで、日本の「現金以外の払い方」の入口になった。運営のPayPay株式会社は2026年3月に米国のNasdaqに上場し、いまは決済の上にクレジットカード、銀行、証券、そして生命保険を重ねる会社として自らを説明している。当サイトが解剖した[Square](/ja/articles/square)が店の側からキャッシュレスを広げたのに対し、PayPayは利用者の側から広げてきた。
@@ -148,6 +151,10 @@ PayPayの基盤は、作り直すのではなく、費用や性能の限界が�
 
 :::fact
 決算発表によれば、2026年3月期の売上収益は3,807億円（前年比+27%）、当期利益は1,178億円（同+201%）で、繰延税金資産の計上による一時的な税効果575億円を含む。調整後EBITDAは1,111億円。年次報告書は、創業から2024年3月期まで毎年赤字だったと書く。2027年3月期第1四半期（2026年4〜6月）の売上収益は1,098億円（前年同期比+27%）で、決済セグメントが886億円（同+25%）、金融サービスセグメントが225億円（同+44%）。決済セグメントの取扱高（GMV）は5.39兆円（同+23%）で、売上収益を取扱高で割ったテイクレートは1.64%。当期利益は197億円（同+83%）、調整後EBITDAは374億円（利益率34%）だった。会社は通期の売上収益の予想を4,650億〜4,730億円、調整後EBITDAを1,490億〜1,550億円に引き上げた。
+:::
+
+:::fact
+ケータイ Watch（2026年11月4日）によれば、2027年3月期第2四半期（2026年7〜9月）の連結売上収益は1,181億1,500万円（前年同期比+28%）、上期の合計は2,279億円で、調整後EBITDAは420億7,400万円（同+57%、マージン36%）だった。決済セグメントの取扱高（GMV）は5兆5,600億円（同+20%）、登録者のうち月に1回以上支払う利用者の比率は56%で、1人あたりの月間決済額は43,746円。通期の会社予想は売上収益4,740億〜4,780億円、調整後EBITDA1,590億〜1,630億円へ、今期2回目の上方修正となった。
 :::
 
 :::fact
