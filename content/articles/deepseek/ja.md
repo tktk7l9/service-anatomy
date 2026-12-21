@@ -6,8 +6,8 @@ lead: "DeepSeekのAPI料金表には、同じモデルに6つの値段が並ん�
 category: ai-tool
 tags: [ai-assistant, llm, api, open-weights, coding-agent]
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-02"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.deepseek.com/"
 vendor: "Hangzhou DeepSeek Artificial Intelligence Co., Ltd."
 origin: "CN"
@@ -65,7 +65,7 @@ sources:
     accessedAt: "2026-10-02"
   - label: "DeepSeek公式APIドキュメント: Models & Pricing（モデル・文脈長・料金・ピーク/オフピーク）"
     url: "https://api-docs.deepseek.com/quick_start/pricing"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-21"
   - label: "DeepSeek公式APIドキュメント: Change Log（2026-09-10までの変更履歴）"
     url: "https://api-docs.deepseek.com/updates"
     accessedAt: "2026-10-01"
@@ -120,6 +120,9 @@ sources:
   - label: "Anthropic公式ドキュメント: Pricing（価格比較の参照点）"
     url: "https://platform.claude.com/docs/en/about-claude/pricing"
     accessedAt: "2026-10-01"
+  - label: "DeepSeek公式ニュース: DeepSeek-V4.1-Flash-1214（2026-12-14）"
+    url: "https://api-docs.deepseek.com/news/news261214/"
+    accessedAt: "2026-12-21"
 ---
 
 ## サービス解説
@@ -127,7 +130,7 @@ sources:
 DeepSeek（深度求索）は、中国・杭州に登記のあるAI研究所だ。大規模言語モデルを自社で開発し、その重みを公開する。同じモデルを、無料のチャットアプリと従量課金のAPIでも提供している。公式サイトのトップに並ぶ製品への導線は「DeepSeek Web」「DeepSeek Harness」「API Platform」「API Docs」「Downloads」の5つ（ほかに採用情報へのリンクがある）で、月額の料金プランを案内するページは見当たらない。
 
 :::fact
-公式サイトのフッターは、運営会社を「杭州深度求索人工智能基础技术研究有限公司」と表記している。プライバシーポリシー（日本語版）は、サービスの提供・管理者を「中国に登記住所を有するHangzhou DeepSeek Artificial Intelligence Co., Ltd.」と記す。現行モデルは2系統ある。2026年9月10日公開のDeepSeek-V4.1-Flash（API名は deepseek-flash）と、同年8月13日に正式版となったDeepSeek-V4-Pro（deepseek-v4-pro）だ。公式ドキュメントによれば、どちらも文脈長は100万トークン、最大出力は384Kトークンである。重みはHugging Faceで公開されており、モデルカードのライセンス欄はMITになっている。
+公式サイトのフッターは、運営会社を「杭州深度求索人工智能基础技术研究有限公司」と表記している。プライバシーポリシー（日本語版）は、サービスの提供・管理者を「中国に登記住所を有するHangzhou DeepSeek Artificial Intelligence Co., Ltd.」と記す。現行モデルは2系統ある。2026年9月10日公開のDeepSeek-V4.1-Flash（API名は deepseek-flash）と、同年8月13日に正式版となったDeepSeek-V4-Pro（deepseek-v4-pro）だ。公式ドキュメントによれば、どちらも文脈長は100万トークン、最大出力は384Kトークンである。重みはHugging Faceで公開されており、モデルカードのライセンス欄はMITになっている。2026年12月14日の公式ニュースによれば、Flashは更新版のDeepSeek-V4.1-Flash-1214に切り替わった。長い手順のコンピューター操作（画面を読み、背後でPCを操作する）と並列のツール呼び出しを強化したとし、API料金は変えていない。重みはHugging FaceとModelScopeで公開されている。
 :::
 
 :::fact
@@ -147,7 +150,7 @@ DeepSeekのUXは、チャット、API、エージェント実行環境の3つの
 - **トップページがそのまま入口になっている**。見出しの下に「DeepThink」「Search」の表示と、「Chat with DeepSeek」「API Platform」「Harness Desktop」の3つのボタンが並ぶ。機能説明や料金表を挟まず、使う場所へ直接送る構成だ。
 - **チャットアプリは無料と明記**。ダウンロードページは「Chat with leading AI models for free」と書き、iOS版とAndroid版（APKの直接配布を含む）を案内する。V4 Preview時の公式ニュースは、chat.deepseek.comで「Expert Mode / Instant Mode」を選べると説明している。
 - **APIは他社の形式に合わせている**。OpenAI形式とAnthropic形式のBASE URLを両方用意し、ドキュメントの「Agent Integrations」にはClaude Code・Codex・OpenCodeなど外部のコーディングエージェントへの接続手順が並ぶ。乗り換える側は、接続先とモデル名を書き換えるだけで済む設計になっている。
-- **モデル名を短く固定している**。現行のFlashは deepseek-flash という世代番号のない名前で呼ぶ。旧名の deepseek-v4-flash は受け付けるが、中身はV4.1-Flashに振り替えられ、Flashの料金で課金されると料金ページに注記がある。
+- **モデル名を短く固定している**。現行のFlashは deepseek-flash という世代番号のない名前で呼ぶ。旧名の deepseek-v4-flash は受け付けるが、中身はV4.1-Flashに振り替えられ、Flashの料金で課金されると料金ページに注記がある（2026年12月21日時点では、旧名は退役扱いでV4.1-Flash-1214に振り替えると書かれている）。
 - **デスクトップにエージェントを置く**。DeepSeek Harnessは、macOS（Apple silicon）とWindows（64-bit）向けに配布されているオープンソースのエージェント実行環境だ。公式ページは「全世界でパブリックプレビュー中」と記し、文書作成・コーディング・調査・バックグラウンド処理を用途に挙げる。
 
 :::fact
@@ -187,7 +190,7 @@ DeepSeek-V4.1-Flashの公式モデルカードによれば、同モデルは552B
 公開情報から確認できるDeepSeekの収益源は、前払い残高から引き落とすAPIの従量課金だ。チャットアプリは無料とされ、公式サイトにサブスクリプションのプランは掲載されていない。
 
 :::fact
-公式の料金ページ（2026-10-01確認）によれば、deepseek-flashの100万トークンあたりの価格は、ピーク時で入力0.30ドル（キャッシュミス）・0.006ドル（キャッシュヒット）・出力1.20ドル。オフピークは各々その半額で、0.15ドル・0.003ドル・0.60ドルになる。deepseek-v4-proはピーク時に1.32ドル・0.044ドル・3.96ドル、オフピークは0.66ドル・0.022ドル・1.98ドルだ。ピーク時間帯は平日のUTC 1〜4時と6〜10時（日本時間の10〜13時と15〜19時）で、週末と中国の祝日は終日オフピークと定められている。同時接続数の上限は、deepseek-flashが2,500、deepseek-v4-proが500で、枠の拡張に追加費用はかからないと記載されている。
+公式の料金ページ（2026-10-01確認、2026-12-21にも同額を確認）によれば、deepseek-flashの100万トークンあたりの価格は、ピーク時で入力0.30ドル（キャッシュミス）・0.006ドル（キャッシュヒット）・出力1.20ドル。オフピークは各々その半額で、0.15ドル・0.003ドル・0.60ドルになる。deepseek-v4-proはピーク時に1.32ドル・0.044ドル・3.96ドル、オフピークは0.66ドル・0.022ドル・1.98ドルだ。ピーク時間帯は平日のUTC 1〜4時と6〜10時（日本時間の10〜13時と15〜19時）で、週末と中国の祝日は終日オフピークと定められている。同時接続数の上限は、deepseek-flashが2,500、deepseek-v4-proが500で、枠の拡張に追加費用はかからないと記載されている。
 :::
 
 :::fact

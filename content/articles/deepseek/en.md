@@ -6,8 +6,8 @@ lead: "DeepSeek's API price list shows six prices for a single model: cache hit 
 category: ai-tool
 tags: [ai-assistant, llm, api, open-weights, coding-agent]
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-02"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.deepseek.com/"
 vendor: "Hangzhou DeepSeek Artificial Intelligence Co., Ltd."
 origin: "CN"
@@ -65,7 +65,7 @@ sources:
     accessedAt: "2026-10-02"
   - label: "DeepSeek API Docs: Models & Pricing (models, context length, prices, peak/off-peak)"
     url: "https://api-docs.deepseek.com/quick_start/pricing"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-21"
   - label: "DeepSeek API Docs: Change Log (entries up to 2026-09-10)"
     url: "https://api-docs.deepseek.com/updates"
     accessedAt: "2026-10-01"
@@ -120,6 +120,9 @@ sources:
   - label: "Anthropic official docs: Pricing (reference point for the price comparison)"
     url: "https://platform.claude.com/docs/en/about-claude/pricing"
     accessedAt: "2026-10-01"
+  - label: "DeepSeek news: DeepSeek-V4.1-Flash-1214 (2026-12-14)"
+    url: "https://api-docs.deepseek.com/news/news261214/"
+    accessedAt: "2026-12-21"
 ---
 
 ## What it is
@@ -127,7 +130,7 @@ sources:
 DeepSeek (深度求索) is an AI lab registered in Hangzhou, China. It develops large language models in-house and publishes their weights. It also offers the same models through a free chat app and a pay-as-you-go API. The home page of the official site has five product entry points: "DeepSeek Web", "DeepSeek Harness", "API Platform", "API Docs" and "Downloads" (plus a link to job openings). We found no page offering monthly subscription plans.
 
 :::fact
-The footer of the Chinese-language site names the operator as 杭州深度求索人工智能基础技术研究有限公司. The privacy policy (we were served the Japanese-language version) says the service is provided and controlled by Hangzhou DeepSeek Artificial Intelligence Co., Ltd., with a registered address in China. There are two current model lines: DeepSeek-V4.1-Flash, released on 10 September 2026 (API name deepseek-flash), and DeepSeek-V4-Pro, which reached general availability on 13 August 2026 (deepseek-v4-pro). According to the official docs, both have a context length of one million tokens and a maximum output of 384K tokens. The weights are published on Hugging Face, where the model cards list the licence as MIT.
+The footer of the Chinese-language site names the operator as 杭州深度求索人工智能基础技术研究有限公司. The privacy policy (we were served the Japanese-language version) says the service is provided and controlled by Hangzhou DeepSeek Artificial Intelligence Co., Ltd., with a registered address in China. There are two current model lines: DeepSeek-V4.1-Flash, released on 10 September 2026 (API name deepseek-flash), and DeepSeek-V4-Pro, which reached general availability on 13 August 2026 (deepseek-v4-pro). According to the official docs, both have a context length of one million tokens and a maximum output of 384K tokens. The weights are published on Hugging Face, where the model cards list the licence as MIT. According to official news on 14 December 2026, Flash moved to an updated DeepSeek-V4.1-Flash-1214. DeepSeek says it improves long-horizon computer use (reading the screen and operating a computer in the background) and parallel tool calls, and that API prices are unchanged. The weights are published on Hugging Face and ModelScope.
 :::
 
 :::fact
@@ -147,7 +150,7 @@ DeepSeek's UX is split into three entry points: chat, the API, and an agent runt
 - **The home page is the entrance itself.** Under the headline sit the labels "DeepThink" and "Search", and three buttons: "Chat with DeepSeek", "API Platform" and "Harness Desktop". There is no feature tour or price table in between; the page sends visitors straight to where they will use the product.
 - **The chat app is stated to be free.** The download page says "Chat with leading AI models for free" and points to iOS and Android versions, including a direct APK download. The V4 Preview announcement said users could pick "Expert Mode / Instant Mode" on chat.deepseek.com.
 - **The API follows other vendors' formats.** It offers both an OpenAI-format and an Anthropic-format base URL, and the "Agent Integrations" section of the docs lists setup guides for external coding agents such as Claude Code, Codex and OpenCode. The design lets someone switching over change only the endpoint and the model name.
-- **Model names are short and stable.** The current Flash model is called deepseek-flash, with no generation number. The pricing page notes that the legacy name deepseek-v4-flash is still accepted, but requests are served by V4.1-Flash and billed at the Flash price.
+- **Model names are short and stable.** The current Flash model is called deepseek-flash, with no generation number. The pricing page notes that the legacy name deepseek-v4-flash is still accepted, but requests are served by V4.1-Flash and billed at the Flash price (as of 21 December 2026 the page calls the legacy name retired and routes it to V4.1-Flash-1214).
 - **An agent on the desktop.** DeepSeek Harness is an open-source agent runtime distributed for macOS (Apple silicon) and Windows (64-bit). The product page says it is "in public preview worldwide" and lists everyday document work, coding, research and background tasks as uses.
 
 :::fact
@@ -187,7 +190,7 @@ The fact that the architectural changes cluster around KV cache compression look
 The revenue source we can confirm from public information is pay-as-you-go API usage, deducted from a prepaid balance. The chat app is stated to be free, and no subscription plan is listed on the official site.
 
 :::fact
-According to the official pricing page (checked 2026-10-01), deepseek-flash costs, per million tokens at peak, $0.30 for input on a cache miss, $0.006 on a cache hit, and $1.20 for output. Off-peak is half of each: $0.15, $0.003 and $0.60. deepseek-v4-pro costs $1.32, $0.044 and $3.96 at peak, and $0.66, $0.022 and $1.98 off-peak. Peak hours are 1 a.m. to 4 a.m. and 6 a.m. to 10 a.m. UTC, Monday to Friday; weekends and Chinese public holidays are off-peak all day. The concurrency limit is 2,500 for deepseek-flash and 500 for deepseek-v4-pro, and the docs say there is no additional cost for requesting more capacity.
+According to the official pricing page (checked 2026-10-01, and unchanged on 2026-12-21), deepseek-flash costs, per million tokens at peak, $0.30 for input on a cache miss, $0.006 on a cache hit, and $1.20 for output. Off-peak is half of each: $0.15, $0.003 and $0.60. deepseek-v4-pro costs $1.32, $0.044 and $3.96 at peak, and $0.66, $0.022 and $1.98 off-peak. Peak hours are 1 a.m. to 4 a.m. and 6 a.m. to 10 a.m. UTC, Monday to Friday; weekends and Chinese public holidays are off-peak all day. The concurrency limit is 2,500 for deepseek-flash and 500 for deepseek-v4-pro, and the docs say there is no additional cost for requesting more capacity.
 :::
 
 :::fact
