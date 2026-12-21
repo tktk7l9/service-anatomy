@@ -6,8 +6,8 @@ lead: "Udemy's tech blog is candid about its own weak spot: most of its traffic 
 category: consumer-app
 tags: [online-learning, marketplace, subscription, b2b, nextjs, django]
 publishedAt: "2026-09-28"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.udemy.com/"
 # Affiliate link placeholder: the owner must join the Udemy affiliate program
 # (https://www.udemy.com/affiliate/, run on Impact; Japan applications are reviewed by Benesse)
@@ -77,6 +77,9 @@ sources:
   - label: "Coursera, Inc. Form 10-Q (Q2 2026: Udemy purchase consideration and post-merger results)"
     url: "https://www.sec.gov/Archives/edgar/data/0001651562/000165156226000063/cour-20260630.htm"
     accessedAt: "2026-09-28"
+  - label: "Coursera: Third Quarter 2026 Financial Results (Business Wire release via Finviz, 2026-10-29)"
+    url: "https://finviz.com/news/412166/coursera-reports-third-quarter-2026-financial-results"
+    accessedAt: "2026-12-21"
   - label: "Udemy official blog: Udemy and Coursera agree to combine (December 2025)"
     url: "https://blog.udemy.com/udemy-coursera-combine/"
     accessedAt: "2026-09-28"
@@ -207,7 +210,7 @@ On instructor payouts, an announcement Udemy sent instructors on November 2, 202
 :::
 
 :::fact
-According to Coursera's Q2 2026 quarterly report (Form 10-Q), the purchase consideration for Udemy was $673.6 million, almost all of it 116.6 million shares of Coursera stock. From May 11 to June 30, Udemy contributed $103.8 million in revenue and a $31.2 million net loss. After the merger, Coursera still reports two segments, Enterprise and Consumer, and merger, integration, and restructuring costs for the quarter were $79.8 million. According to Wikipedia, Udemy's equity was valued at about $930 million when the deal was agreed in December 2025.
+According to Coursera's Q2 2026 quarterly report (Form 10-Q), the purchase consideration for Udemy was $673.6 million, almost all of it 116.6 million shares of Coursera stock. From May 11 to June 30, Udemy contributed $103.8 million in revenue and a $31.2 million net loss. After the merger, Coursera still reports two segments, Enterprise and Consumer, and merger, integration, and restructuring costs for the quarter were $79.8 million. In Q3 2026 (announced October 29), the first quarter to include Udemy for all three months, revenue was $376.7 million (up 94% year over year), with Enterprise at $200.9 million (up 214%) and Consumer at $175.8 million (up 35%); the net loss was $25.6 million and adjusted EBITDA $61.5 million. Coursera now expects to reach its $115 million annual run-rate net synergy target within eight months of closing rather than the original 24. It does not report Udemy's revenue separately. According to Wikipedia, Udemy's equity was valued at about $930 million when the deal was agreed in December 2025.
 :::
 
 :::fact
