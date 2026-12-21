@@ -6,8 +6,8 @@ lead: "Everything written in a calendar has yet to happen. Born in 2015, TimeTre
 category: consumer-app
 tags: [calendar, family, advertising, google-cloud, spanner]
 publishedAt: "2026-08-06"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://timetreeapp.com/"
 vendor: "TimeTree, Inc."
 origin: "JP"
@@ -116,13 +116,16 @@ sources:
     accessedAt: "2026-09-28"
   - label: "TimeTree official: TimeTree Premium (current pricing and benefits)"
     url: "https://timetreeapp.com/intl/ja/premium"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "CodeZine: the organizational thinking behind TimeTree's evolution past 65M users (2025-08-18)"
     url: "https://codezine.jp/article/detail/21914"
     accessedAt: "2026-08-06"
   - label: "TimeTree: company profile"
     url: "https://timetreeapp.com/intl/ja/corporate"
     accessedAt: "2026-09-28"
+  - label: "TimeTree official newsroom: renewed mission and vision — toward a world where everyone can choose their own time, with schedule data and AI (2026-09-01, Japanese)"
+    url: "https://timetreeapp.com/intl/ja/newsroom/2026-09-01/mvw-redefine"
+    accessedAt: "2026-12-21"
 ---
 
 Almost all data in the world is a log of the past. Search history, purchase history, watch history — every one of them records something already finished, and companies pour machine learning over the pile in a desperate attempt to infer what comes next. Yet there is exactly one place where users write down the future by hand: a calendar. TimeTree spent ten years mining that single fact.
@@ -133,6 +136,10 @@ TimeTree is a calendar app designed around sharing from the start. If Google Cal
 
 :::fact
 According to the official newsroom, TimeTree reached 70 million registered users worldwide in November 2025, ten years after its 2015 launch (over 60 million as of October 2024, including more than 27 million in Japan). According to the official TimeTree Ads page, it passed 75 million in June 2026. It is used in over 200 countries and regions; outside Japan the largest user bases are, in order, the United States, Germany, Taiwan, the United Kingdom, South Korea, France, and Australia. The 10th anniversary infographics report that cumulative registered events passed 11 billion in November 2024 — the equivalent of about 36 new events created every second, averaged over the ten years. TimeTree, Inc. was founded in September 2014, is headquartered in Nishi-Shinjuku, Tokyo, and also maintains an office in Seoul.
+:::
+
+:::fact
+On September 1, 2026, its 12th anniversary, TimeTree renewed its mission and vision, aiming for "a world where everyone can choose their own time" through schedule data and AI. It runs AI on a "Schedule Context Engine" that turns events into "context" including their intent and background, and announced a new feature, "Korekara" ("what's next"), that suggests preparations and to-dos that fit an event's context. Users can switch the use of their data for AI features on or off in settings. The same announcement says cumulative events passed 17 billion as of August 2026, with more than 3 billion upcoming events added each year.
 :::
 
 Structurally, the decisive detail is that the comment thread hangs off the event itself. "What time are we leaving on Saturday?" "Who is going to the daycare meeting?" — these negotiations conclude inside the calendar rather than in a chat app. The event stops being a topic of conversation and becomes the container for it.
