@@ -5,8 +5,11 @@ lead: "Matching the tech stacks of ColorfulBox and mixhost, both dissected on th
 slugA: "colorfulbox"
 slugB: "mixhost"
 publishedAt: "2026-10-11"
-updatedAt: "2026-10-13"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-11"
+expires:
+  - date: "2027-01-31"
+    claim: "Check that ColorfulBox's year-end and New Year campaign (55% off the first term and the extended term) ended on January 31"
 sources:
   - label: "ColorfulBox official: Home page (FAQ, difference from Colorful Business)"
     url: "https://www.colorfulbox.jp/"
@@ -65,6 +68,9 @@ sources:
   - label: "AzPocket, Inc.: Company profile"
     url: "https://www.azpocket.co.jp/company/"
     accessedAt: "2026-10-13"
+  - label: "ColorfulBox news: Year-end and New Year campaign (2026-12-18)"
+    url: "https://www.colorfulbox.jp/info/detail/?id=240"
+    accessedAt: "2026-12-21"
 ---
 
 [ColorfulBox](/en/articles/colorfulbox) and [mixhost](/en/articles/mixhost) are Japanese shared hosts for WordPress blogs and small business websites, and they are often compared with each other. Both are run by companies headquartered in Osaka that combine off-the-shelf parts widely used by hosting companies overseas, allow adult sites, and leave referrals to A8.net affiliate programs. Laying the two dissections on top of each other, the difference between the companies shows less in the performance of their parts than in what they made standard on top of the same parts and what they moved to paid options or higher plans.
@@ -130,6 +136,10 @@ The two companies describe what a plan contains in different terms. ColorfulBox 
 
 :::guess
 ColorfulBox prices only its cheapest plan, BOX1, at the renewal price from the start, and halves the first term on BOX2 and above before doubling back at renewal. It appears to be the common Japanese shared-hosting pattern, win on the entry price and recover from year two, made easier to grasp by keeping the multiple uniform. mixhost keeps its first-term discount in the 30% range and, by cutting renewal prices in 2025, narrowed the gap between the first term and renewal to about 1.5 to 1.6 times. It reads as a choice of a shape that lets it tell long-term customers, and the affiliate writers who recommend it to them, that renewal will not jump much. A customer who plans to move after three years benefits more from the cheap first term, and one who plans to stay five years or longer from the renewal price, so which is cheaper depends on how long it is used.
+:::
+
+:::fact
+After this comparison was written, according to a ColorfulBox notice (2026-12-18), it is running a year-end and New Year campaign from 11:00 on December 18 to 23:59 on January 31, 2027. A new contract for BOX2 to BOX8 of 12 months or longer gets 55% off the first contract term (a 36-month BOX2 drops from 968 yen a month to from 436 yen), and the term is extended at no extra charge by 3 months for a 12-month contract, 6 months for 24 months and 9 months for 36 months. BOX1, renewals and plan changes are excluded. The table above keeps the regular first-term discount prices.
 :::
 
 ## Backups: a separate region even on the cheapest plan, or a separate data center for all but Light
