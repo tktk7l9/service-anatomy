@@ -5,7 +5,7 @@ lead: "Mistral Medium 3.5のライセンスには「月間売上が2,000万ド�
 slugA: "mistral"
 slugB: "deepseek"
 publishedAt: "2026-10-02"
-updatedAt: "2026-10-06"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-02"
 sources:
   - label: "Mistral公式: Models（モデル一覧とライセンス表示）"
@@ -58,7 +58,7 @@ sources:
     accessedAt: "2026-10-02"
   - label: "DeepSeek公式APIドキュメント: Models & Pricing（モデル・料金・ピーク/オフピークの定義）"
     url: "https://api-docs.deepseek.com/quick_start/pricing"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-21"
   - label: "DeepSeek公式APIドキュメント: コンテキストキャッシュの解説"
     url: "https://api-docs.deepseek.com/guides/kv_cache"
     accessedAt: "2026-10-02"
@@ -89,6 +89,12 @@ sources:
   - label: "Wikipedia: DeepSeek（二次情報。設立経緯・出資者・資金調達報道の集約）"
     url: "https://en.wikipedia.org/wiki/DeepSeek"
     accessedAt: "2026-10-02"
+  - label: "Mistral公式ドキュメント: Mistral Large（Large 4・パラメータ・ライセンス・API単価）"
+    url: "https://docs.mistral.ai/models/mistral-large/"
+    accessedAt: "2026-12-21"
+  - label: "Mistral公式ドキュメント: Pricing（2026-12-21時点の単価）"
+    url: "https://docs.mistral.ai/inference/pricing"
+    accessedAt: "2026-12-21"
 ---
 
 [Mistral AI](/ja/articles/mistral)と[DeepSeek](/ja/articles/deepseek)には共通点が2つある。運営法人が米国の外にあること（Mistralはパリ、DeepSeekは杭州）。そして、主力モデルの重みを誰でもダウンロードできる形で公開していることだ。重みを配ってしまう会社は、何を売るのか。2本の解剖記事を重ねると、答えが逆を向いている。
@@ -136,6 +142,10 @@ Mistralの料金ページのFAQには、もう1つ読んでおきたい一文が
 
 :::fact
 表の出どころと、表に入らなかった条件。Mistralの数字は公式のAPI pricingページから取った。同じページは、Regional inferenceを「+10%」、キャッシュされた入力トークンを「−90%」、Batchを半額と表示する。公式ドキュメントは、Regional inferenceの課金を「入力・出力・キャッシュ読み出し・キャッシュ書き込みについて定価の1.1倍」と説明している。Enterprise APIs（地域単位のデータ処理の制御、システム単位のSLA、レート上限の引き上げ、優先サポート）は「対象APIの定価の75%増し」と書かれている。DeepSeekの数字は公式のModels & Pricingページから取った。同ページの注記は「オフピークの料金はピークの半額」とし、ピークを月〜金のUTC 1:00〜4:00と6:00〜10:00（中国の祝日を除く）、それ以外をすべてオフピークと定める。キャッシュはすべての利用者に既定で有効で、前の要求と先頭部分が重なったぶんがキャッシュヒットとして数えられる、とキャッシュの解説ページにある。
+:::
+
+:::fact
+表は2026年10月2日の数字だ。その後の変化を12月21日に確かめた。Mistralでは、10月6日に公開プレビューとして出たMistral Large 4（総計1,050B・有効52Bのmixture-of-experts）が、公式ドキュメントで一般提供のLargeになっている。単価は100万トークンあたり入力0.70ドル・キャッシュ入力0.07ドル・出力2.10ドルで、重みは改変MITの「Mistral Ecosystem Open-Weight License」で公開され、モデルをAPIとして提供する事業者には別の商用ライセンスを求める。同日の料金のドキュメントに並ぶのはLarge 4とSmall 4（0.15ドル・0.6ドルで変わらず）で、Medium 3.5とLarge 3は載っていない。DeepSeekは、deepseek-flashの中身が12月14日に更新版のDeepSeek-V4.1-Flash-1214に切り替わったが、ピークとオフピークの単価とピークの時間帯は表のとおりで変わっていない。
 :::
 
 ここから先は当サイトの計算だ。同じ会社の同じモデルの中で、キャッシュの有無による差だけを見る。deepseek-flashのピーク時は、キャッシュヒット0.006ドル÷キャッシュミス0.3ドル＝0.02で、キャッシュに当たった入力はミス時の50分の1になる。deepseek-v4-proは0.044÷1.32≒0.033で、約30分の1だ。Mistralは、料金ページの表示どおり90%引きなら10分の1になる。Medium 3.5に当てはめると1.5×0.1＝0.15ドルだが、これは当サイトの計算で、料金ページにこの数字が表示されているわけではない。

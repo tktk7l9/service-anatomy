@@ -5,7 +5,7 @@ lead: "The licence of Mistral Medium 3.5 says companies with more than $20 milli
 slugA: "mistral"
 slugB: "deepseek"
 publishedAt: "2026-10-02"
-updatedAt: "2026-10-06"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-02"
 sources:
   - label: "Mistral: Models (model list with licence labels)"
@@ -58,7 +58,7 @@ sources:
     accessedAt: "2026-10-02"
   - label: "DeepSeek API docs: Models & Pricing (models, prices, peak/off-peak definition)"
     url: "https://api-docs.deepseek.com/quick_start/pricing"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-21"
   - label: "DeepSeek API docs: context caching guide"
     url: "https://api-docs.deepseek.com/guides/kv_cache"
     accessedAt: "2026-10-02"
@@ -89,6 +89,12 @@ sources:
   - label: "Wikipedia: DeepSeek (secondary source; founding, backers and funding reports)"
     url: "https://en.wikipedia.org/wiki/DeepSeek"
     accessedAt: "2026-10-02"
+  - label: "Mistral docs: Mistral Large (Large 4, parameters, license, API pricing)"
+    url: "https://docs.mistral.ai/models/mistral-large/"
+    accessedAt: "2026-12-21"
+  - label: "Mistral docs: Pricing (rates as of 2026-12-21)"
+    url: "https://docs.mistral.ai/inference/pricing"
+    accessedAt: "2026-12-21"
 ---
 
 [Mistral AI](/en/articles/mistral) and [DeepSeek](/en/articles/deepseek) have two things in common. Their operating companies are outside the United States (Mistral in Paris, DeepSeek in Hangzhou). And both publish the weights of their main models for anyone to download. If a company gives the weights away, what does it sell? Put the two anatomy articles on top of each other and the answers point in opposite directions.
@@ -136,6 +142,10 @@ Next, the list prices of the APIs that each company runs and sells itself. All f
 
 :::fact
 Where the table comes from, and the conditions that did not fit in it. The Mistral figures come from the official API pricing page. The same page shows Regional inference as "+10%", cached input tokens as "-90%", and Batch at half price. The official documentation describes regional inference as billed at 1.1x standard list pricing for input tokens, output tokens, cached reads and cache writes. Enterprise APIs (regional data processing controls, system-level SLAs, increased rate limits and premium support) are described as available for 75% above list pricing on select APIs. The DeepSeek figures come from the official Models & Pricing page. Its note says off-peak rates are half of the peak rates, defines peak hours as 01:00-04:00 and 06:00-10:00 UTC, Monday through Friday, excluding Chinese public holidays, and treats all other hours as off-peak. The caching guide says context caching is enabled by default for all users, and that the part of a request whose prefix overlaps a previous request counts as a cache hit.
+:::
+
+:::fact
+The table shows the figures of October 2, 2026. We checked what changed since then on December 21. At Mistral, Mistral Large 4 (a mixture-of-experts model with 1,050B total and 52B active parameters), which arrived as a public preview on October 6, is now listed in the official docs as the generally available Large. It costs $0.70 input, $0.07 cached input and $2.10 output per million tokens, and its weights are published under the "Mistral Ecosystem Open-Weight License," a modified MIT license that requires a separate commercial license from businesses offering the model as an API. The pricing docs on that day list Large 4 and Small 4 (unchanged at $0.15 and $0.6), and no longer show Medium 3.5 or Large 3. At DeepSeek, deepseek-flash switched on December 14 to the updated DeepSeek-V4.1-Flash-1214, but the peak and off-peak rates and the peak hours are unchanged from the table.
 :::
 
 From here on, the arithmetic is this site's own. It looks only at the effect of caching within the same model of the same company. For deepseek-flash at peak, $0.006 for a cache hit divided by $0.3 for a cache miss is 0.02, so cached input costs one fiftieth of uncached input. For deepseek-v4-pro, 0.044 / 1.32 is about 0.033, roughly one thirtieth. For Mistral, a 90% discount as displayed means one tenth. Applied to Medium 3.5 that would be 1.5 x 0.1 = $0.15, but that is this site's calculation, not a figure shown on the pricing page.
