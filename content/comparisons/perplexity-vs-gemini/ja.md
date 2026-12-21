@@ -6,23 +6,23 @@ slugA: "perplexity"
 slugB: "gemini"
 publishedAt: "2026-07-23"
 updatedAt: "2026-12-21"
-lastVerified: "2026-09-28"
+lastVerified: "2026-12-21"
 sources:
   - label: "Perplexity公式APIドキュメント: Pricing（Agent APIがGoogle等のモデルを各モデルの公表料金で提供）"
     url: "https://docs.perplexity.ai/getting-started/pricing"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Perplexity公式APIドキュメント: Agent API Models（Geminiモデル8種の掲載）"
     url: "https://docs.perplexity.ai/docs/agent-api/models"
     accessedAt: "2026-12-21"
   - label: "Google DeepMind公式: Geminiモデルページ"
     url: "https://deepmind.google/models/gemini/"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Google One公式: AI Plans（Google AI Plus/Pro/Ultra）"
     url: "https://one.google.com/about/google-ai-plans/"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Wikipedia: Perplexity AI（Cometブラウザ・資金調達推移の集約）"
     url: "https://en.wikipedia.org/wiki/Perplexity_AI"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "TechCrunch: Perplexity raises at $35B valuation with participation from Nvidia（2026-12-14）"
     url: "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
     accessedAt: "2026-12-21"
@@ -33,7 +33,7 @@ sources:
 ## 壊しにいく相手のモデルを、自社製品として売る
 
 :::fact
-[Perplexity](/ja/articles/perplexity)の記事によれば、公式APIドキュメントにはAgent APIがOpenAI・Anthropic・Google・xAI等のサードパーティモデルを、各モデルの公表料金で提供すると明記されている。モデル一覧には、Gemini 3.1 ProやGemini 3.8 FlashなどGoogleのモデル8種が並んでいた（2026年9月28日確認）。2026年12月21日の一覧も8種で、顔ぶれはGemini 4 Argon・Carbon・Hydrogen・Neon、Gemini Helium、Gemini 3.8・3.7・3.6 Flashに入れ替わっている。[Gemini](/ja/articles/gemini)の記事によれば、GoogleはGemini 4 Carbon・Neon・Hydrogen等の自社モデル群を、Google DeepMindの公式ページで公開している（2026年12月21日確認。9月28日時点はGemini 3.8 Flash・Gemini 3.1 Pro等）。
+[Perplexity](/ja/articles/perplexity)の記事によれば、公式APIドキュメントにはAgent APIがOpenAI・Anthropic・Google・xAI等のサードパーティモデルを、モデルごとに示した料金で提供すると明記されている（2026年12月21日の料金ページは「各モデルの料金とツールの料金」でトークン単位に課金すると書く）。モデル一覧には、Gemini 3.1 ProやGemini 3.8 FlashなどGoogleのモデル8種が並んでいた（2026年9月28日確認）。2026年12月21日の一覧も8種で、顔ぶれはGemini 4 Argon・Carbon・Hydrogen・Neon、Gemini Helium、Gemini 3.8・3.7・3.6 Flashに入れ替わっている。[Gemini](/ja/articles/gemini)の記事によれば、GoogleはGemini 4 Carbon・Neon・Hydrogen等の自社モデル群を、Google DeepMindの公式ページで公開している（2026年12月21日確認。9月28日時点はGemini 3.8 Flash・Gemini 3.1 Pro等）。
 :::
 
 Perplexityのユーザーは、Google検索を経由せずに情報へたどり着くためにPerplexityを使う。それでいて、その回答生成の裏側では、Googleが作ったモデル自体を選んで使うことができる。競合関係と依存関係が、同じ製品の中で同居している。

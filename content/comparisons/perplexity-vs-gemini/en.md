@@ -6,23 +6,23 @@ slugA: "perplexity"
 slugB: "gemini"
 publishedAt: "2026-07-23"
 updatedAt: "2026-12-21"
-lastVerified: "2026-09-28"
+lastVerified: "2026-12-21"
 sources:
   - label: "Perplexity official API documentation: Pricing (Agent API provides models from Google and others at each model's published rates)"
     url: "https://docs.perplexity.ai/getting-started/pricing"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Perplexity official API documentation: Agent API Models (eight Gemini models listed)"
     url: "https://docs.perplexity.ai/docs/agent-api/models"
     accessedAt: "2026-12-21"
   - label: "Google DeepMind official: Gemini model page"
     url: "https://deepmind.google/models/gemini/"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Google One official: AI Plans (Google AI Plus/Pro/Ultra)"
     url: "https://one.google.com/about/google-ai-plans/"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Wikipedia: Perplexity AI (Comet browser, funding trajectory aggregated)"
     url: "https://en.wikipedia.org/wiki/Perplexity_AI"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "TechCrunch: Perplexity raises at $35B valuation with participation from Nvidia (2026-12-14)"
     url: "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
     accessedAt: "2026-12-21"
@@ -33,7 +33,7 @@ sources:
 ## Selling the model of the company you're trying to break
 
 :::fact
-Per the [Perplexity](/en/articles/perplexity) dissection, its official API documentation states the Agent API provides third-party models from OpenAI, Anthropic, Google, xAI, and others at each model's published rates. Its model list included eight Google models, such as Gemini 3.1 Pro and Gemini 3.8 Flash (verified September 28, 2026). The list on December 21, 2026 still has eight, now Gemini 4 Argon, Carbon, Hydrogen and Neon, Gemini Helium, and Gemini 3.8, 3.7 and 3.6 Flash. Per the [Gemini](/en/articles/gemini) dissection, Google publishes its own model lineup — Gemini 4 Carbon, Neon, Hydrogen, and more — on Google DeepMind's official page (checked December 21, 2026; on September 28 it listed Gemini 3.8 Flash, Gemini 3.1 Pro, and more).
+Per the [Perplexity](/en/articles/perplexity) dissection, its official API documentation states the Agent API provides third-party models from OpenAI, Anthropic, Google, xAI, and others at each model's listed rates (on December 21, 2026 the pricing page says it bills per token "at each model's rates, plus tool fees"). Its model list included eight Google models, such as Gemini 3.1 Pro and Gemini 3.8 Flash (verified September 28, 2026). The list on December 21, 2026 still has eight, now Gemini 4 Argon, Carbon, Hydrogen and Neon, Gemini Helium, and Gemini 3.8, 3.7 and 3.6 Flash. Per the [Gemini](/en/articles/gemini) dissection, Google publishes its own model lineup — Gemini 4 Carbon, Neon, Hydrogen, and more — on Google DeepMind's official page (checked December 21, 2026; on September 28 it listed Gemini 3.8 Flash, Gemini 3.1 Pro, and more).
 :::
 
 A Perplexity user comes to Perplexity precisely to reach information without going through Google Search. And yet, underneath the answer it generates, that same user can choose to run the query on a model Google itself built. Rivalry and dependency coexist inside the same product.
