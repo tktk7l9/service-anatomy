@@ -6,8 +6,8 @@ lead: "mixhostの料金表には、契約期間ごとに2つの値段が並ぶ�
 category: dev-tool
 tags: [hosting, wordpress, small-business, php, litespeed, cpanel]
 publishedAt: "2026-10-10"
-updatedAt: "2026-10-13"
-lastVerified: "2026-10-10"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://mixhost.jp/"
 # Affiliate link placeholder: mixhost distributes its ads only through two affiliate networks,
 # A8.net and afb (https://mixhost.jp/affiliate-program/, checked 2026-10-10: register with either
@@ -75,7 +75,7 @@ sources:
     accessedAt: "2026-10-10"
   - label: "mixhost公式: レンタルサーバー（料金・機能の比較・仕様）"
     url: "https://mixhost.jp/hosting/web/"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-21"
   - label: "mixhost公式: 海外レンタルサーバー（アメリカ西海岸・サンノゼ）"
     url: "https://mixhost.jp/hosting/global/"
     accessedAt: "2026-10-10"
@@ -121,6 +121,12 @@ sources:
   - label: "A8.net（運営: 株式会社ファンコミュニケーションズ）"
     url: "https://www.a8.net/"
     accessedAt: "2026-10-10"
+  - label: "mixhostニュース: マイページにおける二段階認証の設定必須化のお知らせ（2026-10-27）"
+    url: "https://mixhost.jp/news/1976"
+    accessedAt: "2026-12-21"
+  - label: "mixhostニュース: 「mixhost AI Builder」提供開始のお知らせ（2026-12-02）"
+    url: "https://mixhost.jp/news/1994"
+    accessedAt: "2026-12-21"
 ---
 
 mixhostは、WordPressのブログや小さな会社のサイトを置くための国内のレンタルサーバーだ。当サイトが解剖した[エックスサーバー](/ja/articles/xserver)や[ConoHa WING](/ja/articles/conoha-wing)、[ロリポップ！](/ja/articles/lolipop)、[さくらのレンタルサーバ](/ja/articles/sakura-rental-server)が、大手のIT企業のグループや長い歴史を背景に持つのに対し、mixhostは2016年に設立された大阪の会社が運営する。管理画面には、mixhost自身が「世界シェアNo.1」と紹介するcPanelを採用し、アダルトサイトの運営や再販も全プランで認める。国内の共用サーバーのなかでは、作り方も、許す範囲も、少し違う場所に立っている。
@@ -152,6 +158,10 @@ mixhostの体験は、海外のホスティングで標準的な道具を、日�
 - **「無制限」には目安がある**。公正使用ポリシーによれば、利用者の99%のストレージ使用量の平均は5GB、データ転送量の平均は7GBで、これを大きく超える使い方はファイル置き場やダウンロードサイトがほとんどだとする。そのうえで許容の目安を、ストレージはライト50GB・スタンダード以上100GB、転送量は月50GBから800GBまでとし、データベースは1GB以下に保つよう求める。料金表がライトのディスクを100GBとする点とは数字が揃っておらず、大きなファイルを置く予定があるなら、契約前に確かめておきたい。
 - **安いライトは、守りも絞る**。ライトプランにはバックアップがなく、メールの送信は1時間50通・1日100通まで。2025年4月の告知は、スタンダード以上からライトへの変更はできず、ライトを使うには新しく契約する必要があると書く。入口の値段を下げる代わりに、何を削ったかを把握して選ぶ必要がある。
 - **返金は、自分から連絡して初めて動く**。返金保証のヘルプによれば、共用・アダルト・海外のレンタルサーバーは契約から30日以内なら返金の対象だが、解約の手続きで「直ちに解約する」を選び、そのうえでサポートに連絡しないと返金は自動では行われない。ドメインや専用クラウドは対象外で、銀行振込の場合は2,200円の返金手数料がかかる。
+
+:::fact
+mixhostのお知らせによれば、2026年10月27日に、マイページへのログインで二段階認証（メールアドレスか認証アプリ）を11月24日から全員に必須にすると告知した。理由は、不正アクセスや情報漏洩の増加を受けて顧客情報の保護を強めるためとしている。12月2日には、作りたいサイトやWebアプリを言葉で伝えるとAIが作って公開まで行う「mixhost AI Builder」を始めた。既存の利用者はFreeプランで無料で試せるが、Freeはプレビューだけで公開はできず、30日で解約されてデータも消える。有料プランの名前と価格はお知らせに書かれていない。2026年12月21日に確認した料金・機能の比較表では、共用プランの初回と更新の価格は10月から変わっていない。
+:::
 
 ## 技術構成
 

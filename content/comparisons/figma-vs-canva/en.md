@@ -5,8 +5,8 @@ lead: "Cross-referencing both articles' techStack mechanically yields two shared
 slugA: "figma"
 slugB: "canva"
 publishedAt: "2026-07-21"
-updatedAt: "2026-11-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 sources:
   - label: "Figma official blog: How Figma's multiplayer technology works (why not OT/CRDT — a custom protocol in Rust)"
     url: "https://www.figma.com/blog/how-figmas-multiplayer-technology-works/"

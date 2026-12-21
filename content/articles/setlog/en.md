@@ -6,8 +6,8 @@ lead: "Up to 12 friends. A notification arrives once an hour, and you have that 
 category: consumer-app
 tags: [video, social, closed-sns, bereal, gen-z]
 publishedAt: "2026-07-17"
-updatedAt: "2026-10-06"
-lastVerified: "2026-10-06"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://apps.apple.com/jp/app/setlog/id6587576438"
 vendor: "New Chat Inc."
 origin: "US"
@@ -30,7 +30,7 @@ techStack:
 sources:
   - label: "setlog official App Store (Japan) listing"
     url: "https://apps.apple.com/jp/app/setlog/id6587576438"
-    accessedAt: "2026-10-06"
+    accessedAt: "2026-12-21"
   - label: "Business Insider Japan: after BeReal comes this — the K-pop-ignited Gen Z app 'Setlog'"
     url: "https://www.businessinsider.jp/article/2606-setlog-kpop-popular-app-vlog-friends-glimpse-real-life/"
     accessedAt: "2026-09-28"
@@ -57,6 +57,10 @@ According to a press release issued on September 9, 2026 by investor DG Daiwa Ve
 
 :::fact
 Per Impress Watch (June 2026), setlog sends a notification once an hour and users must shoot a roughly two-second clip in that moment — uploading previously recorded footage isn't possible. At day's end, every participant's clips are stitched together chronologically into an automatically generated mini vlog. Business Insider Japan (June 2026) reported that virality ignited after K-pop group SEVENTEEN and aespa's Karina posted videos made with the app on Instagram, with downloads exceeding 2 million in May 2026 alone; setlog also topped Japan's free App Store chart during the same period.
+:::
+
+:::fact
+As of December 21, 2026, the Japanese App Store page showed an average rating of 4.6 from about 110,000 ratings and listed the app at #1 among free apps in Social Networking. In December alone, seven updates shipped, from version 2.8.8 to 2.9.4, and their notes only mention bug fixes and similar general changes.
 :::
 
 :::pull

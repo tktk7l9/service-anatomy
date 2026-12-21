@@ -6,8 +6,8 @@ lead: "Supabaseの公式アーキテクチャ文書には、異例の宣言が�
 category: dev-tool
 tags: [database, postgres, open-source, backend, baas]
 publishedAt: "2026-07-21"
-updatedAt: "2026-11-02"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://supabase.com/"
 vendor: "Supabase Inc."
 origin: "US"
@@ -62,6 +62,9 @@ sources:
   - label: "Supabase公式GitHub: supabase/supabase（スター11万超を実確認）"
     url: "https://github.com/supabase/supabase"
     accessedAt: "2026-09-28"
+  - label: "Supabase（PR Newswire）: 1億5,000万ドルの追加調達とTursoの買収（2026-10-02）"
+    url: "https://www.prnewswire.com/news-releases/supabase-announces-150m-in-new-funding-and-turso-acquisition-302896752.html"
+    accessedAt: "2026-12-21"
 ---
 
 ## サービス解説
@@ -69,7 +72,7 @@ sources:
 Supabaseは「Firebaseのオープンソース代替」を掲げるBaaS（Backend as a Service）だ。データベース・認証・ストレージ・リアルタイム配信・エッジ関数という、アプリのバックエンドに必要な部品一式を、数分でセットアップできる形で提供する。中心にあるのは独自DBではなく、40年の歴史を持つPostgreSQLそのものである。
 
 :::fact
-公式発表によれば、2026年6月4日にGICのリードで5億ドルをプレ評価額100億ドルで調達（Series F）。Stripeが2度目の出資で参加した。開発者数は約1,000万人と8ヶ月前から倍増し、データベース作成数は前年比600%増。新規データベースの60%超が「何らかのAIツールによって作成されている」と明記されている。その8ヶ月前の2025年10月にはSeries Eで1億ドル（評価額50億ドル）、さらにその4ヶ月前にはSeries Dで2億ドル（同20億ドル）を調達しており、1年で評価額が5倍になった。
+公式発表によれば、2026年6月4日にGICのリードで5億ドルをプレ評価額100億ドルで調達（Series F）。Stripeが2度目の出資で参加した。開発者数は約1,000万人と8ヶ月前から倍増し、データベース作成数は前年比600%増。新規データベースの60%超が「何らかのAIツールによって作成されている」と明記されている。その8ヶ月前の2025年10月にはSeries Eで1億ドル（評価額50億ドル）、さらにその4ヶ月前にはSeries Dで2億ドル（同20億ドル）を調達しており、1年で評価額が5倍になった。Series Fの4ヶ月後の2026年10月2日には、同じくGICのリードで1億5,000万ドルを追加で調達し（評価額は非公表、従業員の株式売却枠を含む）、エージェント向けに大量のデータベースを安く用意できるTursoの買収を発表した。Tursoは運営を続け、創業者のGlauber Costa氏は「Head of Agentic Services」として加わる。同じ発表は、開発者数を1,300万人超、毎月100万人超の利用者と400万超のデータベースが増え、新規データベースの70%がエージェントやAIツールによって作られているとしている。
 :::
 
 :::pull

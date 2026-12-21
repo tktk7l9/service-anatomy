@@ -5,7 +5,7 @@ lead: "当サイトのLinearの解剖記事は「JiraやAsanaを開くとき、�
 slugA: "jira"
 slugB: "linear"
 publishedAt: "2026-10-07"
-updatedAt: "2026-10-07"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-07"
 sources:
   - label: "Atlassian: Jira pricing"
@@ -50,6 +50,9 @@ sources:
   - label: "Linear公式ブログ: Styling Linear for the future with StyleX（2026-08-26）"
     url: "https://linear.app/now/styling-linear-for-the-future-stylex"
     accessedAt: "2026-10-07"
+  - label: "Atlassian: Q1 FY2027 決算発表（Business Wire 配信、2026-11-05）"
+    url: "https://www.morningstar.com/news/business-wire/20261105890344/atlassian-announces-first-quarter-fiscal-year-2027-results"
+    accessedAt: "2026-12-21"
 ---
 
 [Jira](/ja/articles/jira)と[Linear](/ja/articles/linear)は、ソフトウェア開発チームの課題管理の道具として並べて語られることが多い。Jiraは2002年に公開され、組織ごとの手順を写し取れる自由度で広まった。Linearは手元のデータベースに先に書いてから同期する設計で、クリックした瞬間に終わっている速さを売ってきた。2本の解剖記事を重ねると、違いは機能の数ではなく、何を顧客に合わせ、何を顧客に合わせさせるかに出ている。
@@ -62,6 +65,10 @@ Jiraを売るAtlassianは上場企業で、決算でJira単体の売上は開示
 
 :::fact
 Atlassianの決算発表（2026-08-06）によれば、2026年6月期の売上高は65億7,200万ドル（前年比+26%）、サブスクリプションARRは66億600万ドル（同+23%）で、同社のソフトウェアは35万社超の顧客に使われ、クラウドARRが1万ドルを超える顧客は57,334社。株主書簡は、クラウドの伸びの理由にJiraとConfluenceの席の増加を挙げる。2026年3月11日には、AIと大企業向け営業への投資を自前でまかなうため、従業員の約10%（約1,600人）を減らすと発表した。Linearの公式ブログ（2026-08-26）によれば、Linearは2026年にARRが1億ドルを超え、有料で使う会社は4万社超、売上の継続率（NRR）は177%で、キャッシュフローは黒字、手元資金はこれまでの調達額の合計を上回る。同じ記事で、社員と元社員が持ち株の一部を売れる9,900万ドルのテンダーオファーを評価額25億ドルで行ったと公表し、30を超える職種で採用中だと書く。
+:::
+
+:::fact
+その次の四半期について、2026年11月5日の決算発表（Business Wire配信）によれば、2027年6月期第1四半期（7〜9月）のAtlassianの売上高は17億7,200万ドル（前年同期比+24%）で、クラウドが13億200万ドル（同+31%）、サブスクリプションARRは68億1,200万ドル（同+23%）だった。通期の会社予想は、Data Centerが−16.0%前後に改められている。下の表は通期（2026年6月期）の数字のまま。
 :::
 
 | 項目 | Jira（Atlassian） | Linear |

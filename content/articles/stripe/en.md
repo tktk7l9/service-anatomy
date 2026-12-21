@@ -6,7 +6,7 @@ lead: "Few people have ever seen Stripe's product on a screen. Developers call a
 category: saas
 tags: [payments, fintech, api, ruby, developer-experience, merchant-of-record, sales-tax, ai-agent]
 publishedAt: "2026-07-21"
-updatedAt: "2026-11-03"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-03"
 serviceUrl: "https://stripe.com/"
 expires:
@@ -160,6 +160,12 @@ sources:
   - label: "Stripe blog: Claimable sandboxes: Frictionless Stripe accounts for agents (2026-10-29)"
     url: "https://stripe.dev/blog/claimable-sandboxes-frictionless-stripe-accounts-for-agents"
     accessedAt: "2026-11-03"
+  - label: "Stripe newsroom: Introducing Stripe Treasury for agents (2026-10-21)"
+    url: "https://stripe.com/newsroom/news/treasury-for-agents"
+    accessedAt: "2026-12-21"
+  - label: "Stripe newsroom: Stripe and Anthropic help entrepreneurs run their business inside Claude Duet (2026-10-21)"
+    url: "https://stripe.com/newsroom/news/anthropic-and-stripe"
+    accessedAt: "2026-12-21"
 ---
 
 Stripe provides the infrastructure for online payments. Brothers Patrick and John Collison, from Ireland, founded it in the US in 2010 with the mission to "increase the GDP of the internet." End users almost never see a Stripe screen; its product is an API running behind the payment buttons of online stores and SaaS apps. In 2026 the scope of that product widened sharply. The company that sells payment parts also became a "seller" that takes on tax, chargebacks and buyer questions, and it has been buying in usage metering, AI model routing and small-business lending.
@@ -249,6 +255,10 @@ Correction (November 3, 2026). The first version said, citing the 2025 annual le
 
 :::guess
 Stripe's choice to become the seller itself appears aimed at filling the weak spot of a parts price list with a bundle. With standard Stripe, tax registration and filing remain the seller's job, and Stripe Tax stays a tool for calculation and filing. Small teams that dislike that work have chosen MoRs such as Paddle and Lemon Squeezy. Lemon Squeezy already processed its payments on Stripe, so from Stripe's side it bought the "bundling layer" that sat on top of its own platform and rebuilt it as a Stripe product. Managed Payments being selectable per transaction presumably lets existing users hand over only some markets or products, placing Stripe's parts and its bundle side by side in the same account. The exclusion of Japanese domestic transactions means that, for Japanese developers, handling consumption tax on domestic sales themselves remains the premise.
+:::
+
+:::fact
+According to the official newsroom (checked 2026-12-21), on October 21, 2026 Stripe announced "Stripe Treasury for agents," which lets startups have agents such as ChatGPT and Claude check balances, pay invoices, move funds between accounts and convert currencies, and said agents would soon be able to create cards, with spending limits to follow. The same day it announced that Anthropic's Claude Duet (in research preview) would use Link's wallet for agents, which asks the user to approve each purchase and pays with a virtual card, and Stripe's MCP server, for sending invoices and payment links and issuing refunds. For the Parafin acquisition agreed on September 30, the newsroom showed no announcement that it had closed (checked the same day).
 :::
 
 :::guess

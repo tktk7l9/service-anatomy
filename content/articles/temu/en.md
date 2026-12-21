@@ -6,8 +6,8 @@ lead: "Temu launched in the US in September 2022, and within about a year and a 
 category: consumer-app
 tags: [e-commerce, marketplace, cross-border, pdd-holdings, tariffs]
 publishedAt: "2026-07-23"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.temu.com/"
 vendor: "Whaleco, Inc."
 origin: "CN"
@@ -43,6 +43,12 @@ sources:
   - label: "European Commission, Taxation and Customs Union: guidance and legal text on the temporary flat duty on low-value imports (€3 per item from July 1, 2026)"
     url: "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en"
     accessedAt: "2026-09-28"
+  - label: "European Commission: Commission accepts Temu's action plan to remedy the breach of the Digital Services Act (2026-10-26)"
+    url: "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-temus-action-plan-remedy-breach-digital-services-act"
+    accessedAt: "2026-12-21"
+  - label: "PDD Holdings IR: third quarter 2026 unaudited financial results (2026-11-19)"
+    url: "https://investor.pddholdings.com/news-releases/news-release-details/pdd-holdings-announces-third-quarter-2026-unaudited-financial/"
+    accessedAt: "2026-12-21"
 ---
 
 ## Service overview
@@ -85,7 +91,7 @@ A direct-shipping model with no intermediate distributor is both the source of p
 Temu's revenue rests on seller commissions and maximizing purchase frequency through aggressively low prices.
 
 :::fact
-Per aggregated Wikipedia reporting, parent PDD Holdings' group-wide gross merchandise value (GMV) was reported at 4.17 trillion yuan (roughly $590 billion) in 2021, with 2024 revenue at $54.0 billion and net income at $15.4 billion. On regulation, a 2023 US House committee report flagged forced-labor risk in the supply chain; from late 2024, the EU investigated the sale of illegal products, and on May 28, 2026, the European Commission announced a €200 million fine against Temu under the Digital Services Act. The stated reason was an inadequate assessment of the risk of illegal products being offered, and Temu was given until August 28, 2026 to submit an action plan. On customs, per the European Commission, the EU ended its duty exemption for low-value imports of €150 or less on June 30, 2026, and has applied a temporary flat duty of €3 per item since July 1 (until July 1, 2028). Litigation with Shein over copyright and antitrust claims continues, with a UK trial reportedly expected in late 2026.
+Per aggregated Wikipedia reporting, parent PDD Holdings' group-wide gross merchandise value (GMV) was reported at 4.17 trillion yuan (roughly $590 billion) in 2021, with 2024 revenue at $54.0 billion and net income at $15.4 billion. On regulation, a 2023 US House committee report flagged forced-labor risk in the supply chain; from late 2024, the EU investigated the sale of illegal products, and on May 28, 2026, the European Commission announced a €200 million fine against Temu under the Digital Services Act. The stated reason was an inadequate assessment of the risk of illegal products being offered, and Temu was given until August 28, 2026 to submit an action plan. On October 26 the Commission said it had accepted Temu's action plan and gave Temu four months to carry out an interim risk assessment covering the six months to November 30, 2026. On customs, per the European Commission, the EU ended its duty exemption for low-value imports of €150 or less on June 30, 2026, and has applied a temporary flat duty of €3 per item since July 1 (until July 1, 2028). Litigation with Shein over copyright and antitrust claims continues, with a UK trial reportedly expected in late 2026. In PDD Holdings' third-quarter 2026 results (announced November 19), revenue was RMB108.3 billion (about $16.2 billion), essentially flat year over year: online marketing services and others brought in RMB59.8 billion (up 12%) and transaction services RMB48.5 billion (down 12%), while operating profit was RMB31.2 billion (up about 25%). PDD does not break out figures for Temu alone.
 :::
 
 :::guess

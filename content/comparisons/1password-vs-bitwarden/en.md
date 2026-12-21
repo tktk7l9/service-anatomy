@@ -5,7 +5,7 @@ lead: "This site's 1Password article was about a vault that cannot be opened eve
 slugA: "1password"
 slugB: "bitwarden"
 publishedAt: "2026-10-10"
-updatedAt: "2026-10-10"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-10"
 sources:
   - label: "1Password official: Pricing (Individual and Families)"
@@ -68,6 +68,15 @@ sources:
   - label: "GitHub: bitwarden/sdk-internal (Rust)"
     url: "https://github.com/bitwarden/sdk-internal"
     accessedAt: "2026-10-10"
+  - label: "1Password press release: surpasses $500 million ARR (2026-10-22)"
+    url: "https://1password.com/press/2026/october/1password-surpasses-500-million-arr"
+    accessedAt: "2026-12-21"
+  - label: "1Password blog: Update on the November 2026 security incident (2026-11-25)"
+    url: "https://1password.com/blog/update-on-nov-2026-security-incident"
+    accessedAt: "2026-12-21"
+  - label: "Bitwarden blog: Delivering post-quantum cryptography (2026-12-07)"
+    url: "https://bitwarden.com/blog/delivering-post-quantum-cryptography/"
+    accessedAt: "2026-12-21"
 ---
 
 [1Password](/en/articles/1password) and [Bitwarden](/en/articles/bitwarden) are often compared side by side as password managers that encrypt passwords and passkeys on the device before storing them and sync across browsers, desktops and phones. 1Password was born in Canada in 2005, ran for 14 years without outside capital, and then expanded into access management for businesses. Bitwarden was born in 2016 as an open-source password manager and grew from individuals to businesses on the strength of its free plan and self-hosting. Laid over each other, the two articles show that the difference between the companies lies less in the strength of their cryptography than in whom they make pay and what they let you see.
@@ -79,14 +88,14 @@ This article was assembled by rereading both companies' official pricing pages, 
 Both are private companies that publish no financial statements. 1Password announces ARR and business customer counts at milestones; Bitwarden announces user and business counts.
 
 :::fact
-According to 1Password's press release (2025-11-06), the company surpassed $400 million in annual recurring revenue (ARR) while remaining free cash-flow positive, with more than 75% of revenue coming from businesses. It serves 180,000 business customers including more than 30% of the Fortune 100, secures more than 1.3 billion human and machine credentials, and supports over 1 million developers. Its business pricing page says it is trusted by "200,000 businesses." According to Bitwarden's About page (as of 2026-10-10), Bitwarden was founded in 2016 and is used by more than 15 million users in over 180 countries and more than 80,000 businesses. According to its official blog (2022-09-06), it took a $100 million growth investment led by PSG, which took a minority position and a board seat. It does not publish revenue or ARR.
+According to 1Password's press release (2025-11-06), the company surpassed $400 million in annual recurring revenue (ARR) while remaining free cash-flow positive, with more than 75% of revenue coming from businesses. It serves 180,000 business customers including more than 30% of the Fortune 100, secures more than 1.3 billion human and machine credentials, and supports over 1 million developers. Its business pricing page says it is trusted by "200,000 businesses." In a press release dated October 22, 2026, 1Password said its ARR had passed $500 million and its business customers had passed 200,000. According to Bitwarden's About page (as of 2026-10-10), Bitwarden was founded in 2016 and is used by more than 15 million users in over 180 countries and more than 80,000 businesses. According to its official blog (2022-09-06), it took a $100 million growth investment led by PSG, which took a minority position and a board seat. It does not publish revenue or ARR.
 :::
 
 | Item | 1Password | Bitwarden |
 | --- | --- | --- |
 | Founded | 2005 (Canada) | 2016 (Santa Barbara, US) |
 | Capital | Private; outside capital since 2019 | Private; $100 million led by PSG in 2022 |
-| Published scale | ARR above $400 million; over 75% of revenue from businesses | Over 15 million users, over 80,000 businesses; revenue undisclosed |
+| Published scale | ARR above $400 million ($500 million in October 2026); over 75% of revenue from businesses | Over 15 million users, over 80,000 businesses; revenue undisclosed |
 | Business customers | 180,000 (pricing page says 200,000) | Over 80,000 |
 | Source code | Closed (SDKs and some components on GitHub) | Published on GitHub (dual AGPL/GPL and Bitwarden licenses) |
 
@@ -125,6 +134,10 @@ According to 1Password's security white paper, a 26-character Secret Key held on
 | Key derivation | PBKDF2-HMAC-SHA256, 650,000 iterations | PBKDF2 SHA-256, 600,000 iterations by default, or Argon2id (user's choice) |
 | Server-side storage | Amazon Aurora on AWS | Microsoft Azure (TDE encryption at rest) |
 | Regions | AWS in the US, Canada and the EU | Azure in the US and the EU (chosen at sign-up) |
+
+:::fact
+According to 1Password's official blog (November 25, 2026), an intrusion through an employee's corporate GitHub account on November 19 let an attacker obtain administrative data on a subset of customers (names, email addresses, public keys and similar) from backend services. The company says vault contents and the keys protecting them were not affected, and that it never stores account passwords or Secret Keys. According to Bitwarden's official blog (December 7, 2026), Bitwarden is giving new accounts ML-DSA signature keys from release 2026.11.0 and moving key exchange for sharing and emergency access to ML-KEM, combined with classical cryptography, in 2027.
+:::
 
 :::guess
 1Password's device-held second key appears to make brute-forcing ciphertext stolen from the server practically impossible even for users with weak master passwords. The trade-off is that losing the Secret Key means no one can open the vault. Bitwarden has no second key and lets users choose the derivation function and iteration count, leaving the degree of safety to the strength of the master password and the settings. The former reads as a design that narrows the escape routes in exchange for never making you think; the latter as one that leaves the judgment to the user in exchange for letting them verify.

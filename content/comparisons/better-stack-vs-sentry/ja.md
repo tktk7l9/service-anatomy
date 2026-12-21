@@ -5,7 +5,7 @@ lead: "Better Stackの公式ドキュメントは「いま使っているSentry 
 slugA: "better-stack"
 slugB: "sentry"
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-02"
 sources:
   - label: "Better Stack公式: 料金ページ（無料枠・Responder・エラーとセッションリプレイの地域別単価・テレメトリのバンドル）"
@@ -31,7 +31,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Sentryドキュメント: Pricing & Billing（カテゴリ別単価・PAYG予算・上限超過時の扱い・Seerの料金）"
     url: "https://docs.sentry.io/pricing/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-21"
   - label: "Sentryドキュメント: Data Storage Location（米国・EU）"
     url: "https://docs.sentry.io/organization/data-storage-location/"
     accessedAt: "2026-11-02"
@@ -122,7 +122,7 @@ Sentryは、サーバーのソースをFunctional Source License（FSL）で公�
 ## エラーのあとに何が起きるか
 
 :::fact
-Better Stackの料金ページによれば、Responder（「Incidents + Telemetry」）には当番のスケジュールが含まれ、オンコールとインシデント管理の欄に「電話の呼び出し無制限」「SMS無制限」とある。ステータスページは無料枠に1つ含まれる。エラー追跡のページは、LinearやJiraへのチケット作成、オンコール担当へのエスカレーション、SlackとMicrosoft Teamsでの確認・解決の操作を挙げ、AI SREについては「承認なしに自動で操作することはない」と書く。Sentryのトップページによれば、Seerはログ・コミット・トレース・スタックトレースから「どこで」だけでなく「なぜ」失敗したかを説明し、マージできる修正パッチを作り、プルリクエストをエラーと性能の履歴と照らして退行を出荷前に見つける。料金ドキュメントによれば、Seerはアクティブなコントリビューター（Seerを有効にしたリポジトリに月2件以上のプルリクエストを出した人）1人あたり月40ドルで、PAYG予算とは別に請求される。
+Better Stackの料金ページによれば、Responder（「Incidents + Telemetry」）には当番のスケジュールが含まれ、オンコールとインシデント管理の欄に「電話の呼び出し無制限」「SMS無制限」とある。ステータスページは無料枠に1つ含まれる。エラー追跡のページは、LinearやJiraへのチケット作成、オンコール担当へのエスカレーション、SlackとMicrosoft Teamsでの確認・解決の操作を挙げ、AI SREについては「承認なしに自動で操作することはない」と書く。Sentryのトップページによれば、Seerはログ・コミット・トレース・スタックトレースから「どこで」だけでなく「なぜ」失敗したかを説明し、マージできる修正パッチを作り、プルリクエストをエラーと性能の履歴と照らして退行を出荷前に見つける。2026-11-02の料金ドキュメントでは、Seerはアクティブなコントリビューター（Seerを有効にしたリポジトリに月2件以上のプルリクエストを出した人）1人あたり月40ドルだった。2026-12-21に確認した料金ページとドキュメント（最終更新12月18日）では人数課金がなくなり、クレジットの従量課金になっている。Team・Business・Enterpriseの有料プランには請求期間ごとに5ドル分のSeerクレジットが付き、超える分は1クレジット0.01ドルで、LLMのトークン費用に5%を上乗せした額だという。PAYG予算とは別に請求される点は変わらない。
 :::
 
 :::guess

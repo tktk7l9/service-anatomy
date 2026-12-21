@@ -6,11 +6,11 @@ lead: "Google Workspaceの料金ページを開くと、「年間プラン（1 �
 category: saas
 tags: [productivity, groupware, email, ai, google, small-business, security, subscription]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-15"
-lastVerified: "2026-10-13"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 expires:
   - date: "2026-12-31"
-    claim: "アフィリエイトの日本の報酬（2026年7月の料金表、四半期ごとに更新。2026年11月2日の確認でも7月のまま）"
+    claim: "アフィリエイトの日本の報酬（2026年7月の料金表、四半期ごとに更新。2026年12月21日の確認でも7月のまま）"
   - date: "2026-12-31"
     claim: "ムームードメインで契約したときの初年度25%OFF（ページの見出しは「実質半年間50%OFF」「12月31日まで」）と、その価格を使った比較"
 serviceUrl: "https://workspace.google.com/intl/ja/"
@@ -122,13 +122,13 @@ sources:
     accessedAt: "2026-10-13"
   - label: "Google Workspace Affiliate Program: Commission Rates by Country（Last Updated: July 2026・PDF）"
     url: "https://storage.googleapis.com/workspace-affiliate/country-list/current_rates.pdf"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-21"
   - label: "Google Workspace アフィリエイト プログラム: 利用規約（日本語・PDF）"
     url: "https://storage.googleapis.com/workspace-affiliate/terms/affiliate_program_terms_ja.pdf"
     accessedAt: "2026-10-13"
   - label: "Google Workspace管理者ヘルプ: フレキシブル プランと年間 / 定期プランを比較する"
     url: "https://support.google.com/a/answer/1247360?hl=ja"
-    accessedAt: "2026-10-13"
+    accessedAt: "2026-12-21"
   - label: "Google Workspace管理者ヘルプ: Business エディション"
     url: "https://support.google.com/a/answer/13062337?hl=ja"
     accessedAt: "2026-10-13"
@@ -183,6 +183,9 @@ sources:
   - label: "ムームードメイン公式: Google Workspace（初年度25%OFF・Google Cloud認定パートナー）"
     url: "https://muumuu-domain.com/lp/google-workspace"
     accessedAt: "2026-11-02"
+  - label: "Alphabet: 2026年第3四半期 決算発表資料（2026-10-28・PDF）"
+    url: "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/2026q3-alphabet-earnings-release.pdf"
+    accessedAt: "2026-12-21"
 ---
 
 Google Workspaceは、Google LLCが提供する仕事向けのアプリのまとまりだ。独自ドメインのGmail、カレンダー、ドライブ、Meet、ドキュメント、スプレッドシート、スライドに、Geminiのアシスタント、Gemini Notebook、動画のVids、自動化のStudioまでを1つの契約に束ね、ユーザー1人ごとの月額で売る。当サイトは、Workspaceに組み込まれたAIの側を[Gemini](/ja/articles/gemini)で、仕事のドキュメントを扱う別の道具を[Notion](/ja/articles/notion)で解剖した。Workspaceは、一般向けに無料でも提供しているGmailやドライブに、独自ドメイン、管理、保存容量、AIの上限を足して、1席ずつ値段を付ける。独自ドメインの取得は、[お名前.com](/ja/articles/onamae)と[ムームードメイン](/ja/articles/muumuu-domain)の解剖で扱った。本稿は、料金表の作り方、席に含めたAI、紹介者と販売パートナーに開いた窓口、そしてGoogle Cloudの数字の中に置かれた売上を、公開情報だけで解剖する。
@@ -255,7 +258,7 @@ Workspaceの体験は、アプリの画面より先に、契約と設定の入�
 Workspaceの稼ぎ方は、主にユーザー1人ごとの席の月額と、AIの上限を引き上げるアドオンとみられる。料金ページは、Google Meetのハードウェア、Chrome Enterprise、Voice、AppSheetも個別に購入できるアドオンとして並べ、Enterpriseの列にはAssured ControlsとAI分類のアドオンを載せる。売上は、Alphabetの決算ではGoogle Cloudのセグメントに含まれ、単独では示されない。
 
 :::fact
-Alphabetが2026年7月22日に発表した2026年第2四半期の決算資料によれば、Google Cloudのセグメントの売上高は前年同期の136億2,400万ドルから247億6,800万ドル（82%増）に、営業利益は28億2,600万ドルから88億1,400万ドルに増え、営業利益率は20.7%から35.6%に上がった（当サイトの計算）。資料はGoogle Cloudを、企業向けのインフラとプラットフォームのサービス、アプリケーションなどを含むセグメントとし、サービスの売上は主に、Google Cloud Platformのサービス、Google Workspaceのコミュニケーションとコラボレーションのツール、その他の企業向けサービスの従量課金とサブスクリプションから、製品の売上は主にTPUシステムの販売から生じると説明する。Workspace単体の売上は示されず、成長を主導したのは、企業向けのAIソリューションとAIインフラ、中核のサービスにわたるGoogle Cloud Platformの増加だとする。同じ日のCEOの発言は、GeminiがGemini Enterprise、データ分析、サイバーセキュリティ、Google WorkspaceなどCloudのすべての製品に深く組み込まれていると述べた。2025年1月15日のUpdatesブログによれば、GoogleはBusinessとEnterpriseのプランにAIを含めたことに伴い、Gemini Business、Gemini Enterprise、AI Meetings & Messaging、AI Securityのアドオンの販売をやめ、新規の顧客には2025年1月16日から改定後の価格を適用した。2026年2月5日には、標準の提供と最上位のAI Ultra Access（旧Google AI Ultra for Business）の間に、Business Standard・Plus、Enterprise Standard・Plus向けのアドオン「AI Expanded Access」を加え、2026年3月1日からは高度な画像生成や動画生成を引き上げた水準で使い続けるのにこのアドオンが要るとした。管理者ヘルプによれば、販売パートナーは顧客に代わってサブスクリプションと請求を管理でき、Enterpriseなどの料金はGoogleの営業担当者と販売パートナーからの購入に適用される。紹介プログラムの契約の相手方はGoogle Asia Pacific Pte. Ltd.で、販売パートナーの顧客は紹介の対象外とされ、アフィリエイト プログラムの契約の相手方はGoogle LLCだ。
+Alphabetが2026年7月22日に発表した2026年第2四半期の決算資料によれば、Google Cloudのセグメントの売上高は前年同期の136億2,400万ドルから247億6,800万ドル（82%増）に、営業利益は28億2,600万ドルから88億1,400万ドルに増え、営業利益率は20.7%から35.6%に上がった（当サイトの計算）。10月28日に発表した第3四半期の決算資料では、売上高は151億5,700万ドルから307億900万ドル（103%増）に、営業利益は35億9,400万ドルから111億2,100万ドルに増え、営業利益率は36.2%（当サイトの計算）で、伸びを主導したのは企業向けのAIインフラとAIソリューションにわたるGoogle Cloud Platformの成長で、TPUシステムの販売も大きく寄与したとする。資料はGoogle Cloudを、企業向けのインフラとプラットフォームのサービス、アプリケーションなどを含むセグメントとし、サービスの売上は主に、Google Cloud Platformのサービス、Google Workspaceのコミュニケーションとコラボレーションのツール、その他の企業向けサービスの従量課金とサブスクリプションから、製品の売上は主にTPUシステムの販売から生じると説明する。Workspace単体の売上は示されず、成長を主導したのは、企業向けのAIソリューションとAIインフラ、中核のサービスにわたるGoogle Cloud Platformの増加だとする。同じ日のCEOの発言は、GeminiがGemini Enterprise、データ分析、サイバーセキュリティ、Google WorkspaceなどCloudのすべての製品に深く組み込まれていると述べた。2025年1月15日のUpdatesブログによれば、GoogleはBusinessとEnterpriseのプランにAIを含めたことに伴い、Gemini Business、Gemini Enterprise、AI Meetings & Messaging、AI Securityのアドオンの販売をやめ、新規の顧客には2025年1月16日から改定後の価格を適用した。2026年2月5日には、標準の提供と最上位のAI Ultra Access（旧Google AI Ultra for Business）の間に、Business Standard・Plus、Enterprise Standard・Plus向けのアドオン「AI Expanded Access」を加え、2026年3月1日からは高度な画像生成や動画生成を引き上げた水準で使い続けるのにこのアドオンが要るとした。管理者ヘルプによれば、販売パートナーは顧客に代わってサブスクリプションと請求を管理でき、Enterpriseなどの料金はGoogleの営業担当者と販売パートナーからの購入に適用される。紹介プログラムの契約の相手方はGoogle Asia Pacific Pte. Ltd.で、販売パートナーの顧客は紹介の対象外とされ、アフィリエイト プログラムの契約の相手方はGoogle LLCだ。
 :::
 
 :::guess

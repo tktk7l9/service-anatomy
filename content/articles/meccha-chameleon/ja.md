@@ -6,8 +6,8 @@ lead: "真っ白な自分の体に絵を描き、ステージの背景に擬態�
 category: game
 tags: [steam, multiplayer, streaming, unreal-engine, indie-dev]
 publishedAt: "2026-07-16"
-updatedAt: "2026-10-06"
-lastVerified: "2026-10-06"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://store.steampowered.com/app/4704690/MECCHA_CHAMELEON/"
 vendor: "lemorion_1224（個人開発）"
 origin: "JP"
@@ -40,7 +40,7 @@ techStack:
 sources:
   - label: "Steamストアページ『めっちゃカメレオン』"
     url: "https://store.steampowered.com/app/4704690/MECCHA_CHAMELEON/"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-20"
   - label: "ITmedia NEWS: 発売1週間で300万本突破（2026-06-18）"
     url: "https://www.itmedia.co.jp/news/articles/2606/18/news124.html"
     accessedAt: "2026-09-28"
@@ -65,6 +65,9 @@ sources:
   - label: "4Gamer: Nintendo Switch 2版が発売初日に10万本（2026-09-11）"
     url: "https://www.4gamer.net/games/040/G104090/20260911016/"
     accessedAt: "2026-09-28"
+  - label: "AUTOMATON: 『めっちゃカメレオン』Ver.4.3.0 で観戦モードと酔い対策を追加（2026-11-25）"
+    url: "https://automaton-media.com/articles/newsjp/20261125-480896/"
+    accessedAt: "2026-12-21"
 ---
 
 ゲームの歴史には、ときどき「ルールを1行で説明できるのに、何百時間でも遊べる」発明が現れる。『めっちゃカメレオン』はその最新例だ。本作を、①何が起きたのか ②なぜ遊ばれ続けるのか ③どう作られているのか ④どう稼いでいるのか、の順に解剖していく。
@@ -83,6 +86,10 @@ Steamストアページによれば、リリースは2026年6月9日（国内報
 
 :::fact
 2026年9月9日のNintendo Direct終了後にはNintendo Switch 2版の配信が始まり（GAME Watch報道）、発売初日に10万本を売り上げた（4Gamer報道）。Switch 2版の価格も790円（税込、4Gamer報道）。
+:::
+
+:::fact
+AUTOMATONによれば、2026年11月25日のVer.4.3.0では、ホラーゲーム『Dark Deception』とのコラボによる公式マップ「Monkey Business」、観戦モード、画面に四角い枠を表示する酔い対策の設定などが追加された（内容は開発者 LEMORION 氏のXへの投稿にもとづく）。2026年12月20日時点のSteamストアページでは、直近30日のレビューが22,492件中97%好評の「圧倒的に好評」、英語のレビュー全体では52,140件中91%好評の「非常に好評」と表示されていた。
 :::
 
 数字だけ見れば大手パブリッシャーのAAAタイトル級だが、これを広告費ゼロで達成しているのが本作の異常なところだ。

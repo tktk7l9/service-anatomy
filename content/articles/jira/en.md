@@ -6,8 +6,8 @@ lead: "Jira keeps one database for every customer site. There are about four mil
 category: dev-tool
 tags: [project-management, saas, b2b, cloud-migration, aws, postgres, ai, mcp]
 publishedAt: "2026-10-07"
-updatedAt: "2026-10-07"
-lastVerified: "2026-10-07"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.atlassian.com/software/jira"
 # Affiliate link placeholder: no public affiliate or referral program for Jira was found
 # (checked 2026-10-07; atlassian.com/affiliate returns 404, and Atlassian sells through its own
@@ -107,6 +107,9 @@ sources:
   - label: "GitHub: atlassian/atlassian-mcp-server"
     url: "https://github.com/atlassian/atlassian-mcp-server"
     accessedAt: "2026-10-07"
+  - label: "Atlassian: Announces First Quarter Fiscal Year 2027 Results (Business Wire, 2026-11-05)"
+    url: "https://www.morningstar.com/news/business-wire/20261105890344/atlassian-announces-first-quarter-fiscal-year-2027-results"
+    accessedAt: "2026-12-21"
 ---
 
 Jira is an issue tracker where software teams file issues (tickets), move them through a workflow they define, and keep track of them on boards and backlogs. Atlassian launched it as its first product in 2002, and over 24 years it became a staple of development teams. In this site's dissection of [Linear](/en/articles/linear), Jira is also the first name that comes up as the benchmark for slowness. In 2026, Jira is going through three switches at once: ending its self-managed edition, rebuilding its platform, and pricing AI.
@@ -172,6 +175,10 @@ According to the August 6, 2026 earnings release and shareholder letter, revenue
 :::
 
 :::fact
+According to the November 5, 2026 earnings release (distributed by Business Wire), revenue for the first quarter of the fiscal year ending June 2027 (July–September) was $1.772 billion (up 24% year over year), with cloud at $1.302 billion (up 31%), Data Center at $391 million and Marketplace and other at $79 million. GAAP operating income was $189 million (an 11% margin) and non-GAAP operating income $576 million (32%); subscription ARR was $6.812 billion (up 23%) and RPO $4.746 billion (up 44%). The same release says Atlassian's MCP server has more than 2 million monthly users and more than 15 million tool calls a day. The full-year outlook was revised to revenue growth of about 13.75%, cloud growth of about 26.0% and a Data Center decline of about 16.0%, with Data Center expected to fall about 14.0% in the second quarter (October–December).
+:::
+
+:::fact
 According to the same letter, over 80% of the Fortune 500 use Rovo, and customers that adopt Rovo complete 20% more Jira work items than those that do not. On March 11, 2026, CEO Mike Cannon-Brookes announced a reduction of about 10% of the workforce (about 1,600 employees) to self-fund further investment in AI and enterprise sales, writing in the same post that Rovo had passed 5 million monthly active users. In the first quarter of the fiscal year ended June 2026, Atlassian acquired [The Browser Company](/en/articles/browser-company), maker of the AI browser Dia, and agreed to acquire DX, which measures developer productivity. In that fiscal year's cash flow statement, cash paid for business combinations, net of cash acquired, was $1.229 billion.
 :::
 
@@ -180,7 +187,7 @@ Jira's pricing appears to be moving toward a model that layers usage-based charg
 :::
 
 :::guess
-Ending Data Center appears to lift short-term revenue and leave a hangover the following year. That Atlassian itself projects Data Center revenue to fall about 17% in the fiscal year ending June 2027 appears to reflect both pulled-forward purchases and ongoing migration to the cloud. It nonetheless chose to end it, which can be read as a bet that gathering self-managed customers into the cloud lets it sell cloud-only products, such as usage-based Rovo charges and the Teamwork Graph, to every customer.
+Ending Data Center appears to lift short-term revenue and leave a hangover the following year. That Atlassian itself projects Data Center revenue to fall about 17% in the fiscal year ending June 2027 (revised to about 16% in November) appears to reflect both pulled-forward purchases and ongoing migration to the cloud. It nonetheless chose to end it, which can be read as a bet that gathering self-managed customers into the cloud lets it sell cloud-only products, such as usage-based Rovo charges and the Teamwork Graph, to every customer.
 :::
 
 Jira was built in 2002 to track the issues of development teams. Twenty-four years later, on top of about four million PostgreSQL databases, it is trying to become the place that receives company-wide work and the work of AI agents. It is ending its self-managed edition in 2029, moving heavy reads into new services, and layering AI credits on top of the price per seat. All three switches connect as preparation for one thing: gathering an organization's work context in a single place in the cloud and selling it to AI.

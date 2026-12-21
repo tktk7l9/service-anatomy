@@ -2,12 +2,12 @@
 service: "Mistral AI"
 title: "重みを配り、置き場所を売る — Mistral AIが「主権AI」で稼ぐ仕組み"
 description: "フランスのAI研究所Mistral AIは、主力モデルの重みをApache 2.0や改変MITライセンスで公開しながら、2026年9月に評価額210億ユーロ超で30億ユーロを調達したと発表した。Le Chatを改称したエージェント「Vibe」、従量課金のAPI、リージョン指定の推論、自社の計算基盤Mistral Compute——公開情報から、重みを無料で配る研究所がどこで収益を得ているのかを解剖する。"
-lead: "Mistral AIの料金ページには、質問への答えとして「モデルはどこでも自前で動かせる」と書かれている。主力のMistral Large 3とSmall 4はApache 2.0、最新のMedium 3.5は改変MITライセンス（月間売上2,000万ドル超の企業は対象外で、別途の商用ライセンスが要る）で重みが公開されている。それでも同社は2026年9月、評価額210億ユーロ超で30億ユーロのシリーズDを発表した。配ってしまえるものを作る会社が、何を売っているのか。公式サイトとドキュメント、応答ヘッダーの観察から解剖する。"
+lead: "Mistral AIの料金ページには、質問への答えとして「モデルはどこでも自前で動かせる」と書かれている。Small 4はApache 2.0、Medium 3.5は改変MITライセンス（月間売上2,000万ドル超の企業は対象外で、別途の商用ライセンスが要る）で重みが公開され、10月に出た最上位のLarge 4も改変MITの独自ライセンスで重みを配っている。それでも同社は2026年9月、評価額210億ユーロ超で30億ユーロのシリーズDを発表した。配ってしまえるものを作る会社が、何を売っているのか。公式サイトとドキュメント、応答ヘッダーの観察から解剖する。"
 category: ai-tool
 tags: [ai-assistant, llm, api, open-source, sovereign-ai, coding-agent]
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-06"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://mistral.ai/"
 vendor: "Mistral AI SAS"
 origin: "FR"
@@ -17,7 +17,7 @@ techStack:
   - layer: "基盤モデル"
     name: "Mistral Medium 3.5 / Large 3 / Small 4 (open weights)"
     confidence: confirmed
-    evidence: "公式のモデル一覧に、Mistral Large 3とSmall 4は「Apache 2.0」、Medium 3.5は「Modified MIT」のライセンス表示つきで掲載されていることを実確認（2026-10-01）。Medium 3.5のLICENSEファイルは、月間売上が2,000万ドルを超える企業を対象外とし、商用ライセンスの取得を求めている（Hugging Faceで2026-10-02確認）"
+    evidence: "公式のモデル一覧に、Mistral Large 3とSmall 4は「Apache 2.0」、Medium 3.5は「Modified MIT」のライセンス表示つきで掲載されていることを実確認（2026-10-01）。Medium 3.5のLICENSEファイルは、月間売上が2,000万ドルを超える企業を対象外とし、商用ライセンスの取得を求めている（Hugging Faceで2026-10-02確認）。2026年12月21日時点の公式ドキュメントでは、LargeはMistral Ecosystem Open Weight LicenseのLarge 4（v26.10）に代わっている"
     evidenceUrl: "https://mistral.ai/models/"
   - layer: "計算基盤"
     name: "Mistral Compute (NVIDIA GB200 / GB300)"
@@ -106,6 +106,15 @@ sources:
   - label: "Wikipedia: Mistral AI（シード〜シリーズBの調達額と評価額・提携報道の集約）"
     url: "https://en.wikipedia.org/wiki/Mistral_AI"
     accessedAt: "2026-10-01"
+  - label: "Mistral公式ドキュメント: Mistral Large（Large 4・パラメータ・ライセンス・API単価）"
+    url: "https://docs.mistral.ai/models/mistral-large/"
+    accessedAt: "2026-12-21"
+  - label: "Mistral公式: Le Chonk（Large 4）の重みの公開"
+    url: "https://mistral.ai/news/mistral-large-4-oss/"
+    accessedAt: "2026-12-21"
+  - label: "SiliconANGLE: Mistral announces Nano and Flash, the first two Mistral 5 AI family models（2026-12-17）"
+    url: "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/"
+    accessedAt: "2026-12-21"
 ---
 
 ## サービス解説
@@ -141,7 +150,7 @@ Mistral AIは、パリに本社を置くAI研究所だ。公式のAboutページ
 ::techstack
 
 :::fact
-モデルについて、公式のモデル一覧と各発表から確認できること。Mistral Large 3（2025年12月2日発表）は有効41B・総計675Bパラメータの疎なmixture-of-expertsで、基盤版と指示チューニング版がApache 2.0で公開された。Mistral Small 4（2026年3月16日発表）は総計119Bパラメータで、Apache 2.0。Mistral Medium 3.5（2026年5月22日発表）は128Bの密なモデルで、改変MITライセンスの重みがHugging Faceで公開されている。このライセンスは、会社（または雇用主）の全世界の連結売上が前月に2,000万ドルを超える場合は権利を行使できないと定め、その場合はMistralに商用ライセンスを求めるか、同社のホスト型サービスを使うよう案内している（Hugging FaceのLICENSEファイル、2026-10-02確認）。料金ページのFAQも、「モデルはどこでも自前で動かせる」と答えたうえで、オープンウェイトのモデルは研究・個人利用向けにApache 2.0で提供し、商用の導入には派生物と本番利用について別条件のMistralのライセンスが必要だと続けている。同社はMedium 3.5について「SWE-Bench Verifiedで77.6%」「最少4基のGPUで自前運用できる」と公表している（いずれもMistral自身の公表値で、本記事では再現していない）。一方、モデル一覧にはOCR 4.1やCodestralのように「Premier」と表示されたモデル、CC BY-NC 4.0のVoxtral TTSもあり、すべてが同じ条件で開かれているわけではない。
+モデルについて、公式のモデル一覧と各発表から確認できること。Mistral Large 3（2025年12月2日発表）は有効41B・総計675Bパラメータの疎なmixture-of-expertsで、基盤版と指示チューニング版がApache 2.0で公開された。Mistral Small 4（2026年3月16日発表）は総計119Bパラメータで、Apache 2.0。Mistral Medium 3.5（2026年5月22日発表）は128Bの密なモデルで、改変MITライセンスの重みがHugging Faceで公開されている。このライセンスは、会社（または雇用主）の全世界の連結売上が前月に2,000万ドルを超える場合は権利を行使できないと定め、その場合はMistralに商用ライセンスを求めるか、同社のホスト型サービスを使うよう案内している（Hugging FaceのLICENSEファイル、2026-10-02確認）。料金ページのFAQも、「モデルはどこでも自前で動かせる」と答えたうえで、オープンウェイトのモデルは研究・個人利用向けにApache 2.0で提供し、商用の導入には派生物と本番利用について別条件のMistralのライセンスが必要だと続けている。同社はMedium 3.5について「SWE-Bench Verifiedで77.6%」「最少4基のGPUで自前運用できる」と公表している（いずれもMistral自身の公表値で、本記事では再現していない）。一方、モデル一覧にはOCR 4.1やCodestralのように「Premier」と表示されたモデル、CC BY-NC 4.0のVoxtral TTSもあり、すべてが同じ条件で開かれているわけではない。その後、2026年10月6日にMistral Large 4（愛称Le Chonk）が公開プレビューとして出て、12月21日時点の公式ドキュメントでは一般提供のLargeになっている。総計1,050B・有効52Bのmixture-of-expertsで文脈長は100万トークン、API単価は100万トークンあたり入力0.70ドル・キャッシュ入力0.07ドル・出力2.10ドル。重みはHugging Faceで公開され、ライセンスは改変MITの「Mistral Ecosystem Open-Weight License」で、モデルをAPIとして提供する事業者には別の商用ライセンスを求める。12月17日には次の世代「Mistral 5」のNanoとFlashをプレビューとして発表した。SiliconANGLE（2026-12-17）によれば、Nanoは総計95B・有効7B、Flashは総計422B・有効24Bで、NVIDIAと事前学習から共同で作った。
 :::
 
 :::fact

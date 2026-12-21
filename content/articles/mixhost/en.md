@@ -6,8 +6,8 @@ lead: "mixhost's price table shows two prices for every contract length: a disco
 category: dev-tool
 tags: [hosting, wordpress, small-business, php, litespeed, cpanel]
 publishedAt: "2026-10-10"
-updatedAt: "2026-10-13"
-lastVerified: "2026-10-10"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://mixhost.jp/"
 # Affiliate link placeholder: mixhost distributes its ads only through two affiliate networks,
 # A8.net and afb (https://mixhost.jp/affiliate-program/, checked 2026-10-10: register with either
@@ -75,7 +75,7 @@ sources:
     accessedAt: "2026-10-10"
   - label: "mixhost official: Shared hosting (pricing, feature comparison and specifications)"
     url: "https://mixhost.jp/hosting/web/"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-21"
   - label: "mixhost official: Overseas hosting (US West Coast, San Jose)"
     url: "https://mixhost.jp/hosting/global/"
     accessedAt: "2026-10-10"
@@ -121,6 +121,12 @@ sources:
   - label: "A8.net (operated by Fan Communications, Inc.)"
     url: "https://www.a8.net/"
     accessedAt: "2026-10-10"
+  - label: "mixhost news: Two-factor authentication becomes mandatory for My Page (2026-10-27, Japanese)"
+    url: "https://mixhost.jp/news/1976"
+    accessedAt: "2026-12-21"
+  - label: "mixhost news: Launch of mixhost AI Builder (2026-12-02, Japanese)"
+    url: "https://mixhost.jp/news/1994"
+    accessedAt: "2026-12-21"
 ---
 
 mixhost is a Japanese shared hosting service for WordPress blogs and small business websites. Where [Xserver](/en/articles/xserver), [ConoHa WING](/en/articles/conoha-wing), [Lolipop!](/en/articles/lolipop) and [Sakura Rental Server](/en/articles/sakura-rental-server), all dissected on this site, are backed by large IT groups or long histories, mixhost is run by an Osaka company founded in 2016. For its control panel it uses cPanel, which mixhost itself describes as having the world's largest market share, and every plan allows adult sites and reselling. Among Japanese shared hosts, it is built a little differently and allows a little more.
@@ -152,6 +158,10 @@ mixhost's experience wraps tools that are standard in overseas hosting in Japane
 - **"Unlimited" comes with thresholds.** According to the fair use policy, 99% of customers use 5 GB of storage and 7 GB of data transfer on average, and usage far beyond that is almost always file storage or download sites. It then sets acceptable thresholds of 50 GB of storage for Light and 100 GB for Standard and above, and 50 GB to 800 GB of transfer a month, and asks that databases stay under 1 GB. The 50 GB figure does not match the 100 GB the price table gives for Light's disk, so anyone planning to store large files should check before signing up.
 - **The cheap Light plan also trims protection.** Light has no backups, and mail sending is capped at 50 messages an hour and 100 a day. The April 2025 announcement says existing Standard-or-higher servers cannot be downgraded to Light; Light requires a new contract. Lower entry prices mean knowing what was cut before choosing.
 - **Refunds start only when you ask.** According to the refund guarantee help page, shared, adult and overseas hosting can be refunded within 30 days of signing up, but only if the customer chooses "cancel immediately" and then contacts support; refunds are not automatic. Domains and dedicated cloud hosting are excluded, and refunds to customers who paid by bank transfer carry a 2,200 yen fee.
+
+:::fact
+According to mixhost's announcements, on October 27, 2026 it said two-factor authentication (by email address or an authenticator app) would be required for everyone signing in to My Page from November 24, citing the rise in unauthorized access and data leaks and the need to better protect customer information. On December 2 it launched "mixhost AI Builder," which builds and publishes a site or web app from a plain-language description. Existing customers can try it on a Free plan at no cost, but Free only allows previews, not publishing, and Free accounts are cancelled with their data deleted after 30 days. The announcement does not give the names or prices of paid plans. The plan comparison table checked on December 21, 2026 shows the first-term and renewal prices of the shared plans unchanged since October.
+:::
 
 ## Tech stack
 

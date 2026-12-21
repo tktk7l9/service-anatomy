@@ -5,7 +5,7 @@ lead: "どちらもMarkdownで技術記事を書く場所で、どちらも手�
 slugA: "qiita"
 slugB: "zenn"
 publishedAt: "2026-10-06"
-updatedAt: "2026-10-20"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-06"
 sources:
   - label: "Qiita株式会社: 会社概要"
@@ -62,6 +62,9 @@ sources:
   - label: "GitHub: zenn-dev/zenn-editor"
     url: "https://github.com/zenn-dev/zenn-editor"
     accessedAt: "2026-10-06"
+  - label: "What's New in Zenn（お知らせ一覧）"
+    url: "https://info.zenn.dev/"
+    accessedAt: "2026-12-21"
 ---
 
 [Qiita](/ja/articles/qiita)と[Zenn](/ja/articles/zenn)は、日本のエンジニアが技術記事を書く場所として並んで語られることが多い。Qiitaは2011年に公開され、Zennは個人開発のサービスとして現れて2021年にクラスメソッドに買収された。2本の解剖記事を重ねると、違いは書き味や見た目ではなく、お金がどちらの方向に流れるかに出ている。
@@ -138,6 +141,10 @@ Qiita Blog（2026-01-28、4月23日更新）によれば、Qiitaは生成AIや�
 
 :::guess
 両者とも生成AIで記事が書きやすくなったことへの対応を始めているが、守ろうとしているものが違うとみられる。Qiitaは「何を上に出すか」の基準を変え、場の質を広告主と読者に対して守ろうとしている。Zennは書き手が誤って鍵を公開する事故を減らす方向で、書き手を守ろうとしている。前者は場所の信頼が売り物で、後者は書き手との取引が事業の中心にある、という違いと整合的だ。
+:::
+
+:::fact
+この比較を書いたあと、What's New in Zenn（2026年12月21日確認）によれば、Zennは12月9日に自動投稿の検知システムを導入し、自動で投稿されたとみられる記事や本は、公開の前に人の操作かどうかの確認を求めるようにした。10月20日にはZenn Public APIと、Zenn CLIからのスクラップ投稿・画像アップロードも出ている。
 :::
 
 ## 執筆の道具

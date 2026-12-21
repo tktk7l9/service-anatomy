@@ -1,12 +1,15 @@
 ---
 title: "Zapier vs n8n — A Closed Cloud That Counts Actions as \"Tasks\" and a Distributed Source That Counts Each Run as One"
-description: "A comparison of the workflow automation tools Zapier and n8n using only their official pages, help centers, documentation and repositories as of October 6, 2026. Zapier counts each successful app action as one task, makes its built-in tools free, charges AI steps 1, 3 or 5 tasks by model tier and MCP calls 2 tasks; a free plan gives 100 tasks a month, and Professional starts at $19.99 a month (annual) for 750 tasks. n8n counts one workflow execution as one, regardless of steps, from €20 a month for 2,500. Zapier runs only on AWS in the United States, keeps its source closed, and has no public affiliate program; n8n publishes its source on GitHub, can run free on your own server, and pays 30% on cloud referrals. The article lines up what is counted, the shape of free, AI billing, where it runs, funding and referral terms under the same headings."
+description: "A comparison of the workflow automation tools Zapier and n8n using only their official pages, help centers, documentation and repositories as of October 6, 2026. Zapier counts each successful app action as one task, makes its built-in tools free, charges AI steps 1, 3 or 5 tasks by model tier and MCP calls 2 tasks (from December 2026, free until January 5, 2027 and 1 task after that); a free plan gives 100 tasks a month, and Professional starts at $19.99 a month (annual) for 750 tasks. n8n counts one workflow execution as one, regardless of steps, from €20 a month for 2,500. Zapier runs only on AWS in the United States, keeps its source closed, and has no public affiliate program; n8n publishes its source on GitHub, can run free on your own server, and pays 30% on cloud referrals. The article lines up what is counted, the shape of free, AI billing, where it runs, funding and referral terms under the same headings."
 lead: "Both connect apps to automate work, and both have put AI agents and MCP on their banners since 2025. What differs is what they count to bill you and where the source code lives. Zapier has used the \"task\" as its currency for fourteen years and converts AI and outside calls into the same currency. n8n uses \"one execution\" as its unit, counts a run as one however many steps it has, and distributes its source on GitHub. Reading both companies' official pages on the same day, this article dissects how the differences in counting and placement show up in pricing and in the business."
 slugA: "zapier"
 slugB: "n8n"
 publishedAt: "2026-10-06"
-updatedAt: "2026-10-06"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-06"
+expires:
+  - date: "2027-01-05"
+    claim: "Zapier MCP tool calls are free until noon US Eastern time on January 5, 2027. Check that a call then costs 1 task"
 sources:
   - label: "Zapier: Pricing"
     url: "https://zapier.com/pricing"
@@ -59,6 +62,9 @@ sources:
   - label: "GitHub: n8n-io/n8n Security Advisories"
     url: "https://github.com/n8n-io/n8n/security/advisories"
     accessedAt: "2026-10-06"
+  - label: "n8n docs: v3.0 breaking changes"
+    url: "https://docs.n8n.io/changelog/v30-breaking-changes"
+    accessedAt: "2026-12-21"
 ---
 
 [Zapier](/en/articles/zapier) and [n8n](/en/articles/n8n) do the same job. They connect one app to another, branch on conditions, call AI, and reduce manual work. Zapier launched in the United States in 2012; n8n's repository was created in Berlin in 2019. Laying the two anatomy articles over each other, the difference shows up not in the feature list but in how they count and where they run.
@@ -70,7 +76,7 @@ This article was compiled by re-reading both companies' official pages, help cen
 The unit is different. Zapier counts "successful actions"; n8n counts "executions."
 
 :::fact
-According to Zapier's pricing page (checked October 6, 2026, USD, annual billing shown), Free is 100 tasks a month with two-step Zaps, Professional starts at $19.99 a month (the 750-task tier), Team starts at $69 a month, and Enterprise is priced on request. Paid tiers run from 750 to 2 million tasks in 17 steps, and yearly billing is shown as "Save 33%." The page's FAQ explains that triggers, polling and failed actions do not count as tasks, and that built-in tools such as Tables, Forms, Filter, Formatter, Paths, Delay, Looping and Sub-Zap cost 0 tasks. According to the "Task usage rates" page, an app action is 1 task per step, AI by Zapier is 1, 3 or 5 tasks for standard, advanced and premium models (and the same per tool call), an MCP tool call is 2 tasks, and a Code by Zapier step is 1 task per run. According to the help center, exceeding the limit switches the account to pay-per-task billing, which stops at 3 times the plan's limit.
+According to Zapier's pricing page (checked October 6, 2026, USD, annual billing shown), Free is 100 tasks a month with two-step Zaps, Professional starts at $19.99 a month (the 750-task tier), Team starts at $69 a month, and Enterprise is priced on request. Paid tiers run from 750 to 2 million tasks in 17 steps, and yearly billing is shown as "Save 33%." The page's FAQ explains that triggers, polling and failed actions do not count as tasks, and that built-in tools such as Tables, Forms, Filter, Formatter, Paths, Delay, Looping and Sub-Zap cost 0 tasks. According to the "Task usage rates" page, an app action is 1 task per step, AI by Zapier is 1, 3 or 5 tasks for standard, advanced and premium models (and the same per tool call), an MCP tool call is 2 tasks (on December 21, 2026, changed to free until January 5, 2027 and 1 task after that), and a Code by Zapier step is 1 task per run. According to the help center, exceeding the limit switches the account to pay-per-task billing, which stops at 3 times the plan's limit.
 :::
 
 :::fact
@@ -118,18 +124,18 @@ Zapier's free tier appears to be a bracket for staying small, and n8n's free off
 ## AI and MCP are on both banners
 
 :::fact
-According to Zapier's official MCP page (checked October 6, 2026), "Zapier MCP is included in every Zapier plan. Each tool call uses two tasks from your existing task quota—the same bucket your Zaps use," and an AI client chooses from 9,000+ apps and 66,000+ triggers and actions. According to the "Task usage rates" page, AI by Zapier steps cost 1, 3 or 5 tasks by model tier, or 1 task with your own provider account, and the help center says new AI steps default to the advanced tier (3x). n8n's pricing page (same day) lists the AI Agent node, MCP Server Trigger, MCP client, human approval of tool calls, hosted chat, AI models without API keys (Gateway credits), and the workflow-building Assistant (1,600 credits a month on Starter, up to 9,600 on Pro).
+According to Zapier's official MCP page (checked October 6, 2026), "Zapier MCP is included in every Zapier plan. Each tool call uses two tasks from your existing task quota—the same bucket your Zaps use," and an AI client chooses from 9,000+ apps and 66,000+ triggers and actions. Rechecked on December 21, 2026, the MCP page said tool calls are free until 12 p.m. ET on January 5, 2027 and cost 1 task per successful call after that, with 10,000+ apps and 90,000+ triggers and actions. According to the "Task usage rates" page, AI by Zapier steps cost 1, 3 or 5 tasks by model tier, or 1 task with your own provider account, and the help center says new AI steps default to the advanced tier (3x). n8n's pricing page (same day) lists the AI Agent node, MCP Server Trigger, MCP client, human approval of tool calls, hosted chat, AI models without API keys (Gateway credits), and the workflow-building Assistant (1,600 credits a month on Starter, up to 9,600 on Pro).
 :::
 
 | Item | Zapier | n8n |
 | --- | --- | --- |
 | Billing for AI steps | 1, 3 or 5 tasks by model tier (1 with your own key) | Execution stays one; model cost via Gateway credits or your own key |
-| Control from an outside AI | Zapier MCP (every plan, 2 tasks per call) | MCP Server Trigger, instance-level MCP |
+| Control from an outside AI | Zapier MCP (every plan, free until January 5, 2027, then 1 task per call) | MCP Server Trigger, instance-level MCP |
 | Let AI build the workflow | Copilot (daily limit on Free, unlimited on paid) | Assistant (1,600 credits/month on Starter, up to 9,600 on Pro) |
 | Agent product | Zapier Agents (billed in separate "activities," 400/month on Free) | AI Agent node, Agents (preview) |
 
 :::guess
-Both convert AI usage into their own unit, but Zapier's unit is the same task that bills Zaps while n8n's is a credit separate from executions. On Zapier, the longer an agent thinks, the fewer tasks remain in the tier; on n8n an execution stays one and only the model cost grows alongside. Spelling out an outside MCP call as "2 tasks" and including it in every plan reads as Zapier folding AI clients into its existing price list as a new sales channel.
+Both convert AI usage into their own unit, but Zapier's unit is the same task that bills Zaps while n8n's is a credit separate from executions. On Zapier, the longer an agent thinks, the fewer tasks remain in the tier; on n8n an execution stays one and only the model cost grows alongside. Putting a task price on an outside MCP call and including it in every plan (2 tasks, then free for a period, then 1) reads as Zapier folding AI clients into its existing price list as a new sales channel.
 :::
 
 ## Where it runs, and whose source it is
@@ -140,7 +146,7 @@ According to Zapier's official Security & Compliance page (checked October 6, 20
 
 | Item | Zapier | n8n |
 | --- | --- | --- |
-| Where it runs | Zapier's cloud only (AWS, United States) | n8n Cloud or your own server (Docker, npm) |
+| Where it runs | Zapier's cloud only (AWS, United States) | n8n Cloud or your own server (Docker; npm installs ended with the 3.x stable release in November 2026) |
 | Source code | Closed (only the integration kit, MCP and SDK are public) | Published (Sustainable Use License; .ee under the Enterprise License) |
 | Run on your own infrastructure | No | Yes (Community, Business, Enterprise) |
 | Vulnerability disclosure | Audits and certifications listed on the Security & Compliance page | Individual GitHub Security Advisories (196 in 2026) |

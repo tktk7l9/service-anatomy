@@ -6,8 +6,8 @@ lead: "Qiita's pages have no button to sell an article and no badge to tip a wri
 category: media
 tags: [tech-blog, community, markdown, ruby-on-rails, react, aws, advertising, ai]
 publishedAt: "2026-10-06"
-updatedAt: "2026-10-20"
-lastVerified: "2026-10-06"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://qiita.com/"
 # Affiliate link placeholder: no public affiliate or referral program was found for Qiita or
 # Qiita Team (checked 2026-10-06 on qiita.com/about, business.qiita.com and the Qiita Team
@@ -117,6 +117,9 @@ sources:
   - label: "GitHub: increments/qiita-markdown"
     url: "https://github.com/increments/qiita-markdown"
     accessedAt: "2026-10-06"
+  - label: "PR TIMES (Ateam Holdings): Qiita Advent Calendar 2026 announced (2026-06-29, Japanese)"
+    url: "https://prtimes.jp/main/html/rd/p/000002767.000001348.html"
+    accessedAt: "2026-12-21"
 ---
 
 Qiita is where Japanese engineers turn technical knowledge into articles and share them. Launched in 2011, it has long been the place you land when you search for an error message in Japanese. The later arrival [Zenn](/en/articles/zenn) made paying writers its headline feature. Qiita, for fifteen years, has charged neither writers nor readers. The ones who pay are companies that want to reach engineers.
@@ -175,6 +178,10 @@ Qiita for Business (as of 2026-10-06) lists its products for companies: impressi
 
 :::fact
 According to the transcript of the parent company Ateam Holdings' full-year briefing for the fiscal year ended July 2026 (September 4, 2026), Ateam's revenue was ¥22.997 billion and it reports two segments, Digital Marketing and Entertainment. The briefing names "strengthening promotion on Qiita, the engineer community site we operate" as one of the reasons the group's headless CMS company microCMS is growing. Revenue or profit for Qiita alone is not disclosed in the briefing.
+:::
+
+:::fact
+One place where companies buy engineers' attention is the year-end "Qiita Advent Calendar." According to a press release from Ateam Holdings (2026-06-29), the 16th edition in 2026 opened its event site on October 30, takes posts from December 1 to 25, and plans to announce winners on January 22, 2027. The same release says the 2025 edition set records with more than 10,000 participants and more than 23,000 articles, that participants in AI, machine learning and data science calendars grew to 537 (246% of the previous year), and that sponsors' prizes totaled ¥2 million, as it invited sponsors for 2026.
 :::
 
 :::guess

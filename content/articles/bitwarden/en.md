@@ -6,8 +6,8 @@ lead: "When Bitwarden took $100 million of investment in 2022, its official blog
 category: saas
 tags: [password-manager, security, open-source, end-to-end-encryption, azure, rust, ai-agent]
 publishedAt: "2026-10-10"
-updatedAt: "2026-10-10"
-lastVerified: "2026-10-10"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://bitwarden.com/"
 # Affiliate link placeholder: no public affiliate program was found (https://bitwarden.com/affiliates/
 # returned 404 on 2026-10-10; https://bitwarden.com/partners/become-a-partner/ offers only MSP,
@@ -71,7 +71,7 @@ sources:
     accessedAt: "2026-10-10"
   - label: "Bitwarden: Pricing"
     url: "https://bitwarden.com/pricing/"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-21"
   - label: "Bitwarden: Pricing (Japanese edition)"
     url: "https://bitwarden.com/ja-jp/pricing/"
     accessedAt: "2026-10-10"
@@ -132,6 +132,12 @@ sources:
   - label: "Bitwarden Contributing Docs: Web Clients Architecture"
     url: "https://contributing.bitwarden.com/architecture/clients/"
     accessedAt: "2026-10-10"
+  - label: "Bitwarden blog: Delivering post-quantum cryptography (2026-12-07)"
+    url: "https://bitwarden.com/blog/delivering-post-quantum-cryptography/"
+    accessedAt: "2026-12-21"
+  - label: "Bitwarden blog (post list)"
+    url: "https://bitwarden.com/blog/"
+    accessedAt: "2026-12-21"
 ---
 
 Bitwarden is a password manager that encrypts and stores passwords, passkeys, card numbers and more, and syncs them between browser extensions, desktop and mobile apps. It plays in the same market as [1Password](/en/articles/1password), dissected on this site, but from the opposite corner: its free plan syncs unlimited items across unlimited devices, all of its source code is published on GitHub, and it can run on your own server. It also has a Japanese website and pricing page. In 2026 the company repriced its paid plans and released an open-source mechanism for handing credentials to AI agents.
@@ -174,6 +180,10 @@ According to the README of bitwarden/server on GitHub (checked 2026-10-10), the 
 
 :::fact
 According to the official security white paper, the cloud database is hosted on Microsoft Azure with Azure's encryption-at-rest technology TDE configured, and data is processed and stored with Microsoft-managed services such as Azure Kubernetes Service. The security FAQ says the cloud servers are hosted on Microsoft Azure within the United States and the European Union. The white paper says Bitwarden uses CDN services for a WAF at the edge, DDoS protection and caching, without naming the provider. This site's own observation (2026-10-10) found vault.bitwarden.com and vault.bitwarden.eu returning the x-ms-request-id and x-ms-version headers characteristic of Azure Storage, and api.bitwarden.com returning per-minute rate-limit headers. According to the official blog (2025-08-14), the company runs annual security audits by outside experts such as Cure53 and Insight Risk Consulting covering servers, web applications, client applications and source code, and runs a bug bounty program on HackerOne. The compliance page says source code audits and penetration tests are completed annually for each client, including web, browser extension and desktop, in addition to the core application and library, and lists SOC 2 Type II, SOC 3, ISO 27001 and HIPAA.
+:::
+
+:::fact
+According to the official blog (December 7, 2026), vault items are encrypted on the device with AES-256 (AES-256-CBC-HMAC) before they reach the servers, and keys for sharing, emergency access and account recovery are exchanged with RSA (RSA-OAEP). As its move to post-quantum cryptography, Bitwarden is giving new accounts ML-DSA (FIPS 204) signature keys from release 2026.11.0 and extending them to existing accounts and organizations in 2027. Key exchange for sharing and emergency access moves to ML-KEM (FIPS 203), combined with classical cryptography, in 2027, and existing accounts switch automatically with no action from users or admins. All clients share one open-source Rust encryption library. On November 18 of the same year it also announced integration with the native passkey features of Windows and macOS and sign-in with Windows Hello or Touch ID.
 :::
 
 :::guess

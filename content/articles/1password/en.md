@@ -1,13 +1,13 @@
 ---
 service: "1Password"
-title: "A Vault That Stays Shut Even If the Server Is Stolen — How 1Password Went From 14 Bootstrapped Years to $400M ARR in Enterprise Security With a Second Key and a Shared Rust Core"
-description: "1Password is the password manager born in Canada in 2005. After 14 years without outside capital, it raised three rounds from 2019 onward to reach a $6.8 billion valuation, and passed $400 million in ARR in November 2025. A dissection — from its security white paper, official blog, developer docs, and careers pages — of a 128-bit-plus Secret Key the server never sees, a Rust core shared across every platform, ciphertext stored in AWS Aurora, a CLI and SSH agent that keep plaintext out of your .env files, SDKs that run on WebAssembly, and a 25% affiliate program."
+title: "A Vault That Stays Shut Even If the Server Is Stolen — How 1Password Went From 14 Bootstrapped Years to $500M ARR in Enterprise Security With a Second Key and a Shared Rust Core"
+description: "1Password is the password manager born in Canada in 2005. After 14 years without outside capital, it raised three rounds from 2019 onward to reach a $6.8 billion valuation, and passed $400 million in ARR in November 2025 and $500 million in October 2026. A dissection — from its security white paper, official blog, developer docs, and careers pages — of a 128-bit-plus Secret Key the server never sees, a Rust core shared across every platform, ciphertext stored in AWS Aurora, a CLI and SSH agent that keep plaintext out of your .env files, SDKs that run on WebAssembly, and a 25% affiliate program."
 lead: "1Password's security white paper spells out a worst case: a malicious database administrator sitting at a terminal on the back-end server, a list of table and column names in hand. The vault still won't open, the paper goes on, because half of the key only ever exists on the user's devices. Starting as a password app for individuals, 1Password has built on that design to protect developer secrets, employee devices, and even the credentials of AI agents. This is a dissection of how it is built and how it makes money."
 category: saas
 tags: [password-manager, security, developer-tools, rust, end-to-end-encryption]
 publishedAt: "2026-09-28"
-updatedAt: "2026-10-10"
-lastVerified: "2026-10-10"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://1password.com/"
 # Affiliate link placeholder: the owner must join the 1Password affiliate program
 # (https://1password.com/affiliate, run on Commission Junction / CJ) before enabling this block.
@@ -111,7 +111,7 @@ sources:
     accessedAt: "2026-09-28"
   - label: "1Password official: Pricing (Individual and Families)"
     url: "https://1password.com/pricing/password-manager"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-21"
   - label: "1Password official: Pricing (Teams Starter Pack and Business)"
     url: "https://1password.com/business-pricing"
     accessedAt: "2026-10-10"
@@ -130,6 +130,12 @@ sources:
   - label: "Bitwarden official blog: Bitwarden launches enhanced premium plan (for comparison; the January 2026 Premium repricing, 2026-01-21)"
     url: "https://bitwarden.com/blog/bitwarden-launches-enhanced-premium-plan/"
     accessedAt: "2026-10-10"
+  - label: "1Password press release: surpasses $500 million ARR (2026-10-22)"
+    url: "https://1password.com/press/2026/october/1password-surpasses-500-million-arr"
+    accessedAt: "2026-12-21"
+  - label: "1Password blog: Update on the November 2026 security incident (2026-11-25, updated 2026-12-17)"
+    url: "https://1password.com/blog/update-on-nov-2026-security-incident"
+    accessedAt: "2026-12-21"
 ---
 
 A password manager is a tool for gathering every key in one place. The price of that convenience is that if the one place falls, everything falls. 1Password's answer has been a design in which the vault stays shut even if the provider's servers are stolen outright. And it has stretched that same design into a business that protects developers' API keys, employees' devices, and the credentials of AI agents.
@@ -144,6 +150,10 @@ According to 1Password's own site, the company was founded in 2005 by four co-fo
 
 :::fact
 According to an official press release dated November 6, 2025, 1Password passed $400 million in ARR while remaining free-cash-flow positive. It serves 180,000 business customers, including more than 30% of the Fortune 100 and over two-thirds of the Forbes AI 50, and more than 75% of revenue comes from businesses. It says it secures more than 1.3 billion human and machine credentials and is used by more than a million developers worldwide. On the acquisition front, it bought Kolide, which checks device health, in February 2024 (per Kolide's official blog), and Trelica, which manages SaaS usage and access, in January 2025 (per 1Password's official blog); both became foundations of XAM.
+:::
+
+:::fact
+According to an official press release dated October 22, 2026, ARR passed $500 million. ARR grew about 90% year over year in the third quarter of fiscal 2026, business customers number more than 200,000 and account for over 75% of ARR, and 85% of the Forbes AI 50 use 1Password. It cites gross retention above 90% and a double-digit free cash flow margin. Its developer and AI security tools are used in 16% of business accounts, and monthly active non-human identities grew 500% year over year. The enterprise vault protects more than 1.6 billion credentials and secrets.
 :::
 
 :::pull
@@ -164,6 +174,10 @@ Half of the key never once reaches 1Password's servers. "You don't have to trust
 
 :::fact
 According to the official blog, on September 29, 2023, 1Password detected suspicious activity in its Okta instance, terminated it immediately, and investigated. The cause was the breach of Okta's support system, in which attackers abused HAR files shared for support. In October 2023, 1Password concluded that there was no compromise of user data or of other internal or user-facing systems. Wikipedia notes that 1Password 8 removed the option to store vaults locally, which drew criticism.
+:::
+
+:::fact
+According to the official blog (published November 25, 2026, with a root cause analysis added on December 17), 1Password began investigating on November 19, 2026, after signs that an attacker had accessed an employee's corporate GitHub account. From that account the attacker pushed malicious code to backend services and obtained administrative data on a subset of customers (names, email addresses, account and user IDs, creation and last sign-in times, public keys, SRP parameters and similar). Tokens in some invitation, provisioning and account recovery emails were also exposed; the company says they cannot grant access on their own and lengthened the confirmation codes from six digits to ten alphanumeric characters. Source code from private repositories was copied, and infrastructure secrets held in CI/CD were rotated. The company says vault contents, the keys protecting them, account recovery keys, and its apps and browser extensions were not affected, and that it never stores account passwords or Secret Keys. Affected customers were notified individually by December 1.
 :::
 
 ## Tech Stack

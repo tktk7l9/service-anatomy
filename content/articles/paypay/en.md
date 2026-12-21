@@ -6,8 +6,8 @@ lead: "PayPay's annual report says the company recorded a loss every year from i
 category: consumer-app
 tags: [fintech, payments, mobile-app, points, ipo, microservices, rust, kafka]
 publishedAt: "2026-10-07"
-updatedAt: "2026-10-07"
-lastVerified: "2026-10-07"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://paypay.ne.jp/"
 # Affiliate link placeholder: the official site shows no consumer affiliate program for the PayPay
 # app (checked 2026-10-07 on paypay.ne.jp and the merchant pages). Third-party affiliate directories
@@ -74,7 +74,7 @@ sources:
     accessedAt: "2026-10-07"
   - label: "PayPay (for merchants): Fees and payout cycle"
     url: "https://paypay.ne.jp/store/cost/"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-21"
   - label: "PayPay notice: Continuing to use other companies' credit cards (2026-07-01)"
     url: "https://paypay.ne.jp/notice/20260701/c-card_voucher/"
     accessedAt: "2026-10-07"
@@ -90,6 +90,9 @@ sources:
   - label: "PayPay (Speaker Deck): TiDB at PayPay : Why we chose & How we operate (2020-06-26)"
     url: "https://speakerdeck.com/paypay/tidb-at-paypay-why-we-chose-and-how-we-operate"
     accessedAt: "2026-10-07"
+  - label: "Keitai Watch: PayPay results for the second quarter of the fiscal year ending March 2027 (2026-11-04, Japanese)"
+    url: "https://k-tai.watch.impress.co.jp/docs/news/2153395.html"
+    accessedAt: "2026-12-21"
 ---
 
 PayPay is a payment app: you pay by scanning a QR code with your smartphone or by showing one. Launched in 2018, it became Japan's front door to paying without cash, from small neighborhood shops to utility bills. Its operator, PayPay Corporation, listed on Nasdaq in March 2026, and it now describes itself as a company that stacks credit cards, banking, securities and, soon, life insurance on top of payments. Where [Square](/en/articles/square), dissected earlier on this site, spread cashless payments from the merchant side, PayPay spread them from the user side.
@@ -148,6 +151,10 @@ According to the merchant pricing page (checked 2026-10-07, before tax), the pay
 
 :::fact
 According to the earnings release, total revenue for the fiscal year ended March 2026 was ¥380.7 billion (up 27%) and profit for the year ¥117.8 billion (up 201%), including a one-time tax benefit of ¥57.5 billion from the recognition of deferred tax assets. Adjusted EBITDA was ¥111.1 billion. The annual report says the company recorded a loss every year from its founding through the fiscal year ended March 2024. In the first quarter of the fiscal year ending March 2027 (April–June 2026), total revenue was ¥109.8 billion (up 27% year over year), with the Payment segment at ¥88.6 billion (up 25%) and the Financial Service segment at ¥22.5 billion (up 44%). Payment segment GMV was ¥5.39 trillion (up 23%), and the take rate, revenue divided by GMV, was 1.64%. Profit was ¥19.7 billion (up 83%) and adjusted EBITDA ¥37.4 billion (a 34% margin). The company raised its full-year guidance to ¥465–473 billion in revenue and ¥149–155 billion in adjusted EBITDA.
+:::
+
+:::fact
+According to Keitai Watch (November 4, 2026), consolidated revenue for the second quarter of the fiscal year ending March 2027 (July–September 2026) was ¥118.115 billion (up 28% year over year), ¥227.9 billion for the first half, and adjusted EBITDA was ¥42.074 billion (up 57%, a 36% margin). Payment segment GMV was ¥5.56 trillion (up 20%), 56% of registered users paid at least once a month, and monthly payments per user averaged ¥43,746. Full-year guidance was raised for the second time this fiscal year, to ¥474–478 billion in revenue and ¥159–163 billion in adjusted EBITDA.
 :::
 
 :::fact

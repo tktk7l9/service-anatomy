@@ -6,8 +6,8 @@ lead: "2025年6月、ノーコードの代名詞だったWixは、1人で創業�
 category: saas
 tags: [website-builder, no-code, e-commerce, ai, kafka]
 publishedAt: "2026-09-28"
-updatedAt: "2026-10-07"
-lastVerified: "2026-10-07"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.wix.com/"
 # Affiliate link placeholder: the owner must register with the Wix Affiliate Program
 # (via Impact, https://www.wix.com/about/affiliates) before enabling this block.
@@ -100,6 +100,12 @@ sources:
   - label: "Wix公式: Wix Affiliate Program"
     url: "https://www.wix.com/about/affiliates"
     accessedAt: "2026-09-28"
+  - label: "Wix公式プレスルーム: Wix Reports Third Quarter 2026 Results（2026-11-10）"
+    url: "https://www.wix.com/press-room/home/post/wix-reports-third-quarter-2026-results"
+    accessedAt: "2026-12-21"
+  - label: "Self Employed: Wix Revenue Climbs 13% In Q3 As AI Builder Base44 Nears $250M ARR（2026-11-10）"
+    url: "https://www.selfemployed.com/news/wix-q3-2026-results-base44-arr-solo-builders/"
+    accessedAt: "2026-12-21"
 ---
 
 ドラッグ&ドロップでWebサイトを作る——この体験を20年近く磨いてきたWixが、2025年から急に別の顔を見せ始めた。創業半年のAIアプリ生成サービスBase44を買い、自社の看板サイトビルダーも「話しかけて作る」Wix Harmonyへ組み替えた。ノーコードの老舗が、ノーコードの次に賭けている。
@@ -157,6 +163,10 @@ SEC提出書類によれば、2025年の売上19.9億ドルのうち、Creative 
 
 :::fact
 2026年8月4日の第2四半期決算の発表と株主向けの資料によれば、2026年4〜6月期の売上は5億6,310万ドル（前年同期比+15%）、期末のARRは19億6,300万ドル（同+15%）で、Creative Subscriptionsが3億9,840万ドル（同+15%）、Business Solutionsが1億6,470万ドル（同+14%）、パートナー経由の売上が2億1,380万ドル（同+17%）だった。決算説明のスライドによれば、Base44のARRは2026年3月上旬に1億ドル、5月上旬に1億5,000万ドルに達した。6月下旬には、オープンソースのLLMを土台にBase44のデータで学習させた自社のLLM「Base 1」を投入し、年初にほぼゼロだったBase44の非GAAPの売上総利益率が下半期に約60%になると見込む。Base44への広告投資で非GAAPの販売・マーケティング費は前年同期比67%増え、GAAPでは7,640万ドルの純損失だった。6月上旬の組織の再編で、従業員は前四半期から906人減って4,371人になり、登録ユーザーは約3億1,700万人。通期の見通しは6月に改め、売上は前年比10%台前半〜半ば、ブッキングはパートナー経由の弱さから10%台前半の成長とした。
+:::
+
+:::fact
+2026年11月10日の第3四半期決算の発表（公式プレスルーム）によれば、2026年7〜9月期の売上は5億7,000万ドル（前年同期比+13%）、ブッキングは5億7,300万ドル（同+11%）で、Base44のARRは2億5,000万ドル近くに達した。Base44の非GAAPの粗利益率は第1四半期のほぼ0%から第3四半期は58%に上がり、下期には60%前後を見込む。同じ発表で、共同創業者で社長のNir Zohar氏が、創業者のAvishai Abrahami氏と並ぶ共同CEOに就いた。Self Employed（同日）によれば、第3四半期のフリーキャッシュフローは7,450万ドル、期末の従業員は4,121人で、会社は通期のフリーキャッシュフローの利益率の目標を、Base44の広告などへの支出を理由に16%前後へ引き下げた。
 :::
 
 :::guess

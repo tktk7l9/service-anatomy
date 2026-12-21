@@ -6,8 +6,8 @@ lead: "Grammarly's red underlines appear on their own, in the middle of a senten
 category: ai-tool
 tags: [ai, ai-assistant, llm, writing, aws, kubernetes]
 publishedAt: "2026-10-10"
-updatedAt: "2026-10-10"
-lastVerified: "2026-10-10"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.grammarly.com/"
 # Affiliate link placeholder: Grammarly runs its own affiliate program
 # (https://www.grammarly.com/affiliates, checked 2026-10-10: a 90-day cookie, an activation bonus,
@@ -127,6 +127,9 @@ sources:
   - label: "Grammarly official: Terms of Service (Superhuman Platform Inc.)"
     url: "https://www.grammarly.com/terms"
     accessedAt: "2026-10-10"
+  - label: "Superhuman blog: Superhuman Acquires Hoop (2026-12-01)"
+    url: "https://blog.superhuman.com/superhuman-acquires-hoop/"
+    accessedAt: "2026-12-21"
 ---
 
 Grammarly is an AI writing assistant that sits on top of browsers, email and word processors, underlining errors in the English you are writing in red and suggesting rewrites and changes of tone. Where [DeepL](/en/articles/deepl), dissected on this site, grew from translation into rewriting, Grammarly went the other way: it started with English proofreading and now also offers generative AI features of the kind found in [ChatGPT](/en/articles/chatgpt). In October 2025 the company changed its name from Grammarly to Superhuman. Grammarly as a product remains at the center of the new company's suite.
@@ -190,6 +193,11 @@ On December 17, 2024, Grammarly announced its acquisition of Coda, the document 
 | September 2025 | Support for five languages beyond English |
 | October 2025 | Company renamed Superhuman; Superhuman Go announced |
 | June–September 2026 | GPTZero acquisition (agreed and completed), Superhuman Docs, Fathom acquisition |
+| December 2026 | Acquires the task manager Hoop |
+
+:::fact
+According to Superhuman's official blog (December 1, 2026), the company acquired the AI task manager Hoop. Hoop was started in 2022 by people from the team behind Trello, which Atlassian bought in 2017, and the Hoop team will now build "Superhuman Tasks," a task list that updates itself from email, Slack and meeting transcripts. Tasks are to appear in Superhuman Mail, in Fathom meeting notes and as comments in Superhuman Docs, and users will be able to ask Superhuman Go to complete them. Terms were not disclosed, and Superhuman Tasks is at the stage of taking sign-ups for early access. The same post puts Superhuman's users at 40 million.
+:::
 
 :::guess
 A proofreading company going so far as to change its name appears to stem from the worry that, with the arrival of generative AI, the function of polishing text itself is being absorbed into general-purpose AI such as ChatGPT. Grammarly's strength lies less in its models than in its distribution: being present at the moment of writing inside more than a million apps. The strategy can be read as attaching "work context" to that entry point, email, documents, meeting notes and AI detection, one after another, to beat general-purpose AI on the quality of its suggestions. For a company that sells tools for writing with AI to buy a tool for spotting AI writing looks contradictory, but it makes sense as an attempt to own the layer that tells both writers and readers how a text was made.

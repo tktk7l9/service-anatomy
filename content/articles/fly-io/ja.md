@@ -6,8 +6,8 @@ lead: "Fly.ioの創業者は2026年7月のブログで、ある配信者に「20
 category: dev-tool
 tags: [paas, hosting, firecracker, rust, elixir, ai-agent, edge, bare-metal]
 publishedAt: "2026-10-06"
-updatedAt: "2026-10-06"
-lastVerified: "2026-10-06"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://fly.io/"
 # Affiliate link placeholder: Fly.io has no public affiliate or referral program (checked
 # 2026-10-06 on fly.io/pricing, docs.fly.io/about/pricing and the blog; only a Startup
@@ -144,6 +144,9 @@ sources:
   - label: "GitHub: superfly/corrosion"
     url: "https://github.com/superfly/corrosion"
     accessedAt: "2026-10-06"
+  - label: "Fly.io公式: Infra Log（2026年10月の障害記録）"
+    url: "https://fly.io/infra-log/"
+    accessedAt: "2026-12-21"
 ---
 
 Fly.ioは、Dockerイメージを渡すと世界のどこかのサーバーで仮想マシンとして動かす開発者向けクラウドだ。[Railway](/ja/articles/railway)がGoogle Cloudを出て自社ラックへ移ったのに対し、Fly.ioは最初から自社のハードウェアの上にあり、Firecrackerのmicro-VM、Rustのプロキシ、SQLiteのゴシップ同期といった部品を自分で作ってきた。2026年、その会社は焦点を「人がデプロイするアプリ」から「AIエージェントが使うコンピュータ」へ移すと宣言した。
@@ -197,6 +200,10 @@ Fly.ioの体験は、「設定ファイル1つとCLI1本でどこにでも置け
 
 :::fact
 当サイトの実観測（2026-10-06）で、fly.io の応答には server: Fly/6d530f8f2 (2026-09-29) と via: 1.1 fly.io が付き、fly-request-id の末尾は nrt だった。HTMLには phx-track-static 属性と _csrf_token が含まれ、画像のパスは /phx/ui/images/ で始まり、セッションCookie _fly の値は SFMyNTY. で始まる署名形式だった。GitHubの superfly/flyctl は主言語Go、Apache-2.0、スター1,717で、最新リリースv0.4.112は2026年10月5日。公式ドキュメント「Managed Postgres」は、自動バックアップ、フェイルオーバー、全プランでのPgBouncer、暗号化を提供する一方で「セキュリティパッチとバージョンアップグレード」は「まだない」と書き、公式コミュニティ（2026年5月19日）は「元のManaged PostgresはFKS（Fly Kubernetes）上で動いて安定性の問題があったため、v2はFly Machinesの上に直接作った」と説明している。
+:::
+
+:::fact
+Fly.ioは障害の中身を「Infra Log」として公開している。2026年10月分だけでも、IADリージョンでイメージの取得が遅れてルートディスクが埋まり、約290台中およそ110台のホストが新しいMachineを受け付けなくなった件（10月30日）、再インストールしたホストが古いノードIDを持ち続けて約275台のMachineが2週間ほど保留のままになった件（10月29日）、`*.sprites.app` のTLS証明書の期限切れでホスト型のSpritesが約75分使えなかった件（10月12日）などが、原因と対策つきで並ぶ。
 :::
 
 :::guess

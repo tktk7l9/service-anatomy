@@ -1,19 +1,19 @@
 ---
 title: "Rent and Polish, or Build From the Ground Up — Vercel, Where This Site Used to Stand, and Cloudflare, Where It Stands Now"
-description: "This site was served from Vercel until September 12, 2026, and now runs on Cloudflare, which also shows up in the techStack of 22 of our 54 dissections. Both are flagship developer infrastructure companies, yet a mechanical comparison finds only one shared technology: Rust, an implementation language. Vercel polishes only the experience layer on top of AWS; Cloudflare replaced NGINX with its own Rust proxy to build the ground itself. A dissection of two opposite depths of vertical integration."
-lead: "This article was served from Vercel until September 12, 2026, and is now served from Cloudflare Workers. And Cloudflare shows up in the techStack of 22 of the 54 dissections on this site (as of September 28, 2026, Cloudflare's own article included). Line up two flagship developer-infrastructure companies and the shared technology comes out to just Rust, an implementation language — Vercel polishes only the Next.js experience on top of someone else's cloud (AWS), while Cloudflare builds the ground itself, from the nameserver down to a self-written Rust proxy. This dissects two companies with radically different depths of vertical integration."
+description: "This site was served from Vercel until September 12, 2026, and now runs on Cloudflare, which also shows up in the techStack of 60 of our 137 dissections. Both are flagship developer infrastructure companies, yet a mechanical comparison finds only one shared technology: Rust, an implementation language. Vercel polishes only the experience layer on top of AWS; Cloudflare replaced NGINX with its own Rust proxy to build the ground itself. A dissection of two opposite depths of vertical integration."
+lead: "This article was served from Vercel until September 12, 2026, and is now served from Cloudflare Workers. And Cloudflare shows up in the techStack of 60 of the 137 dissections on this site (as of December 21, 2026, Cloudflare's own article included). Line up two flagship developer-infrastructure companies and the shared technology comes out to just Rust, an implementation language — Vercel polishes only the Next.js experience on top of someone else's cloud (AWS), while Cloudflare builds the ground itself, from the nameserver down to a self-written Rust proxy. This dissects two companies with radically different depths of vertical integration."
 slugA: "vercel"
 slugB: "cloudflare"
 publishedAt: "2026-07-23"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 sources:
   - label: "Vercel official blog: Towards the AI Cloud — Series F ($9.3B valuation, 2025-09-30)"
     url: "https://vercel.com/blog/series-f"
     accessedAt: "2026-09-28"
   - label: "Vercel official documentation: Global network and regions (126 PoPs, 19 regions)"
     url: "https://vercel.com/docs/regions"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Cloudflare official blog: How we built Pingora (reasons for moving off NGINX)"
     url: "https://blog.cloudflare.com/how-we-built-pingora-the-proxy-that-connects-cloudflare-to-the-internet/"
     accessedAt: "2026-09-28"
@@ -25,13 +25,13 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Cloudflare official: the global network (348 cities, 100+ countries)"
     url: "https://www.cloudflare.com/network/"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Cloudflare official docs: Next.js on Workers (the official guide to running Next.js on Workers)"
     url: "https://developers.cloudflare.com/workers/framework-guides/web-apps/nextjs/"
     accessedAt: "2026-09-28"
 ---
 
-[Vercel](/en/articles/vercel) and [Cloudflare](/en/articles/cloudflare) are both flagship examples of "infrastructure developers never see." This site was served from Vercel until September 12, 2026, and is now served from Cloudflare Workers. Cloudflare also shows up in the techStack of 22 of the 54 dissections written so far (as of September 28, 2026, Cloudflare's own article included) — both companies are deeply entangled in how this very site came to exist. And yet, mechanically comparing their techStacks turns up just one shared technology token: Rust, an implementation language.
+[Vercel](/en/articles/vercel) and [Cloudflare](/en/articles/cloudflare) are both flagship examples of "infrastructure developers never see." This site was served from Vercel until September 12, 2026, and is now served from Cloudflare Workers. Cloudflare also shows up in the techStack of 60 of the 137 dissections written so far (as of December 21, 2026, Cloudflare's own article included) — both companies are deeply entangled in how this very site came to exist. And yet, mechanically comparing their techStacks turns up just one shared technology token: Rust, an implementation language.
 
 ## Vercel rents and polishes; Cloudflare builds the ground itself
 
@@ -56,13 +56,13 @@ Correction (September 28, 2026). The first version said the two companies shared
 The mechanical techStack comparison returns only Rust, an implementation language, as shared, but inside this single product — this site — the two companies aren't unrelated at all.
 
 :::fact
-This site was deployed to Vercel from launch, moved to Cloudflare Workers on September 12, 2026, and has been served from its own domain, serviceanatomy.com, since September 23, 2026. It still uses Next.js, built with OpenNext and run on Workers. At the same time, Cloudflare shows up in the techStack of 22 of the 54 dissections published so far (as of September 28, 2026, Cloudflare's own article included), and the [Notion vs Obsidian comparison](/en/compare/notion-vs-obsidian) named Cloudflare as the single technology shared between those two services.
+This site was deployed to Vercel from launch, moved to Cloudflare Workers on September 12, 2026, and has been served from its own domain, serviceanatomy.com, since September 23, 2026. It still uses Next.js, built with OpenNext and run on Workers. At the same time, Cloudflare shows up in the techStack of 60 of the 137 dissections published so far (as of December 21, 2026, Cloudflare's own article included), and the [Notion vs Obsidian comparison](/en/compare/notion-vs-obsidian) named Cloudflare as the single technology shared between those two services.
 :::
 
 :::guess
 That the mechanical comparison of Vercel and Cloudflare overlaps only on an implementation language isn't a coincidence — it likely reflects the two companies targeting different layers within developer infrastructure. Vercel operates near the application layer — frameworks and the hosting experience — while Cloudflare operates near the internet layer — networking and edge execution — each building its own "stratum." An individual web service like this one ends up sitting on top of one or both of those strata, but the strata themselves barely overlap as products, likely because the two companies have occupied separate layers stacked vertically on top of each other. That said, the fact that this site could move from Vercel to Cloudflare Workers while staying on Next.js suggests that, at the layer that runs applications, the two also compete for the same customers.
 :::
 
-Correction (September 28, 2026). The first version said this site was deployed to and served from Vercel. The site moved to Cloudflare Workers on September 12, 2026, so the text has been rewritten to match. The number of dissections and the number in which Cloudflare appears have also been updated from 12 of 25 in the first version to 22 of 54 as of September 28, 2026.
+Correction (September 28, 2026). The first version said this site was deployed to and served from Vercel. The site moved to Cloudflare Workers on September 12, 2026, so the text has been rewritten to match. The number of dissections and the number in which Cloudflare appears have also been updated from 12 of 25 in the first version to 22 of 54 as of September 28, 2026. (Recounted on December 21, 2026: 60 of 137. The match result, Rust as the only technology the Vercel and Cloudflare techStacks share, Vercel's 19 regions and 126 PoPs, and Cloudflare's 348 cities were unchanged when checked that day.)
 
 Vercel polishes the experience on someone else's land; Cloudflare builds the land itself. That the mechanical comparison overlaps only on Rust reflects the fact that, within the same map of developer infrastructure, the two have occupied different altitudes. This site has moved from one of them to the other.

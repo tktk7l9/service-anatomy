@@ -6,8 +6,8 @@ lead: "Suno generates a complete song — lyrics, melody, and vocals — from a 
 category: ai-tool
 tags: [ai-music, generative-ai, licensing, copyright, creative-tools]
 publishedAt: "2026-07-23"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://suno.com/"
 vendor: "Suno, Inc."
 origin: "US"
@@ -42,13 +42,13 @@ techStack:
 sources:
   - label: "Suno official: Pricing (Free/Pro/Premier fee structure)"
     url: "https://suno.com/pricing"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Suno official: About (headquarters, company philosophy)"
     url: "https://suno.com/about"
     accessedAt: "2026-07-23"
   - label: "Suno official blog (funding history, Warner Music Group partnership, product release history)"
     url: "https://suno.com/blog"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Wikipedia: Suno (founding history, RIAA lawsuit background and status, 2026 training-data reporting, label partnerships aggregated)"
     url: "https://en.wikipedia.org/wiki/Suno_(platform)"
     accessedAt: "2026-09-28"
@@ -70,6 +70,9 @@ sources:
   - label: "TheWrap (via Yahoo; press report): Warner Music Group settles $500 million Suno lawsuit, sets AI partnership (2025-11)"
     url: "https://www.yahoo.com/entertainment/music/articles/warner-music-group-settles-500-194041732.html"
     accessedAt: "2026-09-28"
+  - label: "Music Business Worldwide: Universal and Sony fight Suno's bid to freeze second lawsuit (2026-11-17)"
+    url: "https://www.musicbusinessworldwide.com/universal-and-sony-fight-sunos-bid-to-freeze-second-lawsuit-warning-its-latest-ai-models-could-escape-scrutiny-until-at-least-2028/"
+    accessedAt: "2026-12-21"
 ---
 
 ## Service overview
@@ -100,7 +103,7 @@ Suno's UX pushes almost all music-production expertise out of the loop.
 ::techstack
 
 :::fact
-Per Suno's official blog, its latest music generation models are the v6 generation (released September 9, 2026), described as developed with industry partners Warner Music Group, BMG, and Believe. There are three — v6, v6-wild, and v6-mini — and previous models are to be retired as Suno moves entirely onto v6. The preceding v5.5 (released March 26, 2026) had added a voice feature, custom models, and a preference-learning feature called "My Taste." Its production tool, Suno Studio, added Warp Markers, unwanted-noise removal, and time-signature support in version 1.2 in February 2026, then MIDI, automation, and plugins in version 2.0 on August 13, 2026. In October 2024, it announced a partnership with Audible Magic, a copyrighted-content identification technology provider. We could not confirm any technical disclosure from Suno itself, this time, detailing what music datasets its models were trained on.
+Per Suno's official blog, its latest music generation models are the v6 generation (released September 9, 2026), described as developed with industry partners Warner Music Group, BMG, and Believe. There are three — v6, v6-wild, and v6-mini — and previous models are to be retired as Suno moves entirely onto v6. On December 14, 2026, it released v6.1 and v6.1-wild, with crisper vocals and more control. It has since announced, on the official blog, starting songs from a MIDI file (November 4), "Suno Bridge," a standalone Mac app that brings Suno into a DAW session (November 13), and "Visuals," which turns songs into video (November 17), among others. The preceding v5.5 (released March 26, 2026) had added a voice feature, custom models, and a preference-learning feature called "My Taste." Its production tool, Suno Studio, added Warp Markers, unwanted-noise removal, and time-signature support in version 1.2 in February 2026, then MIDI, automation, and plugins in version 2.0 on August 13, 2026. In October 2024, it announced a partnership with Audible Magic, a copyrighted-content identification technology provider. We could not confirm any technical disclosure from Suno itself, this time, detailing what music datasets its models were trained on.
 :::
 
 :::guess
@@ -112,7 +115,11 @@ Signing with Audible Magic as early as October 2024 looks aimed at building out 
 Suno's revenue centers on individual subscriptions — Free, Pro, and Premier.
 
 :::fact
-Per Suno's official site, the Free plan offers model v6-mini, 50 daily credits, and no commercial use rights at no cost; Pro ($8/month) offers the advanced models v6 and v6-wild, 2,500 monthly credits, and commercial use rights; and Premier ($24/month) bundles Suno Studio with 10,000 monthly credits. On the business side, despite the June 2024 RIAA lawsuit (targeting Suno and rival Udio, seeking up to $150,000 per work in damages), Suno officially announced a partnership with Warner Music Group, one of the plaintiffs, on November 25, 2025. The announcement cites making the names, likenesses, voices, and compositions of opted-in Warner artists available for new generations, and building a new generation of models on licensed music; it discloses no dollar amount. Per press reports, the partnership settled Warner's lawsuit, and the $500 million figure was reported as the size of the lawsuit's claim, not the value of the partnership. Per aggregated Wikipedia reporting, Suno acquired Warner-owned concert discovery platform Songkick as part of the same agreement. Per the official blog, Suno also partnered with BMG in August 2026 and with Believe and TuneCore that September. Meanwhile, per aggregated Wikipedia reporting, Universal Music Group and Sony Music remain plaintiffs and their litigation continues.
+Per Suno's official site, the Free plan offers model v6-mini, 50 daily credits, and no commercial use rights at no cost; Pro ($8/month or $96/year) offers the advanced models v6, v6.1, v6-wild, and v6.1-wild, 2,500 monthly credits and 20 song downloads, and commercial use rights; and Premier ($24/month or $288/year) bundles Suno Studio with 10,000 monthly credits and 60 song downloads (checked December 21, 2026). On the business side, despite the June 2024 RIAA lawsuit (targeting Suno and rival Udio, seeking up to $150,000 per work in damages), Suno officially announced a partnership with Warner Music Group, one of the plaintiffs, on November 25, 2025. The announcement cites making the names, likenesses, voices, and compositions of opted-in Warner artists available for new generations, and building a new generation of models on licensed music; it discloses no dollar amount. Per press reports, the partnership settled Warner's lawsuit, and the $500 million figure was reported as the size of the lawsuit's claim, not the value of the partnership. Per aggregated Wikipedia reporting, Suno acquired Warner-owned concert discovery platform Songkick as part of the same agreement. Per the official blog, Suno also partnered with BMG in August 2026 and with Believe and TuneCore that September. Meanwhile, per aggregated Wikipedia reporting, Universal Music Group and Sony Music remain plaintiffs and their litigation continues.
+:::
+
+:::fact
+According to Music Business Worldwide, Universal Music Group and Sony Music filed a second lawsuit in federal court in Boston on September 18, 2026, alleging that Suno trained on 60,202 of their recordings without a license and putting the theoretical maximum statutory damages at just over $9 billion. The first case continues over 560 Universal and Sony recordings after Warner's settlement, with fair use as Suno's main defense; summary judgment motions are due June 22, 2027. On October 30, Suno asked the court to pause the second case until the first is decided, and on November 13 the labels opposed, arguing that discovery on later models including v6, and on Suno's finances, should go ahead now.
 :::
 
 :::guess

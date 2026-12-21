@@ -6,8 +6,8 @@ lead: "A page, a bullet point, a database row — inside Notion they are all the
 category: productivity
 tags: [note-taking, collaboration, block-editor, postgres, saas]
 publishedAt: "2026-07-17"
-updatedAt: "2026-10-19"
-lastVerified: "2026-10-19"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.notion.com/"
 vendor: "Notion Labs"
 origin: "US"
@@ -77,10 +77,16 @@ sources:
     accessedAt: "2026-10-19"
   - label: "Notion official: Pricing (plan lineup, AI availability, Custom Agents usage pricing)"
     url: "https://www.notion.com/pricing"
-    accessedAt: "2026-10-19"
+    accessedAt: "2026-12-21"
   - label: "CNBC: Notion rides AI boom to $500 million in annual revenue (2025-09 — the October 2021 Series C at a $10B valuation)"
     url: "https://www.cnbc.com/2025/09/18/notion-launches-ai-agent-as-it-crosses-500-million-in-annual-revenue.html"
     accessedAt: "2026-10-19"
+  - label: "Notion blog: Notion AI, more for less (2026-10-19)"
+    url: "https://www.notion.com/blog/notion-ai-more-for-less"
+    accessedAt: "2026-12-21"
+  - label: "Notion help: Standard, Select & Notion credits: eligible features"
+    url: "https://www.notion.com/help/standard-select-and-notion-credits-eligible-features"
+    accessedAt: "2026-12-21"
 ---
 
 Notes, wikis, task boards, databases — features that normally become separate apps. Notion bet on expressing all of them with a single abstraction: the block. The bet paid off as product flexibility, but it charged engineering a heavy price — every user's every piece of content converges into one colossal table. Here we dissect the flagship of the cloud-side approach, the exact opposite of the local-file bet made by [Obsidian](/en/articles/obsidian).
@@ -125,7 +131,7 @@ Headers show the marketing site (notion.com) is served by Next.js + Vercel + Clo
 Notion's revenue is textbook freemium SaaS with a modern twist: bottom-up adoption.
 
 :::fact
-Individuals get a free plan; paid tiers step up through Plus, Business, and Enterprise. AI features were long sold as a paid add-on, but per the official blog (May 13, 2025), "Notion AI for Work" bundled them into the Business and Enterprise plans, with Business starting at $20 per user per month. The official help center likewise states that "Notion AI is available on Business and Enterprise Plans," while Free and Plus get only a limited number of complimentary responses. The pricing page (checked October 19, 2026) lists Notion Agent, AI Meeting Notes, and Enterprise Search under Business, and Custom Agents are free to try, then $10 per 1,000 monthly Notion credits. The officially announced 100 million users form the mouth of this funnel.
+Individuals get a free plan; paid tiers step up through Plus, Business, and Enterprise. AI features were long sold as a paid add-on, but per the official blog (May 13, 2025), "Notion AI for Work" bundled them into the Business and Enterprise plans, with Business starting at $20 per user per month. The official help center likewise states that "Notion AI is available on Business and Enterprise Plans," while Free and Plus get only a limited number of complimentary responses. According to the official blog (October 19, 2026), every Business and Enterprise seat now comes with 1,500 Standard credits a month, for work where Notion picks the model, and 500 Select credits, for work where the member picks the model and for their own Custom Agents; existing customers moved to this system on November 2. Custom Agents can now be tried with the monthly Select credits, without buying credits first. Per the help center, when a seat's allowance runs out, features of that type pause until the next month unless the workspace owner lets members continue on Notion credits bought for the workspace, and everyday reads and writes through Notion MCP and the API use no credits. The pricing page (checked December 21, 2026) still lists Business at $20 per seat per month, billed yearly. The officially announced 100 million users form the mouth of this funnel.
 :::
 
 :::fact

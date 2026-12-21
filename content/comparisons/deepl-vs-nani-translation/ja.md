@@ -5,8 +5,8 @@ lead: "同じ「AI翻訳」でも、モデルを自分で作るか、他社の�
 slugA: "deepl"
 slugB: "nani-translation"
 publishedAt: "2026-07-17"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 sources:
   - label: "DeepL公式ブログ: 次世代言語モデル発表（2024-07・自社LLM完全内製）"
     url: "https://www.deepl.com/en/blog/next-gen-language-model"
@@ -49,4 +49,4 @@ Nani翻訳の選択は逆だ。モデルを持たず、複数のLLM APIを「TTF
 
 自社でモデルを育てるDeepLと、他社のモデルを乗りこなすNani翻訳。techStackで重なるのが配信まわりのCloudflareだけで、モデルと計算基盤では1つも重ならないという事実は、AI翻訳という同じ土俵に、資本構造も顧客も異なる2つの生存戦略が同居していることを、データとして示している。
 
-訂正（2026年9月28日）。初版ではこの結びで「techStackに共有技術が1つもない」と書いていたが、誤りだった。照合し直した結果、共有技術はCloudflareの1件である。
+訂正（2026年9月28日）。初版ではこの結びで「techStackに共有技術が1つもない」と書いていたが、誤りだった。照合し直した結果、共有技術はCloudflareの1件である。2026年12月21日に両記事を再確認した版（DeepLは自社の負荷分散の層とVASTのAI OSを、Nani翻訳はElectronとHonoを含む）で照合し直しても、共有技術はCloudflareの1件のままだった。

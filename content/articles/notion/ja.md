@@ -6,8 +6,8 @@ lead: "ページも、箇条書きも、データベースの行も、Notionの�
 category: productivity
 tags: [note-taking, collaboration, block-editor, postgres, saas]
 publishedAt: "2026-07-17"
-updatedAt: "2026-10-19"
-lastVerified: "2026-10-19"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.notion.com/"
 vendor: "Notion Labs"
 origin: "US"
@@ -77,10 +77,16 @@ sources:
     accessedAt: "2026-10-19"
   - label: "Notion公式: 料金プラン（プラン構成・AIの提供範囲・カスタムエージェントの従量課金）"
     url: "https://www.notion.com/pricing"
-    accessedAt: "2026-10-19"
+    accessedAt: "2026-12-21"
   - label: "CNBC: Notion rides AI boom to $500 million in annual revenue（2025-09・2021年10月のシリーズCで評価額100億ドル）"
     url: "https://www.cnbc.com/2025/09/18/notion-launches-ai-agent-as-it-crosses-500-million-in-annual-revenue.html"
     accessedAt: "2026-10-19"
+  - label: "Notion公式ブログ: Notion AI more for less（2026-10-19）"
+    url: "https://www.notion.com/blog/notion-ai-more-for-less"
+    accessedAt: "2026-12-21"
+  - label: "Notionヘルプ: Standard, Select & Notion credits: eligible features"
+    url: "https://www.notion.com/help/standard-select-and-notion-credits-eligible-features"
+    accessedAt: "2026-12-21"
 ---
 
 ノート、Wiki、タスク管理、データベース。普通は別々のアプリになる機能を、Notionはたった1つの抽象——ブロック——で全部表現するという賭けに出た。この賭けはプロダクトの柔軟性として実を結んだ一方、エンジニアリングには「全ユーザーの全コンテンツが1種類の巨大なテーブルに集まる」という重い代償を課した。ローカルファイルに賭けた[Obsidian](/ja/articles/obsidian)とは正反対の道を選んだ、クラウド側の代表を解剖する。
@@ -125,7 +131,7 @@ Notionの体験は「白紙の万能さ」と「白紙の途方もなさ」の�
 Notionの収益はフリーミアムSaaSの教科書に、ボトムアップ導入という現代的なひねりを加えたものだ。
 
 :::fact
-個人向けは無料プランがあり、有料はPlus・Business・Enterpriseの段階制。AI機能は長く追加課金のアドオンだったが、公式ブログ（2025年5月13日）によれば「Notion AI for Work」でBusiness・Enterpriseプランに同梱され、Businessは1ユーザー月額20ドルからになった。公式ヘルプも「Notion AIはBusinessとEnterpriseプランで利用できる」とし、Free・Plusは試用分の回答に限られる。料金ページ（2026年10月19日確認）では、BusinessにNotionエージェント・AIミーティングノート・エンタープライズサーチが含まれ、カスタムエージェントは無料で試したあと月1,000 Notionクレジットあたり10ドルの従量課金になっている。公式発表の1億ユーザーという規模が、このファネルの入口になっている。
+個人向けは無料プランがあり、有料はPlus・Business・Enterpriseの段階制。AI機能は長く追加課金のアドオンだったが、公式ブログ（2025年5月13日）によれば「Notion AI for Work」でBusiness・Enterpriseプランに同梱され、Businessは1ユーザー月額20ドルからになった。公式ヘルプも「Notion AIはBusinessとEnterpriseプランで利用できる」とし、Free・Plusは試用分の回答に限られる。公式ブログ（2026年10月19日）によれば、BusinessとEnterpriseの席には毎月、Notionがモデルを選ぶ作業に使うStandardクレジット1,500と、利用者がモデルを選ぶ作業と自分のカスタムエージェントに使うSelectクレジット500が付くようになり、既存の顧客は11月2日にこの仕組みへ移った。カスタムエージェントは、先にクレジットを買わなくても毎月のSelectクレジットで試せるようになった。ヘルプによれば、席の枠を使い切ると、その種類の機能は翌月まで止まるが、ワークスペースの所有者が許可すれば、ワークスペースで買うNotionクレジットで続けられ、Notion MCPとAPIからの通常の読み書きはクレジットを使わない。料金ページ（2026年12月21日確認）でも、Businessは1席月20ドル（年払い）のままだ。公式発表の1億ユーザーという規模が、このファネルの入口になっている。
 :::
 
 :::fact

@@ -2,12 +2,12 @@
 service: "Claude"
 title: "The Lab Guards Safety, the Product Chases Speed — Anthropic's Split-Brand Sprint Through Five Years"
 description: "Founded in 2021 as an AI safety research lab, Anthropic grew into a company valued at $965 billion within five years. It split its web presence into anthropic.com (research and safety) and claude.com (product), open-sourced its own protocol MCP, and sources compute from Amazon, Google, and Microsoft simultaneously. A dissection of Claude and Anthropic from public information."
-lead: "Anthropic's official presence is now split across two domains: anthropic.com, which talks about research and safety, and claude.com, which sells the product. The company, started in 2021 by seven researchers who left OpenAI to build \"safer AI,\" reached a $965 billion valuation in May 2026 and reportedly filed confidentially for an IPO the following month. This is a dissection of how a safety mission and IPO-track growth speed coexist inside one company."
+lead: "Anthropic's official presence is now split across two domains: anthropic.com, which talks about research and safety, and claude.com, which sells the product. The company, started in 2021 by seven researchers who left OpenAI to build \"safer AI,\" reached a $965 billion valuation in May 2026 and listed on Nasdaq that November. This is a dissection of how a safety mission and the growth speed that carried it to an IPO coexist inside one company."
 category: ai-tool
 tags: [ai-assistant, llm, api, developer-tools, mcp]
 publishedAt: "2026-07-23"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://claude.com/"
 vendor: "Anthropic, PBC"
 origin: "US"
@@ -15,9 +15,9 @@ heroTheme: "claude"
 scores: { product: 4.5, ux: 4.0, tech: 4.5, business: 4.0 }
 techStack:
   - layer: "Foundation models"
-    name: "Claude (model family; latest: Claude Opus 5.5)"
+    name: "Claude (model family; latest: Claude Opus 5.6, Sonnet 5.6 and Fable 5.2)"
     confidence: confirmed
-    evidence: "Verified on Anthropic's official newsroom that Claude Opus 5.5 (2026-09-22) and Claude Fable 5.1 / Claude Mythos 5.1 (2026-09-01) are listed as announced"
+    evidence: "Verified on Anthropic's official newsroom (2026-12-21) that Claude Opus 5.6 / Claude Sonnet 5.6 (2026-12-21), Claude Fable 5.2 / Claude Mythos 5.2 (2026-11-09), Claude Opus 5.5 (2026-09-22) and Claude Fable 5.1 / Claude Mythos 5.1 (2026-09-01) are listed as announced"
     evidenceUrl: "https://www.anthropic.com/news"
   - layer: "Compute (primary contract)"
     name: "AWS Trainium / Inferentia（Amazon）"
@@ -56,15 +56,24 @@ sources:
   - label: "Anthropic official: Model Context Protocol announcement (2024-11-25, open standardization)"
     url: "https://www.anthropic.com/news/model-context-protocol"
     accessedAt: "2026-07-23"
-  - label: "Claude official: Pricing (Free/Pro/Max/Team/Enterprise fee structure)"
+  - label: "Claude official: Pricing (Free/Pro/Max/Ultra/Team/Enterprise fee structure)"
     url: "https://claude.com/pricing"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Claude official: Claude Code product page (distribution channels, features)"
     url: "https://claude.com/product/claude-code"
     accessedAt: "2026-09-28"
   - label: "Wikipedia: Anthropic (founding history, funding history, valuation trajectory, IPO reporting aggregated)"
     url: "https://en.wikipedia.org/wiki/Anthropic"
     accessedAt: "2026-09-28"
+  - label: "Anthropic official: Anthropic prices initial public offering (2026-11-18)"
+    url: "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+    accessedAt: "2026-12-21"
+  - label: "Fast Company: Anthropic's first day of trading (2026-11-19)"
+    url: "https://www.fastcompany.com/91645598/anthropic-ipo-what-time-trading-start-stock-price-live-update"
+    accessedAt: "2026-12-21"
+  - label: "Anthropic official: closing of the IPO (2026-11-20, option exercise, proceeds, concurrent private placement)"
+    url: "https://www.anthropic.com/news/ipo-close"
+    accessedAt: "2026-12-21"
 ---
 
 ## Service overview
@@ -75,8 +84,12 @@ Anthropic was founded on January 26, 2021, by seven researchers who had left Ope
 Anthropic's official presence today is split across two domains — anthropic.com for research and safety messaging, and claude.com for the product (verified directly at the time of writing). On scale: headcount is reported at roughly 2,500 as of 2026. Funding began with a $124 million seed round in May 2021, followed by Amazon's investment starting in 2023 (a cumulative $8 billion after an additional round in November 2024) and Google's (roughly $3 billion combined) in 2023, culminating in a $65 billion round in May 2026 that brought the valuation to $965 billion, per aggregated reporting (Wikipedia). The company reportedly filed confidentially for an IPO the same June, targeting a fall debut.
 :::
 
+:::fact
+According to Anthropic's official announcement (November 18, 2026), Anthropic, PBC priced the initial public offering of its Class A common stock at $83.00 per share. The offering is 980,000,000 shares (956,351,354 sold by the company and 23,648,646 by selling stockholders), and the underwriters have an option to buy up to 147,000,000 more. The shares are listed on the Nasdaq Global Select Market under the symbol "ANT" and began trading on November 19, 2026. Its closing announcement on November 20 says the underwriters exercised their option in full, bringing the offering to 1,127,000,000 shares and about $93.5 billion in gross proceeds (about $91.6 billion to Anthropic, before discounts and expenses). At the same time it sold 313,253,007 unlisted Class N shares at the same $83 to seven companies for about $26.0 billion, for combined gross proceeds of about $119.5 billion. Per Fast Company, the stock opened at $111.50 on the first day and closed at $97.17, 17% above the offering price.
+:::
+
 :::pull
-A company born as "an AI safety lab" became, in five years, a $965 billion company preparing to go public. Safety and growth speed were supposed to be two objectives in tension — here they sit side by side.
+A company born as "an AI safety lab" became, in five years, a $965 billion company and then a listed one. Safety and growth speed were supposed to be two objectives in tension — here they sit side by side.
 :::
 
 ::scorecard
@@ -87,7 +100,7 @@ Claude's UX deliberately spreads across multiple entry points rather than conver
 
 - **Company and product live on separate domains.** Research and safety messaging stays on anthropic.com; the actual product lives on claude.com. The company's public posture (safety) and the product's posture (usefulness) are not blended on the same site.
 - **An unusually large number of developer entry points.** Claude Code is reachable from the terminal, the web, VS Code, JetBrains, a desktop app, mobile (iOS/Android), GitHub, and Slack — eight channels for the same idea of "put AI next to the codebase," rather than betting on one channel.
-- **Five pricing tiers from Free through Enterprise.** Individual use ($0–$20/month), heavy use via Max (from $100/month), Team (per-seat), and Enterprise (usage-based plus seats, or custom contracts) segment by usage intensity rather than a single flat plan.
+- **Six pricing tiers from Free through Enterprise.** Individual use ($0–$20/month), heavy use via Max ($100/month) and Ultra ($200/month), Team (per-seat), and Enterprise (usage-based plus seats, or custom contracts) segment by usage intensity rather than a single flat plan.
 - **API billing is separate.** Subscriptions cover chat/agent usage; API usage is billed separately on a usage basis. Developers effectively choose between "using it as a product" and "embedding it as infrastructure," with different payment models for each.
 
 ## Tech stack
@@ -107,11 +120,11 @@ Spreading compute across three major clouds (AWS, Google Cloud, Microsoft Azure)
 Anthropic's revenue rests on two pillars: individual/team subscriptions and usage-based API billing for developers.
 
 :::fact
-Per the official pricing page, Claude's individual plans run Free (no cost), Pro ($17–$20/month), Max (from $100/month, at 5x or 20x the usage), Team (per-seat, $20–$125/month), and Enterprise (self-serve per-seat plus API usage, or a custom contract). API usage is billed separately, scaling with model and task. On the funding side, the company moved from a $124 million seed in 2021 through investment and partnership deals with Amazon (a cumulative $8 billion), Google (roughly $3 billion combined), and Microsoft (a roughly $30 billion Azure compute deal in November 2025) to a reported $965 billion valuation in May 2026, followed by a confidential IPO filing that June.
+Per the official pricing page, Claude's individual plans run Free (no cost), Pro ($17–$20/month), Max ($100/month, 5x Pro's usage), Ultra ($200/month, 10x Pro's usage), Team (per seat: $20–$25/month for a standard seat, $100–$125/month for a premium seat), and Enterprise ($20 per seat per month billed annually plus API usage, from 20 seats, or a custom contract), as checked on December 21, 2026. API usage is billed separately, scaling with model and task. On the funding side, the company moved from a $124 million seed in 2021 through investment and partnership deals with Amazon (a cumulative $8 billion), Google (roughly $3 billion combined), and Microsoft (a roughly $30 billion Azure compute deal in November 2025) to a reported $965 billion valuation in May 2026, followed by a confidential IPO filing that June and a listing at $83 a share that November.
 :::
 
 :::guess
-The subscription-plus-API structure pairs predictable individual subscription revenue with usage-based enterprise revenue that scales with adoption, and the investment in developer surfaces like Claude Code and MCP looks aimed at fattening the latter. That the company is heading toward an IPO while still operating as a Public Benefit Corporation with a Long-Term Benefit Trust in its governance suggests it is carrying an unresolved structural tension into public markets: if short-term shareholder interest ever collides with the chartered mission of "responsible AI development," which one wins is a question the structure raises but cannot yet answer. That will only be testable after the company is actually public.
+The subscription-plus-API structure pairs predictable individual subscription revenue with usage-based enterprise revenue that scales with adoption, and the investment in developer surfaces like Claude Code and MCP looks aimed at fattening the latter. That the company went public while still operating as a Public Benefit Corporation with a Long-Term Benefit Trust in its governance suggests it is carrying an unresolved structural tension into public markets: if short-term shareholder interest ever collides with the chartered mission of "responsible AI development," which one wins is a question the structure raises but cannot yet answer. That will only be testable after the company is actually public.
 :::
 
-A company that began as a safety research lab has, in five years, taken investment and compute from three of the largest cloud companies, pushed its own protocol into an industry standard, and arrived at the doorstep of an IPO. What this dissection of Anthropic reveals is a consistently distributed design philosophy: to grow as fast as possible while carrying a safety constraint, split the company's public face in two, spread compute across multiple partners, and seek technical leadership through standardization rather than lock-in.
+A company that began as a safety research lab has, in five years, taken investment and compute from three of the largest cloud companies, pushed its own protocol into an industry standard, and gone public. What this dissection of Anthropic reveals is a consistently distributed design philosophy: to grow as fast as possible while carrying a safety constraint, split the company's public face in two, spread compute across multiple partners, and seek technical leadership through standardization rather than lock-in.

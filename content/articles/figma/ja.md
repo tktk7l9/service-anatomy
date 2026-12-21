@@ -6,8 +6,8 @@ lead: "ブラウザはゲームエンジンを動かす場所ではない、と�
 category: productivity
 tags: [design-tool, webassembly, collaboration, rust, ipo]
 publishedAt: "2026-07-20"
-updatedAt: "2026-11-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.figma.com/"
 vendor: "Figma, Inc."
 origin: "US"
@@ -50,6 +50,9 @@ techStack:
     evidence: "公式インフラブログにAWS上での運用を明記。当サイトのHTTPヘッダー実観測（via: CloudFront、2026-07-20。2026-09-28の再観測でも同じ）とも整合"
     evidenceUrl: "https://www.figma.com/blog/under-the-hood-of-figmas-infrastructure/"
 sources:
+  - label: "Business Wire（Investing News Network掲載）: Figma 2026年第3四半期決算の発表（2026-11-04）"
+    url: "https://investingnews.com/figma-announces-third-quarter-2026-financial-results/"
+    accessedAt: "2026-12-21"
   - label: "Figma公式ブログ: How Figma's multiplayer technology works（OT/CRDT不採用の理由）"
     url: "https://www.figma.com/blog/how-figmas-multiplayer-technology-works/"
     accessedAt: "2026-07-20"
@@ -109,7 +112,7 @@ OT・CRDTという学術的に確立した2つの手法をあえて両方とも�
 Figmaの収益はシート課金のSaaSだが、その経営史はM&A劇そのものが最大のプロットだ。
 
 :::fact
-2022年9月、Adobeは約200億ドル（現金・株式ほぼ半々）でFigma買収を発表したが、欧州・英国当局の承認見通しが立たず2023年12月に破談。Adobeは契約に基づき10億ドルの解除手数料をFigmaに支払った。Figmaはその後、2025年7月31日に1株33ドルでニューヨーク証券取引所に上場した。
+2022年9月、Adobeは約200億ドル（現金・株式ほぼ半々）でFigma買収を発表したが、欧州・英国当局の承認見通しが立たず2023年12月に破談。Adobeは契約に基づき10億ドルの解除手数料をFigmaに支払った。Figmaはその後、2025年7月31日に1株33ドルでニューヨーク証券取引所に上場した。上場後の2026年第3四半期（2026年11月4日発表）の売上は3億9,140万ドルで前年同期比43%増。GAAPの営業損益は1億1,920万ドルの赤字（営業利益率マイナス30%）、非GAAPの営業利益は4,700万ドル（同12%）だった。ネット・ダラー・リテンションは131%、年間経常収益（ARR）10万ドル超の顧客は1,717社。2026年通期の売上見通しは14億9,700万〜14億9,900万ドル（約42%増）に引き上げられた。
 :::
 
 訂正（2026年11月3日）。初版では上場日を2025年8月1日と書いていたが、誤りだった。Figmaの発表によれば取引の開始は7月31日で、8月1日は払い込みの完了の予定日だった。

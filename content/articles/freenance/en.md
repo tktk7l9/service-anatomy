@@ -6,8 +6,8 @@ lead: "The account is free. So is the insurance. There is no price tag at FREENA
 category: saas
 tags: [fintech, factoring, insurance, freelance, small-business, subscription]
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-01"
-lastVerified: "2026-10-01"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://freenance.net/"
 affiliate:
   url: "https://px.a8.net/svt/ejp?a8mat=4BE68S+9U8XPU+47L8+614CY"
@@ -154,6 +154,9 @@ sources:
   - label: "freee K.K.: Earnings presentation for the fiscal year ended June 2026 (2026-08-13)"
     url: "https://contents.xj-storage.jp/xcontents/AS08692/97bc7144/e317/47ab/926b/998554b4c0e4/20260814105745837s.pdf"
     accessedAt: "2026-10-01"
+  - label: "logmi Finance: freee results briefing for Q1 FY ending June 2027 (2026-11-11, Japanese)"
+    url: "https://finance.logmi.jp/articles/386227"
+    accessedAt: "2026-12-21"
 ---
 
 A freelancer's invoice can take a month or more to turn into money. FREENANCE is the company that put a price on that gap. Change the payee on your invoices to a dedicated account in your own name, and you get free liability insurance and the option to turn an invoice into cash the same day at 3–10% off its face value. It started inside the GMO group in 2018 and became part of [freee](/en/articles/freee) in autumn 2025. This article reads where a service that gives away its account and its insurance makes money, and what price was put on it.
@@ -215,7 +218,7 @@ According to GMO Internet Group announcements, cumulative applications for same-
 :::
 
 :::fact
-According to freee's earnings presentation for the fiscal year ended June 2026 (2026-08-13), GMO Creators Network has been included in freee's revenue, ARR, and paying user counts since the first quarter of that fiscal year (July–September 2025). The same presentation adjusts its definition of adjusted free cash flow for "the change in purchased receivables arising in the factoring business". At the end of June 2026, freee had 694,586 paying user companies, of which 419,957 were sole proprietors (up 12.2% year on year); subscription ARR from sole proprietors was ¥8.73 billion, and annual ARPU per sole proprietor was ¥20,995. In a freee survey of 342 freelancers (2025-11-20 to 27), 86% said rising prices had affected them, 59.3% had struggled with cash flow around the New Year holidays, 62.6% had considered raising funds when short of cash over the holidays, and the methods those respondents considered were loans, factoring, and subsidies or grants, in that order.
+According to freee's earnings presentation for the fiscal year ended June 2026 (2026-08-13), GMO Creators Network has been included in freee's revenue, ARR, and paying user counts since the first quarter of that fiscal year (July–September 2025). The same presentation adjusts its definition of adjusted free cash flow for "the change in purchased receivables arising in the factoring business". At the end of June 2026, freee had 694,586 paying user companies, of which 419,957 were sole proprietors (up 12.2% year on year); subscription ARR from sole proprietors was ¥8.73 billion, and annual ARPU per sole proprietor was ¥20,995. In a freee survey of 342 freelancers (2025-11-20 to 27), 86% said rising prices had affected them, 59.3% had struggled with cash flow around the New Year holidays, 62.6% had considered raising funds when short of cash over the holidays, and the methods those respondents considered were loans, factoring, and subsidies or grants, in that order. At the results briefing for Q1 of the fiscal year ending June 2027 (2026-11-11, transcribed by logmi Finance), CEO Daisuke Sasaki said FREENANCE's functions had been integrated into "freee Invoice," where an "instant payment" button turns invoices awaiting payment into cash, and that usage was "growing steadily," without giving counts or amounts. As of December 21, 2026, the FREENANCE site still puts the fee for instant payment at 3-10% and lists freee K.K. as the operator.
 :::
 
 :::fact

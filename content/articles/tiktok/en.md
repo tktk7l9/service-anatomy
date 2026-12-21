@@ -6,8 +6,8 @@ lead: "TikTok is no longer one company worldwide. On January 22, 2026, a new com
 category: media
 tags: [short-video, social-media, algorithm, e-commerce, bytedance]
 publishedAt: "2026-07-23"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.tiktok.com/"
 vendor: "TikTok Ltd."
 origin: "CN"
@@ -50,7 +50,13 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Wikipedia: TikTok (launch date, 2025 US restructuring framework and ownership stakes, user growth, ad revenue)"
     url: "https://en.wikipedia.org/wiki/TikTok"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
+  - label: "BleepingComputer: EU fines TikTok record $2 billion over addictive design (2026-12-17)"
+    url: "https://bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design"
+    accessedAt: "2026-12-21"
+  - label: "EUobserver: TikTok to pay €1.9bn for addictive design in largest-ever Digital Services Act fine (2026-12-17)"
+    url: "https://euobserver.com/260345/tiktok-to-pay-e1-9bn-for-addictive-design-in-largest-ever-digital-services-act-fine/"
+    accessedAt: "2026-12-21"
 ---
 
 ## Service overview
@@ -94,6 +100,10 @@ TikTok's revenue rests on two pillars: advertising and commerce fees from TikTok
 
 :::fact
 Per aggregated Wikipedia reporting, advertising revenue reached $4 billion in 2021 and a research firm projected $14.15 billion for 2023 (up from $9.89 billion in 2022). The same source notes US ad monetization at roughly $0.31 per hour of viewing, about a third of Facebook's rate. TikTok Shop launched first in the UK, with a US rollout announced in October 2022, positioned as a commerce feature that lets users go from watching a video to buying on the spot inside the same app.
+:::
+
+:::fact
+On December 17, 2026, the European Commission fined TikTok €1.91 billion under the Digital Services Act, the largest fine under the law to date (BleepingComputer, EUobserver). It found that TikTok had not properly assessed the risks to users' wellbeing from addictive design such as autoplay, infinite scroll and personalized feeds, and that its mitigations, including screen-time controls and parental tools, were insufficient. TikTok must submit an action plan by the end of May 2027 and could face further periodic penalty payments if it does not comply.
 :::
 
 :::guess

@@ -6,8 +6,8 @@ lead: "No like counts, no page views, no rankings. Shizuka na Internet deliberat
 category: media
 tags: [writing, blog, nextjs, cloudflare, indie-dev]
 publishedAt: "2026-07-16"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://sizu.me/home"
 vendor: "catnose"
 origin: "JP"
@@ -62,10 +62,10 @@ techStack:
 sources:
   - label: "Shizuka na Internet (service introduction)"
     url: "https://sizu.me/home"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Zenn: the tech stack of Shizuka na Internet (by developer catnose, published 2023-11, updated 2025-09)"
     url: "https://zenn.dev/catnose99/articles/f8a90a1616dfb3"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "sizu.me: major behind-the-scenes update (catnose, 2024-11)"
     url: "https://sizu.me/catnose/posts/dh12msvx92c3"
     accessedAt: "2026-09-28"
@@ -74,7 +74,7 @@ sources:
     accessedAt: "2026-07-16"
   - label: "How to use Shizuka na Internet (official, explains sponsor perks)"
     url: "https://sizu.me/about"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
 ---
 
 Modern web services have driven people by showing them numbers: likes, views, followers, rankings. Shizuka na Internet — "The Quiet Internet" — erased all of them. A writing service that officially declares "you don't need to be read by many people." This is a dissection of the other signature work of catnose, whose [Nani Translate](/en/articles/nani-translation) we covered previously.
@@ -123,7 +123,7 @@ Correction (September 28, 2026). The first version of this article described the
 Shizuka na Internet has almost no machinery for maximizing revenue.
 
 :::fact
-The official introduction lists no pricing plans, and no advertising is displayed. The path to revenue is "Sponsor": according to the official how-to page, sponsors get a listing on the sponsors page, tab menus on their user home, an "only people with the URL" visibility option, and sponsor-only stamps for feedback letters, among other perks. Payments run through Stripe (per the developer's write-up).
+The official introduction lists no pricing plans, and no advertising is displayed. The path to revenue is "Sponsor": according to the official how-to page, sponsors get a listing on the sponsors page, tab menus on their user home, an "only people with the URL" visibility option, and sponsor-only stamps for feedback letters, plus hiding Hatena Bookmark comments, hiding their pages from Google search results, going back through up to 100 versions of a post in the editor, and access to a read-only API (beta) (checked December 21, 2026). Payments run through Stripe (per the developer's write-up).
 :::
 
 :::guess

@@ -6,8 +6,8 @@ lead: "2009年に米国で生まれた小さな白いカードリーダーは、
 category: saas
 tags: [payments, fintech, pos, small-business, hardware, aws]
 publishedAt: "2026-09-30"
-updatedAt: "2026-11-03"
-lastVerified: "2026-09-30"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://squareup.com/jp/ja"
 affiliate:
   url: "https://af.moshimo.com/af/c/click?a_id=5828004&p_id=1151&pc_id=1733&pl_id=17641"
@@ -99,6 +99,12 @@ sources:
   - label: "Block: オープンソース"
     url: "https://opensource.block.xyz/"
     accessedAt: "2026-09-30"
+  - label: "SiliconANGLE: Blockの2026年第3四半期決算（2026-11-03）"
+    url: "https://siliconangle.com/2026/11/03/block-shares-rise-after-third-quarter-beat-and-a-third-straight-guidance-raise/"
+    accessedAt: "2026-12-21"
+  - label: "Pulse 2.0: Blockの2026年第3四半期の粗利益（2026-11-06）"
+    url: "https://pulse2.com/block-reports-3-24-billion-in-third-quarter-2026-gross-profit-up-22-as-cash-app-reaches-60-million-active-users/"
+    accessedAt: "2026-12-21"
 ---
 
 カード決済の導入は長く、加盟店契約の審査と据え置き型の端末と月額料金がセットだった。Squareはそれを、無料のアプリとスマートフォンに挿す小さなリーダーと、決済のたびに払う手数料だけに置き換えた。日本に来て13年、リーダーは有料になり、端末は6種類に増え、手数料は下がり、決済の先に融資とAIがついた。何を無料にし、何で稼いでいるのかは、料金表と親会社の決算書にはっきり書いてある。
@@ -171,7 +177,7 @@ Block, Inc.のForm 10-Kによれば、2025年のSquare部門の売上は84億5,1
 :::
 
 :::fact
-Block, Inc.の2026年第2四半期Form 10-Qによれば、同四半期のSquare部門の売上は25億356万ドル（前年同期比16%増）、粗利益は11億6,024万ドル（同13%増）で、Square GPVは13%増、飲食店の加盟店が牽引した。同社は2026年2月に、組織構造を経営モデルと戦略上の優先事項に合わせるためとして従業員を40%超削減する再編計画を発表し、2026年上半期の再編費用は4億9,500万ドルだった。なおForm 10-Kによれば、再編前の2025年12月末時点の全世界の正社員は10,205名で、うち米国外は2,472名だった。
+Block, Inc.の2026年第2四半期Form 10-Qによれば、同四半期のSquare部門の売上は25億356万ドル（前年同期比16%増）、粗利益は11億6,024万ドル（同13%増）で、Square GPVは13%増、飲食店の加盟店が牽引した。続く第3四半期について、SiliconANGLE（2026-11-03）とPulse 2.0（2026-11-06）によれば、Square GPVは764億ドル（同14%増）で2023年第1四半期以来の高い伸び、米国は10.4%増に加速し、Square部門の粗利益は11億6,000万ドル（同14%増）だった。Blockは通期の粗利益見通しを126億3,000万ドルへ引き上げ、2027年は15%以上の増加を見込むとした。同社は2026年2月に、組織構造を経営モデルと戦略上の優先事項に合わせるためとして従業員を40%超削減する再編計画を発表し、2026年上半期の再編費用は4億9,500万ドルだった。なおForm 10-Kによれば、再編前の2025年12月末時点の全世界の正社員は10,205名で、うち米国外は2,472名だった。
 :::
 
 :::fact

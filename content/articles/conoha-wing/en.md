@@ -6,8 +6,8 @@ lead: "\"Read ConoHa WING's SKILL.md and follow the instructions to set it up\" 
 category: dev-tool
 tags: [hosting, wordpress, small-business, ai, php]
 publishedAt: "2026-09-30"
-updatedAt: "2026-12-15"
-lastVerified: "2026-09-30"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 expires:
   - date: "2027-01-15"
     claim: "The WING Pack price without a campaign (Basic at ¥968 a month on a 36-month contract, 33% off the regular rate, checked 2026-12-15)"
@@ -166,6 +166,12 @@ sources:
   - label: "W3Techs: Web hosting provider share among sites hosted in Japan"
     url: "https://w3techs.com/technologies/segmentation/sl-jp-/web_hosting"
     accessedAt: "2026-09-30"
+  - label: "GMO Internet Group: Q3 FY2026 earnings report (Japanese, 2026-11-13)"
+    url: "https://www2.jpx.co.jp/disc/94490/140120261112577527.pdf"
+    accessedAt: "2026-12-21"
+  - label: "ConoHa notice: Unauthorized access and resumption of service (2026-12-20, Japanese)"
+    url: "https://www.conoha.jp/wing/news/?btn_id=wing-news--news_wing-news&ap=2015055114"
+    accessedAt: "2026-12-21"
 ---
 
 When someone in Japan compares rental servers before starting a blog, ConoHa WING comes up next to [Xserver](/en/articles/xserver). It is run by GMO Internet, Inc., a company listed on the Tokyo Stock Exchange Prime market that also runs a domain registrar business and ConoHa VPS. Launched in 2018 under a "fastest in Japan" banner, the service still keeps hourly billing, a rarity among shared servers, while putting the discounted price of its 36-month prepaid "WING Pack" front and center (Basic was ¥659 a month during a campaign as of November 2, 2026, and ¥968 with no campaign running as of December 15). And in 2026 it opened a door for AI agents — through FTPS rather than an API.
@@ -179,7 +185,7 @@ According to the GMO Internet Group press release, ConoHa WING launched on Septe
 :::
 
 :::fact
-According to the company overview on the official site (checked 2026-10-13), GMO Internet, Inc. was founded on September 8, 1999, trades as ticker 4784 on the TSE Prime market, has capital of ¥10.69 billion and is led by President and CEO Tadashi Ito (the spelling in the company's English corporate profile). Headcount at the end of June 2026 was 2,405 consolidated and 1,127 standalone, and the principal shareholder is GMO Internet Group, Inc. Its businesses are the infrastructure trio of domains, cloud and rental servers, and internet access, plus advertising and media. The FY2026 Q2 earnings presentation puts first-half revenue of the "domain and rental server business", which includes the GPU cloud, at ¥11.5 billion (+18.1% year on year) with operating profit of ¥3.10 billion (+73.6%), and the company's total domestic contracts at 13.7 million as of the end of June 2026.
+According to the company overview on the official site (checked 2026-10-13), GMO Internet, Inc. was founded on September 8, 1999, trades as ticker 4784 on the TSE Prime market, has capital of ¥10.69 billion and is led by President and CEO Tadashi Ito (the spelling in the company's English corporate profile). Headcount at the end of June 2026 was 2,405 consolidated and 1,127 standalone, and the principal shareholder is GMO Internet Group, Inc. Its businesses are the infrastructure trio of domains, cloud and rental servers, and internet access, plus advertising and media. The FY2026 Q2 earnings presentation puts first-half revenue of the "domain and rental server business", which includes the GPU cloud, at ¥11.5 billion (+18.1% year on year) with operating profit of ¥3.10 billion (+73.6%), and the company's total domestic contracts at 13.7 million as of the end of June 2026. The Q3 FY2026 earnings report of the parent, GMO Internet Group (2026-11-13), puts July–September revenue of the cloud and rental server (hosting) business, which includes ConoHa, at ¥7.21 billion (up 21.6% year on year), while contracts at the end of the quarter fell to 1.05 million (down 3.0%). On those figures, revenue per contract rose as the count shrank.
 :::
 
 :::fact
@@ -237,11 +243,11 @@ Within GMO Internet, the shape of the AI-agent entrance differs by product. Cono
 ## December 2026: every server stopped
 
 :::fact
-According to ConoHa's news posts (checked 2026-12-15), around 19:50 on December 12, 2026 the company detected unauthorized third-party access to another rental server service it manages, and to prevent further damage and determine the scope it stopped every ConoHa WING server from around 13:20 on December 13. Sending and receiving mail resumed at 19:00 that day, but website display, SSH and FTP, webmail, phpMyAdmin and the control panel stayed down. A December 15 post says that from that evening service would resume in stages after restoring the latest backups taken before the detection onto newly built server environments and confirming they are safe, and asks customers to check their sites after the restart and re-apply changes if needed. It says no traces of unauthorized access to the mail servers and no leak of personal information it holds have been confirmed, while the route and cause of the intrusion, and whether and how far third parties accessed data on ConoHa WING's servers, are still under investigation. On the same December 15, the same company's Onamae.com reported unauthorized access to some web servers of "お名前.com レンタルサーバー" (Onamae.com Rental Server), all of its web servers stopped from the same time, and a restart by the same procedure.
+According to ConoHa's news posts (checked 2026-12-15), around 19:50 on December 12, 2026 the company detected unauthorized third-party access to another rental server service it manages, and to prevent further damage and determine the scope it stopped every ConoHa WING server from around 13:20 on December 13. Sending and receiving mail resumed at 19:00 that day, but website display, SSH and FTP, webmail, phpMyAdmin and the control panel stayed down. A December 15 post says that from that evening service would resume in stages after restoring the latest backups taken before the detection onto newly built server environments and confirming they are safe, and asks customers to check their sites after the restart and re-apply changes if needed. It says no traces of unauthorized access to the mail servers and no leak of personal information it holds have been confirmed, while the route and cause of the intrusion, and whether and how far third parties accessed data on ConoHa WING's servers, are still under investigation. On the same December 15, the same company's Onamae.com reported unauthorized access to some web servers of "お名前.com レンタルサーバー" (Onamae.com Rental Server), all of its web servers stopped from the same time, and a restart by the same procedure. According to the final report on December 20, web display resumed in stages from about 8:00 on December 17, and every service was back by about 15:30 on December 20. The report says traces of unauthorized access were confirmed and that the affected environments were rebuilt rather than reused. The restoration used the latest backup taken before 6:00 on December 12, details of the response are withheld for security reasons, and the periodic reports that began on December 13 end with this notice.
 :::
 
 :::guess
-Stopping every server even though the intrusion hit another service suggests that ConoHa WING shares parts of its operations or platform with the company's other rental servers. The "fastest in Japan" speed is built on the same company's platform, so outages and intrusions can also spread across service names.
+Stopping every server although the intrusion was first detected on another service, and then confirming traces in ConoHa WING's environments in the final report, suggests that ConoHa WING shares parts of its operations or platform with the company's other rental servers. The "fastest in Japan" speed is built on the same company's platform, so outages and intrusions can also spread across service names.
 :::
 
 ## Business model

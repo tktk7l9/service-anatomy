@@ -2,12 +2,12 @@
 service: "Better Stack"
 title: "「Datadogの30分の1」を名乗る監視SaaS — Rails製の小さなチームが、ClickHouseとSentry互換で巨人の顧客を取りにいく"
 description: "稼働監視・ログ・トレース・エラー追跡・オンコールを1つにまとめたオブザーバビリティSaaS、Better Stack。プラハ発・創業2021年・累計調達2,860万ドルの小さな会社が、Ruby on RailsとClickHouseの上で「Datadogより30倍安い」と掲げる。Sentry SDKやOpenTelemetryをそのまま受け入れて乗り換えの壁を下げる設計と、1年間25%のアフィリエイトまでを、公式ドキュメント・採用ページ・資金調達発表から解剖する。"
-lead: "トップページの見出しは「Datadogより30倍安い」。エラー追跡の説明には「いま使っているSentry SDKのまま、送り先だけBetter Stackに変えればいい」と書く。監視の巨人たちが作った標準を自社の入口に変え、少人数のRailsアプリで価格を武器に戦う——プラハ発のBetter Stackは、2023年に「意図せず」黒字化したと自ら発表した。その設計と稼ぎ方を解剖する。"
+lead: "Datadogとの比較ページのタイトルは「Datadogより30倍安い」。エラー追跡の説明には「いま使っているSentry SDKのまま、送り先だけBetter Stackに変えればいい」と書く。監視の巨人たちが作った標準を自社の入口に変え、少人数のRailsアプリで価格を武器に戦う——プラハ発のBetter Stackは、2023年に「意図せず」黒字化したと自ら発表した。その設計と稼ぎ方を解剖する。"
 category: dev-tool
 tags: [observability, monitoring, logging, clickhouse, incident-management]
 publishedAt: "2026-09-28"
-updatedAt: "2026-11-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://betterstack.com/"
 # Affiliate link placeholder: the owner must sign up for the Better Stack affiliate program
 # (https://betterstack.com/affiliates, payouts via PayPal only) before enabling this block.
@@ -69,9 +69,15 @@ techStack:
     confidence: likely
     evidence: "当サイトの観測（2026-09-28）で、betterstack.comのContent-Security-Policyに組織ロゴ・ユーザーアバター用のBackblaze B2のバケットが許可先として並ぶ。公式の明言は見当たらない"
 sources:
-  - label: "Better Stack公式トップページ（Datadog比30倍安い・Datadogとの費用の概算・説明文の7,000超の顧客と60日返金保証・乗り換え時の残契約肩代わり）"
+  - label: "Better Stack公式トップページ（見出し・Datadogとの比較の一文・AWS比10倍安いクラウド。2026-11-03の確認時は30倍安いの見出しと費用の概算・説明文の7,000超の顧客）"
     url: "https://betterstack.com/"
-    accessedAt: "2026-11-03"
+    accessedAt: "2026-12-21"
+  - label: "Better Stack公式: Datadogとの比較ページ（30倍安いのタイトル・乗り換え時の残契約肩代わり）"
+    url: "https://betterstack.com/vs-datadog"
+    accessedAt: "2026-12-21"
+  - label: "Better Stack公式ブログ: Better Stack launches Cloud（2026-12-01）"
+    url: "https://betterstack.com/blog/betterstack-launches-cloud/"
+    accessedAt: "2026-12-21"
   - label: "Better Stack公式プレスリリース: インフラ監視の開始・黒字化・1,000万ドル調達（2024-01-22）"
     url: "https://betterstack.com/press/raises-10m/"
     accessedAt: "2026-09-28"
@@ -92,7 +98,7 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Better Stack公式: 料金ページ（Responder課金・地域別単価・AWS Direct Connect経由の取り込み）"
     url: "https://betterstack.com/pricing"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Better Stack公式ドキュメント: Better Stack collector"
     url: "https://betterstack.com/docs/logs/collector/"
     accessedAt: "2026-09-28"
@@ -121,7 +127,7 @@ Better Stackは、Webサービスの稼働監視・ログ・メトリクス・�
 :::
 
 :::fact
-公式トップページの見出しは「Datadogより30倍安い」。ログ・トレース・メトリクスを各1TB/月ずつ送る想定でDatadogの概算と比べ、同じ予算で最大80倍のデータを取り込めるか、費用を最大98%減らせると主張している（年払い・欧州でのデータ保管・Responder 1人とTeraバンドル・1イベント平均1kBを前提とし、Datadog側は取り込み1GBあたり0.1ドル、30日間インデックスするスパンとログ100万件あたり2.5ドルで計算した概算。2026年11月3日時点でDatadogが月約56,774ドル、Better Stackが月687ドル。2026年9月28日の確認時はDatadog側が月約55,574ドルで、Better Stack側の687ドルは変わっていない）。同じページには「Datadogの請求が高すぎる？ 今すぐ移行を。残りの契約期間分は当社が持つ」という乗り換え勧誘も載る。
+公式トップページの見出しは、2026年12月21日の確認時点で「ソフトウェアをつくる人とそのエージェントのためのインフラ」に変わり、Datadogとの比較は「同じ予算で最大80倍のデータを取り込めるか、費用を最大98%減らせる」という一文で残っている。2026年9月28日と11月3日の確認時には見出しが「Datadogより30倍安い」で、ログ・トレース・メトリクスを各1TB/月ずつ送る想定の概算（年払い・欧州でのデータ保管・Responder 1人とTeraバンドル・1イベント平均1kBを前提に、Datadogが月約55,574ドル→約56,774ドル、Better Stackが月687ドル）も載っていたが、12月21日のトップページにはその概算はない。比較ページ（/vs-datadog）は今もページタイトルを「Datadogより30倍安い」とし、説明文で「Datadogの請求が高すぎる？ 今すぐ移行を。残りの契約期間分は当社が持つ」と乗り換えを誘う。
 :::
 
 :::pull
@@ -169,6 +175,10 @@ Better Stackの収益は、オンコール担当（Responder）単位の席課�
 
 :::fact
 公式サイトによれば、Better Stackは紹介経由の有料顧客の売上の25%を、最初の1年間に限って払うアフィリエイトプログラムを運営している。基準は決済・プラットフォーム手数料を引いた純売上で、支払いは紹介した顧客の60日返金保証期間が過ぎてから、残高が100ドルを超えた時点で、PayPal口座にのみ行う。複数人が同じ顧客を紹介した場合は最後の紹介者だけが対象になる。公式の例では、月100ドル使う顧客を紹介すると、1年で25ドル×12回、計300ドルになる。
+:::
+
+:::fact
+公式ブログ（2026-12-01）によれば、Better Stackは本番用のパブリッククラウド「Better Stack Cloud」を始めた。Tier IIIのデータセンターに置いたDellのサーバーで動き、リージョンはポートランド・フィラデルフィア・プラハの3つ。仮想サーバー（共有・専有vCPU、スポット、NVIDIAのGPU、Apple siliconのMac mini）、コントロールプレーン無料のマネージドKubernetes、PostgreSQL・MySQL・Valkey・ClickHouse・Kafkaのマネージドデータベースをそろえ、サーバーはEUの年払いで月5.53ドル（1vCPU・メモリ1GB・NVMe 20GB）から。外向き通信はアカウントあたり月5,000GBまで無料で、超過分は1GBあたり米国0.005ドル・EU 0.004ドル。同じ記事のグラフは、32vCPU・月200TBの外向き通信の構成でAWSの約15,255ドルに対して約1,449ドルとし、トップページはこれを「AWSより10倍安い」とまとめている（比べる構成はBetter Stack側が選んだもの）。
 :::
 
 :::guess

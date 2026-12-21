@@ -6,8 +6,11 @@ lead: "Online shop, cashless payments, POS register, booking system. Almost noth
 category: saas
 tags: [e-commerce, payments, pos, small-business, ruby-on-rails, mongodb, ai]
 publishedAt: "2026-10-06"
-updatedAt: "2026-10-06"
-lastVerified: "2026-10-06"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
+expires:
+  - date: "2027-01-31"
+    claim: "Standard plan at ¥3,300 a month (annual) and ¥3,960 (monthly). Renewals from February 1, 2027 move to ¥4,950 and ¥6,930, so recheck the prices in the title, description and body"
 serviceUrl: "https://stores.fun/"
 # Affiliate link placeholder: no official STORES page confirms an affiliate program.
 # Third-party listings (2026-10-06) report that A8.net carries STORES programs
@@ -76,7 +79,7 @@ sources:
     accessedAt: "2026-10-06"
   - label: "STORES: Pricing (Free plan and Standard plan)"
     url: "https://stores.fun/pricing"
-    accessedAt: "2026-10-06"
+    accessedAt: "2026-12-21"
   - label: "STORES: STORES Online Shop pricing"
     url: "https://stores.fun/ec/pricing"
     accessedAt: "2026-10-06"
@@ -113,6 +116,12 @@ sources:
   - label: "STORES Product Blog: We are porting a system written in Go to Ruby on Rails (2025-06-27)"
     url: "https://product.st.inc/entry/2025/06/27/124100"
     accessedAt: "2026-10-06"
+  - label: "STORES Help: Standard plan price revision effective February 1, 2027 (Japanese)"
+    url: "https://help.stores.jp/hc/ja/articles/64038976681369"
+    accessedAt: "2026-12-21"
+  - label: "STORES Help: Free plan online shop fee revision effective December 1, 2026 (Japanese)"
+    url: "https://help.stores.jp/hc/ja/articles/64204873974681"
+    accessedAt: "2026-12-21"
 ---
 
 STORES sells an online shop builder, cashless payments, a POS register, and a booking system under one account. They began as separate services from separate startups, gathered under a holding company in 2018, merged into one company in 2021, and only in March 2026 arrived at "one plan." The time between the merger and the unified price list is also the time it took to integrate the systems.
@@ -127,6 +136,10 @@ According to the history on the official company page (as of 2026-10-06), Bracke
 
 :::fact
 According to the official pricing page (as of 2026-10-06), there are two plans. The Free plan costs ¥0 a month, with in-person payment fees from 2.48%, a payment terminal at ¥27,720 (tax included), and basic features only. The Standard plan costs ¥3,300 a month (tax included, annual contract; ¥3,960 on a monthly contract), with in-person payment fees from 1.98%, one terminal lent free of charge on an annual contract, and every feature. Plans apply per shop, not per business, and businesses with ¥30 million or more in annual cashless payments pay 3.24% on Free and 2.98% on Standard for in-person credit card payments. The Standard plan gives no refund for cancellation during the contract term. The bottom of the page says that more than 250,000 shops in total have adopted STORES.
+:::
+
+:::fact
+When we rechecked the pricing page on December 21, 2026, it listed three plans. Besides Free (¥0 a month, in-person fees from 2.48%) and Standard, a Plus plan now appears at ¥16,500 a month (annual contract; ¥19,800 on a monthly contract), with in-person fees from 1.88%. According to a STORES help article, the Standard plan moves to ¥4,950 a month (annual contract) and ¥6,930 (monthly contract) at contract renewals from February 1, 2027, for existing and new customers alike. Annual contracts switch at the one-year term that starts at the next renewal date, and shops that move from a monthly to an annual contract by January 31, 2027 keep ¥3,300 for one year from the switch. Free and Plus prices do not change. A separate help article says that since orders placed on December 1, 2026, the Free plan online shop adds ¥40 per order to the payment fee (5.5% + ¥40 for credit cards and similar methods, 6.5% + ¥40 for PayPal, buy-now-pay-later and similar). Payment fees on the Standard plan and on the other services do not change.
 :::
 
 :::fact
@@ -185,7 +198,7 @@ According to the pricing page (as of 2026-10-06), the Standard plan includes one
 :::
 
 :::guess
-For shops with small sales, ¥3,300 a month looks like the price of buying a fee discount. For the online shop, the gap between 5.5% on Free and 3.6% on Standard is 1.9 points, so the monthly fee pays for itself once monthly sales exceed roughly ¥170,000 (this site's estimate). For in-person payments the gap is only 0.5 points (2.48% versus 1.98%), but the ¥27,720 terminal becomes a free loan instead, so for a single shop the terminal alone offsets most of the first year's fee. The design hands out a free plan widely and moves only shops that start selling onto the paid one, and the per-shop application appears to work as a way to collect the monthly fee several times over from multi-location businesses.
+For shops with small sales, ¥3,300 a month looks like the price of buying a fee discount. For the online shop, the gap between 5.5% on Free and 3.6% on Standard is 1.9 points, so the monthly fee pays for itself once monthly sales exceed roughly ¥170,000 (this site's estimate). When renewals from February 2027 raise the fee to ¥4,950, that break-even rises to about ¥260,000. On the other hand, the Free plan has added ¥40 per order since December 2026, so for shops with low prices and many orders the real break-even is lower than that (also this site's estimate). For in-person payments the gap is only 0.5 points (2.48% versus 1.98%), but the ¥27,720 terminal becomes a free loan instead, so for a single shop the terminal alone offsets most of the first year's fee. The design hands out a free plan widely and moves only shops that start selling onto the paid one, and the per-shop application appears to work as a way to collect the monthly fee several times over from multi-location businesses.
 :::
 
 :::guess

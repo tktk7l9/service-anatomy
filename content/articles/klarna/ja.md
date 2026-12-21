@@ -6,8 +6,8 @@ lead: "AIで700人分の顧客対応をこなせると胸を張った1年後、�
 category: saas
 tags: [fintech, bnpl, ai, customer-service, ipo]
 publishedAt: "2026-07-20"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.klarna.com/"
 vendor: "Klarna Group plc"
 origin: "SE"
@@ -25,6 +25,9 @@ techStack:
     evidence: "当サイトのHTTPヘッダー実観測（via: CloudFront・x-amz-cf-pop / server: envoy、2026-09-28）でコーポレートサイトの配信を確認。2026-07-20の観測ではserver: AmazonS3だったが、今回はCloudFrontの背後でEnvoyが応答していた"
     evidenceUrl: "https://www.klarna.com/"
 sources:
+  - label: "Business Wire（TT配信）: Klarna 2026年第3四半期決算の発表（2026-11-17）"
+    url: "https://via.tt.se/pressmeddelande/4645698/klarna-reports-third-quarter-2026-results?publisherId=259167"
+    accessedAt: "2026-12-21"
   - label: "Klarna公式プレスリリース: AIアシスタントが1ヶ月で従業員700人分の会話をこなす（2024-02-27）"
     url: "https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/"
     accessedAt: "2026-09-28"
@@ -93,7 +96,7 @@ Klarnaの収益は、加盟店からの決済手数料と消費者向け金融�
 :::
 
 :::fact
-その後の公式IR（2026年8月18日）によれば、2026年第2四半期（3か月）の売上は10億4,200万ドル（前年同期比27%増）、調整後営業利益は9,100万ドル（同214%増）、IFRSの純利益は900万ドル（前年同期は5,300万ドルの赤字）だった。2026年上半期の調整後営業利益は1億5,900万ドルで、2025年通期の6,500万ドルをすでに上回った。一方、同社は2026年第3四半期の調整後営業利益の見通しを500万〜1,500万ドルとし、第3四半期を「投資の四半期」と位置づけている。
+その後の公式IR（2026年8月18日）によれば、2026年第2四半期（3か月）の売上は10億4,200万ドル（前年同期比27%増）、調整後営業利益は9,100万ドル（同214%増）、IFRSの純利益は900万ドル（前年同期は5,300万ドルの赤字）だった。2026年上半期の調整後営業利益は1億5,900万ドルで、2025年通期の6,500万ドルをすでに上回った。一方、同社は2026年第3四半期の調整後営業利益の見通しを500万〜1,500万ドルとし、第3四半期を「投資の四半期」と位置づけている。実際の2026年第3四半期（2026年11月17日発表）は、GMVが361億ドル（前年同期比10%増、米国は24%増）、売上が10億900万ドル（同12%増）、調整後営業利益は2,100万ドルで見通しを上回った一方、IFRSでは6,500万ドルの純損失（前年同期から3,000万ドル改善）だった。アクティブ消費者は1億2,200万人（7%増）、加盟店は135万（59%増）、貸倒引当金の繰入はGMV比0.56%（前年同期は0.72%）。2026年通期の調整後営業利益の見通しは2億8,000万〜3億ドルで据え置かれた。
 :::
 
 :::guess

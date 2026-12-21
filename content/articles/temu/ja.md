@@ -6,8 +6,8 @@ lead: "2022年9月に米国でサービスを開始したTemuは、わずか1年
 category: consumer-app
 tags: [e-commerce, marketplace, cross-border, pdd-holdings, tariffs]
 publishedAt: "2026-07-23"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.temu.com/"
 vendor: "Whaleco, Inc."
 origin: "CN"
@@ -43,6 +43,12 @@ sources:
   - label: "欧州委員会 税制・関税同盟総局: 少額輸入への一時的な定額関税の手引きと法文（2026年7月1日から1品目3ユーロ）"
     url: "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en"
     accessedAt: "2026-09-28"
+  - label: "欧州委員会: Temuのデジタルサービス法違反の是正に向けた行動計画を受け入れ（2026-10-26）"
+    url: "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-temus-action-plan-remedy-breach-digital-services-act"
+    accessedAt: "2026-12-21"
+  - label: "PDD Holdings IR: 2026年第3四半期決算（2026-11-19）"
+    url: "https://investor.pddholdings.com/news-releases/news-release-details/pdd-holdings-announces-third-quarter-2026-unaudited-financial/"
+    accessedAt: "2026-12-21"
 ---
 
 ## サービス解説
@@ -85,7 +91,7 @@ Wikipediaの集約情報によれば、Temuの米国事業はPDD Holdings子会�
 Temuの収益は、出品者からの手数料と、圧倒的な低価格による購買頻度の最大化に基づく。
 
 :::fact
-Wikipediaの集約情報によれば、親会社PDD Holdingsのグループ全体の流通総額（GMV）は2021年時点で4.17兆人民元（約5,900億ドル）、2024年の売上高は540億ドル・純利益154億ドルと報告されている。規制面では、2023年の米国下院委員会報告書がサプライチェーンにおける強制労働リスクを指摘し、2024年後半以降はEUで違法製品流通に関する調査が進み、欧州委員会は2026年5月28日、デジタルサービス法に基づいてTemuに2億ユーロの制裁金を科したと発表した。理由は、違法な製品が出品されるリスクの評価が不十分だったことで、Temuには2026年8月28日までに改善計画を出すよう求めている。関税面では、欧州委員会によれば、EUは150ユーロ以下の少額輸入への関税免除を2026年6月30日で終え、7月1日から1品目あたり3ユーロの一時的な定額関税をかけている（2028年7月1日まで）。Shein社との間では著作権・独占禁止法をめぐる訴訟が継続しており、英国での審理は2026年後半に予定されているという。
+Wikipediaの集約情報によれば、親会社PDD Holdingsのグループ全体の流通総額（GMV）は2021年時点で4.17兆人民元（約5,900億ドル）、2024年の売上高は540億ドル・純利益154億ドルと報告されている。規制面では、2023年の米国下院委員会報告書がサプライチェーンにおける強制労働リスクを指摘し、2024年後半以降はEUで違法製品流通に関する調査が進み、欧州委員会は2026年5月28日、デジタルサービス法に基づいてTemuに2億ユーロの制裁金を科したと発表した。理由は、違法な製品が出品されるリスクの評価が不十分だったことで、Temuには2026年8月28日までに改善計画を出すよう求めた。欧州委員会は10月26日、Temuが出した行動計画を受け入れたと発表し、2026年11月30日までの6か月を対象にした中間のリスク評価を、4か月以内に行うよう求めている。関税面では、欧州委員会によれば、EUは150ユーロ以下の少額輸入への関税免除を2026年6月30日で終え、7月1日から1品目あたり3ユーロの一時的な定額関税をかけている（2028年7月1日まで）。Shein社との間では著作権・独占禁止法をめぐる訴訟が継続しており、英国での審理は2026年後半に予定されているという。PDD Holdingsの2026年第3四半期決算（11月19日発表）では、売上高は1,083億人民元（約162億ドル）で前年同期とほぼ同じだった。内訳はオンラインマーケティングサービス等が598億人民元（前年同期比12%増）、取引サービスが485億人民元（同12%減）で、営業利益は312億人民元（同約25%増）。PDDはTemu単独の数字を開示していない。
 :::
 
 :::guess

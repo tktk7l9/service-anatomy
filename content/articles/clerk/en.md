@@ -6,8 +6,8 @@ lead: "Clerk's pricing page uses a term you will not find at other auth provider
 category: dev-tool
 tags: [authentication, user-management, nextjs, react, saas, b2b, ai-agent]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
-lastVerified: "2026-11-02"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://clerk.com/"
 # Affiliate link placeholder: no public affiliate program for Clerk was found (checked
 # 2026-11-02 on clerk.com/pricing, clerk.com/llms.txt and the legal index; clerk.com/affiliates
@@ -73,7 +73,7 @@ techStack:
 sources:
   - label: "Clerk: Pricing (plans, usage rates, add-ons, FAQ)"
     url: "https://clerk.com/pricing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-21"
   - label: "Clerk Changelog: New plans, more value (pricing change, 2026-02-05)"
     url: "https://clerk.com/changelog/2026-02-05-new-plans-more-value"
     accessedAt: "2026-11-02"
@@ -164,6 +164,18 @@ sources:
   - label: "GitHub: clerk/javascript"
     url: "https://github.com/clerk/javascript"
     accessedAt: "2026-11-02"
+  - label: "Clerk Changelog: Switch existing applications to 3072-bit signing keys (2026-12-15)"
+    url: "https://clerk.com/changelog/2026-12-15-switch-to-rsa-3072-signing-keys"
+    accessedAt: "2026-12-21"
+  - label: "Clerk Changelog: Sign in to Clerk with your Claude account (2026-12-16)"
+    url: "https://clerk.com/changelog/2026-12-16-sign-in-with-claude"
+    accessedAt: "2026-12-21"
+  - label: "Clerk Changelog: Direct Sign-In for personal agents (2026-12-18)"
+    url: "https://clerk.com/changelog/2026-12-18-direct-sign-in-for-personal-agents"
+    accessedAt: "2026-12-21"
+  - label: "Clerk Changelog: Sign in with ChatGPT (2026-12-18)"
+    url: "https://clerk.com/changelog/2026-12-18-sign-in-with-chatgpt"
+    accessedAt: "2026-12-21"
 ---
 
 Clerk is a service for dropping sign-up, sign-in and profile screens, plus the user management behind them, into web and mobile apps. Where [Supabase](/en/articles/supabase) and [Firebase](/en/articles/firebase) offer authentication as an accessory to a database, Clerk makes authentication and user management the main product and sells it starting from the UI components. [Auth0](/en/articles/auth0), the provider it is most often compared with, builds by default around a hosted login page (Universal Login) on its own authorization server that your app redirects to; Clerk's screens live inside your app. This article looks at how that works and how Clerk makes money, based on the pricing page, documentation, official blog and outage postmortems we read on November 2, 2026. We have not run Clerk in production ourselves; we are cross-reading the primary sources Clerk publishes.
@@ -340,6 +352,10 @@ As part of widening that entrance, Clerk put support for AI agents up front in 2
 
 :::fact
 According to Clerk's llms.txt and changelog (accessed 2026-11-02), Clerk publishes an MCP server (`mcp.clerk.com`), a CLI installed from npm, and skills that route an agent to framework-specific instructions. On October 15, 2026, the MCP server gained the ability, after signing in to a Clerk account, to create applications, configure authentication, manage users and set up production instances within the permissions the user approves. On October 30, Clerk announced "Clerk for Agent Auth" in private beta, built on open OAuth standards and the Personal Agent Protocol, to verify and authenticate agents. The Series C post says one of the round's leads was Anthropic's Anthology Fund and names agent identity first among the uses of the money. Clerk Protect, the fraud and abuse product, was formally introduced on October 23, 2026, adding protections such as blocking sign-ups from VPNs and Tor, country restrictions and per-IP sign-up limits to the Business plan.
+:::
+
+:::fact
+Clerk's December 2026 changelog (accessed 2026-12-21) widened the agent entry points further. On December 16, developers could start signing in to the Clerk Dashboard with a Claude account, and the Clerk plugin for Claude can approve a connection without first stopping at Clerk's sign-in page (beta). On December 18, Clerk added "Direct Sign-In" through the Personal Agent Protocol (Poppy) v1.0: a personal agent reads `/.well-known/poppy.json` on a site to learn how to sign in and which APIs and MCP servers it lists, and the user reviews the agent's request before approving or rejecting it. It is switched on under "Agents" in the Dashboard, and Clerk says its testing with personal agents is still early. The same day brought a social connection that lets an app's users sign up or sign in with ChatGPT, which requires the developer's own OpenAI credentials and access to OpenAI's program. Underneath, applications created since December 4 sign with RSA-3072 keys, and from December 15 existing applications can optionally switch from RSA-2048. The old key is revoked automatically 30 days after the switch, so long-lived tokens have to be reissued before then. The plans and unit prices on the pricing page (accessed the same day) are unchanged from November 2.
 :::
 
 :::guess

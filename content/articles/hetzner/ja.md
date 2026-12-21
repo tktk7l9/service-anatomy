@@ -6,7 +6,7 @@ lead: "Hetznerの料金表には割引がない。学生割引も、再販業者
 category: dev-tool
 tags: [cloud, hosting, vps, dedicated-server, data-sovereignty]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-02"
 expires:
   - date: "2027-01-31"
@@ -73,10 +73,10 @@ sources:
     accessedAt: "2026-12-15"
   - label: "Hetzner公式: Regular Performance（CPXの料金表・地域別の転送量）"
     url: "https://www.hetzner.com/cloud/regular-performance/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-21"
   - label: "Hetzner公式: General Purpose（CCXの料金表）"
     url: "https://www.hetzner.com/cloud/general-purpose/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-21"
   - label: "Hetzner Docs: Billing FAQ（時間課金と月額上限・転送量の課金）"
     url: "https://docs.hetzner.com/cloud/billing/faq/"
     accessedAt: "2026-11-02"
@@ -167,6 +167,9 @@ sources:
   - label: "GitHub: hetznercloud（公式のCLI・ライブラリ・Terraform・Kubernetes連携）"
     url: "https://github.com/hetznercloud"
     accessedAt: "2026-11-02"
+  - label: "Hetzner公式プレスルーム: Price reduction: Cloud servers in Helsinki now 15 percent cheaper（2026-11-10）"
+    url: "https://www.hetzner.com/pressroom/price-reduction-cloud-servers-in-helsinki-now-15-percent-cheaper/"
+    accessedAt: "2026-12-21"
 ---
 
 Hetznerの料金表には割引がない。公式ドキュメントは、学生向けにも再販業者向けにも値引きはしない、と書いている。値段はサーバーとサポートの実際の原価から組み立て、ある商品の赤字を別の商品で埋める「内部補助」はしない、というのがその理由だ。土地を買い、データセンターを自分で建て、サーバーの筐体まで自分で組む。その原価の低さを値段に直結させる設計が、長く「欧州でいちばん安いクラウド」の評判を支えてきた。そして2026年、RAMとNVMe SSDの調達価格が跳ね上がると、同じ設計がその上昇もほぼそのまま料金表に映した。
@@ -248,7 +251,7 @@ Hetznerの収益は、専用サーバー・クラウドサーバー・ストレ�
 :::
 
 :::fact
-2026年11月2日に料金ページ（ユーロ・税別表示）で確認したクラウドの価格は次のとおり。EU（ドイツ・フィンランド）の共有vCPUのRegular Performanceは、CPX02（1 vCPU・1GB・20GB）が月6.49ユーロ、CPX22（2 vCPU・4GB・80GB）が月19.99ユーロ。旧世代ハードのCost-OptimizedはCX23（2 vCPU・4GB・40GB）が月5.99ユーロ、ArmのCAX11が月6.49ユーロだが、いずれも「not available」の表示だった。専有vCPUのGeneral PurposeはCCX13（2 vCPU・8GB・80GB）がEUで月43.49ユーロ、米国で43.99ユーロ、シンガポールで54.49ユーロ。比較の材料として、同社の過去の発表では、2023年4月のArm版CAXは「月3.79ユーロから（IPv4込み）」、2023年8月の専有vCPUのCCXは「月11.99ユーロから」、2024年8月のシンガポール開設時のCCX13は「月21.50ユーロ」だった。旧価格と新価格の対照表は公式ドキュメントに掲載されていたが、当サイトが確認した2026年11月2日時点ではそのページは見つからなかった（404）。報道では、heise onlineが6月の改定について、クラウドの平均の上げ幅をドイツで99%、米国で158%、シンガポールで約78%と集計している。
+2026年11月2日に料金ページ（ユーロ・税別表示）で確認したクラウドの価格は次のとおり。EU（当時はドイツとフィンランドが同額）の共有vCPUのRegular Performanceは、CPX02（1 vCPU・1GB・20GB）が月6.49ユーロ、CPX22（2 vCPU・4GB・80GB）が月19.99ユーロ。旧世代ハードのCost-OptimizedはCX23（2 vCPU・4GB・40GB）が月5.99ユーロ、ArmのCAX11が月6.49ユーロだが、いずれも「not available」の表示だった。専有vCPUのGeneral PurposeはCCX13（2 vCPU・8GB・80GB）がEUで月43.49ユーロ、米国で43.99ユーロ、シンガポールで54.49ユーロ。その後、2026年11月10日の発表で、ヘルシンキ（HEL1）のRegular PerformanceとGeneral Purposeが15%値下げされた。12月21日の料金ページでは、ヘルシンキのCPX02が月5.49ユーロ、CPX22が16.99ユーロ、CCX13が36.99ユーロで、ドイツは6.49・19.99・43.49ユーロのままだ。対象は新規の注文とリスケールで、既存のサーバーの価格は変わらない。Hetznerは、予想より安く多くのサーバーを仕入れられたことを還元するとし、ドイツでは電力系統への接続容量が拡張を制約する一方、フィンランドは建設の進み具合と合うので需要をヘルシンキへ向けたいと説明している。比較の材料として、同社の過去の発表では、2023年4月のArm版CAXは「月3.79ユーロから（IPv4込み）」、2023年8月の専有vCPUのCCXは「月11.99ユーロから」、2024年8月のシンガポール開設時のCCX13は「月21.50ユーロ」だった。旧価格と新価格の対照表は公式ドキュメントに掲載されていたが、当サイトが確認した2026年11月2日時点ではそのページは見つからなかった（404）。報道では、heise onlineが6月の改定について、クラウドの平均の上げ幅をドイツで99%、米国で158%、シンガポールで約78%と集計している。
 :::
 
 :::fact

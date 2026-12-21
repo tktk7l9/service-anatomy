@@ -6,8 +6,8 @@ lead: "裁判所の召喚状にSignalが提出できるのは、アカウント�
 category: consumer-app
 tags: [messaging, encryption, privacy, nonprofit, open-source]
 publishedAt: "2026-07-21"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://signal.org/"
 vendor: "Signal Technology Foundation"
 origin: "US"
@@ -53,13 +53,22 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Signal公式: Government Requests（照会対応の全文公開・開示できるのは登録日と最終接続日のみ）"
     url: "https://signal.org/bigbrother/"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Signal公式ブログ: 電話番号プライバシーとユーザーネーム導入"
     url: "https://signal.org/blog/phone-number-privacy-usernames/"
     accessedAt: "2026-09-28"
   - label: "Signal公式ブログ: Signal Protocol and Post-Quantum Ratchets（SPQR・Triple Ratchet・2025-10-02）"
     url: "https://signal.org/blog/spqr/"
     accessedAt: "2026-09-28"
+  - label: "Signal公式ブログ: Signal is Serious About Protecting Your Privacy（OSのAIエージェントへの対策・2026-11-20）"
+    url: "https://signal.org/blog/protecting-your-privacy/"
+    accessedAt: "2026-12-21"
+  - label: "Help Net Security: Signal blocks AI assistants from peeking at your private messages（2026-11-23）"
+    url: "https://www.helpnetsecurity.com/2026/11/23/signal-blocks-ai-assistants-screenshots/"
+    accessedAt: "2026-12-21"
+  - label: "Signal公式ブログ（記事一覧: 2026年のメッセージのピン留め・Automatic Key Verification ほか）"
+    url: "https://signal.org/blog/"
+    accessedAt: "2026-12-21"
 ---
 
 ## サービス解説
@@ -67,7 +76,7 @@ sources:
 Signalはエンドツーエンド暗号化を既定とするメッセンジャーだ。運営は501(c)(3)の非営利団体Signal Technology Foundationで、広告も投資家も持たず、寄付で運営される。メッセージ・通話・プロフィール・グループ情報・連絡先——運営自身がそのどれにもアクセスできない設計を掲げる。
 
 :::fact
-公式の照会対応ページには、実際に受けた召喚状・捜索令状と回答が原文で公開されている（2016年の初例から2026年の大陪審召喚状まで）。エンドツーエンド暗号化とデータ最小化により、法的強制があってもSignalが提供できるのは「アカウント登録日時」と「最終接続日」の2点だけだと明記される。運営コストも公式ブログ（2023年11月）で開示されている。2023年時点の年額はストレージ130万ドル・サーバー290万ドル・帯域280万ドル・SMS認証約600万ドルで、インフラ全体で約1,400万ドル。人件費は約50人のフルタイムスタッフで約1,900万ドル。そのうえで、2025年には運営に年約5,000万ドルが必要になると見積もっている。
+公式の照会対応ページには、実際に受けた召喚状・捜索令状と回答が原文で公開されている（2016年の初例から、2026年3月と11月に受けたワシントンD.C.の連邦地裁の大陪審召喚状まで）。エンドツーエンド暗号化とデータ最小化により、法的強制があってもSignalが提供できるのは「アカウント登録日時」と「最終接続日」の2点だけだと明記される。運営コストも公式ブログ（2023年11月）で開示されている。2023年時点の年額はストレージ130万ドル・サーバー290万ドル・帯域280万ドル・SMS認証約600万ドルで、インフラ全体で約1,400万ドル。人件費は約50人のフルタイムスタッフで約1,900万ドル。そのうえで、2025年には運営に年約5,000万ドルが必要になると見積もっている。
 :::
 
 :::pull
@@ -87,12 +96,16 @@ SignalのUXは「セキュアであることを意識させない」ことに向
 - **電話番号への依存を段階的に手放している**。ユーザーネーム機能の導入で、電話番号を知らせずに会話を始められるようになった。連絡先=電話帳という同期の簡単さと、番号という個人情報の露出のバランスを取り直している。
 - **メタデータ最小化の代償も見える**。既読やプロフィールの同期が競合よりも保守的に振る舞う場面があり、「持たない」設計は時に利便の遅れとして表面化する。
 
+:::fact
+2026年11月20日の公式ブログで、SignalはOSに組み込まれたAIエージェントから会話を守る対策を発表した。Help Net Securityによれば、iOS 27ではアプリ内のスクリーンショットを止めてSiriのAIにメッセージを読ませない設定「Block Siri AI」を加え、AndroidではGeminiなどのAIアシスタントが画面を読もうとすると「画面セキュリティ」を自動で有効にする。macOSでは確実に止める手段がOSから提供されていないとして、Siriの設定でSignalを除外するよう案内している。プレジデントのメレディス・ウィテカーは、こうした歯止めのないままOSに統合されたAIエージェントを、アプリの層でのプライバシーに対する「存亡に関わる脅威」と書いた。
+:::
+
 ## 技術構成
 
 ::techstack
 
 :::fact
-Signalの暗号プロトコルは2023年9月、鍵合意をPQXDHへ更新した。既存の楕円曲線X25519に耐量子のCRYSTALS-Kyberを重ね、「攻撃者は両方を破らない限り鍵を得られない」構成で、今のうちに暗号文を収集し将来の量子計算機で復号するHarvest Now, Decrypt Later攻撃に先回りした。2025年10月にはさらに、既存のDouble Ratchetと並行して耐量子のSparse Post-Quantum Ratchet（SPQR、鍵カプセル化はML-KEM 768）を動かし、両者の鍵を混ぜる「Triple Ratchet」の段階的な展開を公式ブログで発表した。最初の鍵合意だけでなく、会話の途中で鍵を更新し続ける部分まで耐量子化する。実装も公開されており、クライアント横断の暗号コアlibsignalはRust、サーバー実装Signal-ServerはJavaで、いずれも公式GitHubで確認できる。
+Signalの暗号プロトコルは2023年9月、鍵合意をPQXDHへ更新した。既存の楕円曲線X25519に耐量子のCRYSTALS-Kyberを重ね、「攻撃者は両方を破らない限り鍵を得られない」構成で、今のうちに暗号文を収集し将来の量子計算機で復号するHarvest Now, Decrypt Later攻撃に先回りした。2025年10月にはさらに、既存のDouble Ratchetと並行して耐量子のSparse Post-Quantum Ratchet（SPQR、鍵カプセル化はML-KEM 768）を動かし、両者の鍵を混ぜる「Triple Ratchet」の段階的な展開を公式ブログで発表した。2026年8月には、セーフティナンバーの照合に加えて、暗号化されたセッションに想定外の相手が入っていないかを確かめる「Automatic Key Verification」を導入している。最初の鍵合意だけでなく、会話の途中で鍵を更新し続ける部分まで耐量子化する。実装も公開されており、クライアント横断の暗号コアlibsignalはRust、サーバー実装Signal-ServerはJavaで、いずれも公式GitHubで確認できる。
 :::
 
 :::guess

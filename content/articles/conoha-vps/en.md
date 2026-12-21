@@ -6,7 +6,7 @@ lead: "\"Using the plugin will not change your ConoHa VPS byGMO charges\" — th
 category: dev-tool
 tags: [hosting, vps, small-business, api, mcp, ai-agent, security]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-13"
 expires:
   - date: "2027-02-20"
@@ -84,7 +84,7 @@ sources:
     accessedAt: "2026-10-13"
   - label: "ConoHa VPS official: Pricing and specifications (hourly billing, Matome-Toku, options)"
     url: "https://vps.conoha.jp/pricing/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-21"
   - label: "ConoHa VPS official: Happy Halloween campaign (until 16:00 on October 29, 2026; ended)"
     url: "https://vps.conoha.jp/campaign/special/"
     accessedAt: "2026-10-13"
@@ -188,7 +188,7 @@ According to GMO Internet's "History of the former companies" (the histories of 
 :::
 
 :::fact
-According to the pricing and specifications page (checked 2026-10-13, Matome-Toku prices rechecked 2026-11-02, tax included), the nine plans are 512 MB of memory (1 vCPU core, 30 GB SSD), 1 GB (2 cores), 2 GB (3 cores), 4 GB (4 cores), 12 GB (6 cores), 24 GB (8 cores), 48 GB (12 cores), 96 GB (24 cores) and 128 GB (40 cores); every plan from 1 GB up has a 100 GB SSD, and there is no setup fee. Hourly billing costs 1.3 yen an hour (512 MB), 1.9, 3.7, 6.6, 13.2, 24.2, 48.4, 96.8 and 129.8 yen (128 GB), and even a full month of use is never billed above 751, 1,065, 2,033, 3,608, 7,348, 14,300, 28,600, 53,900 and 72,600 yen a month. Matome-Toku is paid in advance as a lump sum for terms of 1, 3, 6, 12, 24 or 36 months, with no monthly installments and no mid-term cancellation. On a 36-month contract the monthly price is 326 yen (512 MB), 542, 903, 1,691, 3,192, 7,191, 18,491, 37,991 and 50,654 yen (128 GB), and on the November 2, 2026 price list the first-contract and renewal prices are the same. During the campaign that ran until 16:00 on October 29, 2026, the first term cost 293, 466, 677, 1,285, 2,553, 5,249, 13,313, 27,353 and 50,654 yen. Among the options, automatic backup starts at 363 yen a month for 100 GB, image saving is free up to 50 GB, object storage costs 545 yen a month per 100 GB, a load balancer 1,210 yen a month and an extra IP address 424 yen a month. The Managed Pack's reference prices start at 43,780 yen a month (tax included) for operations, maintenance and monitoring and at 132,000 yen a month (tax included) for design and build. The GPU server page lists a configuration with one NVIDIA L4 (24 GB of GPU memory) at 154.0 yen an hour (90,200 yen a month) with 20 vCPUs and 128 GB of memory, or 60.5 yen an hour (36,300 yen a month) with 4 vCPUs and 16 GB, and notes that use may require screening. According to the sign-up page, payment is by credit card or by the prepaid ConoHa Charge, which can be topped up with Amazon Pay, bank transfer, PayPal, convenience store payment or Pay-easy.
+According to the pricing and specifications page (checked 2026-10-13, Matome-Toku prices rechecked 2026-11-02 and 2026-12-21, tax included), the nine plans are 512 MB of memory (1 vCPU core, 30 GB SSD), 1 GB (2 cores), 2 GB (3 cores), 4 GB (4 cores), 12 GB (6 cores), 24 GB (8 cores), 48 GB (12 cores), 96 GB (24 cores) and 128 GB (40 cores); every plan from 1 GB up has a 100 GB SSD, and there is no setup fee. Hourly billing costs 1.3 yen an hour (512 MB), 1.9, 3.7, 6.6, 13.2, 24.2, 48.4, 96.8 and 129.8 yen (128 GB), and even a full month of use is never billed above 751, 1,065, 2,033, 3,608, 7,348, 14,300, 28,600, 53,900 and 72,600 yen a month. Matome-Toku is paid in advance as a lump sum for terms of 1, 3, 6, 12, 24 or 36 months, with no monthly installments and no mid-term cancellation. On a 36-month contract the monthly price is 326 yen (512 MB), 542, 903, 1,691, 3,192, 7,191, 18,491, 37,991 and 50,654 yen (128 GB), and on the November 2 and December 21, 2026 price lists the first-contract and renewal prices are the same (the hourly prices and monthly caps were also unchanged on December 21). During the campaign that ran until 16:00 on October 29, 2026, the first term cost 293, 466, 677, 1,285, 2,553, 5,249, 13,313, 27,353 and 50,654 yen. Among the options, automatic backup starts at 363 yen a month for 100 GB, image saving is free up to 50 GB, object storage costs 545 yen a month per 100 GB, a load balancer 1,210 yen a month and an extra IP address 424 yen a month. The Managed Pack's reference prices start at 43,780 yen a month (tax included) for operations, maintenance and monitoring and at 132,000 yen a month (tax included) for design and build. The GPU server page lists a configuration with one NVIDIA L4 (24 GB of GPU memory) at 154.0 yen an hour (90,200 yen a month) with 20 vCPUs and 128 GB of memory, or 60.5 yen an hour (36,300 yen a month) with 4 vCPUs and 16 GB, and notes that use may require screening. According to the sign-up page, payment is by credit card or by the prepaid ConoHa Charge, which can be topped up with Amazon Pay, bank transfer, PayPal, convenience store payment or Pay-easy.
 :::
 
 :::pull

@@ -5,24 +5,24 @@ lead: "TikTokとCapCutは、同じ会社が作った2つのアプリだ。それ
 slugA: "tiktok"
 slugB: "capcut"
 publishedAt: "2026-07-23"
-updatedAt: "2026-09-28"
+updatedAt: "2026-12-21"
 lastVerified: "2026-09-28"
 sources:
   - label: "ByteDance公式: 会社概要（TikTok・CapCut・TikTok Shopを含むプロダクト一覧）"
     url: "https://www.bytedance.com/en/"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "TikTok USDS Joint Venture公式サイト（米国事業専用合弁会社の役割）"
     url: "https://usdsjv.tiktok.com/"
     accessedAt: "2026-09-28"
   - label: "Wikipedia: TikTok（2025年米国再編の枠組みと出資比率の集約）"
     url: "https://en.wikipedia.org/wiki/TikTok"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Wikipedia: CapCut（国際版展開史・2025年1月の米国関連措置の集約）"
     url: "https://en.wikipedia.org/wiki/CapCut"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "TikTok公式ニュースルーム: TikTok USDS Joint Venture LLC設立の発表（保護措置の対象にCapCutとLemon8を含む・Oracleのクラウド環境）"
     url: "https://newsroom.tiktok.com/announcement-from-the-new-tiktok-usds-joint-venture-llc"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "TikTok USDS Joint Venture公式サイト: 会社案内（すべてのアプリケーションがOracleの環境内で動くという説明）"
     url: "https://usdsjv.tiktok.com/about"
     accessedAt: "2026-09-28"
@@ -33,7 +33,7 @@ sources:
 ## 機械比較が見落とすもの——親会社そのもの
 
 :::fact
-[TikTok](/ja/articles/tiktok)の記事のtechStackは「TikTok Ltd.（ByteDance子会社）」、[CapCut](/ja/articles/capcut)の記事のtechStackは「CapCut（ByteDance子会社）」と記載している。ByteDance公式サイトのプロダクト一覧には、TikTok・CapCut・TikTok Shopがいずれも自社製品として並んで掲載されている。
+[TikTok](/ja/articles/tiktok)の記事のtechStackは「TikTok Ltd.（ByteDance子会社）」、[CapCut](/ja/articles/capcut)の記事のtechStackは「CapCut（ByteDance子会社）」と記載している。当サイトが2026年9月28日に確認したByteDance公式サイトのプロダクト一覧には、TikTok・CapCut・TikTok Shopがいずれも自社製品として並んでいた。2026年12月21日に取得した公式サイトのトップページは個別の製品名を挙げていないが、TikTok公式ニュースルームの合弁会社の発表（2026年1月23日）は、保護措置の対象にCapCutとLemon8を含めている。
 :::
 
 両記事とも「ByteDance」は括弧内の注記として書かれており、当サイトの機械比較（techOverlap）は括弧内の文字列を技術トークンとして扱わない。結果、TikTokとCapCutという2つのアプリが最も明白に共有しているはずの「同じ親を持つ」という事実は、機械比較の結果には一切現れない。共有技術の欄に並ぶのは「TikTok USDS Joint Venture LLC」と「Oracle Cloud」の2件で、どちらも米国事業に限った話だ。ByteDanceの名前はそこに無い。

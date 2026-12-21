@@ -5,7 +5,7 @@ lead: "Both are places to write technical articles in Markdown, both let you pos
 slugA: "qiita"
 slugB: "zenn"
 publishedAt: "2026-10-06"
-updatedAt: "2026-10-20"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-06"
 sources:
   - label: "Qiita Inc.: Company profile"
@@ -62,6 +62,9 @@ sources:
   - label: "GitHub: zenn-dev/zenn-editor"
     url: "https://github.com/zenn-dev/zenn-editor"
     accessedAt: "2026-10-06"
+  - label: "What's New in Zenn (announcements, Japanese)"
+    url: "https://info.zenn.dev/"
+    accessedAt: "2026-12-21"
 ---
 
 [Qiita](/en/articles/qiita) and [Zenn](/en/articles/zenn) are usually mentioned together as the places where Japanese engineers write technical articles. Qiita launched in 2011; Zenn appeared as an indie project and was acquired by Classmethod in 2021. Laying the two dissections side by side, the difference shows up not in how they feel to write in or how they look, but in which direction the money flows.
@@ -138,6 +141,10 @@ According to the Qiita Blog (2026-01-28, updated April 23), Qiita said generativ
 
 :::guess
 Both have started responding to generative AI making articles easier to write, but they appear to be protecting different things. Qiita changed the rule for what rises to the top, protecting the quality of the venue for advertisers and readers. Zenn moved to reduce accidents in which writers publish keys by mistake, protecting the writers. That fits the difference between a business that sells the trustworthiness of a place and one built around transactions with writers.
+:::
+
+:::fact
+After this comparison was written, according to What's New in Zenn (checked December 21, 2026), Zenn introduced a system on December 9 that detects automated posting and asks for confirmation that a person is operating the account before an article or book suspected of being posted automatically is published. On October 20 it also released the Zenn Public API, with scrap posting and image upload from Zenn CLI.
 :::
 
 ## Writing tools

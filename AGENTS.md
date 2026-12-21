@@ -91,8 +91,8 @@ tech editorial (magazine-style) design.
   Fetch with `npm run og-cards` (scripts/fetch-og-cards.mjs) → commit the output. Re-run it when adding articles.
   Do not use OGP images for anything other than link previews, such as thumbnails or heroes.
 - Freshness: `lastVerified` (ISO date) is required. Always verify with web search and real observation (curl -sI etc.) when writing
-  (do not trust the LLM's training knowledge). `npm run freshness` lists articles whose lastVerified is over 90 days old —
-  run it in the weekly review, and re-verify overdue articles and update lastVerified, or make them candidates for periodic re-anatomy (定点観測).
+  (do not trust the LLM's training knowledge). `npm run freshness` lists articles, then comparisons, whose lastVerified is over 90 days old —
+  run it in the weekly review, and re-verify overdue articles and comparisons and update lastVerified, or make them candidates for periodic re-anatomy (定点観測).
 - Time-limited claims: when the body states something with an end date or a short life (a campaign price until a date, a
   monthly rate such as a service maintenance adjustment fee, a feature announced for "around October"), register it in the
   frontmatter of both ja.md and en.md (articles and comparisons) as `expires: [{ date: "YYYY-MM-DD", claim: "..." }]`.

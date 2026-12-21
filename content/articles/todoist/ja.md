@@ -6,8 +6,8 @@ lead: "Todoistの入力欄に、タスク名と一緒に「every other Tuesday�
 category: productivity
 tags: [task-management, productivity, sync-engine, python, voice-ai]
 publishedAt: "2026-09-28"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.todoist.com/"
 # Affiliate link placeholder: the owner must join the Todoist affiliate program
 # (https://www.todoist.com/channelpartners, run on PartnerStack) before enabling this block.
@@ -90,7 +90,7 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Todoist公式: About us（創業者・108人・38か国・2011年からのリモート）"
     url: "https://www.todoist.com/about-us"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Todoist公式: Channel Partners（最大25%・PartnerStack・VC資金なしの成長）"
     url: "https://www.todoist.com/channelpartners"
     accessedAt: "2026-09-28"
@@ -99,7 +99,7 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Todoist公式: 料金ページ"
     url: "https://www.todoist.com/pricing"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Todoist Help: Quick Addの使い方（#・%・p1〜p3・自然文の日付）"
     url: "https://www.todoist.com/help/articles/use-task-quick-add-in-todoist-va4Lhpzz"
     accessedAt: "2026-09-28"
@@ -217,7 +217,7 @@ Rambleの音声を端末から直接Googleに送らず、いったんDoistのバ
 Todoistの収益は、個人向けのProと、チーム向けのBusinessのサブスクリプションでできている。無料のBeginnerで使い始めてもらい、使い込んだ人を有料に移す、典型的なフリーミアムだ。
 
 :::fact
-公式の料金ページ（2026年9月28日に日本から閲覧）によれば、Proは年払いで1人あたり月672円（年8,064円）、月払いで月894円。Businessは年払いで1人あたり月960円（年11,520円）に税、月払いで月1,280円。米ドル表示では、Proが年払いで月5ドル（年60ドル）・月払いで月7ドル、Businessが年払いで月8ドル（年96ドル）・月払いで月10ドル。Proはプロジェクト300個とカレンダー表示・所要時間・フィルター150個・活動履歴の全期間・AIの「Task Assist」・Rambleの無制限利用を含む。Businessはチームの共有ワークスペース、最大500のチームプロジェクト、最大1,000人のメンバーとゲスト、役割と権限、請求の一元化を加え、SOC 2 Type IIに準拠している。
+公式の料金ページ（2026年9月28日に日本から閲覧）によれば、Proは年払いで1人あたり月672円（年8,064円）、月払いで月894円。Businessは年払いで1人あたり月960円（年11,520円）に税、月払いで月1,280円。米ドル表示では、Proが年払いで月5ドル（年60ドル）・月払いで月7ドル、Businessが年払いで月8ドル（年96ドル）・月払いで月10ドルで、2026年12月21日の再確認でも変わっていない。無料のBeginnerプランでも、AIによるタスク入力を月10回まで使える。Proはプロジェクト300個とカレンダー表示・所要時間・フィルター150個・活動履歴の全期間・AIの「Task Assist」・Rambleの無制限利用を含む。Businessはチームの共有ワークスペース、最大500のチームプロジェクト、最大1,000人のメンバーとゲスト、役割と権限、請求の一元化を加え、SOC 2 Type IIに準拠している。
 :::
 
 :::fact

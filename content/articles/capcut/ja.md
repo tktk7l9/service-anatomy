@@ -6,8 +6,8 @@ lead: "CapCutで作った動画は、TikTokに投稿されるとは限らない�
 category: consumer-app
 tags: [video-editing, mobile-app, ai-tools, bytedance, creator-tools]
 publishedAt: "2026-07-23"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.capcut.com/"
 vendor: "ByteDance Ltd."
 origin: "CN"
@@ -67,6 +67,12 @@ sources:
   - label: "報道 Newsweek: CapCutの有料プラン値上げ（2026年2月17日付・年額の変化）"
     url: "https://www.newsweek.com/app-used-millions-nearly-doubles-subscription-price-overnight-11535999"
     accessedAt: "2026-09-28"
+  - label: "CapCut公式ニュースルーム: CapCut World LA（2026-10-26・利用者7億人超・ChatGPTプラグインの予告）"
+    url: "https://www.capcut.com/newsroom/capcut-world-la"
+    accessedAt: "2026-12-21"
+  - label: "報道 South China Morning Post: CapCutのChatGPTプラグイン公開（2026-12-01）"
+    url: "https://www.scmp.com/tech/article/3376451/bytedances-capcut-lands-chatgpt-chinese-ai-firms-press-advantage-video"
+    accessedAt: "2026-12-21"
 ---
 
 ## サービス解説
@@ -75,6 +81,10 @@ CapCutはByteDanceが開発する動画編集アプリだ。Wikipediaの集約�
 
 :::fact
 Wikipediaの集約情報によれば、2022年に月間アクティブユーザー2億人へ到達し、2023年3月には米国での最ダウンロードアプリ2位（Wall Street Journal報道）、2025年1月にはGoogle Playだけで累計10億ダウンロードを超えたとされる。CapCut公式サイトでは、AI画像編集（背景除去・解像度向上）・AI動画編集（トリミング・トランジション・字幕）・テキスト音声変換・87万点超のテンプレートライブラリを備えると説明されている。2025年1月には米国でTikTokと共に一時的にサービス停止措置を受け、同月中に復旧、2月13日にアプリストアでの提供が完全復旧したとWikipediaは伝えている。
+:::
+
+:::fact
+CapCut公式ニュースルーム（2026年10月26日）によれば、CapCutの利用者は170超の市場・30言語で7億人を超える。同じ発表で、ChatGPTの中でアイデアを下書きし、CapCutで最初の編集を組み立て、会話で仕上げる「ChatGPTプラグイン」を数か月以内に出すと予告した。South China Morning Post（2026年12月1日）は、このプラグインが同週の月曜日に公開され、ChatGPTの中から会話の指示で動画を生成・編集できるようになったと報じている。編集エンジンの出口を、他社のSNSだけでなく他社のAIアシスタントにまで広げた形だ。
 :::
 
 :::pull

@@ -6,15 +6,15 @@ lead: "NordVPNの更新料金は、製品サイトではなく、アカウント
 category: consumer-app
 tags: [vpn, privacy, security, subscription]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-02"
 expires:
   - date: "2026-12-31"
     claim: "Nord Accountの更新料金のページ（最終更新2026-06-10）の日本の行の年額（Basic 21,960円、Standard 23,640円、Plus 28,320円、Complete 34,680円、Ultra 42,720円、Complete Max 45,960円、専用IP 12,840円など）。2026-11-02の観測"
-  - date: "2026-12-31"
-    claim: "日本のApp Storeのアプリ内課金の表示（12か月のプランが9,300円と11,800円、1か月のプランが1,350円と2,100円）。2026-11-02の観測"
-  - date: "2026-12-31"
-    claim: "ヘルプセンターの7日間の無料トライアルの対象（日本を含む15か国、Prime・Ultimate Max・Ultra・Complete Maxの1年・2年プラン）と、nordvpn.comが当サイトのリクエストをCloudflareのチャレンジで拒否しているという2026-11-02の観測"
+  - date: "2027-01-31"
+    claim: "日本のApp Storeのアプリ内課金の表示（12か月のプランが9,300円と11,800円、1か月のプランが1,350円と2,100円）。2026-11-02の観測、2026-12-21にも同じ"
+  - date: "2027-01-31"
+    claim: "ヘルプセンターの7日間の無料トライアルの対象（日本を含む15か国、Prime・Ultimate Max・Ultra・Complete Maxの1年・2年プラン。2026-12-21にも同じ）と、nordvpn.comが当サイトのリクエストをCloudflareのチャレンジで拒否しているという2026-11-02の観測"
 serviceUrl: "https://nordvpn.com/"
 # Affiliate link placeholder: NordVPN runs an in-house affiliate program (terms checked 2026-11-02 at
 # https://affiliates.nordvpn.com/terms; apply via https://affiliates.nordvpn.com/users/signup/). Commission
@@ -303,7 +303,7 @@ NordVPNの技術の見せ方は、独自の新プロトコルで差をつける�
 | NordLocker 500GB | 9,480円 | 790円 |
 
 :::fact
-一方、日本のApp Store（2026-11-02確認）のアプリ内課金の一覧には、12か月のプランが11,800円と9,300円、1か月のプランが2,100円と1,350円、「Basic」の名前の付いた12か月が11,800円、1か月が2,100円と並ぶ。ページはどの額がどの条件のものかを示さない。利用規約は、紹介の段階の価格は最初の期間に限られ、料金は変更でき、変更は次の更新から効き、事前に通知すると書く。更新料金のページは、「初回の購入には最初の期間の割引が含まれることがあり、節約額は現在の更新価格と比べたもの」と説明する。
+一方、日本のApp Store（2026-11-02確認、2026-12-21にも同じ）のアプリ内課金の一覧には、12か月のプランが11,800円と9,300円、1か月のプランが2,100円と1,350円、「Basic」の名前の付いた12か月が11,800円、1か月が2,100円と並ぶ。ページはどの額がどの条件のものかを示さない。利用規約は、紹介の段階の価格は最初の期間に限られ、料金は変更でき、変更は次の更新から効き、事前に通知すると書く。更新料金のページは、「初回の購入には最初の期間の割引が含まれることがあり、節約額は現在の更新価格と比べたもの」と説明する。
 :::
 
 :::guess

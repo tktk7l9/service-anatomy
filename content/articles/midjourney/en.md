@@ -6,8 +6,8 @@ lead: "Most startups build an app first. Midjourney skipped that step — it tur
 category: ai-tool
 tags: [image-generation, ai, discord, bootstrapped, indie-dev]
 publishedAt: "2026-07-20"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.midjourney.com/"
 vendor: "Midjourney, Inc."
 origin: "US"
@@ -38,11 +38,20 @@ techStack:
     confidence: likely
     evidence: "Our HTTP header observation (server: cloudflare, 2026-07-20; a bot-mitigation challenge page was triggered); no official documentation found"
   - layer: "Image generation model"
-    name: "Midjourney V8.1"
+    name: "Midjourney V9"
     confidence: confirmed
-    evidence: "Official update (June 11, 2026) states V8.1 is now the default model, replacing V7. The V8 alpha shipped March 17, 2026 (official update)"
-    evidenceUrl: "https://updates.midjourney.com/v8-1-is-now-the-default-model/"
+    evidence: "Published as an official update (Version 9, December 11, 2026); its content was confirmed through The Decoder's report, which says V9 became the default for all users with V8.2 still selectable. V8.1 had become the default, replacing V7, on June 11, 2026 (official update)"
+    evidenceUrl: "https://www.midjourney.com/updates/version-9"
 sources:
+  - label: "Midjourney official update: Version 9 (2026-12-11)"
+    url: "https://www.midjourney.com/updates/version-9"
+    accessedAt: "2026-12-21"
+  - label: "The Decoder: Midjourney is back with a major V9 update (2026-12-11)"
+    url: "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/"
+    accessedAt: "2026-12-21"
+  - label: "Midjourney official update: Version 8.2 (2026-07-24)"
+    url: "https://updates.midjourney.com/version-8-2/"
+    accessedAt: "2026-12-21"
   - label: "Forbes: interview with Midjourney founder David Holz (2022-09 — the 2M Discord figure)"
     url: "https://www.forbes.com/sites/robsalkowitz/2022/09/16/midjourney-founder-david-holz-on-the-impact-of-ai-on-art-imagination-and-the-creative-economy/"
     accessedAt: "2026-07-20"
@@ -93,7 +102,7 @@ Midjourney's UX is defined above all by being built atop a "borrowed UI" — Dis
 ::techstack
 
 :::fact
-Per the official Google Cloud press release (March 2023), Midjourney trained its fourth-generation model on Google Cloud TPUs (Tensor Processing Units), while rendering generated images (inference) on GPU VMs equipped with NVIDIA GPUs — a two-tier infrastructure. Distribution has centered on a Discord bot since founding, at a scale Holz himself has publicly confirmed. The company's own web interface reportedly moved from a late-2023 alpha to general availability in August 2024, per multiple outlets. The model has kept advancing: per official updates, the V8 alpha shipped on March 17, 2026 (roughly 5x faster generation, with an HD mode rendering natively at 2K), and V8.1 became the default model, replacing V7, on June 11, 2026.
+Per the official Google Cloud press release (March 2023), Midjourney trained its fourth-generation model on Google Cloud TPUs (Tensor Processing Units), while rendering generated images (inference) on GPU VMs equipped with NVIDIA GPUs — a two-tier infrastructure. Distribution has centered on a Discord bot since founding, at a scale Holz himself has publicly confirmed. The company's own web interface reportedly moved from a late-2023 alpha to general availability in August 2024, per multiple outlets. The model has kept advancing: per official updates, the V8 alpha shipped on March 17, 2026 (roughly 5x faster generation, with an HD mode rendering natively at 2K), and V8.1 became the default model, replacing V7, on June 11, 2026. V8.2 followed in July (official update), and on December 11 V9 became the default for all users. According to The Decoder, V9 handles longer, more complex prompts and can render paragraphs of text and simple diagrams, adds a "Thinking" mode for demanding instructions, an editing model that keeps faces and characters consistent, and a 4K upscaler replacing the 2K one, and users can switch back to V8.2 at any time.
 :::
 
 :::guess

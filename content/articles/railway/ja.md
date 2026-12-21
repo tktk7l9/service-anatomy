@@ -6,8 +6,8 @@ lead: "「Googleは信頼できる計算資源を置く場所ではない」—�
 category: dev-tool
 tags: [paas, hosting, bare-metal, rust, indie-dev]
 publishedAt: "2026-09-28"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://railway.com/"
 # Affiliate link placeholder: the owner must join the Railway affiliate program
 # (https://railway.com/affiliate-program — the referral link is issued from the workspace
@@ -89,12 +89,24 @@ sources:
   - label: "Railway公式ブログ: Incident Report: May 19, 2026 - GCP Account Suspension"
     url: "https://blog.railway.com/p/incident-report-may-19-2026-gcp-account-outage"
     accessedAt: "2026-09-28"
+  - label: "Railway公式ブログ: Preliminary Report: Oct 21st Security Incident（2026-10-22）"
+    url: "https://blog.railway.com/p/preliminary-report-october-security-incident"
+    accessedAt: "2026-12-21"
+  - label: "Railway公式ブログ: Bulletin: Compensation for unauthorized AI usage（2026-11-12）"
+    url: "https://blog.railway.com/p/bulletin-compensation"
+    accessedAt: "2026-12-21"
+  - label: "CSO Online: Railwayの侵害で74万ドル分のAI不正利用、Railwayが負担（2026-11-11）"
+    url: "https://www.csoonline.com/article/4247578/hackers-stole-ai-credentials-to-get-740000-in-free-compute-railway-picked-up-the-bill.html"
+    accessedAt: "2026-12-21"
+  - label: "Railway公式ブログ（記事一覧: Railway Websites・Sandboxes ほか 2026年12月の発表）"
+    url: "https://blog.railway.com/"
+    accessedAt: "2026-12-21"
   - label: "Railway公式ブログ: How to build a 30M RPS CDN in 30 days with Rust and WASM（2026-06-04）"
     url: "https://blog.railway.com/p/railway-cdn"
     accessedAt: "2026-09-28"
   - label: "Railway公式: 料金ページ"
     url: "https://railway.com/pricing"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Railway公式ドキュメント: Regions"
     url: "https://docs.railway.com/deployments/regions.md"
     accessedAt: "2026-09-28"
@@ -137,7 +149,7 @@ sources:
 Railwayは、GitHubのリポジトリ・手元のディレクトリ・Dockerイメージから、Webアプリ・API・メッセージキュー・データベース・定期実行ジョブを立ち上げられる開発者向けクラウドだ。公式ドキュメントによれば、同じプロジェクト内のサービスは自動で非公開ネットワークにつながり、プロジェクトの既定の画面「キャンバス」からサービスと環境を管理する。
 
 :::fact
-公式ブログによれば、Railwayは2026年1月22日にシリーズBで1億ドルを調達した。SiliconANGLEによれば、主導はTQ Venturesで、FPV Ventures・Redpoint・Unusual Venturesが参加し、率いるのは創業者兼CEOのJake Cooper。公式ブログは当時の利用者を「200万人、なお増加中」、顧客を「個人商店からFortune 500まで数万社」と書く。2026年5月20日に公開されたLatent Spaceのインタビューで、Cooperは「いまは35人。とても小さい」と述べ、聞き手の「すでに300万人を支えているのか」という問いに「週10万人ずつ増えている」と答えている。
+公式ブログによれば、Railwayは2026年1月22日にシリーズBで1億ドルを調達した。SiliconANGLEによれば、主導はTQ Venturesで、FPV Ventures・Redpoint・Unusual Venturesが参加し、率いるのは創業者兼CEOのJake Cooper。公式ブログは当時の利用者を「200万人、なお増加中」、顧客を「個人商店からFortune 500まで数万社」と書く。2026年5月20日に公開されたLatent Spaceのインタビューで、Cooperは「いまは35人。とても小さい」と述べ、聞き手の「すでに300万人を支えているのか」という問いに「週10万人ずつ増えている」と答えている。2026年10月の公式の事故報告は、既存の利用者を「500万人」と書いている。
 :::
 
 :::fact
@@ -181,6 +193,10 @@ RailwayのUXは「設定ファイルを書かせない」ことと「全体を1�
 公式の障害報告によれば、2026年5月19日22時10分（UTC）に監視がAPIの異常を検知し、原因はGoogle Cloudが自動処理でRailwayの本番アカウントを誤って停止したことだった。ダッシュボード・API・コントロールプレーン・データベース・Google Cloud上の計算資源が止まった。Railway MetalとAWSのバースト環境の上のワークロードは動いていたが、エッジのプロキシが経路表をGoogle Cloud上のコントロールプレーンAPIから受け取っていたため、キャッシュが切れると全地域で404を返すようになった。完全な解決は翌20日7時58分（UTC）。再発防止として、ネットワークのコントロールプレーンからGoogle Cloudへの強い依存をすぐに外し、データベースのシャードをAWSとMetalにまたがらせるとし、Google Cloudはデータプレーンの主経路から外して副系・フェイルオーバー専用にする計画だと書いている。
 :::
 
+:::fact
+2026年10月には、障害ではなく侵害が起きた。公式の速報によれば、10月20日13時58分（UTC）に異常な遅延の通知から対応が始まり、攻撃者はビルド基盤で権限の昇格を試み、CI用の認証情報を手に入れて、追加のAPIアクセスを含む成果物を復号した。暗号化して保存していた利用者の環境変数の一部が復号され、その可能性があるのは最大で全ワークスペースの1.85%（約10万）とされる。攻撃者を締め出したのは21日9時25分（UTC）で、その間ビルドとデプロイは止まったが、動いているサービスは止まらなかった。CSO Onlineによれば、盗まれたAIプロバイダーのキーで少なくとも約74万ドル分のトークンが不正に使われた。Railwayは11月12日、プロバイダーが返金しない分も自社で負担すると発表している。対策として、侵害された社内ツールの停止と全キーの再発行、ビルド環境の単一テナント化の前倒し、アプリ権限の一括取り消し機能の追加を挙げている。
+:::
+
 :::guess
 この障害は「自前化の途中」が最も脆いことを示しているとみられる。計算資源の大半を自社ラックに移しても、経路表を配る中枢が1社のクラウドに残っていれば、その1社のアカウント停止だけで全体が止まる。Railwayが障害の翌月に自社CDNの記事を出し、コントロールプレーンの切り離しを約束したのは、残った依存を順に潰していく計画の一部と読める。当サイトの観測（2026-09-28）では、railway.comとドキュメントは自社のHikari（拠点名 hnd1。羽田の空港コードから東京とみられる）が応答し、公開APIの backboard.railway.com はCloudflareの後ろにあった。どの部分をどこまで自前に寄せるかは、まだ移行の途中にあると推測される。
 :::
@@ -190,7 +206,7 @@ RailwayのUXは「設定ファイルを書かせない」ことと「全体を1�
 Railwayの収益は、月額の最低料金と、実際に使った計算資源の秒単位の従量課金の二本立てだ。
 
 :::fact
-料金ページによれば、30日間5ドル分のクレジットが付く無料トライアルのあと、無料プラン（月1ドル分）、Hobby（月5ドルで5ドル分の利用込み）、Pro（月20ドルで20ドル分込み）、個別見積もりのEnterpriseがある。従量単価はvCPUが1秒あたり0.00000772ドル（30日換算でおよそ20ドル）、メモリが1GBあたり1秒0.00000386ドル（同およそ10ドル）、ボリュームが1GBあたり1秒0.00000006ドル（同およそ0.15ドル）、外向き通信が1GBあたり0.05ドル。
+料金ページによれば、無料プラン（最初の30日は上限を緩めたトライアルで5ドル分、その後は毎月5ドル分のクレジット。使われていないサービスは休止し、リクエストで起きる）、Hobby（月5ドルで5ドル分の利用込み）、Pro（月20ドルで20ドル分込み）、個別見積もりのEnterpriseがある（2026年12月21日確認。9月28日の確認時、無料プランは月1ドル分だった）。従量単価はvCPUが1秒あたり0.00000772ドル（30日換算でおよそ20ドル）、メモリが1GBあたり1秒0.00000386ドル（同およそ10ドル）、ボリュームが1GBあたり1秒0.00000006ドル（同およそ0.15ドル）、外向き通信が1GBあたり0.05ドル、オブジェクトストレージが1GBあたり月0.015ドル（外向き通信は無料）。静的サイトはどのプランでも無料で、自社のCDNから配信する。公式ブログによれば、2026年12月10日にこの静的サイトの無料ホスティング「Railway Websites」を、翌11日にAIエージェントの作業用のLinux VM「Sandboxes」を発表した。
 :::
 
 :::fact
@@ -202,7 +218,7 @@ Latent SpaceのインタビューでCooperは、無料枠が中心だった時�
 :::
 
 :::guess
-PaaSは本来、クラウドから借りた資源に手数料を乗せて売る商売で、原価の大半は他社の請求書に書かれている。Railwayはその原価を自社ラックに置き換えることで、秒単位で細かく売っても利幅が残る構造を作ろうとしているとみられる。アフィリエイトとテンプレート還元は、どちらも「利用量に比例して払う」形で、紹介者やテンプレート作者を利用拡大の担い手にする仕組みと読める。35人という少人数で週10万人の登録をさばくには、広告より開発者自身の発信とテンプレートに集客を任せるほうが合理的だと推測される。ただし2026年5月の障害で、原価だけでなく信頼性も自分で背負うことになった。どこまでを自前で持ち、どこを他社に残すかの線引きが、今後の評価を左右するとみられる。
+PaaSは本来、クラウドから借りた資源に手数料を乗せて売る商売で、原価の大半は他社の請求書に書かれている。Railwayはその原価を自社ラックに置き換えることで、秒単位で細かく売っても利幅が残る構造を作ろうとしているとみられる。アフィリエイトとテンプレート還元は、どちらも「利用量に比例して払う」形で、紹介者やテンプレート作者を利用拡大の担い手にする仕組みと読める。35人という少人数で週10万人の登録をさばくには、広告より開発者自身の発信とテンプレートに集客を任せるほうが合理的だと推測される。ただし2026年5月の障害で、原価だけでなく信頼性も自分で背負うことになり、10月の侵害では利用者の秘密情報の保護と、その漏えいで生じたAIの不正利用分の補償まで負うことになった。どこまでを自前で持ち、どこを他社に残すかの線引きが、今後の評価を左右するとみられる。
 :::
 
 「コードを置けば動く」の裏側で、Railwayはラックの電源の2系統化から、CDNの無停止更新、コントロールプレーンの多重化まで、クラウド事業者の仕事を1つずつ引き受けてきた。借り物の土台を降りた35人のPaaSが、その重さに見合う原価と信頼を手にできるか——開発者向けクラウドの次の形を占う試金石になりそうだ。

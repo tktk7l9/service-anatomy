@@ -6,7 +6,7 @@ lead: "\"We are in a situation where inventory of the 'Ishikari region 32GB Linu
 category: dev-tool
 tags: [hosting, vps, small-business, api, security, data-center, ai]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-13"
 expires:
   - date: "2027-01-31"
@@ -85,7 +85,7 @@ sources:
     accessedAt: "2026-10-13"
   - label: "Sakura VPS official: Pricing and specifications"
     url: "https://vps.sakura.ad.jp/specification/"
-    accessedAt: "2026-10-13"
+    accessedAt: "2026-12-21"
   - label: "Sakura VPS official: Features"
     url: "https://vps.sakura.ad.jp/feature/"
     accessedAt: "2026-10-13"
@@ -238,7 +238,7 @@ The pricing and specifications page (checked 2026-10-13) says servers can be pla
 | 16G (8 cores, 800 GB) | 13,200 yen | 14,300 yen | 15,400 yen | +16.7% |
 | 32G (10 cores, 1,600 GB) | 26,400 yen | 28,600 yen | 30,800 yen | +16.7% |
 
-The amounts in the table come from the pricing and specifications page (checked 2026-10-13). Osaka costs 4.4% to 8.3% more than Ishikari (this site's calculation). Paying 12 months upfront, the 32G plan costs 290,400 yen a year in Ishikari and 338,800 yen in Tokyo (pricing and specifications page), a difference of 48,400 yen (this site's calculation).
+The amounts in the table come from the pricing and specifications page (checked 2026-10-13; rechecked on 2026-12-21, unchanged for every plan and region on monthly billing). Osaka costs 4.4% to 8.3% more than Ishikari (this site's calculation). Paying 12 months upfront, the 32G plan costs 290,400 yen a year in Ishikari and 338,800 yen in Tokyo (pricing and specifications page), a difference of 48,400 yen (this site's calculation).
 
 :::guess
 Pricing in which the gap with Tokyo widens for larger plans, consistently in yen and step by step in percentage terms, from 8.6% to roughly 12.5% and then 16.7%, appears to pass differences in data center costs such as power, cooling and land onto the price tag in proportion to the resources used. If demand for large plans gathers in the cheapest region, inventory runs down in Ishikari first, and that the first plan to run tight was the most expensive one, 32 GB, followed by the plans from 4 GB to 16 GB, reads as a sign of this. Because scale-up cannot cross regions, users who started small in Ishikari may be unable to move to a plan of 4 GB or more until inventory returns. Given the explanation of "equipment procurement and other factors" and the company's investment during the same period in infrastructure reinforcement at the Ishikari data center and in the latest GPUs, procuring general-purpose servers is presumably also taking time. An official column recommending that backups of servers in Tokyo be placed in Osaka or Ishikari presumably serves not only as preparation for failures but also to spread demand across regions.

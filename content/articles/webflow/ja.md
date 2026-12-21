@@ -6,8 +6,8 @@ lead: "2024年10月、Webflowはアニメーションライブラリの定番GSA
 category: saas
 tags: [website-builder, no-code, design-tool, cloudflare, hosting]
 publishedAt: "2026-09-28"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://webflow.com/"
 # Affiliate link placeholder: the owner must apply to the Webflow Affiliate Program
 # (https://webflow.com/solutions/affiliates, managed on PartnerStack) before enabling this block.
@@ -65,7 +65,7 @@ techStack:
 sources:
   - label: "Webflow公式: About（創業年・ユーザー数・従業員数・累計調達額・経営陣）"
     url: "https://webflow.com/about"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "PR Newswire: WebflowがYC Continuity主導で1.2億ドルのシリーズCを調達、評価額40億ドル（2022-03-16）"
     url: "https://www.prnewswire.com/news-releases/webflow-raises-120m-series-c-at-4b-valuation-led-by-yc-continuity-301503860.html"
     accessedAt: "2026-09-28"
@@ -89,7 +89,7 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Webflow公式: Plans & pricing"
     url: "https://webflow.com/pricing"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Webflow公式ブログ（エンジニアリング）: Codemodsと大規模リファクタリング"
     url: "https://webflow.com/blog/codemods-and-large-scale-refactors-at-webflow"
     accessedAt: "2026-09-28"
@@ -108,6 +108,9 @@ sources:
   - label: "Webflow公式: Webflow Affiliate Program"
     url: "https://webflow.com/solutions/affiliates"
     accessedAt: "2026-09-28"
+  - label: "Webflow公式ブログ: Webflow Conf 2026の主な発表（2026-09）"
+    url: "https://webflow.com/blog/webflow-conf-2026-announcements"
+    accessedAt: "2026-12-21"
 ---
 
 Webflowの編集画面を開くと、パネルに並ぶのはflexbox、grid、margin、paddingといったCSSの言葉だ。コードは書かないが、CSSの考え方からは逃がしてくれない。多くのサイトビルダーが「Webを知らなくても作れる」方向を目指すなかで、Webflowは「Webを知っている人が、手でコードを書かずに作れる」方向に進んだ。その会社がいま、アニメーションライブラリを買って無料にし、Cloudflareの上でアプリまで動かし始めている。
@@ -117,11 +120,11 @@ Webflowの編集画面を開くと、パネルに並ぶのはflexbox、grid、ma
 Webflowは、デザイナーやマーケターがビジュアル操作でWebサイトを組み、CMS・ホスティング・SEOまでを一つの場所で管理するためのWeb制作プラットフォームだ。非上場のため売上は開示されていないが、資金調達や公式サイトの数字から規模は追える。
 
 :::fact
-公式サイトによれば、Webflowは2013年創業で、ユーザーは350万、従業員は25ヶ国に900人超、累計調達額は3.35億ドル。共同創業者はVlad Magdalin、Sergie Magdalin、Bryant Chouの3人で、CEOはLinda Tong。2022年3月16日のプレスリリースによれば、Y CombinatorのContinuityファンド主導で1.2億ドルのシリーズCを評価額40億ドルで調達した。この時点で年間経常収益（ARR）は1億ドル規模、顧客は20万で、Webflowでホストされたサイトへの訪問は月100億を超え、エンタープライズ向け製品は前年比6倍に伸びていた。
+公式サイトによれば、Webflowは2013年創業で、累計調達額は3.35億ドル。2026年9月28日の確認時、公式サイトはユーザーを350万、従業員を25ヶ国に900人超としていたが、12月21日の確認では、Webflowを使う組織を30万、社員が働く国を18ヶ国と示す表記に変わっていた。共同創業者はVlad Magdalin、Sergie Magdalin、Bryant Chouの3人で、CEOはLinda Tong。2022年3月16日のプレスリリースによれば、Y CombinatorのContinuityファンド主導で1.2億ドルのシリーズCを評価額40億ドルで調達した。この時点で年間経常収益（ARR）は1億ドル規模、顧客は20万で、Webflowでホストされたサイトへの訪問は月100億を超え、エンタープライズ向け製品は前年比6倍に伸びていた。
 :::
 
 :::fact
-2024年6月17日のプレスリリースによれば、それまで2年間President兼COOを務めたLinda TongがCEOに就き、共同創業者のVlad Magdalinは取締役会長を続けながらChief Innovation Officerに移った。同年10月15日のプレスリリースでは、自らを「Website Experience Platform（WXP）」と名乗り直し、AIアシスタントとAI Optimizeを発表するとともに、アニメーションライブラリGSAPの開発元GreenSockの事業を買収した。同じリリースは、同年4月にAIでサイトを訪問者ごとに出し分けるIntellimizeを買収したこと、顧客が30万、認定パートナーが1,300超であることにも触れている。
+2024年6月17日のプレスリリースによれば、それまで2年間President兼COOを務めたLinda TongがCEOに就き、共同創業者のVlad Magdalinは取締役会長を続けながらChief Innovation Officerに移った。同年10月15日のプレスリリースでは、自らを「Website Experience Platform（WXP）」と名乗り直し、AIアシスタントとAI Optimizeを発表するとともに、アニメーションライブラリGSAPの開発元GreenSockの事業を買収した。同じリリースは、同年4月にAIでサイトを訪問者ごとに出し分けるIntellimizeを買収したこと、顧客が30万、認定パートナーが1,300超であることにも触れている。2026年9月のWebflow Conf 2026では、コードベースとマーケティングツールを一つの環境につないでエージェントと画面操作の両方で開発する「Source by Webflow」（限定的な研究プレビュー）や、ブリーフからランディングページと広告を作る「Campaigns」、サイト全体を枝分かれさせて大きな公開を準備する「Releases」、キャンバス上でエージェントの作業を見せる「Agent Presence」など、AIエージェントを前提にした機能を並べた（公式ブログ）。
 :::
 
 :::fact

@@ -6,8 +6,8 @@ lead: "Proton's official blog describes the company this way: it depends on no v
 category: consumer-app
 tags: [privacy, email, vpn, end-to-end-encryption, open-source, security]
 publishedAt: "2026-09-28"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://proton.me/"
 # Affiliate link placeholder: the owner must join the Proton Partners Program
 # (https://proton.me/partners/affiliates) before enabling this block.
@@ -86,15 +86,21 @@ sources:
   - label: "heise online: Proton relocates parts of its infrastructure from Switzerland over surveillance plans (2025-08-16)"
     url: "https://www.heise.de/en/news/Surveillance-Proton-relocates-parts-of-its-infrastructure-from-Switzerland-10538664.html"
     accessedAt: "2026-09-28"
+  - label: "inside-it.ch: VÜPF revision goes to a second consultation (2026-02-11)"
+    url: "https://www.inside-it.ch/vuepf-revision-muss-strafrunde-drehen-20260211"
+    accessedAt: "2026-12-21"
+  - label: "Republik: on the confidential revised draft of the VÜPF revision (2026-05-07)"
+    url: "https://www.republik.ch/2026/05/07/geheimer-ueberwachungsentwurf-der-bundesrat-hat-nichts-gelernt"
+    accessedAt: "2026-12-21"
   - label: "Proton support: Proton plans and pricing"
     url: "https://proton.me/support/proton-plans"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Proton VPN: Pricing"
     url: "https://protonvpn.com/pricing"
     accessedAt: "2026-09-28"
   - label: "Proton VPN: Free VPN"
     url: "https://protonvpn.com/free-vpn"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Proton VPN support: Secure Core"
     url: "https://protonvpn.com/support/secure-core-vpn"
     accessedAt: "2026-09-28"
@@ -124,7 +130,7 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Proton: Proton Partners Program (affiliates)"
     url: "https://proton.me/partners/affiliates"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Proton support: Referral program"
     url: "https://proton.me/support/referral-program"
     accessedAt: "2026-09-28"
@@ -183,6 +189,10 @@ The official blog post "Sustaining Proton's mission over time" says Proton owns 
 According to heise online, a proposed revision of Switzerland's surveillance ordinance (VÜPF) would require online services with 5,000 or more users to identify their users and to store metadata such as IP addresses for six months. In August 2025 Proton confirmed that, citing this legal uncertainty, it had begun moving the majority of its physical infrastructure out of Switzerland, placing the servers of its AI assistant Lumo in Germany and also building sites in Norway. At the same time, the company said that "investing in Europe does not mean leaving Switzerland."
 :::
 
+:::fact
+Since then, a motion asking the government to rework the revision and consult again passed the Council of States in December 2025 and the National Council in March 2026. In February 2026 the Federal Council decided not to withdraw the revision but to send it to a second consultation after an external assessment of its impact on companies (inside-it.ch). According to Republik in May 2026, a confidential revised draft shown to some IT companies raised the threshold for the obligations from 5,000 users to more than 100,000 and left end-to-end encryption untouched, while keeping user identification and the retention of usage data. Proton's head of communications called it "unacceptable," and CEO Andy Yen said Proton would move its headquarters abroad if the revision took effect unchanged, adding that it had already invested 90 million Swiss francs in data centers in Germany and Norway. As of December 21, 2026, we have not been able to confirm a final version of the revision.
+:::
+
 :::guess
 Proton appears to maintain OpenPGP.js and GopenPGP itself so as not to leave the interoperability of encrypted email to the priorities of someone else's library. PGP is a standard that lets encrypted mail be exchanged with other email software, and a company that owns its implementation can push spec updates and vulnerability fixes at its own pace. Keeping separate implementations per language — JavaScript in the browser, Go on mobile and in Bridge, Rust for Pass — is a heavy investment, but the promise that "you don't have to trust the server" depends directly on the quality of the client-side crypto. Not outsourcing that part is presumably central to the product's credibility.
 :::
@@ -196,7 +206,7 @@ The decision to own its servers and network seems to be less about cost than abo
 Proton's revenue comes from subscriptions for individuals, families, and businesses. It shows no ads, and paying users cover the cost of the free plans.
 
 :::fact
-According to Proton's support site, Mail Plus costs €4.99 a month (€3.99 a month billed yearly), Proton Unlimited, which bundles every service, costs €12.99 a month (€9.99 a month billed yearly), the two-person Duo costs €19.99 a month, Family for up to six people costs €29.99 a month, and the top-tier Visionary costs €39.99 a month. Proton VPN's free page states that the free service is supported by paying users. The February 2024 blog post says Proton earns almost all of its revenue by selling services to users profitably, has not raised prices in ten years, and has no venture capital investors, and that it has donated more than $2.7 million to like-minded organizations.
+According to Proton's support site, Mail Plus costs €4.99 a month (€3.99 a month billed yearly), Proton Unlimited, which bundles every service, costs €12.99 a month (€9.99 a month billed yearly), the two-person Duo costs €19.99 a month (€14.99 a month billed yearly), Family for up to six people costs €29.99 a month (€23.99 a month billed yearly), and the top-tier Visionary costs €49.99 a month (€39.99 a month billed yearly). Proton VPN's free page states that the free service is supported by paying users. The February 2024 blog post says Proton earns almost all of its revenue by selling services to users profitably, has not raised prices in ten years, and has no venture capital investors, and that it has donated more than $2.7 million to like-minded organizations.
 :::
 
 :::fact

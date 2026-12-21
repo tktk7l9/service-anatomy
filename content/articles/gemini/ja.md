@@ -6,8 +6,8 @@ lead: "ChatGPTもClaudeも、モデルを動かす計算資源を他社から買
 category: ai-tool
 tags: [ai-assistant, llm, multimodal, tpu, google]
 publishedAt: "2026-07-23"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://gemini.google.com/"
 vendor: "Google LLC"
 origin: "US"
@@ -15,9 +15,9 @@ heroTheme: "gemini"
 scores: { product: 4.5, ux: 3.5, tech: 4.5, business: 4.0 }
 techStack:
   - layer: "モデル基盤"
-    name: "Gemini (model family: 3.8 Flash / 3.1 Pro / 3.1 Deep Think, etc.)"
+    name: "Gemini (model family: Gemini 4 Carbon / Argon / Neon / Hydrogen, etc.)"
     confidence: confirmed
-    evidence: "開発元Google DeepMindの公式モデルページに、用途別に分かれた複数バージョン（3.8 Flash・3.5 Flash-Lite・3.1 Pro・3.1 Deep Think・Omni等）が掲載されていることを実確認（2026-09-28）"
+    evidence: "開発元Google DeepMindの公式モデルページに、Gemini 4世代のCarbon・Neon・Hydrogenや12月発表のHelium、マルチモーダルのOmniなど用途別の複数モデルが掲載されていることを実確認（2026-12-21。2026-09-28時点は3.8 Flash・3.1 Pro・3.1 Deep Think等）"
     evidenceUrl: "https://deepmind.google/models/gemini/"
   - layer: "研究開発体制"
     name: "Google DeepMind"
@@ -39,15 +39,21 @@ techStack:
     confidence: likely
     evidence: "Wikipediaの集約情報によれば、Pixel 9・Galaxy S25シリーズでGeminiが標準アシスタントとして採用されたとされる。Google自身の技術ページでは未確認のためlikely扱い"
 sources:
+  - label: "Google公式ブログ（日本版）: Gemini 4 Carbon の提供を開始（2026-11-11）"
+    url: "https://blog.google/intl/ja-jp/company-news/technology/gemini-4-carbon/"
+    accessedAt: "2026-12-21"
+  - label: "Google公式ブログ（日本版）: Gemini 4 Neon を発表（2026-11-18）"
+    url: "https://blog.google/intl/ja-jp/company-news/technology/introducing-gemini-4-neon/"
+    accessedAt: "2026-12-21"
   - label: "Google DeepMind公式: Geminiモデルページ（モデルファミリー・バージョン一覧）"
     url: "https://deepmind.google/models/gemini/"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Google公式ブログ: Gemini発表（2023-12-06・TPU v4/v5eでの学習・Bard/Duet AI統合の経緯）"
     url: "https://blog.google/technology/ai/google-gemini-ai/"
     accessedAt: "2026-09-28"
   - label: "Google One公式: AI Plans（Plus/Pro/Ultraの3段階プラン）"
     url: "https://one.google.com/about/google-ai-plans/"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Wikipedia: Gemini (chatbot)（Bardからの改称史・モデルバージョン史・Android統合の集約）"
     url: "https://en.wikipedia.org/wiki/Gemini_(chatbot)"
     accessedAt: "2026-09-28"
@@ -58,7 +64,7 @@ sources:
 Geminiは、Google DeepMindが開発する対話型AIだ。前身は2023年3月公開の「Bard」で、2024年2月にBardと生産性ツール向けAI「Duet AI」がGeminiブランドへ統合された。開発元のGoogle DeepMindは、旧Google BrainとDeepMindが統合してできた研究組織で、モデルの研究開発を担う。
 
 :::fact
-Google公式ブログ（2023年12月6日）によれば、初代Gemini 1.0はUltra・Pro・Nanoの3サイズで構成され、自社設計チップのTPU v4・v5eで学習されたと明記されている。同時に次世代のCloud TPU v5pも発表された。Google DeepMind公式のモデルページでは、2026年9月28日時点でGemini 3.8 Flash・Gemini 3.1 Pro・Gemini 3.1 Deep Think・マルチモーダル特化のGemini Omniなど、用途別に細分化された複数バージョンが公開されていることを確認した。
+Google公式ブログ（2023年12月6日）によれば、初代Gemini 1.0はUltra・Pro・Nanoの3サイズで構成され、自社設計チップのTPU v4・v5eで学習されたと明記されている。同時に次世代のCloud TPU v5pも発表された。モデルの世代は2026年秋にGemini 4へ移り、名前も数字と「Pro・Flash」から元素名に変わった。Google公式ブログ（日本版）によれば、2026年11月11日に提供が始まったGemini 4 Carbonは「最も強力なモデル」で、大半のソフトウェア開発やナレッジワークには引き続きGemini 4 Argonが最適とされる。11月18日に発表されたGemini 4 Neonは、最難関の長期タスクを担うCarbonと日常的な高速実行を担うHydrogenの中間に位置づけられている。Google DeepMind公式のモデルページでは、2026年12月21日時点で、これらに加えて12月発表のGemini Heliumや、マルチモーダル特化のGemini Omniなどが並ぶことを確認した（2026年9月28日時点ではGemini 3.8 Flash・Gemini 3.1 Pro・Gemini 3.1 Deep Thinkなどだった）。
 :::
 
 :::pull
@@ -93,7 +99,7 @@ Google公式ブログによれば、Geminiは自社設計のTPU（Tensor Process
 Geminiの収益モデルは、単体のサブスクリプションというより、Google全体のエコシステムへの組み込みが中心だ。
 
 :::fact
-公式サイトによれば、個人向けにはGoogle AI Plus・Pro・Ultraの3段階プランが提供されている（旧称のGoogle AI プレミアム プランは、Google AI Plusに名称が変わったと公式FAQに記載されている）。各プランはGmail・Google Drive・Google PhotosのストレージとGeminiの利用上限がセットになっており、UltraではGemini 3.1 Proの使用量上限が広がり、Deep Thinkも使える。加えて、Vertex AI経由での企業向けAPI提供、Google Workspace各製品への組み込み、Android端末での標準アシスタント採用など、単体課金以外の複数の経路で収益・利用機会を確保している。
+公式サイトによれば、個人向けにはGoogle AI Plus・Pro・Ultraの3段階プランが提供されている（旧称のGoogle AI プレミアム プランは、Google AI Plusに名称が変わったと公式FAQに記載されている）。各プランはGmail・Google Drive・Google PhotosのストレージとGeminiの利用上限がセットになっており、2026年12月21日時点の公式ページでは、PlusにGemini Helium、ProにGemini Neon、UltraにGemini Carbonが含まれると記載されている。加えて、Vertex AI経由での企業向けAPI提供、Google Workspace各製品への組み込み、Android端末での標準アシスタント採用など、単体課金以外の複数の経路で収益・利用機会を確保している。
 :::
 
 :::guess

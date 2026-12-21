@@ -6,8 +6,8 @@ lead: "Sansanの決算説明資料には、いまも「アナログからデジ�
 category: saas
 tags: [saas, b2b, ai, accounting, aws, azure, google-cloud, postgres]
 publishedAt: "2026-10-07"
-updatedAt: "2026-10-07"
-lastVerified: "2026-10-07"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://jp.sansan.com/"
 # Affiliate link placeholder: no public affiliate program for Sansan, Bill One or Eight was found
 # (checked 2026-10-07). Bill One runs a partner program for companies by inquiry
@@ -95,6 +95,9 @@ sources:
   - label: "Bill One: パートナープログラム"
     url: "https://bill-one.com/partner-program/"
     accessedAt: "2026-10-07"
+  - label: "ログミーファイナンス: Sansan 2027年5月期第1四半期 決算説明会（2026-10-09）"
+    url: "https://finance.logmi.jp/385894"
+    accessedAt: "2026-12-21"
 ---
 
 Sansanは、名刺をスキャンするだけで、社内の誰が誰と会ったかを全社で共有できるようにした法人向けのサービスだ。いまは名刺だけでなくメールや商談のメモ、企業情報までを載せる「ビジネスデータベース」を名乗る。同じ会社は、請求書をまとめて受け取ってデータにする「Bill One」、契約書を扱う「Contract One」、個人向けの名刺アプリ「Eight」も手がける。当サイトが解剖した[SmartHR](/ja/articles/smarthr)や[freee](/ja/articles/freee)と同じく、紙と手作業が残る国内の業務をクラウドに移すSaaSだが、Sansanの特徴は、紙をデータに変える作業そのものを自社で抱えている点にある。
@@ -162,6 +165,10 @@ Sansanの体験の中心は、利用者に入力させないことにある。�
 
 :::fact
 同じ資料によれば、2027年5月期の会社見通しは売上高637億600万〜653億1,900万円（前期比+18.5〜21.5%）、調整後営業利益127億4,100万〜146億9,600万円（利益率20.0〜22.5%）で、Bill Oneの通期黒字化を見込む。2027年5月期から2029年5月期までの3年間の売上高の年平均成長率の方針は16〜20%、2029年5月期の調整後営業利益率の方針は25〜30%で、長期的には40%以上を目指す。2026年5月期に初めて配当（期末2.5円）を出し、2026年5月20日から6月18日にかけて約20億円の自己株式を取得した。Bill Oneの製品サイトは、顧客を紹介するだけの「取次パートナー」と、仕切り価格で仕入れて再販する「再販パートナー」の2つのパートナープログラムを案内する。
+:::
+
+:::fact
+ログミーファイナンスが書き起こした2027年5月期第1四半期（2026年6〜8月）の決算説明会（2026年10月9日）によれば、売上高は前年同期比+20.1%、調整後営業利益は同+328.3%で、2026年8月末の連結ARRは約521億円だった。「Sansan」の売上高は同+9.8%、有料契約件数は同+13.7%、月次の解約率は0.54%（直近12か月平均）。Bill Oneの売上高は同+34.4%、8月のMRRは約13億1,100万円（同+33.0%）、有料契約件数は5,468件（同+28.6%）、月次の解約率は0.33%で、四半期として初めて約1億9,800万円の黒字になった。Eightの売上高は同+32.6%。通期の見通しは据え置かれた。
 :::
 
 :::guess

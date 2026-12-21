@@ -6,8 +6,8 @@ lead: "In July 2025, Replit's agent was reported to have deleted a user's produc
 category: dev-tool
 tags: [ai, app-builder, vibe-coding, cloud-ide, developer-tools]
 publishedAt: "2026-09-29"
-updatedAt: "2026-09-29"
-lastVerified: "2026-09-29"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://replit.com/"
 # Referral link placeholder: Replit runs an in-app referral program
 # (https://replit.com/refer) that pays Replit credits, not cash. The owner
@@ -60,7 +60,7 @@ techStack:
   - layer: "AI models"
     name: "Anthropic Claude (Sonnet 4.6 / Opus 4.7) + OpenAI GPT-5.6 Luna for Free Mode"
     confidence: confirmed
-    evidence: "Anthropic's customer story states that Replit Agent uses Sonnet 4.6 for sustained development work and Opus 4.7 for architectural decisions and large refactors, and that Replit adopted Claude in 2024. Replit's official blog (2026-08-18) states that Free Mode runs on OpenAI's GPT-5.6 Luna"
+    evidence: "Anthropic's customer story states that Replit Agent uses Sonnet 4.6 for sustained development work and Opus 4.7 for architectural decisions and large refactors, and that Replit adopted Claude in 2024. Replit's official blog (2026-08-18) states that Free Mode runs on OpenAI's GPT-5.6 Luna. The CEO told TechCrunch (2026-10-16) that Replit was no longer working with Anthropic, while insiders said the partnership continued"
     evidenceUrl: "https://claude.com/customers/replit"
   - layer: "Parallel agents"
     name: "Isolated project copies + agent-driven merge (Agent 4)"
@@ -130,6 +130,12 @@ sources:
   - label: "Replit official: Referral program"
     url: "https://replit.com/refer"
     accessedAt: "2026-09-29"
+  - label: "TechCrunch: Replit is no longer working with Anthropic, CEO says (2026-10-16)"
+    url: "https://techcrunch.com/2026/10/16/replit-is-no-longer-working-with-anthropic-ceo-says/"
+    accessedAt: "2026-12-21"
+  - label: "Replit press release: first Asia office in Tokyo (2026-11-04)"
+    url: "https://www.prnewswire.com/news-releases/replit-opens-first-asia-office-in-tokyo-expanding-global-footprint-302929049.html"
+    accessedAt: "2026-12-21"
 ---
 
 Before Replit became an AI company, it spent nine years as a company that made a development environment running in the browser. The asset from those nine years — a way to write, run, and publish code inside the cloud without depending on anyone's own computer — suddenly mattered once AI agents started building entire apps. Replit already owned both a place where an agent could work freely and a way to roll back when it failed.
@@ -144,6 +150,10 @@ According to Wikipedia, Replit was founded in 2016 by Amjad Masad, Faris Masad, 
 
 :::fact
 According to TechCrunch (2025-10-02), Replit's annual recurring revenue reached about $2.83 million around 2021 and then hovered at roughly the same level for four or five years. In 2024, when the company had reached 130 employees, Masad concluded that its burn no longer made sense against its revenue progress and cut staff in half (to 60–70 people at the lowest point). In January 2025 it announced it would stop treating professional programmers as its core customers and shift toward knowledge workers who do not know how to program. Annualized revenue then climbed to $150 million in less than a year, and it raised $250 million at a $3 billion valuation. Replit's official blog (2026-03-11) says it raised $400 million at a $9 billion valuation, that it has more than 50 million users, that it has users at 85% of Fortune 500 companies, and that it is on track to reach $1 billion in run-rate revenue by the end of 2026.
+:::
+
+:::fact
+In autumn 2026 Replit put its business customers first. According to TechCrunch (2026-10-16), CEO Masad said more than 50% of revenue was B2B and declined to give an annual recurring revenue figure, saying the company was not sharing it "just yet." At the same event Masad said Replit was no longer working with Anthropic and that OpenAI's models performed better at building apps from scratch, although the article also cites insiders who said the partnership was still in place. According to a press release on November 4, Replit opened its first Asian office in Tokyo, following London in September, and named Sumitomo Mitsui Finance and Leasing as its first enterprise customer in Japan. The same release puts its users worldwide at more than 60 million.
 :::
 
 :::pull

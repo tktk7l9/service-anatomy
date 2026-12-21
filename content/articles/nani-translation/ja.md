@@ -6,8 +6,8 @@ lead: "訳文だけを返す翻訳機ではなく、ニュアンスの解説と�
 category: ai-tool
 tags: [ai, translation, electron, nextjs, indie-dev]
 publishedAt: "2026-07-16"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://nani.now/ja"
 vendor: "合同会社Kioku"
 origin: "JP"
@@ -62,10 +62,16 @@ techStack:
 sources:
   - label: "Nani翻訳 公式サイト（機能紹介）"
     url: "https://nani.now/ja/about"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Nani翻訳 料金ページ（無料/PRO）"
     url: "https://nani.now/ja/pricing"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
+  - label: "Nani翻訳 更新情報（changelog）"
+    url: "https://nani.now/ja/changelog"
+    accessedAt: "2026-12-21"
+  - label: "Nani翻訳 ブログ: 2026年のロードマップ（2026-01-12）"
+    url: "https://nani.now/en/blog/2026-roadmap"
+    accessedAt: "2026-12-21"
   - label: "Zenn: Nani翻訳の技術的な話（開発者catnose本人による解説）"
     url: "https://zenn.dev/catnose99/articles/nani-translate"
     accessedAt: "2026-09-28"
@@ -82,6 +88,10 @@ Nani翻訳は、合同会社Kiokuが提供するAI翻訳ツールだ。Web版に
 
 :::fact
 公式サイトによれば、主な機能は①複数のトーン（カジュアル/フォーマル等）での訳し分け ②ニュアンス解説と例文の提示 ③AI添削（誤字脱字・表現改善）④スクリーンショット・画像の翻訳 ⑤ローカル保存の翻訳履歴。無料プランでも基本翻訳・添削・画像翻訳が使え、PROプラン（月額1,000円、年払い12,000円）で高性能モデル・長文上限10万字・月200万トークン超が解放される。
+:::
+
+:::fact
+更新情報によれば、2026年9〜12月にも小刻みな改善が続いている。翻訳履歴のピン留め（9月）、言語ごとの読み方ガイド（ローマ字・ピンイン・IPA）の設定（10月）、Macで⌘Cを2回押して選択テキストを翻訳する操作（11月）、より自然なAI発音（12月10日）、学習中の言語にだけ単語・フレーズの解説を出す設定（12月18日）などが加わり、アプリの表示言語には繁体字中国語・スペイン語・フランス語が追加された。対応環境は引き続きWeb版とmacOS/Windowsアプリで、2026年1月公開のロードマップはモバイルアプリとPDF翻訳を「検討中（2026年中とは限らない）」としている。2026年12月21日時点で料金プランの変更は記載されていない。
 :::
 
 「何?」という日本語の相槌をそのままサービス名にした軽やかさも含めて、道具というより相棒としてデザインされている。

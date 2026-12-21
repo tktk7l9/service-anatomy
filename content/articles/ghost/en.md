@@ -6,8 +6,8 @@ lead: "Ghost's official site displays, at this very moment, its ARR ($11.1 milli
 category: media
 tags: [publishing, newsletter, open-source, nonprofit, activitypub]
 publishedAt: "2026-07-21"
-updatedAt: "2026-10-02"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://ghost.org/"
 vendor: "Ghost Foundation"
 origin: "GB"
@@ -47,7 +47,7 @@ techStack:
 sources:
   - label: "Ghost official: About (live public dashboard — ARR, customers, churn; the nonprofit declaration)"
     url: "https://ghost.org/about/"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-21"
   - label: "Ghost official changelog: Ghost 6.0 (ActivityPub federation, native analytics, 2025-08-04)"
     url: "https://ghost.org/changelog/6/"
     accessedAt: "2026-10-02"
@@ -57,6 +57,9 @@ sources:
   - label: "Ghost official GitHub: TryGhost/Ghost (Node.js, TypeScript, 55K+ stars verified)"
     url: "https://github.com/TryGhost/Ghost"
     accessedAt: "2026-09-28"
+  - label: "Ghost: changelog (October–December 2026 updates)"
+    url: "https://ghost.org/changelog/"
+    accessedAt: "2026-12-21"
 ---
 
 ## Service overview
@@ -64,7 +67,7 @@ sources:
 Ghost, begun in 2013, is an open-source publishing platform. It handles blogs, newsletters, and paid memberships in one piece of software, serving as the foundation for independent publishers — from individual writers to news organizations — who deliver directly to readers and charge them directly. It is operated by the nonprofit Ghost Foundation, and the official site states it plainly: the company can never be bought or sold, and one hundred percent of revenue is reinvested into the product and the community.
 
 :::fact
-Ghost's official About page publishes its operating metrics in real time. At the time of our visit on September 28, 2026, the annual run rate (ARR) stood at $11,099,649, the monthly run rate at $924,970, active customers at 30,579, and net churn at 2.92% (on July 21, 2026, when this article was first written: ARR $10,947,413, 30,493 active customers, 3.05% net churn). Cumulative installs exceed 100 million, with 9 billion requests served monthly. The team is roughly 40 people, fully remote across five continents; the page states Ghost was set up as a nonprofit foundation to stay true to its users rather than shareholders or investors, and that it relies on no external donations or grant funding.
+Ghost's official About page publishes its operating metrics in real time. At the time of our visit on September 28, 2026, the annual run rate (ARR) stood at $11,099,649, the monthly run rate at $924,970, active customers at 30,579, and net churn at 2.92% (on July 21, 2026, when this article was first written: ARR $10,947,413, 30,493 active customers, 3.05% net churn). When we checked again on December 21, 2026, ARR was $11,094,112, the monthly run rate $924,509, active customers 29,915, and net churn 3.36%: revenue was almost flat while the customer count was about 660 lower than in September. Cumulative installs exceed 100 million, with 9 billion requests served monthly. The team is roughly 40 people (41 listed in December), fully remote across five continents; the page states Ghost was set up as a nonprofit foundation to stay true to its users rather than shareholders or investors, and that it relies on no external donations or grant funding.
 :::
 
 :::pull
@@ -81,6 +84,7 @@ Ghost's UX is designed to shorten the distance between writing and earning. The 
 - **Site, newsletter, and billing are one from the start.** No stitching together a blog tool, an email service, and a membership system — the direct relationship with readers accumulates in a single database.
 - **6.0's native analytics reduced the external dependency.** Measurement of web traffic, newsletters, and subscription conversion ships built in, so a publication runs without pasting in Google Analytics (on Ghost(Pro), from the Publisher plan up; self-hosters connect their own Tinybird account) — an internalization that makes sense for both privacy and simplicity.
 - **The feeling of ownership is the core of the experience.** A custom domain, data export, and the self-hosting option are always open; being free to leave functions, in reverse, as the reason to stay. It is the same design of trust through exit we saw dissecting Obsidian and Signal.
+- **Membership features arrive almost weekly.** The official changelog for October to December 2026 alone lists Stripe Checkout customization (October 21), lifecycle triggers for automations (November 4), custom member fields (November 10), shipping addresses (November 17), comment analytics (December 1), member segments (December 8), editor presence (December 9) and lead magnets (December 10). On December 21 the changelog page itself was running Ghost 6.84.
 
 ## Tech stack
 

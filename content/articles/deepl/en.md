@@ -6,8 +6,8 @@ lead: "DeepL once spread across the world on word of mouth alone — 'more natur
 category: ai-tool
 tags: [translation, ai, llm, nvidia, b2b]
 publishedAt: "2026-07-17"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.deepl.com/ja/translator"
 vendor: "DeepL SE"
 origin: "DE"
@@ -29,6 +29,11 @@ techStack:
     confidence: confirmed
     evidence: "Official press release (2025-06-11): the DGX GB200-based SuperPOD — DeepL's third — is now operational at EcoDataCenter in Sweden. The deployment was first announced in 2024-10"
     evidenceUrl: "https://www.deepl.com/en/press-release/deepl-first-to-deploy-nvidia-dgx-superpod-with-dgx-gb200-systems-in-europe-advancing-language-ai-with-powerful-generative-features-and-enhanced-user-experience"
+  - layer: "R&D data platform"
+    name: "VAST AI Operating System"
+    confidence: confirmed
+    evidence: "Official press release (2026-10-20) states DeepL is deploying the VAST AI OS (unified file and object storage) as the new data foundation for its AI R&D environments, supporting language model training and real-time voice translation development"
+    evidenceUrl: "https://www.deepl.com/en/press-release/deepl-selects-vast"
   - layer: "Cloud (sub-processor)"
     name: "AWS"
     confidence: confirmed
@@ -48,6 +53,12 @@ techStack:
     confidence: speculative
     evidence: "Inferred from observed server-timing metrics (l7_lb_*) and the custom x-deepl-ingress-type header (2026-07-17, re-observed 2026-09-28)"
 sources:
+  - label: "DeepL official press release: VAST selected as the data foundation for AI R&D (2026-10-20)"
+    url: "https://www.deepl.com/en/press-release/deepl-selects-vast"
+    accessedAt: "2026-12-21"
+  - label: "DeepL official press release: Aure voice translation model unveiled (2026-11-11; 200,000+ business teams)"
+    url: "https://www.deepl.com/en/press-release/aure-voice-ai-model"
+    accessedAt: "2026-12-21"
   - label: "DeepL official blog: next-generation language model (2024-07)"
     url: "https://www.deepl.com/en/blog/next-gen-language-model"
     accessedAt: "2026-09-28"
@@ -104,7 +115,7 @@ DeepL's UX leans hard toward being a working tool for professionals.
 ::techstack
 
 :::fact
-Per the official blog (July 2024), DeepL built a next-generation LLM specialized for translation and editing entirely in-house, trained on its own infrastructure using over seven years of proprietary data. In blind tests, language experts preferred DeepL's output 1.3x more often than Google Translate and 1.7x more often than ChatGPT-4, according to the company. For training capacity, DeepL announced in October 2024 the first commercial deployment in Europe of an NVIDIA DGX SuperPOD with DGX GB200 systems — its third SuperPOD — planned to go live in a Swedish data center by mid-2025. In its official June 2025 announcement, DeepL said the SuperPOD is operational at EcoDataCenter in Sweden and cuts the time needed to translate the entire internet from 194 days to just over 18. Separately, its official blog announced in April 2026 that it is adding AWS as a sub-processor for global scale and low latency, and will no longer process data exclusively within Europe. DeepL states that AWS will not control or access customer data in any usable form, and that customers with data residency requirements can have their data kept within Europe.
+Per the official blog (July 2024), DeepL built a next-generation LLM specialized for translation and editing entirely in-house, trained on its own infrastructure using over seven years of proprietary data. In blind tests, language experts preferred DeepL's output 1.3x more often than Google Translate and 1.7x more often than ChatGPT-4, according to the company. For training capacity, DeepL announced in October 2024 the first commercial deployment in Europe of an NVIDIA DGX SuperPOD with DGX GB200 systems — its third SuperPOD — planned to go live in a Swedish data center by mid-2025. In its official June 2025 announcement, DeepL said the SuperPOD is operational at EcoDataCenter in Sweden and cuts the time needed to translate the entire internet from 194 days to just over 18. Separately, its official blog announced in April 2026 that it is adding AWS as a sub-processor for global scale and low latency, and will no longer process data exclusively within Europe. DeepL states that AWS will not control or access customer data in any usable form, and that customers with data residency requirements can have their data kept within Europe. In October 2026 DeepL announced it is adopting VAST Data's "VAST AI Operating System" as the new data foundation for its AI R&D environments, expecting roughly three times the storage capacity from its existing NVMe hardware. In November it unveiled Aure, a dedicated voice translation model that carries changes in tone, emotion and pace into the translated speech, applied automatically to DeepL Voice for meetings and in-person conversations and to the Voice API (eight languages at launch, including English, German and Japanese).
 :::
 
 :::guess

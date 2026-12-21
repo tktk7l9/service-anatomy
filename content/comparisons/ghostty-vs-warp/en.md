@@ -5,7 +5,7 @@ lead: "A terminal is a tool almost nobody is used to paying for. Ghostty did not
 slugA: "ghostty"
 slugB: "warp"
 publishedAt: "2026-10-02"
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-02"
 sources:
   - label: "Ghostty official: About (the three goals of fast, feature-rich and native; libghostty; a free-time project)"
@@ -31,7 +31,7 @@ sources:
     accessedAt: "2026-10-02"
   - label: "Warp official: home page (current positioning and the three products)"
     url: "https://www.warp.dev/"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-21"
   - label: "Warp official blog: How Warp Works (2021-07-12)"
     url: "https://www.warp.dev/blog/how-warp-works"
     accessedAt: "2026-10-02"
@@ -86,7 +86,7 @@ sources:
 First, the two describe themselves differently today.
 
 :::fact
-Ghostty's official About page describes it as "a terminal emulator that differentiates itself by being fast, feature-rich, and native." On the same page its creator, Mitchell Hashimoto, writes that it is a "passion project" he works on in his free time and that it is not a full-time job for anyone involved. Warp's home page title (checked on October 2, 2026) is "The Open Platform for Automating Development," and it lists three products: Warp Factories, Warp Terminal and Warp Agent CLI. The README of the public repository calls Warp "an agentic development environment, born out of the terminal."
+Ghostty's official About page describes it as "a terminal emulator that differentiates itself by being fast, feature-rich, and native." On the same page its creator, Mitchell Hashimoto, writes that it is a "passion project" he works on in his free time and that it is not a full-time job for anyone involved. Warp's home page title (checked on October 2, 2026) is "The Open Platform for Automating Development," and it lists three products: Warp Factories, Warp Terminal and Warp Agent CLI. When we checked again on December 21, 2026, the title had become "Open Infrastructure for Cloud Software Factories" and the headline "The software factory infrastructure platform", with the same three products. The README of the public repository calls Warp "an agentic development environment, born out of the terminal."
 :::
 
 They are also built differently. Both reuse one codebase across several operating systems, but they make the screen in opposite ways.

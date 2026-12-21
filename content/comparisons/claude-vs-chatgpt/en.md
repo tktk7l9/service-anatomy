@@ -1,12 +1,12 @@
 ---
 title: "900 Million Users, and a Valuation Reversal — How Claude and ChatGPT Reached the Same Place by Different Roads"
-description: "ChatGPT has 900 million weekly active users; Claude's disclosed scale doesn't come close. Yet by spring 2026, Anthropic's valuation had overtaken OpenAI's. A company born nonprofit and a company born a PBC converged on the same governance shape, and a mechanical comparison finds only one shared technology, a cloud, even though both companies also run on the same standard underneath. Overlaying the two dissections."
+description: "ChatGPT has 1.2 billion weekly active users; Claude's disclosed scale doesn't come close. Yet by spring 2026, Anthropic's valuation had overtaken OpenAI's. A company born nonprofit and a company born a PBC converged on the same governance shape, and a mechanical comparison finds only one shared technology, a cloud, even though both companies also run on the same standard underneath. Overlaying the two dissections."
 lead: "As of February 2026, ChatGPT reportedly had 900 million weekly active users. We could not find a comparable public figure for Claude. Yet that same spring, Anthropic's reported valuation ($965 billion) overtook OpenAI's ($852 billion). The side with vastly fewer users is the one the market priced higher — this piece overlays the two dissections to find where that reversal happened."
 slugA: "claude"
 slugB: "chatgpt"
 publishedAt: "2026-07-23"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 sources:
   - label: "Anthropic official: Microsoft and NVIDIA partnership announcement (2025-11-18, $30 billion of Azure compute)"
     url: "https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships"
@@ -32,6 +32,18 @@ sources:
   - label: "Wikipedia: ChatGPT (weekly active user trajectory aggregated)"
     url: "https://en.wikipedia.org/wiki/ChatGPT"
     accessedAt: "2026-09-28"
+  - label: "OpenAI official: DevDay 2026 Recap (2026-09-29, 1.2B weekly users)"
+    url: "https://openai.com/index/devday-2026-recap/"
+    accessedAt: "2026-12-21"
+  - label: "Investing.com (on Yahoo Finance): OpenAI closes $11 billion at a $1.25 trillion valuation, per Bloomberg (2026-11-06)"
+    url: "https://finance.yahoo.com/technology/ai/articles/openai-closes-11-billion-funding-213757127.html"
+    accessedAt: "2026-12-21"
+  - label: "Anthropic official: Anthropic prices initial public offering (2026-11-18)"
+    url: "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+    accessedAt: "2026-12-21"
+  - label: "AP (via Korea JoongAng Daily): Anthropic prices its IPO at $83 per share, valuing it at $1.5 trillion (2026-11-19)"
+    url: "https://www.koreajoongangdaily.com/business/anthropic-prices-its-ipo-at-83-per-share-valuing-the-ai-giant-at-15-trillion/12980374"
+    accessedAt: "2026-12-21"
 ---
 
 [Claude](/en/articles/claude) and [ChatGPT](/en/articles/chatgpt) compete most directly of any two companies in this corpus, both in the same "conversational AI" market. But dissect them and their corporate origins and governance histories run in opposite directions, and a mechanical comparison of their techStacks finds a single overlap: Microsoft Azure, on the compute side. Read the prose side by side, though, and a closer relationship than expected emerges: one built a standard the other runs on top of.
@@ -80,6 +92,10 @@ As a conversational AI, ChatGPT's reach dwarfs Claude's. Yet by spring 2026, Ant
 
 :::fact
 Per the [ChatGPT](/en/articles/chatgpt) dissection, weekly active users were reported at 900 million as of February 2026. As of writing the [Claude](/en/articles/claude) dissection, we could not confirm a comparable consumer-scale figure from either Anthropic's own materials or Wikipedia. Valuations, meanwhile, were reported at $965 billion for Anthropic as of May 2026 (per aggregated Wikipedia reporting) and $852 billion for OpenAI as of April 2026 (same source) — over roughly the same window, Anthropic came out ahead. In September 2026, OpenAI was reported to be weighing a new funding round at a valuation of up to $1.5 trillion (Forbes; unconfirmed), so the ranking could flip again with the next round.
+:::
+
+:::fact
+Developments since (checked December 21, 2026): OpenAI's DevDay 2026 recap (2026-09-29) puts ChatGPT at 1.2 billion weekly users. In November, OpenAI was reported to have taken in a first $11 billion at a $1.25 trillion valuation (Bloomberg, as relayed by Investing.com). Anthropic priced its IPO at $83 a share on November 18 and began trading on Nasdaq on the 19th (official announcement); the AP reported that the price valued the company at about $1.5 trillion. ChatGPT still has far more users, and Anthropic is still valued higher, now at the moment of its listing.
 :::
 
 :::pull

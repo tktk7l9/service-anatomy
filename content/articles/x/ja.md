@@ -6,8 +6,8 @@ lead: "自社の推薦アルゴリズムを丸ごとGitHubに公開する——S
 category: media
 tags: [social-media, ai, open-source, moderation, x-corp]
 publishedAt: "2026-07-20"
-updatedAt: "2026-11-03"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://x.com/"
 vendor: "X Corp. (Space Exploration Technologies Corp.)"
 origin: "US"
@@ -37,7 +37,7 @@ techStack:
   - layer: "AI統合"
     name: "Grok (xAI)"
     confidence: confirmed
-    evidence: "SpaceXのForm S-1（2026-05-20）が、XにGrokのモデルをネイティブ統合しており、Basic・Premium・Premium+の各プランがGrokの優先利用を含むと説明。SpaceXAIの開発者向けドキュメント（docs.x.ai）は最新モデルをGrok 4.7と表示（2026-10-02）"
+    evidence: "SpaceXのForm S-1（2026-05-20）が、XにGrokのモデルをネイティブ統合しており、Basic・Premium・Premium+の各プランがGrokの優先利用を含むと説明。SpaceXAIの開発者向けドキュメント（docs.grok.com）は最新モデルをGrok 4.7と表示（2026-10-02）"
     evidenceUrl: "https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm"
   - layer: "エッジ/CDN"
     name: "Cloudflare + Envoy"
@@ -74,12 +74,15 @@ sources:
   - label: "App Store（日本）: X のアプリ内課金（Premium Basic ¥450／Premium ¥1,270／Premium Plus ¥8,000）"
     url: "https://apps.apple.com/jp/app/x/id333903271"
     accessedAt: "2026-10-02"
-  - label: "SpaceXAI開発者向けドキュメント（docs.x.ai）: Grokのモデル一覧と料金"
-    url: "https://docs.x.ai/developers/models"
+  - label: "SpaceXAI開発者向けドキュメント（docs.grok.com）: Grokのモデル一覧と料金"
+    url: "https://docs.grok.com/developers/models"
     accessedAt: "2026-10-02"
   - label: "WebProNews: Grok 3発表後にPremium+を月$40へ値上げ（2025-02）"
     url: "https://www.webpronews.com/x-raises-premium-subscription-to-40-per-month-on-the-strength-of-grok-3/"
     accessedAt: "2026-10-02"
+  - label: "Stock Titan: SpaceX Q3 2026 earnings（2026-10-20発表の決算まとめ）"
+    url: "https://www.stocktitan.net/articles/spacex-q3-2026-earnings-ai-revenue-passes-starlink"
+    accessedAt: "2026-12-21"
 ---
 
 「アルゴリズムを見せろ」というSNSへの長年の不満に、正面から応えた会社が1社だけある。Xは自社の推薦アルゴリズムとファクトチェックの採点コードをまるごとGitHubに公開した。その会社は2022年の非公開化から財務を開示してこなかったが、2026年に親会社のSpaceXが上場し、広告売上や有料会員数がSECの書類で読めるようになった——透明性と不透明さがねじれて同居するXを、2025年のxAI合併と2026年のSpaceX傘下入りという転換点を軸に解剖する。分散型SNSで正反対の道を選んだ[Bluesky](/ja/articles/bluesky)とは、同じ問い（プラットフォームは誰のものか）への別の回答だ。
@@ -124,7 +127,7 @@ Manhattan（自社製の多テナント分散データベース）は旧Twitter�
 Xの収益構造は、広告・サブスクリプション・Grokとのバンドルの三本柱に再編されつつある。SpaceXの決算では、これらが「AI」セグメントの中に入っている。
 
 :::fact
-SpaceXのForm S-1によれば、X Corp.は2022年に67.05億ドルのタームローン、5億ドルの回転信用枠、30億ドルずつ2本のブリッジ融資を契約しており、買収時の借入枠は合計約132億ドルだった。Form 10-Q（2026年6月期）は、このうちXのタームローンをSpaceXのブリッジローンで返済したと記載している。広告売上は2023年23.23億ドル、2024年17.28億ドル、2025年18.44億ドルで、2026年4〜6月期は3.67億ドル（前年同期4.26億ドル）だった。同社は減少の理由を新しい広告プラットフォームへの移行と説明している。XとGrokのサブスクリプション売上は2025年に前年から3.65億ドル増えた。X単体の損益は区分して開示されていない。
+SpaceXのForm S-1によれば、X Corp.は2022年に67.05億ドルのタームローン、5億ドルの回転信用枠、30億ドルずつ2本のブリッジ融資を契約しており、買収時の借入枠は合計約132億ドルだった。Form 10-Q（2026年6月期）は、このうちXのタームローンをSpaceXのブリッジローンで返済したと記載している。広告売上は2023年23.23億ドル、2024年17.28億ドル、2025年18.44億ドルで、2026年4〜6月期は3.67億ドル（前年同期4.26億ドル）だった。同社は減少の理由を新しい広告プラットフォームへの移行と説明している。2026年10月20日に発表された第3四半期（7〜9月）では、Super Intelligence部門の広告売上が5.38億ドルで、前四半期から約47%増えた（Stock Titanの決算まとめによる）。同部門全体の売上は75.6億ドル、営業利益は4.31億ドルだった。XとGrokのサブスクリプション売上は2025年に前年から3.65億ドル増えた。X単体の損益は区分して開示されていない。
 :::
 
 :::guess

@@ -6,8 +6,8 @@ lead: "beehiivの料金ページで購読者数のつまみを動かすと、有
 category: saas
 tags: [newsletter, creator-economy, saas, advertising, subscription, mcp, aws]
 publishedAt: "2026-10-11"
-updatedAt: "2026-10-11"
-lastVerified: "2026-10-11"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.beehiiv.com/"
 # Affiliate link placeholder: the beehiiv Partner Program (https://www.beehiiv.com/partners, checked
 # 2026-10-11) pays up to 60% of the revenue from each referred paying customer, monthly, for a full
@@ -96,7 +96,7 @@ sources:
     accessedAt: "2026-10-11"
   - label: "beehiiv公式: PricingのMarkdown版（購読者数ごとの料金表・プランごとの機能）"
     url: "https://www.beehiiv.com/pricing.md"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-21"
   - label: "beehiiv公式: About（創業者・社員数・2026年第2四半期の数字）"
     url: "https://www.beehiiv.com/about"
     accessedAt: "2026-10-11"
@@ -194,7 +194,7 @@ About（2026-10-11確認）によれば、beehiivは2021年に、Morning Brewの
 :::
 
 :::fact
-料金ページ（2026-10-11確認・米ドル）の初期表示は「購読者1,000人まで・年払い」で、Freeは0ドル、Liteは月49ドル、Proは月95ドル、Enterpriseは個別見積もり。同じページのMarkdown版（/pricing.md）によれば、同じ1,000人の段階の月払いはLiteが59ドル、Proが109ドルで、年払いの総額はLiteが588ドル、Proが1,140ドル。料金は購読者数の段階で上がり、Freeは2,500人まで、Liteは10万人の段階まで（年払いで月399ドル、月払いで469ドル）、Proは25万人以上の段階まで（同869ドル、999ドル）売られる。FAQは、年払いなら月払いより最大20%安いと書くが、料金表から計算すると13〜17%だ。同じFAQによれば、メールの送信数はどのプランでも無制限で、有料購読とデジタル商品の売上からbeehiivは0%しか取らず、書き手は稼いだ額から[Stripe](/ja/articles/stripe)の標準の決済手数料（1件あたり2.9%＋0.30ドル）を引いた分を受け取る。Liteで広告ネットワーク、有料購読、自動化、MCPの書き込みが、Proでbeehiivのブランド表示の削除、AIのボットの制御、Send API、最大10のパブリケーションが、EnterpriseでSSO（SAML）、専用IP、学習に使わずデータを保持しない設定、自前のAIモデルの鍵が加わる。Markdown版は、Liteで加わるAd NetworkとRecommendationsを「試用中は不可・一部の地域では不可」と注記する。2026年8月20日のプロダクト更新は上位のプランを「Max」と呼んでいたが、2026-10-11の料金ページに並ぶプランはFree・Lite・Pro・Enterpriseだった。
+料金ページ（2026-10-11確認・米ドル）の初期表示は「購読者1,000人まで・年払い」で、Freeは0ドル、Liteは月49ドル、Proは月95ドル、Enterpriseは個別見積もり。同じページのMarkdown版（/pricing.md）によれば、同じ1,000人の段階の月払いはLiteが59ドル、Proが109ドルで、年払いの総額はLiteが588ドル、Proが1,140ドル。料金は購読者数の段階で上がり、Freeは2,500人まで、Liteは10万人の段階まで（年払いで月399ドル、月払いで469ドル）、Proは25万人以上の段階まで（同869ドル、999ドル）売られる。FAQは、年払いなら月払いより最大20%安いと書くが、料金表から計算すると13〜17%だ。同じFAQによれば、メールの送信数はどのプランでも無制限で、有料購読とデジタル商品の売上からbeehiivは0%しか取らず、書き手は稼いだ額から[Stripe](/ja/articles/stripe)の標準の決済手数料（1件あたり2.9%＋0.30ドル）を引いた分を受け取る。Liteで広告ネットワーク、有料購読、自動化、MCPの書き込みが、Proでbeehiivのブランド表示の削除、AIのボットの制御、Send API、最大10のパブリケーションが、EnterpriseでSSO（SAML）、専用IP、学習に使わずデータを保持しない設定、自前のAIモデルの鍵が加わる。Markdown版は、Liteで加わるAd NetworkとRecommendationsを「試用中は不可・一部の地域では不可」と注記する。2026年8月20日のプロダクト更新は上位のプランを「Max」と呼んでいたが、2026-10-11の料金ページに並ぶプランはFree・Lite・Pro・Enterpriseだった。2026年12月21日に再確認した/pricing.mdでは、価格と購読者数の段階は変わらず、Liteの機能一覧に「Community」と「beehiiv Agent (Write Access)」が新しい項目として加わっていた。比較表では、beehiivのエージェントによる書き込みはLite以上で使え、Freeでは使えない。
 :::
 
 :::pull

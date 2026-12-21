@@ -6,8 +6,8 @@ lead: "2022年12月7日、マネーフォワード MEは無料会員が連携で
 category: consumer-app
 tags: [personal-finance, fintech, subscription, ruby-on-rails, flutter, mcp]
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-01"
-lastVerified: "2026-10-01"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://moneyforward.com/me"
 # Affiliate link placeholder: as of 2026-10-01 no public page confirms which ASP
 # carries a Money Forward ME program (A8.net and Moshimo Affiliate program search
@@ -145,6 +145,9 @@ sources:
   - label: "Google Play: マネーフォワード ME（com.moneyforward.android.app）"
     url: "https://play.google.com/store/apps/details?id=com.moneyforward.android.app&hl=ja"
     accessedAt: "2026-10-01"
+  - label: "ログミーファイナンス: マネーフォワード 2026年11月期 第3四半期決算説明（2026-10-15）"
+    url: "https://finance.logmi.jp/articles/385932"
+    accessedAt: "2026-12-21"
 ---
 
 マネーフォワードの決算資料で、家計簿アプリはHomeセグメントという名前で出てくる。全社のSaaS ARR476.7億円のうち、Homeのプレミアム課金は40.2億円。会社の看板になった製品の売上は、いまでは全体の1割を切る。それでも利用者は1,830万人を超え、課金ユーザーは67万人を超えて伸び続けている。無料で使える範囲をどこまでにするか。その線引きの歴史が、このアプリのビジネスそのものだ。
@@ -154,7 +157,7 @@ sources:
 マネーフォワード MEは、銀行・証券・クレジットカード・電子マネー・ポイントなどの口座をつなぎ、明細を自動で取り込んで家計簿と資産一覧を作るアプリだ。Web版とiOS版・Android版があり、2012年12月にサービスを始めた。2024年8月に設立されたマネーフォワードホーム株式会社が運営し、App Storeの販売元表記も「Money Forward Home, Inc.」になっている。同じグループの個人事業主・法人向け「[マネーフォワード クラウド](/ja/articles/moneyforward-cloud)」とは別の製品で、決算資料ではHomeセグメントに入る。
 
 :::fact
-決算説明資料（2026-07-13）によれば、2026年11月期第2四半期（2026年3月〜5月）のHomeセグメントの売上高は13.0億円（前年同期比13%増、非連結化したNext Solution社を除くと18%増）で、年末年始のキャンペーンが好調に推移し、プレミアム課金収入は前年同期比26%増だった。マネーフォワード MEの利用者数は1,830万を超え、課金ユーザーは67.3万を超えた。利用者数はアプリのダウンロード数とWEB登録者数の累計と注記されている。決算短信によれば、Homeプレミアム課金のSaaS ARRは2026年5月末で40.17億円（前年同期比30.2%増）。全社のSaaS ARRは476.69億円だった。
+決算説明資料（2026-07-13）によれば、2026年11月期第2四半期（2026年3月〜5月）のHomeセグメントの売上高は13.0億円（前年同期比13%増、非連結化したNext Solution社を除くと18%増）で、年末年始のキャンペーンが好調に推移し、プレミアム課金収入は前年同期比26%増だった。マネーフォワード MEの利用者数は1,830万を超え、課金ユーザーは67.3万を超えた。利用者数はアプリのダウンロード数とWEB登録者数の累計と注記されている。決算短信によれば、Homeプレミアム課金のSaaS ARRは2026年5月末で40.17億円（前年同期比30.2%増）。全社のSaaS ARRは476.69億円だった。続く第3四半期の決算説明（2026-10-15、ログミーファイナンスの書き起こし）では、Homeセグメントは前年同期比23%増とされた一方、プレミアム課金収入は購読期間の延長に伴って減収となり、CEOはその影響を1億1,000万円と説明した。課金ユーザー数は「順調に伸びて」いるとされたが、書き起こしに人数は出ていない。全社のSaaS ARRは486億5,000万円（同30%増）だった。
 :::
 
 :::fact

@@ -6,8 +6,8 @@ lead: "年末調整ほど嫌われている書類仕事は少ない。SmartHRは
 category: saas
 tags: [hr, saas, rails, react, b2b]
 publishedAt: "2026-07-17"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://smarthr.jp/"
 vendor: "SmartHR"
 origin: "JP"
@@ -78,6 +78,12 @@ sources:
   - label: "Google Cloud公式ブログ: SmartHRのGoogle Cloudへのフルマイグレーション（2022-04-27・Cloud Run/App Engine/Cloud SQL）"
     url: "https://cloud.google.com/blog/ja/topics/customers/smarthr-full-migration-to-google-cloud?hl=ja"
     accessedAt: "2026-09-28"
+  - label: "SmartHR（PR TIMES）: 「タレントマネジメントAI」を提供開始（2026-12-17）"
+    url: "https://prtimes.com/main/html/rd/p/000000479.000015987.html"
+    accessedAt: "2026-12-21"
+  - label: "SmartHR（PR TIMES）: スマートフォン向けアプリが300万インストールを突破（2026-12-16）"
+    url: "https://prtimes.com/main/html/rd/p/000000480.000015987.html"
+    accessedAt: "2026-12-21"
 ---
 
 BtoB SaaSの教科書には「強いペインを持つ狭い業務から入れ」と書いてある。SmartHRが選んだ入口は、日本の全企業が毎年必ず苦しむ書類仕事——入社手続きと年末調整だった。労務のシェアNo.1を足場に人事データ基盤へ広がっていく国内SaaSの代表例を、当サイト初のsaasカテゴリ記事として解剖する。
@@ -122,7 +128,7 @@ SmartHRのUXの核心は、「人事担当者のソフト」ではなく「従�
 SmartHRの収益は従業員数に応じた月額課金のSaaSモデルだ。そしてその真価は、課金モデルよりデータの位置取りにある。
 
 :::fact
-労務手続きを起点に、タレントマネジメント（人事評価・配置・スキル管理）、さらにHRアナリティクス・学習管理（LMS）・採用管理（ATS）へと多プロダクト化を進めており、外部連携のアプリストアSmartHR Plusも展開する。シリーズEの発表では、マルチプロダクト展開の加速が資金使途として明示された。
+労務手続きを起点に、タレントマネジメント（人事評価・配置・スキル管理）、さらにHRアナリティクス・学習管理（LMS）・採用管理（ATS）へと多プロダクト化を進めており、外部連携のアプリストアSmartHR Plusも展開する。シリーズEの発表では、マルチプロダクト展開の加速が資金使途として明示された。2026年12月17日には、蓄積した従業員・組織のデータをもとに、対話形式で目標設定・評価・育成計画の下書きや、配置・昇格の候補者の抽出を支援するAIエージェント「タレントマネジメントAI」を有償オプションとして発表した。閲覧できる従業員と項目は既存の権限設定に従い、顧客データはAIの学習に使わないとしている。前日の発表では、従業員が使うスマートフォンアプリが2026年10月に300万インストール（アプリからログインしたアカウント数）を超えたとしている。
 :::
 
 :::guess

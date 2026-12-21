@@ -6,8 +6,8 @@ lead: "「ターミナルにログインは要らない」。2022年の公開以
 category: dev-tool
 tags: [ai, terminal, rust, open-source, coding-agent]
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-02"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.warp.dev/"
 vendor: "Denver Technologies, Inc. (d/b/a Warp.dev)"
 origin: "US"
@@ -91,7 +91,7 @@ techStack:
 sources:
   - label: "Warp公式: トップページ（現在の位置づけ）"
     url: "https://www.warp.dev/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-21"
   - label: "Warp公式ブログ: Introducing Warp（公開ベータと2,300万ドルの調達・2022-04-05）"
     url: "https://www.warp.dev/blog/introducing-warp"
     accessedAt: "2026-10-01"
@@ -182,13 +182,16 @@ sources:
   - label: "Ghostty公式: Financial Support（Hack Clubによる財務スポンサーシップ）"
     url: "https://ghostty.org/docs/sponsor"
     accessedAt: "2026-10-02"
+  - label: "Warp公式ドキュメント: 2026年のチェンジログ"
+    url: "https://docs.warp.dev/changelog/2026/"
+    accessedAt: "2026-12-21"
 ---
 
 ターミナルは、開発者が毎日開くのに、お金を払う習慣がほとんどない道具だ。OSに最初から入っているし、高機能なものもオープンソースで手に入る。Warpは、その「払われない道具」を作るためにベンチャー資金を集めた会社で、だからこそ、何を無料にして何を売るのかを5年のあいだに何度も引き直してきた。その線の動きを追うと、AIの時代に開発者向けの道具がどこで稼ごうとしているのかが見えてくる。
 
 ## サービス解説
 
-Warpは、macOS・Windows・Linuxで動くターミナルと、その中で動くコーディングエージェント、そしてクラウドでエージェントをまとめて走らせる基盤からなる製品群だ。当サイトが確認したトップページ（2026-10-01）のタイトルは「The Open Platform for Automating Development」で、製品として「Factories」「Terminal」「Agent CLI」の3つを並べている。
+Warpは、macOS・Windows・Linuxで動くターミナルと、その中で動くコーディングエージェント、そしてクラウドでエージェントをまとめて走らせる基盤からなる製品群だ。当サイトが確認したトップページ（2026-10-01）のタイトルは「The Open Platform for Automating Development」で、製品として「Factories」「Terminal」「Agent CLI」の3つを並べている。2026年12月21日に見直すと、タイトルは「Open Infrastructure for Cloud Software Factories」、見出しは「The software factory infrastructure platform」に変わっていた（3つの製品の並びは同じ）。
 
 :::fact
 Wikipediaによれば、Warpは2020年6月にザック・ロイドが創業した。Warpのプレスリリース（2026-02-10）は、ロイドをGoogle スプレッドシートとGoogle ドキュメント群の元エンジニアリング責任者と紹介し、本拠をニューヨークとしている。利用規約に書かれた運営法人は Denver Technologies, Inc.（d/b/a Warp.dev）だ。公式ブログによれば、2022年4月5日にMac向けの公開ベータを始め、2024年2月にLinux版を出し、2025年の年次まとめはWindows版を同年2月に出したと書いている。
@@ -214,6 +217,7 @@ Wikipediaによれば、Warpは2020年6月にザック・ロイドが創業し�
 - **ログインなしで始められる**。2024年11月22日から、アカウントを作らずに使い始められる。公式ドキュメントによれば、初回の起動時だけはオンラインである必要があり、そのときにAIの利用量を数えるための利用者IDが作られ、ログインしない場合は匿名の利用者アカウントに結び付けられる。初期設定のあと、ターミナルの基本機能はオフラインでも動く。
 - **外に出るデータを見せる**。公式ドキュメントは、送信されるテレメトリーのイベントを一覧表で公開し、アプリ内の「Network Log」で通信を確認でき、設定のPrivacyから「Help improve Warp」とクラッシュ報告を止められるとしている。同じページによれば、止めていない場合に集めうるのは、機能の利用状況の分析データと、AI機能を動かすためのAIとのやり取りおよびコンソールへの入力で、AIとのやり取りにはシークレットの墨消しが必ず適用される。BusinessとEnterpriseのプランでは、AIとのやり取りとコンソールのデータは集めないと書いている。
 - **ほかのターミナルでも使える**。2026年8月のWarp Agent CLIは、内蔵エージェントを単体のCLIとして切り出したもので、公式ブログはGhostty・iTerm2・VS Code・OS標準のターミナルで動くとしている。
+- **他社のエージェントも同じ画面に並べる**。公式のチェンジログ（2026年10〜12月）には、Kiro CLIやAntigravity CLIへの対応、クラウドで動くCodex・Claude Code・PiのエージェントのMCP呼び出しを実行記録に表示する変更、クラウドのエージェントで動かしているアプリを共有する「Preview URLs」のMCPが並ぶ。ほぼ毎週の更新の多くは、自社のエージェントより、他社のエージェントを走らせる場としての機能だった。
 
 :::fact
 ログインをめぐる方針は、公開から2年半で反転した。創業者のロイドは2024年2月22日の公式ブログで、ログインはチーム機能と、AIの利用量を数えるために必要であり、必要になった時点で求める「後からのログイン」は体験を悪くすると考えるので採らないと書いた。同じ文章で、コンソールのデータは共同作業や端末間の同期を選ばない限りWarpのサーバーへ送らないこと、利用者の声を受けてテレメトリーを任意にしたことも説明している。そのうえで2024年11月22日の公式ブログは、ログイン必須が利用をためらう理由になっていると数百人の開発者から伝えられたとして、必須をやめたと発表した。

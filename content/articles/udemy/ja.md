@@ -6,8 +6,8 @@ lead: "Udemyのテックブログには、自社の弱点が率直に書いて�
 category: consumer-app
 tags: [online-learning, marketplace, subscription, b2b, nextjs, django]
 publishedAt: "2026-09-28"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.udemy.com/"
 # Affiliate link placeholder: the owner must join the Udemy affiliate program
 # (https://www.udemy.com/affiliate/, run on Impact; Japan applications are reviewed by Benesse)
@@ -77,6 +77,9 @@ sources:
   - label: "Coursera, Inc. Form 10-Q（2026年第2四半期・Udemy取得の対価と統合後の業績）"
     url: "https://www.sec.gov/Archives/edgar/data/0001651562/000165156226000063/cour-20260630.htm"
     accessedAt: "2026-09-28"
+  - label: "Coursera: 2026年第3四半期決算（Business Wire配信のFinviz転載・2026-10-29）"
+    url: "https://finviz.com/news/412166/coursera-reports-third-quarter-2026-financial-results"
+    accessedAt: "2026-12-21"
   - label: "Udemy公式ブログ: UdemyとCourseraの統合合意（2025-12）"
     url: "https://blog.udemy.com/udemy-coursera-combine/"
     accessedAt: "2026-09-28"
@@ -207,7 +210,7 @@ Udemyの収益は、法人向けのUdemy Business、個人向けの買い切り�
 :::
 
 :::fact
-Courseraの2026年第2四半期の四半期報告書（Form 10-Q）によれば、Udemyの取得の対価は6億7,360万ドルで、そのほとんどは1億1,660万株のCoursera株式だった。統合後の5月11日から6月30日までに、Udemyは売上1億380万ドル、純損失3,120万ドルを計上した。統合後もCourseraの報告セグメントは法人（Enterprise）と個人（Consumer）の2つのままで、同四半期の統合・再編関連の費用は7,980万ドルだった。Wikipediaによれば、2025年12月の合意時点でUdemyの株式価値は約9億3,000万ドルと見積もられていた。
+Courseraの2026年第2四半期の四半期報告書（Form 10-Q）によれば、Udemyの取得の対価は6億7,360万ドルで、そのほとんどは1億1,660万株のCoursera株式だった。統合後の5月11日から6月30日までに、Udemyは売上1億380万ドル、純損失3,120万ドルを計上した。統合後もCourseraの報告セグメントは法人（Enterprise）と個人（Consumer）の2つのままで、同四半期の統合・再編関連の費用は7,980万ドルだった。Udemyを3か月まるごと含む最初の四半期になった2026年第3四半期（10月29日発表）では、売上は3億7,670万ドル（前年同期比94%増）で、法人部門が2億90万ドル（同214%増）、個人部門が1億7,580万ドル（同35%増）。純損失は2,560万ドル、調整後EBITDAは6,150万ドルだった。年換算1億1,500万ドルの純額の統合効果の目標は、当初の24か月ではなく統合から8か月以内に達成できる見込みだとしている。Udemy単独の売上は示されていない。Wikipediaによれば、2025年12月の合意時点でUdemyの株式価値は約9億3,000万ドルと見積もられていた。
 :::
 
 :::fact

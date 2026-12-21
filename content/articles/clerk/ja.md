@@ -6,8 +6,8 @@ lead: "Clerkの料金ページには、ほかの認証サービスでは見か�
 category: dev-tool
 tags: [authentication, user-management, nextjs, react, saas, b2b, ai-agent]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
-lastVerified: "2026-11-02"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://clerk.com/"
 # Affiliate link placeholder: no public affiliate program for Clerk was found (checked
 # 2026-11-02 on clerk.com/pricing, clerk.com/llms.txt and the legal index; clerk.com/affiliates
@@ -73,7 +73,7 @@ techStack:
 sources:
   - label: "Clerk公式: Pricing（プラン・従量単価・アドオン・FAQ）"
     url: "https://clerk.com/pricing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-21"
   - label: "Clerk公式Changelog: New plans, more value（2026-02-05の料金改定）"
     url: "https://clerk.com/changelog/2026-02-05-new-plans-more-value"
     accessedAt: "2026-11-02"
@@ -164,6 +164,18 @@ sources:
   - label: "GitHub: clerk/javascript"
     url: "https://github.com/clerk/javascript"
     accessedAt: "2026-11-02"
+  - label: "Clerk公式Changelog: Switch existing applications to 3072-bit signing keys（2026-12-15）"
+    url: "https://clerk.com/changelog/2026-12-15-switch-to-rsa-3072-signing-keys"
+    accessedAt: "2026-12-21"
+  - label: "Clerk公式Changelog: Sign in to Clerk with your Claude account（2026-12-16）"
+    url: "https://clerk.com/changelog/2026-12-16-sign-in-with-claude"
+    accessedAt: "2026-12-21"
+  - label: "Clerk公式Changelog: Direct Sign-In for personal agents（2026-12-18）"
+    url: "https://clerk.com/changelog/2026-12-18-direct-sign-in-for-personal-agents"
+    accessedAt: "2026-12-21"
+  - label: "Clerk公式Changelog: Sign in with ChatGPT（2026-12-18）"
+    url: "https://clerk.com/changelog/2026-12-18-sign-in-with-chatgpt"
+    accessedAt: "2026-12-21"
 ---
 
 Clerkは、Webやモバイルのアプリに「サインアップ」「サインイン」「プロフィール」の画面と、その裏のユーザー管理をまとめて組み込むサービスだ。[Supabase](/ja/articles/supabase)や[Firebase](/ja/articles/firebase)がデータベースの付属品として認証を持つのに対し、Clerkは認証とユーザー管理そのものを主役にして、画面の部品から売る。比較の相手になりやすい[Auth0](/ja/articles/auth0)が、標準のログイン画面（Universal Login）を自社の認可サーバーに置き、アプリからそこへリダイレクトさせる設計を基本にするのに対して、Clerkの画面はアプリの中に置かれる。この記事は、2026年11月2日に読んだ料金ページ、ドキュメント、公式ブログ、障害の事後報告から、その仕組みと収益の構造を見ていく。当サイトはClerkを運用した体験を書いているのではなく、公開されている一次情報を読み合わせている。
@@ -340,6 +352,10 @@ MRUという単位は、Clerkが狙う顧客をはっきり映しているとみ
 
 :::fact
 公式のllms.txtとChangelog（2026-11-02閲覧）によれば、ClerkはMCPサーバー（`mcp.clerk.com`）、npmで入れるCLI、フレームワーク別の手順をエージェントに渡すskillsを公開している。2026年10月15日には、MCPサーバーからClerkのアカウントにサインインして、アプリの作成、認証の設定、ユーザーの管理、本番インスタンスの用意まで、利用者が承認した範囲で操作できるようになった。10月30日には、Personal Agent Protocolと標準のOAuthを土台に、エージェントの身元を確かめて認証する「Clerk for Agent Auth」をプライベートベータとして発表した。シリーズCの記事は、出資を主導した1社がAnthropicのAnthology Fundで、資金の使い道の第一にエージェントの身元（Agent Identity）を挙げている。不正対策のClerk Protectは2026年10月23日に正式に発表され、VPNやTorからの登録の遮断、国別の制限、IPごとの登録数の制限などがBusinessに入った。
+:::
+
+:::fact
+2026年12月のChangelog（2026-12-21閲覧）は、エージェント向けの入口をさらに広げた。12月16日には、開発者がClaudeのアカウントでClerkのダッシュボードにサインインできるようになり、Claudeに入れるClerkのプラグインからも、Clerkのサインイン画面を通らずに接続を承認できるようになった（ベータ）。12月18日には、Personal Agent Protocol（Poppy）v1.0による「Direct Sign-In」に対応した。個人のエージェントがサイトの `/.well-known/poppy.json` を読んでサインインの方法と公開APIやMCPサーバーを知り、利用者はエージェントの要求を確かめてから承認するか拒否する。ダッシュボードの「Agents」から有効にする設定で、公式は個人のエージェントとの試験は「まだ初期」だと書く。同じ日に、アプリの利用者がChatGPTでサインアップ・サインインできるソーシャル接続も加わったが、自社のOpenAIの認証情報とOpenAI側のプログラムへの参加が要る。認証の土台では、12月4日以降に作るアプリの署名鍵がRSA-3072になり、12月15日からは既存のアプリも任意でRSA-2048から切り替えられる。古い鍵は切り替えから30日後に自動で失効するため、長く使うトークンはそれまでに発行し直す必要がある。料金ページ（同日閲覧）のプランと単価は11月2日から変わっていない。
 :::
 
 :::guess

@@ -6,8 +6,8 @@ lead: "A video made in CapCut doesn't necessarily end up on TikTok. The same vid
 category: consumer-app
 tags: [video-editing, mobile-app, ai-tools, bytedance, creator-tools]
 publishedAt: "2026-07-23"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.capcut.com/"
 vendor: "ByteDance Ltd."
 origin: "CN"
@@ -67,6 +67,12 @@ sources:
   - label: "Press report, Newsweek: CapCut paid plan price increase (February 17, 2026; change in annual price)"
     url: "https://www.newsweek.com/app-used-millions-nearly-doubles-subscription-price-overnight-11535999"
     accessedAt: "2026-09-28"
+  - label: "CapCut official newsroom: CapCut World LA (2026-10-26, 700M+ users, ChatGPT plugin announced)"
+    url: "https://www.capcut.com/newsroom/capcut-world-la"
+    accessedAt: "2026-12-21"
+  - label: "South China Morning Post: CapCut's ChatGPT plugin goes live (2026-12-01)"
+    url: "https://www.scmp.com/tech/article/3376451/bytedances-capcut-lands-chatgpt-chinese-ai-firms-press-advantage-video"
+    accessedAt: "2026-12-21"
 ---
 
 ## Service overview
@@ -75,6 +81,10 @@ CapCut is the video editing app developed by ByteDance. Per aggregated Wikipedia
 
 :::fact
 Per aggregated Wikipedia reporting, CapCut reached 200 million monthly active users in 2022, was the second-most downloaded app in the US as of March 2023 (per the Wall Street Journal), and passed 1 billion cumulative downloads on Google Play alone by January 2025. CapCut's official site describes AI image editing (background removal, resolution enhancement), AI video editing (trimming, transitions, captions), text-to-speech, and a template library exceeding 870,000 items. Wikipedia also reports that in January 2025, CapCut was temporarily suspended alongside TikTok in the US, restored within the same month, with full app store availability back by February 13.
+:::
+
+:::fact
+According to CapCut's official newsroom (October 26, 2026), CapCut has more than 700 million users across 170+ markets and 30 languages. The same announcement said a ChatGPT plugin would arrive "in the coming months": draft an idea in ChatGPT, assemble a first cut in CapCut, and refine it through conversation. The South China Morning Post (December 1, 2026) reported that the plugin went live that Monday, letting users generate clips and edit footage with conversational prompts inside ChatGPT. The editing engine's outlets now extend beyond rival social networks to a rival's AI assistant.
 :::
 
 :::pull

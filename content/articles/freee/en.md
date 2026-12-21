@@ -6,8 +6,8 @@ lead: "Every March, freee's paying sole-proprietor base jumps, and by June it ha
 category: saas
 tags: [accounting, small-business, fintech, ruby-on-rails, mcp]
 publishedAt: "2026-09-28"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.freee.co.jp/"
 # Affiliate link placeholder: the owner must join the freee affiliate program via an ASP
 # (A8.net or Moshimo Affiliate; see https://www.freee.co.jp/affiliate/) before enabling this block.
@@ -53,7 +53,7 @@ techStack:
   - layer: "AI agent integration"
     name: "freee-mcp (TypeScript, MCP server)"
     confidence: confirmed
-    evidence: "The official GitHub repository describes an official MCP server plus Agent Skills that let AI agents operate 12 freee APIs (accounting, HR, invoicing and more) and e-signature; written in TypeScript, Apache-2.0, authenticating via OAuth 2.0 + PKCE, with a public Remote MCP URL"
+    evidence: "The official GitHub repository describes an official MCP server plus Agent Skills that let AI agents operate 14 freee APIs (accounting, HR, invoicing and more) and e-signature; written in TypeScript, Apache-2.0, authenticating via OAuth 2.0 + PKCE, with a public Remote MCP URL"
     evidenceUrl: "https://github.com/freee/freee-mcp"
   - layer: "Internal AI platform"
     name: "LiteLLM on AWS"
@@ -65,6 +65,9 @@ techStack:
     confidence: likely
     evidence: "Our own observation (www.freee.co.jp, 2026-09-28): DNS is a CNAME to Akamai's edgekey.net and an akamai-grn header is returned, alongside x-amz-cf-pop (NRT) and x-amz-server-side-encryption. This suggests Akamai in front, serving S3 content via CloudFront. The product itself (secure.freee.co.jp) may be served differently"
 sources:
+  - label: "freee K.K.: Consolidated financial results for Q1 of the fiscal year ending June 2027 (Japanese GAAP, 2026-11-11)"
+    url: "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261111/20261111573673.pdf"
+    accessedAt: "2026-12-21"
   - label: "freee K.K.: FY2026.6 earnings presentation (Japanese, 2026-08-13)"
     url: "https://contents.xj-storage.jp/xcontents/AS08692/97bc7144/e317/47ab/926b/998554b4c0e4/20260814105745837s.pdf"
     accessedAt: "2026-09-28"
@@ -91,7 +94,7 @@ sources:
     accessedAt: "2026-09-28"
   - label: "GitHub: freee/freee-mcp (official MCP server)"
     url: "https://github.com/freee/freee-mcp"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "freee official: Pricing for sole proprietors"
     url: "https://www.freee.co.jp/personal-business/accounting/pricing/"
     accessedAt: "2026-09-28"
@@ -142,7 +145,7 @@ According to other posts on the same blog, freee's standard infrastructure is Am
 :::
 
 :::fact
-According to the official GitHub repository, freee-mcp is open source under Apache-2.0, written in TypeScript, and exposes 515 operations across 12 freee APIs — accounting, HR, invoicing, time tracking, sales and more — plus e-signature to AI agents. It works in two layers: the MCP server handles OAuth 2.0 + PKCE authentication and validates requests against OpenAPI schemas, while Agent Skills inject only the API references and operation recipes the AI needs into its context. According to the growth potential document, the cumulative number of businesses that have used freee-mcp grew from about 5,000 in March 2026 to about 18,000 in June, and freee's public APIs number more than 380.
+According to the official GitHub repository, freee-mcp is open source under Apache-2.0, written in TypeScript, and exposes 642 operations across 14 freee APIs — accounting, HR, invoicing, time tracking, sales, fixed assets, tax filing and more — plus e-signature to AI agents (per the README as of December 18, 2026; 12 APIs and 515 operations on September 28). It works in two layers: the MCP server handles OAuth 2.0 + PKCE authentication and validates requests against OpenAPI schemas, while Agent Skills inject only the API references and operation recipes the AI needs into its context. According to the growth potential document, the cumulative number of businesses that have used freee-mcp grew from about 5,000 in March 2026 to about 18,000 in June, and freee's public APIs number more than 380.
 :::
 
 :::guess
@@ -154,7 +157,7 @@ Keeping a 14-year-old Rails monolith and laying MCP over it as a thin new layer 
 freee's revenue rests on monthly and annual subscriptions, plus fee-based revenue that scales with transactions, such as corporate cards.
 
 :::fact
-According to the financial results (2026-08-13), revenue for the fiscal year ended June 2026 was ¥42.44B (up 27.6%), operating income was ¥1.09B (up 78.6%), and adjusted operating income excluding stock compensation and similar items was ¥2.66B (up 41.3%). According to the earnings presentation, of ¥43.6B in ARR, corporations accounted for ¥34.8B and sole proprietors for ¥8.8B, and fee-based transaction ARR grew 65.4% on the expansion of the corporate credit card business. For the fiscal year ending June 2027, freee targets revenue of ¥52.2B (up 23.0% on FY2026 platform-business revenue) and an adjusted operating margin of 11%.
+According to the financial results (2026-08-13), revenue for the fiscal year ended June 2026 was ¥42.44B (up 27.6%), operating income was ¥1.09B (up 78.6%), and adjusted operating income excluding stock compensation and similar items was ¥2.66B (up 41.3%). According to the earnings presentation, of ¥43.6B in ARR, corporations accounted for ¥34.8B and sole proprietors for ¥8.8B, and fee-based transaction ARR grew 65.4% on the expansion of the corporate credit card business. For the fiscal year ending June 2027, freee targets revenue of ¥52.2B (up 23.0% on FY2026 platform-business revenue) and an adjusted operating margin of 11%. In the first quarter of that year (July to September 2026; results filed November 11, 2026), revenue was ¥12.03B (up 23.5% year over year), operating income ¥0.76B (up 180.6%) and adjusted operating income ¥1.49B (up 115.5%). Platform ARR at the end of September was ¥45.27B (up 21.9%), and paying customers numbered 694,707 (up 11.2%).
 :::
 
 :::fact

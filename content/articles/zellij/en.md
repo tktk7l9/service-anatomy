@@ -6,8 +6,8 @@ lead: "A terminal multiplexer splits your terminal and keeps your work alive aft
 category: dev-tool
 tags: [terminal, rust, open-source, webassembly, developer-tools]
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-02"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://zellij.dev/"
 vendor: "zellij-org"
 origin: "AT"
@@ -137,6 +137,9 @@ sources:
   - label: "GitHub Sponsors: imsnif (donation goal, sponsor count)"
     url: "https://github.com/sponsors/imsnif"
     accessedAt: "2026-10-02"
+  - label: "Zellij 0.46 release post (built-in terminal, attention inbox, session previews, 2026-11-11)"
+    url: "https://zellij.dev/news/terminal-inbox-session-previews/"
+    accessedAt: "2026-12-21"
 ---
 
 Split the terminal into panes, and keep the work alive when SSH drops. Tools that do this are called terminal multiplexers, and they have been given away for free for decades. Zellij entered that field in 2020 as an open-source project written in Rust, and its site calls it a "Terminal Workspace with Batteries Included". This dissection uses only public documents, the repository and HTTP headers. It is not a review based on our own extended use of the tool.
@@ -146,7 +149,7 @@ Split the terminal into panes, and keep the work alive when SSH drops. Tools tha
 Zellij runs inside whatever terminal emulator you already have and manages panes, tabs and sessions. The official FAQ stresses that it does not tie you to a specific terminal emulator, and that your existing shell, editor and dotfiles keep working.
 
 :::fact
-According to the GitHub API, the repository zellij-org/zellij was created on 1 September 2020 and is licensed under MIT. When we fetched it on 1 October 2026 (UTC) it had 35,610 stars and 1,470 forks, and Rust accounted for about 98.0% of the code by bytes. There were 71 releases: the first tag was v0.1.0-alpha on 21 January 2021 and the latest was v0.45.1 on 28 August 2026. The latest release ships binaries for Linux (x86_64 and aarch64, musl), macOS (x86_64 and aarch64) and Windows (x86_64, with an MSI installer).
+According to the GitHub API, the repository zellij-org/zellij was created on 1 September 2020 and is licensed under MIT. When we fetched it on 1 October 2026 (UTC) it had 35,610 stars and 1,470 forks, and Rust accounted for about 98.0% of the code by bytes. There were 71 releases: the first tag was v0.1.0-alpha on 21 January 2021 and the latest was v0.45.1 on 28 August 2026 (v0.46.0 followed on 11 November, then a v0.46.1 tag). The latest release ships binaries for Linux (x86_64 and aarch64, musl), macOS (x86_64 and aarch64) and Windows (x86_64, with an MSI installer).
 :::
 
 :::fact
@@ -171,6 +174,7 @@ What follows covers design choices described in the official documents, not our 
 - **A pause before anything destructive.** When a session is resurrected, saved commands do not run straight away. They wait behind a "Press ENTER to run..." banner, and the documentation gives the reason: avoiding accidents with commands like `rm -rf`. According to the layouts documentation, commands in a layout loaded from a remote URL are held back the same way.
 - **Less friction on upgrade.** In 0.45.0 the release-notes screen that appears after an update detects new keybindings missing from your config file and offers to add them with one keypress.
 - **Several people in one session.** The FAQ describes "True Multiplayer": multiple users connect to the same session and each gets their own coloured cursor. Version 0.45.0 sizes tabs per client, so one person on a small screen no longer shrinks the view of people who are looking at a different tab.
+- **Collecting the panes that are waiting.** According to the 0.46.0 release post of 11 November 2026, the session manager gained an "attention inbox" that gathers the panes, tabs and sessions needing attention. Programs signal it with the OSC 7501 escape sequence; the post names coding agents as the main motivation and links a guide to managing several of them. The same release added a built-in terminal started with `zellij terminal`, a tray icon on Linux, macOS and Windows with a colour-coded count of what is waiting, previews of other sessions without switching to them, and a settings screen that changes configuration at runtime.
 
 The pages differ on supported platforms. The 0.44.0 release post says Zellij now runs natively on Windows, and the installation guide has steps for the Windows binary, while the FAQ's platform list still read "Windows: Via WSL" on 2026-10-01. Going by the release post and the distributed binaries, native support looks like the current state.
 

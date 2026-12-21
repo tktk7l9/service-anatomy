@@ -6,8 +6,8 @@ lead: "A pedometer's number resets to zero every midnight, no matter how far you
 category: consumer-app
 tags: [ios, android, health, generative-ai, indie-dev]
 publishedAt: "2026-07-16"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://pixelpot.smak.works/"
 vendor: "Akihito Shimizu (independent developer)"
 origin: "JP"
@@ -58,7 +58,7 @@ sources:
     accessedAt: "2026-09-28"
   - label: "App Store: PixelPot (pricing, IAP, ratings)"
     url: "https://apps.apple.com/jp/app/id6758675804"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-21"
   - label: "Google Play: PixelPot"
     url: "https://play.google.com/store/apps/details?id=com.smak0412.pixelpot"
     accessedAt: "2026-07-16"
@@ -74,7 +74,7 @@ The greatest enemy of health apps is neither laziness nor lack of exercise — i
 PixelPot is an iOS/Android app where your daily steps grow a plant. The more you walk, the more the plant in your pot grows; fully bloomed plants are preserved in a collection.
 
 :::fact
-The developer is independent developer Akihito Shimizu. Steps are read automatically from HealthKit (Apple Health) on iOS and from Health Connect on Android, and growth can also be checked in a home-screen widget (per the official site and the App Store description). Seeds come in three tiers — normal, silver, and gold. According to the official FAQ, silver and gold seeds have AI generate a different image for each plant every time, while normal seeds are picked at random from a set of prepared plants. As of September 28, 2026, the App Store rating is 4.8 (10,250 reviews), up from 8,099 when we first wrote this on July 16, 2026; the app is in the Health & Fitness category. The app is free, with consumable purchases such as silver seeds (¥200) and gold seeds (¥400), plus monthly plans: Silver at ¥480 and Gold at ¥980.
+The developer is independent developer Akihito Shimizu. Steps are read automatically from HealthKit (Apple Health) on iOS and from Health Connect on Android, and growth can also be checked in a home-screen widget (per the official site and the App Store description). Seeds come in three tiers — normal, silver, and gold. According to the official FAQ, silver and gold seeds have AI generate a different image for each plant every time, while normal seeds are picked at random from a set of prepared plants. When we checked on December 21, 2026, the App Store rating was 4.8 (12,000 reviews), up from 8,099 when we first wrote this on July 16, 2026, and 10,250 on September 28; the app is in the Health & Fitness category. The app is free, with consumable purchases such as silver seeds (¥200) and gold seeds (¥400), plus monthly plans: Silver at ¥480 and Gold at ¥980.
 :::
 
 :::pull
@@ -99,7 +99,7 @@ Against step-based gamification rivals — location games like Pokémon GO, or p
 ::techstack
 
 :::fact
-The confirmed technical elements: automatic step retrieval via HealthKit on iOS and Health Connect on Android (App Store and official site), a home-screen widget, AI-generated illustrations for silver and gold seeds alongside random picks from prepared plants for normal seeds (official FAQ, model undisclosed), and an official site served by Next.js on Vercel (Tokyo region) per our observation on July 16, 2026, unchanged when re-observed on September 28, 2026. The app's implementation framework is not disclosed.
+The confirmed technical elements: automatic step retrieval via HealthKit on iOS and Health Connect on Android (App Store and official site), a home-screen widget, AI-generated illustrations for silver and gold seeds alongside random picks from prepared plants for normal seeds (official FAQ, model undisclosed), and an official site served by Next.js on Vercel (Tokyo region) per our observation on July 16, 2026, unchanged when re-observed on September 28, 2026. The app's implementation framework is not disclosed. Version 3.4.0 (October 27, 2026) added a pre-check that warns, before you plant a gold seed, if what you typed may involve rights-protected material or extreme content (per the App Store release notes) — an input check placed in front of the seeds that use generative AI.
 :::
 
 :::guess
@@ -111,7 +111,7 @@ The pricing design hints at the cost structure of generation. Normal seeds draw 
 It starts as a free pedometer, with revenue building through a staircase of small purchases.
 
 :::fact
-As of September 28, 2026, the App Store lists purchase items including silver seeds (¥200) and gold seeds (¥400) as consumables, Silver (¥480/month) and Gold (¥980/month) plans, an extra group slot (¥200), growth items (tasty water and super fertilizer, ¥120 each), a one-film pack (¥120), a dashboard unlock (¥980), and a tip-style support purchase (¥100). The App Store shows only the main items, so the larger film packs (up to ¥480) and the ¥500 support purchase listed in our first version do not appear in the current list. The privacy label lists data collection for third-party advertising (device ID, usage data, not linked to the user), indicating a hybrid of ads and in-app purchases.
+When we checked on December 21, 2026, the App Store listed purchase items including silver seeds (¥200) and gold seeds (¥400) as consumables, Silver (¥480/month) and Gold (¥980/month) plans, an extra group slot (¥200), growth items (tasty water and super fertilizer, ¥120 each), a one-film pack (¥120), and a dashboard unlock (¥980). The App Store shows only the main items, so the larger film packs (up to ¥480) and the tip-style support purchase (¥100 in the September list, ¥500 in our first version) do not appear in the current list. The privacy label lists, not linked to the user, device IDs collected for third-party advertising and usage data collected for analytics, indicating a hybrid of ads and in-app purchases.
 :::
 
 :::guess

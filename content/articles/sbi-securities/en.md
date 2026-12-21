@@ -6,8 +6,8 @@ lead: "In August 2023, SBI Securities announced what it called the \"Zero Revolu
 category: consumer-app
 tags: [fintech, securities, investing, nisa, aws, points]
 publishedAt: "2026-09-29"
-updatedAt: "2026-09-29"
-lastVerified: "2026-09-29"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.sbisec.co.jp/"
 # Affiliate link placeholder: the owner must join the SBI Securities program on
 # LinkShare Japan (https://www.linkshare.ne.jp/advertiser/47482/) and pass its
@@ -85,6 +85,12 @@ sources:
   - label: "Wikipedia (Japanese): SBI Securities (history)"
     url: "https://ja.wikipedia.org/wiki/SBI%E8%A8%BC%E5%88%B8"
     accessedAt: "2026-09-29"
+  - label: "SBI Securities: results presentation for the first half of FY ending March 2027 (2026-11-02)"
+    url: "https://search.sbisec.co.jp/v2/popwin/info/home/irpress/kessanshiryou_261102.pdf"
+    accessedAt: "2026-12-21"
+  - label: "SBI Securities: notice on reaching 17 million comprehensive securities accounts (2026-10-15)"
+    url: "https://search.sbisec.co.jp/v2/popwin/info/home/irpress/home_prestory261015_021530.pdf"
+    accessedAt: "2026-12-21"
 ---
 
 For a long time, a brokerage made its money by taking a fee on every trade. Online brokers won customers from full-service firms by cutting that fee, but in 2023 SBI Securities cut the commission on Japanese stock trades to zero. Two and a half years later, its results are at a record high. What replaced the fee shows up in the pie chart of its earnings presentation, in the way its trading system is built, and in its web of point partnerships.
@@ -150,6 +156,10 @@ According to the earnings presentation, the revenue mix for the fiscal year ende
 
 :::fact
 The same presentation puts customer assets at about ¥66 trillion, accounts with regular mutual fund investing at about 3.87 million, and NISA purchases at ¥2.41 trillion for January to March 2026 (up 27.2% year on year). Its highlights for the fiscal year ended March 2026 include a business alliance with SMBC Group for asset management services on Olive, a retail alliance with au Financial Group, and "SBI Hyper Deposit," an automatic sweep of cash balances with SBI Shinsei Bank, which passed ¥1 trillion in January 2026. The 2023 Zero Revolution release calls its partnerships with companies across many industries an "open alliance" strategy, under which it has pursued "multi-point" and "multi-card" strategies supporting many points and cards.
+:::
+
+:::fact
+According to the results presentation for the first half of the fiscal year ending March 2027 (April to September 2026), consolidated operating revenue was ¥191.0 billion (up 48.3% year on year), operating income ¥66.9 billion (up 75.4%), and interim net income ¥45.4 billion (up 62.1%). Domestic stock trading value was ¥514.6 trillion (up 132.4%), and even with zero trading fees, brokerage commissions grew to ¥19.2 billion (up 26.5%). Customer assets were about ¥79 trillion at the end of September 2026 (up 39%). During the half, domestic margin balances passed ¥3 trillion, a first among major online brokers (June), and margin accounts passed 2 million (August). A notice on October 15, 2026 says comprehensive securities accounts reached 17 million across the group, including SBI Neotrade Securities and FOLIO, about 5.5 months after reaching 16 million. NISA purchases totaled ¥5.1423 trillion for January to September 2026 (up 30.1%).
 :::
 
 :::fact

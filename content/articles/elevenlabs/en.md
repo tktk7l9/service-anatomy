@@ -1,13 +1,13 @@
 ---
 service: "ElevenLabs"
-title: "The Company That Turned the Voice Into an API — How ElevenLabs Reached an $11B Valuation With 75ms Speech and Paying the People Behind the Voices"
-description: "ElevenLabs bundles text to speech, transcription, dubbing, and voice agents into one AI audio company. Founded in 2022 by two Poles, it was valued at $11 billion in February 2026 and passed $500 million in ARR that April. A dissection — from its official blog, pricing pages, docs, and careers pages — of an API that starts speaking in about 75 milliseconds, a WebSocket you can pour LLM output into, a Voice Library that lists only human-verified voices and pays their owners in cash, and a 22%-for-12-months affiliate program."
-lead: "The API price list reads $0.04 per 1,000 characters and about 75ms. The voice marketplace says it lists only professional voices verified by a human, and pays their owners in cash through Stripe whenever they are used. Less than four years after its founding, ElevenLabs is valued at $11 billion with more than $500 million in ARR. It is at once a developer tool, an exchange for voice actors, and an enterprise call center. This is a dissection of how it is built and how it makes money."
+title: "The Company That Turned the Voice Into an API — How ElevenLabs Reached a $22B Valuation With 100ms Speech and Paying the People Behind the Voices"
+description: "ElevenLabs bundles text to speech, transcription, dubbing, and voice agents into one AI audio company. Founded in 2022 by two Poles, it was valued at $11 billion in February 2026 and passed $500 million in ARR that April, and was valued at $22 billion in September. A dissection — from its official blog, pricing pages, docs, and careers pages — of an API that starts speaking in about 100 milliseconds, a WebSocket you can pour LLM output into, a Voice Library that lists only human-verified voices and pays their owners in cash, and a 22%-for-12-months affiliate program."
+lead: "The API price list reads $0.04 per 1,000 characters and about 100ms. The voice marketplace says it lists only professional voices verified by a human, and pays their owners in cash through Stripe whenever they are used. Less than four years after its founding, ElevenLabs is valued at $22 billion with more than $500 million in ARR. It is at once a developer tool, an exchange for voice actors, and an enterprise call center. This is a dissection of how it is built and how it makes money."
 category: ai-tool
 tags: [ai-voice, text-to-speech, api, voice-agents, creator-economy]
 publishedAt: "2026-09-28"
-updatedAt: "2026-10-06"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://elevenlabs.io/"
 # Affiliate link placeholder: the owner must sign up for the ElevenLabs affiliate program
 # (https://elevenlabs.io/affiliates, managed on PartnerStack) before enabling this block.
@@ -21,9 +21,9 @@ heroTheme: "elevenlabs"
 scores: { product: 4.5, ux: 4.0, tech: 4.5, business: 4.5 }
 techStack:
   - layer: "Voice models"
-    name: "Eleven v3 / Multilingual v2 / Flash v2.5 / Scribe v2 (in-house)"
+    name: "Eleven v4 / Eleven v3 / Multilingual v2 / Flash v2.5 / Scribe v3 (in-house)"
     confidence: confirmed
-    evidence: "The official model list documents Eleven v3 (70+ languages), Flash v2.5 (~75ms), and Scribe v2 (transcription in 90+ languages), among others (all in-house)"
+    evidence: "The official model list documents the flagship Eleven v4 (90+ languages), Eleven v3 (70+ languages), Flash v2.5 (~100ms median latency), and Scribe v3 (transcription in 90+ languages), among others (all in-house; checked 2026-12-21)"
     evidenceUrl: "https://elevenlabs.io/docs/overview/models"
   - layer: "GPUs and cloud"
     name: "Google Cloud G4 VM (NVIDIA RTX PRO 6000 Blackwell)"
@@ -69,6 +69,9 @@ techStack:
     confidence: likely
     evidence: "Our observation (2026-09-28) found the official site's images under eleven-public-cdn.elevenlabs.io/payloadcms/ and payload.elevenlabs.io allowed in the frame-ancestors directive of its Content-Security-Policy. No official statement was found"
 sources:
+  - label: "ElevenLabs official blog: $300M employee tender offer at a $22B valuation (2026-09-30)"
+    url: "https://elevenlabs.io/blog/tender-22bn"
+    accessedAt: "2026-12-21"
   - label: "ElevenLabs official blog: $500M Series D at an $11B valuation (2026-02-04)"
     url: "https://elevenlabs.io/blog/series-d"
     accessedAt: "2026-09-28"
@@ -92,13 +95,13 @@ sources:
     accessedAt: "2026-09-28"
   - label: "ElevenLabs official: pricing (ElevenAPI)"
     url: "https://elevenlabs.io/pricing/api"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "ElevenLabs official: pricing (ElevenAgents, billed per call minute)"
     url: "https://elevenlabs.io/pricing/agents"
     accessedAt: "2026-09-28"
   - label: "ElevenLabs official docs: Models"
     url: "https://elevenlabs.io/docs/overview/models"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "ElevenLabs official API reference: text to speech over WebSocket with streamed text input"
     url: "https://elevenlabs.io/docs/api-reference/text-to-speech/v-1-text-to-speech-voice-id-stream-input"
     accessedAt: "2026-09-28"
@@ -155,6 +158,8 @@ According to Wikipedia, ElevenLabs was founded in 2022 by two Poles: Piotr Dąbk
 
 :::fact
 The official Series D announcement said the company closed 2025 with "over $330 million in ARR." An official blog post on May 5, 2026 put year-end 2025 ARR at $350 million and announced that ARR passed $500 million within the first four months of 2026. The same post says the company has 530 people across more than 50 countries, and that growth was driven by enterprises deploying voice agents in customer support, sales, hiring, and more. The post covers the third close of the Series D, and new investors include institutions such as BlackRock, corporates such as NVIDIA, Santander, and Deutsche Telekom, and actors including Jamie Foxx. The Series D announcement names customers including Deutsche Telekom, Revolut, Meta, Epic Games, Duolingo, and NVIDIA.
+
+An official blog post on September 30, 2026 announced a $300 million employee tender offer, led by Wellington and T. Rowe Price, that values ElevenLabs at $22 billion, double the Series D valuation from February. The same post says enterprise now accounts for 55% of revenue, its agents handle more than 15 million conversations a week (three times February's level), and headcount has passed 800.
 :::
 
 :::pull
@@ -167,7 +172,7 @@ It owns the models that make voices, the market that sells voices, and the call 
 
 ElevenLabs's UX is designed in three directions: speed for developers, choice for creators, and pay for the people who own the voices.
 
-- **It promises time-to-first-sound in numbers.** The official model list puts Flash v2.5 latency at "~75ms" and the conversation-tuned Eleven v3 Conversational at "~280ms." Quality-first v3 and speed-first Flash sit side by side, and you choose by use case.
+- **It promises time-to-first-sound in numbers.** The official model list puts Flash v2.5 and Eleven v4 Turbo latency at "~100ms" and the conversation-tuned Eleven v3 Conversational at "~165ms" (medians excluding application and network latency). Quality-first v4 and v3 sit beside speed-first Flash and Turbo, and you choose by use case.
 - **You can pour LLM output straight in.** The WebSocket endpoint lets you send text a little at a time while receiving audio, and it returns each character's start time and duration (alignment). Starting to speak before the LLM has finished writing, and syncing subtitles or mouth movements, is the standard design for voice agents, and it is built into the shape of the API.
 - **It builds a front door that AI agents can read.** The official site serves an llms.txt, and pages fetched with `Accept: text/markdown` come back as Markdown without the navigation. There is also a hosted MCP server connected via OAuth, so tools such as Claude Code and Cursor can generate speech or change agent settings.
 - **One pool of credits works across every product.** According to the pricing page, a monthly plan's credits are shared across speech, transcription, music, dubbing, and more, and unused credits roll over for up to two months (up to 2x the monthly quota). Downgrading or cancelling forfeits the unused balance.
@@ -213,4 +218,4 @@ Sharing credits across every product means that someone who subscribed for text 
 Voice Library payouts also give the people who could lose work to voice cloning a way to earn as suppliers. Listing only human-verified voices and letting owners choose how to withdraw them likely eases the backlash over voice rights while assembling a catalog of voices no competitor has. In the same way, paying YouTubers and bloggers 22% for 12 months turns the creators who use voices into a sales channel. Our read is that three businesses of very different character — a developer tool, an exchange for voice actors, and an enterprise phone line — act as front doors for one another on top of a single set of voice models.
 :::
 
-What ElevenLabs sells is not just the quality of synthetic speech. The speed to start talking within 75 milliseconds, an interface you can pour LLM output into, a market where voice owners get paid, and a call minute that enterprises can easily compare — for each place a voice is involved, it has built one front door where users do not have to hesitate. When AI speaking stops being special, the company that controls which voice does the talking will be strong. ElevenLabs has moved to claim that position in less than four years.
+What ElevenLabs sells is not just the quality of synthetic speech. The speed to start talking within about 100 milliseconds, an interface you can pour LLM output into, a market where voice owners get paid, and a call minute that enterprises can easily compare — for each place a voice is involved, it has built one front door where users do not have to hesitate. When AI speaking stops being special, the company that controls which voice does the talking will be strong. ElevenLabs has moved to claim that position in less than four years.

@@ -6,8 +6,8 @@ lead: "Only 5.52% of daily active users regularly used Spaces, Arc's signature f
 category: consumer-app
 tags: [browser, ai, chromium, swift, acquisition]
 publishedAt: "2026-07-21"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://thebrowser.company/"
 vendor: "The Browser Company of New York"
 origin: "US"
@@ -53,6 +53,9 @@ sources:
   - label: "The Browser Company official GitHub: swift-winrt (Swift-on-Windows tooling)"
     url: "https://github.com/thebrowsercompany/swift-winrt"
     accessedAt: "2026-09-28"
+  - label: "Dia official: release notes (Windows v1.0, latest versions)"
+    url: "https://www.diabrowser.com/changelog"
+    accessedAt: "2026-12-21"
 ---
 
 ## Service overview
@@ -98,6 +101,10 @@ The Browser Company had not seriously begun monetizing before the acquisition. I
 
 :::fact
 Atlassian announced the acquisition on its official blog (September 4, 2025), with CEO Mike Cannon-Brookes stating that "today's browsers weren't built for work. They were built for browsing." The stated plan develops Dia as the knowledge worker's browser along three lines: optimization for SaaS apps, AI capabilities with a memory of work context, and enterprise-grade security and admin controls. Per CNBC, the price was approximately $610 million, paid in cash from Atlassian's balance sheet. The acquisition closed on October 21, 2025.
+:::
+
+:::fact
+According to Dia's official release notes, Dia for Windows shipped as v1.0 on October 6, 2026 ("Welcome to your new home on Windows"). Both the Mac and Windows versions have kept updating almost weekly; as of December 21, 2026, the latest were v1.62.0 for Mac (December 15) and v1.11.0 for Windows (December 17). The groundwork the company had published for writing Windows apps in Swift (swift-winrt) has turned into a shipping product after the acquisition.
 :::
 
 :::guess

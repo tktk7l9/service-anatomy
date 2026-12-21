@@ -6,8 +6,8 @@ lead: "\"Add the domain example.com and install WordPress\" — in May 2026, Xse
 category: dev-tool
 tags: [hosting, wordpress, api, mcp, small-business]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-15"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.xserver.ne.jp/"
 # Affiliate link placeholder: the owner must join the Xserver program on A8.net
 # (see https://www.xserver.ne.jp/affiliate.php — flat reward per contract by plan) before enabling this block.
@@ -85,7 +85,7 @@ sources:
     accessedAt: "2026-09-28"
   - label: "W3Techs: Web hosting providers for websites with Japan as server location"
     url: "https://w3techs.com/technologies/segmentation/sl-jp-/web_hosting"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Xserver official: Top page (Japanese; client companies, hosted sites, backbone)"
     url: "https://www.xserver.ne.jp/"
     accessedAt: "2026-09-28"
@@ -183,7 +183,7 @@ According to the history page on its corporate site, Xserver began in July 2003 
 :::
 
 :::fact
-The official site advertises the No. 1 share in Japan, 260,000 client companies, and 2.5 million hosted sites. For the share claim, the corporate site cites W3Techs as of June 2026, and for the WordPress-only share it cites Dataprovider.com as of June 2025 (a count of DNS NS records of WordPress sites in Japan). When we checked W3Techs on September 28, 2026, XServer hosted 30.4% of websites with Japan as their server location, ahead of GMO Internet Group at 25.8% and Sakura at 19.0%.
+The official site advertises the No. 1 share in Japan, 260,000 client companies, and 2.5 million hosted sites. For the share claim, the corporate site cites W3Techs as of June 2026, and for the WordPress-only share it cites Dataprovider.com as of June 2025 (a count of DNS NS records of WordPress sites in Japan). When we checked W3Techs on September 28, 2026, XServer hosted 30.4% of websites with Japan as their server location, ahead of GMO Internet Group at 25.8% and Sakura at 19.0%. When we checked again on December 21, 2026, XServer had grown to 31.6%, with GMO Internet Group at 25.4% and Sakura at 19.3%.
 :::
 
 :::pull
@@ -227,7 +227,7 @@ In our observation (2026-09-28), shared server hostnames (sv13001.xserver.jp and
 :::
 
 :::fact
-The official MCP server on npm, xserver-mcp, was registered on April 22, 2026, and reached version 1.5.0 on September 8. It is MIT-licensed, and its maintainer address is developer@xserver.co.jp. The manual gives setup examples for Cursor, Claude Desktop, VS Code (GitHub Copilot), Claude Code, and Codex. The MCP server exposes the same functions as the XServer API: domains and subdomains, free SSL, DNS records, mail accounts, WordPress installation, MySQL, FTP, SSH keys, cron, PHP versions, and access and error logs.
+The official MCP server on npm, xserver-mcp, was registered on April 22, 2026, and reached version 1.5.0 on September 8, 1.6.0 on October 20 and 1.6.1 on October 26 (still the latest as of December 21, 2026). It is MIT-licensed, and its maintainer address is developer@xserver.co.jp. The manual gives setup examples for Cursor, Claude Desktop, VS Code (GitHub Copilot), Claude Code, and Codex. The MCP server exposes the same functions as the XServer API: domains and subdomains, free SSL, DNS records, mail accounts, WordPress installation, MySQL, FTP, SSH keys, cron, PHP versions, and access and error logs.
 :::
 
 ## Business model

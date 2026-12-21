@@ -5,7 +5,7 @@ lead: "On a 36-month contract, ConoHa WING's Basic plan is ¥649 a month and Xse
 slugA: "conoha-wing"
 slugB: "xserver"
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-02"
 sources:
   - label: "ConoHa WING official: pricing (WING Pack, regular pricing, campaign footnotes, payment methods)"
@@ -77,6 +77,12 @@ sources:
   - label: "Xserver Inc.: company history (service launched in July 2003)"
     url: "https://www.xserver.co.jp/history.php"
     accessedAt: "2026-10-01"
+  - label: "ConoHa news: Report of unauthorized access and WING service resumption (2026-12-15)"
+    url: "https://www.conoha.jp/wing/news/?ap=2015055103"
+    accessedAt: "2026-12-15"
+  - label: "ConoHa notice: Unauthorized access and resumption of service (2026-12-20, Japanese)"
+    url: "https://www.conoha.jp/wing/news/?btn_id=wing-news--news_wing-news&ap=2015055114"
+    accessedAt: "2026-12-21"
 ---
 
 When someone in Japan starts a blog or a small-business site on WordPress, two names that tend to stay on the shortlist are [ConoHa WING](/en/articles/conoha-wing) and [Xserver](/en/articles/xserver). Both are shared hosting — what Japan calls a "rental server," where many customers share one machine — and on the entry plans the officially published storage, CPU and memory figures are almost identical. Where they differ is in how the price is presented and how the contract binds you.
@@ -143,6 +149,10 @@ ConoHa WING's top page displays "No. 1 in server processing speed" and "uptime o
 
 :::fact
 ConoHa WING's uptime figure covers results up to July 31, 2026, and defines an outage as "a state in which the server is completely inaccessible." According to later official notices, from about 14:35 on September 16, 2026 to about 01:55 on September 18, one host (mysql1045.conoha.ne.jp) had an outage in which its database server could not be reached; the cause was a hardware failure, and data on that host was restored to its state at around 01:00–02:00 on September 16. A notice dated September 20 disclosed that a third party had gained unauthorized access to the web server areas of some customers and placed unauthorized programs in 426 accounts, and that member, contract and payment information is managed in a separate environment and was not leaked.
+:::
+
+:::fact
+ConoHa WING went down again after this comparison was written. According to ConoHa's notices, around 19:50 on December 12, 2026 the company detected unauthorized third-party access to another rental server service it manages, and it stopped every ConoHa WING server from around 13:20 on December 13. Mail resumed at 19:00 that day, but website display and the control panel stayed down. According to the final report on December 20, web display resumed in stages from about 8:00 on December 17, and every service was back by about 15:30 on December 20. The report says traces of unauthorized access were confirmed, and that the affected environments were rebuilt and restored from the latest backup taken before 6:00 on December 12.
 :::
 
 This site did not survey Xserver's outage notices for the same period in the same way. This does not mean only one side had incidents; read it as an example of how an uptime display comes with a period and a definition.

@@ -6,8 +6,8 @@ lead: "At SXSW in 2026, Framer co-founder Jorn van Dijk looked back on a hard st
 category: saas
 tags: [website-builder, no-code, design-tool, react, ai, aws]
 publishedAt: "2026-09-29"
-updatedAt: "2026-09-29"
-lastVerified: "2026-09-29"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.framer.com/"
 # Affiliate link placeholder: the owner must join the Framer Creator Program
 # (https://www.framer.com/creators, affiliate links run on Dub) before enabling this block.
@@ -75,7 +75,7 @@ sources:
     accessedAt: "2026-09-29"
   - label: "Framer: Pricing"
     url: "https://www.framer.com/pricing"
-    accessedAt: "2026-09-29"
+    accessedAt: "2026-12-21"
   - label: "Framer official blog: Traffic-aware Pre-Rendering (2025-10-22)"
     url: "https://www.framer.com/blog/dynamic-optimization/"
     accessedAt: "2026-09-29"
@@ -115,6 +115,12 @@ sources:
   - label: "Webflow official blog: Webflow makes GSAP 100% free (for comparison)"
     url: "https://webflow.com/blog/gsap-becomes-free"
     accessedAt: "2026-09-29"
+  - label: "Framer blog: post index (October–December 2026 posts)"
+    url: "https://www.framer.com/ja/blog/"
+    accessedAt: "2026-12-21"
+  - label: "Framer: External agents (Framer MCP)"
+    url: "https://www.framer.com/agents/external"
+    accessedAt: "2026-12-21"
 ---
 
 Most design tools finish their job at the handoff. Screen mockups get rebuilt by engineers, and clickable prototypes never become production code. For years Framer was a tool for the stage before that handoff. When its growth stalled, it rebuilt itself into a tool that skips the handoff and publishes directly. Elements laid out on the canvas become a production site running on React. What sets Framer apart is that it takes on that conversion out of the designer's sight, and folds hosting and AI into the same product.
@@ -149,6 +155,10 @@ Framer's UX concentrates on one thing: removing every step between design and pu
 
 :::fact
 According to the official engineering blog (2026-06-16), the AI agent takes roughly 40 to 100 seconds to generate a full page. With GPT-5.5, the token cost is about $3 for a full page and about $0.50 for a medium edit, and some early testers spent up to $300 building a complete site they were happy to ship. A 2026-07-21 post reports cutting average session cost by 40-48%, among other things by bringing avoidable cache misses down to zero, dropping steps that only did bookkeeping, and shrinking diagnostic payloads by 30-45%.
+:::
+
+:::fact
+Since autumn 2026 Framer has been opening doors to its AI beyond its own canvas. Its blog has run a series of posts: connecting Claude, Cursor, Grok and other AI tools to Framer over MCP (November 10), managing a site from a Slack agent (November 24), using Connectors and Automations (November 30), and building and publishing Framer sites from ChatGPT and Codex (December 18). According to the External agents page, Framer MCP is a remote server connected over OAuth, and an approved agent works on the canvas, components and CMS with the account's permissions. Changes stay in the project or a branch until someone asks for them to be published, and the local CLI (@framer/agent) is being retired in favor of MCP. As of December 2026 the pricing page also lists an Automations limit for each plan (1 on Free, 3 on Basic, 10 on Pro).
 :::
 
 ## Tech stack

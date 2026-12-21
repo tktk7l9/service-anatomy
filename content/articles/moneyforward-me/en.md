@@ -6,8 +6,8 @@ lead: "On December 7, 2022, Money Forward ME cut the number of financial service
 category: consumer-app
 tags: [personal-finance, fintech, subscription, ruby-on-rails, flutter, mcp]
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-01"
-lastVerified: "2026-10-01"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://moneyforward.com/me"
 # Affiliate link placeholder: as of 2026-10-01 no public page confirms which ASP
 # carries a Money Forward ME program (A8.net and Moshimo Affiliate program search
@@ -145,6 +145,9 @@ sources:
   - label: "Google Play: Money Forward ME (com.moneyforward.android.app)"
     url: "https://play.google.com/store/apps/details?id=com.moneyforward.android.app&hl=ja"
     accessedAt: "2026-10-01"
+  - label: "logmi Finance: Money Forward results briefing for Q3 FY ending November 2026 (2026-10-15, Japanese)"
+    url: "https://finance.logmi.jp/articles/385932"
+    accessedAt: "2026-12-21"
 ---
 
 In Money Forward's earnings materials, the budgeting app appears as the Home segment. Of the company's ¥47.67 billion in SaaS ARR, Home's premium subscriptions account for ¥4.02 billion. The product that became the company's face now makes up less than a tenth of its revenue. Even so, users have passed 18.3 million and paying users have passed 673,000, and both keep growing. How much to give away for free: the history of where that line has been drawn is the business of this app.
@@ -154,7 +157,7 @@ In Money Forward's earnings materials, the budgeting app appears as the Home seg
 Money Forward ME is an app that links accounts at banks, brokerages, credit cards, e-money, and point programs, pulls in transactions automatically, and builds a household budget and an asset list from them. It runs on the web, iOS, and Android, and launched in December 2012. It is operated by Money Forward Home, Inc., founded in August 2024, and the seller shown on the App Store is also "Money Forward Home, Inc." It is a separate product from [Money Forward Cloud](/en/articles/moneyforward-cloud), the group's back-office service for sole proprietors and businesses, and it sits in the Home segment in the earnings materials.
 
 :::fact
-According to the earnings presentation (2026-07-13), the Home segment's revenue for 2Q of the fiscal year ending November 2026 (March to May 2026) was ¥1.30 billion (up 13% year on year, or 18% excluding Next Solution, which was deconsolidated). The year-end campaign performed well, and premium subscription revenue rose 26% year on year. Money Forward ME passed 18.3 million users and 673,000 paying users. A note says the user count is the cumulative total of app downloads and web registrations. According to the earnings release, Home premium-subscription SaaS ARR was ¥4.017 billion at the end of May 2026 (up 30.2% year on year). Company-wide SaaS ARR was ¥47.669 billion.
+According to the earnings presentation (2026-07-13), the Home segment's revenue for 2Q of the fiscal year ending November 2026 (March to May 2026) was ¥1.30 billion (up 13% year on year, or 18% excluding Next Solution, which was deconsolidated). The year-end campaign performed well, and premium subscription revenue rose 26% year on year. Money Forward ME passed 18.3 million users and 673,000 paying users. A note says the user count is the cumulative total of app downloads and web registrations. According to the earnings release, Home premium-subscription SaaS ARR was ¥4.017 billion at the end of May 2026 (up 30.2% year on year). Company-wide SaaS ARR was ¥47.669 billion. At the briefing for the following third quarter (2026-10-15, transcribed by logmi Finance), the Home segment was said to have grown 23% year on year, while premium subscription revenue fell because of the subscription extension, an impact the CEO put at ¥110 million. Paying users were said to be "growing steadily," but the transcript gives no count. Company-wide SaaS ARR was ¥48.65 billion (up 30%).
 :::
 
 :::fact

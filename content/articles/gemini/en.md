@@ -6,8 +6,8 @@ lead: "Both ChatGPT and Claude run on compute rented from other companies. Gemin
 category: ai-tool
 tags: [ai-assistant, llm, multimodal, tpu, google]
 publishedAt: "2026-07-23"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://gemini.google.com/"
 vendor: "Google LLC"
 origin: "US"
@@ -15,9 +15,9 @@ heroTheme: "gemini"
 scores: { product: 4.5, ux: 3.5, tech: 4.5, business: 4.0 }
 techStack:
   - layer: "Foundation models"
-    name: "Gemini (model family: 3.8 Flash / 3.1 Pro / 3.1 Deep Think, etc.)"
+    name: "Gemini (model family: Gemini 4 Carbon / Argon / Neon / Hydrogen, etc.)"
     confidence: confirmed
-    evidence: "Verified on the official Google DeepMind model page that multiple purpose-specific versions are listed (3.8 Flash, 3.5 Flash-Lite, 3.1 Pro, 3.1 Deep Think, Omni, and more; 2026-09-28)"
+    evidence: "Verified on the official Google DeepMind model page that multiple purpose-specific models are listed, including the Gemini 4 generation's Carbon, Neon and Hydrogen, December's Helium, and the multimodal Omni (2026-12-21; on 2026-09-28 it listed 3.8 Flash, 3.1 Pro, 3.1 Deep Think and more)"
     evidenceUrl: "https://deepmind.google/models/gemini/"
   - layer: "Research organization"
     name: "Google DeepMind"
@@ -39,15 +39,21 @@ techStack:
     confidence: likely
     evidence: "Per aggregated Wikipedia reporting, Gemini became the default assistant on the Pixel 9 and Galaxy S25 lines. Not confirmed on Google's own technical pages, hence \"likely\""
 sources:
+  - label: "Google official blog (Japan edition): Gemini 4 Carbon now available (2026-11-11)"
+    url: "https://blog.google/intl/ja-jp/company-news/technology/gemini-4-carbon/"
+    accessedAt: "2026-12-21"
+  - label: "Google official blog (Japan edition): Introducing Gemini 4 Neon (2026-11-18)"
+    url: "https://blog.google/intl/ja-jp/company-news/technology/introducing-gemini-4-neon/"
+    accessedAt: "2026-12-21"
   - label: "Google DeepMind official: Gemini model page (model family and version lineup)"
     url: "https://deepmind.google/models/gemini/"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Google official blog: Gemini announcement (2023-12-06 — TPU v4/v5e training, Bard/Duet AI unification history)"
     url: "https://blog.google/technology/ai/google-gemini-ai/"
     accessedAt: "2026-09-28"
   - label: "Google One official: AI Plans (Plus/Pro/Ultra three-tier lineup)"
     url: "https://one.google.com/about/google-ai-plans/"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Wikipedia: Gemini (chatbot) (rebrand history from Bard, model version history, Android integration aggregated)"
     url: "https://en.wikipedia.org/wiki/Gemini_(chatbot)"
     accessedAt: "2026-09-28"
@@ -58,7 +64,7 @@ sources:
 Gemini is the conversational AI developed by Google DeepMind. Its predecessor was "Bard," launched in March 2023; in February 2024, Bard and the productivity-focused "Duet AI" were unified under the Gemini brand. Google DeepMind, its developer, is the research organization formed by merging the former Google Brain and DeepMind.
 
 :::fact
-Per Google's official blog (December 6, 2023), the first Gemini 1.0 shipped in three sizes — Ultra, Pro, and Nano — trained on Google's own TPU v4 and v5e chips. The next-generation Cloud TPU v5p was announced at the same time. On the official Google DeepMind model page, we confirmed that as of September 28, 2026 Google publishes multiple purpose-specific versions, including Gemini 3.8 Flash, Gemini 3.1 Pro, Gemini 3.1 Deep Think, and the multimodal-focused Gemini Omni.
+Per Google's official blog (December 6, 2023), the first Gemini 1.0 shipped in three sizes — Ultra, Pro, and Nano — trained on Google's own TPU v4 and v5e chips. The next-generation Cloud TPU v5p was announced at the same time. In autumn 2026 the models moved to the Gemini 4 generation, and the names changed from numbers plus "Pro" and "Flash" to chemical elements. Per Google's official blog (Japan edition), Gemini 4 Carbon, available from November 11, 2026, is its "most powerful model," while Gemini 4 Argon remains the best fit for most software engineering and knowledge work. Gemini 4 Neon, announced on November 18, sits between Carbon, for the hardest long-running tasks, and Hydrogen, for fast everyday execution. On the official Google DeepMind model page, we confirmed that as of December 21, 2026 these are joined by December's Gemini Helium and the multimodal-focused Gemini Omni, among others (as of September 28, 2026 it listed Gemini 3.8 Flash, Gemini 3.1 Pro, Gemini 3.1 Deep Think and more).
 :::
 
 :::pull
@@ -93,7 +99,7 @@ Training models on in-house-designed chips (TPUs) and delivering them at no incr
 Gemini's revenue model centers less on a standalone subscription than on embedding into the whole Google ecosystem.
 
 :::fact
-Per the official site, individual users get a three-tier lineup of Google AI Plus, Pro, and Ultra (the official FAQ states the former Google AI Premium plan was renamed Google AI Plus). Each tier bundles Gemini usage limits with Gmail/Google Drive/Google Photos storage, and Ultra raises the usage limits for Gemini 3.1 Pro and adds access to Deep Think. Beyond that, Google secures revenue and usage through several other channels: enterprise API access via Vertex AI, embedding into every Google Workspace product, and default-assistant placement on Android devices.
+Per the official site, individual users get a three-tier lineup of Google AI Plus, Pro, and Ultra (the official FAQ states the former Google AI Premium plan was renamed Google AI Plus). Each tier bundles Gemini usage limits with Gmail/Google Drive/Google Photos storage, and as of December 21, 2026 the official page says Plus includes Gemini Helium, Pro includes Gemini Neon, and Ultra includes Gemini Carbon. Beyond that, Google secures revenue and usage through several other channels: enterprise API access via Vertex AI, embedding into every Google Workspace product, and default-assistant placement on Android devices.
 :::
 
 :::guess

@@ -5,7 +5,7 @@ lead: "TypeSafe AI's homepage says Jev's input price is 238 times lower than Cla
 slugA: "typesafe-ai"
 slugB: "claude"
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-02"
 sources:
   - label: "TypeSafe AI: homepage (the 238x and $42 figures)"
@@ -16,7 +16,7 @@ sources:
     accessedAt: "2026-10-01"
   - label: "Claude Platform docs: Pricing (input and output prices by model)"
     url: "https://platform.claude.com/docs/en/about-claude/pricing"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-21"
   - label: "TypeSafe AI: Workflow evals (how the reference labels are made)"
     url: "https://evals.typesafe.ai/"
     accessedAt: "2026-10-01"
@@ -44,7 +44,7 @@ TypeSafe AI's homepage says Jev's input price is "238x lower" than Claude Fable 
 According to TypeSafe AI's official docs, Jev 1.13 costs $0.042 per million input tokens ($42 per billion), and output is free. On Anthropic's official price list (as of October 1, 2026), Claude Fable 5.1 costs $10 per million input tokens and $50 per million output tokens. Dividing $10 by $0.042 gives about 238. The same price list also shows Claude Opus 5.5 ($4 input, $20 output), Claude Sonnet 5.5 ($2 input, $10 output), and Claude Haiku 4.5 ($1 input, $5 output).
 :::
 
-The 238x figure compares Jev with the row that has the highest input price among the four current models at the top of Claude's list. Applying the same arithmetic ourselves to other rows gives about 95x against Opus 5.5 and about 24x against Haiku 4.5 (each is this site's calculation: the model's input price divided by $0.042). The list's "other models" section also carries older models; against Claude Opus 4.1 at $15 input the figure would be about 357x, and against Claude Haiku 3.5 at $0.80 about 19x. The gap is an order of magnitude or more against any row, but the multiple moves by a factor of ten depending on which row is chosen.
+The 238x figure compares Jev with the row that has the highest input price among the four current models at the top of Claude's list. Applying the same arithmetic ourselves to other rows gives about 95x against Opus 5.5 and about 24x against Haiku 4.5 (each is this site's calculation: the model's input price divided by $0.042). The list's "other models" section also carries older models; against Claude Opus 4.1 at $15 input the figure would be about 357x, and against Claude Haiku 3.5 at $0.80 about 19x. On the price list of December 21, 2026, the latest models are Claude Fable 5.2 ($8 input, $40 output), Opus 5.6 ($4 and $20), Sonnet 5.6 ($2 and $10) and Haiku 5.5 ($0.10 and $0.50 for prompts up to 100,000 tokens), and Fable 5.1 is still listed at $10 and $50 (we found no Haiku 3.5 row). The same calculation of ours gives about 190x against Fable 5.2 and about 2.4x against Haiku 5.5. Measured against the latest small model, the gap shrinks from the advertised 238x to about 2.4x. The gap is an order of magnitude or more against any row, but the multiple moves by a factor of ten depending on which row is chosen.
 
 :::pull
 238x is measured against the most expensive input row among the four current models. Against the cheapest of them, Haiku 4.5, it is about 24x.
@@ -79,7 +79,7 @@ This relationship looks closer to a division of labor than to competition. As th
 The two companies also differ in what can be checked from the outside.
 
 :::fact
-According to the [Claude](/en/articles/claude) dissection, anyone can use Claude starting from a free plan, with five tiers for individuals, teams, and enterprises plus usage-based API pricing. Anthropic is a public benefit corporation with roughly 2,500 employees and a reported valuation of $965 billion as of May 2026. According to the [TypeSafe AI](/en/articles/typesafe-ai) dissection, Jev opened in early access on September 15, 2026, with developers invited from a waitlist. Input is text only and the context length is 64k tokens. Investor names, the amount raised, headcount, and the model's architecture are not public. This site has not been able to try Jev either.
+According to the [Claude](/en/articles/claude) dissection, anyone can use Claude starting from a free plan, with six tiers for individuals, teams, and enterprises (as of December 2026) plus usage-based API pricing. Anthropic is a public benefit corporation with roughly 2,500 employees and a reported valuation of $965 billion as of May 2026. According to the [TypeSafe AI](/en/articles/typesafe-ai) dissection, Jev opened in early access on September 15, 2026, with developers invited from a waitlist. Input is text only and the context length is 64k tokens. Investor names, the amount raised, headcount, and the model's architecture are not public. This site has not been able to try Jev either.
 :::
 
 :::fact

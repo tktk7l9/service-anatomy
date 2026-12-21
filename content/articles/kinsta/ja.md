@@ -1,13 +1,13 @@
 ---
 service: "Kinsta"
-title: "Google Cloudだけを基盤にしてきたWordPressホスティングが、Oracle Cloudへ引っ越している — 23万社に1サイト1コンテナを貸し、Cloudflareで守り、紹介に生涯10%を払うKinstaを解剖する"
+title: "Google Cloudだけを基盤にしてきたWordPressホスティングが、Oracle Cloudへ引っ越した — 23万社に1サイト1コンテナを貸し、Cloudflareで守り、紹介に生涯10%を払うKinstaを解剖する"
 description: "2013年創業のKinstaは、WordPressのサイトを1つずつ独立したコンテナで動かすマネージドホスティングで、128か国の23万社超を顧客に持つ。料金は1サイトの月払い35ドル（年払いは年350ドル）からで、課金の基準を帯域幅か訪問数かで選べ、すべてのサイトの通信をCloudflareに通してWAFとDDoS対策をかける。長く「マネージドWordPressホスティングで最初にGoogle Cloudだけを基盤にした」と書いてきたが、ドキュメントによれば新しい基盤はOracle Cloud Infrastructure（OCI）で、東京と大阪を含む30のデータセンターが並ぶ。2026年2月には、アプリケーションやデータベースのホスティングを別ブランドのSevallaに移してWordPressに集中した。料金ページ、ドキュメント、更新情報、アフィリエイトの規約、経営陣の交代の発表、当サイトの実観測から、1サイト1コンテナの設計、クラウドの乗り換え、AIのボットへの対策、一度きりの報酬と生涯10%の継続報酬を組み合わせたアフィリエイトまでを解剖する。"
-lead: "Kinstaのドキュメントのデータセンター一覧には、ap-tokyo-1、ap-osaka-1といった名前が並ぶ。Google Cloudではなく、Oracle Cloudの地域名だ。「マネージドWordPressホスティングで最初にGoogle Cloudだけを基盤にした」と書いてきた会社が、基盤ごと引っ越している。同じ年に、アプリケーションやデータベースのホスティングは別ブランドに切り出し、WordPressに絞った。大手クラウドの上でサイトを預かる商売が、どこで稼ぎ、何を守ろうとしているのかを、公開情報だけで解剖する。"
+lead: "Kinstaのドキュメントのデータセンター一覧には、ap-tokyo-1、ap-osaka-1といった名前が並ぶ。Google Cloudではなく、Oracle Cloudの地域名だ。「マネージドWordPressホスティングで最初にGoogle Cloudだけを基盤にした」と書いてきた会社が、基盤ごと引っ越した。同じ年に、アプリケーションやデータベースのホスティングは別ブランドに切り出し、WordPressに絞った。大手クラウドの上でサイトを預かる商売が、どこで稼ぎ、何を守ろうとしているのかを、公開情報だけで解剖する。"
 category: dev-tool
 tags: [hosting, wordpress, cloudflare, cdn, paas, security, cloud-migration, oracle-cloud]
 publishedAt: "2026-10-07"
-updatedAt: "2026-10-07"
-lastVerified: "2026-10-07"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://kinsta.com/"
 # Affiliate link placeholder: Kinsta runs its own affiliate program on a custom-built dashboard
 # (https://kinsta.com/affiliates/ and https://kinsta.com/legal/affiliate-terms/, checked 2026-10-07:
@@ -62,16 +62,16 @@ techStack:
 sources:
   - label: "Kinsta: About Us"
     url: "https://kinsta.com/about-us/"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-21"
   - label: "Kinsta: Pricing"
     url: "https://kinsta.com/pricing/"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-21"
   - label: "Kinsta: 料金プラン（日本語版）"
     url: "https://kinsta.com/jp/pricing/"
     accessedAt: "2026-10-07"
   - label: "Kinsta: Press（顧客数と2025年の新規サイト数）"
     url: "https://kinsta.com/press/"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-21"
   - label: "Kinsta Docs: WordPress Infrastructure"
     url: "https://kinsta.com/docs/wordpress-hosting/wordpress-getting-started/wordpress-infrastructure/"
     accessedAt: "2026-10-07"
@@ -80,7 +80,7 @@ sources:
     accessedAt: "2026-10-07"
   - label: "Kinsta Docs: Infrastructure Upgrades（OCIへの移行）"
     url: "https://kinsta.com/docs/service-information/infrastructure-upgrades/"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-21"
   - label: "Kinsta Changelog: Google's C3D VMs Speed up Websites for Kinsta Customers（2024-08-15更新）"
     url: "https://kinsta.com/changelog/google-c3d-machines/"
     accessedAt: "2026-10-07"
@@ -113,7 +113,7 @@ sources:
     accessedAt: "2026-10-07"
 ---
 
-Kinstaは、WordPressのサイトを預かり、サーバーの保守、キャッシュ、セキュリティ、移行、バックアップまでを引き受けるマネージドホスティングだ。当サイトが解剖した[エックスサーバー](/ja/articles/xserver)や[ConoHa WING](/ja/articles/conoha-wing)のような共用サーバーとは違い、サイトごとに独立したコンテナを割り当て、高い料金と手厚いサポートで、制作会社や売上をサイトに頼る事業者を相手にする。日本語のサイトと料金ページもある。そのKinstaが2026年、長く看板にしてきたGoogle Cloudから、Oracle Cloudへ基盤を移している。
+Kinstaは、WordPressのサイトを預かり、サーバーの保守、キャッシュ、セキュリティ、移行、バックアップまでを引き受けるマネージドホスティングだ。当サイトが解剖した[エックスサーバー](/ja/articles/xserver)や[ConoHa WING](/ja/articles/conoha-wing)のような共用サーバーとは違い、サイトごとに独立したコンテナを割り当て、高い料金と手厚いサポートで、制作会社や売上をサイトに頼る事業者を相手にする。日本語のサイトと料金ページもある。そのKinstaが2026年、長く看板にしてきたGoogle Cloudから、Oracle Cloudへ基盤を移し、12月にすべてのサイトの移行を終えた。
 
 ## サービス解説
 
@@ -149,6 +149,10 @@ Kinstaの体験は、「サーバーのことを考えなくていい」を、�
 
 :::fact
 公式ドキュメント「Data Center Locations」（2026-10-07確認）は、新しいサイトを作るときに選べる30のデータセンターを、ヨハネスブルグ（af-johannesburg-1）、大阪（ap-osaka-1）、東京（ap-tokyo-1）、アッシュバーン（us-ashburn-1）のような地域名で並べる。「Infrastructure Upgrades」は、新しい基盤がOracle Cloud Infrastructure（OCI）で動き、以前のGoogle Cloudの構成とはデータセンターの場所が違うため、サイトを最も近いOCIの地域へ移す場合があると書く。移行は各地域の深夜2〜5時の保守時間に行い、多くのサイトの停止は1分未満で、外部のIPアドレスとSFTP/SSHの接続先が変わるが、DNSの変更は要らない。移行を断ることはできず、サイトの一覧をCSVで書き出すと「Infrastructure」の列で移行済みかどうかがわかる。それ以前については、公式の更新情報（2024-08-15更新）が、KinstaはマネージドWordPressホスティングで最初にGoogle Cloud Platformだけを基盤にした会社で、GCPの最も高性能な仮想マシン（C3D）を採用したと書いている。
+:::
+
+:::fact
+2026年12月16日付に更新された「Infrastructure Upgrades」によれば、OCIへの移行は完了した。更新履歴には2026年12月の完了として、すべてのサイトをGoogle CloudからOCIへ移し、すべてのサイトの更新を終えたと記されている。一部のサイトではデータセンターの地域、外部のIPアドレス、SFTP/SSHの接続先とポートが変わったが、DNSの変更は要らなかったとし、現時点で予定されている基盤の更新はないとしている。2026年12月21日に確認した料金ページでは、1サイトのプランは月払い35ドル（年払い年350ドル）からで据え置かれ、「What's New」にはPHP 8.6への対応が載っていた。
 :::
 
 :::fact

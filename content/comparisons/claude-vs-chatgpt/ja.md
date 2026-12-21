@@ -1,12 +1,12 @@
 ---
 title: "利用者9億人と、評価額の逆転 — ClaudeとChatGPTが同じ場所に別々の道で辿り着くまで"
-description: "週間アクティブユーザー9億人のChatGPTと、その5分の1にも届かない規模感のClaude。それでも2026年春、評価額はAnthropicがOpenAIを上回った。非営利発の会社と生まれつきのPBCが同じガバナンス形状に収束し、機械比較で重なるのはクラウド1件だけなのに、実際には同じ標準の上にも乗っている——2社の解剖を重ね合わせる。"
+description: "週間アクティブユーザー12億人のChatGPTと、その5分の1にも届かない規模感のClaude。それでも2026年春、評価額はAnthropicがOpenAIを上回った。非営利発の会社と生まれつきのPBCが同じガバナンス形状に収束し、機械比較で重なるのはクラウド1件だけなのに、実際には同じ標準の上にも乗っている——2社の解剖を重ね合わせる。"
 lead: "ChatGPTは2026年2月時点で週間アクティブユーザー9億人。Claudeにはこの規模の数字を公式に見つけられなかった。それでも同年春、評価額はAnthropicの9,650億ドルがOpenAIの8,520億ドルを上回った。利用者数で圧倒的に負けている側が、株式市場の期待では上回っている——この逆転が起きた場所を、2社の解剖記事を重ねて探る。"
 slugA: "claude"
 slugB: "chatgpt"
 publishedAt: "2026-07-23"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 sources:
   - label: "Anthropic公式: Microsoft・NVIDIAとの提携発表（2025-11-18・Azure計算資源300億ドル）"
     url: "https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships"
@@ -32,6 +32,18 @@ sources:
   - label: "Wikipedia: ChatGPT（週間アクティブユーザー数推移の集約）"
     url: "https://en.wikipedia.org/wiki/ChatGPT"
     accessedAt: "2026-09-28"
+  - label: "OpenAI公式: DevDay 2026 Recap（2026-09-29・週間ユーザー12億人）"
+    url: "https://openai.com/index/devday-2026-recap/"
+    accessedAt: "2026-12-21"
+  - label: "Investing.com（Yahoo Finance掲載）: OpenAIが評価額1.25兆ドルで110億ドルを調達とBloombergが報道（2026-11-06）"
+    url: "https://finance.yahoo.com/technology/ai/articles/openai-closes-11-billion-funding-213757127.html"
+    accessedAt: "2026-12-21"
+  - label: "Anthropic公式: Anthropic prices initial public offering（2026-11-18）"
+    url: "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+    accessedAt: "2026-12-21"
+  - label: "AP（Korea JoongAng Daily掲載）: Anthropicが1株83ドルで公開価格を決定、評価額約1.5兆ドル（2026-11-19）"
+    url: "https://www.koreajoongangdaily.com/business/anthropic-prices-its-ipo-at-83-per-share-valuing-the-ai-giant-at-15-trillion/12980374"
+    accessedAt: "2026-12-21"
 ---
 
 [Claude](/ja/articles/claude)と[ChatGPT](/ja/articles/chatgpt)は、同じ「対話型AI」という市場で最も直接的に競合する2社だ。だが解剖してみると、会社としての出自もガバナンスの来歴も正反対で、機械比較したtechStackの重なりは、計算基盤のMicrosoft Azureただ1件。それでも本文を読み比べると、片方が作った標準の上にもう片方が乗っているという、想像以上に近い関係が見えてくる。
@@ -80,6 +92,10 @@ MCPの一致のほうは、当サイトの機械比較（techOverlap）には表
 
 :::fact
 [ChatGPT](/ja/articles/chatgpt)の記事によれば、週間アクティブユーザーは2026年2月時点で9億人と報じられている。[Claude](/ja/articles/claude)の記事執筆時点では、これに相当する消費者規模の数字はAnthropic公式・Wikipediaいずれからも確認できなかった。一方で評価額は、Anthropicが2026年5月時点で9,650億ドル（Wikipedia集約情報）、OpenAIが2026年4月時点で8,520億ドル（同）と報じられており、ほぼ同時期の比較でAnthropicがOpenAIを上回っている。なお2026年9月には、OpenAIが最大1.5兆ドルの評価額で新たな資金調達を検討していると報じられており（Forbes・未確定）、順位は次の調達で再び入れ替わりうる。
+:::
+
+:::fact
+その後の動き（2026年12月21日に確認）。OpenAIのDevDay 2026のまとめ（2026-09-29）は、ChatGPTの週間ユーザーを12億人としている。OpenAIは11月、評価額1.25兆ドルで110億ドルを先に受け取ったと報じられた（Bloomberg報道をInvesting.comが伝えたもの）。Anthropicは11月18日に1株83ドルで公開価格を決め、19日にNasdaqで取引を始めた（公式発表）。AP通信は、この公開価格での評価額を約1.5兆ドルと報じている。利用者数ではChatGPTが大きく上回り、評価額ではAnthropicが上回るという関係は、上場の時点でも変わっていない。
 :::
 
 :::pull

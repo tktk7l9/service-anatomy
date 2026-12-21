@@ -5,7 +5,7 @@ lead: "当サイトのWixの記事は「ノーコードの老舗が、バイブ�
 slugA: "wix"
 slugB: "squarespace"
 publishedAt: "2026-10-07"
-updatedAt: "2026-10-07"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-07"
 sources:
   - label: "Wix: Wix Reports Second Quarter 2026 Results（2026-08-04）"
@@ -68,6 +68,12 @@ sources:
   - label: "Squarespace Newsroom: AI Visibility Helps Businesses Navigate the Shift to AI-Powered Search（2026-07-07）"
     url: "https://newsroom.squarespace.com/blog/ai-visibility-helps-businesses-navigate-the-shift-to-ai-powered-search"
     accessedAt: "2026-10-07"
+  - label: "Wix公式プレスルーム: Wix Reports Third Quarter 2026 Results（2026-11-10）"
+    url: "https://www.wix.com/press-room/home/post/wix-reports-third-quarter-2026-results"
+    accessedAt: "2026-12-21"
+  - label: "Self Employed: Wix Revenue Climbs 13% In Q3 As AI Builder Base44 Nears $250M ARR（2026-11-10）"
+    url: "https://www.selfemployed.com/news/wix-q3-2026-results-base44-arr-solo-builders/"
+    accessedAt: "2026-12-21"
 ---
 
 [Wix](/ja/articles/wix)と[Squarespace](/ja/articles/squarespace)は、テンプレートを選んでドラッグ&ドロップで直すだけでサイトを公開できるサイトビルダーとして、並べて比べられることが多い。Wixは2006年に創業してテルアビブに本社を置き、予約や決済までを積み上げた「何でもできる」作りで、Squarespaceは2003年に大学の寮で生まれ、デザインの出来で選ばれてきた。2本の解剖記事を重ねると、2026年の2社の違いは機能の数ではなく、AIの時代にどこで稼ぐかに出ている。
@@ -80,6 +86,10 @@ Wixはナスダック上場で、四半期ごとに決算を出す。Squarespace
 
 :::fact
 Wixの2026年8月4日の決算発表によれば、2026年4〜6月期の売上は5億6,310万ドル（前年同期比+15%）、期末のARRは19億6,300万ドル（同+15%）で、株主向けの資料によれば登録ユーザーは約3億1,700万人、従業員は6月上旬の組織の再編を経て4,371人だった。投資会社Permiraの発表（2024-10-17）によれば、Squarespaceは同社のファンドが総額約72億ドルの全額現金で買収を終え、ニューヨーク証券取引所の上場を外れた。Squarespaceの会社紹介ページは社員を1,760人超、開設以来作られたWebサイトを数百万とし、Google Cloudの導入事例は、200を超える国と地域の数百万の顧客に使われていると書く。
+:::
+
+:::fact
+次の四半期について、2026年11月10日の第3四半期決算の発表（公式プレスルーム）によれば、2026年7〜9月期の売上は5億7,000万ドル（前年同期比+13%）、ブッキングは5億7,300万ドル（同+11%）で、Base44のARRは2億5,000万ドル近くに達した。同じ発表で、共同創業者で社長のNir Zohar氏が、創業者のAvishai Abrahami氏と並ぶ共同CEOに就いた。Self Employed（同日）によれば、期末の従業員は4,121人だった。
 :::
 
 | 項目 | Wix | Squarespace |
@@ -125,7 +135,7 @@ Wixは2026年1月21日に、自然言語で指示するAIエージェントと�
 | AIの主な製品 | Wix Harmony（サイト）、Base44（アプリ） | Blueprint AI、Beacon AI、AI Visibility |
 | モデル | Harmonyの自社モデル、Base44の自社LLM「Base 1」 | ChatGPTやGeminiなどのモデルにプロンプトを送る |
 | 使用量の扱い | 決算で、推論の費用を自社モデルで下げると説明 | AIクレジット（ベーシックは初回10のみ、コア月20、アドバンス月120、追加はパック） |
-| AIで生まれた事業 | Base44のARR1億5,000万ドル（2026年5月） | AI検索での見え方を測る道具 |
+| AIで生まれた事業 | Base44のARR1億5,000万ドル（2026年5月）、2億5,000万ドル近く（2026年9月末） | AI検索での見え方を測る道具 |
 
 :::guess
 WixはAIを、サイトの次の売り物である「アプリを作る道具」そのものにし、推論の費用を自社のモデルで抑えにいく側に立ったとみられる。SquarespaceはAIを、既存のサイトの利用者に向けた道具にとどめ、外部のモデルの費用をクレジットで利用者に分けて負担してもらう側とみられる。前者はAIで新しい客と売上を作りにいく賭け、後者はAIの費用を値段の中に閉じ込める守りと読める。

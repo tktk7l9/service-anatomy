@@ -6,8 +6,8 @@ lead: "RENOSY lets salaried workers invest in real estate — buying a used stud
 category: consumer-app
 tags: [real-estate, marketplace, fintech, ruby-on-rails, snowflake]
 publishedAt: "2026-09-28"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.renosy.com/"
 # Affiliate link placeholder: the owner must join a RENOSY affiliate program via an ASP
 # before enabling this block. Third-party ASP directories (e.g. affi-search.com, last updated
@@ -118,6 +118,12 @@ sources:
   - label: "GA technologies developer blog (Zenn): Measuring the post-login experience with Datadog RUM (2025-12-22, Japanese)"
     url: "https://zenn.dev/gatechnologies/articles/147acc3197651f"
     accessedAt: "2026-09-28"
+  - label: "Kabutan: GA technologies forecasts 25% profit growth for a fifth straight record year, raises dividend by ¥5 (2026-12-10, Japanese)"
+    url: "https://s.kabutan.jp/news/k202612100030/"
+    accessedAt: "2026-12-21"
+  - label: "logmi Finance: GA technologies posts record ¥10 billion business profit; Mid-term Performance Vision 2029 drives transformation with AI (2026-12-14, Japanese)"
+    url: "https://finance.logmi.jp/articles/386490"
+    accessedAt: "2026-12-21"
 ---
 
 A property company usually describes itself by its sales. GA technologies, which runs RENOSY, booked ¥211.6 billion in revenue in just the first nine months of the fiscal year ending October 2026. Yet what it puts at the top of its earnings materials is "net revenue," less than a fifth of that figure. And it explains its business as a "marketplace," placing itself next to Amazon. Why does a company that buys properties and sells them to investors describe itself by gross profit and turnover days instead of sales?
@@ -182,8 +188,12 @@ According to the earnings presentation, in the third quarter alone (May–July 2
 Meanwhile, the statement of financial position in the earnings report shows inventories rising from ¥11.68 billion at the end of October 2025 to ¥25.19 billion at the end of July 2026, and current bonds and borrowings from ¥12.49 billion to ¥25.81 billion. In between, on June 30, 2026, the company completed making SPC Securities (a financial instruments business, among others) a wholly owned subsidiary, which also brought in its subsidiary SPC Asset Management, an asset-management business. Official news (2026-06-30) says this lets it offer products other than physical property, such as fractional real-estate products, and turn RENOSY into an "asset-building platform." The earnings presentation calls the roughly ¥9.7 billion year-on-year rise in inventories "a strategic and temporary increase" for this year's fourth quarter and for accelerating the fractional-ownership business after integrating the SPC Securities group, and expects it to subside from next year. The same page puts the CCC at the end of the third quarter at 26.3 days, about two days longer than 24.2 days a year earlier.
 :::
 
+:::fact
+In the full-year results announced on December 10, 2026, revenue was ¥306.46 billion (up 23.1% year on year), operating profit ¥10.04 billion (up 42.1%), and profit attributable to owners of the parent ¥5.96 billion (up 54.1%) (Kabutan). According to logmi Finance's coverage of the results briefing, net revenue was ¥55.3 billion (up about 25%) and business profit ¥10.2 billion (up about 42%), both records. Against the full-year forecast it had kept unchanged at the third quarter, business profit beat the ¥10.0 billion target, while net revenue (forecast ¥55.9 billion) and revenue (forecast ¥323.0 billion) fell short. At the same briefing the company put inventory turnover at 13 days for compact condominiums and 84 days for other products (136 days in fiscal 2025), and set out a "Mid-term Performance Vision 2029" targeting net revenue of ¥95–105 billion and business profit of ¥21.1–24.2 billion in fiscal 2029. Its forecast for the year ending October 2027 is revenue of ¥370 billion (Kabutan), with net revenue of about ¥69 billion and business profit of ¥13 billion (logmi Finance). As of December 21, 2026, we have not been able to confirm year-end inventories or the CCC from primary sources.
+:::
+
 :::guess
 A company with more than ¥200 billion in sales puts "net revenue" in the headline presumably to bridge the gap between buy-and-sell accounting, which books the full property price as revenue, and its claim to be seen as a place where deals happen. The argument is that most of a property's price flows straight through, and that what reflects the business's strength is gross profit and the speed of turnover. From this viewpoint, the question is how to read the doubling of inventory at the quarter-end. If it is, as the company says, a "strategic and temporary" build-up that subsides from next year, the fast-turnover story holds. If holding properties to structure fractional products becomes a lasting phase, it can also be read as a challenge for a model built on turning inventory quickly. The third-quarter CCC has lengthened by only about two days year on year, and the CCC disclosed in the coming quarters is presumably where the answer will show. One more point: spending on consultation gifts and TV commercials to grow the membership looks in some ways closer to a sales company that closes deals in human consultations than to a marketplace brokered by AI. The company's work on consultation-support AI and AI-assisted property selection appears to be an investment in folding this "people sell" part into the speed of turnover.
 :::
 
-RENOSY sits between a company that "sells" property and a place that "connects" buyers and sellers. Its revenue swells with the size of its buy-and-sell business, while the company describes itself by gross profit and a 16-day turnover. Whether that claim holds up in the numbers will become clearer as the inventory build-up the company calls "temporary" does or does not subside from next year — and by where the CCC, 26.3 days at the end of the third quarter, lands.
+RENOSY sits between a company that "sells" property and a place that "connects" buyers and sellers. Its revenue swells with the size of its buy-and-sell business, while the company describes itself by gross profit and a 16-day turnover. Whether that claim holds up in the numbers will become clearer as the inventory build-up the company calls "temporary" does or does not subside from next year — and by where the CCC, 26.3 days at the end of the third quarter, lands. The full-year results put compact-condominium inventory turnover at 13 days, but the company-wide year-end CCC has yet to be confirmed.

@@ -5,7 +5,7 @@ lead: "どちらもノードをつないで業務を自動化するツールで�
 slugA: "make"
 slugB: "n8n"
 publishedAt: "2026-10-06"
-updatedAt: "2026-10-06"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-06"
 sources:
   - label: "Make公式: Pricing"
@@ -53,6 +53,12 @@ sources:
   - label: "GitHub: n8n-io/n8n Security Advisories"
     url: "https://github.com/n8n-io/n8n/security/advisories"
     accessedAt: "2026-10-06"
+  - label: "n8n公式ドキュメント: v3.0 breaking changes"
+    url: "https://docs.n8n.io/changelog/v30-breaking-changes"
+    accessedAt: "2026-12-21"
+  - label: "AlternativeTo: n8n v3 has been released as the new stable release（2026-12-03）"
+    url: "https://alternativeto.net/news/2026/12/n8n-v3-has-been-released-as-the-workflow-automation-platform-s-new-stable-release/"
+    accessedAt: "2026-12-21"
 ---
 
 [Make](/ja/articles/make)と[n8n](/ja/articles/n8n)は、同じ仕事をする。アプリとアプリをつなぎ、条件で分岐し、AIを呼び、人の手を減らす。どちらも欧州の会社で（Makeはプラハ、n8nはベルリン）、どちらも2025年にAIエージェントを看板に掲げた。2本の解剖記事を重ねると、違いは機能の一覧ではなく、数え方と置き場所に出ている。
@@ -138,11 +144,15 @@ n8nのリポジトリのLICENSE.md（2026年10月6日確認）によれば、フ
 
 | 項目 | Make | n8n |
 | --- | --- | --- |
-| 動く場所 | Makeのクラウドのみ（AWS EC2、EU/USのゾーン） | n8n Cloud、または自分のサーバー（Docker、npm） |
+| 動く場所 | Makeのクラウドのみ（AWS EC2、EU/USのゾーン） | n8n Cloud、または自分のサーバー（Docker。npmでの導入は3.0で終了） |
 | ソースコード | 非公開 | 公開（Sustainable Use License＋.eeはEnterprise License） |
 | 自分のインフラで動かす選択肢 | なし | あり（Community・Business・Enterprise） |
 | 脆弱性情報の公開 | Securityページに監査と認証の記載 | GitHub Security Advisoriesで個別に公開（2026年に196件） |
 | 更新の責任 | Make | クラウドはn8n、セルフホストは利用者 |
+
+:::fact
+この比較を書いたあと、n8nは3.0を出した。公式の破壊的変更ページによれば3.4.1（2026年11月26日）で安定版になり、3.0ではセルフホストをDockerに限ってnpmや `npx n8n` での導入を打ち切った。AlternativeTo（2026-12-03）によれば、12月1日からクラウド・Docker Hub・GitHubの既定が3.4.1になり、2.xは少なくとも2027年12月1日までセキュリティ修正と重大な不具合の修正だけを受け、1.xのサポートは2027年1月31日で終わる。更新は一方通行で、戻すには全体のバックアップからの復元が要るとされる。
+:::
 
 :::guess
 置き場所を選べることは、n8nが大企業に売る理由であり、同時にn8nが脆弱性を公開し続ける理由でもあるとみられる。自分のサーバーで動かす利用者には、修正版が出ても更新しなければ届かない。Makeは置き場所を選ばせない代わりに、更新と監査をまとめて引き受け、その保証をSecurityページとEnterpriseの稼働率で示している。勧告の件数の差は、脆弱性の多さの差ではなく、公開するかどうかの差として読むのが妥当と考えられる。

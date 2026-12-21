@@ -1,11 +1,11 @@
 ---
 title: "freee vs Money Forward Cloud Tax Return — Sole-Proprietor Pricing and Where the Plans Split, Including the December 2026 Price Revision"
-description: "A comparison of freee Accounting (sole-proprietor plans) and Money Forward Cloud Tax Return (Kakutei Shinkoku), built from their official pages: prices, plans, what the free trials cover, the bookkeeping model, e-filing, and support. Money Forward plans to revise its sole-proprietor prices on December 1, 2026, which brings the annual price of the consumption-tax-capable plans close together. We sort out which fits whom by situation, and read the reason behind the pricing from the companies' financial materials."
+description: "A comparison of freee Accounting (sole-proprietor plans) and Money Forward Cloud Tax Return (Kakutei Shinkoku), built from their official pages: prices, plans, what the free trials cover, the bookkeeping model, e-filing, and support. Money Forward revised its sole-proprietor prices on December 1, 2026, which brings the annual price of the consumption-tax-capable plans close together. We sort out which fits whom by situation, and read the reason behind the pricing from the companies' financial materials."
 lead: "When a sole proprietor in Japan picks accounting software, the monthly price is the first thing they look at. Put the official pages side by side, though, and what matters more is where the plans split. freee steps its plans up by the depth of support and outsourcing; Money Forward steps them up by whether you can file a consumption tax return. And Money Forward revises its prices on December 1, 2026. Before the tax-filing season, here are both companies' official facts on the same yardstick."
 slugA: "freee"
 slugB: "moneyforward-cloud"
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-02"
 sources:
   - label: "freee official: pricing plans for sole proprietors (Japanese)"
@@ -28,7 +28,7 @@ sources:
     accessedAt: "2026-10-01"
   - label: "Money Forward Cloud Tax Return: pricing (Japanese)"
     url: "https://biz.moneyforward.com/tax_return/price/"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-21"
   - label: "Money Forward Cloud Support: partial revision of the pricing structure (effective December 1, 2026 and June 1, 2027; Japanese)"
     url: "https://biz.moneyforward.com/support/plan/news/20260924.html"
     accessedAt: "2026-10-01"
@@ -79,6 +79,8 @@ Money Forward Cloud Tax Return (tax excluded, prices as of October 1, 2026)
 | Personal Mini | ¥900/month (¥10,800/year) | ¥1,280/month | Not available | Email and chat (how to operate) |
 | Personal | ¥1,280/month (¥15,360/year) | ¥1,680/month | Included | Email and chat (how to operate) |
 | Personal Plus | ¥35,760/year (annual only) | None | Included | Phone support (how to operate) |
+
+When we checked the pricing page again on December 21, 2026, it showed the revised prices (Personal Mini ¥1,680 monthly, Personal ¥22,560 a year or ¥2,880 monthly, Personal Plus ¥38,160 a year). The next section sets out the revision.
 
 :::fact
 freee's data-entry plan includes 60 items a month in the base price; from the 61st item, a usage fee of ¥70 per item (tax excluded) applies. Plans bought inside the smartphone app have a separate price list: the Help Center lists, tax included, Starter at ¥1,960 monthly or ¥12,800 annually, Standard at ¥3,280 monthly or ¥26,800 annually, and Premium at ¥44,800 annually. Money Forward also has an app-contracted "Personal Mini App Plan," listed tax included at ¥1,500 per month.

@@ -6,8 +6,8 @@ lead: "TikTokは今、世界共通の1つの会社ではない。2026年1月22�
 category: media
 tags: [short-video, social-media, algorithm, e-commerce, bytedance]
 publishedAt: "2026-07-23"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.tiktok.com/"
 vendor: "TikTok Ltd."
 origin: "CN"
@@ -50,7 +50,13 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Wikipedia: TikTok（公開日・2025年米国再編の枠組みと出資比率・利用者数推移・広告収益）"
     url: "https://en.wikipedia.org/wiki/TikTok"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
+  - label: "BleepingComputer: EUがTikTokに中毒性のある設計で過去最大の制裁金（2026-12-17）"
+    url: "https://bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design"
+    accessedAt: "2026-12-21"
+  - label: "EUobserver: TikTok、デジタルサービス法で過去最大の19.1億ユーロ（2026-12-17）"
+    url: "https://euobserver.com/260345/tiktok-to-pay-e1-9bn-for-addictive-design-in-largest-ever-digital-services-act-fine/"
+    accessedAt: "2026-12-21"
 ---
 
 ## サービス解説
@@ -94,6 +100,10 @@ TikTokの収益は、広告とTikTok Shopのコマース手数料が柱だ。
 
 :::fact
 Wikipediaの集約情報によれば、広告収益は2021年に40億ドル、2023年には141.5億ドル（2022年の98.9億ドルから拡大）になると調査会社が予測していた。同資料は、米国での広告単価が視聴1時間あたり0.31ドルとFacebookのおよそ3分の1水準だったとも指摘している。TikTok Shopは英国での先行展開後、2022年10月に米国展開が発表され、動画視聴からその場での購入までをアプリ内で完結させるコマース機能として位置づけられている。
+:::
+
+:::fact
+欧州委員会は2026年12月17日、デジタルサービス法に基づき、TikTokに同法で過去最大となる19.1億ユーロの制裁金を科した（BleepingComputer、EUobserver）。自動再生や無限スクロール、パーソナライズされたフィードといった中毒性のある設計が利用者の心身に与えるリスクを十分に評価せず、スクリーンタイムの管理や保護者向けの機能などの対策も不十分だったとされる。TikTokは2027年5月末までに行動計画を出す必要があり、従わなければ追加の履行強制金が科される可能性がある。
 :::
 
 :::guess

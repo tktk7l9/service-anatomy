@@ -6,8 +6,8 @@ lead: "noteのトップページには、ランキングがない。PVを稼げ�
 category: media
 tags: [creator-economy, publishing, subscription, nextjs, ruby-on-rails, llm, aws, ai]
 publishedAt: "2026-10-06"
-updatedAt: "2026-10-06"
-lastVerified: "2026-10-06"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://note.com/"
 # Affiliate link placeholder: no public affiliate or referral program for note pro or note
 # premium was found (checked 2026-10-06 on pro.lp-note.com and premium.lp-note.com). The
@@ -84,6 +84,12 @@ sources:
   - label: "note株式会社 Advent Calendar 2025: AWS SESのレートリミットとうまく付き合うためのSidekiq::Limiter（2025-12-13）"
     url: "https://note.com/sunakujira/n/ne325af361530"
     accessedAt: "2026-10-06"
+  - label: "Impress Watch: note、AI学習に続き「AI参照」でも収益還元（2026-11-18）"
+    url: "https://www.watch.impress.co.jp/docs/news/2157450.html"
+    accessedAt: "2026-12-21"
+  - label: "GameBusiness.jp: note、ChatGPTやClaudeから記事入稿・分析ができる「note pro MCP(β)」を提供開始（2026-11-26）"
+    url: "https://www.gamebusiness.jp/article/2026/11/26/28861.html"
+    accessedAt: "2026-12-21"
 ---
 
 noteは、記事を投稿し、無料でも有料でも公開できるメディアプラットフォームだ。2014年に始まり、個人の日記から企業の広報、省庁や自治体の発信までが同じ場所に並ぶ。[しずかなインターネット](/ja/articles/sizu-me)が小ささを、[Ghost](/ja/articles/ghost)が書き手の独立を看板にするのに対し、noteは「ランキングのない大きな場所」を作ってきた。そして2026年、その場所はAIに読まれる場所になりつつある。
@@ -142,6 +148,10 @@ noteの技術の選び方は、全面的な作り直しを避け、境界で分�
 
 :::fact
 同資料の手数料の説明によれば、プラットフォーム利用料は有料単発コンテンツ・有料マガジン・チップ・メンバーシップが10%、定期購読マガジンが20%。事務手数料は決済手段で異なり、クレジットカード5%、PayPal 6.5%、PayPayとAmazon Payが7%、noteポイント10%、携帯キャリア決済15%。テイクレート（GMVに占める両者の割合）は、単発コンテンツとメンバーシップの伸びや決済手段の拡充で下がっているが、計算上の下限は15%だとする。企業向けのnote proの公式ページ（2026-10-06時点）は、初期費用と申し込み月を0円、月額8万円（税抜）、年額88万円（税抜）とし、地方公共団体・学校・文化施設向けの無償プランがあると書く。
+:::
+
+:::fact
+2026年11月には、AIとの関係で新しい収益の線が2本加わった。Impress Watch（2026-11-18）によれば、noteは大手AI企業から、AIが質問に答える際にnoteの記事を参照したことへの対価を受け取り、参照された回数に応じてクリエイターに分配する。対象は4〜7月に公開され参照された記事の無料で公開された本文で、有料部分や画像・音声・動画は含まない。申請は不要で、運営手数料を差し引いて12月中旬に支払う。これは学習ではなく参照への対価のため、AI学習への対価の仕組みへの参加や学習を断る設定とは関係なく対象になり、契約の後も続くかはAI企業との協議で決めるとされる。GameBusiness.jp（2026-11-26）によれば、法人向けの「note pro」では、ClaudeやChatGPTから原稿の一括入稿、過去記事の検索や一括編集、PVなどの集計ができる「note pro MCP（β）」を追加料金なしで始めた。
 :::
 
 :::guess

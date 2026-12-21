@@ -6,8 +6,8 @@ lead: "Grammarlyの赤い下線は、利用者がボタンを押さなくても�
 category: ai-tool
 tags: [ai, ai-assistant, llm, writing, aws, kubernetes]
 publishedAt: "2026-10-10"
-updatedAt: "2026-10-10"
-lastVerified: "2026-10-10"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.grammarly.com/"
 # Affiliate link placeholder: Grammarly runs its own affiliate program
 # (https://www.grammarly.com/affiliates, checked 2026-10-10: a 90-day cookie, an activation bonus,
@@ -127,6 +127,9 @@ sources:
   - label: "Grammarly公式: Terms of Service（Superhuman Platform Inc.）"
     url: "https://www.grammarly.com/terms"
     accessedAt: "2026-10-10"
+  - label: "Superhuman公式ブログ: Superhuman Acquires Hoop（2026-12-01）"
+    url: "https://blog.superhuman.com/superhuman-acquires-hoop/"
+    accessedAt: "2026-12-21"
 ---
 
 Grammarlyは、ブラウザやメール、文書作成のアプリの上で、書いている英語の誤りに赤い下線を引き、言い換えや語調の調整を提案するAIの文章アシスタントだ。当サイトが解剖した[DeepL](/ja/articles/deepl)が翻訳から書き直しへ広がったのとは逆に、Grammarlyは英語の添削から始まり、いまは[ChatGPT](/ja/articles/chatgpt)のような生成AIの機能も抱える。2025年10月、運営会社は名前をGrammarlyからSuperhumanに変えた。製品としてのGrammarlyは、その新しい会社のスイートの中心に残っている。
@@ -190,6 +193,11 @@ Grammarlyは2024年12月17日、ドキュメントのCodaを買収し、Codaの�
 | 2025年9月 | 英語以外の5言語に対応 |
 | 2025年10月 | 社名をSuperhumanに変更、Superhuman Goを発表 |
 | 2026年6〜9月 | GPTZeroの買収（合意・完了）、Superhuman Docs、Fathomの買収 |
+| 2026年12月 | タスク管理のHoopの買収 |
+
+:::fact
+Superhumanの公式ブログ（2026年12月1日）によれば、同社はAIのタスク管理アプリHoopを買収した。Hoopは、Atlassianが2017年に買ったTrelloのチームの出身者が2022年に始めたサービスで、Hoopのチームは今後、メールやSlack、会議の記録から自動で更新されるタスクの一覧「Superhuman Tasks」を作る。タスクはSuperhuman Mail、Fathomの会議メモ、Superhuman Docsのコメントにも現れ、Superhuman Goに片付けを頼めるようにするとしている。買収の条件は公表されておらず、Superhuman Tasksは早期利用の順番待ちを受け付けている段階だ。同じ記事は、Superhumanの利用者を4,000万人としている。
+:::
 
 :::guess
 添削の会社が名前まで変えたのは、生成AIの登場で「文章を整える」機能そのものが、ChatGPTのような汎用のAIに取り込まれていく危機感からとみられる。Grammarlyが持つ強みは、モデルよりも、100万を超えるアプリの上で書いている瞬間に入り込める配り方にある。その入口に、メール、ドキュメント、会議の記録、AIの検出という「仕事の文脈」を次々につなぎ、提案の質で汎用のAIと差をつける戦略と読める。AIで書く道具を売る会社が、AIで書かれた文章を見つける道具も買ったことは矛盾に見えるが、書く側と読む側の両方に「どう作られたか」を示す層を押さえる狙いとすれば筋が通る。

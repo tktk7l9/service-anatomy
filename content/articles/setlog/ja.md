@@ -6,8 +6,8 @@ lead: "友人と最大12人。1時間ごとに来る通知に合わせて2秒だ
 category: consumer-app
 tags: [video, social, closed-sns, bereal, gen-z]
 publishedAt: "2026-07-17"
-updatedAt: "2026-10-06"
-lastVerified: "2026-10-06"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://apps.apple.com/jp/app/setlog/id6587576438"
 vendor: "New Chat Inc."
 origin: "US"
@@ -30,7 +30,7 @@ techStack:
 sources:
   - label: "setlog 公式Appストア（日本）ページ"
     url: "https://apps.apple.com/jp/app/setlog/id6587576438"
-    accessedAt: "2026-10-06"
+    accessedAt: "2026-12-21"
   - label: "Business Insider Japan: BeRealの次はこれ。K-POPスターが火をつけたZ世代の人気アプリ「Setlog」とは？"
     url: "https://www.businessinsider.jp/article/2606-setlog-kpop-popular-app-vlog-friends-glimpse-real-life/"
     accessedAt: "2026-09-28"
@@ -57,6 +57,10 @@ setlogは、最大12人までの友人グループで日常を記録するビデ
 
 :::fact
 Impress Watch（2026年6月）によれば、setlogは1時間ごとに届く通知に合わせてその場で2秒程度の動画を撮る仕組みで、過去に撮影済みの動画のアップロードはできない。1日の終わりには参加者全員の動画が時系列でつながり、1本のミニVlogとして自動生成される。Business Insider Japan（2026年6月）は、K-POPグループSEVENTEENやaespaのカリナがInstagramに使用動画を投稿したことでバイラルに火がついたと報じ、2026年5月単月で200万回超のダウンロードを記録したとしている。日本でも同時期にApp Store無料ランキング1位を獲得した。
+:::
+
+:::fact
+2026年12月21日時点の日本のApp Storeページでは、評価は約11万件で平均4.6、カテゴリは「ソーシャルネットワーキング」の無料ランキング1位と表示されていた。12月だけでもバージョン2.8.8から2.9.4まで7回の更新が出ており、更新内容はいずれも不具合修正などの一般的な記載にとどまる。
 :::
 
 :::pull

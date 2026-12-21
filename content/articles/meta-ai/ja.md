@@ -6,8 +6,8 @@ lead: "Metaは対話AI「Meta AI」を無料で配り、30Bパラメータのモ
 category: ai-tool
 tags: [ai-assistant, ai-agent, llm, open-source, advertising]
 publishedAt: "2026-10-01"
-updatedAt: "2026-11-03"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://ai.meta.com/"
 vendor: "Meta Platforms, Inc."
 origin: "US"
@@ -132,6 +132,12 @@ sources:
   - label: "Meta IR: Form 10-Q（2026年6月30日までの四半期）"
     url: "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001326801/abad2059-196d-46e3-8534-cab5756a1926.pdf"
     accessedAt: "2026-11-03"
+  - label: "Meta IR: Meta Reports Third Quarter 2026 Results（2026-10-21）"
+    url: "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
+    accessedAt: "2026-12-21"
+  - label: "ClickOrlando: Meta Q3 revenue tops estimates and Zuckerberg says Muse accounts have topped 10 million（2026-10-21）"
+    url: "https://www.clickorlando.com/business/2026/10/21/meta-q3-revenue-tops-estimates-and-zuckerberg-says-muse-accounts-have-topped-10-million/"
+    accessedAt: "2026-12-21"
 ---
 
 ## サービス解説
@@ -194,6 +200,10 @@ ai.meta.com は、MetaがAIの製品・モデル・研究をまとめて見せ�
 
 :::fact
 2026年第2四半期（4〜6月）の決算プレスリリースによれば、売上は608.01億ドル（前年同期比28%増）。うち広告が593.63億ドル、Family of Appsの「その他の売上」が10.07億ドル、Reality Labsが4.31億ドルだ。本記事の計算では、広告は売上の約98%にあたる。広告の表示回数は前年同期比14%増、広告1件あたりの平均価格は12%増だった。設備投資（ファイナンスリースの元本返済を含む）は同四半期に310.8億ドル、2026年通期の見通しは1,300〜1,450億ドル。営業利益率は31%（前年同期は43%）、フリーキャッシュフローは7.84億ドルだった。
+:::
+
+:::fact
+続く第3四半期（7〜9月）の決算プレスリリース（2026-10-21）によれば、売上は646.0億ドル（前年同期比26%増）で、うち広告が630.6億ドル、その他の売上が11.0億ドル、Reality Labsが4.43億ドル。広告の表示回数は10%増、1件あたりの平均価格は14%増だった。設備投資は同四半期に349.1億ドルで、2026年通期の見通しは1,350〜1,450億ドルに狭められた。営業利益率は20%で、8月の州司法長官らとの和解に伴う98.9億ドルの費用を含む。2027年については、通期の売上見通しは出さず、コア事業とAIへの積極的な投資を続け、Reality Labsの損失を150億ドル前後に縮めるとしている。同日の報道によれば、ザッカーバーグ氏はアナリスト向けの説明で、8月に始まったMuseのアカウントが米国とカナダで1,000万を超え、その約25%が毎日使っていると述べ、計算コストの効率を今後1年で10倍超に高めて、収益が育てば利益を出せるようにする考えを示した。
 :::
 
 :::fact

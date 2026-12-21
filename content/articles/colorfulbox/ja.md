@@ -6,8 +6,11 @@ lead: "カラフルボックスの特徴のページには、日本地図を東�
 category: dev-tool
 tags: [hosting, wordpress, small-business, php, litespeed, cpanel, backup]
 publishedAt: "2026-10-11"
-updatedAt: "2026-10-11"
-lastVerified: "2026-10-11"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
+expires:
+  - date: "2027-01-31"
+    claim: "歳末＆新春キャンペーン（初回55%OFF・契約期間の延長）が1月31日で終わったか確認する"
 serviceUrl: "https://www.colorfulbox.jp/"
 # Affiliate link placeholder: ColorfulBox runs its affiliate program through A8.net
 # (https://www.colorfulbox.jp/partner/affiliate/, checked 2026-10-11; the page lists the rewards per plan
@@ -81,7 +84,7 @@ sources:
     accessedAt: "2026-10-11"
   - label: "カラフルボックス公式: 料金プラン（BOX1〜BOX8・契約期間ごとの料金・アダルト対応サーバー）"
     url: "https://www.colorfulbox.jp/price/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-21"
   - label: "カラフルボックス公式: カラフルボックスの特徴（地域別自動バックアップ・LiteSpeed・Imunify360）"
     url: "https://www.colorfulbox.jp/feature/"
     accessedAt: "2026-10-11"
@@ -145,6 +148,15 @@ sources:
   - label: "Cloudflare Docs: Proxy status（DNSのレコードごとのプロキシ）"
     url: "https://developers.cloudflare.com/dns/proxy-status/"
     accessedAt: "2026-10-11"
+  - label: "カラフルボックス お知らせ: 歳末＆新春キャンペーン（2026-12-18）"
+    url: "https://www.colorfulbox.jp/info/detail/?id=240"
+    accessedAt: "2026-12-21"
+  - label: "カラフルボックス お知らせ: サーバー安定稼働維持のための高負荷時のリソース制限について（2026-11-20）"
+    url: "https://www.colorfulbox.jp/info/detail/?id=237"
+    accessedAt: "2026-12-21"
+  - label: "カラフルボックス お知らせ: マイページ「簡単メニュー」提供開始（2026-12-16）"
+    url: "https://www.colorfulbox.jp/info/detail/?id=239"
+    accessedAt: "2026-12-21"
 ---
 
 カラフルボックスは、WordPressのブログや小さな事業のサイトを置くための国内の共用レンタルサーバーだ。当サイトが解剖した[mixhost](/ja/articles/mixhost)と同じく、WebサーバーにLiteSpeed、管理画面にcPanelを使い、アダルトサイトの運営を認め、紹介をA8.netのアフィリエイトに任せる。[エックスサーバー](/ja/articles/xserver)や[ロリポップ！](/ja/articles/lolipop)、[さくらのレンタルサーバ](/ja/articles/sakura-rental-server)が大手のグループや長い歴史を背負うのに対し、運営するのは2018年に生まれた資本金300万円の大阪の会社で、看板は「地域別自動バックアップ」という、共用サーバーでは珍しい一点に絞られている。
@@ -198,6 +210,10 @@ LiteSpeed、cPanel、CloudLinux、Imunify360、WHMCSという組み合わせは�
 
 :::fact
 料金のページ（2026-10-11確認）によれば、BOX2以上の初回の割引は「初回限定割引」で、更新時には通常価格に戻る。36か月契約のBOX2は初回484円で更新968円、BOX3は814円で1,628円、BOX4は1,089円で2,178円だ。8周年のお知らせ（2026-08-24）によれば、8月24日から9月24日まで、通常のサーバーのBOX2〜BOX8を12か月以上で新規契約すると、初回55%OFF（月436円から）とサーバー契約期間の88日間の無料延長（無料お試しから本契約した場合は58日間で、お試しの30日と合わせて88日分）、独自ドメインの永年無料、初期費用0円を付け、初回の割引は初回の契約だけで更新以降は通常料金だと注記した。10月1日のお知らせによれば、法人向けの「カラフルビジネス」は、既存のカラフルボックスとは別の新しい契約として申し込み、稼働率99.99%のSLA（下回った月は利用料金の一部を利用残高として自動で付与）、契約ごとに割り当てるメール送信用の専用IP、複数人での管理に対応し、12か月以上の契約と同時に申し込めば.co.jpのドメインの更新費用が契約中ずっとかからない（無料お試しからの契約は対象外）。法人向けのページによれば、独自ドメインの永久無料の特典は.co.jpを含む対象の10種類から1個で、36か月契約の月額はスターターが2,280円（SSD 700GB・7vCPU・10GB）、ベーシックが4,950円（1,300GB・13vCPU・22GB）、アドバンスが9,510円（1,500GB・17vCPU・34GB）。SPF・DKIM・DMARCの送信ドメイン認証に対応し、チームアカウントを全プランに付ける。トップページのよくある質問によれば、チームアカウントでは管理者に加えてメール・サイト・DBの3つの機能別の権限をサブユーザーに割り当てられ、申し込み前でも見積書を発行できる。
+:::
+
+:::fact
+料金のページ（2026-12-21確認）の通常価格は10月から変わっていない。お知らせの一覧によれば、10月以降はブラックフライデー（11月24日、初回55%OFFとWordPressの移行代行0円）と、12月18日11時から2027年1月31日23時59分までの歳末＆新春キャンペーンを出した。後者は、BOX2〜BOX8を12か月以上で新規契約すると初回の契約期間が55%OFF（36か月のBOX2は月968円が436円から）になり、契約期間が12か月なら3か月、24か月なら6か月、36か月なら9か月、追加料金なしで延びる（BOX1、アダルト対応、tadaサーバー、カラフルビジネスと、更新・プラン変更は対象外）。11月20日には、サーバー全体に影響する高負荷のドメインに対し、夜間などに転送速度の上限を設け、CPU・メモリ・ディスクI/O・プロセス数を一時的に制限することがあると告知し、転送量の目安の範囲内でも対象になりうると書く。12月15日には、マイページからドメイン・SSL・WordPress・メール・バックアップなどの設定画面へ1クリックで移れる「簡単メニュー」を始め、PHPの脆弱性へのアップデートは11月20日と12月20日に、利用者の作業なしで済ませた。
 :::
 
 | 36か月契約の月額（税込） | 初回 | 更新 | 更新時の上がり幅 |

@@ -6,8 +6,8 @@ lead: "CORESERVER's home page introduces the V2 plans as \"月額430円～\" (fr
 category: dev-tool
 tags: [hosting, wordpress, small-business, php, litespeed, backup, api, security, cloudflare]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-15"
-lastVerified: "2026-10-13"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 expires:
   - date: "2027-01-31"
     claim: "The reporting deadline of the co.jp domain and CORESERVER V2 business support campaign (until January 31, 2027) and what the campaign page says"
@@ -90,7 +90,7 @@ sources:
     accessedAt: "2026-10-13"
   - label: "CORESERVER official: Price plans (prices by contract length, setup fees)"
     url: "https://www.coreserver.jp/price/"
-    accessedAt: "2026-10-13"
+    accessedAt: "2026-12-21"
   - label: "CORESERVER official: Function list"
     url: "https://www.coreserver.jp/function/"
     accessedAt: "2026-10-13"
@@ -111,7 +111,7 @@ sources:
     accessedAt: "2026-10-13"
   - label: "CORESERVER news: List (2007 to 2026)"
     url: "https://www.coreserver.jp/info/"
-    accessedAt: "2026-10-13"
+    accessedAt: "2026-12-21"
   - label: "CORESERVER news: Launch of CORESERVER.JP (2007-08-02)"
     url: "https://www.coreserver.jp/info/2007/20070802.php"
     accessedAt: "2026-10-13"
@@ -236,7 +236,7 @@ LiteSpeed, Imunify360, JetBackup and Installatron, the components on V2's list, 
 ## A price tag divided by 36 months — July's price increase, compared with a sister service and Xserver
 
 :::fact
-A news post of May 20, 2026 said, "円安・電気料金の高止まりの継続に加え、AI需要拡大による世界的なサーバーコストの上昇により、現在のご提供価格の維持が困難な状況となりました。" (on top of the continued weak yen and persistently high electricity prices, the global rise in server costs driven by growing AI demand has made it difficult to maintain current prices), raised the prices of all seven V1 and V2 plans for contract procedures from July 1, and said customers who had already paid would get the new prices from their next renewal. The table in the post does not state how tax is treated, but the revised amounts match the tax-included prices on the price page. On V2, CORE-X went from 690 to 830 yen a month on a one-month contract and from 390 to 430 yen on a 36-month contract, and CORE-Z from 2,490 to 2,990 yen and from 1,990 to 2,190 yen. The increases were about 20% for one-month contracts, about 15% for 12- and 24-month contracts and about 10% for 36-month contracts on all three V2 plans, and about 20–21% for 1-, 3- and 6-month contracts and about 15–16% for 12-, 24- and 36-month contracts on the four V1 plans (this site's calculation). The price page shows no separate prices for new contracts and renewals, and the co.jp campaign page limits the campaign to new contracts and excludes renewals. The page for One Rental Server, from the same company, gives Basic (800GB NVMe SSD, with 8 vCPU cores and 10GB of memory as a resource guarantee) at 680 yen a month on a 36-month contract and 1,280 yen on a 12-month contract, with no setup fee and a 15-day free trial, and does not say whether tax is included. Xserver's price page (tax included) gives Standard (500GB NVMe) a regular monthly price of 990 yen on a 36-month contract and 1,100 yen on a 12-month contract, discounted to 693 and 990 yen by a campaign from 17:00 on October 5 to 17:00 on November 4, 2026. That campaign ended on November 4 as scheduled, and when checked on December 15, 2026, Xserver's pricing page showed no campaign. There is no setup fee, the free trial is 10 days, and the specifications list guarantees Standard 6 virtual cores and 8GB of memory on servers sv13001 and later.
+A news post of May 20, 2026 said, "円安・電気料金の高止まりの継続に加え、AI需要拡大による世界的なサーバーコストの上昇により、現在のご提供価格の維持が困難な状況となりました。" (on top of the continued weak yen and persistently high electricity prices, the global rise in server costs driven by growing AI demand has made it difficult to maintain current prices), raised the prices of all seven V1 and V2 plans for contract procedures from July 1, and said customers who had already paid would get the new prices from their next renewal. The table in the post does not state how tax is treated, but the revised amounts match the tax-included prices on the price page. On V2, CORE-X went from 690 to 830 yen a month on a one-month contract and from 390 to 430 yen on a 36-month contract, and CORE-Z from 2,490 to 2,990 yen and from 1,990 to 2,190 yen. The increases were about 20% for one-month contracts, about 15% for 12- and 24-month contracts and about 10% for 36-month contracts on all three V2 plans, and about 20–21% for 1-, 3- and 6-month contracts and about 15–16% for 12-, 24- and 36-month contracts on the four V1 plans (this site's calculation). The price page shows no separate prices for new contracts and renewals, and the co.jp campaign page limits the campaign to new contracts and excludes renewals. The page for One Rental Server, from the same company, gives Basic (800GB NVMe SSD, with 8 vCPU cores and 10GB of memory as a resource guarantee) at 680 yen a month on a 36-month contract and 1,280 yen on a 12-month contract, with no setup fee and a 15-day free trial, and does not say whether tax is included. Xserver's price page (tax included) gives Standard (500GB NVMe) a regular monthly price of 990 yen on a 36-month contract and 1,100 yen on a 12-month contract, discounted to 693 and 990 yen by a campaign from 17:00 on October 5 to 17:00 on November 4, 2026. That campaign ended on November 4 as scheduled, and when checked on December 15, 2026, Xserver's pricing page showed no campaign. There is no setup fee, the free trial is 10 days, and the specifications list guarantees Standard 6 virtual cores and 8GB of memory on servers sv13001 and later. When checked on December 21, 2026, CORESERVER's price page still showed the post-increase prices: 430, 760 and 2,190 yen a month for CORE-X, CORE-Y and CORE-Z on 36-month contracts and a 1,650 yen setup fee (waived when a qualifying domain is ordered at the same time), and the only notice since October was about the PHP vulnerability response (October 22).
 :::
 
 | Plan (monthly) | Storage | CPU and memory (as each company states them) | Setup fee | 12-month contract | 36-month contract | Payment for 36 months (this site's calculation) | Free trial |

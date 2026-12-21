@@ -6,10 +6,12 @@ lead: "Paddleで買い物をした人のカード明細に載るのは、ソフ�
 category: saas
 tags: [payments, fintech, merchant-of-record, saas, sales-tax, developer-experience]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-02"
 serviceUrl: "https://www.paddle.com/"
 expires:
+  - date: "2027-01-03"
+    claim: "基本契約の改定（2026年12月3日に告知、2027年1月3日から適用）。適用後の版で、使用量に基づく製品の扱いと最終更新日を確かめる"
   - date: "2027-03-31"
     claim: "ネイティブの従量課金（Usage-Based Billing）が2027年初めにプライベートプレビューに入るという発表（2026-10-20）"
 # Affiliate link placeholder: Paddle lists "Referrals" as a way to partner on
@@ -178,6 +180,9 @@ sources:
   - label: "Lemon Squeezy Blog: Stripe acquires Lemon Squeezy（2024-07-26）"
     url: "https://www.lemonsqueezy.com/blog/stripe-acquires-lemon-squeezy"
     accessedAt: "2026-11-02"
+  - label: "Paddle: 規約の変更履歴（2026-12-03・2027-01-03から適用）"
+    url: "https://www.paddle.com/legal/terms-log-of-changes-03-12-2026"
+    accessedAt: "2026-12-21"
 ---
 
 決済サービスを選ぶとき、ふつうは「手数料はいくらか」「どのカードが使えるか」を比べる。Paddleを理解するには、その前に「誰が売っているのか」を問う必要がある。Paddleの利用規約は、開発者がPaddleを自社製品の再販業者に任命すると書いている。購入者はPaddleから買い、Paddleは開発者から仕入れる。1回の購入の中に2つの取引があり、税も、返金も、チャージバックも、購入者からの問い合わせも、まず売り手であるPaddleが引き受ける。料金表が5%+50セントの1行しかないのも、この立場の帰結だ。当サイトはPaddleを契約して使った体験ではなく、公開されている規約・ヘルプ・ドキュメント・ブログを2026年11月2日に読み、書かれていることを並べている。
@@ -191,7 +196,7 @@ Paddleのブログ（2022-08-08）で、創業者のChristian Owens氏は、2012
 :::
 
 :::fact
-Paddleの利用規約（Master Services Agreement、最終更新2026年10月6日、2026-11-02閲覧）は、売り手（Supplier）がPaddleを「全地域における自社製品の非独占的な再販業者」に任命すると定める。契約の相手となるPaddleの法人は、購入者が米国で取引する場合は米国のPaddle.com Inc.、売り手が英国またはマン島の事業者で購入者が米国外の場合はアイルランドのPaddle Payments Limited、それ以外はイングランドのPaddle.com Market Limitedだ。準拠法はイングランド法で、管轄はイングランドの裁判所とされる。規約第4.1条は、Paddleが再販業者であるからこそ売上税の徴収・申告・納付を扱えると書き、売上代金から売上税を差し引いて納付できると定める。第3.4条は、MoRとしてPaddleが製品の販売価格を設定する権利を留保すると書いている。ヘルプセンターも、Paddleは「決済代行業者」ではなく認定再販業者で、注文処理と決済、VATと売上税の徴収・申告・納付、請求書・領収書・ライセンス紛失などの注文サポート、ダウンロードやライセンスキー、Webhookによる納品を通常引き受けると説明している。
+Paddleの利用規約（Master Services Agreement、最終更新2026年10月6日、2026-11-02閲覧）は、売り手（Supplier）がPaddleを「全地域における自社製品の非独占的な再販業者」に任命すると定める。契約の相手となるPaddleの法人は、購入者が米国で取引する場合は米国のPaddle.com Inc.、売り手が英国またはマン島の事業者で購入者が米国外の場合はアイルランドのPaddle Payments Limited、それ以外はイングランドのPaddle.com Market Limitedだ。準拠法はイングランド法で、管轄はイングランドの裁判所とされる。規約第4.1条は、Paddleが再販業者であるからこそ売上税の徴収・申告・納付を扱えると書き、売上代金から売上税を差し引いて納付できると定める。第3.4条は、MoRとしてPaddleが製品の販売価格を設定する権利を留保すると書いている。ヘルプセンターも、Paddleは「決済代行業者」ではなく認定再販業者で、注文処理と決済、VATと売上税の徴収・申告・納付、請求書・領収書・ライセンス紛失などの注文サポート、ダウンロードやライセンスキー、Webhookによる納品を通常引き受けると説明している。2026年12月3日の規約の変更履歴によれば、2027年1月3日から適用する改定版は、使用量やクレジットで値付けする製品を扱えるようにし、販売者に正確で最新の使用量のデータを出すよう求め、製品の拒否や停止、支払いの保留、アカウントの停止と解約ができる場合を明確にする。手数料の変更は告知されていない。
 :::
 
 :::fact

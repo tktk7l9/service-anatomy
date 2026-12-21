@@ -5,7 +5,7 @@ lead: "X publishes its own algorithm on GitHub. Bluesky publishes the platform i
 slugA: "x"
 slugB: "bluesky"
 publishedAt: "2026-07-20"
-updatedAt: "2026-11-03"
+updatedAt: "2026-12-21"
 lastVerified: "2026-09-28"
 sources:
   - label: "Elon Musk (official X post): announcing xAI's acquisition of X (2025-03-28)"
@@ -26,6 +26,9 @@ sources:
   - label: "SpaceX Investor Relations: Form 10-Q (Space Exploration Technologies Corp., Q2 2026 — the xAI acquisition and the AI segment)"
     url: "https://s21.q4cdn.com/184289198/files/doc_financials/2026/q2/dc41a8f3-2234-40ec-95e3-3867336ae181.pdf"
     accessedAt: "2026-09-28"
+  - label: "Stock Titan: SpaceX Q3 2026 earnings (summary of results reported 2026-10-20)"
+    url: "https://www.stocktitan.net/articles/spacex-q3-2026-earnings-ai-revenue-passes-starlink"
+    accessedAt: "2026-12-21"
 ---
 
 [X](/en/articles/x) and [Bluesky](/en/articles/bluesky) both grew out of the same complaint about social media — that operators hold the platform, and users are only tenants. But cross-referencing both articles' techStack mechanically turns up not a single shared technology. Starting from the same grievance, the two companies arrived at entirely different answers at the infrastructure level.
@@ -52,7 +55,7 @@ Correction (September 28, 2026). The first version said of X's recommendation al
 
 ## Ownership structure is the other fork in the road
 
-X was taken private in 2022, merged with xAI in March 2025, and in February 2026 was acquired by SpaceX together with xAI. SpaceX listed on Nasdaq in June 2026, so X now sits under a public company. SpaceX's Form 10-Q reports X inside the AI segment: advertising revenue was $367 million in Q2 2026, but X's standalone results are not presented separately. Its ownership structure is decided through capital transactions — acquisitions, mergers — within the traditional corporate framework.
+X was taken private in 2022, merged with xAI in March 2025, and in February 2026 was acquired by SpaceX together with xAI. SpaceX listed on Nasdaq in June 2026, so X now sits under a public company. SpaceX's Form 10-Q reports X inside the AI segment: advertising revenue was $367 million in Q2 2026. For the third quarter (July–September), reported on October 20, 2026, advertising revenue in the Super Intelligence segment was $538 million, about 47% more than the previous quarter (per a results summary by Stock Titan). In neither quarter are X's standalone results presented separately. Its ownership structure is decided through capital transactions — acquisitions, mergers — within the traditional corporate framework.
 
 Bluesky is operated by a public benefit corporation (PBC) that states a policy of avoiding dependence on surveillance advertising. Even so, Bluesky is also a venture-backed company that has raised over $100 million; it doesn't run on unpaid idealism alone.
 

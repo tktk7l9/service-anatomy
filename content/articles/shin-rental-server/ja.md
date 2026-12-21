@@ -6,8 +6,8 @@ lead: "2026年4月16日、エックスサーバーは管理画面の主要な操
 category: dev-tool
 tags: [hosting, wordpress, small-business, php, api, mcp]
 publishedAt: "2026-10-11"
-updatedAt: "2026-12-15"
-lastVerified: "2026-10-11"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.shin-server.jp/"
 # Affiliate link placeholder: Shin Rental Server runs two referral routes (checked 2026-10-11).
 # (1) ASP: https://www.shin-server.jp/affiliate/ says it promotes through A8.net and Moshimo Affiliate
@@ -82,7 +82,7 @@ sources:
     accessedAt: "2026-10-11"
   - label: "シン・レンタルサーバー公式: 料金（新規契約と契約更新の料金表）"
     url: "https://www.shin-server.jp/service/price.php"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-21"
   - label: "シン・レンタルサーバー公式: 特長（EPYC・オールNVMe・シンクラウドAPI・独自ドメイン特典）"
     url: "https://www.shin-server.jp/service/feature.php"
     accessedAt: "2026-10-11"
@@ -173,6 +173,9 @@ sources:
   - label: "エックスサーバー公式マニュアル: XServer MCP Server リモート版"
     url: "https://www.xserver.ne.jp/manual/man_tool_mcp_remote.php"
     accessedAt: "2026-10-11"
+  - label: "シン・レンタルサーバー公式: お知らせ一覧"
+    url: "https://www.shin-server.jp/news/"
+    accessedAt: "2026-12-21"
 ---
 
 シン・レンタルサーバーは、WordPressのブログや小さな事業のサイトを置くための国内の共用レンタルサーバーだ。運営するのは、当サイトが解剖した[エックスサーバー](/ja/articles/xserver)と同じエックスサーバー株式会社で、エックスサーバーが開発したXPageSpeedとWordPressテーマのXwrite、エックスサーバーのサーバーで効果を測ったXアクセラレータが並び、2026年に加わったAPIとMCPサーバーも本体と足並みをそろえて出てきた。それでも、プランの名前、ディスクの量、値札、紹介の仕組みは別に設計されている。[ConoHa WING](/ja/articles/conoha-wing)、[mixhost](/ja/articles/mixhost)、[カラフルボックス](/ja/articles/colorfulbox)、[ロリポップ！](/ja/articles/lolipop)、[さくらのレンタルサーバ](/ja/articles/sakura-rental-server)が並ぶ比較の棚に、同じ会社が二つ目の商品を置いている形だ。
@@ -205,6 +208,10 @@ sources:
 - **MCPは手元のPCで動かす**。MCP Serverのマニュアルによれば、シンクラウドMCP Serverは利用者のPC上で `npx -y shincloud-mcp` として動き、Node.js 18以上とAPIキーが要り、ブラウザ版のAIチャットからは使えない。料金が発生するサーバーの新規申し込みは初期設定で無効になっていて、APIキー側の許可と環境変数の両方を設定したうえで、申込内容と税込の合計金額を確かめて明示的に承認したときだけ実行される。エックスサーバーには、端末への導入やAPIキーの設定なしにClaudeのコネクタから使えるリモート版があるが、シンのマニュアルが説明するのは手元で動かす方式だけだ。
 - **値札の読み方は、時期で変わる**。料金のページは新規契約と契約更新の2つの表を並べるが、2026年10月11日の時点では同じ金額が並び、初回だけ安く2年目から上がる二段の値付けは見えなかった。ただし後で見るように、ここ9か月あまりはほぼずっと新規契約のキャンペーンが続いていて、いつ申し込むかで実質の値段が変わる。
 - **ページによって数字が揃っていない**。機能一覧と利用規約は無料お試しを10日間とするが、サイト作成・公開スキルのページは「14日間の無料お試し期間」と書く。特長のページは独自ドメインが「いずれか2つ」無料と書くが、機能一覧は通常プランを「おひとつ」とし、トップページは2つをビジネスプランの特典として示す。データベースも、機能一覧はMariaDB 10.11、ビジネスプランの機能一覧は10.5と書く。APIのレート制限は、マニュアルと機能一覧がプレミアムを毎分300・1日10万・同時接続20とするのに対し、APIリファレンスの表はプレミアムを120・3万・10とし、300・10万・20をビジネスの行に置く。契約の前に、どの数字が自分の契約に当てはまるかを確かめておきたい。
+
+:::fact
+公式のお知らせの一覧（2026年12月21日確認）によれば、10月以降は守りの告知と小さな機能追加が続いている。10月21日にはPHPの脆弱性への安全対策と、予防措置としての公式サイトと管理画面の一時停止を告げた。11月11日にシンアカウントへのパスキーでのログインを加え、11月16日にAndroid向けの公式メールアプリを出し、11月19日にはnginxの脆弱性への対策としてHTTP/2を一時的に止めた。12月15日にはWordPressの簡単インストールと移行が7.2に対応した。同じ日に確認した料金のページでは、通常プランの月額換算は10月から変わっておらず、この期間のお知らせに料金の改定や期限つきのキャンペーンは見当たらない。
+:::
 
 ## 技術構成
 

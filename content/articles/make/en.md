@@ -6,8 +6,8 @@ lead: "Make's pricing page says \"Core plan, $9 a month for 10,000 credits.\" A 
 category: saas
 tags: [no-code, automation, ai, mcp, aws, small-business]
 publishedAt: "2026-09-30"
-updatedAt: "2026-10-01"
-lastVerified: "2026-10-01"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.make.com/en"
 # Affiliate link placeholder: Make runs its own public affiliate program
 # (https://www.make.com/en/affiliate; 35% of referred users' subscription payments for
@@ -145,6 +145,12 @@ sources:
   - label: "GitHub: integromat (organization)"
     url: "https://github.com/integromat"
     accessedAt: "2026-10-01"
+  - label: "Make blog: Waves '26 (2026-10-20)"
+    url: "https://www.make.com/en/blog/waves26-the-glass-box-for-the-agentic-era"
+    accessedAt: "2026-12-21"
+  - label: "Make blog: a lookback at 2026 (2026-12-17)"
+    url: "https://www.make.com/blog/a-lookback-at-2026-at-make"
+    accessedAt: "2026-12-21"
 ---
 
 Make is the automation platform from Prague in the same app-connecting automation category as [Zapier](/en/articles/zapier). You build "scenarios" — post to Slack when a row lands in Google Sheets, generate and email a document for every form response — by laying modules out on a canvas. It was born as Integromat in 2012, bought by the German process-mining company Celonis in 2020, and renamed Make in 2022. Its unit of billing is "the number of times a module ran," and the choice of that unit holds most of the company's design.
@@ -159,6 +165,10 @@ According to TechCrunch (2020-10-14), Celonis acquired the Czech company Integro
 
 :::fact
 According to the official pricing page (as of 2026-09-30, USD, monthly billing shown), Free includes 1,000 credits a month, 2 active scenarios, a 15-minute minimum interval between runs, 512MB of data transfer, 5MB files and 5 minutes of execution time. Core is $9 a month for 10,000 credits with unlimited active scenarios, intervals down to one minute, 5GB of data transfer, 100MB files and 40 minutes of execution. Pro is $16 a month for the same 10,000 credits (250MB files), Teams $29 (500MB files) and Enterprise custom (1,000MB files). Annual billing "saves 15% or more," and credits expire at the end of the term. The same page says each action a scenario performs consumes a certain number of credits — most actions consume 1 credit, while some advanced features leveraging Make's AI Provider may use more.
+:::
+
+:::fact
+According to the official blog post on its annual event "Waves '26" on October 20, 2026, Make announced "MakeOS," a new product for handing company work to AI agents, and "Make Process Intelligence," task mining and process mining built on Celonis technology, and opened waitlists for both. It also shipped agent orchestration (subagents), a plan mode and memory for Maia, "Make Grid," a map of automations and agents inside and outside Make, and audit logs for agents and MCP, while MCP toolboxes and human-in-the-loop steps were marked "coming soon." A year-end lookback on December 17 counts about 150 releases in 2026.
 :::
 
 :::pull

@@ -6,8 +6,8 @@ lead: "In November 2021, Render launched free web services. Almost a year later 
 category: dev-tool
 tags: [paas, hosting, kubernetes, indie-dev]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
-lastVerified: "2026-11-02"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 expires:
   - date: "2026-12-31"
     claim: "Render Sandboxes being in public beta, with its beta pricing and limits, and the status of the remaining features the February 2026 announcement placed in the coming months (object storage, shared filesystem, AI gateway)"
@@ -91,7 +91,7 @@ techStack:
 sources:
   - label: "Render official: Pricing"
     url: "https://render.com/pricing"
-    accessedAt: "2026-12-15"
+    accessedAt: "2026-12-21"
   - label: "Render official blog: Better pricing for fast-growing teams (2026-04-23)"
     url: "https://render.com/blog/better-pricing-for-fast-growing-teams.md"
     accessedAt: "2026-11-02"
@@ -303,7 +303,7 @@ Three products stand out for agents. Render Workflows went into public beta on A
 Render's official FAQ splits billing into three parts: a flat workspace plan, metered items such as bandwidth, and compute for your applications.
 
 :::fact
-The workspace plans on the pricing page as of 2026-11-02 are below. Amounts are in US dollars, and we found no statement about tax treatment on the pricing page.
+The workspace plans on the pricing page as of 2026-11-02 are below (rechecked on 2026-12-21: the monthly plan prices, included amounts, overage rates and instance prices are all unchanged). Amounts are in US dollars, and we found no statement about tax treatment on the pricing page.
 
 | Item | Hobby | Pro | Scale | Enterprise |
 | --- | --- | --- | --- | --- |

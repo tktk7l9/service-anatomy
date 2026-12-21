@@ -5,7 +5,7 @@ lead: "Xは自社アルゴリズムをGitHubで公開する。Blueskyはプラ�
 slugA: "x"
 slugB: "bluesky"
 publishedAt: "2026-07-20"
-updatedAt: "2026-11-03"
+updatedAt: "2026-12-21"
 lastVerified: "2026-09-28"
 sources:
   - label: "Elon Musk（公式X投稿）: xAIによるX買収発表（2025-03-28）"
@@ -26,6 +26,9 @@ sources:
   - label: "SpaceX IR: Form 10-Q（Space Exploration Technologies Corp.・2026年第2四半期・xAI買収とAIセグメント）"
     url: "https://s21.q4cdn.com/184289198/files/doc_financials/2026/q2/dc41a8f3-2234-40ec-95e3-3867336ae181.pdf"
     accessedAt: "2026-09-28"
+  - label: "Stock Titan: SpaceX Q3 2026 earnings（2026-10-20発表の決算まとめ）"
+    url: "https://www.stocktitan.net/articles/spacex-q3-2026-earnings-ai-revenue-passes-starlink"
+    accessedAt: "2026-12-21"
 ---
 
 [X](/ja/articles/x)と[Bluesky](/ja/articles/bluesky)は、SNSに対する同じ不満——運営がプラットフォームを握り、ユーザーは間借り人でしかない——への回答として生まれた。だが両記事のtechStackを機械的に突き合わせると、共有技術は1つも見つからなかった。同じ問題意識から出発しながら、2社はインフラのレベルでまったく異なる答えに辿り着いている。
@@ -52,7 +55,7 @@ Blueskyの公開は、アーキテクチャそのものの設計原則だ。PDS�
 
 ## 所有構造という、もう1つの分岐点
 
-Xは2022年に非公開化され、2025年3月にxAIと合併し、2026年2月にはそのxAIごとSpaceXに買収された。SpaceXは2026年6月にNasdaqへ上場したため、Xはいま上場企業の傘下にある。SpaceXの10-QはXをAIセグメントに含めて開示しており、2026年第2四半期の広告売上は3.67億ドルだが、X単体の損益は区分して示されていない。買収・合併という資本取引によって所有構造が決まる、伝統的な株式会社の枠組みの中にいる。
+Xは2022年に非公開化され、2025年3月にxAIと合併し、2026年2月にはそのxAIごとSpaceXに買収された。SpaceXは2026年6月にNasdaqへ上場したため、Xはいま上場企業の傘下にある。SpaceXの10-QはXをAIセグメントに含めて開示しており、2026年第2四半期の広告売上は3.67億ドルだった。2026年10月20日に発表された第3四半期（7〜9月）では、Super Intelligence部門の広告売上が5.38億ドルで、前四半期から約47%増えた（Stock Titanの決算まとめによる）。どちらの期も、X単体の損益は区分して示されていない。買収・合併という資本取引によって所有構造が決まる、伝統的な株式会社の枠組みの中にいる。
 
 Blueskyの運営元は公益法人（PBC）で、監視型広告への依存を避ける方針を掲げている。とはいえBlueskyもまた1億ドル規模の資金調達を受けたベンチャー企業であり、無償の理想だけで動いているわけではない。
 

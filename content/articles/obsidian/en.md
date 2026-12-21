@@ -6,8 +6,8 @@ lead: "In a decade when note-taking apps rushed to the cloud, Obsidian bet the o
 category: productivity
 tags: [markdown, local-first, electron, plugins, note-taking]
 publishedAt: "2026-07-16"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://obsidian.md/"
 vendor: "Obsidian"
 origin: "CA"
@@ -17,7 +17,7 @@ techStack:
   - layer: "Desktop app"
     name: "Electron"
     confidence: confirmed
-    evidence: "Official changelog continuously records installer Electron updates (e.g., v1.12.7 updated to Electron v39.8.3)"
+    evidence: "Official changelog continuously records installer Electron updates (e.g., v1.15.1 on November 12, 2026 updated to Electron v43.8.9)"
     evidenceUrl: "https://obsidian.md/changelog"
   - layer: "Editor engine"
     name: "CodeMirror"
@@ -50,13 +50,13 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Obsidian About (team, principles, funding policy)"
     url: "https://obsidian.md/about"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Obsidian Pricing (free scope, Sync/Publish/Catalyst/Commercial)"
     url: "https://obsidian.md/pricing"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Obsidian Changelog (primary record of Electron/CodeMirror updates)"
     url: "https://obsidian.md/changelog"
-    accessedAt: "2026-07-16"
+    accessedAt: "2026-12-21"
 ---
 
 While Notion and Evernote spent a decade moving everything into the cloud, Obsidian chose the opposite — keep everything in files on your own machine — and became a global product for it. This is a dissection of a note-taking app run by fewer than ten people (plus one office cat) with zero venture capital.
@@ -66,7 +66,7 @@ While Notion and Evernote spent a decade moving everything into the cloud, Obsid
 Obsidian manages local Markdown files in a plain folder called a Vault. Notes connect through `[[links]]`, growing into a networked graph of knowledge.
 
 :::fact
-According to the official About page, the company was founded in 2020 by Shida Li and Erica Xu, with Steph Ango (kepano) as the current CEO. The page lists seven team members (as of September 28, 2026: two co-founders, the CEO, three in engineering, and one in customer success), and the site states it is "100% supported by our users, not investors." Its five principles are Yours / Durable / Private / Malleable / Independent, including the statement that your data is stored on your device, inaccessible to the company. The app is free for both personal and commercial use.
+According to the official About page, the company was founded in 2020 by Shida Li and Erica Xu, with Steph Ango (kepano) as the current CEO. The page lists seven team members (as of December 21, 2026: two co-founders, the CEO, three in engineering, and one in customer success), and the site states it is "100% supported by our users, not investors." Its five principles are Yours / Durable / Private / Malleable / Independent, including the statement that your data is stored on your device, inaccessible to the company. The app is free for both personal and commercial use.
 :::
 
 :::pull
@@ -91,7 +91,7 @@ Obsidian deliberately abandons universal comfort and goes all-in on people who w
 ::techstack
 
 :::fact
-The desktop app is built on Electron and the editor on CodeMirror — both verifiable in the official changelog's update records. The Sync add-on states end-to-end encryption, meaning plaintext notes never sit on the company's servers. Our observation of the official site found Cloudflare and Fastly (varnish/cache-nrt) traces coexisting.
+The desktop app is built on Electron and the editor on CodeMirror — both verifiable in the official changelog's update records. As of December 21, 2026 the latest desktop release is 1.16.1 (December 9), and since October the app has added a Kanban view for Bases (1.14), a reworked Mermaid renderer (1.15), a reader view built on Defuddle, the same content extraction engine as Web Clipper (1.16.0), and a native mobile interface (1.16.0). The Sync add-on states end-to-end encryption, meaning plaintext notes never sit on the company's servers. Our observation of the official site found Cloudflare and Fastly (varnish/cache-nrt) traces coexisting.
 :::
 
 :::guess

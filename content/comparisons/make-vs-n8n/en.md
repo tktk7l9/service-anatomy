@@ -5,7 +5,7 @@ lead: "Both connect nodes to automate work, both sell AI agents, and both pay af
 slugA: "make"
 slugB: "n8n"
 publishedAt: "2026-10-06"
-updatedAt: "2026-10-06"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-06"
 sources:
   - label: "Make: Pricing"
@@ -53,6 +53,12 @@ sources:
   - label: "GitHub: n8n-io/n8n Security Advisories"
     url: "https://github.com/n8n-io/n8n/security/advisories"
     accessedAt: "2026-10-06"
+  - label: "n8n docs: v3.0 breaking changes"
+    url: "https://docs.n8n.io/changelog/v30-breaking-changes"
+    accessedAt: "2026-12-21"
+  - label: "AlternativeTo: n8n v3 has been released as the new stable release (2026-12-03)"
+    url: "https://alternativeto.net/news/2026/12/n8n-v3-has-been-released-as-the-workflow-automation-platform-s-new-stable-release/"
+    accessedAt: "2026-12-21"
 ---
 
 [Make](/en/articles/make) and [n8n](/en/articles/n8n) do the same job. They connect apps to apps, branch on conditions, call AI, and reduce manual work. Both are European companies (Make in Prague, n8n in Berlin), and both put AI agents on their signboards in 2025. Laid over each other, the two anatomy articles show the difference not in the feature lists but in the counting and the location.
@@ -138,11 +144,15 @@ According to LICENSE.md in the n8n repository (checked October 6, 2026), source 
 
 | Item | Make | n8n |
 | --- | --- | --- |
-| Where it runs | Make's cloud only (AWS EC2, EU and US zones) | n8n Cloud, or your own server (Docker, npm) |
+| Where it runs | Make's cloud only (AWS EC2, EU and US zones) | n8n Cloud, or your own server (Docker; npm installs ended with 3.0) |
 | Source code | Not published | Published (Sustainable Use License; .ee under the Enterprise License) |
 | Option to run on your own infrastructure | None | Yes (Community, Business, Enterprise) |
 | Vulnerability disclosure | Audits and certifications listed on the Security page | Individual GitHub Security Advisories (196 in 2026) |
 | Who is responsible for updates | Make | n8n for Cloud, the user for self-hosting |
+
+:::fact
+After this comparison was written, n8n shipped 3.0. According to the official breaking-changes page, it became stable with 3.4.1 (November 26, 2026), and 3.0 limited self-hosting to Docker, ending npm and `npx n8n` installs. According to AlternativeTo (2026-12-03), 3.4.1 became the default on Cloud, Docker Hub and GitHub from December 1; 2.x receives only security and critical fixes until at least December 1, 2027, and 1.x support ends on January 31, 2027. The upgrade is one-way, so rolling back requires restoring a full backup.
+:::
 
 :::guess
 Being able to choose where it runs appears to be both the reason n8n sells to large companies and the reason n8n keeps publishing vulnerabilities: for users running it on their own servers, a fix only arrives if they update. Make does not let you choose the location, but takes on updates and audits as a package and presents that guarantee through its Security page and the Enterprise uptime commitment. The difference in the number of advisories seems best read as a difference in whether they are published, not in how many vulnerabilities exist.

@@ -6,8 +6,8 @@ lead: "課題管理ツールは遅くて重い——その業界常識への反�
 category: dev-tool
 tags: [project-management, local-first, sync-engine, graphql, saas]
 publishedAt: "2026-07-17"
-updatedAt: "2026-10-07"
-lastVerified: "2026-10-07"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://linear.app/"
 vendor: "Linear"
 origin: "US"
@@ -62,7 +62,7 @@ sources:
     accessedAt: "2026-10-07"
   - label: "Linear公式: Pricing（Free/Basic/Business/Enterprise）"
     url: "https://linear.app/pricing"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-21"
   - label: "Linear Docs: AI Credits"
     url: "https://linear.app/docs/ai-credits"
     accessedAt: "2026-10-07"
@@ -84,6 +84,9 @@ sources:
   - label: "TechCrunch: Atlassian rival Linear raises $82M at $1.25B valuation（2025-06）"
     url: "https://techcrunch.com/2025/06/10/atlassian-rival-linear-raises-82m-at-1-25b-valuation/"
     accessedAt: "2026-07-17"
+  - label: "Linear 公式の変更履歴（Changelog）"
+    url: "https://linear.app/changelog"
+    accessedAt: "2026-12-21"
 ---
 
 JiraやAsanaを開くとき、人は無意識にワンテンポ待つ癖がついている。Linearはその「待ち」を敵と定めた。2019年に生まれたこの課題管理ツールは、速さを機能ではなく建築で実現し、OpenAIを含む4万社超に浸透した。ローカルファーストの思想を[Obsidian](/ja/articles/obsidian)がノートで実践したなら、LinearはチームのSaaSで実践した例だ。
@@ -110,6 +113,10 @@ LinearのUXは、速度・キーボード・意見の3点で説明できる。
 - **キーボード第一とCmd+K**。あらゆる操作にショートカットが振られ、コマンドメニューが全機能への最短経路になる。マウスは補助輪であり、熟練するほど速くなる道具として設計されている。
 - **「意見のある」ワークフロー**。カスタムフィールド地獄のJiraと逆に、Linearはサイクル・トリアージ・優先度など決められた型を押しつける。Linear Methodはその型の正当化文書であり、設定の自由を捨てることが速さの一部だと宣言している。
 - **弱点は型に合わない組織**。開発チーム以外の部門や、複雑な承認フローを要する大企業には規律がそのまま制約になる。Linearの美学は、合わない現場では頑固さと呼ばれる。
+
+:::fact
+公式の変更履歴（2026年12月21日確認）によれば、10月以降の更新はコードとエージェントの側に寄っている。10月8日に関連するプルリクエストをまとめて表示するStacked pull requestsとAIクレジットの使用量の確認・上限設定、10月22日にLoopsをSlackやGitHubから起動する機能、11月5日にコードレビュー画面Diffsのモバイル対応、11月12日にクラウドのコーディングエージェントで自分のモデル提供者のAPIキーを使うBYOK（料金は提供元に払う）、12月3日に社内文書や仕様書をプロジェクトの横に置くLinear Documentsが出た。12月17日の「The place where your team builds」では、コーディングエージェントを動かすWorkbench、課題からプルリクエストを作るLinear Code、Review Agent、Signals（プレビュー）などをまとめて発表した。同日に確認した料金ページは、Basic（年払いで1ユーザー月10ドル）とBusiness（同16ドル）を据え置き、クラウドのコーディングエージェント、BYOK、レビューエージェント、Automationsを全プランの「使用量に応じた課金」として載せている。
+:::
 
 ## 技術構成
 

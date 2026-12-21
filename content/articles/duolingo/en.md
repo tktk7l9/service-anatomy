@@ -6,8 +6,8 @@ lead: "Ignore the green owl's notification and you feel strangely guilty. Duolin
 category: consumer-app
 tags: [language-learning, gamification, aws, python, subscription]
 publishedAt: "2026-07-17"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.duolingo.com/"
 vendor: "Duolingo, Inc."
 origin: "US"
@@ -76,9 +76,9 @@ sources:
   - label: "Duolingo IR: surpasses 50 million DAUs, DAU +36% / revenue +41% (Q3 2025 release)"
     url: "https://investors.duolingo.com/news-releases/news-release-details/duolingo-surpasses-50-million-daily-active-users-grows-dau-36"
     accessedAt: "2026-07-17"
-  - label: "Duolingo Q2 2026 shareholder letter (exhibit to SEC Form 8-K, 2026-08-05)"
-    url: "https://www.sec.gov/Archives/edgar/data/0001562088/000162828026053299/q2fy26duolingo6-30x26share.htm"
-    accessedAt: "2026-09-28"
+  - label: "Duolingo IR: Q3 2026 shareholder letter (2026-11-03)"
+    url: "https://investors.duolingo.com/static-files/e1ee336e-b024-486f-875c-afd722653067"
+    accessedAt: "2026-12-21"
   - label: "Duolingo Blog: introducing Duolingo Max (GPT-4, 2023-03)"
     url: "https://blog.duolingo.com/duolingo-max/"
     accessedAt: "2026-09-28"
@@ -112,7 +112,7 @@ There are countless language apps, but only Duolingo gets people to the point wh
 Duolingo is a language-learning app that is free to start. Lessons are chopped into minutes-long units, and you progress like a game — stacking XP, streaks, and league rankings.
 
 :::fact
-Per the official investor-relations release (Q3 2025), daily active users surpassed 50 million, with DAUs up 36% and revenue up 41% year over year. The latest Q2 2026 shareholder letter (August 5, 2026) reports 58.7 million DAUs (up 23% year over year), 140.6 million MAUs, and 12.7 million paid subscribers. The offering has three tiers: free (with ads), Super Duolingo (ad-free and more), and the top tier Duolingo Max — announced in March 2023 with GPT-4-powered Video Call and Roleplay features, available in 188 countries and regions.
+Per the official investor-relations release (Q3 2025), daily active users surpassed 50 million, with DAUs up 36% and revenue up 41% year over year. The latest Q3 2026 shareholder letter (November 3, 2026) reports 64.9 million DAUs (up 29% year over year), 153.1 million MAUs (up 13%), and 13.1 million paid subscribers (up 14%). The offering has three tiers: free (with ads), Super Duolingo (ad-free and more), and the top tier Duolingo Max — announced in March 2023 with GPT-4-powered Video Call and Roleplay features, available in 188 countries and regions.
 :::
 
 :::pull
@@ -149,7 +149,7 @@ Correction (September 28, 2026). The first version of this article attributed th
 Duolingo's revenue is a two-stage design: free users fuel ads and virality; serious learners get lifted into subscriptions.
 
 :::fact
-The free tier carries ads; Super Duolingo sells comfort (no ads, and more); Duolingo Max sells an expansion of the learning experience itself — GPT-4-powered Video Call and Roleplay. Per the Q2 2026 shareholder letter, revenue was $298.5 million (up 18% year over year), of which subscription revenue was $258.0 million and advertising revenue $21.1 million. As a public company (NASDAQ: DUOL), Duolingo discloses its numbers quarterly.
+The free tier carries ads; Super Duolingo sells comfort (no ads, and more); Duolingo Max sells an expansion of the learning experience itself — GPT-4-powered Video Call and Roleplay. Per the Q3 2026 shareholder letter, revenue was $309.0 million (up 14% year over year), of which subscription revenue was $270.0 million (up 18%) and advertising revenue $20.8 million (down 1%). Full-year 2026 guidance is $1,221 million in revenue (up 18%) and $1,296 million in bookings (up 12%). As a public company (NASDAQ: DUOL), Duolingo discloses its numbers quarterly.
 :::
 
 :::guess

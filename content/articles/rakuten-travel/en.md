@@ -6,8 +6,8 @@ lead: "Rakuten Travel is Rakuten Group's travel booking service, covering hotels
 category: consumer-app
 tags: [travel, marketplace, e-commerce, family, ai]
 publishedAt: "2026-09-29"
-updatedAt: "2026-09-29"
-lastVerified: "2026-09-29"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://travel.rakuten.co.jp/"
 # Affiliate link placeholder: the owner must join Rakuten Affiliate (https://affiliate.rakuten.co.jp/)
 # and create a Rakuten Travel link before enabling this block. Per the official guide
@@ -100,6 +100,9 @@ sources:
   - label: "Wikipedia: Rakuten Travel (aggregated history, Japanese)"
     url: "https://ja.wikipedia.org/wiki/%E6%A5%BD%E5%A4%A9%E3%83%88%E3%83%A9%E3%83%99%E3%83%AB"
     accessedAt: "2026-09-29"
+  - label: "Netshop Tanto-sha Forum: Rakuten's domestic e-commerce GMS for January–September 2026 (2026-11-16)"
+    url: "https://netshop.impress.co.jp/e/2026/11/16/17043"
+    accessedAt: "2026-12-21"
 ---
 
 Book the hotel for a family trip on Rakuten Travel, and your points on that month's Rakuten Ichiba shopping go up by one multiplier. Stay often enough, and certain hotels get cheaper still. From the traveler's side, the perks stack up layer on layer. So whose wallet pays for those points and discounts, for the top spots in search results, and for the rewards on referral links pasted into travel blogs? Read the official terms and past reporting closely and a large part of the answer appears to sit with the hotels.
@@ -113,7 +116,7 @@ According to the aggregated information on Wikipedia, "Hotel no Madoguchi" was o
 :::
 
 :::fact
-Rakuten Group does not disclose revenue or gross transaction value for Rakuten Travel on its own. In the supplementary materials for Q2 FY2026, Rakuten Travel sits in the "core business" of domestic e-commerce alongside Rakuten Ichiba, Rakuten Rebates and Rakuten GORA. Domestic e-commerce gross transaction value (which counts lodging for Travel) was ¥1,532.2 billion (up 5.3% year on year), of which core business was ¥1,386.3 billion (up 5.6%), and the materials say "the travel business drove the growth in gross transaction value by capturing both domestic travel and inbound demand." Non-GAAP operating income for domestic e-commerce was ¥29.7 billion (up 30.8%), and the company credits "profit growth in the travel business" for part of the core business's gain. Across the group, monthly active users in Japan were 46.42 million (June 2026), and 77.0% of users of services that earn Rakuten points used two or more of them over the past 12 months (end of June 2026). The results highlights for the same quarter also say that AI-driven search-linked ads and targeted display ads on Rakuten Ichiba and Rakuten Travel contributed to revenue growth in the advertising business.
+Rakuten Group does not disclose revenue or gross transaction value for Rakuten Travel on its own. In the supplementary materials for Q2 FY2026, Rakuten Travel sits in the "core business" of domestic e-commerce alongside Rakuten Ichiba, Rakuten Rebates and Rakuten GORA. Domestic e-commerce gross transaction value (which counts lodging for Travel) was ¥1,532.2 billion (up 5.3% year on year), of which core business was ¥1,386.3 billion (up 5.6%), and the materials say "the travel business drove the growth in gross transaction value by capturing both domestic travel and inbound demand." Non-GAAP operating income for domestic e-commerce was ¥29.7 billion (up 30.8%), and the company credits "profit growth in the travel business" for part of the core business's gain. Across the group, monthly active users in Japan were 46.42 million (June 2026), and 77.0% of users of services that earn Rakuten points used two or more of them over the past 12 months (end of June 2026). The results highlights for the same quarter also say that AI-driven search-linked ads and targeted display ads on Rakuten Ichiba and Rakuten Travel contributed to revenue growth in the advertising business. For the following quarter (July to September), Netshop Tanto-sha Forum (2026-11-16) reports domestic e-commerce gross transaction value of ¥1,687.3 billion (up 0.6% year on year, or 9.0% excluding furusato nozei), with the travel business's transaction value up 18.9% (domestic up 12.0%, global up 94.2%). The repeat rate of domestic lodging users was 61.6% (September 2026, against 59.4% a year earlier). Domestic hotel transaction value from people who used the "Rakuten AI for Travel" agent rose 165% from Q1, but the estimate also counts bookings those users made through the normal flow in the same month.
 :::
 
 :::pull

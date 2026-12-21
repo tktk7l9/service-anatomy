@@ -6,8 +6,8 @@ lead: "Under the large \"¥299/mo\" on the pricing page, a smaller line reads: 4
 category: dev-tool
 tags: [hosting, website-builder, ai, mcp, small-business, vibe-coding]
 publishedAt: "2026-09-30"
-updatedAt: "2026-09-30"
-lastVerified: "2026-09-30"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.hostinger.com/"
 # Affiliate link placeholder: Hostinger runs its own public affiliate program
 # (https://www.hostinger.com/affiliates, tracked on affiliates.hostinger.com;
@@ -123,6 +123,15 @@ sources:
   - label: "GitHub: hostinger/fireactions"
     url: "https://github.com/hostinger/fireactions"
     accessedAt: "2026-09-30"
+  - label: "Hostinger blog: launch of Hostinger Credits (2026-11-10)"
+    url: "https://www.hostinger.com/blog/hostinger-credits-launch/"
+    accessedAt: "2026-12-21"
+  - label: "Hostinger blog: launch of Hostinger Headless (2026-11-27)"
+    url: "https://www.hostinger.com/blog/hostinger-headless-launch/"
+    accessedAt: "2026-12-21"
+  - label: "Hostinger blog: launch of GPU hosting (2026-12-16)"
+    url: "https://www.hostinger.com/blog/gpu-hosting-launch/"
+    accessedAt: "2026-12-21"
 ---
 
 Hostinger is still little known in Japan. Worldwide, though, it had 4.6 million customers and €275.4 million in revenue in 2025, and it has grown by more than 50% for four consecutive years. What it sells is web hosting for a few hundred yen a month, plus an AI site builder and an agent stacked on top. Behind the bargain-looking price sits a design that collects cash first, pays referrers generously, and recoups on renewal.
@@ -184,6 +193,10 @@ Revenue comes from fees for web hosting and what surrounds it: domains, email, V
 
 :::fact
 According to the official annual results blog post of 2026-02-23, revenue went from €69.6 million in 2022 (up 64%) to €110.2 million in 2023 (up 57%), €182.4 million in 2024 (up 65%), and €275.4 million in 2025 (up 51%), a compound annual growth rate of 58% from 2022 to 2025. Customers grew from 1.5 million (2022) to 2.4 million, 3.5 million, and 4.6 million (2025, up 35%). The company posted its first EBITDA profit of €2.4 million in 2023. By the end of 2025, AI Builder had more than 800,000 users, and the email marketing tool Hostinger Reach had 150,000 users as of December. Its Net Promoter Score is +59. CEO Daugirdas Jankus said, "Our customers don't want to manage infrastructure or tools – they want to run their businesses."
+:::
+
+:::fact
+Since autumn 2026 Hostinger has been adding things to sell beyond hosting at short intervals. According to its blog, on November 10 it launched "Hostinger Credits," one balance that pays for AI site building (AI Builder), Reach for marketing, Hostinger Agent for business tasks, and GPU use. As a rough guide 1,000 credits cost $10, and through "AI Router," one key for about 150 AI models, tools outside Hostinger such as Cursor can draw on the same balance. On November 27 it launched "Hostinger Headless" to put projects built with AI coding tools online, and on December 16 it launched GPU hosting worldwide, renting NVIDIA GPUs by the hour. GPUs start at $0.42 an hour and run in partner data centers in the United States and Europe; since the beta opened in August, more than 3,400 customers had rented one by November 30.
 :::
 
 :::fact

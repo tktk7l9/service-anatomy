@@ -6,8 +6,11 @@ lead: "The homepage reads \"193.6x Faster, 444.6x Cheaper\" and \"$42 per billio
 category: ai-tool
 tags: [ai, api, automation, developer-tools, structured-output]
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-02"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
+expires:
+  - date: "2026-12-31"
+    claim: "The introductory price for Jev 1.16 ($0.021 per million tokens) through December 31, 2026 (check the price afterwards and rewrite)"
 serviceUrl: "https://typesafe.ai/"
 vendor: "TypeSafe AI, Inc."
 origin: "US"
@@ -96,7 +99,7 @@ sources:
     accessedAt: "2026-10-01"
   - label: "TypeSafe AI docs: Models (price, rate limits, context length, languages)"
     url: "https://docs.typesafe.ai/models"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-21"
   - label: "TypeSafe AI docs: System One"
     url: "https://docs.typesafe.ai/concepts/system-one"
     accessedAt: "2026-10-01"
@@ -157,6 +160,9 @@ sources:
   - label: "Claude Platform docs: Pricing (input price of Claude Fable 5.1)"
     url: "https://platform.claude.com/docs/en/about-claude/pricing"
     accessedAt: "2026-10-01"
+  - label: "Tech Times: TypeSafe AI raises $870M (2026-10-13)"
+    url: "https://www.techtimes.com/articles/328875/20261013/typesafe-ai-raises-870m-jev-decision-model-that-never-generates-text.htm"
+    accessedAt: "2026-12-21"
 ---
 
 A chat AI returns text meant for a person to read. For a program to use that answer, something has to parse the text and check that it has the right shape. TypeSafe AI is a bet on removing that step on the model's side. Its model does not write a single character of prose. It returns one of the options you defined in advance, a score, or the probability of a yes.
@@ -180,7 +186,7 @@ The official blog post of September 15, 2026, signed by founder Diogo Almeida, a
 :::
 
 :::fact
-A good deal is not public. The Team page says the company is "backed by top-tier investors," but we found no investor names, amount raised, or valuation anywhere on the official site. The TechCrunch article of September 18, 2026 gives no funding amount or investors either. Headcount, revenue, customer names, and Jev's parameter count and architecture are not published. As of October 1, 2026, the careers page listed nine roles, from technical staff for model capabilities, backend, and infrastructure to a founding recruiter, a founding marketer, and strategic finance, all based in the San Francisco office.
+A good deal is not public. The Team page says the company is "backed by top-tier investors," but we found no investor names, amount raised, or valuation anywhere on the official site. The TechCrunch article of September 18, 2026 gives no funding amount or investors either. Later reporting changed that. According to Tech Times (2026-10-13), TypeSafe AI announced on October 9 that it had raised an $870 million Series A at a $7.5 billion valuation, led by Andreessen Horowitz with Sequoia Capital participating, after a $40 million seed at a $200 million valuation at launch. The same article relays company claims, such as about one trillion tokens processed per day within a week of launch and adoption by roughly a third of the Fortune 500, and notes that none of them was independently verified. Headcount, revenue, customer names, and Jev's parameter count and architecture are not published. As of October 1, 2026, the careers page listed nine roles, from technical staff for model capabilities, backend, and infrastructure to a founding recruiter, a founding marketer, and strategic finance, all based in the San Francisco office.
 :::
 
 :::pull
@@ -202,7 +208,7 @@ Jev's "users" are developers and the code they write. Its experience design show
 - **An entrance that AI agents can read**. docs.typesafe.ai serves an `llms.txt` and returns each page as `.md`. The company also publishes an "agent skill" for Claude Code, Codex, and similar tools; its GitHub repository had 2,513 stars as of October 1, 2026.
 
 :::fact
-According to the official Models page (as of October 1, 2026), the current model is `jev-1.13.0`. Rate limits are 100K tokens per second and 40 requests per second, and the context length is 64k tokens per request (32k for the state plus the longest question). Input is text only; images, audio, and video are not supported. The page warns that rate limits can change without notice because of very high demand. English is the primary training language and where accuracy is best; other languages, including CJK scripts, are handled but not equally well, and the page recommends testing on your own content before relying on Jev for a non-English workload.
+According to the official Models page (as of October 1, 2026), the current model is `jev-1.13.0`. Rate limits are 100K tokens per second and 40 requests per second, and the context length is 64k tokens per request (32k for the state plus the longest question). Input is text only; images, audio, and video are not supported. The page warns that rate limits can change without notice because of very high demand. English is the primary training language and where accuracy is best; other languages, including CJK scripts, are handled but not equally well, and the page recommends testing on your own content before relying on Jev for a non-English workload. As of December 21, 2026, the Models page lists `jev-1.14.0` as the latest stable release (the SDK default), and `jev-1.16.0` was added as a preview on December 16. Version 1.16 is the first model to promise 24 months of support (through at least December 16, 2028, with at least 12 months' notice before retirement); its price stays at $42 per billion tokens, with an introductory half price of $0.021 per million tokens through December 31, 2026. The same page now lists images (PNG, JPEG) as input alongside text, and says an explicit header raises the context limit to 262k tokens on all three models, 1.13 included.
 :::
 
 :::fact

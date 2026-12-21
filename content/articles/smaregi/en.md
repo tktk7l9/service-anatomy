@@ -1,13 +1,13 @@
 ---
 service: "Smaregi"
-title: "How an iPad Register Came to Set Out as \"the OS for Stores\" — Nearly 50,000 Paying Stores, ARR of About 11.6 Billion Yen, 932.1 Billion Yen of Quarterly Transactions. Dissecting Smaregi, Which Gathers Stores With a Free Plan, Earns on Payments and Subscriptions, and Targets ARR of 30 Billion Yen by 2031"
-description: "Smaregi is a cloud POS register launched in September 2011 by Smaregi, Inc. (Tokyo Stock Exchange Growth, 4431), a company incorporated in Osaka in 2005. It turns iPads and iPhones into registers and gathers sales, inventory and customer data in the cloud. It sells per store, from a free Standard plan for a single store to Premium at 5,500 yen a month, Premium Plus at 8,800 yen, and Food Business and Retail Business at 15,400 yen, and has added the PAYGATE payment terminal, the Smaregi Timecard attendance service, and an App Market where outside developers sell apps built on its API. Revenue for the fiscal year ended April 2026 was 13,345 million yen (up 20.6%) and operating profit 3,216 million yen (up 35.2%), the thirteenth consecutive year of revenue growth. At the end of July 2026 it had 49,952 paying stores, ARR of 11,589 million yen, and quarterly transaction volume of 932.1 billion yen. Using the earnings presentations, financial summaries, company profile, history, pricing, SLA, PAYGATE fees, the tech stack on its recruiting page, the affiliate and partner pages and this site's own observations, the article dissects the ladder pricing that starts free, a stack built on PHP, Aurora and iOS, a business that raises revenue per store by cross-selling payments, and a plan that targets ARR of 30 billion yen in 2031."
-lead: "Smaregi's earnings presentation reports monthly revenue per store, its ARPU, every quarter; the latest figure is 11,520 yen. That number leaves out the free Standard plan. There are 49,952 paying stores, and across all Smaregi registers 932.1 billion yen of sales were recorded in three months, 65% of it cashless. The app born in 2011 as \"a POS register system using iPhone / iPod\" was built on the idea that the essence of a register is not the hardware but the point-of-sale payment and the data it aggregates. Fifteen years later the same company has set out to become \"the OS for stores\" and bundles payments, attendance and e-commerce toward ARR of 30 billion yen. This article dissects, from public information alone, where and how a register given away for free makes money."
+title: "How an iPad Register Came to Set Out as \"the OS for Stores\" — About 52,000 Paying Stores, ARR of About 12.2 Billion Yen, 932.1 Billion Yen of Quarterly Transactions. Dissecting Smaregi, Which Gathers Stores With a Free Plan, Earns on Payments and Subscriptions, and Targets ARR of 30 Billion Yen by 2031"
+description: "Smaregi is a cloud POS register launched in September 2011 by Smaregi, Inc. (Tokyo Stock Exchange Growth, 4431), a company incorporated in Osaka in 2005. It turns iPads and iPhones into registers and gathers sales, inventory and customer data in the cloud. It sells per store, from a free Standard plan for a single store to Premium at 5,500 yen a month, Premium Plus at 8,800 yen, and Food Business and Retail Business at 15,400 yen, and has added the PAYGATE payment terminal, the Smaregi Timecard attendance service, and an App Market where outside developers sell apps built on its API. Revenue for the fiscal year ended April 2026 was 13,345 million yen (up 20.6%) and operating profit 3,216 million yen (up 35.2%), the thirteenth consecutive year of revenue growth. At the end of July 2026 it had 49,952 paying stores, ARR of 11,589 million yen, and quarterly transaction volume of 932.1 billion yen; at the end of October it had 51,881 paying stores and ARR of 12,166 million yen. Using the earnings presentations, financial summaries, company profile, history, pricing, SLA, PAYGATE fees, the tech stack on its recruiting page, the affiliate and partner pages and this site's own observations, the article dissects the ladder pricing that starts free, a stack built on PHP, Aurora and iOS, a business that raises revenue per store by cross-selling payments, and a plan that targets ARR of 30 billion yen in 2031."
+lead: "Smaregi's earnings presentation reports monthly revenue per store, its ARPU, every quarter; the latest figure is 11,679 yen (end of October 2026). That number leaves out the free Standard plan. There are 51,881 paying stores, and across all Smaregi registers 932.1 billion yen of sales were recorded in the three months from May to July 2026, 65% of it cashless. The app born in 2011 as \"a POS register system using iPhone / iPod\" was built on the idea that the essence of a register is not the hardware but the point-of-sale payment and the data it aggregates. Fifteen years later the same company has set out to become \"the OS for stores\" and bundles payments, attendance and e-commerce toward ARR of 30 billion yen. This article dissects, from public information alone, where and how a register given away for free makes money."
 category: saas
 tags: [pos, retail, restaurant, payments, fintech, saas, php, aws, ipo]
 publishedAt: "2026-10-11"
-updatedAt: "2026-10-11"
-lastVerified: "2026-10-11"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://smaregi.jp/"
 # Affiliate link placeholder: Smaregi runs an official affiliate program through the ASP "Dairin"
 # (https://smaregi.jp/partner/affiliate.php, checked 2026-10-11: register with Dairin, pass its review,
@@ -80,7 +80,7 @@ sources:
     accessedAt: "2026-10-11"
   - label: "Smaregi official: Plans and option prices"
     url: "https://smaregi.jp/price/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-21"
   - label: "Smaregi official: Service guarantee (99.95% SLA)"
     url: "https://smaregi.jp/feature/sla.php"
     accessedAt: "2026-10-11"
@@ -150,6 +150,12 @@ sources:
   - label: "Smaregi, Inc. IR: Long-term vision and third medium-term management plan (2026-03-13, PDF)"
     url: "https://corp.smaregi.jp/ir/management/vision2031-20260313.pdf"
     accessedAt: "2026-10-11"
+  - label: "Smaregi, Inc. IR: Q2 FY2027 results (financial summary and presentation material)"
+    url: "https://corp.smaregi.jp/ir/result/fy2027_2Q/"
+    accessedAt: "2026-12-21"
+  - label: "Smaregi, Inc. IR: Q2 FY2027 online earnings briefing (transcript) (PDF)"
+    url: "https://corp.smaregi.jp/ir/result/fy2027_2Q/Q2FY2027_transcription.pdf"
+    accessedAt: "2026-12-21"
 ---
 
 Smaregi is a POS register that turns iPads and iPhones into registers and gathers sales, inventory and customer records in the cloud. Where [Square](/en/articles/square), dissected on this site, built a register as a payments company, Smaregi started from register software and added payments, attendance and e-commerce later. For restaurants, retailers, clinics and event merchandise stands, it is free for a single store, and the monthly price rises as stores and features are added. Smaregi, Inc., which runs it, is listed on the Tokyo Stock Exchange's Growth market and headquartered in Osaka, and every earnings release publishes paying store counts, revenue per store, churn and transaction volume.
@@ -217,6 +223,10 @@ According to the full-year earnings presentation for the fiscal year ended April
 
 :::guess
 Profit growing faster than revenue appears to come from recurring monthly revenue piling up while the company deliberately shrank one-off equipment sales and cut costs by bringing the payments business in-house. With payments the fastest-growing part of ARR and only about a third of paid POS contracts using its payments, selling terminals to the other two-thirds is presumably the cheapest source of growth for now. Against about 50,000 paying stores, the company reports about 58,000 active stores. The two are counted on different bases, but the difference appears to be mostly free stores, presumably forming the pool of prospects for higher plans and payments. Taking ARR from 11 billion yen in the fiscal year ended April 2026 to 30 billion yen in 2031 means five years of growth above 20% a year, which store counts alone cannot deliver; it reads as a plan premised on stacking revenue per store through payment take rates, device subscriptions, e-commerce and Timecard.
+:::
+
+:::fact
+According to the transcript of the Q2 FY2027 earnings briefing (2026-12-16), revenue for the first half (May to October 2026) was 7,489 million yen (up 19.6% year on year) and operating profit 2,071 million yen (up 56.7%), an operating margin of 26.9%. Progress against the full-year plan was 48.7% for revenue and 51.7% for operating profit, so the forecast was left unchanged. At the end of October there were 51,881 paying stores (1,929 more than the previous quarter), ARR was 12,166 million yen (up 22.3% year on year and 5.0% quarter on quarter) and ARPU was 11,679 yen (up 4.8%). Payments ARR was 2.93 billion yen (up 33.5%), and 34.7% of POS users also used its payments. About 1,800 payment contracts were lost after contracts through Zentoshin stopped in July (some merchants signed again under Smaregi's own umbrella contract), but because those contracts had low unit prices, payments ARPA rose 26.1%. As topics, the briefing lists taking over the NetRegi business from CXD Next, a subsidiary of Casio Computer (an absorption-type split effective December 1, 2026; the business has revenue of about 191 million yen), support from November for the move of tax-free sales to the refund method, and rolling out the cosmetics retailers' association plan to 1,100 stores from October to February.
 :::
 
 ## Business model

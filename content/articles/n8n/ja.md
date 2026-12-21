@@ -6,8 +6,8 @@ lead: "n8nの料金ページには「実行回数に応じた課金で、複雑�
 category: saas
 tags: [automation, no-code, ai, open-source, mcp, self-hosted, ai-agent, typescript]
 publishedAt: "2026-10-06"
-updatedAt: "2026-10-06"
-lastVerified: "2026-10-06"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://n8n.io/"
 # Affiliate link placeholder: n8n runs its own public affiliate program
 # (https://n8n.io/affiliates/; 30% of n8n Cloud referrals for 12 months, payouts via
@@ -111,6 +111,12 @@ sources:
   - label: "GitHub Security Advisory GHSA-v4pr-fm98-w9pg: Unauthenticated File Access via Improper Webhook Request Handling（CVE-2026-21858）"
     url: "https://github.com/n8n-io/n8n/security/advisories/GHSA-v4pr-fm98-w9pg"
     accessedAt: "2026-10-06"
+  - label: "n8n公式ドキュメント: v3.0 breaking changes"
+    url: "https://docs.n8n.io/changelog/v30-breaking-changes"
+    accessedAt: "2026-12-21"
+  - label: "AlternativeTo: n8n v3 has been released as the new stable release（2026-12-03）"
+    url: "https://alternativeto.net/news/2026/12/n8n-v3-has-been-released-as-the-workflow-automation-platform-s-new-stable-release/"
+    accessedAt: "2026-12-21"
 ---
 
 n8nは、ノードをつないで業務の自動化やAIエージェントを作るワークフローツールだ。[Make](/ja/articles/make)や[Zapier](/ja/articles/zapier)と同じ市場にいるが、ソースコードを公開し、自分のサーバーで無料で動かせる点が違う。その「無料で動く」部分がGitHubのスター20万件と170万人の月間アクティブビルダーを集め、「動かしてあげる」部分と「大企業向けの機能」が売上になっている。
@@ -149,6 +155,10 @@ n8nの体験は、「ノードをつなぐ」ローコードと「コードを�
 
 :::fact
 GitHubのn8n-io/n8n（2026-10-06時点）は、スター206,731、フォーク61,008、主言語TypeScriptで、説明文に「Fair-code workflow automation platform with native AI capabilities. 400+ integrations」とある。最新リリースは2026年10月5日のn8n@2.41.7。ルートのpackage.jsonはNode.js 24以上とpnpm 12.4.2以上を要求し、Turborepoでビルドする。packages/cli/package.jsonの依存には、Express、ワークスペース内の@n8n/typeorm、pg、sqlite3、bull、ioredis、@modelcontextprotocol/sdk、isolated-vm、prom-client、Sentry、PostHog、RudderStack、SAML（samlify）・OIDC（openid-client）・LDAP（ldapts）のライブラリ、@n8n_io/license-sdkが含まれる。pnpm-workspace.yamlのカタログはlangchain 1.2.30、@langchain/core 1.2.8、@langchain/langgraph 1.0.2、vue ^3.5.13、vite ^8.0.2、express 5.1.0を固定している。
+:::
+
+:::fact
+2026年10月にベータとして出たn8n 3.0は、公式の破壊的変更ページによれば3.4.1（2026年11月26日）で安定版になった。AlternativeTo（2026-12-03）によれば、12月1日からクラウド・Docker Hub・GitHubの既定が3.4.1になり、新機能は今後3.xにだけ入り、2.xは少なくとも2027年12月1日までセキュリティ修正と重大な不具合の修正だけを受ける保守版に、1.xのサポートは2027年1月31日で終わる。3.0の主な破壊的変更は、セルフホストをDockerに限ってnpmや `npx n8n` での導入を打ち切ったこと、古いFunction・Cron・Interval・旧OpenAIなどのノードの削除、暗号鍵のローテーションやSSRFの遮断リストの拡大、Content Security Policyの適用といった安全側の既定値で、更新は一方通行のため戻すには全体のバックアップからの復元が要る。
 :::
 
 :::fact

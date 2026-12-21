@@ -6,8 +6,8 @@ lead: "Makeの料金ページには「Coreプラン 月9ドル（1万クレジ�
 category: saas
 tags: [no-code, automation, ai, mcp, aws, small-business]
 publishedAt: "2026-09-30"
-updatedAt: "2026-10-01"
-lastVerified: "2026-10-01"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.make.com/en"
 # Affiliate link placeholder: Make runs its own public affiliate program
 # (https://www.make.com/en/affiliate; 35% of referred users' subscription payments for
@@ -145,6 +145,12 @@ sources:
   - label: "GitHub: integromat（組織）"
     url: "https://github.com/integromat"
     accessedAt: "2026-10-01"
+  - label: "Make公式ブログ: Waves '26（2026-10-20）"
+    url: "https://www.make.com/en/blog/waves26-the-glass-box-for-the-agentic-era"
+    accessedAt: "2026-12-21"
+  - label: "Make公式ブログ: 2026年の振り返り（2026-12-17）"
+    url: "https://www.make.com/blog/a-lookback-at-2026-at-make"
+    accessedAt: "2026-12-21"
 ---
 
 Makeは、[Zapier](/ja/articles/zapier)と同じ「アプリをつなぐ自動化」の分野に属する、チェコ・プラハ発の自動化プラットフォームだ。Google Sheetsに行が増えたらSlackに知らせる、フォームの回答ごとに書類を作ってメールする、といった「シナリオ」を、キャンバス上にモジュールを並べて作る。2012年にIntegromatとして生まれ、2020年にドイツのプロセスマイニング企業Celonisが買収し、2022年にMakeへ改名した。料金の単位は「モジュールが動いた回数」で、この単位の選び方に、この会社の設計が詰まっている。
@@ -159,6 +165,10 @@ TechCrunch（2020-10-14）によれば、CelonisはチェコのIntegromatを買�
 
 :::fact
 公式の料金ページ（2026-09-30時点・米ドル・月払い表示）によれば、Freeは月1,000クレジット・有効なシナリオ2本・実行間隔は最短15分・データ転送512MB・ファイル5MB・実行時間5分まで。Coreは1万クレジットで月9ドル、有効なシナリオは無制限、間隔は1分まで、データ転送5GB、ファイル100MB、実行時間40分。Proは同じ1万クレジットで月16ドル（ファイル250MB）、Teamsは月29ドル（ファイル500MB）、Enterpriseは個別見積もり（ファイル1,000MB）。年払いは「15%以上お得」とあり、クレジットは期間の終わりに失効する。同じページは、シナリオが行う各アクションが一定のクレジットを消費し、ほとんどのアクションは1クレジットだが、Make's AI Providerを使う一部の高度な機能はそれ以上使うと書く。
+:::
+
+:::fact
+2026年10月20日の年次イベント「Waves '26」の公式ブログによれば、MakeはAIエージェントに会社の仕事を任せる新製品「MakeOS」と、Celonisの技術を使うタスクマイニング・プロセスマイニングの「Make Process Intelligence」を発表し、どちらも順番待ちの受付を始めた。同時に、エージェントが別のエージェントを呼び出す編成（サブエージェント）、Maiaの計画モードと記憶、Make内外の自動化とエージェントを一覧にする「Make Grid」、エージェントとMCPの監査ログなどを提供し、MCPツールボックスや人の承認を挟む機能は「近日提供」とした。12月17日の振り返り記事は、2026年のリリースをおよそ150件としている。
 :::
 
 :::pull

@@ -5,8 +5,8 @@ lead: "Notion built a 100-million-user SaaS by holding your notes; Obsidian buil
 slugA: "notion"
 slugB: "obsidian"
 publishedAt: "2026-07-21"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 sources:
   - label: "Notion official blog: Herding elephants — storing every element as a block in Postgres (2021)"
     url: "https://www.notion.com/blog/sharding-postgres-at-notion"
@@ -22,10 +22,10 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Obsidian About (team size, philosophy, funding policy)"
     url: "https://obsidian.md/about"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Obsidian Pricing (Sync's E2E encryption, pricing structure)"
     url: "https://obsidian.md/pricing"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
 ---
 
 [Notion](/en/articles/notion) and [Obsidian](/en/articles/obsidian) both deal in notes. Same category — productivity — and both articles carry the note-taking tag. Yet cross-referencing both articles' techStack mechanically turns up exactly one shared technology: Cloudflare. And it isn't anything that powers a note — it was observed at the layer that serves both companies' websites. Two products handling the same thing pass each other almost completely in their technology.
@@ -48,7 +48,7 @@ Obsidian's tech list has almost no server side. Electron, CodeMirror, the commun
 A team of fewer than 10 appears to be a consequence of this design. If you don't hold the data, the server-side complexity that grows with scale never materializes — and neither does much reason to grow the organization. Notion, conversely, can build value that cuts across data — full-text search, collaboration, AI — precisely because it holds it. The choice of where data lives seems to have simultaneously determined what kind of value each company can offer and what shape each organization takes.
 :::
 
-Correction (September 28, 2026). The first version described Obsidian's team as "about 10" people. The official About page lists seven team members as of September 28, 2026 (two co-founders, the CEO, three in engineering, and one in customer success), and the team-size wording in this article has been revised to match. The matching result — Cloudflare as the only technology the two techStacks share — was unchanged when we re-observed both sites on the same day.
+Correction (September 28, 2026). The first version described Obsidian's team as "about 10" people. The official About page lists seven team members as of September 28, 2026 (two co-founders, the CEO, three in engineering, and one in customer success), and the team-size wording in this article has been revised to match. The matching result — Cloudflare as the only technology the two techStacks share — was unchanged when we re-observed both sites on the same day. When we checked again on December 21, 2026, the About page still listed the same seven people (plus the office cat), and both the statement that Obsidian is 100% supported by its users rather than investors and the description of Sync's end-to-end encryption (AES-256) were unchanged.
 
 ## Business models follow the data's address
 

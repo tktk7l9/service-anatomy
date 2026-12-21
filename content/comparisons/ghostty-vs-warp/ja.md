@@ -5,7 +5,7 @@ lead: "ターミナルは、お金を払う習慣がほとんどない道具だ�
 slugA: "ghostty"
 slugB: "warp"
 publishedAt: "2026-10-02"
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-02"
 sources:
   - label: "Ghostty公式: About（fast・feature-rich・nativeの3条件、libghostty、余暇のプロジェクトであること）"
@@ -31,7 +31,7 @@ sources:
     accessedAt: "2026-10-02"
   - label: "Warp公式: トップページ（現在の位置づけと3つの製品）"
     url: "https://www.warp.dev/"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-21"
   - label: "Warp公式ブログ: How Warp Works（2021-07-12）"
     url: "https://www.warp.dev/blog/how-warp-works"
     accessedAt: "2026-10-02"
@@ -86,7 +86,7 @@ sources:
 まず、いまの名乗り方が違う。
 
 :::fact
-Ghosttyの公式Aboutは、Ghosttyを「速く、機能が豊富で、ネイティブであることで差別化するターミナルエミュレータ」と説明している。同じページで作者のMitchell Hashimoto氏は、これは余暇に取り組む「passion project」で、関わる誰にとってもフルタイムの仕事ではないと書いている。一方、Warpのトップページのタイトル（2026年10月2日確認）は「The Open Platform for Automating Development」で、製品として「Warp Factories」「Warp Terminal」「Warp Agent CLI」の3つを並べる。公開リポジトリのREADMEは、Warpを「ターミナルから生まれたエージェント型開発環境」と呼んでいる。
+Ghosttyの公式Aboutは、Ghosttyを「速く、機能が豊富で、ネイティブであることで差別化するターミナルエミュレータ」と説明している。同じページで作者のMitchell Hashimoto氏は、これは余暇に取り組む「passion project」で、関わる誰にとってもフルタイムの仕事ではないと書いている。一方、Warpのトップページのタイトル（2026年10月2日確認）は「The Open Platform for Automating Development」で、製品として「Warp Factories」「Warp Terminal」「Warp Agent CLI」の3つを並べる。2026年12月21日に見直すと、タイトルは「Open Infrastructure for Cloud Software Factories」に、見出しは「The software factory infrastructure platform」に変わり、3つの製品の並びは同じだった。公開リポジトリのREADMEは、Warpを「ターミナルから生まれたエージェント型開発環境」と呼んでいる。
 :::
 
 作りも違う。どちらも1つのコードを複数のOSで使い回すが、画面の作り方が逆だ。

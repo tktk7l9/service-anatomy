@@ -5,7 +5,7 @@ lead: "アプリのバックエンドを自分で持たずに済ませたいと�
 slugA: "firebase"
 slugB: "supabase"
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-02"
 expires:
   - date: "2027-02-01"
@@ -103,6 +103,9 @@ sources:
   - label: "GitHub: supabase/supabase"
     url: "https://github.com/supabase/supabase"
     accessedAt: "2026-11-02"
+  - label: "Supabase（PR Newswire）: 1億5,000万ドルの追加調達とTursoの買収（2026-10-02）"
+    url: "https://www.prnewswire.com/news-releases/supabase-announces-150m-in-new-funding-and-turso-acquisition-302896752.html"
+    accessedAt: "2026-12-21"
 ---
 
 [Firebase](/ja/articles/firebase)と[Supabase](/ja/articles/supabase)は、どちらも「サーバーを持たずにアプリのバックエンドを用意するサービス」として並べられる。Supabase自身も、公式の比較ページを持ち、アーキテクチャ文書で「Firebaseと1対1の対応ではない」と書いている。機能の名前は似ているが、料金表の行を読むと、課金の単位が別物だと分かる。この記事は、両社の公式ページを2026年11月2日に読み、書かれている数字と条件をそのまま並べる。当サイトは両サービスを運用した体験を書いているのではなく、公開されている料金表とドキュメントを突き合わせている。料金は改定されるので、選ぶ前に必ず公式ページを確認してほしい。金額はどちらも公式ページのドル表記で、税の扱いは両社の料金表の金額からは読み取れなかった。Supabaseの比較ページは競合側が書いたものなので、本記事ではSupabaseが自社の製品について述べている部分だけを根拠に使う。
@@ -224,7 +227,7 @@ SupabaseのアクセスのしくみはPostgresのRow Level Securityで、SQLの�
 :::
 
 :::fact
-Firebaseには、Supabaseの料金表にない製品が含まれる。Crashlytics、Cloud Messaging、A/B Testing、Remote Config、App Distributionはモバイルアプリの運用のための機能で、大半が無料で提供される。一方で、Firebaseは2026年にFirebase Studio（2027年3月22日終了）、Extensions（2027年3月31日終了）、Firebase ML（2027年6月15日終了）、Test Lab（2027年9月30日終了）の終了を告知した。公式はFirestore、認証、App Hostingなどの中核は影響を受けないと書く。Supabaseは、2026年6月にSeries Fで5億ドルを調達し（プレ評価額100億ドル）、開発者は約1,000万人と発表している。
+Firebaseには、Supabaseの料金表にない製品が含まれる。Crashlytics、Cloud Messaging、A/B Testing、Remote Config、App Distributionはモバイルアプリの運用のための機能で、大半が無料で提供される。一方で、Firebaseは2026年にFirebase Studio（2027年3月22日終了）、Extensions（2027年3月31日終了）、Firebase ML（2027年6月15日終了）、Test Lab（2027年9月30日終了）の終了を告知した。公式はFirestore、認証、App Hostingなどの中核は影響を受けないと書く。Supabaseは、2026年6月にSeries Fで5億ドルを調達し（プレ評価額100億ドル）、開発者は約1,000万人と発表している。2026年10月2日には同じくGICのリードで1億5,000万ドルを追加で調達してTursoの買収を発表し、開発者数を1,300万人超としている。
 :::
 
 :::guess

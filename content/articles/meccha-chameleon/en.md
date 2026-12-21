@@ -6,8 +6,8 @@ lead: "Paint anything you like on your blank white body, then blend into the sta
 category: game
 tags: [steam, multiplayer, streaming, unreal-engine, indie-dev]
 publishedAt: "2026-07-16"
-updatedAt: "2026-10-06"
-lastVerified: "2026-10-06"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://store.steampowered.com/app/4704690/MECCHA_CHAMELEON/"
 vendor: "lemorion_1224 (independent developers)"
 origin: "JP"
@@ -40,7 +40,7 @@ techStack:
 sources:
   - label: "Steam store page: MECCHA CHAMELEON"
     url: "https://store.steampowered.com/app/4704690/MECCHA_CHAMELEON/"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-20"
   - label: "ITmedia NEWS: 3 million copies in the first week (2026-06-18)"
     url: "https://www.itmedia.co.jp/news/articles/2606/18/news124.html"
     accessedAt: "2026-09-28"
@@ -65,6 +65,9 @@ sources:
   - label: "4Gamer: Nintendo Switch 2 version sells 100,000 on day one (2026-09-11)"
     url: "https://www.4gamer.net/games/040/G104090/20260911016/"
     accessedAt: "2026-09-28"
+  - label: "AUTOMATON: MECCHA CHAMELEON Ver. 4.3.0 adds a spectator mode and a motion sickness setting (2026-11-25, Japanese)"
+    url: "https://automaton-media.com/articles/newsjp/20261125-480896/"
+    accessedAt: "2026-12-21"
 ---
 
 Every so often, gaming history produces an invention whose rules fit in one sentence yet stays playable for hundreds of hours. MECCHA CHAMELEON is the latest example. Let's dissect it in order: what happened, why people keep playing, how it is built, and how it makes money.
@@ -83,6 +86,10 @@ On sales: ITmedia NEWS reported 3 million copies on June 16, the seventh day aft
 
 :::fact
 A Nintendo Switch 2 version went live after the Nintendo Direct of September 9, 2026 (reported by GAME Watch) and sold 100,000 copies on its first day (reported by 4Gamer). The Switch 2 version is also priced at ¥790 including tax (per 4Gamer).
+:::
+
+:::fact
+According to AUTOMATON, Ver. 4.3.0 on November 25, 2026 added an official map called "Monkey Business" in a collaboration with the horror game Dark Deception, a spectator mode, and a motion sickness setting that shows a square frame on screen, among other changes (based on a post on X by the developer LEMORION). On December 20, 2026, the Steam store page showed recent reviews (last 30 days) as "Overwhelmingly Positive," with 97% of 22,492 positive, and all English reviews as "Very Positive," with 91% of 52,140 positive.
 :::
 
 The numbers look like a AAA blockbuster's — achieved with zero advertising budget. That is what makes this hit an anomaly.

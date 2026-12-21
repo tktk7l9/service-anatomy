@@ -5,7 +5,7 @@ lead: "個人開発者や小さなチームが最初の1台を借りるとき、
 slugA: "digitalocean"
 slugB: "hetzner"
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-02"
 expires:
   - date: "2027-01-31"
@@ -62,6 +62,9 @@ sources:
   - label: "Hetzner Docs: Hetzner pricing structure explained（価格の考え方）"
     url: "https://docs.hetzner.com/general/infrastructure-and-availability/hetzner-pricing-structure-explained/"
     accessedAt: "2026-11-02"
+  - label: "Hetzner公式プレスルーム: Price reduction: Cloud servers in Helsinki now 15 percent cheaper（2026-11-10）"
+    url: "https://www.hetzner.com/pressroom/price-reduction-cloud-servers-in-helsinki-now-15-percent-cheaper/"
+    accessedAt: "2026-12-21"
 ---
 
 [DigitalOcean](/ja/articles/digitalocean)と[Hetzner](/ja/articles/hetzner)は、「安くて分かりやすいVPS」として同じ記事の中で並べられることが多い。ただし料金表を横に置くと、行の立て方からして違う。DigitalOceanの行は「メモリ・vCPU・転送量・SSD・時間単価・月額」をひとまとめにした定額のプランで、通貨は米ドルだけだ。Hetznerの行は時間単価と月額上限で、その下にロケーションごとの転送量と価格が並び、通貨はユーロか米ドルを選ぶ。この記事は、両社の公式ページを2026年11月2日に読み、書かれている数字と条件をそのまま並べる。当サイトは両サービスを契約して使い比べた体験を書いているのではなく、公開されている料金表とドキュメントを突き合わせている。ユーロとドルの換算はしていない。為替で順位が入れ替わる比較は、読者が申し込む日のレートで確かめるのが確実だからだ。料金は改定されるので、申し込む前に必ず公式ページを確認してほしい。
@@ -71,7 +74,7 @@ sources:
 :::fact
 以下は、DigitalOceanのDroplet料金ページ（Basic Dropletの「Regular」とGeneral Purposeの表）と、Hetznerの料金ページ（Cost-Optimized・Regular Performance・General Purpose）を2026-11-02に読み、近い構成どうしを当サイトが並べ直したものだ。DigitalOceanは米ドル、Hetznerは料金ページの初期表示であるユーロ・税別で、Hetznerの価格はIPv4込みの表示になっている。Hetznerのアカウントを米ドルで作った場合の価格は、当サイトの取得方法ではページから読み取れなかった。
 
-| 構成 | DigitalOcean（月額・SSD・転送量） | Hetzner EU（ドイツ・フィンランド） | Hetzner 米国・シンガポール |
+| 構成 | DigitalOcean（月額・SSD・転送量） | Hetzner EU（ドイツ。11-02時点はフィンランドも同額） | Hetzner 米国・シンガポール |
 | --- | --- | --- | --- |
 | 最安 | 4ドル（1 vCPU・512MiB・SSD 10GiB・500GiB） | CX23（2 vCPU・4GB・40GB）5.99ユーロ。ただし「not available」表示 | 米国はCPX11（2 vCPU・2GB・40GB）17.99ユーロ・1TB |
 | 1 vCPU・1GB | 6ドル（25GiB・1,000GiB） | CPX02（20GB）6.49ユーロ・20TB | シンガポール7.99ユーロ・0.5TB |
@@ -81,6 +84,8 @@ sources:
 | 専有vCPU 2基・8GB | General Purpose 63ドル（25GiB・4,000GiB） | CCX13（80GB）43.49ユーロ・20TB | 米国43.99ユーロ・1TB、シンガポール54.49ユーロ・1TB |
 
 DigitalOceanの料金ページは、BundledプランのほかにCPU・メモリを個別に選ぶv5 Dropletも案内しており、v5の価格は構成した資源に応じた時間単価になる。Hetznerの料金ページでは、旧世代のハードウェアを使うCost-Optimized（CX・CAX）の全プランに「not available」と表示されていた。
+
+その後、Hetznerは2026年11月10日に、ヘルシンキ（フィンランド）のRegular PerformanceとGeneral Purposeを15%値下げした（新規の注文とリスケールが対象で、既存のサーバーは変わらない）。12月21日の料金ページでは、ヘルシンキのCPX02が月5.49ユーロ、CPX12が9.99ユーロ、CPX22が16.99ユーロ、CPX32が30.49ユーロ、CCX13が36.99ユーロで、表のドイツの価格は変わっていない。
 :::
 
 :::guess
