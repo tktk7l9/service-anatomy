@@ -6,8 +6,8 @@ lead: "In October 2024, Webflow bought GSAP, the go-to JavaScript animation libr
 category: saas
 tags: [website-builder, no-code, design-tool, cloudflare, hosting]
 publishedAt: "2026-09-28"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://webflow.com/"
 # Affiliate link placeholder: the owner must apply to the Webflow Affiliate Program
 # (https://webflow.com/solutions/affiliates, managed on PartnerStack) before enabling this block.
@@ -65,7 +65,7 @@ techStack:
 sources:
   - label: "Webflow official: About (founding year, users, headcount, total funding, leadership)"
     url: "https://webflow.com/about"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "PR Newswire: Webflow raises $120M Series C at $4B valuation led by YC Continuity (2022-03-16)"
     url: "https://www.prnewswire.com/news-releases/webflow-raises-120m-series-c-at-4b-valuation-led-by-yc-continuity-301503860.html"
     accessedAt: "2026-09-28"
@@ -89,7 +89,7 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Webflow official: Plans & pricing"
     url: "https://webflow.com/pricing"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Webflow official engineering blog: Codemods and large-scale refactors at Webflow"
     url: "https://webflow.com/blog/codemods-and-large-scale-refactors-at-webflow"
     accessedAt: "2026-09-28"
@@ -108,6 +108,9 @@ sources:
   - label: "Webflow official: Webflow Affiliate Program"
     url: "https://webflow.com/solutions/affiliates"
     accessedAt: "2026-09-28"
+  - label: "Webflow official blog: The biggest announcements from Webflow Conf 2026 (2026-09)"
+    url: "https://webflow.com/blog/webflow-conf-2026-announcements"
+    accessedAt: "2026-12-21"
 ---
 
 Open the Webflow editor and the panels speak CSS: flexbox, grid, margin, padding. You don't write code, but you don't get to escape how CSS thinks, either. While many site builders aim for "build a site without knowing the web," Webflow went the other way: "build a site without hand-writing code, if you already know the web." Now that company is buying an animation library to give it away, and running apps on Cloudflare.
@@ -117,11 +120,11 @@ Open the Webflow editor and the panels speak CSS: flexbox, grid, margin, padding
 Webflow is a web-building platform where designers and marketers assemble sites visually and manage CMS, hosting and SEO in one place. As a private company it does not disclose revenue, but funding announcements and its own site let us trace its scale.
 
 :::fact
-According to its official site, Webflow was founded in 2013 and has 3.5 million users, more than 900 employees across 25 countries, and $335 million in total funding. Its co-founders are Vlad Magdalin, Sergie Magdalin and Bryant Chou; the CEO is Linda Tong. A March 16, 2022 press release says it closed a $120 million Series C at a $4 billion valuation, led by Y Combinator's Continuity fund. At that point it was a roughly $100 million ARR business serving 200,000 customers, visits to Webflow-hosted sites exceeded 10 billion a month, and its enterprise product had grown six-fold in a year.
+According to its official site, Webflow was founded in 2013 and has raised $335 million in total. When we checked on September 28, 2026, the site put users at 3.5 million and employees at more than 900 across 25 countries; by December 21 it instead showed 300,000 organizations using Webflow and 18 countries where its staff work. Its co-founders are Vlad Magdalin, Sergie Magdalin and Bryant Chou; the CEO is Linda Tong. A March 16, 2022 press release says it closed a $120 million Series C at a $4 billion valuation, led by Y Combinator's Continuity fund. At that point it was a roughly $100 million ARR business serving 200,000 customers, visits to Webflow-hosted sites exceeded 10 billion a month, and its enterprise product had grown six-fold in a year.
 :::
 
 :::fact
-A June 17, 2024 press release says Linda Tong, President and COO for the previous two years, became CEO, while co-founder Vlad Magdalin stayed on as Chair of the Board and took a new role as Chief Innovation Officer. An October 15, 2024 release rebranded Webflow as a "Website Experience Platform (WXP)," launched an AI Assistant and AI Optimize, and announced the acquisition of the GreenSock business, the company behind the GSAP animation library. The same release notes that Webflow had acquired Intellimize, which uses AI to personalize sites for each visitor, that April, and that it counts 300,000 customers and more than 1,300 Certified Partners.
+A June 17, 2024 press release says Linda Tong, President and COO for the previous two years, became CEO, while co-founder Vlad Magdalin stayed on as Chair of the Board and took a new role as Chief Innovation Officer. An October 15, 2024 release rebranded Webflow as a "Website Experience Platform (WXP)," launched an AI Assistant and AI Optimize, and announced the acquisition of the GreenSock business, the company behind the GSAP animation library. The same release notes that Webflow had acquired Intellimize, which uses AI to personalize sites for each visitor, that April, and that it counts 300,000 customers and more than 1,300 Certified Partners. At Webflow Conf 2026 in September, it announced a slate of agent-oriented features (official blog): "Source by Webflow," which connects a codebase and martech stack in one environment for agentic and visual development (in limited research preview); "Campaigns," which builds landing pages and ads from a brief; "Releases," which branches an entire site to stage large launches; and "Agent Presence," which shows agents working live on the canvas.
 :::
 
 :::fact
