@@ -6,8 +6,8 @@ lead: "Sunoは、プロンプト1つで歌詞・メロディ・ボーカルま�
 category: ai-tool
 tags: [ai-music, generative-ai, licensing, copyright, creative-tools]
 publishedAt: "2026-07-23"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://suno.com/"
 vendor: "Suno, Inc."
 origin: "US"
@@ -42,13 +42,13 @@ techStack:
 sources:
   - label: "Suno公式: Pricing（Free/Pro/Premierの料金体系）"
     url: "https://suno.com/pricing"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Suno公式: About（本社所在地・企業理念）"
     url: "https://suno.com/about"
     accessedAt: "2026-07-23"
   - label: "Suno公式ブログ（資金調達史・Warner Music Group提携・製品リリース履歴）"
     url: "https://suno.com/blog"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Wikipedia: Suno（創業史・RIAA提訴の経緯と現状・2026年の学習データに関する報道・各社との提携の集約）"
     url: "https://en.wikipedia.org/wiki/Suno_(platform)"
     accessedAt: "2026-09-28"
@@ -70,6 +70,9 @@ sources:
   - label: "TheWrap（Yahoo転載・報道）: Warner Music GroupがSunoとの5億ドルの訴訟を和解し提携（2025-11）"
     url: "https://www.yahoo.com/entertainment/music/articles/warner-music-group-settles-500-194041732.html"
     accessedAt: "2026-09-28"
+  - label: "Music Business Worldwide: UniversalとSonyによる2件目の訴訟と、Sunoの停止申し立て（2026-11-17）"
+    url: "https://www.musicbusinessworldwide.com/universal-and-sony-fight-sunos-bid-to-freeze-second-lawsuit-warning-its-latest-ai-models-could-escape-scrutiny-until-at-least-2028/"
+    accessedAt: "2026-12-21"
 ---
 
 ## サービス解説
@@ -100,7 +103,7 @@ SunoのUXは、音楽制作の専門知識をほぼゼロにする方向へ徹�
 ::techstack
 
 :::fact
-Suno公式ブログによれば、最新の音楽生成モデルはv6世代（2026年9月9日公開）で、Warner Music Group・BMG・Believeを業界パートナーとして開発したとされる。v6・v6-wild・v6-miniの3種があり、旧モデルは終了してv6世代へ一本化する方針だ。1つ前のv5.5（2026年3月26日リリース）はボイス機能・カスタムモデル・好み学習機能「My Taste」を追加していた。制作ツールのSuno Studioは2026年2月のバージョン1.2でWarp Markers・不要音除去・拍子記号対応を、同年8月13日の2.0でMIDI・オートメーション・プラグインを追加した。2024年10月には、著作権コンテンツの識別技術を持つAudible Magicとの提携を発表している。学習データの詳細（どの楽曲データセットで学習したか）については、Suno自身の技術文書での開示は今回確認できなかった。
+Suno公式ブログによれば、最新の音楽生成モデルはv6世代（2026年9月9日公開）で、Warner Music Group・BMG・Believeを業界パートナーとして開発したとされる。v6・v6-wild・v6-miniの3種があり、旧モデルは終了してv6世代へ一本化する方針だ。2026年12月14日には、ボーカルの明瞭さと操作性を高めたv6.1とv6.1-wildを公開した。その後も、MIDIファイルを曲の出発点にする機能（11月4日）、DAWの中からSunoを使うMac用アプリ「Suno Bridge」（11月13日）、曲から映像を作る「Visuals」（11月17日）などを公式ブログで発表している。1つ前のv5.5（2026年3月26日リリース）はボイス機能・カスタムモデル・好み学習機能「My Taste」を追加していた。制作ツールのSuno Studioは2026年2月のバージョン1.2でWarp Markers・不要音除去・拍子記号対応を、同年8月13日の2.0でMIDI・オートメーション・プラグインを追加した。2024年10月には、著作権コンテンツの識別技術を持つAudible Magicとの提携を発表している。学習データの詳細（どの楽曲データセットで学習したか）については、Suno自身の技術文書での開示は今回確認できなかった。
 :::
 
 :::guess
@@ -112,7 +115,11 @@ Audible Magicとの提携を2024年10月という比較的早い段階で結ん�
 Sunoの収益は、個人向けサブスクリプション（Free/Pro/Premier）が中心だ。
 
 :::fact
-Suno公式サイトによれば、Freeプランは無料でモデルv6-mini利用・1日50クレジット付与・商用利用不可、Proプラン（月8ドル）は上位モデルのv6とv6-wild・月2,500クレジット・商用利用権付き、Premierプラン（月24ドル）はSuno Studio込み・月1万クレジットという3段階の料金体系だ。事業面では、2024年6月のRIAA提訴（Sunoと競合Udioが対象、1作品最大15万ドルの損害賠償請求）を受けながら、2025年11月25日には原告の1社であるWarner Music Groupとの提携を公式に発表した。公式発表は、参加を選んだ同社所属アーティストの名前・肖像・声・楽曲を新しい生成に使えるようにすることと、ライセンスされた音楽で新世代モデルを作ることを挙げており、金額は開示していない。報道によれば、この提携によって同社との訴訟は和解となり、5億ドルという数字は提携の金額ではなく訴訟の請求規模として伝えられた。Wikipediaの集約情報によれば、同じ合意の一部としてWarner傘下のコンサート発見プラットフォームSongkickをSunoが取得した。公式ブログによれば、2026年8月にはBMG、同年9月にはBelieveおよびTuneCoreとも提携している。一方でWikipediaの集約情報によれば、Universal Music GroupとSony Musicは原告として訴訟を続けている。
+Suno公式サイトによれば、Freeプランは無料でモデルv6-mini利用・1日50クレジット付与・商用利用不可、Proプラン（月8ドル・年払い96ドル）は上位モデルのv6・v6.1・v6-wild・v6.1-wild、月2,500クレジットと20曲分のダウンロード、商用利用権付き、Premierプラン（月24ドル・年払い288ドル）はSuno Studio込み・月1万クレジットと60曲分のダウンロードという3段階の料金体系だ（2026年12月21日確認）。事業面では、2024年6月のRIAA提訴（Sunoと競合Udioが対象、1作品最大15万ドルの損害賠償請求）を受けながら、2025年11月25日には原告の1社であるWarner Music Groupとの提携を公式に発表した。公式発表は、参加を選んだ同社所属アーティストの名前・肖像・声・楽曲を新しい生成に使えるようにすることと、ライセンスされた音楽で新世代モデルを作ることを挙げており、金額は開示していない。報道によれば、この提携によって同社との訴訟は和解となり、5億ドルという数字は提携の金額ではなく訴訟の請求規模として伝えられた。Wikipediaの集約情報によれば、同じ合意の一部としてWarner傘下のコンサート発見プラットフォームSongkickをSunoが取得した。公式ブログによれば、2026年8月にはBMG、同年9月にはBelieveおよびTuneCoreとも提携している。一方でWikipediaの集約情報によれば、Universal Music GroupとSony Musicは原告として訴訟を続けている。
+:::
+
+:::fact
+Music Business Worldwideによれば、Universal Music GroupとSony Musicは2026年9月18日、ボストンの連邦地裁に2件目の訴訟を起こした。6万202曲の録音を無許諾で学習に使ったとし、法定損害賠償の理論上の上限は90億ドル強になるとしている。最初の訴訟は、Warnerの和解後、両社の560曲を対象に続いており、Sunoはフェアユースを主な反論にしている。略式判決の申し立て期限は2027年6月22日。Sunoは10月30日、最初の訴訟の判断が出るまで2件目を止めるよう申し立て、両社は11月13日、v6を含む後のモデルの学習や資金面などの証拠開示は先に進めるべきだと反対した。
 :::
 
 :::guess
