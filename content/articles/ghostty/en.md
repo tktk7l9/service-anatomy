@@ -6,8 +6,8 @@ lead: "A terminal is a tool people expect to get for free. Ghostty did not add a
 category: dev-tool
 tags: [terminal, open-source, zig, nonprofit, developer-tools]
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-02"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://ghostty.org/"
 vendor: "Ghostty (fiscal sponsor: Hack Club)"
 origin: "US"
@@ -86,9 +86,9 @@ sources:
   - label: "Ghostty official: Binaries and Packages (official binaries for macOS only; Linux packaged by distributions)"
     url: "https://ghostty.org/docs/install/binary"
     accessedAt: "2026-10-01"
-  - label: "Ghostty official: Release Notes (release dates for 1.0.1 through 1.3.1)"
+  - label: "Ghostty official: Release Notes (release dates for 1.0.1 through 1.4.0)"
     url: "https://ghostty.org/docs/install/release-notes"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-21"
   - label: "Ghostty official: 1.3.0 release notes (2026-03-09; 180 contributors, 2,858 commits; scrollback search and more)"
     url: "https://ghostty.org/docs/install/release-notes/1-3-0"
     accessedAt: "2026-10-01"
@@ -122,6 +122,9 @@ sources:
   - label: "GitHub: ghostty-org/website (source of the official site, package.json)"
     url: "https://github.com/ghostty-org/website/blob/main/package.json"
     accessedAt: "2026-10-01"
+  - label: "Ghostty official: 1.4.0 release notes (2026-10-27)"
+    url: "https://ghostty.org/docs/install/release-notes/1-4-0"
+    accessedAt: "2026-12-21"
 ---
 
 Articles about developer tools usually end by reading the pricing page. Ghostty has no pricing page. It has no paid edition, no team plan, and no cloud feature. What it has is source code under the MIT license, a non-profit arrangement that receives donations, and a ledger published one transaction at a time. This article uses only public information to look at what Ghostty builds and how it intends to keep going. We have not evaluated Ghostty hands-on. Every statement here about behavior or speed is a summary of what the official documents say.
@@ -135,7 +138,7 @@ The official About page says existing terminals force a choice of at most two of
 :::
 
 :::fact
-According to the author's writing, development began in 2022 as a way to learn Zig and graphics programming, with no intention of releasing it. After about two years of private beta, the first public release shipped as 1.0 in December 2024. At the end of the beta there were around 5,000 users and a Discord of about 28,000 members. Releases continued with 1.1.0 (January 30, 2025), 1.2.0 (September 15, 2025), and 1.3.0 (March 9, 2026); the latest version when we checked was 1.3.1 (March 13, 2026).
+According to the author's writing, development began in 2022 as a way to learn Zig and graphics programming, with no intention of releasing it. After about two years of private beta, the first public release shipped as 1.0 in December 2024. At the end of the beta there were around 5,000 users and a Discord of about 28,000 members. Releases continued with 1.1.0 (January 30, 2025), 1.2.0 (September 15, 2025), and 1.3.0 (March 9, 2026); the latest version when we checked on October 1, 2026 was 1.3.1 (March 13, 2026). Version 1.4.0 followed on October 27 (still the latest as of December 21, 2026).
 :::
 
 The GitHub repository was created on March 29, 2022. When we checked the GitHub API on October 1, 2026, it had 61,764 stars and 3,551 forks, an MIT license, and about 420 contributors. The 1.3.0 release notes cite 180 contributors and 2,858 commits for six months of work. The README says Ghostty is "stable and in use by millions of people and machines daily"; that is the project's own statement, and no measurement method is given.
@@ -157,7 +160,7 @@ We have not evaluated the app on a real machine, so this section reads the desig
 - **The entry point differs by platform.** The project officially distributes prebuilt binaries only for macOS, which require macOS 13 or later. Linux relies on each distribution's packages, and the documents say those are built independently of the Ghostty project.
 
 :::fact
-The 1.3.0 release notes list, as highly requested features, scrollback search, native scrollbars, click-to-move-cursor inside shell prompts, notifications when a long-running command finishes, and key tables that allow tmux-like modal keybindings. Search is described as running on a dedicated thread that operates concurrently with terminal I/O.
+The 1.3.0 release notes list, as highly requested features, scrollback search, native scrollbars, click-to-move-cursor inside shell prompts, notifications when a long-running command finishes, and key tables that allow tmux-like modal keybindings. Search is described as running on a dedicated thread that operates concurrently with terminal I/O. The notes for the following 1.4.0 (2026-10-27, 172 contributors and 2,889 commits) say idle scrollback is now compressed, cutting physical memory for typical text history by 70-90%, with the default limit raised from 10 MB to 50 MB; that animation and relative placements complete the published Kitty graphics spec; and that hidden tabs now release their GPU resources. On Linux, GTK 4.18 and libadwaita 1.7 are now required, which Ubuntu 24.04 LTS does not meet, so its users are pointed to an older release or the Flatpak. libghostty is not part of 1.4.0, and a 1.0 tag is expected before 1.5, planned for March 2027.
 :::
 
 The documents also state what is not supported. Windows is described as "planned for the future," and there was no Windows build on the download page when we checked. On text, individual grapheme clusters in Arabic and Hebrew are rendered correctly, but only left-to-right text is supported. The sixth roadmap item, "Ghostty-only Terminal Control Sequences," has not been started; the stated reason is caution about adding fragmentation to the terminal ecosystem.
