@@ -6,8 +6,8 @@ lead: "A small white card reader born in the United States in 2009 turned a smar
 category: saas
 tags: [payments, fintech, pos, small-business, hardware, aws]
 publishedAt: "2026-09-30"
-updatedAt: "2026-11-03"
-lastVerified: "2026-09-30"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://squareup.com/jp/ja"
 affiliate:
   url: "https://af.moshimo.com/af/c/click?a_id=5828004&p_id=1151&pc_id=1733&pl_id=17641"
@@ -99,6 +99,12 @@ sources:
   - label: "Block: Open Source"
     url: "https://opensource.block.xyz/"
     accessedAt: "2026-09-30"
+  - label: "SiliconANGLE: Block's Q3 2026 results (2026-11-03)"
+    url: "https://siliconangle.com/2026/11/03/block-shares-rise-after-third-quarter-beat-and-a-third-straight-guidance-raise/"
+    accessedAt: "2026-12-21"
+  - label: "Pulse 2.0: Block's Q3 2026 gross profit (2026-11-06)"
+    url: "https://pulse2.com/block-reports-3-24-billion-in-third-quarter-2026-gross-profit-up-22-as-cash-app-reaches-60-million-active-users/"
+    accessedAt: "2026-12-21"
 ---
 
 For a long time, accepting cards meant a merchant-account review, a fixed terminal and a monthly fee, all bundled together. Square replaced that with a free app, a small reader that plugs into a phone, and a fee paid only when a payment happens. Thirteen years after arriving in Japan, the reader is no longer free, the hardware line has grown to six devices, the fees have come down, and lending and AI now sit behind the payments. What is free and what pays the bills is spelled out plainly in the fee schedule and the parent company's filings.
@@ -171,7 +177,7 @@ According to Block, Inc.'s Form 10-K, the Square segment posted revenue of $8,45
 :::
 
 :::fact
-According to Block, Inc.'s Form 10-Q for the second quarter of 2026, Square segment revenue for the quarter was $2,503.6 million (up 16% year over year) and gross profit was $1,160.2 million (up 13%), with Square GPV up 13%, driven primarily by food and beverage sellers. In February 2026 the company announced a restructuring plan to reduce its workforce by more than 40%, described as aligning its organizational structure with its operating model and strategic priorities; restructuring charges for the first half of 2026 were $495.0 million. For reference, the Form 10-K states that before the reduction, as of December 31, 2025, the company had 10,205 full-time employees worldwide, 2,472 of them outside the United States.
+According to Block, Inc.'s Form 10-Q for the second quarter of 2026, Square segment revenue for the quarter was $2,503.6 million (up 16% year over year) and gross profit was $1,160.2 million (up 13%), with Square GPV up 13%, driven primarily by food and beverage sellers. For the third quarter, according to SiliconANGLE (2026-11-03) and Pulse 2.0 (2026-11-06), Square GPV was $76.4 billion (up 14%), its fastest growth since Q1 2023, with U.S. growth accelerating to 10.4%, and Square gross profit was $1.16 billion (up 14%). Block raised its full-year gross profit outlook to $12.63 billion and expects growth of at least 15% in 2027. In February 2026 the company announced a restructuring plan to reduce its workforce by more than 40%, described as aligning its organizational structure with its operating model and strategic priorities; restructuring charges for the first half of 2026 were $495.0 million. For reference, the Form 10-K states that before the reduction, as of December 31, 2025, the company had 10,205 full-time employees worldwide, 2,472 of them outside the United States.
 :::
 
 :::fact
