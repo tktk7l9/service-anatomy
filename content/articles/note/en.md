@@ -6,8 +6,8 @@ lead: "note's front page has no ranking. The company has explained again and aga
 category: media
 tags: [creator-economy, publishing, subscription, nextjs, ruby-on-rails, llm, aws, ai]
 publishedAt: "2026-10-06"
-updatedAt: "2026-10-06"
-lastVerified: "2026-10-06"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://note.com/"
 # Affiliate link placeholder: no public affiliate or referral program for note pro or note
 # premium was found (checked 2026-10-06 on pro.lp-note.com and premium.lp-note.com). The
@@ -84,6 +84,12 @@ sources:
   - label: "note inc. Advent Calendar 2025: Living with AWS SES rate limits using Sidekiq::Limiter (2025-12-13)"
     url: "https://note.com/sunakujira/n/ne325af361530"
     accessedAt: "2026-10-06"
+  - label: "Impress Watch: note shares revenue for AI reference as well as AI training (2026-11-18, Japanese)"
+    url: "https://www.watch.impress.co.jp/docs/news/2157450.html"
+    accessedAt: "2026-12-21"
+  - label: "GameBusiness.jp: note launches note pro MCP (beta) for drafting and analysis from ChatGPT and Claude (2026-11-26, Japanese)"
+    url: "https://www.gamebusiness.jp/article/2026/11/26/28861.html"
+    accessedAt: "2026-12-21"
 ---
 
 note is a media platform where anyone can publish articles for free or for a price. Since 2014, personal diaries, corporate PR and posts from ministries and local governments have sat side by side in the same place. Where [Shizuka na Internet](/en/articles/sizu-me) sells smallness and [Ghost](/en/articles/ghost) sells writers' independence, note has built "a big place with no rankings." And in 2026, that place is becoming somewhere AI reads.
@@ -142,6 +148,10 @@ According to the earnings presentation, consolidated revenue for the third quart
 
 :::fact
 The presentation's explanation of fees sets the platform fee at 10% for single paid content, paid magazines, tips and memberships, and 20% for subscription magazines. Processing fees depend on the payment method: 5% for credit cards, 6.5% for PayPal, 7% for PayPay and Amazon Pay, 10% for note points and 15% for mobile carrier billing. The take rate (both fees as a share of GMV) has been falling as single purchases and memberships grow and payment methods diversify, but the presentation says its mathematical floor is 15%. The official note pro page (as of 2026-10-06) lists ¥0 for the setup fee and the first month, ¥80,000 a month before tax, ¥880,000 a year before tax, and free plans for local governments, schools and cultural institutions.
+:::
+
+:::fact
+In November 2026 two new revenue lines tied to AI were added. According to Impress Watch (2026-11-18), note receives payment from a major AI company for the AI referencing note articles when it answers questions, and distributes it to creators according to how often their articles were referenced. Eligible are the free, publicly visible text of articles published from April to July that were referenced; paid sections, images, audio and video are excluded. No application is needed, and note pays out in mid-December after deducting its operating fee. Because this pays for reference rather than training, creators are eligible whether or not they joined the AI-training compensation program or opted out of training, and whether it continues after the current contract will be decided in talks with AI companies. According to GameBusiness.jp (2026-11-26), the corporate "note pro" plan added "note pro MCP (beta)" at no extra charge, letting Claude and ChatGPT bulk-import drafts, search and bulk-edit past articles, and total up page views and other metrics.
 :::
 
 :::guess
