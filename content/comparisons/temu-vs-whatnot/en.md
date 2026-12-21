@@ -5,8 +5,8 @@ lead: "What do you trust when you buy something from a stranger online? Temu and
 slugA: "temu"
 slugB: "whatnot"
 publishedAt: "2026-07-23"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 sources:
   - label: "Wikipedia: Temu (direct-consignment model, user growth trajectory aggregated)"
     url: "https://en.wikipedia.org/wiki/Temu"
@@ -16,7 +16,7 @@ sources:
     accessedAt: "2026-09-28"
   - label: "European Commission, Taxation and Customs Union: guidance and legal text on the temporary flat duty on low-value imports (€3 per item from July 1, 2026)"
     url: "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
 ---
 
 [Temu](/en/articles/temu) and [Whatnot](/en/articles/whatnot) both tackle the oldest problem in online commerce: buying something from a stranger. And yet their answers are close to opposites.

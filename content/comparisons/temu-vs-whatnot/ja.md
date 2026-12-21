@@ -5,8 +5,8 @@ lead: "オンラインで見知らぬ他人からモノを買うとき、何を�
 slugA: "temu"
 slugB: "whatnot"
 publishedAt: "2026-07-23"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 sources:
   - label: "Wikipedia: Temu（直送コンサイメントモデル・利用者数推移の集約）"
     url: "https://en.wikipedia.org/wiki/Temu"
@@ -16,7 +16,7 @@ sources:
     accessedAt: "2026-09-28"
   - label: "欧州委員会 税制・関税同盟総局: 少額輸入への一時的な定額関税の手引きと法文（2026年7月1日から1品目3ユーロ）"
     url: "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
 ---
 
 [Temu](/ja/articles/temu)と[Whatnot](/ja/articles/whatnot)は、「見知らぬ他人からモノを買う」というオンラインコマース最大の課題に挑む2社だ。それなのに、その解き方は正反対と言っていいほど違う。
