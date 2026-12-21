@@ -5,7 +5,7 @@ lead: "This site's Wix article is the story of a no-code veteran that bought vib
 slugA: "wix"
 slugB: "squarespace"
 publishedAt: "2026-10-07"
-updatedAt: "2026-10-07"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-07"
 sources:
   - label: "Wix: Wix Reports Second Quarter 2026 Results (2026-08-04)"
@@ -68,6 +68,12 @@ sources:
   - label: "Squarespace Newsroom: AI Visibility Helps Businesses Navigate the Shift to AI-Powered Search (2026-07-07)"
     url: "https://newsroom.squarespace.com/blog/ai-visibility-helps-businesses-navigate-the-shift-to-ai-powered-search"
     accessedAt: "2026-10-07"
+  - label: "Wix press room: Wix Reports Third Quarter 2026 Results (2026-11-10)"
+    url: "https://www.wix.com/press-room/home/post/wix-reports-third-quarter-2026-results"
+    accessedAt: "2026-12-21"
+  - label: "Self Employed: Wix Revenue Climbs 13% In Q3 As AI Builder Base44 Nears $250M ARR (2026-11-10)"
+    url: "https://www.selfemployed.com/news/wix-q3-2026-results-base44-arr-solo-builders/"
+    accessedAt: "2026-12-21"
 ---
 
 [Wix](/en/articles/wix) and [Squarespace](/en/articles/squarespace) are often compared as website builders that let you publish a site by picking a template and adjusting it with drag and drop. Wix was founded in 2006, is headquartered in Tel Aviv and grew by piling up everything from bookings to payments into a "do anything" product; Squarespace was born in a college dorm room in 2003 and has been chosen for its design. Putting the two dissections side by side, their difference in 2026 lies not in the number of features but in where each makes money in the age of AI.
@@ -80,6 +86,10 @@ Wix is listed on Nasdaq and reports quarterly. Squarespace went private in 2024,
 
 :::fact
 According to Wix's results release of August 4, 2026, revenue for April–June 2026 was $563.1 million (up 15% year over year) and total ARR at quarter end $1.963 billion (up 15%); its shareholder update puts registered users at nearly 317 million and headcount, after an organizational realignment in early June, at 4,371. According to investment firm Permira's announcement (2024-10-17), its funds closed the acquisition of Squarespace in an all-cash transaction valued at approximately $7.2 billion, ending Squarespace's listing on the New York Stock Exchange. Squarespace's company page puts its team at more than 1,760 and says millions of websites have been created on the platform, and Google Cloud's case study says it serves millions of customers in more than 200 countries and territories.
+:::
+
+:::fact
+For the next quarter, according to the third-quarter results announced on November 10, 2026 (official press room), revenue for July–September 2026 was $570 million (up 13% year over year) and bookings $573 million (up 11%), and Base44's ARR was close to $250 million. In the same announcement, co-founder and president Nir Zohar became co-CEO alongside founder Avishai Abrahami. According to Self Employed (the same day), the company ended the quarter with 4,121 employees.
 :::
 
 | Item | Wix | Squarespace |
@@ -125,7 +135,7 @@ On January 21, 2026, Wix announced Wix Harmony, an AI website builder that combi
 | Main AI products | Wix Harmony (sites), Base44 (apps) | Blueprint AI, Beacon AI, AI Visibility |
 | Models | Harmony's own model; Base44's own LLM, "Base 1" | Prompts sent to models such as ChatGPT and Gemini |
 | Handling usage | Results explain cutting inference costs with its own models | AI credits (one-time 10 on Basic, 20 a month on Core, 120 on Advanced; packs for more) |
-| Business born from AI | Base44 at $150 million ARR (May 2026) | A tool that measures visibility in AI search |
+| Business born from AI | Base44 at $150 million ARR (May 2026), close to $250 million (end of September 2026) | A tool that measures visibility in AI search |
 
 :::guess
 Wix appears to have made AI the product itself, a "tool for building apps" as its next offering after websites, and placed itself on the side that holds down inference costs with its own models. Squarespace appears to keep AI as tools for its existing website customers and to share the cost of outside models with them through credits. The former can be read as a bet on winning new customers and revenue with AI, the latter as a defense that keeps AI costs contained within the price.
