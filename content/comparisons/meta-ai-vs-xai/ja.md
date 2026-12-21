@@ -5,7 +5,7 @@ lead: "Metaの2026年4〜6月期の売上は608億ドルで、うち広告が593
 slugA: "meta-ai"
 slugB: "xai"
 publishedAt: "2026-10-02"
-updatedAt: "2026-11-03"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-02"
 sources:
   - label: "Meta IR: 2026年第2四半期決算プレスリリース（Form 8-K Exhibit 99.1・2026-07-29。売上・広告・その他の売上・設備投資・通期見通し。当サイトのMeta AIの記事で2026-10-01に確認した内容を参照）"
@@ -86,6 +86,9 @@ sources:
   - label: "CNBC: Google to pay SpaceX $920 million a month for compute capacity at xAI data centers（2026-06-05）"
     url: "https://www.cnbc.com/2026/06/05/google-to-pay-spacex-920-million-a-month-for-xai-compute-capacity.html"
     accessedAt: "2026-10-02"
+  - label: "Meta IR: Meta Reports Third Quarter 2026 Results（2026-10-21）"
+    url: "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
+    accessedAt: "2026-12-21"
 ---
 
 [Meta AI](/ja/articles/meta-ai)と[xAI](/ja/articles/xai)（2026年7月から「SpaceXAI」を名乗る）には、外形の共通点が多い。どちらも単独のAI企業ではなく、上場した大きな親会社の一部だ。どちらも自社のSNSを持ち、対話AIをその中に置いている。そしてどちらも、ギガワット単位の計算資源を建てている。
@@ -98,6 +101,8 @@ sources:
 
 :::fact
 Metaの2026年第2四半期（4〜6月）の決算プレスリリースによれば、売上は608.01億ドル、うち広告が593.63億ドル、Family of Appsの「その他の売上」が10.07億ドル、Reality Labsが4.31億ドル。設備投資（ファイナンスリースの元本返済を含む）は同四半期に310.8億ドルで、2026年通期の見通しは1,300〜1,450億ドル。営業利益率は31%だった。MetaはAI単独の売上や、AI向けに限った設備投資額を区分して開示していない。
+
+続く第3四半期（7〜9月）の決算プレスリリース（2026-10-21）によれば、売上は646.0億ドル（前年同期比26%増）で、うち広告が630.6億ドル、その他の売上が11.0億ドル、Reality Labsが4.43億ドル。設備投資は同四半期に349.1億ドルで、2026年通期の見通しは1,350〜1,450億ドルに狭められた。下の表は、両社を同じ期間で並べるため第2四半期のままにしている。
 :::
 
 :::fact

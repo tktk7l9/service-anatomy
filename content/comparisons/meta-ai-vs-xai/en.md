@@ -5,7 +5,7 @@ lead: "Meta's revenue for April–June 2026 was $60.8 billion, of which $59.36 b
 slugA: "meta-ai"
 slugB: "xai"
 publishedAt: "2026-10-02"
-updatedAt: "2026-11-03"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-02"
 sources:
   - label: "Meta Investor Relations: Q2 2026 earnings press release (Form 8-K Exhibit 99.1, 2026-07-29 — revenue, advertising, other revenue, capex, full-year outlook; as verified in this site's Meta AI article on 2026-10-01)"
@@ -86,6 +86,9 @@ sources:
   - label: "CNBC: Google to pay SpaceX $920 million a month for compute capacity at xAI data centers (2026-06-05)"
     url: "https://www.cnbc.com/2026/06/05/google-to-pay-spacex-920-million-a-month-for-xai-compute-capacity.html"
     accessedAt: "2026-10-02"
+  - label: "Meta IR: Meta Reports Third Quarter 2026 Results (2026-10-21)"
+    url: "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
+    accessedAt: "2026-12-21"
 ---
 
 [Meta AI](/en/articles/meta-ai) and [xAI](/en/articles/xai) (which has gone by "SpaceXAI" since July 2026) share a lot on the surface. Neither is a standalone AI company; each is part of a large listed parent. Each has its own social network and puts its conversational AI inside it. And each is building compute measured in gigawatts.
@@ -98,6 +101,8 @@ First, where the numbers sit. Meta talks about AI inside the results of the whol
 
 :::fact
 According to Meta's earnings press release for the second quarter of 2026 (April–June), revenue was $60.801 billion, of which advertising was $59.363 billion, Family of Apps "other revenue" was $1.007 billion, and Reality Labs was $431 million. Capital expenditures (including principal payments on finance leases) were $31.08 billion for the quarter, with a full-year 2026 outlook of $130–145 billion. Operating margin was 31%. Meta does not separately disclose AI-only revenue or AI-only capital expenditures.
+
+According to the press release for the following third quarter (July to September, released 2026-10-21), revenue was $64.60 billion (up 26% year on year), of which advertising was $63.06 billion, other revenue $1.10 billion and Reality Labs $443 million. Capital expenditures were $34.91 billion in the quarter, and the full-year 2026 outlook was narrowed to $135-145 billion. The table below stays on the second quarter so that both companies are compared over the same period.
 :::
 
 :::fact
