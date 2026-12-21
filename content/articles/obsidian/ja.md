@@ -6,8 +6,8 @@ lead: "ノートアプリの主流がクラウドへ向かった10年に、Obsid
 category: productivity
 tags: [markdown, local-first, electron, plugins, note-taking]
 publishedAt: "2026-07-16"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://obsidian.md/"
 vendor: "Obsidian"
 origin: "CA"
@@ -17,7 +17,7 @@ techStack:
   - layer: "デスクトップアプリ"
     name: "Electron"
     confidence: confirmed
-    evidence: "公式チェンジログにインストーラのElectron更新が継続的に記載（v1.12.7でElectron v39.8.3等）"
+    evidence: "公式チェンジログにインストーラのElectron更新が継続的に記載（2026年11月12日のv1.15.1でElectron v43.8.9等）"
     evidenceUrl: "https://obsidian.md/changelog"
   - layer: "エディタエンジン"
     name: "CodeMirror"
@@ -50,13 +50,13 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Obsidian About（チーム・理念・資金方針）"
     url: "https://obsidian.md/about"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Obsidian Pricing（無料範囲・Sync/Publish/Catalyst/Commercial）"
     url: "https://obsidian.md/pricing"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Obsidian Changelog（Electron/CodeMirror更新の一次記録）"
     url: "https://obsidian.md/changelog"
-    accessedAt: "2026-07-16"
+    accessedAt: "2026-12-21"
 ---
 
 NotionやEvernoteが「クラウドにすべてを預ける」方向へ進んだ10年間、その逆——「すべてを手元のファイルに残す」——を選んで世界的プロダクトになったのがObsidianだ。VCの資金を一円も入れず、10人に満たないチーム（と1匹のオフィス猫）で運営されるこのノートアプリを解剖する。
@@ -66,7 +66,7 @@ NotionやEvernoteが「クラウドにすべてを預ける」方向へ進んだ
 Obsidianは、ローカルのMarkdownファイルを「Vault」と呼ぶただのフォルダで管理するノートアプリだ。ノート同士を`[[リンク]]`でつなぎ、知識のネットワーク（グラフ）として育てられる。
 
 :::fact
-公式のAboutページによれば、創業は2020年、共同創業者はShida Li氏とErica Xu氏で、現CEOはSteph Ango（kepano）氏。同ページに掲載されているメンバーは7名（2026年9月28日時点。共同創業者2名、CEO、エンジニアリング担当3名、カスタマーサクセス担当1名）で、「100% supported by our users, not investors」と投資家資金に頼らない方針を明記している。掲げる原則は Yours / Durable / Private / Malleable / Independent の5つで、「データは端末に保存され、運営からはアクセス不能」とされる。アプリは個人・商用を問わず無料で使える。
+公式のAboutページによれば、創業は2020年、共同創業者はShida Li氏とErica Xu氏で、現CEOはSteph Ango（kepano）氏。同ページに掲載されているメンバーは7名（2026年12月21日時点。共同創業者2名、CEO、エンジニアリング担当3名、カスタマーサクセス担当1名）で、「100% supported by our users, not investors」と投資家資金に頼らない方針を明記している。掲げる原則は Yours / Durable / Private / Malleable / Independent の5つで、「データは端末に保存され、運営からはアクセス不能」とされる。アプリは個人・商用を問わず無料で使える。
 :::
 
 :::pull
@@ -91,7 +91,7 @@ ObsidianのUXは、一般的な「使いやすさ」の物差しでは測れな�
 ::techstack
 
 :::fact
-デスクトップ版はElectron製で、エディタはCodeMirrorベース——いずれも公式チェンジログのアップデート記録（インストーラのElectron更新、CodeMirror更新）で確認できる。同期アドオンのObsidian Syncはエンドツーエンド暗号化を明記しており、平文のノートが運営サーバーに置かれない設計だ。公式サイトは当サイトの観測でCloudflareとFastly（varnish/cache-nrt）の痕跡が併存していた。
+デスクトップ版はElectron製で、エディタはCodeMirrorベース——いずれも公式チェンジログのアップデート記録（インストーラのElectron更新、CodeMirror更新）で確認できる。2026年12月21日時点の最新デスクトップ版は12月9日の1.16.1で、10月以降、Basesのカンバン表示（1.14）、Mermaid図の描画の刷新（1.15）、Web Clipperと同じ本文抽出エンジンDefuddleによるリーダー表示（1.16.0）、モバイル版のネイティブUI（1.16.0）などが加わった。同期アドオンのObsidian Syncはエンドツーエンド暗号化を明記しており、平文のノートが運営サーバーに置かれない設計だ。公式サイトは当サイトの観測でCloudflareとFastly（varnish/cache-nrt）の痕跡が併存していた。
 :::
 
 :::guess
