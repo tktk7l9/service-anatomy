@@ -6,8 +6,8 @@ lead: "The conventional wisdom was that browsers weren't built to run game engin
 category: productivity
 tags: [design-tool, webassembly, collaboration, rust, ipo]
 publishedAt: "2026-07-20"
-updatedAt: "2026-11-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.figma.com/"
 vendor: "Figma, Inc."
 origin: "US"
@@ -50,6 +50,9 @@ techStack:
     evidence: "Official infrastructure blog states operation on AWS; consistent with our own HTTP header observation (via: CloudFront, 2026-07-20; unchanged when re-observed on 2026-09-28)"
     evidenceUrl: "https://www.figma.com/blog/under-the-hood-of-figmas-infrastructure/"
 sources:
+  - label: "Business Wire (via Investing News Network): Figma announces third quarter 2026 financial results (2026-11-04)"
+    url: "https://investingnews.com/figma-announces-third-quarter-2026-financial-results/"
+    accessedAt: "2026-12-21"
   - label: "Figma official blog: How Figma's multiplayer technology works (why not OT/CRDT)"
     url: "https://www.figma.com/blog/how-figmas-multiplayer-technology-works/"
     accessedAt: "2026-07-20"
@@ -109,7 +112,7 @@ Deliberately adopting neither of the two academically established approaches —
 Figma's revenue is seat-based SaaS, but its business history is defined by an M&A drama that overshadows the pricing model itself.
 
 :::fact
-In September 2022, Adobe announced its intent to acquire Figma for roughly $20 billion (split roughly evenly between cash and stock), but with no clear path to European and UK regulatory approval, the deal was mutually terminated in December 2023. Per the termination agreement, Adobe paid Figma a $1 billion breakup fee. Figma subsequently listed on the New York Stock Exchange on July 31, 2025, at $33 per share.
+In September 2022, Adobe announced its intent to acquire Figma for roughly $20 billion (split roughly evenly between cash and stock), but with no clear path to European and UK regulatory approval, the deal was mutually terminated in December 2023. Per the termination agreement, Adobe paid Figma a $1 billion breakup fee. Figma subsequently listed on the New York Stock Exchange on July 31, 2025, at $33 per share. In Q3 2026 (announced November 4, 2026), its revenue was $391.4 million, up 43% year over year. GAAP operating loss was $119.2 million (a -30% operating margin), while non-GAAP operating income was $47.0 million (12%). Net dollar retention was 131%, and 1,717 customers had more than $100,000 in ARR. Full-year 2026 revenue guidance was raised to $1.497–$1.499 billion (about 42% growth).
 :::
 
 Correction (November 3, 2026). The first version gave the listing date as August 1, 2025. That was wrong. According to Figma's announcement, trading began on July 31; August 1 was the expected closing date of the offering.
