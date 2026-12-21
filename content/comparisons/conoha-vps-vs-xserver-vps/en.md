@@ -5,8 +5,11 @@ lead: "ConoHa VPS's price list shows Matome-Toku monthly prices for terms from o
 slugA: "conoha-vps"
 slugB: "xserver-vps"
 publishedAt: "2026-10-13"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-13"
+expires:
+  - date: "2026-12-27"
+    claim: "The resumption of new orders for XServer VPS's 4 GB to 64 GB plans (the pricing page says between December 23 and 27). Check whether they resumed and rewrite"
 sources:
   - label: "ConoHa VPS official: Pricing and specifications (hourly billing, Matome-Toku)"
     url: "https://vps.conoha.jp/pricing/"
@@ -46,7 +49,7 @@ sources:
     accessedAt: "2026-10-13"
   - label: "XServer VPS official: Pricing and specifications"
     url: "https://vps.xserver.ne.jp/price.php"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-21"
   - label: "XServer VPS official: About XServer VPS (in-house data centers in Japan)"
     url: "https://vps.xserver.ne.jp/xserver-vps.php"
     accessedAt: "2026-10-13"
@@ -89,6 +92,9 @@ sources:
   - label: "XServer Inc.: History"
     url: "https://www.xserver.co.jp/history.php"
     accessedAt: "2026-10-13"
+  - label: "XServer VPS News: Temporary suspension of new orders for the plans of 4GB or more (2026-11-25)"
+    url: "https://vps.xserver.ne.jp/support/news_detail.php?view_id=20019"
+    accessedAt: "2026-12-15"
 ---
 
 [ConoHa VPS](/en/articles/conoha-vps) and [XServer VPS](/en/articles/xserver-vps) are two Japanese VPS services for individuals and small businesses that want a virtual private server with root access. Laying the two dissections on top of each other, the difference shows less in the server performance figures than in whether prices are set by the hour as well or by the term only, how sign-ups were handled in 2026, and how far AI agents are allowed to act.
@@ -135,6 +141,10 @@ For a single month of use, XServer's one-month contract is 53 yen cheaper on 2 G
 
 :::fact
 According to XServer VPS's news posts (checked 2026-10-13), on July 10, 2026 it suspended new sign-ups for the free VPS because more orders than expected had made server stock tight, and on July 14 it paused new sign-ups for the 2 GB plan, citing soaring equipment procurement costs and more orders than expected. The August 3 post said procurement costs had risen sharply against the background of growing global demand for server equipment and revised the monthly prices for first contracts and renewals from September 1; the 2 GB plan on a 36-month contract went from 990 yen to 1,265 yen. The September 18 post announced that new sign-ups had been paused from September 17 (existing customers could still order additional servers), and the October 6 post says sign-ups resumed at 17:00 that day while new sign-ups for the business plans and the free VPS remained suspended. The pricing and specifications list on October 13 showed the 2 GB plan with a sign-up link. In the same month, ConoHa VPS's campaign page announced a campaign under which Matome-Toku cost up to 66% less than hourly billing, until 16:00 on October 29.
+:::
+
+:::fact
+After this comparison was written, according to XServer VPS's notice of November 25, 2026, it suspended new orders for the 4 GB to 64 GB plans from that day, citing higher equipment procurement costs and tight inventory (the 2 GB plan can still be ordered, and people newly needing 4 GB or more were pointed to XServer VPS Cloud). On December 21, the pricing and specifications page said orders for the 4 GB and larger plans are scheduled to resume between Wednesday, December 23 and Sunday, December 27, 2026.
 :::
 
 :::guess

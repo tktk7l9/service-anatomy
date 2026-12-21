@@ -5,8 +5,11 @@ lead: "ConoHa VPSの料金表には、1か月から36か月までのまとめト
 slugA: "conoha-vps"
 slugB: "xserver-vps"
 publishedAt: "2026-10-13"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-13"
+expires:
+  - date: "2026-12-27"
+    claim: "XServer VPSの4GB〜64GBプランの新規受付の再開（料金・仕様一覧は12月23日〜27日の間に再開予定と案内）。再開したかを確かめて書き換える"
 sources:
   - label: "ConoHa VPS公式: 料金・スペック（時間課金・まとめトク）"
     url: "https://vps.conoha.jp/pricing/"
@@ -46,7 +49,7 @@ sources:
     accessedAt: "2026-10-13"
   - label: "XServer VPS公式: 料金・仕様一覧"
     url: "https://vps.xserver.ne.jp/price.php"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-21"
   - label: "XServer VPS公式: XServer VPSについて（国内の自社データセンター）"
     url: "https://vps.xserver.ne.jp/xserver-vps.php"
     accessedAt: "2026-10-13"
@@ -89,6 +92,9 @@ sources:
   - label: "エックスサーバー株式会社: 沿革"
     url: "https://www.xserver.co.jp/history.php"
     accessedAt: "2026-10-13"
+  - label: "XServer VPSのニュース: 4GB以上のプランにおける新規受付の一時停止（2026-11-25）"
+    url: "https://vps.xserver.ne.jp/support/news_detail.php?view_id=20019"
+    accessedAt: "2026-12-15"
 ---
 
 [ConoHa VPS](/ja/articles/conoha-vps)と[XServer VPS](/ja/articles/xserver-vps)は、root権限のある仮想専用サーバーを借りたい個人や小さな事業者に向けた、国内の二つのVPSだ。2本の解剖記事を重ねると、違いはサーバーの性能の数字よりも、値段を時間でも付けるか期間だけで付けるか、2026年の受付をどう動かしたか、AIエージェントにどこまでの操作を任せるかに出ている。
@@ -135,6 +141,10 @@ ConoHa VPSの料金・スペックのページ（2026-10-13確認、まとめト
 
 :::fact
 XServer VPSのお知らせ（2026-10-13確認）によれば、2026年7月10日に、想定を上回る申し込みでサーバー在庫がひっ迫しているとして無料VPSの新規受付を一時停止し、7月14日には、機器の調達コストの高騰と想定を上回る申し込みを理由に、2GBプランの新規受付を一時停止した。8月3日のお知らせは、世界的なサーバー機器の需要拡大などを背景に機器の調達コストが大幅に高騰したとして、9月1日から初回契約時と契約更新時の月額料金を改め、2GBの36か月契約は990円から1,265円になった。9月18日のお知らせは、9月17日から新規の申し込みの受付を一時停止したと告げ（契約中の利用者の追加の申し込みは受け付ける）、10月6日のお知らせは、同日17時に受付を再開し、ビジネスプランと無料VPSは引き続き新規受付を一時停止していると書く。10月13日の料金・仕様一覧は、2GBプランを申し込みのリンク付きで載せていた。ConoHa VPSのキャンペーンのページは、同じ10月に、まとめトクが時間課金と比べて最大66%OFFになるキャンペーンを10月29日16時まで行うと案内していた。
+:::
+
+:::fact
+この比較を書いたあと、XServer VPSの2026年11月25日のお知らせによれば、機器の調達コストの高騰と在庫のひっ迫を理由に、同日から4GB〜64GBプランの新規受付を一時停止した（2GBプランは引き続き申し込め、メモリ4GB以上を新しく使う人にはXServer VPS クラウドを勧めた）。12月21日の料金・仕様一覧は、4GB以上のプランについて「2026年12月23日(水)～12月27日(日)の間に再開する予定です」と案内している。
 :::
 
 :::guess
