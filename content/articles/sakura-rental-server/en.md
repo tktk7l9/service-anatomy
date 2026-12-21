@@ -6,8 +6,8 @@ lead: "Sakura Rental Server's price list shows four shared plans starting with L
 category: dev-tool
 tags: [hosting, wordpress, small-business, php, security, data-center, nvidia, ai]
 publishedAt: "2026-10-07"
-updatedAt: "2026-10-07"
-lastVerified: "2026-10-07"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://rs.sakura.ad.jp/"
 # Affiliate link placeholder: Sakura Internet runs an official affiliate program on A8.net
 # (https://www.sakura.ad.jp/function/affiliate/, checked 2026-10-07: rental server rewards of
@@ -108,6 +108,12 @@ sources:
   - label: "SAKURA internet: Affiliate program"
     url: "https://www.sakura.ad.jp/function/affiliate/"
     accessedAt: "2026-10-07"
+  - label: "Kabutan: Sakura Internet raises its ordinary profit forecast by 70% and its dividend by ¥2.5 (2026-10-28, Japanese)"
+    url: "https://s.kabutan.jp/news/k202610280011/"
+    accessedAt: "2026-12-21"
+  - label: "logmi Finance: Sakura Internet results briefing for the second quarter of the fiscal year ending March 2027 (2026-10-28, Japanese)"
+    url: "https://finance.logmi.jp/articles/385899"
+    accessedAt: "2026-12-21"
 ---
 
 Sakura Rental Server is shared hosting: many customers split one server. It holds anything from a WordPress blog to a company website and email, starting at a few hundred yen a month. It is one of Japan's standard choices alongside [Xserver](/en/articles/xserver), [ConoHa WING](/en/articles/conoha-wing) and [Lolipop](/en/articles/lolipop), all dissected on this site. While those three opened entry points for AI agents one after another in 2026, Sakura Rental Server added, in February, a feature that blocks access from AI crawlers and assistants. Then in August, it disclosed unauthorized access to its own servers.
@@ -176,6 +182,10 @@ According to the official affiliate program page (checked 2026-10-07), SAKURA in
 
 :::fact
 According to the earnings presentations, SAKURA internet's revenue for the fiscal year ended March 2026 was ¥35.301 billion, with an operating loss of ¥403 million. The presentation for the year ended March 2025 defines the "cloud applications" revenue category as mainly the rental server and application services; that category brought in ¥4.724 billion in the year ended March 2026, and the initial forecast for the year ending March 2027 was ¥4.75 billion (up 0.5%). Quarterly figures have stayed flat in a range of ¥1.169–1.187 billion, and the first quarter of the year ending March 2027 came in at ¥1.164 billion. In that same quarter, revenue was ¥11.134 billion (up 48.6% year over year) and operating income ¥1.23 billion (versus a ¥457 million loss a year earlier), with GPU infrastructure services, which rent out NVIDIA H200, B200 and H100 GPUs, bringing in ¥4.718 billion (up 245.9%), 42.4% of revenue. ARR for cloud, VPS and rental server services (the parent company alone) was ¥15.579 billion (up 8.9%). The company raised its full-year forecast to ¥45.5 billion in revenue and ¥2.5 billion in operating income, and decided to invest in NVIDIA's next-generation "Rubin" GPUs.
+:::
+
+:::fact
+According to Kabutan (October 28, 2026), consolidated revenue for the first half of the fiscal year ending March 2027 (April–September 2026) was ¥22.827 billion (up 46.0% year over year) and ordinary profit ¥3.013 billion (against a ¥811 million loss a year earlier); revenue for the second quarter alone (July–September) was ¥11.693 billion. The company raised its full-year forecast again, to ¥46.6 billion in revenue, ¥4.1 billion in operating profit and ¥3.9 billion in ordinary profit, and lifted its annual dividend forecast from ¥5.5 to ¥8. At the results briefing the same day (transcribed by logmi Finance), the company said cloud infrastructure services grew by double digits year over year while physical infrastructure services remained difficult; the rental server was not mentioned.
 :::
 
 :::guess
