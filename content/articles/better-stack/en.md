@@ -2,12 +2,12 @@
 service: "Better Stack"
 title: "The Monitoring SaaS That Calls Itself 30x Cheaper Than Datadog — How a Small Rails Team Uses ClickHouse and Sentry Compatibility to Court the Giants' Customers"
 description: "Better Stack bundles uptime monitoring, logs, traces, error tracking, and on-call into one observability SaaS. Founded in Prague in 2021 with $28.6M raised in total, the small company runs on Ruby on Rails and ClickHouse and advertises itself as 30x cheaper than Datadog. A dissection — from official docs, careers pages, and funding announcements — of a design that accepts Sentry SDKs and OpenTelemetry as-is to lower switching costs, down to its 25%-for-a-year affiliate program."
-lead: "The headline on its homepage reads 30x cheaper than Datadog. Its error-tracking docs say: keep using your existing Sentry SDK and just send the data to Better Stack. Turning the standards built by the monitoring giants into its own front door, and fighting on price with a small team and a Rails app, Prague-born Better Stack announced that it became unintentionally profitable in 2023. This is a dissection of how it is built and how it makes money."
+lead: "Its comparison page against Datadog is titled 30x cheaper than Datadog. Its error-tracking docs say: keep using your existing Sentry SDK and just send the data to Better Stack. Turning the standards built by the monitoring giants into its own front door, and fighting on price with a small team and a Rails app, Prague-born Better Stack announced that it became unintentionally profitable in 2023. This is a dissection of how it is built and how it makes money."
 category: dev-tool
 tags: [observability, monitoring, logging, clickhouse, incident-management]
 publishedAt: "2026-09-28"
-updatedAt: "2026-11-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://betterstack.com/"
 # Affiliate link placeholder: the owner must sign up for the Better Stack affiliate program
 # (https://betterstack.com/affiliates, payouts via PayPal only) before enabling this block.
@@ -69,9 +69,15 @@ techStack:
     confidence: likely
     evidence: "Our observation (2026-09-28) found Backblaze B2 buckets for organization logos and user avatars allowed in betterstack.com's Content-Security-Policy. No explicit official statement found"
 sources:
-  - label: "Better Stack official homepage (30x cheaper than Datadog, the cost estimate against Datadog, 7,000+ customers and a 60-day money-back guarantee in the page description, covering the rest of a switcher's contract)"
+  - label: "Better Stack official homepage (headline, the one-line Datadog comparison, the cloud pitched as 10x cheaper than AWS; on 2026-11-03 it carried the 30x-cheaper headline, the cost estimate and 7,000+ customers in the page description)"
     url: "https://betterstack.com/"
-    accessedAt: "2026-11-03"
+    accessedAt: "2026-12-21"
+  - label: "Better Stack official: comparison page against Datadog (30x cheaper title, covering the rest of a switcher's contract)"
+    url: "https://betterstack.com/vs-datadog"
+    accessedAt: "2026-12-21"
+  - label: "Better Stack official blog: Better Stack launches Cloud (2026-12-01)"
+    url: "https://betterstack.com/blog/betterstack-launches-cloud/"
+    accessedAt: "2026-12-21"
   - label: "Better Stack press release: infrastructure monitoring launch, profitability, and a $10M raise (2024-01-22)"
     url: "https://betterstack.com/press/raises-10m/"
     accessedAt: "2026-09-28"
@@ -92,7 +98,7 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Better Stack official: pricing (Responder seats, regional rates, ingestion via AWS Direct Connect)"
     url: "https://betterstack.com/pricing"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Better Stack docs: Better Stack collector"
     url: "https://betterstack.com/docs/logs/collector/"
     accessedAt: "2026-09-28"
@@ -121,7 +127,7 @@ According to an official press release, Better Uptime and Logtail were rebranded
 :::
 
 :::fact
-The official homepage headline is "30x cheaper than Datadog." Comparing against an approximate Datadog bill for 1 TB each of logs, traces, and metrics per month, it claims you can ingest up to 80x more data on the same budget or cut costs by up to 98% (an estimate assuming annual payment, European data location, one responder with a Tera bundle and an average event size of 1 kB, with Datadog priced at $0.1 per ingested GB and $2.5 per million spans and logs indexed for 30 days: as of November 3, 2026, roughly $56,774/month for Datadog versus $687/month for Better Stack. When this article was checked on September 28, 2026, the Datadog side read roughly $55,574/month; the $687 for Better Stack has not changed). The same page also pitches switching directly: "Datadog bill too high? Migrate today, the rest of your contract is on us."
+As checked on December 21, 2026, the official homepage headline has become "Infrastructure for software builders and their agents," and the Datadog comparison survives as one line: ingest up to 80x more data on the same budget, or save up to 98% of your costs. When this article was checked on September 28 and November 3, 2026, the headline read "30x cheaper than Datadog" and the page showed an estimate for sending 1 TB each of logs, traces, and metrics per month (assuming annual payment, European data location, one responder with a Tera bundle, and an average event size of 1 kB: roughly $55,574 and then $56,774 a month for Datadog versus $687 for Better Stack); the December 21 homepage no longer shows that estimate. The comparison page (/vs-datadog) still carries "30x cheaper than Datadog" as its page title and pitches switching in its description: "Datadog bill too high? Migrate today, the rest of your contract is on us."
 :::
 
 :::pull
@@ -169,6 +175,10 @@ According to the pricing page, members who only view telemetry are free, while a
 
 :::fact
 According to the official site, Better Stack runs an affiliate program that pays 25% of revenue from referred paying customers, for the first year only. The basis is net revenue after processing and platform fees; payouts happen after the referred customer's 60-day money-back guarantee period passes and once the balance exceeds $100, and only to a PayPal account. If several people refer the same customer, only the last one is eligible. In the official example, referring a customer who spends $100 a month yields 12 payments of $25, or $300 over the first year.
+:::
+
+:::fact
+According to the official blog (2026-12-01), Better Stack has launched Better Stack Cloud, a public cloud for production workloads. It runs on Dell servers in Tier III data centers in three regions: Portland, Philadelphia, and Prague. It offers virtual servers (shared and dedicated vCPUs, spot, NVIDIA GPUs, and Apple silicon Mac minis), managed Kubernetes with a free control plane, and managed PostgreSQL, MySQL, Valkey, ClickHouse, and Kafka. Servers start at $5.53 a month in the EU on annual billing (1 vCPU, 1 GB of RAM, 20 GB NVMe). Each account gets 5,000 GB of egress a month free, then $0.005 per GB in the US and $0.004 in the EU. A chart in the same post puts a 32-vCPU workload with 200 TB of monthly egress at about $1,449 versus about $15,255 on AWS, which the homepage sums up as "10x cheaper than AWS" (the configurations compared are chosen by Better Stack).
 :::
 
 :::guess
