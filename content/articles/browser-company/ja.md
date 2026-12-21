@@ -6,8 +6,8 @@ lead: "看板機能のSpacesを日常的に使うユーザーは5.52%、Live Fol
 category: consumer-app
 tags: [browser, ai, chromium, swift, acquisition]
 publishedAt: "2026-07-21"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://thebrowser.company/"
 vendor: "The Browser Company of New York"
 origin: "US"
@@ -53,6 +53,9 @@ sources:
   - label: "The Browser Company公式GitHub: swift-winrt（Windows向けSwift開発基盤）"
     url: "https://github.com/thebrowsercompany/swift-winrt"
     accessedAt: "2026-09-28"
+  - label: "Dia公式: リリースノート（Windows版v1.0・最新版）"
+    url: "https://www.diabrowser.com/changelog"
+    accessedAt: "2026-12-21"
 ---
 
 ## サービス解説
@@ -98,6 +101,10 @@ The Browser Companyは買収までの間、収益化を本格的に始めてい�
 
 :::fact
 Atlassianは公式ブログ（2025年9月4日）で買収を発表し、CEOのMike Cannon-Brookes氏は「今日のブラウザは仕事のために作られていない。閲覧のために作られている」と述べた。Diaを「ナレッジワーカーのブラウザ」として、SaaSアプリへの最適化・仕事の文脈を記憶するAI・企業向けセキュリティの3点で発展させる計画が示されている。CNBCによれば買収額は約6.1億ドルで、Atlassianの手元資金から現金で支払われる。買収は2025年10月21日に完了した。
+:::
+
+:::fact
+Diaの公式リリースノートによれば、Windows版のDiaは2026年10月6日にv1.0として公開された（「Welcome to your new home on Windows」）。その後もMac版とWindows版はほぼ毎週更新されており、2026年12月21日の確認時点で最新はMac版v1.62.0（12月15日）、Windows版v1.11.0（12月17日）。Swiftで書いたWindowsアプリの基盤（swift-winrt）を公開していた体制が、買収後に製品として形になった。
 :::
 
 :::guess
