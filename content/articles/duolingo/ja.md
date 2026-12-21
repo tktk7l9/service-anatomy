@@ -6,8 +6,8 @@ lead: "緑のフクロウの通知を無視すると、なぜか罪悪感が湧�
 category: consumer-app
 tags: [language-learning, gamification, aws, python, subscription]
 publishedAt: "2026-07-17"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.duolingo.com/"
 vendor: "Duolingo, Inc."
 origin: "US"
@@ -76,9 +76,9 @@ sources:
   - label: "Duolingo IR: DAU5,000万人突破・DAU+36%/売上+41%（2025年Q3決算リリース）"
     url: "https://investors.duolingo.com/news-releases/news-release-details/duolingo-surpasses-50-million-daily-active-users-grows-dau-36"
     accessedAt: "2026-07-17"
-  - label: "Duolingo 2026年第2四半期 株主レター（SEC Form 8-K添付・2026-08-05）"
-    url: "https://www.sec.gov/Archives/edgar/data/0001562088/000162828026053299/q2fy26duolingo6-30x26share.htm"
-    accessedAt: "2026-09-28"
+  - label: "Duolingo IR: 2026年第3四半期 株主レター（2026-11-03）"
+    url: "https://investors.duolingo.com/static-files/e1ee336e-b024-486f-875c-afd722653067"
+    accessedAt: "2026-12-21"
   - label: "Duolingo Blog: Duolingo Max発表（GPT-4採用・2023-03）"
     url: "https://blog.duolingo.com/duolingo-max/"
     accessedAt: "2026-09-28"
@@ -112,7 +112,7 @@ sources:
 Duolingoは無料で始められる語学学習アプリだ。レッスンは数分単位に刻まれ、ゲームのようにXP・連続記録・リーグを積み上げながら進む。
 
 :::fact
-公式IRリリース（2025年第3四半期）によれば、DAU（1日あたり利用者）は5,000万人を突破し、前年同期比でDAUは36%、売上は41%成長した。最新の2026年第2四半期の株主レター（2026年8月5日）では、DAUは5,870万人（前年同期比23%増）、MAUは1億4,060万人、有料会員は1,270万人に達している。プランは無料（広告つき）、Super Duolingo（広告なし等）、そして最上位のDuolingo Max（GPT-4を使ったVideo Call・Roleplay機能つき、2023年3月発表・188の国と地域で提供）の三層構成だ。
+公式IRリリース（2025年第3四半期）によれば、DAU（1日あたり利用者）は5,000万人を突破し、前年同期比でDAUは36%、売上は41%成長した。最新の2026年第3四半期の株主レター（2026年11月3日）では、DAUは6,490万人（前年同期比29%増）、MAUは1億5,310万人（13%増）、有料会員は1,310万人（14%増）に達している。プランは無料（広告つき）、Super Duolingo（広告なし等）、そして最上位のDuolingo Max（GPT-4を使ったVideo Call・Roleplay機能つき、2023年3月発表・188の国と地域で提供）の三層構成だ。
 :::
 
 :::pull
@@ -149,7 +149,7 @@ Envoyヘッダーの存在から、マイクロサービス間の通信はサー
 Duolingoの収益は「無料ユーザーを広告とバイラルの燃料にし、本気層をサブスクに引き上げる」二段構えだ。
 
 :::fact
-無料プランは広告つきで、Super Duolingoが広告除去などの快適さを、Duolingo MaxがGPT-4によるVideo Call・Roleplayという学習体験そのものの拡張を売る。2026年第2四半期の株主レターによれば、売上は2億9,850万ドル（前年同期比18%増）で、うちサブスクリプション収入が2億5,800万ドル、広告収入が2,110万ドルだった。同社は上場企業（NASDAQ: DUOL）として四半期ごとに数字を開示している。
+無料プランは広告つきで、Super Duolingoが広告除去などの快適さを、Duolingo MaxがGPT-4によるVideo Call・Roleplayという学習体験そのものの拡張を売る。2026年第3四半期の株主レターによれば、売上は3億900万ドル（前年同期比14%増）で、うちサブスクリプション収入が2億7,000万ドル（18%増）、広告収入が2,080万ドル（1%減）だった。2026年通期の見通しは売上12億2,100万ドル（18%増）、ブッキングス12億9,600万ドル（12%増）とされている。同社は上場企業（NASDAQ: DUOL）として四半期ごとに数字を開示している。
 :::
 
 :::guess
