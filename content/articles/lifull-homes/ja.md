@@ -6,8 +6,8 @@ lead: "LIFULL HOME'Sの稼ぎ方は、物件を載せる不動産会社や、カ
 category: consumer-app
 tags: [real-estate, portal, machine-learning, kubernetes, php]
 publishedAt: "2026-09-28"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.homes.co.jp/"
 # Affiliate link placeholder: the owner must join a LIFULL HOME'S affiliate program via an ASP
 # before enabling this block. Third-party listings report that A8.net carries
@@ -63,6 +63,9 @@ techStack:
     confidence: likely
     evidence: "当サイトの実観測（2026-09-28）で、www.homes.co.jp のトップ・賃貸・注文住宅の各ページが via: CloudFront と x-amz-cf-pop: NRT12-P2 を返し、DNSはwww2.homes.co.jp経由でAWSのアドレスを指す。公式ドキュメントでの明言は見当たらない"
 sources:
+  - label: "株式会社LIFULL: 2026年9月期 決算短信〔IFRS〕（連結）（2026-11-12）"
+    url: "https://www2.jpx.co.jp/disc/21200/140120261111573900.pdf"
+    accessedAt: "2026-12-21"
   - label: "株式会社LIFULL: 2026年9月期 第3四半期決算短信〔IFRS〕（連結）（2026-08-12）"
     url: "https://lifull.com/doc/2026/08/260812_FY2026Q3_report.pdf"
     accessedAt: "2026-09-28"
@@ -124,7 +127,7 @@ LIFULL HOME'Sは、賃貸、新築・中古のマンションと一戸建て、�
 :::
 
 :::fact
-同じ決算補足資料によれば、HOME'S関連事業の顧客数（9ヶ月平均）は34,089で過去最高（前年同期比2.9%増）、ARPA（HOME'S関連事業の売上÷顧客数）は65,325円（同1.5%増）。通期予想は8月に修正され、連結売上収益は期初の297億円から293億円へ下げた一方、営業利益は30億円から39億円へ上げた。HOME'S関連事業の売上予想は265億円。2028年9月期を最終年度とする中期経営計画は、連結売上収益350〜400億円、営業利益55〜60億円を目標に掲げる。
+同じ決算補足資料によれば、HOME'S関連事業の顧客数（9ヶ月平均）は34,089で過去最高（前年同期比2.9%増）、ARPA（HOME'S関連事業の売上÷顧客数）は65,325円（同1.5%増）。通期予想は8月に修正され、連結売上収益は期初の297億円から293億円へ下げた一方、営業利益は30億円から39億円へ上げた。HOME'S関連事業の売上予想は265億円。2028年9月期を最終年度とする中期経営計画は、連結売上収益350〜400億円、営業利益55〜60億円を目標に掲げる。その後の通期決算短信（2026-11-12）によれば、2026年9月期の売上収益は294.5億円（前期比4.7%増）、営業利益は39.5億円（同3.6%増）、HOME'S関連事業の売上収益は267.8億円（同4.9%増）で、修正後の予想をそれぞれ上回った。2027年9月期は売上収益300億円（1.9%増）、営業利益42億円（6.2%増）、HOME'S関連事業の売上収益271億円（1.2%増）を見込む。
 :::
 
 :::pull

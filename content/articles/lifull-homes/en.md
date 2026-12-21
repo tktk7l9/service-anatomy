@@ -6,8 +6,8 @@ lead: "LIFULL HOME'S makes money from listing and inquiry fees: real-estate agen
 category: consumer-app
 tags: [real-estate, portal, machine-learning, kubernetes, php]
 publishedAt: "2026-09-28"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.homes.co.jp/"
 # Affiliate link placeholder: the owner must join a LIFULL HOME'S affiliate program via an ASP
 # before enabling this block. Third-party listings report that A8.net carries
@@ -63,6 +63,9 @@ techStack:
     confidence: likely
     evidence: "Our own observation (2026-09-28): the top, rental and custom-home pages of www.homes.co.jp return via: CloudFront and x-amz-cf-pop: NRT12-P2, and DNS points through www2.homes.co.jp to AWS addresses. No official documentation states it"
 sources:
+  - label: "LIFULL Co., Ltd.: FY9/2026 consolidated financial results (IFRS, 2026-11-12)"
+    url: "https://www2.jpx.co.jp/disc/21200/140120261111573900.pdf"
+    accessedAt: "2026-12-21"
   - label: "LIFULL Co., Ltd.: Consolidated Financial Results for the Nine Months of FY9/2026 [IFRS] (Japanese, 2026-08-12)"
     url: "https://lifull.com/doc/2026/08/260812_FY2026Q3_report.pdf"
     accessedAt: "2026-09-28"
@@ -124,7 +127,7 @@ According to the financial results (2026-08-12), LIFULL's revenue for the first 
 :::
 
 :::fact
-The same materials put the number of HOME'S-related customers (nine-month average) at a record 34,089 (up 2.9%) and ARPA (HOME'S-related revenue ÷ customers) at ¥65,325 (up 1.5%). The full-year forecast was revised in August: consolidated revenue was cut from ¥29.7B to ¥29.3B while operating profit was raised from ¥3.0B to ¥3.9B. HOME'S-related revenue is forecast at ¥26.5B. The medium-term plan ending FY9/2028 targets consolidated revenue of ¥35–40B and operating profit of ¥5.5–6.0B.
+The same materials put the number of HOME'S-related customers (nine-month average) at a record 34,089 (up 2.9%) and ARPA (HOME'S-related revenue ÷ customers) at ¥65,325 (up 1.5%). The full-year forecast was revised in August: consolidated revenue was cut from ¥29.7B to ¥29.3B while operating profit was raised from ¥3.0B to ¥3.9B. HOME'S-related revenue is forecast at ¥26.5B. The medium-term plan ending FY9/2028 targets consolidated revenue of ¥35–40B and operating profit of ¥5.5–6.0B. The full-year results (2026-11-12) then reported FY9/2026 revenue of ¥29.45B (up 4.7%), operating profit of ¥3.95B (up 3.6%) and HOME'S-related revenue of ¥26.78B (up 4.9%), each above the revised forecast. For FY9/2027 the company expects revenue of ¥30.0B (up 1.9%), operating profit of ¥4.2B (up 6.2%) and HOME'S-related revenue of ¥27.1B (up 1.2%).
 :::
 
 :::pull
