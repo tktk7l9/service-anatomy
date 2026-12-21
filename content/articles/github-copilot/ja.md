@@ -6,7 +6,7 @@ lead: "「手軽な質問と数時間の自律コーディングが、利用者�
 category: dev-tool
 tags: [ai, developer-tools, code-assistant, coding-agent, github, usage-based-pricing]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-02"
 serviceUrl: "https://github.com/features/copilot"
 vendor: "GitHub, Inc.（Microsoft傘下）"
@@ -84,7 +84,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "GitHub公式ドキュメント: Models and pricing（モデル別のトークン単価）"
     url: "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-21"
   - label: "GitHub公式ドキュメント: Billing for cloud and local sandboxes"
     url: "https://docs.github.com/en/billing/concepts/product-billing/cloud-and-local-sandboxes"
     accessedAt: "2026-11-02"
@@ -179,6 +179,8 @@ expires:
     claim: "有料プランのCopilot Fusionのモデル費用30%割引（11月30日までから12月31日までに延長、2026-12-15確認）。終了後の扱いを確認する"
   - date: "2027-03-31"
     claim: "GitHubのAzureマルチリージョン展開への移行（来年初めに完了見込み）。完了したかを確認する"
+  - date: "2027-05-17"
+    claim: "MAI Code 2とMAI Code 2 Flashの販促価格（2027年5月17日まで）。その後の単価を確認する"
 ---
 
 GitHub Copilotを説明するときに、いまも「AIペアプログラマー」という呼び名が使われることがある。ただ料金表を開くと、そこに並んでいるのは別の商品だ。月10ドルの定額で売り出された補完ツールは、2026年6月1日にトークン単位の従量課金へ移った。補完だけは枠の外に残り、チャットとエージェントは1クレジット0.01ドルのメーターで測られる。本稿は、当サイトが2026年11月2日に読んだ公式の料金表・ドキュメントと、MicrosoftのIRサイトに載る決算説明会の記録から、Copilotが何を売る商品になったのかを解剖する。当サイトは製品を長期間使い込んだ体験を書いているのではなく、公開情報を突き合わせている。
@@ -299,6 +301,8 @@ GitHubは4月20日のブログで「エージェント型のワークフロー�
 | Grok 4.7（200K以下） | 2.00 | 0.50 | 6.00 |
 | Claude Opus 5.5 | 4.00 | 0.20 | 20.00 |
 | Claude Fable 5.1 | 10.00 | 0.25 | 50.00 |
+
+2026年12月21日に取得した料金ページ（12月10日時点の写し）では、Claude Fable 5.2が入力8.00・キャッシュ読み取り0.20・出力40.00で加わり、MicrosoftのMAI Code 2（0.50・0.025・2.50）とMAI Code 2 Flash（0.05・0.005・0.25）が2027年5月17日までの販促価格で載っていた。その後はMAI Code 2が1.00・0.05・5.00、MAI Code 2 Flashが0.10・0.01・0.50に上がるとされる。上の5行の単価は変わっていない。
 
 当サイトの単純な試算では、入力10万トークン・出力1万トークンの作業（キャッシュなし）はClaude Sonnet 5.5で0.30ドル、つまり30クレジットになる。Proの1,500クレジットで50回分、MAI-Code-1.1-Flashなら同じ作業は0.032ドルである。エージェントの長い実行では、入出力の量はこの例より大きくなり得る。クラウドサンドボックスのセッションにはさらに、コンピュート、メモリ、スナップショット保存の3つの計測項目があり、AIクレジットとは別に数えられる。
 :::

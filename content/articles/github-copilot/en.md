@@ -6,7 +6,7 @@ lead: "\"A quick chat question and a multi-hour autonomous coding session can co
 category: dev-tool
 tags: [ai, developer-tools, code-assistant, coding-agent, github, usage-based-pricing]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-02"
 serviceUrl: "https://github.com/features/copilot"
 vendor: "GitHub, Inc. (owned by Microsoft)"
@@ -84,7 +84,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "GitHub Docs: Models and pricing (per-model token rates)"
     url: "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-21"
   - label: "GitHub Docs: Billing for cloud and local sandboxes"
     url: "https://docs.github.com/en/billing/concepts/product-billing/cloud-and-local-sandboxes"
     accessedAt: "2026-11-02"
@@ -179,6 +179,8 @@ expires:
     claim: "The 30% model-cost discount on Copilot Fusion for paid plans (extended from November 30 to December 31, checked 2026-12-15). Check what applies after it ends"
   - date: "2027-03-31"
     claim: "GitHub's migration to a multi-region deployment in Azure (expected to finish early next year). Check whether it has finished"
+  - date: "2027-05-17"
+    claim: "The promotional prices of MAI Code 2 and MAI Code 2 Flash (until May 17, 2027). Check the prices that follow"
 ---
 
 GitHub Copilot is still sometimes described as an "AI pair programmer." Open the price list, though, and a different product appears. The autocomplete tool launched at a flat $10 a month moved to token-based usage billing on June 1, 2026. Completions alone stay outside; chat and agents run on a meter at $0.01 per credit. This piece reads the official price lists and documentation, and the earnings-call records on Microsoft's investor relations site, all accessed on November 2, 2026, to work out what Copilot now sells. We are not reporting on long-term hands-on use; we are comparing public information.
@@ -299,6 +301,8 @@ Model rates, per million tokens in US dollars, from the official pricing page (a
 | Grok 4.7 (up to 200K) | 2.00 | 0.50 | 6.00 |
 | Claude Opus 5.5 | 4.00 | 0.20 | 20.00 |
 | Claude Fable 5.1 | 10.00 | 0.25 | 50.00 |
+
+In the pricing page we fetched on December 21, 2026 (a copy as of December 10), Claude Fable 5.2 had been added at 8.00 input, 0.20 cache read and 40.00 output, and Microsoft's MAI Code 2 (0.50, 0.025, 2.50) and MAI Code 2 Flash (0.05, 0.005, 0.25) were listed at promotional prices until May 17, 2027. After that, MAI Code 2 is to rise to 1.00, 0.05 and 5.00, and MAI Code 2 Flash to 0.10, 0.01 and 0.50. The prices of the five rows above are unchanged.
 
 In our own simple calculation, a job of 100,000 input and 10,000 output tokens with no caching costs $0.30, or 30 credits, on Claude Sonnet 5.5. That is 50 such jobs on Pro's 1,500 credits; on MAI-Code-1.1-Flash the same job is $0.032. Long agent runs can involve far more tokens than this example. Cloud sandbox sessions also have three further meters, compute, memory and snapshot storage, counted separately from AI credits.
 :::
