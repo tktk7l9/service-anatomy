@@ -6,8 +6,8 @@ lead: "In June 2025, Wix — long a byword for no-code — bought Base44, a six-
 category: saas
 tags: [website-builder, no-code, e-commerce, ai, kafka]
 publishedAt: "2026-09-28"
-updatedAt: "2026-10-07"
-lastVerified: "2026-10-07"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.wix.com/"
 # Affiliate link placeholder: the owner must register with the Wix Affiliate Program
 # (via Impact, https://www.wix.com/about/affiliates) before enabling this block.
@@ -100,6 +100,12 @@ sources:
   - label: "Wix: Wix Affiliate Program"
     url: "https://www.wix.com/about/affiliates"
     accessedAt: "2026-09-28"
+  - label: "Wix press room: Wix Reports Third Quarter 2026 Results (2026-11-10)"
+    url: "https://www.wix.com/press-room/home/post/wix-reports-third-quarter-2026-results"
+    accessedAt: "2026-12-21"
+  - label: "Self Employed: Wix Revenue Climbs 13% In Q3 As AI Builder Base44 Nears $250M ARR (2026-11-10)"
+    url: "https://www.selfemployed.com/news/wix-q3-2026-results-base44-arr-solo-builders/"
+    accessedAt: "2026-12-21"
 ---
 
 Building a website by drag-and-drop — Wix spent almost twenty years polishing that experience. Then, in 2025, it started showing a different face. It bought Base44, a six-month-old AI app builder, and rebuilt its flagship site builder into Wix Harmony, which you direct by talking to it. The no-code veteran is betting on whatever comes after no-code.
@@ -157,6 +163,10 @@ According to the SEC filing, of 2025 revenue of $1.99 billion, Creative Subscrip
 
 :::fact
 According to the second-quarter results release and shareholder update of August 4, 2026, revenue for April–June 2026 was $563.1 million (up 15% year over year) and total ARR at quarter end $1.963 billion (up 15%), with Creative Subscriptions at $398.4 million (up 15%), Business Solutions at $164.7 million (up 14%) and Partners revenue at $213.8 million (up 17%). According to the earnings slides, Base44 reached $100 million in ARR in early March 2026 and $150 million in early May. In late June it launched "Base 1," its own LLM built on an open-source foundation and trained on Base44 data, and Wix expects Base44's non-GAAP gross margin, near zero at the start of the year, to reach about 60% in the second half. Paid advertising for Base44 pushed non-GAAP sales and marketing expenses up 67% year over year, and the GAAP net loss was $76.4 million. After an organizational realignment in early June, headcount fell by 906 from the previous quarter to 4,371, and registered users stood at nearly 317 million. Wix revised its full-year outlook in June, now expecting revenue to grow at a low- to mid-teens percentage and bookings at a low-teens percentage, citing softness in Partners.
+:::
+
+:::fact
+According to the third-quarter results announced on November 10, 2026 (official press room), revenue for July–September 2026 was $570 million (up 13% year over year) and bookings $573 million (up 11%), and Base44's ARR was close to $250 million. Base44's non-GAAP gross margin rose from near zero in the first quarter to 58% in the third, and is expected to be about 60% in the second half. In the same announcement, co-founder and president Nir Zohar became co-CEO alongside founder Avishai Abrahami. According to Self Employed (the same day), free cash flow for the quarter was $74.5 million, the company ended the quarter with 4,121 employees, and it lowered its full-year free cash flow margin target to about 16%, citing spending on Base44 marketing among other things.
 :::
 
 :::guess
