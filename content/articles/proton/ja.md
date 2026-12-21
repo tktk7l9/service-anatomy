@@ -6,8 +6,8 @@ lead: "Protonの公式ブログには、自社をこう説明するくだりが�
 category: consumer-app
 tags: [privacy, email, vpn, end-to-end-encryption, open-source, security]
 publishedAt: "2026-09-28"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://proton.me/"
 # Affiliate link placeholder: the owner must join the Proton Partners Program
 # (https://proton.me/partners/affiliates) before enabling this block.
@@ -86,15 +86,21 @@ sources:
   - label: "heise online: 監視法改正を受け、Protonがインフラの一部をスイス国外へ移す（2025-08-16）"
     url: "https://www.heise.de/en/news/Surveillance-Proton-relocates-parts-of-its-infrastructure-from-Switzerland-10538664.html"
     accessedAt: "2026-09-28"
+  - label: "inside-it.ch: VÜPF改正案、2回目の意見聴取へ（2026-02-11）"
+    url: "https://www.inside-it.ch/vuepf-revision-muss-strafrunde-drehen-20260211"
+    accessedAt: "2026-12-21"
+  - label: "Republik: VÜPF改正の非公開の改訂案について（2026-05-07）"
+    url: "https://www.republik.ch/2026/05/07/geheimer-ueberwachungsentwurf-der-bundesrat-hat-nichts-gelernt"
+    accessedAt: "2026-12-21"
   - label: "Proton公式サポート: Protonのプランと料金"
     url: "https://proton.me/support/proton-plans"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Proton VPN公式: 料金ページ"
     url: "https://protonvpn.com/pricing"
     accessedAt: "2026-09-28"
   - label: "Proton VPN公式: 無料VPN"
     url: "https://protonvpn.com/free-vpn"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Proton VPN公式サポート: Secure Core"
     url: "https://protonvpn.com/support/secure-core-vpn"
     accessedAt: "2026-09-28"
@@ -124,7 +130,7 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Proton公式: Proton Partners Program（アフィリエイト）"
     url: "https://proton.me/partners/affiliates"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Proton公式サポート: 紹介プログラム"
     url: "https://proton.me/support/referral-program"
     accessedAt: "2026-09-28"
@@ -183,6 +189,10 @@ ProtonのWebクライアントは、GitHubで公開されたモノレポ「WebCl
 heise onlineによれば、スイスでは通信監視令（VÜPF）の改正案が、利用者5,000人以上のオンラインサービスにも利用者の本人確認と、IPアドレスなどのメタデータの6か月保存を求める内容になっている。Protonは2025年8月、この法的な不確実性を理由に、物理インフラの大半をスイス国外へ移し始めたと認め、AIアシスタントLumoのサーバーをドイツに置き、ノルウェーにも拠点を設けているとした。一方で同社は「欧州に投資することは、スイスを離れることを意味しない」とも述べている。
 :::
 
+:::fact
+その後、改正案を作り直して意見聴取をやり直すよう求める動議が、2025年12月に全州議会、2026年3月に国民議会で可決された。連邦参事会は2026年2月、改正案を取り下げずに、企業への影響の外部評価を経て2回目の意見聴取にかけると決めた（inside-it.ch）。2026年5月のRepublikの報道によれば、一部のIT企業に示された非公開の改訂案では、義務の対象が利用者5,000人から10万人超に引き上げられ、エンドツーエンド暗号化には手を付けないとされた一方、利用者の本人確認と利用データの保存は残っていた。Protonの広報責任者はこの案を「受け入れられない」と述べ、アンディ・イェンCEOは、改正がそのまま施行されれば本社を国外に移すとしたうえで、ドイツとノルウェーのデータセンターにすでに9,000万スイスフランを投資したと語っている。当サイトは2026年12月21日時点で、改正の最終案を確認できていない。
+:::
+
 :::guess
 ProtonがOpenPGP.jsやGopenPGPを自ら保守しているのは、暗号化メールの相互運用性を、他社のライブラリの都合に委ねないためとみられる。PGPは他のメールソフトとも暗号化メールをやりとりできる標準で、その実装を持っている会社が、仕様の更新や脆弱性への対応を自分の速さで進められる。ブラウザではJavaScript、モバイルとBridgeではGo、PassではRustと、言語ごとに別の実装を持つのは重い投資だが、「サーバーを信用しなくていい」という約束は、クライアントの暗号実装の質にそのまま依存する。そこを外注しないことが、製品の信頼性の中核になっていると推測される。
 :::
@@ -196,7 +206,7 @@ ProtonがOpenPGP.jsやGopenPGPを自ら保守しているのは、暗号化メ�
 Protonの収益は、個人・家族・法人向けのサブスクリプションでできている。広告は載せず、無料プランの費用は有料の利用者が負担する。
 
 :::fact
-Protonの公式サポートによれば、Mail Plusは月4.99ユーロ（年払いなら月3.99ユーロ）、全サービスを束ねるProton Unlimitedは月12.99ユーロ（年払いなら月9.99ユーロ）、2人用のDuoは月19.99ユーロ、6人までのFamilyは月29.99ユーロ、最上位のVisionaryは月39.99ユーロ。Proton VPNの無料ページは、無料のサービスは有料の利用者に支えられていると明記する。2024年2月の公式ブログは、収益のほぼすべてを利用者へのサービス販売から黒字で得ていること、10年間値上げしていないこと、ベンチャーキャピタルの出資者がいないことを挙げ、これまでに270万ドル超を理念の近い団体に寄付したと書いている。
+Protonの公式サポートによれば、Mail Plusは月4.99ユーロ（年払いなら月3.99ユーロ）、全サービスを束ねるProton Unlimitedは月12.99ユーロ（年払いなら月9.99ユーロ）、2人用のDuoは月19.99ユーロ（年払いなら月14.99ユーロ）、6人までのFamilyは月29.99ユーロ（年払いなら月23.99ユーロ）、最上位のVisionaryは月49.99ユーロ（年払いなら月39.99ユーロ）。Proton VPNの無料ページは、無料のサービスは有料の利用者に支えられていると明記する。2024年2月の公式ブログは、収益のほぼすべてを利用者へのサービス販売から黒字で得ていること、10年間値上げしていないこと、ベンチャーキャピタルの出資者がいないことを挙げ、これまでに270万ドル超を理念の近い団体に寄付したと書いている。
 :::
 
 :::fact
