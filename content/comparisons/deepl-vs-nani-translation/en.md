@@ -5,8 +5,8 @@ lead: "Same label, 'AI translation' — opposite bets. DeepL builds its own mode
 slugA: "deepl"
 slugB: "nani-translation"
 publishedAt: "2026-07-17"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 sources:
   - label: "DeepL official blog: next-generation language model (2024-07 — fully in-house LLM)"
     url: "https://www.deepl.com/en/blog/next-gen-language-model"
@@ -49,4 +49,4 @@ If general-purpose LLM translation quality keeps improving, Nani Translation's "
 
 DeepL grows its own model; Nani Translation rides other companies' models. The fact that their tech stacks overlap only on Cloudflare at the delivery side, and not at all on models or compute, is data-backed evidence that two survival strategies — different capital structures, different customers — coexist on the same field called AI translation.
 
-Correction (September 28, 2026). The first edition of this closing said their tech stacks "share not a single technology." That was wrong. After re-running the comparison, the shared technology is one item: Cloudflare.
+Correction (September 28, 2026). The first edition of this closing said their tech stacks "share not a single technology." That was wrong. After re-running the comparison, the shared technology is one item: Cloudflare. Re-running it on December 21, 2026 against both dissections as re-verified that day (DeepL's now include its in-house load-balancing layer and the VAST AI Operating System; Nani Translation's include Electron and Hono), the shared technology is still Cloudflare alone.
