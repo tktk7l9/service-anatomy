@@ -69,6 +69,9 @@ sources:
   - label: "Wikipedia: Perplexity AI (founding history, funding trajectory, Comet browser, the Microsoft cloud agreement, publisher copyright disputes aggregated)"
     url: "https://en.wikipedia.org/wiki/Perplexity_AI"
     accessedAt: "2026-09-28"
+  - label: "Anthropic docs: Pricing (per-million-token rates for each Claude model)"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    accessedAt: "2026-12-21"
 ---
 
 ## Service overview
@@ -100,6 +103,10 @@ Perplexity's UX puts a cited answer, not a list of search results, at the center
 
 :::fact
 When we checked on September 28, 2026, Perplexity's in-house "Sonar" search model family spanned four tiers: the lightweight, fact-lookup-focused Sonar; Sonar Pro for more complex queries; Sonar Reasoning Pro, focused on chain-of-thought reasoning; and Sonar Deep Research for exhaustive investigation, and the official documentation carried a notice that Sonar Chat Completions is now the Agent API and that Sonar would be supported until September 27, 2026. The late-October 2026 version (checked December 21) consolidates the model list into the Agent API, where perplexity/sonar ($0.25 input / $2.50 output per million tokens) appears as the in-house model alongside third-party ones. The Agent API states that third-party models from OpenAI, Anthropic, Google, xAI, Z.AI, Moonshot AI, and NVIDIA are available at each model's published rates. When we cross-checked on September 28, 2026, the listed rates for Gemini 3.1 Pro and Gemini 3.8 Flash matched Google's official Gemini API pricing. In the late-October version, the Gemini lineup has changed to four models: 4 Argon (introductory pricing through November 30, 2026) and 3.6/3.7/3.8 Flash. Billing runs on the Search API at $5.00 per 1,000 requests independent of tokens, with tool calls billed per invocation: web search (web_search) at $0.0025, URL fetch (fetch_url) at $0.0005, people search and finance search at $0.005, image search (image_search) at $0.0025, and a code sandbox (sandbox) at $0.03 per session. On compute, AWS's official case study states that Perplexity is built on AWS and offers Claude through Amazon Bedrock. Per aggregated Wikipedia reporting (press-based), Perplexity also signed a three-year, $750 million agreement with Microsoft in January 2026 to use Azure, with AWS remaining its main cloud provider.
+:::
+
+:::fact
+The Agent API models page (accessed 2026-12-21) notes that rates are published per model and "may differ from provider list prices." So on the same day we checked the four Anthropic models in that list (Claude Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5) against Anthropic's official pricing page: the per-million-token rates for input, output, cache reads and cache writes all matched (for example, Opus 5.5 at $4 input and $20 output). We checked only these four models, not those of other providers.
 :::
 
 :::guess

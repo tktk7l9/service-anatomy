@@ -69,6 +69,9 @@ sources:
   - label: "Wikipedia: Perplexity AI（創業史・資金調達推移・Cometブラウザ・Microsoftとのクラウド契約・出版社との著作権紛争の集約）"
     url: "https://en.wikipedia.org/wiki/Perplexity_AI"
     accessedAt: "2026-09-28"
+  - label: "Anthropic公式ドキュメント: Pricing（Claudeの各モデルの100万トークンあたりの単価）"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    accessedAt: "2026-12-21"
 ---
 
 ## サービス解説
@@ -100,6 +103,10 @@ PerplexityのUXは、検索結果ではなく「出典付きの答え」を主�
 
 :::fact
 自社開発の検索特化モデル「Sonar」ファミリーは、2026年9月28日の確認時点では、軽量な事実検索向けのSonar、複雑なクエリに対応するSonar Pro、思考の連鎖（Chain of Thought）による推論特化のSonar Reasoning Pro、網羅的な調査を行うSonar Deep Researchの4段階で、公式ドキュメントにはSonar Chat CompletionsはAgent APIへ移り、Sonarのサポートは2026年9月27日までとする告知があった。2026年10月下旬の版（12月21日に確認）では、モデル一覧はAgent APIのものに一本化され、自社モデルとしてはperplexity/sonar（100万トークンあたり入力0.25ドル・出力2.50ドル）が他社モデルと並んで掲載されている。Agent APIでは、OpenAI・Anthropic・Google・xAI・Z.AI・Moonshot AI・NVIDIAのサードパーティモデルを各モデルの公表料金で使えると明記されている。当サイトが2026年9月28日に照合したところ、掲載されているGemini 3.1 ProとGemini 3.8 Flashの単価は、Google公式のGemini API料金表と同額だった。10月下旬の版では、Geminiは4 Argon（2026年11月30日までの導入価格）と3.6/3.7/3.8 Flashの4種に入れ替わっている。課金体系は、Search APIが1,000リクエストあたり5.00ドルのトークン非依存課金、ツール呼び出しはWeb検索（web_search）が1回0.0025ドル、URL取得（fetch_url）が1回0.0005ドル、人物検索と金融検索が1回0.005ドル、画像検索（image_search）が1回0.0025ドル、コード実行環境（sandbox）が1セッション0.03ドルとされる。計算基盤については、AWS公式の導入事例に、PerplexityをAWS上に構築し、Amazon Bedrock経由でClaudeを提供していると記載されている。Wikipediaの集約情報（報道ベース）によれば、2026年1月にはMicrosoftと3年間・7億5,000万ドルの契約を結んでAzureも使い、主たるクラウドは引き続きAWSとされる。
+:::
+
+:::fact
+Agent APIのモデル一覧のページ（2026-12-21閲覧）は、料金はモデルごとに公表され「提供元の定価と異なる場合がある」と注記している。そこで同日に、一覧にあるAnthropicの4モデル（Claude Fable 5.2・Opus 5.5・Sonnet 5.5・Haiku 5.5）の単価をAnthropicの公式の料金ページと突き合わせると、入力・出力・キャッシュの読み取りと書き込みの100万トークンあたりの単価はすべて一致した（例: Opus 5.5は入力4ドル・出力20ドル）。照合したのはこの4モデルだけで、ほかの提供元のモデルは確かめていない。
 :::
 
 :::guess
