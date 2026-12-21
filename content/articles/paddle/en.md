@@ -6,10 +6,12 @@ lead: "When someone buys software through Paddle, the name on their card stateme
 category: saas
 tags: [payments, fintech, merchant-of-record, saas, sales-tax, developer-experience]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-02"
 serviceUrl: "https://www.paddle.com/"
 expires:
+  - date: "2027-01-03"
+    claim: "The revised Master Services Agreement (announced 2026-12-03, applying from 2027-01-03). Check the version in force for how usage-based products are handled and its last-updated date"
   - date: "2027-03-31"
     claim: "The announcement (2026-10-20) that native Usage-Based Billing enters private preview in early 2027"
 # Affiliate link placeholder: Paddle lists "Referrals" as a way to partner on
@@ -178,6 +180,9 @@ sources:
   - label: "Lemon Squeezy Blog: Stripe acquires Lemon Squeezy (2024-07-26)"
     url: "https://www.lemonsqueezy.com/blog/stripe-acquires-lemon-squeezy"
     accessedAt: "2026-11-02"
+  - label: "Paddle: Terms log of changes (2026-12-03, applies from 2027-01-03)"
+    url: "https://www.paddle.com/legal/terms-log-of-changes-03-12-2026"
+    accessedAt: "2026-12-21"
 ---
 
 When you choose a payment service, you usually compare the fees and the cards it accepts. To understand Paddle, you have to ask an earlier question first: who is doing the selling? Paddle's terms say the developer appoints Paddle as the reseller of its product. The customer buys from Paddle, and Paddle buys from the developer. Each purchase contains two transactions, and the tax, the refunds, the chargebacks and the customer's questions all land first on Paddle, because Paddle is the seller. The single-line pricing page, 5% + 50¢, follows from that position. We have not signed up for Paddle and used it; we read its public terms, help center, docs and blogs on November 2, 2026 and set out what they say.
@@ -191,7 +196,7 @@ In a Paddle blog post (2022-08-08), founder Christian Owens writes that he and H
 :::
 
 :::fact
-Paddle's Master Services Agreement (last updated October 6, 2026; accessed 2026-11-02) states that the seller ("Supplier") appoints Paddle as its non-exclusive reseller of the Product across all territories. The Paddle entity that is the counterparty is Paddle.com Inc. in the US if the buyer completes the transaction in the United States; Paddle Payments Limited in Ireland if the seller is a UK or Isle of Man business and the buyer is outside the US; and Paddle.com Market Limited in England in all other cases. The agreement is governed by English law, with exclusive jurisdiction for the English courts. Clause 4.1 says the reseller structure is what allows Paddle to handle sales tax collection, reporting and remittance, and lets Paddle deduct sales tax from sales proceeds and remit it. Clause 3.4 says that, as merchant of record, Paddle reserves the right to set the price at which the product is offered to buyers. The help center likewise describes Paddle as an authorized reseller rather than a "payment provider," which typically manages order processing and payment; VAT and sales tax collection, filing and payment; order support such as invoices, receipts and lost licenses; and fulfilment by download, license key or webhook.
+Paddle's Master Services Agreement (last updated October 6, 2026; accessed 2026-11-02) states that the seller ("Supplier") appoints Paddle as its non-exclusive reseller of the Product across all territories. The Paddle entity that is the counterparty is Paddle.com Inc. in the US if the buyer completes the transaction in the United States; Paddle Payments Limited in Ireland if the seller is a UK or Isle of Man business and the buyer is outside the US; and Paddle.com Market Limited in England in all other cases. The agreement is governed by English law, with exclusive jurisdiction for the English courts. Clause 4.1 says the reseller structure is what allows Paddle to handle sales tax collection, reporting and remittance, and lets Paddle deduct sales tax from sales proceeds and remit it. Clause 3.4 says that, as merchant of record, Paddle reserves the right to set the price at which the product is offered to buyers. The help center likewise describes Paddle as an authorized reseller rather than a "payment provider," which typically manages order processing and payment; VAT and sales tax collection, filing and payment; order support such as invoices, receipts and lost licenses; and fulfilment by download, license key or webhook. According to the terms change log of December 3, 2026, the revised agreement that applies from January 3, 2027 covers products priced by usage or credits, requires sellers to provide accurate and current usage data, and clarifies when Paddle may reject or suspend a product, hold payments, or suspend or terminate an account. No fee change is announced.
 :::
 
 :::fact
