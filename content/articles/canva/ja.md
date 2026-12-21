@@ -7,7 +7,7 @@ category: consumer-app
 tags: [design-tool, bootstrapped, saas, aws, ai]
 publishedAt: "2026-07-20"
 updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.canva.com/"
 vendor: "Canva Pty Ltd"
 origin: "AU"
