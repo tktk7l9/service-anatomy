@@ -6,11 +6,11 @@ lead: "On Onamae.com's home page, a large \"1 yen\" sits next to .com and .jp. R
 category: dev-tool
 tags: [domains, hosting, small-business, security, subscription]
 publishedAt: "2026-10-11"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-11"
 expires:
   - date: "2026-12-31"
-    claim: "The 25.50% service maintenance adjustment fee (from 12:00 on October 1; no revision found in the news posts up to December 15) and the renewal price table that includes it"
+    claim: "The 25.50% service maintenance adjustment fee (from 12:00 on October 1; no revision found in the news posts up to December 21) and the renewal price table that includes it"
   - date: "2027-01-31"
     claim: "Findings on the unauthorized access to Rental Server (December 12, 2026: the route in, and whether customer data was accessed) and follow-ups on Desktop Cloud's alternative service, compensation and task force"
 serviceUrl: "https://www.onamae.com/"
@@ -190,6 +190,9 @@ sources:
   - label: "Cloudflare Docs: Detect a Challenge Page response (cf-mitigated)"
     url: "https://developers.cloudflare.com/cloudflare-challenges/challenge-types/challenge-pages/detect-response/"
     accessedAt: "2026-10-11"
+  - label: "Onamae.com notice: Unauthorized access to Onamae.com Rental Server and resumption of service (2026-12-17, updated 2026-12-20, Japanese)"
+    url: "https://www.onamae.com/news/article/11718"
+    accessedAt: "2026-12-21"
 ---
 
 Onamae.com is a Japanese domain registration service whose slogan is "ドメイン取るならお名前.com" (if you are getting a domain, get it at Onamae.com). It is run by GMO Internet, Inc., listed on the Prime Market of the Tokyo Stock Exchange, and the same company owns the ConoHa brand, including [ConoHa WING](/en/articles/conoha-wing), dissected on this site. Behind an entrance that sells .com and .jp for "one yen," the price list carries two mechanisms: renewal prices that change with the number of domains held, and a "service maintenance adjustment fee" revised every month with exchange rate fluctuations as the main factor.
@@ -268,7 +271,7 @@ According to Onamae.com's news posts (checked 2026-12-15, as are the following),
 :::
 
 :::fact
-The effects reached domain orders as well. From 13:40 on October 24, procedures related to ordering were stopped across all Onamae.com services as maintenance; new orders through the API resumed around 13:35 on November 5, and new domain registrations, transfers to Onamae.com and orders for Rental Server Basic and other services resumed at 16:00 on November 13. That day's post explained that orders had been stopped after the unauthorized access to Desktop Cloud to carry out security checks and preventive measures, and apologized for the long suspension of new domain and rental server orders (an addendum says rental server orders were stopped again from 18:00 on November 14). A December 15 post says that on December 12 a third party gained unauthorized access to some web servers of "お名前.com レンタルサーバー" (Onamae.com Rental Server), that all web servers were stopped from around 13:20 on December 13, and that from the evening of December 15 service would resume in stages on newly built environments restored from backups taken before 19:50 on December 12, when the access was detected. It says no traces of unauthorized access to the mail servers and no leak of personal information it holds have been confirmed, while the route and cause of the intrusion, and whether and how far data on customers' web and database servers was accessed, are still under investigation.
+The effects reached domain orders as well. From 13:40 on October 24, procedures related to ordering were stopped across all Onamae.com services as maintenance; new orders through the API resumed around 13:35 on November 5, and new domain registrations, transfers to Onamae.com and orders for Rental Server Basic and other services resumed at 16:00 on November 13. That day's post explained that orders had been stopped after the unauthorized access to Desktop Cloud to carry out security checks and preventive measures, and apologized for the long suspension of new domain and rental server orders (an addendum says rental server orders were stopped again from 18:00 on November 14). A December 15 post says that on December 12 a third party gained unauthorized access to some web servers of "お名前.com レンタルサーバー" (Onamae.com Rental Server), that all web servers were stopped from around 13:20 on December 13, and that from the evening of December 15 service would resume in stages on newly built environments restored from backups taken before 19:50 on December 12, when the access was detected. It says no traces of unauthorized access to the mail servers and no leak of personal information it holds have been confirmed, while the route and cause of the intrusion, and whether and how far data on customers' web and database servers was accessed, are still under investigation. According to a December 17 notice (updated as of 16:00 on December 20), web display resumed in stages from about 8:00 on December 17, and every server was back at 15:30 on December 20. That notice says the restoration used backups taken before 6:00 on December 12, so later changes may be missing, and that details of the response will not be published for security reasons, to prevent the same attack. It ends the periodic reports and says new information will be announced if needed.
 :::
 
 :::guess
