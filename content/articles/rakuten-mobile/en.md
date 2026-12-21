@@ -6,8 +6,8 @@ lead: "\"Up to 3 GB for ¥968, unlimited data past 20 GB for ¥3,168.\" Rakuten 
 category: consumer-app
 tags: [telecom, subscription, family, open-ran, cdn]
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-01"
-lastVerified: "2026-10-01"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://network.mobile.rakuten.co.jp/"
 # Affiliate link placeholder: the owner must join Moshimo Affiliate (https://af.moshimo.com/)
 # and get approved for the Rakuten Mobile (楽天モバイル) program before enabling this block.
@@ -99,6 +99,15 @@ sources:
   - label: "Rakuten Group: Q2 FY2026 supplementary earnings materials (2026-08-10, Japanese)"
     url: "https://corp.rakuten.co.jp/investors/assets/doc/documents/26Q2PPT_J.pdf"
     accessedAt: "2026-10-01"
+  - label: "Rakuten Mobile: Rakuten and AST to set up Rakuten AST for direct satellite communications in Japan (2026-11-09, Japanese)"
+    url: "https://corp.mobile.rakuten.co.jp/news/press/2026/1109_01/"
+    accessedAt: "2026-12-21"
+  - label: "K-tai Watch: Rakuten Mobile passes 11.05 million lines (2026-11-13, Japanese)"
+    url: "https://k-tai.watch.impress.co.jp/docs/news/2156325.html"
+    accessedAt: "2026-12-21"
+  - label: "jetstream: Rakuten Mobile Q3 FY2026 results (Japanese)"
+    url: "https://jetstream.blog/?p=229159"
+    accessedAt: "2026-12-21"
 ---
 
 Rakuten Mobile is the fourth mobile carrier in Japan, launched by Rakuten Group in 2019. Its pricing is close to a single pay-for-what-you-use plan, and even unlimited data stays in the ¥3,000 range per month. Judging the company by its price list alone, though, misses half the picture. The earnings materials count the uplift in group sales that subscribers generate on Rakuten Ichiba and other services in the mobile business's revenue per line (ARPU).
@@ -144,7 +153,7 @@ The February 12, 2019 press release from Rakuten Mobile Network (now Rakuten Mob
 :::
 
 :::fact
-According to Rakuten Group's Q2 FY2026 earnings presentation, Rakuten Mobile's network-related capital spending was ¥39.3 billion in the second quarter, and the FY2026 plan of ¥200 billion is unchanged. It has brought pre-construction work such as site negotiations in-house and says about 90% of the pre-construction work toward its 2026 target for new transmitting sites is done. 5G has been built at 25 of the 30 stations on the JR Yamanote Line, with the remaining five planned within 2026. For satellite communications, it aims to start a commercial service using the satellites of U.S.-based AST SpaceMobile from Q4 2026.
+According to Rakuten Group's Q2 FY2026 earnings presentation, Rakuten Mobile's network-related capital spending was ¥39.3 billion in the second quarter, and the FY2026 plan of ¥200 billion is unchanged. It has brought pre-construction work such as site negotiations in-house and says about 90% of the pre-construction work toward its 2026 target for new transmitting sites is done. 5G has been built at 25 of the 30 stations on the JR Yamanote Line, with the remaining five planned within 2026. For satellite communications, it aims to start a commercial service using the satellites of U.S.-based AST SpaceMobile from Q4 2026. Since then, according to a press release on November 9, 2026, Rakuten Group (51%) and AST SpaceMobile's Japanese subsidiary (49%) agreed to set up a new company, "Rakuten AST." With up to ¥148 billion over about three years from the Ministry of Internal Affairs and Communications' J-LEO program, it aims to build a satellite network and start domestic operation within a project period ending in March 2029. Separately, Rakuten Mobile plans to begin testing direct satellite-to-phone service in a commercial environment within 2026.
 :::
 
 :::guess
@@ -164,7 +173,7 @@ According to Rakuten Group's Q2 FY2026 earnings presentation and supplementary m
 :::
 
 :::fact
-According to the same materials, second-quarter MNO ARPU (monthly revenue per line) was ¥2,921: data ¥1,761, calls ¥87, options ¥215, other (advertising and so on) ¥77, and ecosystem ¥781. Ecosystem ARPU is the "uplift in group sales by MNO subscribers," and for users one year after signing it rises to ¥917. Subtracting the related cost of sales and the effect of referrals from group companies gives a "net ARPU" of ¥2,516 (up ¥42 year on year). According to a note, the "mobile ecosystem contribution" (net ARPU multiplied by lines) is booked in Rakuten Mobile's income statement after revenue and operating expenses. The materials also report that since the Saikyo Plan launched in June 2023, B2C data ARPU has risen about ¥31 for every 1 GB increase in median data usage (R² = 0.896), and that the share of users above 20 GB rose 3.6 points from a year earlier.
+According to the same materials, second-quarter MNO ARPU (monthly revenue per line) was ¥2,921: data ¥1,761, calls ¥87, options ¥215, other (advertising and so on) ¥77, and ecosystem ¥781. Ecosystem ARPU is the "uplift in group sales by MNO subscribers," and for users one year after signing it rises to ¥917. Subtracting the related cost of sales and the effect of referrals from group companies gives a "net ARPU" of ¥2,516 (up ¥42 year on year). According to a note, the "mobile ecosystem contribution" (net ARPU multiplied by lines) is booked in Rakuten Mobile's income statement after revenue and operating expenses. The materials also report that since the Saikyo Plan launched in June 2023, B2C data ARPU has risen about ¥31 for every 1 GB increase in median data usage (R² = 0.896), and that the share of users above 20 GB rose 3.6 points from a year earlier. For Q3, according to K-tai Watch (2026-11-13), contracts at the end of September totaled 11.05 million lines across MNO, MVNE and MVNO (up 1.72 million year on year), and adjusted MNO churn was 1.47% (against 1.33% a year earlier). According to a results summary by jetstream, Rakuten Mobile's standalone revenue was ¥111.4 billion (up 17.1%), EBITDA ¥8.7 billion (up 11.8%), its Non-GAAP operating loss ¥30.3 billion, ¥7.0 billion better than a year earlier, and net ARPU ¥2,545 (up ¥74).
 :::
 
 :::fact
