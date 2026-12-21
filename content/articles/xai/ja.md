@@ -1,15 +1,15 @@
 ---
 service: "xAI"
 title: "看板はxAIからSpaceXAIへ — Grokを作る会社は、1ギガワットの計算資源を競合にも貸して稼ぎ始めた"
-description: "Grokを開発するxAIは、2025年3月にXを、2026年2月にはSpaceXに吸収され、いまは「SpaceXAI」を名乗る。SpaceXが2026年5月に提出した上場目論見書（Form S-1）によれば、AI部門の2025年の売上は32億ドル、営業損失は63.6億ドル、設備投資は127億ドル。一方で、メンフィス周辺に築いた約1ギガワットの計算資源を、AnthropicやGoogleに月額で貸す契約を結んだ。Grok 4.7のAPI価格、SuperGrokの料金、Rustで書かれたバックエンド、Cursorの買収までを、公式ドキュメントと目論見書から解剖する。"
+description: "Grokを開発するxAIは、2025年3月にXを、2026年2月にはSpaceXに吸収され、7月に「SpaceXAI」、10月に「SpaceXSI」へ名前を変えた。SpaceXが2026年5月に提出した上場目論見書（Form S-1）によれば、AI部門の2025年の売上は32億ドル、営業損失は63.6億ドル、設備投資は127億ドル。一方で、メンフィス周辺に築いた約1ギガワットの計算資源を、AnthropicやGoogleに月額で貸す契約を結んだ。Grok 4.7のAPI価格、SuperGrokの料金、Rustで書かれたバックエンド、Cursorの買収までを、公式ドキュメントと目論見書から解剖する。"
 lead: "x.aiを開くと、ページの題名は「SpaceXAI」になっている。Grokを作ってきたxAIは、2025年3月に同じ創業者のXを取り込み、2026年2月にSpaceXの子会社になり、同年7月に看板を掛け替えた。SpaceXの上場目論見書が初めて明かしたのは、この会社がモデルを売るだけでなく、モデルを育てるための計算資源そのものを他社に貸して稼ぎ始めた姿だった。月12.5億ドルを払う借り手は、AIアシスタントで競い合うAnthropicである。"
 category: ai-tool
 tags: [ai-assistant, llm, api, data-center, coding-agent]
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-02"
 serviceUrl: "https://x.ai"
-vendor: "Space Exploration Technologies Corp. (SpaceXAI, formerly xAI)"
+vendor: "Space Exploration Technologies Corp. (SpaceXSI, formerly SpaceXAI / xAI)"
 origin: "US"
 heroTheme: "xai"
 scores: { product: 4.0, ux: 3.5, tech: 4.5, business: 3.0 }
@@ -63,6 +63,12 @@ techStack:
     confidence: likely
     evidence: "当サイトの実観測（2026-10-01）。x.ai・grok.com・docs.x.ai・api.x.aiの応答ヘッダーがいずれもserver: cloudflare。x.aiはブラウザ以外からの取得に403（チャレンジ）を返す。公式の明言は見当たらない"
 sources:
+  - label: "Grok公式: Pricing（X Subscriptionのプランと価格。フッターの社名はSpaceX Super Intelligence LLC）"
+    url: "https://grok.com/pricing"
+    accessedAt: "2026-12-21"
+  - label: "SpaceXSI公式: Cursor is now Grok Build（2026-11-30）"
+    url: "https://grok.com/news/cursor-is-now-grok-build"
+    accessedAt: "2026-12-21"
   - label: "SEC: Space Exploration Technologies Corp. Form S-1（2026-05-20提出。xAI・Xの統合の経緯、AI部門の業績、COLOSSUS、Anthropicとの契約、有料会員数）"
     url: "https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm"
     accessedAt: "2026-10-01"
@@ -134,6 +140,8 @@ sources:
 AIの会社は、ふつうモデルを売る。賢いモデルを作り、アプリの月額料金とAPIの従量課金で回収する。xAIも同じ道を歩いてきたが、2026年に公開された上場目論見書を読むと、もう1つの売り物が見えてくる。モデルを育てるために建てたデータセンターの計算資源そのものだ。この記事は、SNSとしての[X](/ja/articles/x)ではなく、Grokを作るAIの会社を扱う。
 
 なお、x.ai本体はブラウザ以外からの取得にCloudflareのチャレンジ（403）を返すため、本記事は公式ドキュメント（docs.x.ai）、SECへの提出書類、公式の求人、App Storeの掲載情報、報道をもとにしている。有料プランの機能は実際には操作しておらず、公開された説明から読み取れる範囲で書いた。
+
+追記（2026-12-21）: この記事の本文は2026年10月2日に確認した内容で書いている。その後、SpaceXAIは10月に名前を**SpaceXSI**（SpaceX Super Intelligence）に改め、grok.comのフッターの社名もSpaceX Super Intelligence LLCになった。料金はX Subscriptionにまとめられ、grok.comの料金ページ（2026-12-21確認）はFree（月0ドル）、Plus（月8ドル）、Premium（月30ドル）、Super（月100ドル）、Ultra（月200ドル）を並べている。下で扱うSuperGrokの各プランは10月時点の内容だ。11月30日には、買収したCursorとSpaceXSIのコーディング製品がGrok Buildにまとめられた（[Cursor](/ja/articles/cursor)の記事で扱っている）。
 
 ## サービス解説
 
@@ -210,7 +218,7 @@ Form S-1（2026-05-20）によれば、AI部門（GrokとXを含む）の2025年
 :::
 
 :::fact
-コーディングの分野では買収で製品を足した。CNBC（2026-04-21）によれば、SpaceXは2026年4月、Cursorを600億ドルで買収する権利か、共同作業の対価として100億ドルを支払う権利を得たと発表した。S-1はこの契約を、計算資源の提供と買収オプションの組み合わせとして説明し、コーディングの作業から得られるデータがGrokの学習と推論を強くすると期待していると書いている。Cursorの公式ブログとBloomberg Law（いずれも2026-08-14）によれば、買収は2026年8月14日に完了した。買収後の製品と料金は、当サイトの[Cursor](/ja/articles/cursor)の記事で扱っている。
+コーディングの分野では買収で製品を足した。CNBC（2026-04-21）によれば、SpaceXは2026年4月、Cursorを600億ドルで買収する権利か、共同作業の対価として100億ドルを支払う権利を得たと発表した。S-1はこの契約を、計算資源の提供と買収オプションの組み合わせとして説明し、コーディングの作業から得られるデータがGrokの学習と推論を強くすると期待していると書いている。Cursorの公式ブログとBloomberg Law（いずれも2026-08-14）によれば、買収は2026年8月14日に完了した。Cursorは2026年11月30日に、SpaceXSIのコーディング製品とまとめられてGrok Buildに改称された。買収後の製品と料金は、当サイトの[Cursor](/ja/articles/cursor)の記事で扱っている。
 :::
 
 :::guess

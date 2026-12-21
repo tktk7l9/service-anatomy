@@ -1,15 +1,15 @@
 ---
 service: "xAI"
 title: "From xAI to SpaceXAI — The Company Behind Grok Now Rents Its One-Gigawatt Compute to Rivals"
-description: "xAI, the developer of Grok, absorbed X in March 2025, was absorbed by SpaceX in February 2026, and now calls itself SpaceXAI. According to the Form S-1 SpaceX filed in May 2026, the AI segment had 2025 revenue of $3.2 billion, an operating loss of $6.36 billion and capital expenditures of $12.7 billion. It has also signed contracts to rent the roughly one gigawatt of compute it built around Memphis to Anthropic and Google for a monthly fee. We dissect Grok 4.7 API pricing, SuperGrok plans, a backend written in Rust and the Cursor acquisition from official docs and the prospectus."
+description: "xAI, the developer of Grok, absorbed X in March 2025, was absorbed by SpaceX in February 2026, and renamed itself SpaceXAI in July and SpaceXSI in October. According to the Form S-1 SpaceX filed in May 2026, the AI segment had 2025 revenue of $3.2 billion, an operating loss of $6.36 billion and capital expenditures of $12.7 billion. It has also signed contracts to rent the roughly one gigawatt of compute it built around Memphis to Anthropic and Google for a monthly fee. We dissect Grok 4.7 API pricing, SuperGrok plans, a backend written in Rust and the Cursor acquisition from official docs and the prospectus."
 lead: "Open x.ai and the page title reads SpaceXAI. xAI, the company that built Grok, took in its founder's other company X in March 2025, became a SpaceX subsidiary in February 2026 and changed its sign that July. What SpaceX's IPO prospectus revealed for the first time is a company that, besides selling its models, has started earning from the compute that trains them. The tenant paying $1.25 billion a month is Anthropic, a direct competitor in AI assistants."
 category: ai-tool
 tags: [ai-assistant, llm, api, data-center, coding-agent]
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-10-02"
 serviceUrl: "https://x.ai"
-vendor: "Space Exploration Technologies Corp. (SpaceXAI, formerly xAI)"
+vendor: "Space Exploration Technologies Corp. (SpaceXSI, formerly SpaceXAI / xAI)"
 origin: "US"
 heroTheme: "xai"
 scores: { product: 4.0, ux: 3.5, tech: 4.5, business: 3.0 }
@@ -63,6 +63,12 @@ techStack:
     confidence: likely
     evidence: "Our own observation (2026-10-01). The response headers of x.ai, grok.com, docs.x.ai and api.x.ai all show server: cloudflare. x.ai returns a 403 (challenge) to non-browser requests. We found no official statement"
 sources:
+  - label: "Grok official: Pricing (X Subscription plans and prices; the footer names SpaceX Super Intelligence LLC)"
+    url: "https://grok.com/pricing"
+    accessedAt: "2026-12-21"
+  - label: "SpaceXSI official: Cursor is now Grok Build (2026-11-30)"
+    url: "https://grok.com/news/cursor-is-now-grok-build"
+    accessedAt: "2026-12-21"
   - label: "SEC: Space Exploration Technologies Corp. Form S-1 (filed 2026-05-20; history of the xAI and X combinations, AI segment results, COLOSSUS, the Anthropic agreement, paid subscribers)"
     url: "https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm"
     accessedAt: "2026-10-01"
@@ -134,6 +140,8 @@ sources:
 AI companies usually sell models. They build a capable model and recover the cost through monthly app subscriptions and metered API usage. xAI walked the same road, but the IPO prospectus published in 2026 shows a second product: the compute in the data centres it built to train those models. This article is not about [X](/en/articles/x) the social network. It is about the AI company that makes Grok.
 
 One note on method. x.ai itself returns a Cloudflare challenge (403) to non-browser requests, so this article is based on the official docs (docs.x.ai), SEC filings, official job postings, App Store listings and press reports. We did not operate any paid feature; everything about paid plans is read from published descriptions.
+
+Update (2026-12-21): The body of this article reflects what we checked on October 2, 2026. Since then SpaceXAI renamed itself **SpaceXSI** (SpaceX Super Intelligence) in October, and the company named in grok.com's footer is now SpaceX Super Intelligence LLC. Pricing has been folded into The X Subscription: grok.com's pricing page (checked 2026-12-21) lists Free ($0/month), Plus ($8/month), Premium ($30/month), Super ($100/month) and Ultra ($200/month). The SuperGrok plans covered below are as of October. On November 30, the acquired Cursor and SpaceXSI's coding products were merged as Grok Build (covered in our [Cursor](/en/articles/cursor) article).
 
 ## Service overview
 
@@ -210,7 +218,7 @@ Compute rental appears in the S-1 as "compute services agreements with third par
 :::
 
 :::fact
-In coding, the company added a product by acquisition. According to CNBC (2026-04-21), SpaceX announced in April 2026 that it had obtained the right to acquire Cursor for $60 billion or to pay $10 billion for the work the two were doing together. The S-1 describes the deal as a compute agreement combined with an acquisition option, and says it expects the data generated by coding workflows to enhance Grok's training and inference. According to the Cursor official blog and Bloomberg Law (both 2026-08-14), the acquisition closed on August 14, 2026. Our article on [Cursor](/en/articles/cursor) covers the product and pricing after the acquisition.
+In coding, the company added a product by acquisition. According to CNBC (2026-04-21), SpaceX announced in April 2026 that it had obtained the right to acquire Cursor for $60 billion or to pay $10 billion for the work the two were doing together. The S-1 describes the deal as a compute agreement combined with an acquisition option, and says it expects the data generated by coding workflows to enhance Grok's training and inference. According to the Cursor official blog and Bloomberg Law (both 2026-08-14), the acquisition closed on August 14, 2026. On November 30, 2026, Cursor was merged with SpaceXSI's coding products and renamed Grok Build. Our article on [Cursor](/en/articles/cursor) covers the product and pricing after the acquisition.
 :::
 
 :::guess
