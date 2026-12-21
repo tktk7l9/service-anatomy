@@ -6,8 +6,8 @@ lead: "かつて「Google翻訳より自然」という口コミだけで世界�
 category: ai-tool
 tags: [translation, ai, llm, nvidia, b2b]
 publishedAt: "2026-07-17"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.deepl.com/ja/translator"
 vendor: "DeepL SE"
 origin: "DE"
@@ -29,6 +29,11 @@ techStack:
     confidence: confirmed
     evidence: "公式プレスリリース（2025-06-11）に、DGX GB200搭載SuperPODがスウェーデンのEcoDataCenterで稼働を始めた・自社3基目と明記。導入の発表は2024-10"
     evidenceUrl: "https://www.deepl.com/en/press-release/deepl-first-to-deploy-nvidia-dgx-superpod-with-dgx-gb200-systems-in-europe-advancing-language-ai-with-powerful-generative-features-and-enhanced-user-experience"
+  - layer: "研究開発のデータ基盤"
+    name: "VAST AI Operating System"
+    confidence: confirmed
+    evidence: "公式プレスリリース（2026-10-20）に、AI研究開発環境の新たなデータ基盤としてVAST AI OS（ファイル・オブジェクトの統合ストレージ）を導入し、言語モデルの学習とリアルタイム音声翻訳の開発を支えると明記"
+    evidenceUrl: "https://www.deepl.com/en/press-release/deepl-selects-vast"
   - layer: "クラウド（サブプロセッサ）"
     name: "AWS"
     confidence: confirmed
@@ -48,6 +53,12 @@ techStack:
     confidence: speculative
     evidence: "server-timingヘッダーのl7_lb_*計測値とx-deepl-ingress-typeという独自ヘッダーの実観測（2026-07-17、2026-09-28に再観測）からの推測"
 sources:
+  - label: "DeepL公式プレスリリース: AI研究開発のデータ基盤にVASTを採用（2026-10-20）"
+    url: "https://www.deepl.com/en/press-release/deepl-selects-vast"
+    accessedAt: "2026-12-21"
+  - label: "DeepL公式プレスリリース: 音声翻訳モデルAureを発表（2026-11-11・法人チーム20万超）"
+    url: "https://www.deepl.com/en/press-release/aure-voice-ai-model"
+    accessedAt: "2026-12-21"
   - label: "DeepL公式ブログ: 次世代言語モデル発表（2024-07）"
     url: "https://www.deepl.com/en/blog/next-gen-language-model"
     accessedAt: "2026-09-28"
@@ -104,7 +115,7 @@ DeepLのUXは「翻訳の道具」として徹底的に実務側に振れてい�
 ::techstack
 
 :::fact
-公式ブログ（2024年7月）によれば、DeepLは翻訳・編集に特化した次世代LLMを完全自社開発し、自社インフラ上で学習させている。7年以上蓄積した独自データを使い、ブラインドテストでは言語専門家がGoogle翻訳の1.3倍、ChatGPT-4の1.7倍の頻度でDeepLの訳を選好したとする。学習基盤としては、DGX GB200を搭載したNVIDIA DGX SuperPODを欧州で商用初導入すると2024年10月に発表しており、これは同社3基目のSuperPODで、スウェーデンのデータセンターで2025年中頃の稼働を予定するとしていた。2025年6月の公式発表では、このSuperPODがスウェーデンのEcoDataCenterで稼働を始め、インターネット全体の翻訳にかかる時間が194日から18日あまりに縮むと説明している。一方で2026年4月の公式ブログでは、世界規模の拡張と低遅延のためにAWSをサブプロセッサに加え、データ処理を欧州内に限定しなくなると告知した。AWSが顧客データを利用できる形で管理・閲覧することはなく、データの所在に要件がある顧客には欧州内にとどめる構成を用意するとしている。
+公式ブログ（2024年7月）によれば、DeepLは翻訳・編集に特化した次世代LLMを完全自社開発し、自社インフラ上で学習させている。7年以上蓄積した独自データを使い、ブラインドテストでは言語専門家がGoogle翻訳の1.3倍、ChatGPT-4の1.7倍の頻度でDeepLの訳を選好したとする。学習基盤としては、DGX GB200を搭載したNVIDIA DGX SuperPODを欧州で商用初導入すると2024年10月に発表しており、これは同社3基目のSuperPODで、スウェーデンのデータセンターで2025年中頃の稼働を予定するとしていた。2025年6月の公式発表では、このSuperPODがスウェーデンのEcoDataCenterで稼働を始め、インターネット全体の翻訳にかかる時間が194日から18日あまりに縮むと説明している。一方で2026年4月の公式ブログでは、世界規模の拡張と低遅延のためにAWSをサブプロセッサに加え、データ処理を欧州内に限定しなくなると告知した。AWSが顧客データを利用できる形で管理・閲覧することはなく、データの所在に要件がある顧客には欧州内にとどめる構成を用意するとしている。2026年10月には、AI研究開発環境の新たなデータ基盤としてVAST Dataの「VAST AI Operating System」を採用すると発表し、既存のNVMe機材のままストレージ容量がおよそ3倍になる見込みとした。11月には音声翻訳専用モデル「Aure」を発表し、話し方の抑揚・感情・速さの変化を訳した音声に反映するとして、DeepL Voiceの会議・対面向け製品とVoice APIに自動適用した（提供開始時は日英独など8言語）。
 :::
 
 :::guess
