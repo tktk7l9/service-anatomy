@@ -6,12 +6,12 @@ lead: "On March 6, 2024, PlanetScale's CEO wrote that the company did not need t
 category: dev-tool
 tags: [database, postgres, mysql, vitess, sharding, kubernetes, ai-agent, open-source]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-02"
 serviceUrl: "https://planetscale.com/"
 expires:
-  - date: "2026-12-31"
-    claim: "Neki being in platform preview (a Beta Feature with no SLA, not recommended for production), and Postgres read-only regions being \"coming soon\""
+  - date: "2027-01-31"
+    claim: "Neki being in platform preview (a Beta Feature with no SLA, not recommended for production); the docs still said so on 2026-12-21"
 # Affiliate link placeholder: no public affiliate or referral program was found for PlanetScale
 # (checked 2026-11-02 on planetscale.com/pricing, /startups, the static sitemap and the docs).
 # Leave this block commented out unless the owner finds a program.
