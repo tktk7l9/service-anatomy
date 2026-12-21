@@ -6,8 +6,8 @@ lead: "Squarespace's 2026 Super Bowl ad was the story of actor Emma Stone strugg
 category: saas
 tags: [website-builder, no-code, e-commerce, small-business, ai, google-cloud, payments, domains]
 publishedAt: "2026-10-07"
-updatedAt: "2026-10-07"
-lastVerified: "2026-10-07"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.squarespace.com/"
 # Affiliate link placeholder: Squarespace runs an official affiliate program on Impact
 # (https://www.squarespace.com/affiliates, checked 2026-10-07: open worldwide where Impact supports
@@ -119,6 +119,9 @@ sources:
   - label: "Squarespace Newsroom: AI Visibility Helps Businesses Navigate the Shift to AI-Powered Search (2026-07-07)"
     url: "https://newsroom.squarespace.com/blog/ai-visibility-helps-businesses-navigate-the-shift-to-ai-powered-search"
     accessedAt: "2026-10-07"
+  - label: "Squarespace Engineering: Did Your AI Harness Change Actually Help? Cases From Squarespace (2026-11-25)"
+    url: "https://engineering.squarespace.com/blog/2026/did-your-ai-harness-change-actually-help-cases-from-squarespace"
+    accessedAt: "2026-12-21"
 ---
 
 Squarespace is a website builder that lets people publish a portfolio or a store's website by picking a template and adjusting it with drag and drop. It handles bookings, an online store, invoices and email marketing from the same dashboard, and serves small businesses such as photographers, designers, schools and salons. It is one of the standard choices alongside [Wix](/en/articles/wix), dissected on this site, but while Wix bought six-month-old Base44 and stepped into app generation, Squarespace has been moving to lock in design, domains and the flow of money that follows.
@@ -161,6 +164,10 @@ Google Cloud's case study page (checked 2026-10-07) says Squarespace is moving i
 
 :::fact
 A March 21, 2024 post on the same blog says Alexandria, the service behind the asset library for images and videos, stores asset records in Google Cloud Storage objects and loads only libraries in use into memory. Because Cloud Storage limits writes to the same object to once per second and write latency had a long tail, the team built a write-back cache on Cloud Spanner that takes writes first and flushes them later. A March 30, 2026 post says lazy loading for `<video>` and `<audio>` (loading="lazy"), proposed by Squarespace engineers, was adopted into the HTML Standard; the team contributed implementations for Firefox and WebKit and worked with Chromium's developers on an implementation that is now in Google Chrome. For domains, the official newsroom (2024-11-14) says every domain gets premium DNS powered by services like Google Cloud DNS, DNSSEC and a free Let's Encrypt certificate. This site's own observation (2026-10-07) found www.squarespace.com returning server: Squarespace, with a Next.js RSC payload in the pricing page's HTML. static1.squarespace.com and images.squarespace-cdn.com, which serve images and static files, returned Varnish and Fastly-style x-served-by headers.
+:::
+
+:::fact
+According to the Squarespace engineering blog (November 25, 2026), the company uses Claude Code as its coding agent (with the Opus 5.5 and Sonnet 5.5 models) and tested whether changes to its setup, such as a code-review skill and a read-only allow list, actually helped by running the agent about 1,200 times over roughly a week on tasks with known answers. The code-review skill did not catch significantly more bugs and raised style comments four to five times, while the read-only allow list cut approval prompts per run from 2.5 to 1.4 and lowered median cost by 10%.
 :::
 
 :::guess

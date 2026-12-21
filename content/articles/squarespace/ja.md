@@ -6,8 +6,8 @@ lead: "Squarespaceが2026年のスーパーボウルに流したCMは、俳優�
 category: saas
 tags: [website-builder, no-code, e-commerce, small-business, ai, google-cloud, payments, domains]
 publishedAt: "2026-10-07"
-updatedAt: "2026-10-07"
-lastVerified: "2026-10-07"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.squarespace.com/"
 # Affiliate link placeholder: Squarespace runs an official affiliate program on Impact
 # (https://www.squarespace.com/affiliates, checked 2026-10-07: open worldwide where Impact supports
@@ -119,6 +119,9 @@ sources:
   - label: "Squarespace Newsroom: AI Visibility Helps Businesses Navigate the Shift to AI-Powered Search（2026-07-07）"
     url: "https://newsroom.squarespace.com/blog/ai-visibility-helps-businesses-navigate-the-shift-to-ai-powered-search"
     accessedAt: "2026-10-07"
+  - label: "Squarespace Engineering: Did Your AI Harness Change Actually Help? Cases From Squarespace（2026-11-25）"
+    url: "https://engineering.squarespace.com/blog/2026/did-your-ai-harness-change-actually-help-cases-from-squarespace"
+    accessedAt: "2026-12-21"
 ---
 
 Squarespaceは、テンプレートを選んでドラッグ&ドロップで直すだけで、ポートフォリオや店のサイトを公開できるサイトビルダーだ。予約、ネットショップ、請求書、メールマーケティングまでを同じ管理画面で扱い、写真家やデザイナー、教室や美容室のような小さな事業者を相手にする。当サイトが解剖した[Wix](/ja/articles/wix)と並ぶ定番の一つだが、Wixが創業半年のBase44を買ってアプリ生成に踏み出したのに対し、Squarespaceはデザインとドメイン、そしてその先のお金の流れを固める方向に進んでいる。
@@ -161,6 +164,10 @@ Google Cloudの導入事例ページ（2026-10-07確認）は、Squarespaceが�
 
 :::fact
 同じブログの2024年3月21日の記事によれば、画像や動画を管理するアセットライブラリのサービスAlexandriaは、資産の記録をGoogle Cloud Storageのオブジェクトに保存し、使われているライブラリだけをメモリに載せる。Cloud Storageは同じオブジェクトへの書き込みが毎秒1回に制限され、書き込みの遅延にもばらつきがあったため、Cloud Spannerで書き込みを先に受けて後から書き出すライトバックキャッシュを作った。2026年3月30日の記事は、Squarespaceのエンジニアが提案した`<video>`と`<audio>`の遅延読み込み（loading="lazy"）がHTML Standardに採用され、FirefoxとWebKitの実装を寄贈し、Chromiumの開発者と協力した実装がGoogle Chromeに入ったと書く。ドメインについては公式ニュースルーム（2024-11-14）が、Google Cloud DNSなどによるプレミアムDNS、DNSSEC、Let's Encryptの無料証明書を全ドメインに付けると説明する。当サイトの実観測（2026-10-07）では、www.squarespace.com は server: Squarespace を返し、料金ページのHTMLにはNext.jsのRSCペイロードが含まれていた。画像と静的ファイルの static1.squarespace.com と images.squarespace-cdn.com は、Varnishと、Fastlyの形式のx-served-byヘッダを返した。
+:::
+
+:::fact
+Squarespaceのエンジニアリングブログ（2026年11月25日）によれば、同社の開発ではコーディングエージェントにClaude Code（モデルはOpus 5.5とSonnet 5.5）を使っており、コードレビュー用のスキルや読み取り専用の許可リストのような設定の変更が本当に効いたかを、答えのわかる課題で約1週間・約1,200回エージェントを走らせて確かめた。コードレビュー用のスキルは見つけたバグの数を有意には増やさず、スタイルの指摘が4〜5倍に増えた一方、読み取り専用の許可リストは1回あたりの承認の確認を2.5回から1.4回に減らし、費用の中央値を10%下げたという。
 :::
 
 :::guess
