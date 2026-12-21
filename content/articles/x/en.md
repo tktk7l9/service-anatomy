@@ -6,8 +6,8 @@ lead: "Publish your entire recommendation algorithm on GitHub — no other socia
 category: media
 tags: [social-media, ai, open-source, moderation, x-corp]
 publishedAt: "2026-07-20"
-updatedAt: "2026-11-03"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://x.com/"
 vendor: "X Corp. (Space Exploration Technologies Corp.)"
 origin: "US"
@@ -80,6 +80,9 @@ sources:
   - label: "WebProNews: Premium+ raised to $40/month following Grok 3 launch (2025-02)"
     url: "https://www.webpronews.com/x-raises-premium-subscription-to-40-per-month-on-the-strength-of-grok-3/"
     accessedAt: "2026-10-02"
+  - label: "Stock Titan: SpaceX Q3 2026 earnings (summary of results reported 2026-10-20)"
+    url: "https://www.stocktitan.net/articles/spacex-q3-2026-earnings-ai-revenue-passes-starlink"
+    accessedAt: "2026-12-21"
 ---
 
 For years, the standing complaint about social networks has been "show me the algorithm." Exactly one company answered that directly: X published its entire recommendation algorithm and its fact-checking scoring code on GitHub. The same company disclosed no financials after going private in 2022 — until its parent SpaceX went public in 2026 and ad revenue and paid-subscriber counts became readable in SEC filings. We dissect X — where transparency and opacity twist together — around two pivot points, the 2025 xAI merger and the 2026 move under SpaceX. It's a different answer to the same question — who owns a platform — from the opposite path taken by [Bluesky](/en/articles/bluesky).
@@ -124,7 +127,7 @@ Our observation found Cloudflare and Envoy headers, suggesting the edge layer ha
 X's revenue is being restructured around three pillars: advertising, subscriptions, and the bundle with Grok. In SpaceX's financial statements, all three sit inside the "AI" segment.
 
 :::fact
-According to SpaceX's Form S-1, X Corp. entered into a $6.705 billion term loan, a $500 million revolving facility and two $3 billion bridge facilities in 2022, for roughly $13.2 billion of acquisition-era borrowing capacity. The Form 10-Q for the quarter ended June 2026 states that X's term loans were repaid with a SpaceX bridge loan. Advertising revenue was $2.323 billion in 2023, $1.728 billion in 2024 and $1.844 billion in 2025, and $367 million in the April–June 2026 quarter (versus $426 million a year earlier); the company attributes the decline to its transition to a new advertising platform. X and Grok subscription revenue grew by $365 million in 2025 from the prior year. X's standalone profit and loss is not reported separately.
+According to SpaceX's Form S-1, X Corp. entered into a $6.705 billion term loan, a $500 million revolving facility and two $3 billion bridge facilities in 2022, for roughly $13.2 billion of acquisition-era borrowing capacity. The Form 10-Q for the quarter ended June 2026 states that X's term loans were repaid with a SpaceX bridge loan. Advertising revenue was $2.323 billion in 2023, $1.728 billion in 2024 and $1.844 billion in 2025, and $367 million in the April–June 2026 quarter (versus $426 million a year earlier); the company attributes the decline to its transition to a new advertising platform. For the third quarter (July–September), reported on October 20, 2026, advertising revenue in the Super Intelligence segment was $538 million, about 47% more than the previous quarter (per a results summary by Stock Titan); the segment as a whole had revenue of $7.56 billion and operating income of $431 million. X and Grok subscription revenue grew by $365 million in 2025 from the prior year. X's standalone profit and loss is not reported separately.
 :::
 
 :::guess
