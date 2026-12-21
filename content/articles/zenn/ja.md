@@ -6,8 +6,8 @@ lead: "個人開発者が作った技術記事プラットフォームが、公�
 category: media
 tags: [tech-blog, markdown, nextjs, google-cloud, indie-dev]
 publishedAt: "2026-07-17"
-updatedAt: "2026-10-06"
-lastVerified: "2026-10-06"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://zenn.dev/"
 vendor: "クラスメソッド"
 origin: "JP"
@@ -88,6 +88,9 @@ sources:
   - label: "What's New in Zenn: Publicationの利用規約を改定します（2026-09-16）"
     url: "https://info.zenn.dev/2026-09-16-update-publication-terms"
     accessedAt: "2026-10-06"
+  - label: "What's New in Zenn（お知らせ一覧）"
+    url: "https://info.zenn.dev/"
+    accessedAt: "2026-12-21"
 ---
 
 日本のエンジニアが技術記事を書く場所は、長らく[Qiita](/ja/articles/qiita)がほぼ唯一の答えだった。2020年9月、そこに個人開発のサービスが現れ、数年で「とりあえずZennに書く」という新しい既定値を作ってしまう。当サイトで取り上げた[Nani翻訳](/ja/articles/nani-translation)と[しずかなインターネット](/ja/articles/sizu-me)の開発者・catnose氏の原点であり、いまも最大のプロダクトであるZennを解剖する。
@@ -114,6 +117,10 @@ Zennの強さは、読む側ではなく「書く側」の体験に振り切っ�
 - **Zenn CLIとGitHub連携が上級者を掴んだ**。記事を自分のリポジトリでMarkdownとして管理し、pushで公開できる。文章がプラットフォームの中に閉じ込められない安心感は、エンジニアという読者層への深い理解を示す。
 - **対価の仕組みが「書く理由」を作る**。本の販売とバッジは、金額の多寡よりも「良い知見は評価される」というシグナルとして機能し、記事の平均品質を引き上げる方向に働く。
 - **弱点は読み手側の発見体験**。トレンドとトピックが中心で、過去の良記事に出会う導線は細い。検索流入とSNS共有への依存度が高い構造は、他のUGCプラットフォームと共通の課題だ。
+
+:::fact
+公式のお知らせ一覧（2026年12月21日確認）によれば、2026年10月以降も書く側と読む側の両方に機能が足されている。10月7日にプロフィールの「Overview」タブ、10月14日にユーザーのブロック、10月16日にPublicationの著者へ質問できる「質問箱」（Ask the Author）、10月20日にZenn Public APIとZenn CLIからのスクラップ投稿・画像アップロード、11月11日にHTMLとCSSで描いた図を記事に埋め込む機能（Beta）、11月30日にFollowingページを刷新した「Timeline」が出た。12月9日には自動投稿の検知システムを導入し、自動で投稿されたとみられる記事や本は、公開の前に人の操作かどうかの確認を求める。12月8日には利用規約とプライバシーポリシーの改定を告知した。料金や手数料の変更を知らせる告知はこの期間には見当たらない。
+:::
 
 ## 技術構成
 

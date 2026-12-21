@@ -6,8 +6,8 @@ lead: "A solo developer's tech-article platform was acquired by a company just f
 category: media
 tags: [tech-blog, markdown, nextjs, google-cloud, indie-dev]
 publishedAt: "2026-07-17"
-updatedAt: "2026-10-06"
-lastVerified: "2026-10-06"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://zenn.dev/"
 vendor: "Classmethod"
 origin: "JP"
@@ -88,6 +88,9 @@ sources:
   - label: "What's New in Zenn: Revising the Publication terms of use (2026-09-16)"
     url: "https://info.zenn.dev/2026-09-16-update-publication-terms"
     accessedAt: "2026-10-06"
+  - label: "What's New in Zenn (announcements, Japanese)"
+    url: "https://info.zenn.dev/"
+    accessedAt: "2026-12-21"
 ---
 
 For years, [Qiita](/en/articles/qiita) was practically the only answer to where Japanese engineers publish technical articles. In September 2020, a solo-built service appeared — and within a few years created a new default: "just write it on Zenn." This is the origin story and still the biggest product of catnose, the developer we covered in [Nani Translation](/en/articles/nani-translation) and [Shizuka na Internet](/en/articles/sizu-me).
@@ -114,6 +117,10 @@ Zenn's strength comes from going all-in on the writer's experience, not the read
 - **Zenn CLI and GitHub integration won over power users.** You can manage articles as Markdown in your own repository and publish by pushing. Your writing is never locked inside the platform — a deep read on what engineer-readers actually fear.
 - **The compensation loop creates a reason to write.** Books and badges matter less for the amounts involved than as a signal that good knowledge gets recognized, which pulls average article quality upward.
 - **The weak side is reader-facing discovery.** Trends and topics dominate; there are few paths to older, excellent articles. Heavy reliance on search and social traffic is a challenge shared with most UGC platforms.
+
+:::fact
+According to the official announcements page (checked December 21, 2026), Zenn kept adding features for both writers and readers after October 2026. It added an "Overview" tab to profiles on October 7, user blocking on October 14, an "Ask the Author" question box for Publications on October 16, the Zenn Public API with scrap posting and image upload from Zenn CLI on October 20, embedding diagrams drawn in HTML and CSS into articles (beta) on November 11, and a redesigned Following page called "Timeline" on November 30. On December 9 it introduced a system that detects automated posting and asks for confirmation that a person is operating the account before an article or book suspected of being posted automatically is published. On December 8 it announced revisions to its terms of use and privacy policy. No announcement in this period mentions a change to prices or fees.
+:::
 
 ## Tech stack
 
