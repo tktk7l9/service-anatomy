@@ -15,9 +15,9 @@ heroTheme: "claude"
 scores: { product: 4.5, ux: 4.0, tech: 4.5, business: 4.0 }
 techStack:
   - layer: "基盤モデル"
-    name: "Claude (model family; latest: Claude Opus 5.5)"
+    name: "Claude (model family; latest: Claude Opus 5.6, Sonnet 5.6 and Fable 5.2)"
     confidence: confirmed
-    evidence: "Anthropic公式ニュースルームに、Claude Opus 5.5（2026-09-22）と、Claude Fable 5.1・Claude Mythos 5.1（2026-09-01）の発表が掲載されていることを実確認"
+    evidence: "Anthropic公式ニュースルームに、Claude Opus 5.6・Claude Sonnet 5.6（2026-12-21）、Claude Fable 5.2・Claude Mythos 5.2（2026-11-09）、Claude Opus 5.5（2026-09-22）、Claude Fable 5.1・Claude Mythos 5.1（2026-09-01）の発表が掲載されていることを実確認（2026-12-21）"
     evidenceUrl: "https://www.anthropic.com/news"
   - layer: "計算基盤（主契約）"
     name: "AWS Trainium / Inferentia（Amazon）"
