@@ -6,8 +6,8 @@ lead: "Issue trackers are slow and heavy — Linear was built as a rebellion aga
 category: dev-tool
 tags: [project-management, local-first, sync-engine, graphql, saas]
 publishedAt: "2026-07-17"
-updatedAt: "2026-10-07"
-lastVerified: "2026-10-07"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://linear.app/"
 vendor: "Linear"
 origin: "US"
@@ -62,7 +62,7 @@ sources:
     accessedAt: "2026-10-07"
   - label: "Linear official: Pricing (Free/Basic/Business/Enterprise)"
     url: "https://linear.app/pricing"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-21"
   - label: "Linear Docs: AI Credits"
     url: "https://linear.app/docs/ai-credits"
     accessedAt: "2026-10-07"
@@ -84,6 +84,9 @@ sources:
   - label: "TechCrunch: Atlassian rival Linear raises $82M at $1.25B valuation (2025-06)"
     url: "https://techcrunch.com/2025/06/10/atlassian-rival-linear-raises-82m-at-1-25b-valuation/"
     accessedAt: "2026-07-17"
+  - label: "Linear Changelog"
+    url: "https://linear.app/changelog"
+    accessedAt: "2026-12-21"
 ---
 
 People open Jira or Asana with an unconscious habit of waiting a beat. Linear declared that wait the enemy. Born in 2019, this issue tracker achieved speed through architecture rather than features, and spread to more than 40,000 companies including OpenAI. If [Obsidian](/en/articles/obsidian) practiced local-first thinking for notes, Linear practiced it for team SaaS.
@@ -110,6 +113,10 @@ Linear's UX can be explained through three things: speed, keyboard, opinion.
 - **Keyboard-first and Cmd+K.** Every action has a shortcut, and the command menu is the shortest path to everything. The mouse is training wheels; the tool is designed to get faster as you get better.
 - **Opinionated workflows.** Where Jira offers custom-field purgatory, Linear imposes fixed forms — cycles, triage, priorities. The Linear Method is the written justification for those forms, declaring that giving up configurability is part of the speed.
 - **The weakness is organizations that don't fit the mold.** For non-engineering departments or enterprises with complex approval flows, the discipline becomes a constraint. In the wrong shop, Linear's aesthetics read as stubbornness.
+
+:::fact
+According to the official changelog (checked December 21, 2026), updates since October have leaned toward code and agents. October 8 brought stacked pull requests shown together, plus an AI credit usage explorer with spend limits; October 22 let Loops start from Slack and GitHub; November 5 brought the Diffs code review view to mobile; November 12 added bring-your-own-key (BYOK) for the cloud coding agent, with usage billed by the model provider; and December 3 introduced Linear Documents for company docs and specs next to projects. The December 17 release, "The place where your team builds," announced Workbench for running coding agents, Linear Code for turning issues into pull requests, a Review Agent and Signals (preview), among others. The pricing page checked the same day keeps Basic at $10 per user per month (billed yearly) and Business at $16, and lists the cloud coding agent, BYOK, the review agent and Automations as usage-based on every plan.
+:::
 
 ## Tech stack
 
