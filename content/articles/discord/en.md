@@ -6,8 +6,8 @@ lead: "What began as lightweight voice chat for gaming had, by 2022, quietly bec
 category: consumer-app
 tags: [chat, community, elixir, rust, realtime]
 publishedAt: "2026-07-17"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://discord.com/"
 vendor: "Discord"
 origin: "US"
@@ -72,6 +72,9 @@ sources:
   - label: "Wikipedia: Discord (aggregates MAU, IPO filing reports, and Nitro pricing)"
     url: "https://en.wikipedia.org/wiki/Discord"
     accessedAt: "2026-09-28"
+  - label: "BleepingComputer: Discord to let search engines index public server messages (2026-10-28)"
+    url: "https://www.bleepingcomputer.com/news/security/discord-to-let-search-engines-index-public-server-messages/"
+    accessedAt: "2026-12-21"
 ---
 
 Born in 2015 as lightweight voice chat for gaming sessions, Discord somehow became the default "standing hangout" for everything — study groups, OSS projects, fandoms, AI communities. Under the hood it is not a playground for fashionable tech. It is a showcase of pragmatism: don't replace it until it hurts; when it hurts, replace it without hesitation.
@@ -99,6 +102,10 @@ Discord's UX stays faithful to its metaphor: a standing place.
 - **The bot API created a culture.** Role assignment, music, moderation, minigames — the bot ecosystem lets server owners extend their own spaces, effectively outsourcing feature development to the community.
 - **The weakness is newcomer cognitive load.** Every server has its own structure, rules, and culture, and the notification model is intricate. "Home once you settle in, a maze until you do" — that structural unfriendliness keeps capping growth.
 
+:::fact
+According to BleepingComputer (October 28, 2026), Discord announced that its Discoverable Servers, public communities with at least 1,000 members (about 63,000 servers), will get a public Server Web Page readable on the web without an account or invite, and that their conversations will be indexed by search engines. Automatic summaries of conversations from November 16 onward appear on the pages first; eligible messages themselves start appearing and being indexed gradually from mid-December. Private servers and DMs are excluded. Admins can exclude channels and users can exclude their future messages, and users under 18 are excluded automatically. In the EU, the UK, Canada, Brazil, Australia and South Korea, sharing is off by default (opt-in).
+:::
+
 ## Tech stack
 
 ::techstack
@@ -118,7 +125,7 @@ Correction (September 28, 2026). The first version of this article said the supe
 Discord's revenue design is best read as a deliberate deviation from the social-media default of advertising.
 
 :::fact
-The pillars are the Nitro (premium) and Nitro Basic subscriptions, selling comforts like higher upload limits and custom emoji. Communities can pay for their spaces through server boosts, and sponsor-driven revenue such as game-linked Quests has been introduced in recent years. According to the Wikipedia aggregate, Discord was reported to have filed confidentially for an IPO in January 2026, with Goldman Sachs and JPMorgan as underwriters (press reports). As far as we could find, there were no reports of a listing as of September 28, 2026.
+The pillars are the Nitro (premium) and Nitro Basic subscriptions, selling comforts like higher upload limits and custom emoji. Communities can pay for their spaces through server boosts, and sponsor-driven revenue such as game-linked Quests has been introduced in recent years. According to the Wikipedia aggregate, Discord was reported to have filed confidentially for an IPO in January 2026, with Goldman Sachs and JPMorgan as underwriters (press reports). As far as we could find, as of December 21, 2026 there were no reports of a listing or of a public registration statement (S-1).
 :::
 
 :::guess
