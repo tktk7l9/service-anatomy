@@ -1,13 +1,13 @@
 ---
 service: "Kinsta"
-title: "A WordPress Host Built Only on Google Cloud Is Moving to Oracle Cloud — Dissecting Kinsta, Which Gives 230,000 Customers One Container per Site, Guards Them With Cloudflare and Pays Referrers 10% for Life"
+title: "A WordPress Host Built Only on Google Cloud Has Moved to Oracle Cloud — Dissecting Kinsta, Which Gives 230,000 Customers One Container per Site, Guards Them With Cloudflare and Pays Referrers 10% for Life"
 description: "Founded in 2013, Kinsta is a managed hosting service that runs each WordPress site in its own isolated container, with more than 230,000 customers in 128 countries. Prices start at $35 a month for a single site on monthly billing ($350 a year on annual billing); customers choose whether to be billed by bandwidth or by visits, and all site traffic passes through Cloudflare for WAF and DDoS protection. For years Kinsta wrote that it was the first managed WordPress host to base its infrastructure exclusively on Google Cloud, but its documentation says the new platform runs on Oracle Cloud Infrastructure (OCI), listing 30 data centers including Tokyo and Osaka. In February 2026 it moved application and database hosting to a separate brand, Sevalla, to focus on WordPress. Using the pricing page, documentation, changelog, affiliate terms, the leadership announcement and this site's own observations, the article dissects the one-container-per-site design, the switch of clouds, defenses against AI bots, and an affiliate program that combines a one-time bonus with a lifetime 10% recurring commission."
-lead: "The data center list in Kinsta's documentation reads ap-tokyo-1, ap-osaka-1 and so on. Those are Oracle Cloud region names, not Google Cloud ones. A company that wrote it was the first managed WordPress host to build exclusively on Google Cloud is moving its whole platform. In the same year it carved application and database hosting out into a separate brand and narrowed its focus to WordPress. This article dissects, from public information alone, where a business that hosts sites on top of a major cloud makes its money and what it is trying to protect."
+lead: "The data center list in Kinsta's documentation reads ap-tokyo-1, ap-osaka-1 and so on. Those are Oracle Cloud region names, not Google Cloud ones. A company that wrote it was the first managed WordPress host to build exclusively on Google Cloud has moved its whole platform. In the same year it carved application and database hosting out into a separate brand and narrowed its focus to WordPress. This article dissects, from public information alone, where a business that hosts sites on top of a major cloud makes its money and what it is trying to protect."
 category: dev-tool
 tags: [hosting, wordpress, cloudflare, cdn, paas, security, cloud-migration, oracle-cloud]
 publishedAt: "2026-10-07"
-updatedAt: "2026-10-07"
-lastVerified: "2026-10-07"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://kinsta.com/"
 # Affiliate link placeholder: Kinsta runs its own affiliate program on a custom-built dashboard
 # (https://kinsta.com/affiliates/ and https://kinsta.com/legal/affiliate-terms/, checked 2026-10-07:
@@ -62,16 +62,16 @@ techStack:
 sources:
   - label: "Kinsta: About Us"
     url: "https://kinsta.com/about-us/"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-21"
   - label: "Kinsta: Pricing"
     url: "https://kinsta.com/pricing/"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-21"
   - label: "Kinsta: Pricing (Japanese edition)"
     url: "https://kinsta.com/jp/pricing/"
     accessedAt: "2026-10-07"
   - label: "Kinsta: Press (customer count and new sites in 2025)"
     url: "https://kinsta.com/press/"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-21"
   - label: "Kinsta Docs: WordPress Infrastructure"
     url: "https://kinsta.com/docs/wordpress-hosting/wordpress-getting-started/wordpress-infrastructure/"
     accessedAt: "2026-10-07"
@@ -80,7 +80,7 @@ sources:
     accessedAt: "2026-10-07"
   - label: "Kinsta Docs: Infrastructure Upgrades (the move to OCI)"
     url: "https://kinsta.com/docs/service-information/infrastructure-upgrades/"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-21"
   - label: "Kinsta Changelog: Google's C3D VMs Speed up Websites for Kinsta Customers (updated 2024-08-15)"
     url: "https://kinsta.com/changelog/google-c3d-machines/"
     accessedAt: "2026-10-07"
@@ -113,7 +113,7 @@ sources:
     accessedAt: "2026-10-07"
 ---
 
-Kinsta is a managed hosting service that looks after WordPress sites and takes on server maintenance, caching, security, migrations and backups. Unlike shared hosting such as [Xserver](/en/articles/xserver) or [ConoHa WING](/en/articles/conoha-wing), dissected on this site, it gives each site its own isolated container and serves agencies and businesses that depend on their sites for revenue, with higher prices and hands-on support. It also has a Japanese website and pricing page. In 2026, Kinsta is moving its platform from Google Cloud, which it long held up as a selling point, to Oracle Cloud.
+Kinsta is a managed hosting service that looks after WordPress sites and takes on server maintenance, caching, security, migrations and backups. Unlike shared hosting such as [Xserver](/en/articles/xserver) or [ConoHa WING](/en/articles/conoha-wing), dissected on this site, it gives each site its own isolated container and serves agencies and businesses that depend on their sites for revenue, with higher prices and hands-on support. It also has a Japanese website and pricing page. In 2026, Kinsta moved its platform from Google Cloud, which it long held up as a selling point, to Oracle Cloud, finishing the migration of every site in December.
 
 ## Service overview
 
@@ -149,6 +149,10 @@ Kinsta's experience is about taking on "you don't have to think about servers" o
 
 :::fact
 The official "Data Center Locations" documentation (checked 2026-10-07) lists the 30 data centers available when creating a site under region names such as Johannesburg (af-johannesburg-1), Osaka (ap-osaka-1), Tokyo (ap-tokyo-1) and Ashburn (us-ashburn-1). "Infrastructure Upgrades" says the new infrastructure is powered by Oracle Cloud Infrastructure (OCI), which uses different data center locations than the previous Google Cloud setup, so sites may be moved to the nearest OCI region. Upgrades happen in a maintenance window between 2 a.m. and 5 a.m. local time for each region; most sites are offline for less than a minute, the external IP address and SFTP/SSH connection details change, and no DNS changes are needed. Customers cannot opt out, and exporting the site list as CSV shows an "Infrastructure" column marking sites already upgraded. As for the earlier setup, an official changelog entry (updated 2024-08-15) says Kinsta was the first managed WordPress host to base its infrastructure exclusively on Google Cloud Platform and adopted GCP's most advanced virtual machines (C3D).
+:::
+
+:::fact
+According to "Infrastructure Upgrades," updated on December 16, 2026, the migration to OCI is complete. Its upgrade history records a December 2026 completion in which every site was moved from Google Cloud to OCI and every site was upgraded. It says some sites changed data center region, external IP address and SFTP/SSH host and port, no DNS changes were needed, and no further infrastructure upgrades are currently scheduled. The pricing page, checked on December 21, 2026, still starts single-site plans at $35 a month ($350 a year on annual billing) and lists PHP 8.6 support under "What's New."
 :::
 
 :::fact
