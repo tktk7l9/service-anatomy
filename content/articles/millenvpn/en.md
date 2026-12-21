@@ -6,8 +6,8 @@ lead: "MillenVPN's home page lists \"a clean VPN based on Japanese laws and regu
 category: consumer-app
 tags: [vpn, privacy, security, subscription, small-business]
 publishedAt: "2026-10-13"
-updatedAt: "2026-10-13"
-lastVerified: "2026-10-13"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://millenvpn.jp/"
 # Affiliate link placeholder: MillenVPN distributes its ads through the A8.net affiliate network
 # (https://millenvpn.jp/affiliate/, checked 2026-10-13: register with A8.net, search for MillenVPN and
@@ -81,7 +81,7 @@ sources:
     accessedAt: "2026-10-13"
   - label: "MillenVPN official: Pricing (subscription plans, one-time plans, static IP option, FAQ)"
     url: "https://millenvpn.jp/pricing/"
-    accessedAt: "2026-10-13"
+    accessedAt: "2026-12-21"
   - label: "MillenVPN official: MillenVPN Dedicated Server"
     url: "https://millenvpn.jp/dedicated/"
     accessedAt: "2026-10-13"
@@ -166,6 +166,15 @@ sources:
   - label: "WLVPN: Home (white-label VPN OEM program)"
     url: "https://wlvpn.com/"
     accessedAt: "2026-10-13"
+  - label: "MillenVPN news: Two-step verification becomes mandatory for the member page (2026-11-04)"
+    url: "https://millenvpn.jp/news/2213"
+    accessedAt: "2026-12-21"
+  - label: "MillenVPN news: Automatic security updates on the servers (2026-11-26)"
+    url: "https://millenvpn.jp/news/2232"
+    accessedAt: "2026-12-21"
+  - label: "MillenVPN news: Retirement and addition of some OpenConnect servers (2026-12-02)"
+    url: "https://millenvpn.jp/news/2235"
+    accessedAt: "2026-12-21"
 ---
 
 MillenVPN is a VPN service that encrypts the traffic of smartphones and computers and lets users choose the country they connect through. It is run by AzPocket, Inc., the same company behind the hosting service [mixhost](/en/articles/mixhost) dissected on this site, and the official site's footer links to mixhost as well. When choosing a VPN, which country's laws the operator works under is itself part of the product (see also the [Proton](/en/articles/proton) dissection). In the FAQ on its pricing page, MillenVPN describes itself as a service that complies with Japanese law and has filed a notification with the Ministry of Internal Affairs and Communications, and says it is "fundamentally different from the many VPN operators based offshore." It is a VPN that puts being a Japanese company at the center of the product.
@@ -180,6 +189,10 @@ According to the company profile (as of 2026-10-13), AzPocket, Inc. was founded 
 
 :::fact
 According to the pricing page (checked 2026-10-13), the 2-year subscription plan costs 360 yen a month (396 yen with tax) for the first term and the 1-year plan 540 yen (594 yen with tax), labeled "62% off the first term" and "43% off the first term," and both renew at 950 yen a month before tax. The monthly figures are per-month equivalents of paying for the whole term up front; contracts renew automatically and the discount applies to the first term only. One-time plans cost 638 yen for 7 days, 1,078 yen for 15 days and 1,738 yen for 30 days (all tax included) and end automatically when the period is over. The static IP option costs from 396 yen a month (tax included) per address — the effective monthly rate for a long contract paid up front; the monthly rate varies with the contract period, and the first charge is prorated to the main contract's remaining term. It requires a subscription plan and offers five regions: Tokyo, London, Paris, Frankfurt and Kansas City. Dedicated servers for businesses come in six plans from Solo (from 2,310 yen a month, tax included) to Enterprise (from 26,400 yen), shown as the monthly price when the longest term is paid up front, with contracts from 12 months and 1 to 160 accounts. No plan limits the number of devices, and the 30-day money-back guarantee applies only to subscription plans. Payment is by credit card (VISA, MasterCard, JCB, American Express, Diners Club, Discover), with PayPal and bank transfer available only for payments in Japanese yen. The home page says customers can use more than 2,000 VPN servers in over 140 locations worldwide.
+:::
+
+:::fact
+The prices and plans on the pricing page, checked the same day, are unchanged since October. According to the news list (checked 2026-12-21), MillenVPN made two-step verification mandatory for signing in to the member page from December 1, 2026 (including users who have already set it up and users whose account remains after cancelling; VPN connections are not affected), and on November 26 started installing security updates automatically every morning at around 6:00 to 7:00 on the MillenVPN Native, Native OpenConnect and dedicated servers (updates that need a restart briefly drop VPN connections; the servers for the MillenVPN app are excluded). It announced OpenConnect server changes in November and December; the December 2 notice added Japan/Osaka #7 on November 26 and retired Osaka #3 on December 16.
 :::
 
 :::pull

@@ -6,8 +6,8 @@ lead: "MillenVPNのトップページには、「日本の法令に基づくク�
 category: consumer-app
 tags: [vpn, privacy, security, subscription, small-business]
 publishedAt: "2026-10-13"
-updatedAt: "2026-10-13"
-lastVerified: "2026-10-13"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://millenvpn.jp/"
 # Affiliate link placeholder: MillenVPN distributes its ads through the A8.net affiliate network
 # (https://millenvpn.jp/affiliate/, checked 2026-10-13: register with A8.net, search for MillenVPN and
@@ -81,7 +81,7 @@ sources:
     accessedAt: "2026-10-13"
   - label: "MillenVPN公式: ご利用料金（サブスクプラン・ワンタイムプラン・固定IPオプション・よくある質問）"
     url: "https://millenvpn.jp/pricing/"
-    accessedAt: "2026-10-13"
+    accessedAt: "2026-12-21"
   - label: "MillenVPN公式: MillenVPN専用サーバー"
     url: "https://millenvpn.jp/dedicated/"
     accessedAt: "2026-10-13"
@@ -166,6 +166,15 @@ sources:
   - label: "WLVPN: ホーム（ホワイトラベルVPNのOEMプログラム）"
     url: "https://wlvpn.com/"
     accessedAt: "2026-10-13"
+  - label: "MillenVPN お知らせ: マイページにおける二段階認証の設定必須化（2026-11-04）"
+    url: "https://millenvpn.jp/news/2213"
+    accessedAt: "2026-12-21"
+  - label: "MillenVPN お知らせ: サーバーの自動セキュリティアップデートについて（2026-11-26）"
+    url: "https://millenvpn.jp/news/2232"
+    accessedAt: "2026-12-21"
+  - label: "MillenVPN お知らせ: OpenConnect 一部サーバーの提供終了と増設（2026-12-02）"
+    url: "https://millenvpn.jp/news/2235"
+    accessedAt: "2026-12-21"
 ---
 
 MillenVPNは、スマートフォンやパソコンの通信を暗号化し、接続先の国を選べるVPNサービスだ。運営するのは、当サイトが解剖したレンタルサーバー[mixhost](/ja/articles/mixhost)と同じアズポケット株式会社で、公式サイトのフッターにもmixhostへのリンクが並ぶ。VPNを選ぶとき、運営会社がどこの国のどんな法律の下にいるかは、それ自体が商品の一部になる（[Proton](/ja/articles/proton)の解剖も参照）。MillenVPNは料金ページのよくある質問で、自らを日本の法令を守り総務省への届出も済ませたサービスだと説明し、「多くのオフショア拠点に存在するVPN業者とは根本的に異なります」と書く。日本の会社であること自体を、商品の中心に置いたVPNだ。
@@ -180,6 +189,10 @@ MillenVPNの契約は、1つで3つの接続方法を使い分けられる作り
 
 :::fact
 料金のページ（2026-10-13確認）によれば、サブスクプランの2年プランは初回の月額が360円（税込396円）、1年プランは540円（税込594円）で、それぞれ「初回62％OFF」「初回43％OFF」と書かれ、更新時はどちらも月950円（税別）になる。表示の月額は契約期間分を一括で払ったときの1か月あたりの額で、契約は自動更新、割引は初回だけだ。ワンタイムプランは7日間638円、15日間1,078円、30日間1,738円（いずれも税込）で、期間が過ぎると自動で終わる。固定IPオプションは1つにつき月396円（税込）から（長期契約を一括払いしたときの実質月額で、契約期間によって月あたりの額は変わり、初回は主契約の残り期間に応じた日割り）で、サブスクプランの契約が前提になり、リージョンは東京、ロンドン、パリ、フランクフルト、カンザスシティの5つ。法人向けの専用サーバーは、ソロ（月2,310円〜・税込）からエンタープライズ（月26,400円〜）までの6プランで、表示は最長の契約期間で一括払いしたときの月額、契約は12か月から、アカウント数は1から160まで。どのプランも端末の台数に制限はなく、30日間の返金保証はサブスクプランにだけ付く。支払いはクレジットカード（VISA、MasterCard、JCB、American Express、Diners Club、Discover）で、PayPalと銀行振込は日本円の支払いに限って使える。トップページは、世界140か所以上に置いた2,000台以上のVPNサーバーを使えると書く。
+:::
+
+:::fact
+同じ日に確認した料金ページの価格とプランは10月から変わっていない。お知らせの一覧（2026-12-21確認）によれば、MillenVPNは2026年12月1日から、マイページへのログインに二段階認証を必須にし（設定済みの人と、解約済みでアカウントが残る人も対象。VPNの接続には影響しない）、11月26日には、MillenVPN NativeとNative OpenConnectと専用サーバーにセキュリティアップデートを毎朝6〜7時ごろ自動で入れるようにした（再起動が要る更新では、VPNの接続が一時的に切れる。MillenVPNアプリ向けのサーバーは対象外）。OpenConnectのサーバーは11月と12月に入れ替えを告知し、12月2日のお知らせでは日本／大阪 #7を11月26日に増やし、大阪 #3を12月16日に終えた。
 :::
 
 :::pull
