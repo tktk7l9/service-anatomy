@@ -6,8 +6,8 @@ lead: "Perplexity's own documentation states it bills third-party models \"at ea
 category: ai-tool
 tags: [ai-search, answer-engine, llm-routing, api, publisher-licensing]
 publishedAt: "2026-07-23"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.perplexity.ai/"
 vendor: "Perplexity AI, Inc."
 origin: "US"
@@ -15,19 +15,19 @@ heroTheme: "perplexity"
 scores: { product: 4.0, ux: 4.0, tech: 3.5, business: 3.0 }
 techStack:
   - layer: "In-house search models"
-    name: "Sonar (model family: Sonar / Sonar Pro / Sonar Reasoning Pro / Sonar Deep Research)"
+    name: "Sonar (perplexity/sonar, served through the Agent API)"
     confidence: confirmed
-    evidence: "Verified on Perplexity's official API documentation that a purpose-segmented model lineup is listed, from the lightweight search model Sonar through reasoning-focused Sonar Reasoning Pro to Sonar Deep Research for exhaustive research (re-verified 2026-09-28). The same page carries a notice that Sonar Chat Completions is now the Agent API and that Sonar will be supported until September 27, 2026"
+    evidence: "The model list in Perplexity's official API documentation (late-October 2026 version, checked 2026-12-21) shows perplexity/sonar as its in-house model alongside third-party models. When checked on 2026-09-28, it listed four tiers (Sonar / Sonar Pro / Sonar Reasoning Pro / Sonar Deep Research) and a notice that Sonar Chat Completions is now the Agent API and that Sonar would be supported until September 27, 2026; the late-October version consolidates the list into the Agent API and the notice is gone"
     evidenceUrl: "https://docs.perplexity.ai/getting-started/models"
   - layer: "Third-party model routing"
     name: "OpenAI / Anthropic / Google / xAI (multi-LLM routing)"
     confidence: confirmed
-    evidence: "Perplexity's official API documentation states the Agent API provides third-party models from OpenAI, Anthropic, Google, xAI, Z.AI, Moonshot AI, and NVIDIA with transparent, token-based pricing at each model's published rates (verified 2026-09-28)"
+    evidence: "Perplexity's official API documentation states the Agent API provides third-party models from OpenAI, Anthropic, Google, xAI, Z.AI, Moonshot AI, and NVIDIA with transparent, token-based pricing at each model's published rates (re-verified 2026-12-21)"
     evidenceUrl: "https://docs.perplexity.ai/getting-started/pricing"
   - layer: "Routed models (built by Google)"
-    name: "Gemini (3.1 Pro / 3.8 Flash, etc.)"
+    name: "Gemini (4 Argon / 3.8 Flash, etc.)"
     confidence: confirmed
-    evidence: "Verified on the Agent API model list in Perplexity's official API documentation that eight Google Gemini models, including google/gemini-3.1-pro-preview and google/gemini-3.8-flash, are listed with per-token rates (2026-09-28)"
+    evidence: "The Agent API model list in Perplexity's official API documentation (late-October 2026 version, checked 2026-12-21) lists four Google Gemini models with per-token rates: google/gemini-4-argon, google/gemini-3.6-flash, 3.7-flash, and 3.8-flash (eight, including gemini-3.1-pro-preview, when checked on 2026-09-28)"
     evidenceUrl: "https://docs.perplexity.ai/docs/agent-api/models"
   - layer: "Cloud infrastructure"
     name: "AWS (Amazon Bedrock / Amazon SageMaker)"
@@ -45,24 +45,27 @@ techStack:
   - layer: "API billing model"
     name: "Search API ($5.00 per 1,000 requests, plus metered tool calls)"
     confidence: confirmed
-    evidence: "Perplexity's official API documentation states the Search API is billed at $5.00 per 1,000 requests independent of tokens ($1.00 with Fast Search), and tool calls are billed per invocation: web_search $0.0025, fetch_url $0.0005, people_search and finance_search $0.005 (verified 2026-09-28)"
+    evidence: "Perplexity's official API documentation states the Search API is billed at $5.00 per 1,000 requests independent of tokens ($1.00 with Fast Search), and tool calls are billed per invocation: web_search $0.0025, fetch_url $0.0005, people_search and finance_search $0.005 (re-verified 2026-12-21). image_search ($0.0025 per call) and sandbox ($0.03 per session) have since been added"
     evidenceUrl: "https://docs.perplexity.ai/getting-started/pricing"
 sources:
   - label: "Perplexity official API documentation: Models (the Sonar model family lineup)"
     url: "https://docs.perplexity.ai/getting-started/models"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Perplexity official API documentation: Pricing (Agent API/Search API/tool-call fee structure)"
     url: "https://docs.perplexity.ai/getting-started/pricing"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Perplexity official API documentation: Agent API Models (routed models and their rates)"
     url: "https://docs.perplexity.ai/docs/agent-api/models"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "AWS official case study: Perplexity (built on AWS, Claude offered through Amazon Bedrock)"
     url: "https://aws.amazon.com/solutions/case-studies/perplexity-bedrock-case-study/"
     accessedAt: "2026-09-28"
   - label: "Google official: Gemini API pricing (used to cross-check the rates Perplexity lists)"
     url: "https://ai.google.dev/gemini-api/docs/pricing"
     accessedAt: "2026-09-28"
+  - label: "TechCrunch: Perplexity raises at $35B valuation with participation from Nvidia (2026-12-14)"
+    url: "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+    accessedAt: "2026-12-21"
   - label: "Wikipedia: Perplexity AI (founding history, funding trajectory, Comet browser, the Microsoft cloud agreement, publisher copyright disputes aggregated)"
     url: "https://en.wikipedia.org/wiki/Perplexity_AI"
     accessedAt: "2026-09-28"
@@ -73,7 +76,7 @@ sources:
 Perplexity is the AI search engine founded in August 2022 by Aravind Srinivas and three co-founders, launching its search service on December 7 that year. Rather than returning a list of links like a traditional search engine, it positions itself as an "answer engine" that generates a cited summary answer on the spot.
 
 :::fact
-Per aggregated Wikipedia reporting, funding began with a $26 million Series A in April 2023, passed a $1 billion valuation by April 2024, jumped to $14 billion in June 2025, $20 billion that September, and reached $21.21 billion (Series E-6) in early 2026. Major investors include Jeff Bezos, Nvidia, and Databricks. Per Perplexity's official API documentation, alongside its in-house search-focused "Sonar" model family — from the lightweight Sonar through reasoning-focused Sonar Reasoning Pro to Sonar Deep Research for exhaustive research — it provides third-party models from OpenAI, Anthropic, Google, xAI, Z.AI, Moonshot AI, and NVIDIA via the Agent API with transparent, token-based pricing at each model's published rates (verified September 28, 2026; the first edition of this article described this as "no markup").
+Per aggregated Wikipedia reporting, funding began with a $26 million Series A in April 2023, passed a $1 billion valuation by April 2024, jumped to $14 billion in June 2025, $20 billion that September, and reached $21.21 billion (Series E-6) in early 2026. Per TechCrunch, on December 14, 2026, CEO Srinivas said on LinkedIn that Perplexity had raised new funding, with Nvidia participating, at a $35 billion valuation (the amount was not disclosed); he said enterprise accounts for 48% of revenue. Major investors include Jeff Bezos, Nvidia, and Databricks. Per Perplexity's official API documentation, alongside its in-house search-focused "Sonar" model it provides third-party models from OpenAI, Anthropic, Google, xAI, Z.AI, Moonshot AI, and NVIDIA via the Agent API with transparent, token-based pricing at each model's published rates (re-verified December 21, 2026; the first edition of this article described this as "no markup").
 :::
 
 :::pull
@@ -96,7 +99,7 @@ Perplexity's UX puts a cited answer, not a list of search results, at the center
 ::techstack
 
 :::fact
-Per Perplexity's official API documentation, its in-house "Sonar" search model family spans four tiers: the lightweight, fact-lookup-focused Sonar; Sonar Pro for more complex queries; Sonar Reasoning Pro, focused on chain-of-thought reasoning; and Sonar Deep Research for exhaustive investigation. The same documentation carries a notice that Sonar Chat Completions is now the Agent API and that Sonar will be supported until September 27, 2026. The Agent API states that third-party models from OpenAI, Anthropic, Google, xAI, Z.AI, Moonshot AI, and NVIDIA are available at each model's published rates. When we cross-checked on September 28, 2026, the listed rates for Gemini 3.1 Pro and Gemini 3.8 Flash matched Google's official Gemini API pricing. Billing runs on the Search API at $5.00 per 1,000 requests independent of tokens, with tool calls billed per invocation: web search (web_search) at $0.0025, URL fetch (fetch_url) at $0.0005, and people search and finance search at $0.005. On compute, AWS's official case study states that Perplexity is built on AWS and offers Claude through Amazon Bedrock. Per aggregated Wikipedia reporting (press-based), Perplexity also signed a three-year, $750 million agreement with Microsoft in January 2026 to use Azure, with AWS remaining its main cloud provider.
+When we checked on September 28, 2026, Perplexity's in-house "Sonar" search model family spanned four tiers: the lightweight, fact-lookup-focused Sonar; Sonar Pro for more complex queries; Sonar Reasoning Pro, focused on chain-of-thought reasoning; and Sonar Deep Research for exhaustive investigation, and the official documentation carried a notice that Sonar Chat Completions is now the Agent API and that Sonar would be supported until September 27, 2026. The late-October 2026 version (checked December 21) consolidates the model list into the Agent API, where perplexity/sonar ($0.25 input / $2.50 output per million tokens) appears as the in-house model alongside third-party ones. The Agent API states that third-party models from OpenAI, Anthropic, Google, xAI, Z.AI, Moonshot AI, and NVIDIA are available at each model's published rates. When we cross-checked on September 28, 2026, the listed rates for Gemini 3.1 Pro and Gemini 3.8 Flash matched Google's official Gemini API pricing. In the late-October version, the Gemini lineup has changed to four models: 4 Argon (introductory pricing through November 30, 2026) and 3.6/3.7/3.8 Flash. Billing runs on the Search API at $5.00 per 1,000 requests independent of tokens, with tool calls billed per invocation: web search (web_search) at $0.0025, URL fetch (fetch_url) at $0.0005, people search and finance search at $0.005, image search (image_search) at $0.0025, and a code sandbox (sandbox) at $0.03 per session. On compute, AWS's official case study states that Perplexity is built on AWS and offers Claude through Amazon Bedrock. Per aggregated Wikipedia reporting (press-based), Perplexity also signed a three-year, $750 million agreement with Microsoft in January 2026 to use Azure, with AWS remaining its main cloud provider.
 :::
 
 :::guess
@@ -112,7 +115,7 @@ Per aggregated Wikipedia reporting, Perplexity announced in July 2024 an initiat
 :::
 
 :::guess
-Not taking a margin on model usage while monetizing through search infrastructure fees implies a revenue structure that assumes continued free access to news content as its "raw material." The July 2024 revenue-sharing program looks like a response to that assumption starting to break down, but with copyright claims from multiple news organizations still ongoing, the scope and terms of any revenue-sharing arrangement could ultimately force a rework of Perplexity's cost structure itself. Behind a valuation that jumped from $1 billion in 2024 to $21.2 billion in early 2026, how this copyright dispute resolves remains an unsettled variable in whether the business is sustainable long-term.
+Not taking a margin on model usage while monetizing through search infrastructure fees implies a revenue structure that assumes continued free access to news content as its "raw material." The July 2024 revenue-sharing program looks like a response to that assumption starting to break down, but with copyright claims from multiple news organizations still ongoing, the scope and terms of any revenue-sharing arrangement could ultimately force a rework of Perplexity's cost structure itself. Behind a valuation that jumped from $1 billion in 2024 to $35 billion in December 2026, how this copyright dispute resolves remains an unsettled variable in whether the business is sustainable long-term.
 :::
 
 No margin on the model, revenue from usage-based search infrastructure fees instead. It sells answers without producing the content those answers are built from. What this dissection of Perplexity reveals is a company betting everything on how information is gathered and shaped — growing fast while carrying an unresolved friction with the news organizations underneath it.
