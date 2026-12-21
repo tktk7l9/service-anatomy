@@ -5,7 +5,7 @@ lead: "Perplexity is an \"answer engine\" challenging the very reason Google Sea
 slugA: "perplexity"
 slugB: "gemini"
 publishedAt: "2026-07-23"
-updatedAt: "2026-09-28"
+updatedAt: "2026-12-21"
 lastVerified: "2026-09-28"
 sources:
   - label: "Perplexity official API documentation: Pricing (Agent API provides models from Google and others at each model's published rates)"
@@ -30,7 +30,7 @@ sources:
 ## Selling the model of the company you're trying to break
 
 :::fact
-Per the [Perplexity](/en/articles/perplexity) dissection, its official API documentation states the Agent API provides third-party models from OpenAI, Anthropic, Google, xAI, and others at each model's published rates. Its model list includes eight Google models, such as Gemini 3.1 Pro and Gemini 3.8 Flash (verified September 28, 2026). Per the [Gemini](/en/articles/gemini) dissection, Google publishes its own model lineup — Gemini 3.8 Flash, Gemini 3.1 Pro, and more — on Google DeepMind's official page.
+Per the [Perplexity](/en/articles/perplexity) dissection, its official API documentation states the Agent API provides third-party models from OpenAI, Anthropic, Google, xAI, and others at each model's published rates. Its model list includes eight Google models, such as Gemini 3.1 Pro and Gemini 3.8 Flash (verified September 28, 2026). Per the [Gemini](/en/articles/gemini) dissection, Google publishes its own model lineup — Gemini 4 Carbon, Neon, Hydrogen, and more — on Google DeepMind's official page (checked December 21, 2026; on September 28 it listed Gemini 3.8 Flash, Gemini 3.1 Pro, and more).
 :::
 
 A Perplexity user comes to Perplexity precisely to reach information without going through Google Search. And yet, underneath the answer it generates, that same user can choose to run the query on a model Google itself built. Rivalry and dependency coexist inside the same product.

@@ -5,7 +5,7 @@ lead: "PerplexityはGoogle検索の存在意義そのものに挑む「答えエ
 slugA: "perplexity"
 slugB: "gemini"
 publishedAt: "2026-07-23"
-updatedAt: "2026-09-28"
+updatedAt: "2026-12-21"
 lastVerified: "2026-09-28"
 sources:
   - label: "Perplexity公式APIドキュメント: Pricing（Agent APIがGoogle等のモデルを各モデルの公表料金で提供）"
@@ -30,7 +30,7 @@ sources:
 ## 壊しにいく相手のモデルを、自社製品として売る
 
 :::fact
-[Perplexity](/ja/articles/perplexity)の記事によれば、公式APIドキュメントにはAgent APIがOpenAI・Anthropic・Google・xAI等のサードパーティモデルを、各モデルの公表料金で提供すると明記されている。モデル一覧には、Gemini 3.1 ProやGemini 3.8 FlashなどGoogleのモデル8種が並ぶ（2026年9月28日確認）。[Gemini](/ja/articles/gemini)の記事によれば、GoogleはGemini 3.8 Flash・Gemini 3.1 Pro等の自社モデル群を、Google DeepMindの公式ページで公開している。
+[Perplexity](/ja/articles/perplexity)の記事によれば、公式APIドキュメントにはAgent APIがOpenAI・Anthropic・Google・xAI等のサードパーティモデルを、各モデルの公表料金で提供すると明記されている。モデル一覧には、Gemini 3.1 ProやGemini 3.8 FlashなどGoogleのモデル8種が並ぶ（2026年9月28日確認）。[Gemini](/ja/articles/gemini)の記事によれば、GoogleはGemini 4 Carbon・Neon・Hydrogen等の自社モデル群を、Google DeepMindの公式ページで公開している（2026年12月21日確認。9月28日時点はGemini 3.8 Flash・Gemini 3.1 Pro等）。
 :::
 
 Perplexityのユーザーは、Google検索を経由せずに情報へたどり着くためにPerplexityを使う。それでいて、その回答生成の裏側では、Googleが作ったモデル自体を選んで使うことができる。競合関係と依存関係が、同じ製品の中で同居している。
