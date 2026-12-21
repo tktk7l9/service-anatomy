@@ -6,8 +6,8 @@ lead: "'Rails doesn't scale' has been conventional wisdom for years. Shopify has
 category: saas
 tags: [e-commerce, ruby-on-rails, saas, google-cloud, open-source]
 publishedAt: "2026-07-20"
-updatedAt: "2026-11-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.shopify.com/"
 affiliate:
   url: "https://shopify.pxf.io/YVmxNP"
@@ -56,6 +56,12 @@ sources:
   - label: "Shopify IR: Q4 and full-year 2025 results press release with financial statements (2026-02-11)"
     url: "https://s27.q4cdn.com/572064924/files/doc_financials/2025/q4/Shopify_Investor_Press_Release_Q4-25_FINAL.pdf"
     accessedAt: "2026-11-03"
+  - label: "Shopify IR: Q3 2026 results press release (2026-11-03)"
+    url: "https://shopifyinvestors.gcs-web.com/static-files/74ea8718-1da4-43f3-9962-7187b25a79cc"
+    accessedAt: "2026-12-21"
+  - label: "Shopify news: merchants power $18.1 billion in BFCM 2026 sales (2026-12-01)"
+    url: "https://shopify.com/news/bfcm-data-2026"
+    accessedAt: "2026-12-21"
   - label: "Shopify official: transfer of U.S. listing from the NYSE to Nasdaq; no change to TSX listing (2025-03-18)"
     url: "https://www.shopify.com/news/shopify-to-transfer-u-s-stock-exchange-listing-to-nasdaq-no-change-to-tsx-listing"
     accessedAt: "2026-10-02"
@@ -78,6 +84,10 @@ Per its Q4 and full-year 2025 results release (with financial statements), platf
 :::
 
 :::fact
+Per its Q3 2026 results release on November 3, 2026, GMV for July–September 2026 was $119.1 billion (up 29% year over year), total revenue $3.74 billion (up 32%), operating income $568 million (up 66%), and free cash flow $816 million, a 22% margin (18% a year earlier). It expects fourth-quarter revenue to grow at a "low-thirties percentage rate."
+:::
+
+:::fact
 Per Shopify's official announcement (March 18, 2025), the company voluntarily transferred its US listing from the NYSE to Nasdaq, beginning to trade on Nasdaq on March 31, 2025. Its Toronto Stock Exchange listing is unchanged, and the ticker is "SHOP" on both.
 :::
 
@@ -95,7 +105,7 @@ Shopify's UX is designed around the merchant — a non-engineer decision-maker �
 
 - **Theme and app ecosystems lower the barrier to entry.** Thousands of themes and apps extend functionality without writing code, letting solo entrepreneurs and large enterprises operate from the same admin panel.
 - **Technical investment concentrates on checkout optimization.** Payment abandonment maps directly to e-commerce revenue, so Shopify treats the checkout experience itself as core competitive advantage.
-- **BFCM (Black Friday/Cyber Monday) — an annual stress test — builds UX trust.** Per the official blog, 2024's BFCM processed 57.3 petabytes of data and 10.5 trillion database queries, peaking at 284 million requests per minute at the edge, with 12 terabytes per minute flowing on Black Friday alone. Absorbing that scale without buckling is itself the biggest reassurance for merchants.
+- **BFCM (Black Friday/Cyber Monday) — an annual stress test — builds UX trust.** Per the official blog, 2024's BFCM processed 57.3 petabytes of data and 10.5 trillion database queries, peaking at 284 million requests per minute at the edge, with 12 terabytes per minute flowing on Black Friday alone. For BFCM 2026, Shopify's official announcement (December 1, 2026) put merchant sales at $18.1 billion (up 24% year over year); over the weekend it handled 117 petabytes of data, 20.8 trillion database queries and 3.5 trillion database writes, and 3.6 trillion edge requests, with the edge peaking at 13.1 million requests per second. Absorbing that scale without buckling is itself the biggest reassurance for merchants.
 - **Admin complexity is a trade-off with scale.** As features accumulate, smaller merchants sometimes find the interface over-equipped for their needs — balancing simplicity with extensibility remains an ongoing challenge.
 
 Correction (September 28, 2026). The first version's article description said Shopify handles "trillions of database queries in a single Black Friday," which was incorrect. The official blog's 10.5 trillion queries covers the entire 2024 BFCM period; the figure it gives for Black Friday alone is 12 terabytes of data per minute.
@@ -119,7 +129,7 @@ Correction (September 28, 2026). The first version said preparation for BFCM too
 Shopify's revenue combines flat monthly subscriptions with usage-based fees tied to merchant transaction volume.
 
 :::fact
-Per its results release, of the $11.6 billion in total 2025 revenue, Merchant Solutions (payment processing fees, lending, referrals, advertising, and more) accounted for the majority at $8.8 billion, growing 35% year over year — outpacing the company's overall growth rate. GMV reached $378.4 billion, up 29%.
+Per its results release, of the $11.6 billion in total 2025 revenue, Merchant Solutions (payment processing fees, lending, referrals, advertising, and more) accounted for the majority at $8.8 billion, growing 35% year over year — outpacing the company's overall growth rate. GMV reached $378.4 billion, up 29%. In Q3 2026, Merchant Solutions revenue again outpaced the rest at $2.91 billion (up 35% year over year), against $836 million in Subscription Solutions revenue (up 20%).
 :::
 
 :::guess
