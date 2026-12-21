@@ -5,24 +5,24 @@ lead: "TikTok and CapCut are two apps made by the same company. Yet when first p
 slugA: "tiktok"
 slugB: "capcut"
 publishedAt: "2026-07-23"
-updatedAt: "2026-09-28"
+updatedAt: "2026-12-21"
 lastVerified: "2026-09-28"
 sources:
   - label: "ByteDance official: company overview (product lineup including TikTok, CapCut, TikTok Shop)"
     url: "https://www.bytedance.com/en/"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "TikTok USDS Joint Venture official site (the US-dedicated joint venture's role)"
     url: "https://usdsjv.tiktok.com/"
     accessedAt: "2026-09-28"
   - label: "Wikipedia: TikTok (2025 US restructuring framework and ownership stakes aggregated)"
     url: "https://en.wikipedia.org/wiki/TikTok"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "Wikipedia: CapCut (international rollout history, January 2025 US-related actions aggregated)"
     url: "https://en.wikipedia.org/wiki/CapCut"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "TikTok official newsroom: announcement of TikTok USDS Joint Venture LLC (safeguards also cover CapCut and Lemon8; Oracle cloud environment)"
     url: "https://newsroom.tiktok.com/announcement-from-the-new-tiktok-usds-joint-venture-llc"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-21"
   - label: "TikTok USDS Joint Venture official site: About (states all applications operate within Oracle's environment)"
     url: "https://usdsjv.tiktok.com/about"
     accessedAt: "2026-09-28"
@@ -33,7 +33,7 @@ sources:
 ## What the mechanical comparison misses: the parent company itself
 
 :::fact
-The [TikTok](/en/articles/tiktok) dissection's techStack records "TikTok Ltd.（ByteDance子会社）," and the [CapCut](/en/articles/capcut) dissection's records "CapCut（ByteDance子会社）." ByteDance's official product listing shows TikTok, CapCut, and TikTok Shop all listed side by side as its own products.
+The [TikTok](/en/articles/tiktok) dissection's techStack records "TikTok Ltd.（ByteDance子会社）," and the [CapCut](/en/articles/capcut) dissection's records "CapCut（ByteDance子会社）." When this site checked on September 28, 2026, ByteDance's official product listing showed TikTok, CapCut, and TikTok Shop side by side as its own products. The home page of the official site fetched on December 21, 2026 names no individual products, but the joint venture announcement in TikTok's official newsroom (January 23, 2026) includes CapCut and Lemon8 within the safeguards.
 :::
 
 Both articles write "ByteDance" as a parenthetical annotation, and this site's mechanical comparison (techOverlap) doesn't treat text inside parentheses as a technology token. The result: the single most obvious thing TikTok and CapCut share — having the same parent — never shows up in the comparison output. The shared-technology column lists two items, "TikTok USDS Joint Venture LLC" and "Oracle Cloud," both limited to the US business. ByteDance's name isn't there.
