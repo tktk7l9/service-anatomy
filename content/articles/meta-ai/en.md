@@ -6,8 +6,8 @@ lead: "Meta gives away its conversational assistant, Meta AI, and has published 
 category: ai-tool
 tags: [ai-assistant, ai-agent, llm, open-source, advertising]
 publishedAt: "2026-10-01"
-updatedAt: "2026-11-03"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://ai.meta.com/"
 vendor: "Meta Platforms, Inc."
 origin: "US"
@@ -132,6 +132,12 @@ sources:
   - label: "Meta Investor Relations: Form 10-Q (quarter ended June 30, 2026)"
     url: "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001326801/abad2059-196d-46e3-8534-cab5756a1926.pdf"
     accessedAt: "2026-11-03"
+  - label: "Meta IR: Meta Reports Third Quarter 2026 Results (2026-10-21)"
+    url: "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
+    accessedAt: "2026-12-21"
+  - label: "ClickOrlando: Meta Q3 revenue tops estimates and Zuckerberg says Muse accounts have topped 10 million (2026-10-21)"
+    url: "https://www.clickorlando.com/business/2026/10/21/meta-q3-revenue-tops-estimates-and-zuckerberg-says-muse-accounts-have-topped-10-million/"
+    accessedAt: "2026-12-21"
 ---
 
 ## Service overview
@@ -194,6 +200,10 @@ This is the core question. Start with how revenue breaks down today.
 
 :::fact
 According to the earnings press release for the second quarter of 2026 (April-June), revenue was $60.801 billion, up 28% year over year. Of that, advertising was $59.363 billion, Family of Apps "other revenue" was $1.007 billion, and Reality Labs was $431 million. By this article's calculation, advertising is about 98% of revenue. Ad impressions rose 14% year over year and the average price per ad rose 12%. Capital expenditures (including principal payments on finance leases) were $31.08 billion in the quarter, and the full-year 2026 outlook is $130-145 billion. Operating margin was 31% (43% a year earlier) and free cash flow was $784 million.
+:::
+
+:::fact
+According to the press release for the following third quarter (July to September, released 2026-10-21), revenue was $64.60 billion (up 26% year on year), of which advertising was $63.06 billion, other revenue $1.10 billion and Reality Labs $443 million. Ad impressions rose 10% and the average price per ad 14%. Capital expenditures were $34.91 billion in the quarter, and the full-year 2026 outlook was narrowed to $135-145 billion. Operating margin was 20%, including a $9.89 billion charge tied to the August settlement with state attorneys general. For 2027 Meta gives no full-year revenue outlook, but says it will keep investing aggressively in the core business and AI and narrow Reality Labs losses to around $15 billion. According to same-day reporting, Zuckerberg told analysts that Muse, launched in August, had passed 10 million accounts in the U.S. and Canada, that about 25% of them use it on any given day, and that Meta aims to improve its compute cost efficiency more than tenfold over the next year so that Muse can be profitable once its revenue lines are at scale.
 :::
 
 :::fact
