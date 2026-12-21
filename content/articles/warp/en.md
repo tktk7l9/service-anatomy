@@ -6,8 +6,8 @@ lead: "\"A terminal shouldn't need a login.\" That has been a recurring criticis
 category: dev-tool
 tags: [ai, terminal, rust, open-source, coding-agent]
 publishedAt: "2026-10-01"
-updatedAt: "2026-10-02"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://www.warp.dev/"
 vendor: "Denver Technologies, Inc. (d/b/a Warp.dev)"
 origin: "US"
@@ -182,6 +182,9 @@ sources:
   - label: "Ghostty: Financial Support (fiscal sponsorship by Hack Club)"
     url: "https://ghostty.org/docs/sponsor"
     accessedAt: "2026-10-02"
+  - label: "Warp docs: 2026 changelog"
+    url: "https://docs.warp.dev/changelog/2026/"
+    accessedAt: "2026-12-21"
 ---
 
 A terminal is a tool developers open every day and almost never pay for. One ships with every operating system, and capable alternatives are available as open source. Warp raised venture money to build that unpaid-for tool, which is why it has redrawn the line between what is free and what is sold several times in five years. Following that line shows where developer tools are trying to earn money in the AI era.
@@ -214,6 +217,7 @@ We have not operated Warp hands-on for this article. What follows is an analysis
 - **It starts without a login.** Since November 22, 2024, Warp can be used without creating an account. According to the docs, the app must be online at first launch, when a user ID is created to meter AI usage; for logged-out use that ID is attached to an anonymous user account. After initial setup, the core terminal features work offline.
 - **It shows what leaves the machine.** The docs publish a table of every telemetry event, describe an in-app Network Log for inspecting traffic, and say "Help improve Warp" and crash reporting can be turned off under Settings > Privacy. The same page says that, unless a user opts out, Warp may collect product usage analytics and the AI interactions and console inputs that power its AI features, with secret redaction always applied to AI interactions. It says no AI interaction or console data is collected on Business and Enterprise plans.
 - **It works in other terminals too.** The Warp Agent CLI of August 2026 is the built-in agent split out as a standalone CLI; the blog says it runs in Ghostty, iTerm2, VS Code and the terminals built into the operating system.
+- **Other companies' agents share the same screen.** The official changelog for October to December 2026 lists support for Kiro CLI and Antigravity CLI, a change that shows MCP calls from Codex, Claude Code and Pi cloud agents in run transcripts, and a "Preview URLs" MCP for sharing apps running inside cloud agents. Many of the near-weekly updates were features for running other companies' agents rather than Warp's own.
 
 :::fact
 The position on login reversed within two and a half years of launch. In an official blog post dated February 22, 2024, founder Zach Lloyd wrote that login was needed for team features and for metering AI usage, and that he would not adopt "delayed login" — asking only when a cloud feature is used — because he believed it leads to a worse experience. In the same post he explained that no console data is sent to Warp's servers unless a user opts in to collaboration or device syncing, and that telemetry had been made optional in response to feedback. Then, on November 22, 2024, the official blog announced that the requirement was lifted, saying hundreds of developers had told the company that it kept them from using Warp.
