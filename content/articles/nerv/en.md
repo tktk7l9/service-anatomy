@@ -6,8 +6,8 @@ lead: "A disaster app named after Evangelion's fictional agency became one of Ja
 category: consumer-app
 tags: [ios, android, disaster, accessibility, websocket]
 publishedAt: "2026-07-16"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://nerv.app/"
 vendor: "Gehirn Inc. (wholly owned subsidiary of SAKURA internet)"
 origin: "JP"
@@ -45,7 +45,7 @@ techStack:
 sources:
   - label: "NERV Disaster Prevention official site"
     url: "https://nerv.app/"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-21"
   - label: "Wikipedia (ja): NERV Disaster Prevention app (history, dedicated line, supporters club)"
     url: "https://ja.wikipedia.org/wiki/%E7%89%B9%E5%8B%99%E6%A9%9F%E9%96%A2NERV%E9%98%B2%E7%81%BD%E3%82%A2%E3%83%97%E3%83%AA"
     accessedAt: "2026-09-28"
@@ -67,6 +67,12 @@ sources:
   - label: "Lumiarch (NTT East): how NERV Disaster Prevention approaches disaster information (2026-03)"
     url: "https://lumiarch.ntt-east.co.jp/articles/202603_disaster_information/"
     accessedAt: "2026-09-28"
+  - label: "Gehirn (PR TIMES): NERV Disaster Prevention Live starts 24-hour streaming on YouTube (2026-11-02)"
+    url: "https://prtimes.jp/main/html/rd/p/000000030.000046712.html"
+    accessedAt: "2026-12-21"
+  - label: "Impress Watch: NERV adds \"Disaster Prevention Live\", streaming disaster and weather information year-round (2026-11-02)"
+    url: "https://www.watch.impress.co.jp/docs/news/2153151.html"
+    accessedAt: "2026-12-21"
 ---
 
 In disaster information, a one-second delay can decide whether someone evacuates in time. Gehirn's NERV Disaster Prevention keeps shaving not just that second but the milliseconds inside it. Behind the playful anime-derived name sits what is probably Japan's most serious disaster-information infrastructure, wired directly to the meteorological data hub.
@@ -99,6 +105,10 @@ NERV's UX is reverse-engineered from a single question: does it reach the most v
 - **Accessibility designed by a person concerned.** Ishimori himself has color vision deficiency, and the fonts, palettes, and map expressions are built so that everyone can make a judgment. Disaster color schemes lean heavily on reds and yellows, so this consideration is a matter of practical life and death.
 - **A two-layer design for ordinary and emergency days.** In peacetime it works quietly as a weather app; in emergencies it turns into alert infrastructure. Daily utility secures install rates and notification permissions before the disaster — an answer to the structural problem of disaster apps.
 - **Trust as presentation.** The Evangelion-styled UI is not just for buzz: the perfectly consistent alert format, unchanged since the Twitter era, functions as trust — the format is the brand.
+
+:::fact
+On November 2, 2026, Gehirn added a channel beyond the app and social media: "NERV Disaster Prevention Live," a 24-hour YouTube stream (per Gehirn's announcement). Normally it loops nationwide weather warnings and advisories, rain radar, typhoon information and more; when an earthquake early warning or earthquake report is issued, it interrupts the display and announces it by voice, and while tsunami warnings are in effect it stays fixed on tsunami information. The announcement notes that, as a live stream, the display can lag the official release by a few seconds, and asks viewers to use it alongside emergency alert messages and app push notifications rather than relying on it for early warnings. Gehirn calls it a research and experimental effort; showing it to third parties in shops or on the street requires permission, and corporate signage use is handled separately as a paid service.
+:::
 
 ## Tech Stack
 
