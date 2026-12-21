@@ -6,8 +6,8 @@ lead: "2022年8月4日、メルカリの社内で「web-2」と呼ばれたPHP�
 category: consumer-app
 tags: [marketplace, c2c, fintech, go, kubernetes]
 publishedAt: "2026-07-21"
-updatedAt: "2026-10-06"
-lastVerified: "2026-10-06"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://jp.mercari.com/"
 vendor: "株式会社メルカリ"
 origin: "JP"
@@ -64,6 +64,9 @@ sources:
   - label: "メルカリ公式エンジニアリングブログ: Reducing Inter-Zone Egress Costs with Zone-Aware Routing in Mercari's Kubernetes Clusters（2023-10-30・GKE）"
     url: "https://engineering.mercari.com/en/blog/entry/20231027-reducing-inter-zone-egress-costs-with-zone-aware-routing-in-mercaris-kubernetes-clusters/"
     accessedAt: "2026-09-28"
+  - label: "Quartr: Mercari (4385) Q1 2027 earnings summary（2026-11-12）"
+    url: "https://quartr.com/events/mercari-inc-4385-q1-2027_o0BQ5HAO"
+    accessedAt: "2026-12-21"
 ---
 
 ## サービス解説
@@ -71,7 +74,7 @@ sources:
 メルカリは2013年開始のフリマアプリで、個人間（C2C）の中古品売買では日本最大のマーケットプレイスだ。スマホで撮って数十秒で出品できる手軽さと匿名配送の発明で、「家の不用品がお金になる」体験を大衆化した。現在は決済のメルペイ、クレジットカードのメルカード、米国事業を含むグループへ拡大している。
 
 :::fact
-2025年6月期の決算短信によれば、通期の売上収益は1,926億円（前年比2.8%増）、コア営業利益は275億円（同46%増）。国内フリマを中心とするMarketplaceのGMV（流通取引総額）は前年比4%増の1兆1,209億円。同期のIR資料（CEOと株主の対話）によれば、MAUは約2,300万人、2022年11月に発行を始めたメルカードは500万枚を超えた。2025年3月にはゴールドカードを追加し、米国事業は通期で黒字化した（セグメント利益約7億円）。続く2026年6月期の決算短信では、売上収益2,292億円（前年比19.0%増）、コア営業利益441億円（同60.2%増）といずれも過去最高を更新し、Marketplace GMVは前年比14.7%増の1兆2,856億円と二桁成長に戻った。
+2025年6月期の決算短信によれば、通期の売上収益は1,926億円（前年比2.8%増）、コア営業利益は275億円（同46%増）。国内フリマを中心とするMarketplaceのGMV（流通取引総額）は前年比4%増の1兆1,209億円。同期のIR資料（CEOと株主の対話）によれば、MAUは約2,300万人、2022年11月に発行を始めたメルカードは500万枚を超えた。2025年3月にはゴールドカードを追加し、米国事業は通期で黒字化した（セグメント利益約7億円）。続く2026年6月期の決算短信では、売上収益2,292億円（前年比19.0%増）、コア営業利益441億円（同60.2%増）といずれも過去最高を更新し、Marketplace GMVは前年比14.7%増の1兆2,856億円と二桁成長に戻った。2026年11月12日に発表された2027年6月期第1四半期（7〜9月）は、Quartrの決算まとめによれば売上収益630.5億円（前年同期比27.5%増）、コア営業利益150.1億円（同59.9%増）、親会社の所有者に帰属する四半期利益102.1億円（同104.6%増）で、通期の目標としてGMVの10〜15%増、Fintechのコア営業利益100億円以上、米国事業の黒字を掲げている。
 :::
 
 :::pull

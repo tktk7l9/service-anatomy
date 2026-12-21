@@ -6,8 +6,8 @@ lead: "On August 4, 2022, the PHP monolith known internally as web-2 was shut do
 category: consumer-app
 tags: [marketplace, c2c, fintech, go, kubernetes]
 publishedAt: "2026-07-21"
-updatedAt: "2026-10-06"
-lastVerified: "2026-10-06"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://jp.mercari.com/"
 vendor: "株式会社メルカリ"
 origin: "JP"
@@ -64,6 +64,9 @@ sources:
   - label: "Mercari official engineering blog: Reducing Inter-Zone Egress Costs with Zone-Aware Routing in Mercari's Kubernetes Clusters (2023-10-30, GKE)"
     url: "https://engineering.mercari.com/en/blog/entry/20231027-reducing-inter-zone-egress-costs-with-zone-aware-routing-in-mercaris-kubernetes-clusters/"
     accessedAt: "2026-09-28"
+  - label: "Quartr: Mercari (4385) Q1 2027 earnings summary (2026-11-12)"
+    url: "https://quartr.com/events/mercari-inc-4385-q1-2027_o0BQ5HAO"
+    accessedAt: "2026-12-21"
 ---
 
 ## Service overview
@@ -71,7 +74,7 @@ sources:
 Mercari, launched in 2013, is Japan's largest consumer-to-consumer marketplace for secondhand goods. Snap a photo and list in under a minute; ship without revealing your name or address. That combination made "your unused stuff becomes money" a mass-market experience. The group now spans Merpay (payments), Mercard (credit cards), and a US business.
 
 :::fact
-Per the earnings report for the fiscal year ending June 2025, full-year revenue was ¥192.6 billion (up 2.8% year over year) with core operating profit of ¥27.5 billion (up 46%). GMV of the Marketplace business, centered on the Japanese flea-market app, rose 4% to ¥1,120.9 billion. According to that year's IR material (the CEO and shareholder dialogue), monthly active users stood at about 23 million and Mercard, launched in November 2022, had surpassed five million cards issued. A gold tier was added in March 2025, and the US business turned profitable for the full year (segment profit of about ¥0.7 billion). In the following fiscal year ending June 2026, the earnings report shows revenue of ¥229.3 billion (up 19.0%) and core operating profit of ¥44.2 billion (up 60.2%), both record highs, with Marketplace GMV back to double-digit growth at ¥1,285.6 billion (up 14.7%).
+Per the earnings report for the fiscal year ending June 2025, full-year revenue was ¥192.6 billion (up 2.8% year over year) with core operating profit of ¥27.5 billion (up 46%). GMV of the Marketplace business, centered on the Japanese flea-market app, rose 4% to ¥1,120.9 billion. According to that year's IR material (the CEO and shareholder dialogue), monthly active users stood at about 23 million and Mercard, launched in November 2022, had surpassed five million cards issued. A gold tier was added in March 2025, and the US business turned profitable for the full year (segment profit of about ¥0.7 billion). In the following fiscal year ending June 2026, the earnings report shows revenue of ¥229.3 billion (up 19.0%) and core operating profit of ¥44.2 billion (up 60.2%), both record highs, with Marketplace GMV back to double-digit growth at ¥1,285.6 billion (up 14.7%). For Q1 of the fiscal year ending June 2027 (July to September), reported on November 12, 2026, a results summary by Quartr gives revenue of ¥63.05 billion (up 27.5% year on year), core operating profit of ¥15.01 billion (up 59.9%), and profit attributable to owners of the parent of ¥10.21 billion (up 104.6%); the full-year targets are GMV growth of 10-15%, Fintech core operating profit of at least ¥10 billion, and a profitable US business.
 :::
 
 :::pull
