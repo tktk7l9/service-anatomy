@@ -6,8 +6,8 @@ lead: "Every agile practitioner has heard of 'the Spotify model.' But Spotify it
 category: media
 tags: [music-streaming, cloud-migration, engineering-culture, subscription, audio]
 publishedAt: "2026-07-20"
-updatedAt: "2026-11-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://open.spotify.com/"
 vendor: "Spotify Technology S.A."
 origin: "SE"
@@ -53,6 +53,9 @@ sources:
   - label: "Spotify IR: Q2 2026 Update (shareholder deck, 2026-08-04)"
     url: "https://s29.q4cdn.com/175625835/files/doc_financials/2026/q2/Q2-2026-Shareholder-Deck-FINAL.pdf"
     accessedAt: "2026-11-03"
+  - label: "Spotify Newsroom: Spotify Reports Third Quarter 2026 Earnings (2026-10-22)"
+    url: "https://newsroom.spotify.com/2026-10-22/spotify-q3-2026-earnings/"
+    accessedAt: "2026-12-21"
   - label: "Spotify official engineering blog: incident report on the April 16, 2025 outage (2025-05-09 — Envoy Proxy at the perimeter)"
     url: "https://engineering.atspotify.com/2025/05/incident-report-spotify-outage-on-april-16-2025"
     accessedAt: "2026-09-28"
@@ -65,7 +68,7 @@ Squads, tribes, chapters, guilds — anyone in the agile world knows these four 
 Spotify is a Swedish music, podcast, and audiobook streaming service, founded in 2006 and now listed on the NYSE via American Depositary Shares.
 
 :::fact
-Per its Q4 2025 shareholder deck, Spotify ended 2025 with 751 million monthly active users (MAU) and 290 million Premium subscribers, with annual revenue of €17.19 billion (up 9.7% year over year) — of which Premium subscriber revenue was €15.35 billion, 89.3% of total revenue. By the end of June 2026, MAU had grown to 777 million and Premium subscribers to 300 million (Q2 2026 shareholder deck). "The Spotify model" traces back to a 2012 paper, "Scaling Agile @ Spotify," by Henrik Kniberg and Anders Ivarsson, who have since repeatedly explained it was only a snapshot of that moment, never intended as a generic framework.
+Per its Q4 2025 shareholder deck, Spotify ended 2025 with 751 million monthly active users (MAU) and 290 million Premium subscribers, with annual revenue of €17.19 billion (up 9.7% year over year) — of which Premium subscriber revenue was €15.35 billion, 89.3% of total revenue. By the end of June 2026, MAU had grown to 777 million and Premium subscribers to 300 million (Q2 2026 shareholder deck), and by the end of September to 788 million MAU (up 11% year over year) and 306 million subscribers (up 9%) (Q3 2026 results release). "The Spotify model" traces back to a 2012 paper, "Scaling Agile @ Spotify," by Henrik Kniberg and Anders Ivarsson, who have since repeatedly explained it was only a snapshot of that moment, never intended as a generic framework.
 :::
 
 :::pull
@@ -100,7 +103,7 @@ Moving from Kafka to Google Cloud Pub/Sub looks like a response to a specific de
 Spotify's revenue structure leans almost entirely on Premium subscriptions.
 
 :::fact
-Per its shareholder decks, of €17.19 billion in full-year 2025 revenue, Premium subscriber revenue was €15.35 billion (89.3%), with the Ad-Supported business — including advertising revenue — making up roughly the remaining tenth. At the end of 2025, Premium subscribers stood at 290 million and MAU at 751 million. In Q2 2026, revenue was €4.777 billion, of which Premium was €4.331 billion (90.7%) and Ad-Supported €446 million; at the end of June, Premium subscribers were 300 million and MAU 777 million.
+Per its shareholder decks, of €17.19 billion in full-year 2025 revenue, Premium subscriber revenue was €15.35 billion (89.3%), with the Ad-Supported business — including advertising revenue — making up roughly the remaining tenth. At the end of 2025, Premium subscribers stood at 290 million and MAU at 751 million. In Q2 2026, revenue was €4.777 billion, of which Premium was €4.331 billion (90.7%) and Ad-Supported €446 million; at the end of June, Premium subscribers were 300 million and MAU 777 million. In its Q3 2026 results on October 22, 2026, revenue was €5.0 billion (up 16% year over year, 14% in constant currency), gross margin 33.0%, and operating income €672 million.
 :::
 
 :::guess

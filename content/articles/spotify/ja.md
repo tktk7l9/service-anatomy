@@ -6,8 +6,8 @@ lead: "「Spotifyモデル」という組織論を知らないアジャイル実
 category: media
 tags: [music-streaming, cloud-migration, engineering-culture, subscription, audio]
 publishedAt: "2026-07-20"
-updatedAt: "2026-11-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://open.spotify.com/"
 vendor: "Spotify Technology S.A."
 origin: "SE"
@@ -53,6 +53,9 @@ sources:
   - label: "Spotify IR: 2026年第2四半期アップデート（株主向け資料・2026-08-04）"
     url: "https://s29.q4cdn.com/175625835/files/doc_financials/2026/q2/Q2-2026-Shareholder-Deck-FINAL.pdf"
     accessedAt: "2026-11-03"
+  - label: "Spotify Newsroom: Spotify Reports Third Quarter 2026 Earnings（2026-10-22）"
+    url: "https://newsroom.spotify.com/2026-10-22/spotify-q3-2026-earnings/"
+    accessedAt: "2026-12-21"
   - label: "Spotify公式エンジニアリングブログ: 2025年4月16日の障害のインシデント報告（2025-05-09・境界でEnvoy Proxyを使用）"
     url: "https://engineering.atspotify.com/2025/05/incident-report-spotify-outage-on-april-16-2025"
     accessedAt: "2026-09-28"
@@ -65,7 +68,7 @@ sources:
 Spotifyはスウェーデン発の音楽・ポッドキャスト・オーディオブックのストリーミングサービスだ。2006年創業、現在は米国預託証券としてNYSE上場している。
 
 :::fact
-2025年第4四半期の株主向け資料によれば、2025年末の月間アクティブユーザー（MAU）は7億5,100万人、有料会員（Premium）は2億9,000万人に達し、年間売上は171.9億ユーロ（前年比9.7%増）、うちPremium会員収益が153.5億ユーロと全社売上の89.3%を占める。2026年6月末にはMAUが7億7,700万人、有料会員が3億人に増えた（2026年第2四半期の株主向け資料）。「Spotifyモデル」という組織論は、開発者Henrik Kniberg氏とAnders Ivarsson氏が2012年に発表した論文『Scaling Agile @ Spotify』が起源で、両氏自身が後に「当時のスナップショットに過ぎず、汎用フレームワークとして意図したものではない」と繰り返し説明している。
+2025年第4四半期の株主向け資料によれば、2025年末の月間アクティブユーザー（MAU）は7億5,100万人、有料会員（Premium）は2億9,000万人に達し、年間売上は171.9億ユーロ（前年比9.7%増）、うちPremium会員収益が153.5億ユーロと全社売上の89.3%を占める。2026年6月末にはMAUが7億7,700万人、有料会員が3億人に増え（2026年第2四半期の株主向け資料）、9月末にはMAUが7億8,800万人（前年同期比11%増）、有料会員が3億600万人（同9%増）になった（2026年第3四半期の決算発表）。「Spotifyモデル」という組織論は、開発者Henrik Kniberg氏とAnders Ivarsson氏が2012年に発表した論文『Scaling Agile @ Spotify』が起源で、両氏自身が後に「当時のスナップショットに過ぎず、汎用フレームワークとして意図したものではない」と繰り返し説明している。
 :::
 
 :::pull
@@ -100,7 +103,7 @@ KafkaからGoogle Cloud Pub/Subへの移行は、当時のKafkaバージョン�
 Spotifyの収益は、Premium会員のサブスクリプションが9割近くを占める構造だ。
 
 :::fact
-株主向け資料によれば、2025年通期売上171.9億ユーロのうちPremium会員収益は153.5億ユーロ（89.3%）、広告収益を含むAd-Supported事業は残り約1割にとどまる。2025年末の有料会員は2億9,000万人、MAUは7億5,100万人。2026年第2四半期は売上47.77億ユーロのうちPremiumが43.31億ユーロ（90.7%）、Ad-Supportedが4.46億ユーロで、6月末の有料会員は3億人、MAUは7億7,700万人だった。
+株主向け資料によれば、2025年通期売上171.9億ユーロのうちPremium会員収益は153.5億ユーロ（89.3%）、広告収益を含むAd-Supported事業は残り約1割にとどまる。2025年末の有料会員は2億9,000万人、MAUは7億5,100万人。2026年第2四半期は売上47.77億ユーロのうちPremiumが43.31億ユーロ（90.7%）、Ad-Supportedが4.46億ユーロで、6月末の有料会員は3億人、MAUは7億7,700万人だった。2026年10月22日の第3四半期決算発表では、売上は50億ユーロ（前年同期比16%増、為替影響を除くと14%増）、売上総利益率は33.0%、営業利益は6.72億ユーロだった。
 :::
 
 :::guess
