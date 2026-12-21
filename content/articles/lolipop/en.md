@@ -6,8 +6,8 @@ lead: "Open the Lolipop! pricing page and the ¥121-a-month Economy and ¥330 Li
 category: dev-tool
 tags: [hosting, wordpress, ai, mcp, small-business, ai-agent, vibe-coding]
 publishedAt: "2026-10-06"
-updatedAt: "2026-10-06"
-lastVerified: "2026-10-06"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://lolipop.jp/"
 # Affiliate link placeholder: Lolipop's official "取次店制度" (https://lolipop.jp/partner/) is a
 # referral scheme for web agencies and freelancers who introduce clients (rewards per plan:
@@ -72,7 +72,7 @@ techStack:
 sources:
   - label: "Lolipop!: Pricing (plans, monthly price by contract term, feature comparison)"
     url: "https://lolipop.jp/pricing/"
-    accessedAt: "2026-10-06"
+    accessedAt: "2026-12-21"
   - label: "Lolipop!: Server specifications"
     url: "https://lolipop.jp/service/server-spec/"
     accessedAt: "2026-10-06"
@@ -124,6 +124,9 @@ sources:
   - label: "Pepabo Tech Portal: The story behind Lolipop! Deploy Now, part 2 (2026-09-30)"
     url: "https://tech.pepabo.com/2026/09/30/deploynow-interview/"
     accessedAt: "2026-10-06"
+  - label: "logmi Finance: GMO Pepabo results briefing for Q3 FY2026 (2026-11-13, Japanese)"
+    url: "https://finance.logmi.jp/articles/386445"
+    accessedAt: "2026-12-21"
 ---
 
 Lolipop! is a Japanese shared hosting service that GMO Pepabo has run since 2001. It rents shared servers from ¥121 a month, mostly for WordPress sites and email. On top of that base, 2026 stacked five new services for AI agents in six months. A business of renting cheap servers in volume and a signboard reading "domestic infrastructure for AI" now live under the same brand.
@@ -133,11 +136,11 @@ Lolipop! is a Japanese shared hosting service that GMO Pepabo has run since 2001
 GMO Pepabo, Inc. is listed on the Tokyo Stock Exchange Standard market (ticker 3633) and, besides Lolipop!, runs Muumuu Domain, [ColorMe Shop](/en/articles/colorme-shop), minne, and SUZURI. According to the history in its earnings presentation, Lolipop! launched in November 2001, earlier than the company's own founding (January 2003, as paperboy&co. in Fukuoka). It became a consolidated subsidiary of GMO Internet Group in March 2004, listed on JASDAQ in December 2008, and changed its name to GMO Pepabo in April 2014.
 
 :::fact
-According to GMO Pepabo's earnings presentation for the second quarter of fiscal 2026 (2026-08-13), Lolipop! is "one of the largest hosting services in Japan," with 380,000 contracts as of the end of June 2026, mainly individuals and small companies as users, and prices from ¥121 a month. For the first half of 2026 (cumulative Q2), Lolipop! revenue was ¥1,348 million (102.7% of the prior year, up ¥35 million) and operating profit was ¥562 million (93.5%, down ¥39 million), with "Lolipop! for Gamers" and "Lolipop! Fixed IP Access" cited as reasons for the revenue increase and "costs for developing and promoting AI-related services" as the reason for the profit decrease. These figures include for Gamers, Fixed IP Access, AI Agent Cloud, Deploy Now, and Zero Trust Link. Quarterly revenue rose gently from ¥642 million in Q2 2024 to ¥678 million in Q2 2026, while operating profit fell from ¥304 million to ¥268 million over the same period.
+According to GMO Pepabo's earnings presentation for the second quarter of fiscal 2026 (2026-08-13), Lolipop! is "one of the largest hosting services in Japan," with 380,000 contracts as of the end of June 2026, mainly individuals and small companies as users, and prices from ¥121 a month. For the first half of 2026 (cumulative Q2), Lolipop! revenue was ¥1,348 million (102.7% of the prior year, up ¥35 million) and operating profit was ¥562 million (93.5%, down ¥39 million), with "Lolipop! for Gamers" and "Lolipop! Fixed IP Access" cited as reasons for the revenue increase and "costs for developing and promoting AI-related services" as the reason for the profit decrease. These figures include for Gamers, Fixed IP Access, AI Agent Cloud, Deploy Now, and Zero Trust Link. Quarterly revenue rose gently from ¥642 million in Q2 2024 to ¥678 million in Q2 2026, while operating profit fell from ¥304 million to ¥268 million over the same period. At the briefing for the following third quarter (2026-11-13, transcribed by logmi Finance), contracts were given as 370,000, and the company said revenue grew thanks to "for Gamers" and Fixed IP Access while profit fell because of investment in AI-related development and promotion. Lolipop! AI Gateway, launched in August, was described as letting users choose among 67 models from 15 companies, including Claude and Gemini, through one API; citing partnership inquiries from overseas, the company said it would expand corporate use.
 :::
 
 :::fact
-According to the official pricing page (as of 2026-10-06), there are five hosting plans, with no setup fee and a 10-day free trial. On a 36-month contract the monthly price is ¥121 for Economy, ¥330 for Lite, ¥605 for Standard, ¥660 for High Speed, and ¥2,420 for Enterprise; on a one-month contract it is ¥231, ¥605, ¥1,265, ¥1,430, and ¥2,860, and on a 12-month contract ¥231, ¥539, ¥957, ¥1,045, and ¥2,585. Capacity (SSD, files, mail, and databases combined) is 120 GB, 350 GB, 450 GB, 700 GB, and 1.2 TB; custom domains are 50, 200, 300, unlimited, and unlimited; MySQL8 databases are 50 on Lite, 100 on Standard, and unlimited on High Speed and above, with none on Economy. SSH is available from Standard up, phone support from High Speed up, and on High Speed and above two custom domains stay free to register and renew for as long as the contract is 12 months or longer with auto-renewal enabled.
+According to the official pricing page (as of 2026-10-06; the 36-month and 1-month prices were unchanged on 2026-12-21), there are five hosting plans, with no setup fee and a 10-day free trial. On a 36-month contract the monthly price is ¥121 for Economy, ¥330 for Lite, ¥605 for Standard, ¥660 for High Speed, and ¥2,420 for Enterprise; on a one-month contract it is ¥231, ¥605, ¥1,265, ¥1,430, and ¥2,860, and on a 12-month contract ¥231, ¥539, ¥957, ¥1,045, and ¥2,585. Capacity (SSD, files, mail, and databases combined) is 120 GB, 350 GB, 450 GB, 700 GB, and 1.2 TB; custom domains are 50, 200, 300, unlimited, and unlimited; MySQL8 databases are 50 on Lite, 100 on Standard, and unlimited on High Speed and above, with none on Economy. SSH is available from Standard up, phone support from High Speed up, and on High Speed and above two custom domains stay free to register and renew for as long as the contract is 12 months or longer with auto-renewal enabled.
 :::
 
 :::fact
