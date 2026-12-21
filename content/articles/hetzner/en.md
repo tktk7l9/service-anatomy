@@ -6,7 +6,7 @@ lead: "Hetzner's price list has no discounts. No student pricing, no reseller ra
 category: dev-tool
 tags: [cloud, hosting, vps, dedicated-server, data-sovereignty]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-02"
 expires:
   - date: "2027-01-31"
@@ -73,10 +73,10 @@ sources:
     accessedAt: "2026-12-15"
   - label: "Hetzner official: Regular Performance (CPX price list, traffic by region)"
     url: "https://www.hetzner.com/cloud/regular-performance/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-21"
   - label: "Hetzner official: General Purpose (CCX price list)"
     url: "https://www.hetzner.com/cloud/general-purpose/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-21"
   - label: "Hetzner Docs: Billing FAQ (hourly billing with a monthly cap, traffic billing)"
     url: "https://docs.hetzner.com/cloud/billing/faq/"
     accessedAt: "2026-11-02"
@@ -167,6 +167,9 @@ sources:
   - label: "GitHub: hetznercloud (official CLI, libraries, Terraform and Kubernetes integrations)"
     url: "https://github.com/hetznercloud"
     accessedAt: "2026-11-02"
+  - label: "Hetzner Pressroom: Price reduction: Cloud servers in Helsinki now 15 percent cheaper (2026-11-10)"
+    url: "https://www.hetzner.com/pressroom/price-reduction-cloud-servers-in-helsinki-now-15-percent-cheaper/"
+    accessedAt: "2026-12-21"
 ---
 
 Hetzner's price list has no discounts. Its documentation says there are no reduced prices for students or for resellers. The reason given is that prices are built from the actual cost of the server and support, with no cross-subsidization — no covering one product's losses with another's margins. Hetzner buys the land, builds its own data centers, and even assembles its own server cases. Wiring those low costs straight into its prices is what long sustained its reputation as Europe's cheapest cloud. Then in 2026, when RAM and NVMe SSD procurement prices shot up, the same design carried that increase almost directly onto the price list.
@@ -248,7 +251,7 @@ In 2026, that principle ran into a procurement shock. In a statement on February
 :::
 
 :::fact
-Cloud prices on the pricing pages on November 2, 2026 (shown in EUR, excluding VAT) were as follows. In the EU (Germany and Finland), the shared-vCPU Regular Performance line starts with the CPX02 (1 vCPU, 1 GB, 20 GB) at €6.49 a month, and the CPX22 (2 vCPU, 4 GB, 80 GB) costs €19.99. In the Cost-Optimized line on older hardware, the CX23 (2 vCPU, 4 GB, 40 GB) is €5.99 and the Arm-based CAX11 €6.49, but both were marked "not available." In the dedicated-vCPU General Purpose line, the CCX13 (2 vCPU, 8 GB, 80 GB) costs €43.49 in the EU, €43.99 in the US and €54.49 in Singapore. For comparison, Hetzner's own past announcements put the Arm-based CAX line "from €3.79 a month" including an IPv4 address in April 2023, the dedicated-vCPU CCX line "from €11.99 per month" in August 2023, and the CCX13 in Singapore at €21.50 a month at the August 2024 launch. Hetzner's docs used to carry a table of old and new prices, but on November 2, 2026 we could not find that page (404). In press coverage, heise online calculated the June round's average increase for cloud servers at 99% in Germany, 158% in the US and just under 78% in Singapore.
+Cloud prices on the pricing pages on November 2, 2026 (shown in EUR, excluding VAT) were as follows. In the EU (Germany and Finland were priced the same at the time), the shared-vCPU Regular Performance line starts with the CPX02 (1 vCPU, 1 GB, 20 GB) at €6.49 a month, and the CPX22 (2 vCPU, 4 GB, 80 GB) costs €19.99. In the Cost-Optimized line on older hardware, the CX23 (2 vCPU, 4 GB, 40 GB) is €5.99 and the Arm-based CAX11 €6.49, but both were marked "not available." In the dedicated-vCPU General Purpose line, the CCX13 (2 vCPU, 8 GB, 80 GB) costs €43.49 in the EU, €43.99 in the US and €54.49 in Singapore. Since then, an announcement on November 10, 2026 cut the Regular Performance and General Purpose prices in Helsinki (HEL1) by 15%. On the pricing pages on December 21, the CPX02 costs €5.49 a month in Helsinki, the CPX22 €16.99 and the CCX13 €36.99, while Germany stays at €6.49, €19.99 and €43.49. The cut applies to new orders and rescales; existing servers keep their prices. Hetzner says it obtained many servers at lower purchase prices than expected and is passing that on, and that grid connection capacity limits expansion in Germany while Finland fits its construction progress, so it wants to steer demand to Helsinki. For comparison, Hetzner's own past announcements put the Arm-based CAX line "from €3.79 a month" including an IPv4 address in April 2023, the dedicated-vCPU CCX line "from €11.99 per month" in August 2023, and the CCX13 in Singapore at €21.50 a month at the August 2024 launch. Hetzner's docs used to carry a table of old and new prices, but on November 2, 2026 we could not find that page (404). In press coverage, heise online calculated the June round's average increase for cloud servers at 99% in Germany, 158% in the US and just under 78% in Singapore.
 :::
 
 :::fact
