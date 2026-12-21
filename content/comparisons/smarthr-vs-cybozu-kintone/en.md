@@ -5,7 +5,7 @@ lead: "Cross-referencing both articles' techStack turns up zero shared technolog
 slugA: "smarthr"
 slugB: "cybozu-kintone"
 publishedAt: "2026-07-21"
-updatedAt: "2026-09-28"
+updatedAt: "2026-12-21"
 lastVerified: "2026-09-28"
 sources:
   - label: "SmartHR official tech blog: unifying on Rails and React (2023-12-25)"
@@ -41,6 +41,9 @@ sources:
   - label: "SmartHR official: #1 share for seven consecutive years, registered companies pass 80,000 (2026-04-28)"
     url: "https://smarthr.jp/release/20260428/"
     accessedAt: "2026-09-28"
+  - label: "Cybozu official IR: IR group meeting deck (2026-08-27; H1 FY2026 revenue ¥20.78B, 42,000 kintone contracts)"
+    url: "https://cybozu.co.jp/assets_2026/pdf/ir/event/2608_01.pdf"
+    accessedAt: "2026-12-21"
 ---
 
 [SmartHR](/en/articles/smarthr) and [Cybozu's kintone](/en/articles/cybozu-kintone) are both commonly described as Japan-born business SaaS. Yet cross-referencing both articles' techStack turns up not a single shared technology token — a zero-overlap matchup alongside X vs. Bluesky. In Figma vs. Canva, fixing gaps in the individual articles' techStack surfaced two shared technologies (AWS and Amazon S3). Here, we audited both articles' records and filled the gaps, and there is still no overlap. This time, the infrastructure choices for each company's core domestic service sit at opposite poles.
@@ -70,7 +73,7 @@ This fork appears to come down to a difference in what kind of reassurance each 
 SmartHR keeps deepening within the addressable market of a single workflow — HR and labor. kintone, within the broad definition of business apps, has spread its MRR mix almost evenly across large, mid-size, and small companies.
 
 :::fact
-Per Cybozu's official IR materials and coverage of its earnings briefing, kintone's revenue for fiscal 2025 grew 33.9% year over year, with contracts surpassing 39,000 companies, and its MRR mix by customer size is well balanced — 39.1% under 100 employees, 33.7% from 100–999, 27.2% at 1,000+. Consolidated operating profit for the company nearly doubled, up 106.4%. SmartHR, per its official announcements, passed ¥20 billion in ARR in April 2025 and ¥30 billion in July 2026, with registered companies exceeding 80,000 in April 2026.
+Per Cybozu's official IR materials and coverage of its earnings briefing, kintone's revenue for fiscal 2025 grew 33.9% year over year, with contracts surpassing 39,000 companies, and its MRR mix by customer size is well balanced — 39.1% under 100 employees, 33.7% from 100–999, 27.2% at 1,000+. Per the IR group meeting deck of August 27, 2026, kintone's revenue for the first half of fiscal 2026 (January–June) was ¥12.24 billion (up 19.1% year over year), with contracts at 42,000 companies across Japan and overseas (Japan alone passed 40,000 in June 2026). Consolidated operating profit for the company nearly doubled, up 106.4%. SmartHR, per its official announcements, passed ¥20 billion in ARR in April 2025 and ¥30 billion in July 2026, with registered companies exceeding 80,000 in April 2026.
 :::
 
 :::guess
