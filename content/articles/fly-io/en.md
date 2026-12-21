@@ -6,8 +6,8 @@ lead: "In a July 2026 blog post, Fly.io's founder wrote that being named by a st
 category: dev-tool
 tags: [paas, hosting, firecracker, rust, elixir, ai-agent, edge, bare-metal]
 publishedAt: "2026-10-06"
-updatedAt: "2026-10-06"
-lastVerified: "2026-10-06"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://fly.io/"
 # Affiliate link placeholder: Fly.io has no public affiliate or referral program (checked
 # 2026-10-06 on fly.io/pricing, docs.fly.io/about/pricing and the blog; only a Startup
@@ -144,6 +144,9 @@ sources:
   - label: "GitHub: superfly/corrosion"
     url: "https://github.com/superfly/corrosion"
     accessedAt: "2026-10-06"
+  - label: "Fly.io: Infra Log (October 2026 incident records)"
+    url: "https://fly.io/infra-log/"
+    accessedAt: "2026-12-21"
 ---
 
 Fly.io is a developer cloud that takes a Docker image and runs it as a virtual machine on a server somewhere in the world. Where [Railway](/en/articles/railway) left Google Cloud for its own racks, Fly.io has been on its own hardware from the start, building its own parts: Firecracker micro-VMs, a Rust proxy, SQLite synchronized by gossip. In 2026 the company declared that its focus was moving from apps that people deploy to computers that AI agents use.
@@ -197,6 +200,10 @@ According to the official blog "We Were Wrong About GPUs" (February 14, 2025, Ku
 
 :::fact
 This site's own observation (2026-10-06) found fly.io responding with server: Fly/6d530f8f2 (2026-09-29) and via: 1.1 fly.io, with a fly-request-id ending in nrt. The HTML contained phx-track-static attributes and a _csrf_token, image paths began with /phx/ui/images/, and the _fly session cookie was in the signed format beginning SFMyNTY. GitHub's superfly/flyctl is Go under Apache-2.0 with 1,717 stars, and its latest release v0.4.112 is dated October 5, 2026. The official Managed Postgres docs offer automatic backups, failover, PgBouncer on every plan and encryption, while listing "Security patches and version upgrades" under "What's not there yet," and the official community post (May 19, 2026) explains that "The original Fly Managed Postgres runs on FKS. That caused some stability problems," so v2 "is built directly on Fly Machines."
+:::
+
+:::fact
+Fly.io publishes what went wrong in an "Infra Log." The October 2026 entries alone include slow image pulls in the IAD region that filled root disks and closed about 110 of some 290 hosts to new Machines (October 30), reinstalled hosts that kept their old node IDs and left about 275 Machines pending for roughly two weeks (October 29), and an expired TLS certificate on `*.sprites.app` that made hosted Sprites unavailable for about 75 minutes (October 12), each with its cause and fix.
 :::
 
 :::guess
