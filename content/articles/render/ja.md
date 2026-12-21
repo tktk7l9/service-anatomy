@@ -6,8 +6,8 @@ lead: "2021年11月、Renderは無料のWebサービスを始めた。ほぼ1年
 category: dev-tool
 tags: [paas, hosting, kubernetes, indie-dev]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
-lastVerified: "2026-11-02"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 expires:
   - date: "2026-12-31"
     claim: "Render Sandboxesがパブリックベータであること、ベータ中の料金と上限。2026年2月の発表が「今後数か月」とした残りの機能（オブジェクトストレージ、共有ファイルシステム、AIゲートウェイ）の提供状況"
@@ -91,7 +91,7 @@ techStack:
 sources:
   - label: "Render公式: 料金ページ"
     url: "https://render.com/pricing"
-    accessedAt: "2026-12-15"
+    accessedAt: "2026-12-21"
   - label: "Render公式ブログ: Better pricing for fast-growing teams（2026-04-23）"
     url: "https://render.com/blog/better-pricing-for-fast-growing-teams.md"
     accessedAt: "2026-11-02"
@@ -303,7 +303,7 @@ Renderの技術上の選択は、「計算資源はクラウドから借りる�
 Renderの公式FAQは、請求を3つに分けて説明する。ワークスペースの定額、帯域のような従量、そしてアプリの計算資源だ。
 
 :::fact
-2026-11-02の料金ページによるワークスペースのプランは次のとおり。金額は米ドルで、税の扱いの記載は料金ページに見当たらなかった。
+2026-11-02の料金ページによるワークスペースのプランは次のとおり（2026-12-21に再確認し、プランの月額、含まれる量、超過単価、インスタンスの月額はいずれも変わっていない）。金額は米ドルで、税の扱いの記載は料金ページに見当たらなかった。
 
 | 項目 | Hobby | Pro | Scale | Enterprise |
 | --- | --- | --- | --- | --- |
