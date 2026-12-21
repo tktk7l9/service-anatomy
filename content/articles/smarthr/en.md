@@ -6,8 +6,8 @@ lead: "Few chores are as universally hated as Japan's year-end tax adjustment. S
 category: saas
 tags: [hr, saas, rails, react, b2b]
 publishedAt: "2026-07-17"
-updatedAt: "2026-10-03"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-21"
+lastVerified: "2026-12-21"
 serviceUrl: "https://smarthr.jp/"
 vendor: "SmartHR"
 origin: "JP"
@@ -78,6 +78,12 @@ sources:
   - label: "Google Cloud official blog: SmartHR's full migration to Google Cloud (2022-04-27; Cloud Run / App Engine / Cloud SQL)"
     url: "https://cloud.google.com/blog/ja/topics/customers/smarthr-full-migration-to-google-cloud?hl=ja"
     accessedAt: "2026-09-28"
+  - label: "SmartHR (PR TIMES): launch of \"Talent Management AI\" (2026-12-17, Japanese)"
+    url: "https://prtimes.com/main/html/rd/p/000000479.000015987.html"
+    accessedAt: "2026-12-21"
+  - label: "SmartHR (PR TIMES): smartphone app passes 3 million installs (2026-12-16, Japanese)"
+    url: "https://prtimes.com/main/html/rd/p/000000480.000015987.html"
+    accessedAt: "2026-12-21"
 ---
 
 Every B2B SaaS textbook says to enter through a narrow workflow with acute pain. SmartHR chose the paperwork every Japanese company suffers through annually: employee onboarding and the year-end tax adjustment. As our first article in the SaaS category, we dissect Japan's flagship example of wedging in through labor management — where it holds the #1 share — and expanding into an HR data platform.
@@ -122,7 +128,7 @@ The publicly described runtime architecture dates from 2022, and whether it is u
 SmartHR charges a monthly subscription scaled by employee count. Its real value, though, lies less in the pricing model than in where the data sits.
 
 :::fact
-From the labor-management wedge, SmartHR has expanded into talent management (evaluations, staffing, skills), then HR analytics, learning management (LMS), and applicant tracking (ATS), alongside the SmartHR Plus app store for integrations. The Series E announcement explicitly named accelerating multi-product expansion as the use of funds.
+From the labor-management wedge, SmartHR has expanded into talent management (evaluations, staffing, skills), then HR analytics, learning management (LMS), and applicant tracking (ATS), alongside the SmartHR Plus app store for integrations. The Series E announcement explicitly named accelerating multi-product expansion as the use of funds. On December 17, 2026, SmartHR announced "Talent Management AI," a paid add-on AI agent that uses stored employee and organizational data to help, through chat, with goal setting, evaluations and drafting development plans, and with finding candidates for placement and promotion. What employees and fields it can see follows the existing permission settings, and the company says customer data is not used to train the AI. A day earlier it said its employee-facing smartphone app had passed 3 million installs (accounts that have logged in from the app) in October 2026.
 :::
 
 :::guess
