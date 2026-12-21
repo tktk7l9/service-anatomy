@@ -6,15 +6,15 @@ lead: "NordVPN's renewal prices sit not on the product site but in a fixed table
 category: consumer-app
 tags: [vpn, privacy, security, subscription]
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-02"
 expires:
   - date: "2026-12-31"
     claim: "The yearly amounts in the Japan row of Nord Account's renewal price page (last updated 2026-06-10): Basic 21,960 yen, Standard 23,640 yen, Plus 28,320 yen, Complete 34,680 yen, Ultra 42,720 yen, Complete Max 45,960 yen, dedicated IP 12,840 yen and others. Observed 2026-11-02"
-  - date: "2026-12-31"
-    claim: "The in-app purchases shown on the Japanese App Store (12-month plans at 9,300 and 11,800 yen, 1-month plans at 1,350 and 2,100 yen). Observed 2026-11-02"
-  - date: "2026-12-31"
-    claim: "The help center's 7-day free trial scope (15 countries including Japan; 1-year and 2-year Prime, Ultimate Max, Ultra and Complete Max plans), and the observation of 2026-11-02 that nordvpn.com refuses our requests with a Cloudflare challenge"
+  - date: "2027-01-31"
+    claim: "The in-app purchases shown on the Japanese App Store (12-month plans at 9,300 and 11,800 yen, 1-month plans at 1,350 and 2,100 yen). Observed 2026-11-02, unchanged on 2026-12-21"
+  - date: "2027-01-31"
+    claim: "The help center's 7-day free trial scope (15 countries including Japan; 1-year and 2-year Prime, Ultimate Max, Ultra and Complete Max plans; unchanged on 2026-12-21), and the observation of 2026-11-02 that nordvpn.com refuses our requests with a Cloudflare challenge"
 serviceUrl: "https://nordvpn.com/"
 # Affiliate link placeholder: NordVPN runs an in-house affiliate program (terms checked 2026-11-02 at
 # https://affiliates.nordvpn.com/terms; apply via https://affiliates.nordvpn.com/users/signup/). Commission
@@ -303,7 +303,7 @@ The renewal price page (updated June 10, 2026) explains that a plan renews autom
 | NordLocker 500GB | 9,480 yen | 790 yen |
 
 :::fact
-The in-app purchase list on the Japanese App Store (checked 2026-11-02), by contrast, shows 12-month plans at 11,800 and 9,300 yen, 1-month plans at 2,100 and 1,350 yen, and "Basic" 12-month and 1-month plans at 11,800 and 2,100 yen. The page does not say which amount applies under which conditions. The terms say introductory prices are limited to the first term, that prices can change, that changes take effect from the next renewal, and that customers are told in advance. The renewal price page says initial purchases may have included an introductory offer and that savings are compared with the current renewal price.
+The in-app purchase list on the Japanese App Store (checked 2026-11-02, unchanged on 2026-12-21), by contrast, shows 12-month plans at 11,800 and 9,300 yen, 1-month plans at 2,100 and 1,350 yen, and "Basic" 12-month and 1-month plans at 11,800 and 2,100 yen. The page does not say which amount applies under which conditions. The terms say introductory prices are limited to the first term, that prices can change, that changes take effect from the next renewal, and that customers are told in advance. The renewal price page says initial purchases may have included an introductory offer and that savings are compared with the current renewal price.
 :::
 
 :::guess
