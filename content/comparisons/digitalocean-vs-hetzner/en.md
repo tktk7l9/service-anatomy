@@ -5,7 +5,7 @@ lead: "When an indie developer or small team rents a first server, DigitalOcean 
 slugA: "digitalocean"
 slugB: "hetzner"
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-21"
 lastVerified: "2026-11-02"
 expires:
   - date: "2027-01-31"
@@ -62,6 +62,9 @@ sources:
   - label: "Hetzner Docs: Hetzner pricing structure explained"
     url: "https://docs.hetzner.com/general/infrastructure-and-availability/hetzner-pricing-structure-explained/"
     accessedAt: "2026-11-02"
+  - label: "Hetzner Pressroom: Price reduction: Cloud servers in Helsinki now 15 percent cheaper (2026-11-10)"
+    url: "https://www.hetzner.com/pressroom/price-reduction-cloud-servers-in-helsinki-now-15-percent-cheaper/"
+    accessedAt: "2026-12-21"
 ---
 
 [DigitalOcean](/en/articles/digitalocean) and [Hetzner](/en/articles/hetzner) often appear in the same "cheap, simple VPS" roundup. Put their price lists side by side, though, and even the rows are different. A DigitalOcean row is a flat plan that bundles memory, vCPUs, transfer, SSD, an hourly rate and a monthly price, always in US dollars. A Hetzner row is an hourly rate and a monthly cap, with per-location traffic allowances and prices underneath, in euros or US dollars as you choose. This piece reads both companies' official pages as of November 2, 2026 and lines up the numbers and conditions as written. It is not an account of signing up for and using both services; it cross-checks published price lists and documentation. We do not convert between euros and dollars: where the exchange rate can flip the ranking, it is safer to check at the rate on the day you sign up. Prices get revised, so check the official pages before you buy.
@@ -71,7 +74,7 @@ sources:
 :::fact
 The table below lines up similar configurations from DigitalOcean's Droplet pricing page (the Basic Droplet "Regular" table and the General Purpose table) and Hetzner's pricing pages (Cost-Optimized, Regular Performance and General Purpose), all read on 2026-11-02. DigitalOcean is in US dollars; Hetzner is in euros excluding VAT, the pricing pages' default display, and Hetzner's prices are shown including an IPv4 address. We could not read the prices for a Hetzner account billed in US dollars from the pages with the method we used.
 
-| Shape | DigitalOcean (monthly, SSD, transfer) | Hetzner EU (Germany, Finland) | Hetzner US / Singapore |
+| Shape | DigitalOcean (monthly, SSD, transfer) | Hetzner EU (Germany; Finland was the same on 11-02) | Hetzner US / Singapore |
 | --- | --- | --- | --- |
 | Cheapest | $4 (1 vCPU, 512 MiB, 10 GiB SSD, 500 GiB) | CX23 (2 vCPU, 4 GB, 40 GB) €5.99, but marked "not available" | US: CPX11 (2 vCPU, 2 GB, 40 GB) €17.99, 1 TB |
 | 1 vCPU, 1 GB | $6 (25 GiB, 1,000 GiB) | CPX02 (20 GB) €6.49, 20 TB | Singapore €7.99, 0.5 TB |
@@ -81,6 +84,8 @@ The table below lines up similar configurations from DigitalOcean's Droplet pric
 | 2 dedicated vCPUs, 8 GB | General Purpose $63 (25 GiB, 4,000 GiB) | CCX13 (80 GB) €43.49, 20 TB | US €43.99, 1 TB; Singapore €54.49, 1 TB |
 
 Besides Bundled Plans, DigitalOcean's pricing page also offers v5 Droplets, where you pick CPU and memory individually and pay an hourly rate based on the resources you configure. On Hetzner's pricing pages, every Cost-Optimized plan (CX and CAX), the line that runs on older hardware generations, was marked "not available."
+
+Since then, on November 10, 2026, Hetzner cut the Regular Performance and General Purpose prices in Helsinki (Finland) by 15% (for new orders and rescales; existing servers are unchanged). On the pricing pages on December 21, Helsinki lists the CPX02 at €5.49 a month, the CPX12 at €9.99, the CPX22 at €16.99, the CPX32 at €30.49 and the CCX13 at €36.99, while the German prices in the table are unchanged.
 :::
 
 :::guess
