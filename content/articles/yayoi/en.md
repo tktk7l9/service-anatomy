@@ -129,6 +129,9 @@ sources:
   - label: "NOVAIST: records of Notion AI conversations at Yayoi may have leaked (2026-11, in Japanese)"
     url: "https://novaist.jp/articles/yayoi-notion-ai-data-leak/"
     accessedAt: "2026-12-22"
+  - label: "Yayoi: Basic policy on the use of AI (adopted 2026-11-09, in Japanese)"
+    url: "https://www.yayoi-kk.co.jp/company/aipolicy/"
+    accessedAt: "2026-12-22"
 ---
 
 Japan's three-way race in cloud accounting is often told as a story about two companies, freee and Money Forward. Both are listed, and their earnings materials put out numbers every quarter. But on the screens of sole proprietors, first place has always belonged to someone else: Yayoi, founded in 1978 and maker of the "Yayoi Series" of packaged software. Its company information lists the KKR group as its shareholder; it is not listed. We read how that company keeps half the market, from its public price list, an industry survey, and the HTTP headers its app sends back.
@@ -183,6 +186,9 @@ The observed headers suggest the online version for sole proprietors is written 
 
 :::fact
 On November 12, 2026, Yayoi announced that a vendor behind [Notion](/en/articles/notion) AI, which it uses internally, had been accessed without authorization, and that some of what staff typed and the AI's answers may have leaked. According to NOVAIST, it covers part of the records from October 5 to 24 and may include information on business contacts and staff. The number was under investigation at the time of the announcement. The company says its internal Notion is separate from the production environment that handles customer data, and that its services for customers are not affected.
+:::
+:::fact
+Three days before the announcement, on November 9, Yayoi had adopted a "basic policy on the use of AI." It limits the AI used at work to services whose data handling and security have been reviewed in-house, and says that "particularly important information such as credentials, My Number and accounting data is not entered into any AI service."
 :::
 
 ## Business Model

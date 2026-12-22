@@ -8,6 +8,9 @@ tags: [accounting, small-business, fintech, ruby-on-rails, mcp]
 publishedAt: "2026-09-28"
 updatedAt: "2026-12-22"
 lastVerified: "2026-12-22"
+expires:
+  - date: "2027-01-11"
+    claim: "The special terms for freee Agent Hub and the freee AI Assistant (from January 12, 2027) are written as upcoming; after they apply, check what they say about training and rewrite"
 serviceUrl: "https://www.freee.co.jp/"
 # Affiliate link placeholder: the owner must join the freee affiliate program via an ASP
 # (A8.net or Moshimo Affiliate; see https://www.freee.co.jp/affiliate/) before enabling this block.
@@ -110,6 +113,12 @@ sources:
   - label: "freee: possible leak of freee Mastercard customer information through the email delivery service used by the card issuer Life Card (2026-10-29, in Japanese)"
     url: "https://corp.freee.co.jp/news/20261029freee_announcement.html"
     accessedAt: "2026-12-22"
+  - label: "freee: special terms for the freee AI Assistant (in Japanese)"
+    url: "https://www.freee.co.jp/terms/ai-assistant/"
+    accessedAt: "2026-12-22"
+  - label: "freee: special terms for freee Agent Hub and the freee AI Assistant (from 2027-01-12, in Japanese)"
+    url: "https://www.freee.co.jp/terms/ai/"
+    accessedAt: "2026-12-22"
 ---
 
 freee grew up alongside Japan's tax-filing season. In 2026, the same company wrote "a SaaS chosen by AI" into the headings of its investor materials. From a tool where people keep their books on screen, to the "system of record" that AI agents write into on their behalf: the flagship of Japanese cloud accounting is trying to rewrite its own role.
@@ -124,6 +133,10 @@ According to its business plan and growth potential document (2026-09), freee K.
 
 :::fact
 According to the official pricing page, freee Accounting for sole proprietors comes in four plans, with all prices excluding tax. Starter costs ¥980/month billed annually (¥11,760/year) or ¥1,780 billed monthly. Standard, which adds consumption tax filing, costs ¥1,980/month billed annually (¥23,760/year) or ¥2,980 billed monthly. Premium (¥39,800/year), which adds phone support and tax audit support, and the bookkeeping-outsourcing plan (¥49,800/year) are annual only.
+:::
+
+:::fact
+The terms describe the use of what you give the AI in broad words. The special terms for the "freee AI Assistant" (checked December 22, 2026) say input and output data is used for "analysis of usage, quality evaluation, improvement and the development of new features." Neither these terms nor freee's main terms of use state by name whether that includes training models. From January 12, 2027, a new set of terms covering freee Agent Hub and the freee AI Assistant applies.
 :::
 
 :::pull

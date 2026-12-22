@@ -178,6 +178,9 @@ sources:
   - label: "CPI: SlackがMicrosoftの反論に再反論、英国の独占禁止訴訟（2026-12-20）"
     url: "https://www.pymnts.com/cpi-posts/slack-challenges-microsofts-defense-in-uk-antitrust-lawsuit/"
     accessedAt: "2026-12-22"
+  - label: "Slack公式ブログ: 機械学習とAIを使うときのデータの保護（2025-04-07）"
+    url: "https://slack.com/intl/en-gb/blog/news/how-slack-protects-your-data-when-using-machine-learning-and-ai"
+    accessedAt: "2026-12-22"
 ---
 
 Slackは、チャンネルを単位に仕事の会話を集めるビジネスチャットだ。[Chatwork](/ja/articles/chatwork)が社外の人とすぐ話せることを入口にしたのに対し、Slackは会話を公開のチャンネルに置いて後から検索できることを価値にしてきた。その「後から読める」という性質は今、そのまま商品の境界線になっている。無料で見える過去は90日まで。AIが読める幅はプランごとに違う。外部アプリが取り出せる量は、Marketplaceを通るかどうかで桁が変わる。
@@ -207,6 +210,10 @@ Slackの会社概要（2026-11-02閲覧・時点の記載なし）は、有料�
 | Enterprise+ | 表示なし | ￥5,760 | 無制限 | エンタープライズグレードのAI機能 |
 
 プロとビジネスプラスの月払いには、チーム作成から7日以内にオンラインで購入すると3か月間50%オフになる期間限定オファーが表示されている（年払いとEnterprise+は対象外。2026-12-15の確認でも表示されていた）。Enterprise+は営業担当者への問い合わせで購入する。
+:::
+
+:::fact
+会話がAIの学習に使われるかどうかは、AIの種類で答えが分かれる。Slackの公式ブログ（2025年4月7日版）によれば、要約や回答を作る生成AIについては、顧客のデータでモデルを学習させず、LLMの提供元にもデータを渡さない。一方、検索の順位付けやおすすめなどに使う従来型の機械学習は、個人を特定できないように集計したデータで学習し、メッセージの本文は見ないとする。こちらはワークスペースが初めから対象で、外したい場合はSlackにメールで申し込む。
 :::
 
 :::pull

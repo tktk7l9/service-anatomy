@@ -8,6 +8,9 @@ tags: [accounting, small-business, fintech, ruby-on-rails, mcp]
 publishedAt: "2026-09-28"
 updatedAt: "2026-12-22"
 lastVerified: "2026-12-22"
+expires:
+  - date: "2027-01-11"
+    claim: "2027年1月12日から適用される「freee Agent Hub・freee AIアシスタント利用特約」を予定として書いている。適用後に、AIの学習への利用の記載を確かめて書き直す"
 serviceUrl: "https://www.freee.co.jp/"
 # Affiliate link placeholder: the owner must join the freee affiliate program via an ASP
 # (A8.net or Moshimo Affiliate; see https://www.freee.co.jp/affiliate/) before enabling this block.
@@ -110,6 +113,12 @@ sources:
   - label: "freee: 提携カード発行会社ライフカードの外部メール配信サービスへの不正アクセスに伴う「freee Mastercard」に関するお客さま情報の漏えい可能性について（2026-10-29）"
     url: "https://corp.freee.co.jp/news/20261029freee_announcement.html"
     accessedAt: "2026-12-22"
+  - label: "freee公式: 「freee AIアシスタント」利用特約"
+    url: "https://www.freee.co.jp/terms/ai-assistant/"
+    accessedAt: "2026-12-22"
+  - label: "freee公式: freee Agent Hub・freee AIアシスタント利用特約（2027-01-12から適用）"
+    url: "https://www.freee.co.jp/terms/ai/"
+    accessedAt: "2026-12-22"
 ---
 
 freeeは、確定申告の季節とともに大きくなってきた会社だ。その会社が2026年、決算資料の見出しに「AIに選ばれるSaaS」と書いた。人が画面で帳簿をつける道具から、AIエージェントが代わりに帳簿をつける先の「記録の置き場」へ。日本のクラウド会計の代表格が、自分の役割を書き換えようとしている。
@@ -124,6 +133,10 @@ freeeは、個人事業主と中小企業向けのクラウド会計ソフトを
 
 :::fact
 公式の料金ページによれば、個人事業主向けのfreee会計は4プランで、表示価格はすべて税抜き。スターターは年払いで月980円（年額11,760円）、月払いで月1,780円。消費税申告に対応するスタンダードは年払いで月1,980円（年額23,760円）、月払いで月2,980円。電話サポートや税務調査サポートが付くプレミアム（年額39,800円）と、入力・仕訳作業を代行する入力おまかせ（年額49,800円）は年払いのみ。
+:::
+
+:::fact
+AIに入れた内容の扱いは、規約では広めに書かれている。「freee AIアシスタント」の利用特約（2026年12月22日確認）は、入出力のデータを「利用状況の分析、品質評価、改善および新たな機能の開発」に使うと定める。モデルの学習に使うかどうかは、この特約にも、親にあたるfreee利用規約にも、名指しでは書かれていない。2027年1月12日からは、「freee Agent Hub・freee AIアシスタント利用特約」が適用される。
 :::
 
 :::pull

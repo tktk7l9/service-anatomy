@@ -99,6 +99,9 @@ sources:
   - label: "SmartHR: pricing plans (in Japanese)"
     url: "https://smarthr.jp/pricing/"
     accessedAt: "2026-12-22"
+  - label: "SmartHR: Terms of use (revised 2026-05-26, in Japanese)"
+    url: "https://smarthr.jp/terms/terms-smarthr/"
+    accessedAt: "2026-12-22"
 ---
 
 Every B2B SaaS textbook says to enter through a narrow workflow with acute pain. SmartHR chose the paperwork every Japanese company suffers through annually: employee onboarding and the year-end tax adjustment. As our first article in the SaaS category, we dissect Japan's flagship example of wedging in through labor management — where it holds the #1 share — and expanding into an HR data platform.
@@ -109,6 +112,10 @@ SmartHR is cloud HR/labor-management software. It moves procedures like onboardi
 
 :::fact
 Per official announcements, SmartHR's ARR (annual recurring revenue) passed ¥15 billion in February 2024, growing 150% year over year, and the company raised an approximately ¥21.4 billion Series E in July 2024. ARR has since passed ¥20 billion in April 2025 and ¥30 billion in July 2026, and registered companies exceeded 80,000 in April 2026. The official site claims seven consecutive years as the #1 labor-management cloud by share (as of September 2026), and the company's 2024 releases state that over 30% of existing customers use its talent-management features. Its June 2021 Series D valued the company at ¥170 billion, making it a unicorn.
+:::
+
+:::fact
+Since the service holds employee records, its terms also cover how AI handles them. The terms revised on May 26, 2026 say that when it uses other companies' AI, SmartHR applies controls such as settings that keep user data from being used to train the provider's models. For its own purposes, it may use the data to develop services and improve quality, after turning it into statistics or processing it so that individuals cannot be identified.
 :::
 
 :::pull

@@ -95,6 +95,9 @@ sources:
   - label: "Aurant Technologies: kintone値上げ｜10人未満は2026年11月から10ユーザー分に"
     url: "https://aurant-technologies.com/blog/kintone-minimum-10-users/"
     accessedAt: "2026-12-22"
+  - label: "kintone公式ヘルプ: AI機能のセキュリティとプライバシー"
+    url: "https://jp.kintone.help/k/en/ai/ai_security"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -109,6 +112,10 @@ sources:
 株探ニュースによれば、11月12日に発表された1〜9月の累計の経常利益は88.8億円で前年同期比12.1%増だったが、7〜9月だけを見ると28.1億円で3.4%減り、営業利益率も29.9%から27.1%へ下がった。
 
 2026年12月14日には、紙に記録している現場向けに、iPadで入力する「kintone Touch」を出したと発表した。QRコードやカメラでの文字の読み取り、手書きのサインに対応する。12月17日からは、国内と海外で違っていたロゴを1つにそろえ、英語の表記も「kintone」から「Kintone」に改めた。この記事の表記も新しいものに合わせている。
+:::
+
+:::fact
+業務のデータをAIに渡すことになるため、学習への利用は導入前に確かめたい点だ。公式ヘルプ（2026年12月22日確認）は、kintone AIが「入力されたデータを、AIモデルの学習の目的で保存・利用しない」と明記している。基盤はAmazon Bedrockで、使うモデルは主にAnthropicのClaude、プロセス管理のAIエージェントではOpenAIのGPTとAmazon Novaも使う。
 :::
 
 :::pull

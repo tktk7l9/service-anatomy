@@ -153,6 +153,9 @@ sources:
   - label: "OpenClassActions: Nine Tech Companies Sued Over AI Voice Training Under Illinois BIPA（2026）"
     url: "https://openclassactions.com/news/ai/voice-ai-bipa-lawsuits-tech-companies-illinois-2026.php"
     accessedAt: "2026-12-22"
+  - label: "ElevenLabs公式ヘルプ: データがAIモデルの改善に使われるか"
+    url: "https://elevenlabs.io/docs/help-center/legal/is-my-data-used-to-improve-eleven-labs-ai-models"
+    accessedAt: "2026-12-22"
 ---
 
 合成音声は長いあいだ「それっぽいが機械の声」だった。ElevenLabsはそこへ、感情の抑揚まで乗る声を、開発者が1行のAPI呼び出しで使える値段で出した。いまでは個人のYouTube動画のナレーションから、大企業の電話窓口までが同じ会社の声で話している。
@@ -173,6 +176,10 @@ Wikipediaによれば、ElevenLabsは2022年に、元Googleのエンジニアだ
 
 :::fact
 その2か月後には、次の調達の話が報じられた。Music Business WorldwideがBloombergの報道（2026年11月25日）として伝えたところでは、ElevenLabsは評価額330億ドルでの資金調達に向けた初期の協議をしていて、2027年の第1四半期に始める計画だという。ARRは9月の6億ドルから7億ドルに達したとされる。同社はコメントを控えていて、条件が決まったわけではない。
+:::
+
+:::fact
+アップロードした声や文章が学習に使われるかどうかは、設定と契約で変わる。公式ヘルプ（2026年12月21日確認）によれば、Enterpriseの顧客のデータは、初めから学習に使わない。それ以外の人は、プロフィールの「Terms and privacy」にある「Improve the models for everyone」をオフにすると、その後に送ったデータが使われなくなる。声のクローンを作るなら、最初にこの設定を見ておきたい。
 :::
 
 :::pull

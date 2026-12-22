@@ -76,6 +76,9 @@ sources:
   - label: "The Register: Suno breach affected 55M user accounts (2026-07-21)"
     url: "https://www.theregister.com/security/2026/07/21/breach-of-ai-music-platform-suno-affected-55m-user-accounts/5275514"
     accessedAt: "2026-12-22"
+  - label: "Suno: Privacy Notice (updated 2026-06-23)"
+    url: "https://suno.com/privacy"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -84,6 +87,10 @@ Suno is the AI music generation service founded by four former Kensho employees 
 
 :::fact
 Per Suno's official blog, funding accelerated from a Series C in November 2025 ($250 million, at a $2.45 billion valuation) to a Series D in June 2026 (over $400 million, at a $5.4 billion valuation). On the model side, v5.5 (March 26, 2026) added a voice feature, custom models, and a preference-learning feature called "My Taste," and on September 9, 2026 Suno moved to the v6 generation, developed with music-industry partners. Meanwhile, per aggregated Wikipedia reporting, the Recording Industry Association of America (RIAA) sued Suno and rival Udio for copyright infringement in June 2024, seeking damages of up to $150,000 per work.
+:::
+
+:::fact
+Your lyrics, prompts and songs also go into training Suno's own models. Its privacy notice (updated June 23, 2026) says it uses submissions, chat inputs and other content "to train and enhance the models that power our Services," and that this includes recordings made for its voice features. The notice describes no way to opt out of training alone. Biometric information from voice features is kept for no longer than three years after you last use Suno.
 :::
 
 :::pull

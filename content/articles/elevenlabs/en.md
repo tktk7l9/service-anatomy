@@ -153,6 +153,9 @@ sources:
   - label: "OpenClassActions: Nine Tech Companies Sued Over AI Voice Training Under Illinois BIPA (2026)"
     url: "https://openclassactions.com/news/ai/voice-ai-bipa-lawsuits-tech-companies-illinois-2026.php"
     accessedAt: "2026-12-22"
+  - label: "ElevenLabs Help: Is my data used to improve ElevenLabs AI models?"
+    url: "https://elevenlabs.io/docs/help-center/legal/is-my-data-used-to-improve-eleven-labs-ai-models"
+    accessedAt: "2026-12-22"
 ---
 
 For a long time, synthetic speech meant a voice that sounded plausible but unmistakably machine-made. ElevenLabs shipped voices that carry emotional inflection, at a price where a developer can use them with a single API call. Today, everything from an individual's YouTube narration to a large company's phone line is speaking in voices from the same company.
@@ -173,6 +176,10 @@ An official blog post on September 30, 2026 announced a $300 million employee te
 
 :::fact
 Two months later, talk of the next round was reported. According to Music Business Worldwide, citing a Bloomberg report of November 25, 2026, ElevenLabs is in early talks to raise money at a $33 billion valuation, with the round planned to start in the first quarter of 2027. Annual recurring revenue is said to have reached $700 million, up from $600 million in September. The company declined to comment, and no terms have been settled.
+:::
+
+:::fact
+Whether the voices and text you upload are used for training depends on a setting and on your contract. According to the help center (checked December 21, 2026), data from Enterprise customers is not used for training by default. Everyone else can turn off "Improve the models for everyone" under "Terms and privacy" in the profile menu, after which newly submitted data is not used. If you plan to clone a voice, look at this setting first.
 :::
 
 :::pull

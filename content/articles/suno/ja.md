@@ -76,6 +76,9 @@ sources:
   - label: "The Register: Suno breach affected 55M user accounts（2026-07-21）"
     url: "https://www.theregister.com/security/2026/07/21/breach-of-ai-music-platform-suno-affected-55m-user-accounts/5275514"
     accessedAt: "2026-12-22"
+  - label: "Suno公式: Privacy Notice（2026-06-23更新）"
+    url: "https://suno.com/privacy"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -84,6 +87,10 @@ Sunoは、Kensho出身の4人（Mikey Shulman・Georg Kucsko・Martin Camacho・
 
 :::fact
 Suno公式ブログによれば、資金調達は2025年11月のシリーズC（2億5,000万ドル・評価額24.5億ドル）から、2026年6月のシリーズD（4億ドル超・評価額54億ドル）へと急拡大した。モデルは2026年3月26日のv5.5（ボイス機能・カスタムモデル・好み学習機能「My Taste」を追加）を経て、同年9月9日に音楽業界のパートナーと開発したv6世代へ移った。一方でWikipediaの集約情報によれば、2024年6月に全米レコード協会（RIAA）がSunoと競合Udioを著作権侵害で提訴し、1作品あたり最大15万ドルの損害賠償を求めたとされる。
+:::
+
+:::fact
+入力した歌詞やプロンプト、作った曲は、Sunoのモデルの学習にも使われる。プライバシーに関する通知（2026年6月23日更新）は、投稿した内容やチャットへの入力などを「サービスを動かすモデルの学習と強化」に使うとし、声の機能のために録音した音声も含むとしている。学習だけを断る方法は、通知には書かれていない。声の生体情報は、最後に使ってから3年を超えては保存しないとしている。
 :::
 
 :::pull

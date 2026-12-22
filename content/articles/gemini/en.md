@@ -125,7 +125,7 @@ In autumn 2026 the models moved to the Gemini 4 generation, and the names change
 :::
 
 :::fact
-Whether your conversations are used to train AI is now set in a different way: the controls changed in November 2026. According to 9to5Google, "Keep Activity," which had covered both saving your history and using it for training, was split within "Gemini History" into one setting for keeping history and another for using chat content to train AI. The training setting starts out on, while audio, Gemini Live videos and screen shares are used only if you opt in. According to the official Privacy Hub (version of December 14, 2026), history is deleted automatically after 18 months by default, and even with it off, chats are kept for about two months. Chats checked by human reviewers are kept for up to three years, even if you delete them.
+Whether your conversations are used to train AI is now set in a different way: the controls changed in November 2026. According to 9to5Google, "Keep Activity," which had covered both saving your history and using it for training, was split within "Gemini History" into one setting for keeping history and another for using chat content to train AI. For people over 18 the training setting starts out on, while audio, Gemini Live videos and screen shares are used only if you opt in. According to the official Privacy Hub (version of December 14, 2026), history is deleted automatically after 18 months by default, and even with it off, chats are kept for about two months. Chats checked by human reviewers are kept for up to three years, even if you delete them.
 :::
 
 :::pull

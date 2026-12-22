@@ -95,6 +95,9 @@ sources:
   - label: "Aurant Technologies: under 10 users, Kintone bills for 10 from November 2026 (in Japanese)"
     url: "https://aurant-technologies.com/blog/kintone-minimum-10-users/"
     accessedAt: "2026-12-22"
+  - label: "kintone Help: Security and privacy of AI features"
+    url: "https://jp.kintone.help/k/en/ai/ai_security"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -109,6 +112,10 @@ Per the IR group meeting deck of August 27, 2026, consolidated revenue for the f
 According to Kabutan News, ordinary profit for January to September, announced on November 12, was ¥8.88 billion, up 12.1% year over year, but for July to September alone it was ¥2.81 billion, down 3.4%, and the operating margin fell from 29.9% to 27.1%.
 
 On December 14, 2026 the company announced "kintone Touch," an iPad input app for workplaces that still record on paper. It reads QR codes, reads text through the camera and takes handwritten signatures. From December 17 it unified the logos that had differed between Japan and overseas, and changed the English spelling from "kintone" to "Kintone." This article follows the new spelling.
+:::
+
+:::fact
+Because kintone AI works on business data, its training policy is worth checking before adoption. The official help page (checked December 22, 2026) states that "kintone AI does not save or use input data for the purpose of AI model training." It runs on Amazon Bedrock, mainly with Anthropic's Claude, and its process AI agent also uses OpenAI's GPT and Amazon Nova.
 :::
 
 :::pull

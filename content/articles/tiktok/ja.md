@@ -8,6 +8,9 @@ tags: [short-video, social-media, algorithm, e-commerce, bytedance]
 publishedAt: "2026-07-23"
 updatedAt: "2026-12-22"
 lastVerified: "2026-12-22"
+expires:
+  - date: "2027-01-13"
+    claim: "2027年1月14日に始まる新しい利用規約（AIの学習への利用）を予定として書いている。施行後に、日本での文面と断る設定の有無を確かめて書き直す"
 serviceUrl: "https://www.tiktok.com/"
 vendor: "TikTok Ltd."
 origin: "CN"
@@ -81,6 +84,15 @@ sources:
   - label: "RecordingLaw: テキサス州のTikTokの年齢表示の差し止めと控訴による停止（2026-12）"
     url: "https://www.recordinglaw.com/news/texas-tiktok-age-rating-injunction/"
     accessedAt: "2026-12-22"
+  - label: "CUT PRO: TikTokの新利用規約とAI学習（2026-12-20）"
+    url: "https://cut.pro/ja/blog/tiktok-terms-ai-training-2027"
+    accessedAt: "2026-12-22"
+  - label: "Pryv: 2027年1月14日からのTikTokの新しい規約（アラビア語）"
+    url: "https://www.pryv.ai/guides/shurut-tiktok-aljadida-14-yanayir-2027"
+    accessedAt: "2026-12-22"
+  - label: "FourWeekMBA: TikTokのEUと英国の新規約とAIの学習"
+    url: "https://fourweekmba.com/ai-tiktoks-new-eu-and-uk-terms-let-it-train-ai-on-your-posts/"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -89,6 +101,10 @@ TikTokは2016年9月20日、中国のByteDanceが公開したショート動画�
 
 :::fact
 2025年9月14日、米国事業の枠組み合意が発表され、2026年1月22日に「TikTok USDS Joint Venture LLC」という新会社が米国事業専用の運営主体として稼働を始めた。出資比率はOracle・MGX Fund Management・Silver Lakeがそれぞれ15%、ByteDanceは19.9%に縮小し、残り35.1%をMichael Dell氏の投資会社とVastmere Strategic Investmentsが分け合うとされる（Wikipedia集約）。同社の公式サイトには、データ保護・アルゴリズムセキュリティ・信頼性と安全性・ソフトウェア保証の4領域を担うと明記されている。TikTok公式ニュースルームの発表によれば、米国の利用者データと推薦アルゴリズムはOracleの米国内のクラウド環境で保護され、この保護措置は米国のCapCutとLemon8なども対象に含む。同じ発表は、米国の利用者を2億人超、事業者を750万としている。全世界の利用者数は、2020年4月に20億ダウンロード、2021年9月に利用者10億人へ達したと報告されている（Wikipedia集約）。調査会社Sensor Towerの推計では、世界の月間利用者は2026年第1四半期に20億人を超えた（Jing Daily、2026年4月29日）。
+:::
+
+:::fact
+投稿した動画がAIの学習に使われることも、規約に書き込まれる。CUT PRO（2026年12月20日）とPryvによれば、TikTokは2026年12月15日に新しい利用規約を公開し、2027年1月14日から適用する。投稿の利用を許すライセンスの条項（4.8）に、「AI製品、機械学習モデル、アルゴリズムの学習、テスト、改善」が加わった。この版は、米国、欧州経済領域、英国、スイス、インド以外に住む人が対象で、文面のうえでは日本も入る。学習だけを断る設定は、規約にもプライバシーポリシーにも書かれていない。FourWeekMBAによれば、欧州と英国の規約にも同じ日に似た文言が入る。TikTokの規約の本文は、当サイトでは直接取得できていない。
 :::
 
 :::pull

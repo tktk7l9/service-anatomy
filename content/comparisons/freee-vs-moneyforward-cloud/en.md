@@ -83,6 +83,12 @@ sources:
   - label: "Money Forward: possible leak through a vendor of Notion (2026-11-19, in Japanese)"
     url: "https://corp.moneyforward.com/news/info/corp/20261119-mf-press-2/"
     accessedAt: "2026-12-22"
+  - label: "Money Forward Cloud: AI Service Special Terms (revised 2026-07-31, in Japanese)"
+    url: "https://biz.moneyforward.com/ai-agreement/"
+    accessedAt: "2026-12-22"
+  - label: "freee: special terms for the freee AI Assistant (in Japanese)"
+    url: "https://www.freee.co.jp/terms/ai-assistant/"
+    accessedAt: "2026-12-22"
 ---
 
 [freee](/en/articles/freee) and [Money Forward Cloud](/en/articles/moneyforward-cloud) are two products that Japanese sole proprietors often weigh against each other when they want to do their annual income tax return (kakutei shinkoku, filed every February to March) in the cloud. This comparison is written for someone who has not signed up yet: it lays out what each company's official pages say, item by item. Prices were checked on the official pages on December 22, 2026, and the other items on October 1 unless noted; none of it is a hands-on impression. Prices and features change, so check the official pages again before you sign up.
@@ -204,6 +210,11 @@ On Money Forward, email and chat support come with every plan, and phone support
 :::
 
 On operation from AI tools, as covered in [the freee dissection](/en/articles/freee), freee also publishes an official MCP server. That point is common to both.
+### What happens to bookkeeping data given to the AI
+
+:::fact
+The two companies' terms (checked December 22, 2026) put it differently. Money Forward's "AI Service Special Terms" (revised July 31, 2026) state that data entered into an AI service may be used to train its own AI models, and that training can be stopped only where the service has a function for it. freee's special terms for its AI Assistant say input and output data is used to analyze usage, improve the service and develop new features, without stating by name whether that includes training models.
+:::
 
 ### The leaks announced in autumn 2026 — both outside the core services
 
