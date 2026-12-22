@@ -1,16 +1,16 @@
 ---
-title: "ConoHa WING vs. Xserver Compared — One Price List Shows a Discount Rate, the Other a Cashback"
-description: "A comparison of ConoHa WING and Xserver, two shared hosts that people in Japan starting a WordPress site often find hard to choose between, using only official pages as of October 1, 2026. It lines up prices by contract length, campaign end dates and what happens at renewal, free-domain conditions, backups, trials and cancellation, and support channels, then sorts out which fits which situation. Behind the difference sit two origins: hourly billing inherited from a VPS, and a prepaid shared host sold since 2003."
-lead: "On a 36-month contract, ConoHa WING's Basic plan is ¥649 a month and Xserver's Standard plan is ¥990 (an effective ¥495 after cashback). Both are time-limited campaign figures, and they get cheap in different ways: one is a discount applied at sign-up, the other a refund you apply for half a year later. This piece checks the official pages against each other — how to read each price list, free domains, backups, trials, cancellation terms — and dissects how the two companies' designs differ."
+title: "ConoHa WING vs. Xserver: one still closed to new sign-ups, the other back to its undiscounted price list"
+description: "A comparison of ConoHa WING and Xserver, two shared hosts that people in Japan starting a WordPress site often find hard to choose between, using only official pages (prices and sign-up status checked on December 22, 2026). ConoHa WING has not accepted new sign-ups since November 14. It lines up prices by contract length, how campaigns work and what happens at renewal, free-domain conditions, backups, trials and cancellation, support channels, and how each handled the intrusion and the leak of autumn 2026, then sorts out which fits which situation."
+lead: "As of December 22, 2026, a 36-month contract costs ¥968 a month on ConoHa WING's Basic plan and ¥990 on Xserver's Standard plan. With no discounts on either price list, the gap is only ¥22. What decides the choice is whether you can sign up at all: ConoHa WING has been closed to new customers since November 14, and in December every one of its servers was down for a week. This piece checks the official pages against each other — how to read each price list, free domains, backups, trials, cancellation terms, and what happened this autumn — and dissects how the two companies' designs differ."
 slugA: "conoha-wing"
 slugB: "xserver"
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-21"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 sources:
   - label: "ConoHa WING official: pricing (WING Pack, regular pricing, campaign footnotes, payment methods)"
     url: "https://www.conoha.jp/wing/pricing/"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-22"
   - label: "ConoHa WING official: WING Pack (sign-up month, plan changes, auto-renewal of free domains)"
     url: "https://www.conoha.jp/wing/wingpack/"
     accessedAt: "2026-10-01"
@@ -28,7 +28,7 @@ sources:
     accessedAt: "2026-10-01"
   - label: "ConoHa WING official: top page (processing-speed and uptime claims with footnotes)"
     url: "https://www.conoha.jp/wing/"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-22"
   - label: "ConoHa WING news: notice of recovery from a DB connection outage on one host (2026-09-18)"
     url: "https://www.conoha.jp/wing/news/?ap=2015054832"
     accessedAt: "2026-10-02"
@@ -43,7 +43,7 @@ sources:
     accessedAt: "2026-10-01"
   - label: "Xserver official: pricing plans (plan comparison, price table, permanently free domain perk)"
     url: "https://www.xserver.ne.jp/price/"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-22"
   - label: "Xserver official: half-price cashback campaign (period, when to apply, how it is paid)"
     url: "https://www.xserver.ne.jp/campaign/campaign_260907.php"
     accessedAt: "2026-10-01"
@@ -73,7 +73,7 @@ sources:
     accessedAt: "2026-10-01"
   - label: "Xserver official: top page (uptime and server-speed claims, support channels)"
     url: "https://www.xserver.ne.jp/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Xserver Inc.: company history (service launched in July 2003)"
     url: "https://www.xserver.co.jp/history.php"
     accessedAt: "2026-10-01"
@@ -83,53 +83,85 @@ sources:
   - label: "ConoHa notice: Unauthorized access and resumption of service (2026-12-20, Japanese)"
     url: "https://www.conoha.jp/wing/news/?btn_id=wing-news--news_wing-news&ap=2015055114"
     accessedAt: "2026-12-21"
+  - label: "ConoHa news: new sign-ups resume (2026-11-13, Japanese)"
+    url: "https://www.conoha.jp/news/?ap=2015055009"
+    accessedAt: "2026-12-22"
+  - label: "ConoHa news: new sign-ups stopped for emergency maintenance (2026-11-14, Japanese)"
+    url: "https://www.conoha.jp/news/?ap=2015055013"
+    accessedAt: "2026-12-22"
+  - label: "ConoHa official: new sign-ups are suspended (Japanese)"
+    url: "https://www.conoha.jp/wing/ems/"
+    accessedAt: "2026-12-22"
+  - label: "ConoHa news: unauthorized access and restart status (2026-12-16, Japanese)"
+    url: "https://www.conoha.jp/wing/news/?btn_id=wing-news--news_wing-news&ap=2015055106"
+    accessedAt: "2026-12-22"
+  - label: "Xserver news: temporary closure of official sites and control panels as a preventive safety measure (2026-10-22, Japanese)"
+    url: "https://www.xserver.ne.jp/news_detail.php?view_id=19734"
+    accessedAt: "2026-12-22"
+  - label: "Xserver news: apology and notice on the leak from a contracted email delivery service (2026-10-23, updated October 29, Japanese)"
+    url: "https://www.xserver.ne.jp/news_detail.php?view_id=19739"
+    accessedAt: "2026-12-22"
 ---
 
 When someone in Japan starts a blog or a small-business site on WordPress, two names that tend to stay on the shortlist are [ConoHa WING](/en/articles/conoha-wing) and [Xserver](/en/articles/xserver). Both are shared hosting — what Japan calls a "rental server," where many customers share one machine — and on the entry plans the officially published storage, CPU and memory figures are almost identical. Where they differ is in how the price is presented and how the contract binds you.
 
-This piece is written only from what the two companies' official pages said when fetched on October 1, 2026. This site did not sign up for either service or measure its speed or usability. Prices and campaigns change on a short cycle, so check the official pricing pages for the latest numbers before signing up. All prices below are in Japanese yen and tax-inclusive (Japan's consumption tax), as both companies state.
+This piece is written from what the two companies' official pages said (prices and sign-up status on December 22, 2026, the other items on October 1 unless noted). This site did not sign up for either service or measure its speed or usability. Prices and campaigns change on a short cycle, so check the official pricing pages for the latest numbers before signing up. All prices below are in Japanese yen and tax-inclusive (Japan's consumption tax), as both companies state.
 
-## Comparing the prices — the same 36 months gets cheap in two different ways
+## First, check which one you can sign up for
 
 :::fact
-ConoHa WING's pricing page (as of October 1, 2026) says all displayed prices include tax and that the setup fee is free. There are two pricing types: "WING Pack," where you prepay the whole contract term in one payment, and "regular pricing" (通常料金), billed by the hour. Regular pricing is ¥2.5 per hour up to ¥1,452 per month for Basic, ¥4.4 up to ¥2,640 for Standard, and ¥8.8 up to ¥5,280 for Premium. WING Pack monthly prices are in the table below; the page's footnote calls them "campaign prices applied to new sign-ups made by 16:00 on October 7, 2026." The campaign is named the "EarlyAutumn campaign."
+According to ConoHa's news posts, it stopped new sign-ups on October 24, 2026, citing emergency maintenance, reopened at 16:00 on November 13, and stopped them again at 16:55 the next day. This covers ConoHa WING as well as ConoHa VPS, AI Canvas, Pencil, and others. The reopening date is "undecided," and when we checked on December 22, the official site still said new applications were suspended. Xserver closed its official sites and control panels as a precaution at 16:00 on October 21, and reopened them, new sign-ups included, at around 20:10 the next day.
+:::
+
+In other words, someone signing a new contract today can only choose Xserver. Read the comparison below for when ConoHa WING reopens, or if you are already a customer thinking about renewing or moving.
+
+## Comparing the prices — without discounts, almost the same
+
+:::fact
+ConoHa WING's pricing page (as of December 22, 2026) says all displayed prices include tax and that the setup fee is free. There are two pricing types: "WING Pack," where you prepay the whole contract term in one payment, and "regular pricing" (通常料金), billed by the hour. Regular pricing is ¥2.5 per hour up to ¥1,452 per month for Basic, up to ¥2,640 for Standard, and up to ¥5,280 for Premium. WING Pack monthly prices are in the table below, and the page shows no campaign.
 
 | ConoHa WING, WING Pack (tax incl., per month) | Basic | Standard | Premium |
 | --- | --- | --- | --- |
 | 3 months | ¥1,331 | ¥2,530 | ¥5,060 |
 | 6 months | ¥1,210 | ¥2,365 | ¥4,730 |
-| 12 months | ¥991 | ¥2,145 | ¥4,290 |
-| 24 months | ¥844 | ¥2,035 | ¥4,070 |
-| 36 months | ¥649 | ¥1,925 | ¥3,850 |
+| 12 months | ¥1,089 | ¥2,145 | ¥4,290 |
+| 24 months | ¥1,029 | ¥2,035 | ¥4,070 |
+| 36 months | ¥968 | ¥1,925 | ¥3,850 |
 :::
 
 :::fact
-Xserver's pricing page (as of October 1, 2026) likewise says all displayed prices include tax, with a setup fee of ¥0. The monthly figure is the contract-term price converted to a per-month amount, and payment is a single prepayment for the whole term. The page carries the note "campaign prices from 2026/9/7 17:00 to 2026/10/5 17:00 are applied," and new contracts of 12 months or longer get half of the fee back as cashback. The figures in parentheses are the monthly amounts the company presents as "effective" after cashback.
+Xserver's pricing page (as of December 22, 2026) likewise says all displayed prices include tax, with a setup fee of ¥0. The monthly figure is the contract-term price converted to a per-month amount, and payment is a single prepayment for the whole term. It shows no campaign either.
 
 | Xserver (tax incl., per month) | Standard | Premium | Business |
 | --- | --- | --- | --- |
 | 3 months | ¥1,320 | ¥2,640 | ¥5,280 |
 | 6 months | ¥1,210 | ¥2,420 | ¥4,840 |
-| 12 months | ¥1,100 (effective ¥550) | ¥2,200 (effective ¥1,100) | ¥4,400 (effective ¥2,200) |
-| 24 months | ¥1,045 (effective ¥522) | ¥2,090 (effective ¥1,045) | ¥4,180 (effective ¥2,090) |
-| 36 months | ¥990 (effective ¥495) | ¥1,980 (effective ¥990) | ¥3,960 (effective ¥1,980) |
+| 12 months | ¥1,100 | ¥2,200 | ¥4,400 |
+| 24 months | ¥1,045 | ¥2,090 | ¥4,180 |
+| 36 months | ¥990 | ¥1,980 | ¥3,960 |
 :::
 
-The two tables look alike, but the mechanism differs. ConoHa WING's ¥649 is a price already discounted at the moment you sign up. Xserver's ¥495 is a conversion: you first prepay 36 months at ¥990, and the figure assumes you later receive half of it back.
+Put the two undiscounted price lists side by side and the entry plans cost nearly the same. By this site's simple arithmetic, the total paid up front on a 36-month contract is ¥968 × 36 = ¥34,848 for ConoHa WING Basic and ¥990 × 36 = ¥35,640 for Xserver Standard: a difference of ¥792 over three years.
+
+### The gap opens during campaigns
 
 :::fact
-According to Xserver's campaign page, the cashback is not paid automatically. Around the 10th of the month after six full months have passed from the sign-up date, an email explaining how to apply is sent to the registered address, and you apply by following it. It is paid by bank transfer or at a convenience store (Seven Bank ATM or Lawson). If the server contract has already ended at the time of application — through a refund or cancellation, for example — it is not eligible. The campaign covers server accounts newly signed up for during the campaign period.
+On October 1, 2026, when we first wrote this comparison, both companies were running campaigns. ConoHa WING discounted the price at sign-up: Basic on a 36-month contract was ¥649 a month (until October 7), then ¥678 until October 22 and ¥659 until November 5. Until October 5, Xserver paid back half of the fee on new contracts of 12 months or longer (an effective ¥495 for Standard on 36 months), and until November 4 it applied campaign prices of up to 30% off (¥693 for the same contract).
 :::
 
-By this site's simple arithmetic, the total paid up front on a 36-month contract is ¥649 × 36 = ¥23,364 for ConoHa WING Basic and ¥990 × 36 = ¥35,640 for Xserver Standard. With Xserver, ¥17,820 of that comes back more than half a year later. The amount that leaves your pocket first, and the need to remember to apply, are two differences the headline monthly price does not show.
+:::fact
+According to the page for Xserver's September–October campaign, that cashback was not paid automatically. Around the 10th of the month after six full months had passed from the sign-up date, an email explained how to apply, and you applied by following it. It was paid by bank transfer or at a convenience store, and contracts that had already ended at the time of application were not eligible.
+:::
+
+If you wait for the next campaign, look past the headline monthly price and check whether the discount applies when you sign up or is something you claim later. The amount that leaves your pocket first, and the need to remember to apply, do not show up in an "effective" monthly price.
 
 ### The price when you renew
 
 :::fact
-ConoHa WING's FAQ says of the ¥649 monthly price that "this campaign price is applied to the initial contract, and its content and discount rate may change or end." WING Pack auto-renewal is "ON" by default; the renewal payment is taken 30 days before the contract expiry date and cannot be cancelled after that. Xserver announced on October 31, 2025 that it would unify monthly prices that had differed between auto-renewal, manual renewal and new contracts, and said the monthly prices of 12-, 24- and 36-month contracts were unchanged. The half-price cashback covers new sign-ups.
+As of October, ConoHa WING's FAQ said of the ¥649 campaign price that "this campaign price is applied to the initial contract, and its content and discount rate may change or end." WING Pack auto-renewal is "ON" by default; the renewal payment is taken 30 days before the contract expiry date and cannot be cancelled after that. Xserver announced on October 31, 2025 that it would unify monthly prices that had differed between auto-renewal, manual renewal and new contracts, and said the monthly prices of 12-, 24- and 36-month contracts were unchanged. The campaigns all covered new sign-ups only.
 :::
 
-The specific monthly price applied when a ConoHa WING contract renews was not written as a number on the official pages this site checked. For Xserver, going by the official explanation, a renewal is billed at the price-table monthly rate without cashback (¥990 for Standard on 36 months). In neither case is the low price of the first term certain to continue. If you plan to stay for years, confirm with the company what you will pay after renewal rather than the first-term figure.
+The specific monthly price applied when a ConoHa WING contract renews was not written as a number on the official pages this site checked. For Xserver, going by the official explanation, a renewal is billed at the monthly rate in the price table above (¥990 for Standard on 36 months). In neither case is the low price of the first term certain to continue. If you plan to stay for years, confirm with the company what you will pay after renewal rather than the first-term figure.
 
 ## What the entry plans contain — matching numbers, different words
 
@@ -152,10 +184,14 @@ ConoHa WING's uptime figure covers results up to July 31, 2026, and defines an o
 :::
 
 :::fact
-ConoHa WING went down again after this comparison was written. According to ConoHa's notices, around 19:50 on December 12, 2026 the company detected unauthorized third-party access to another rental server service it manages, and it stopped every ConoHa WING server from around 13:20 on December 13. Mail resumed at 19:00 that day, but website display and the control panel stayed down. According to the final report on December 20, web display resumed in stages from about 8:00 on December 17, and every service was back by about 15:30 on December 20. The report says traces of unauthorized access were confirmed, and that the affected environments were rebuilt and restored from the latest backup taken before 6:00 on December 12.
+ConoHa WING went down again after this comparison was written. According to ConoHa's notices, around 19:50 on December 12, 2026 the company detected unauthorized third-party access to another rental server service it manages, and it stopped every ConoHa WING server from around 13:20 on December 13. Mail resumed at 19:00 that day except for some customers (all of it was back at around 19:00 on December 14), but website display and the control panel stayed down. According to the final report on December 20, web display resumed in stages from about 8:00 on December 17, and every service was back by about 15:30 on December 20. The report says traces of unauthorized access were confirmed, and that the affected environments were rebuilt and restored from the latest backup taken before 6:00 on December 12. A December 16 post says data stored on some customers' servers may have been viewed. When we looked at the top page again on December 22, we could not find an uptime figure on it.
 :::
 
-This site did not survey Xserver's outage notices for the same period in the same way. This does not mean only one side had incidents; read it as an example of how an uptime display comes with a period and a definition.
+:::fact
+Xserver made two announcements of its own the same autumn. On October 21, ahead of the publication of serious PHP vulnerabilities (PHP2Shell), it closed its official sites and control panels until the next day. Customers' servers kept running, and it says this was not a response to unauthorized access. The other was a leak from Blastmail, the outside service it had contracted for email delivery: according to its October 23 notice (updated on the 29th), a recipient list with 459,679 email addresses got out. Passwords and payment information were not included, and no unauthorized access to its own systems has been confirmed.
+:::
+
+The two are different in kind. At ConoHa WING the servers themselves were entered and sites went down; at Xserver, contact details leaked from a contractor. Both are reasons to keep your own backup outside the server and to be wary of emails that claim to come from the company.
 
 Since each company states that its own speed ranks first, these displays alone cannot settle which is faster. Both are the companies' claims, not measurements by this site. The footnote text giving the basis for Xserver's speed claim could not be confirmed within the top page this site fetched.
 
@@ -195,10 +231,11 @@ Xserver lets you "touch it for 10 days before paying." ConoHa WING lets you "pay
 
 This is not a ranking. Here is what the official conditions suggest for each situation.
 
-- If you are taking a contract of 12 months or longer and want to keep the first payment small, ConoHa WING's WING Pack tends to fit. The discount applies at sign-up, and nothing has to be claimed later. On 3- and 6-month contracts the two entry plans cost almost the same per month (¥1,331 versus ¥1,320 on 3 months, ¥1,210 for both on 6 months).
-- If you are confident you will remember to apply half a year later, and can think in post-refund terms, Xserver's cashback tends to fit. On a 36-month contract the effective monthly price the company presents is ¥495 for Standard.
+- If you want to sign a new contract now, Xserver is the only choice. As of December 22, 2026, ConoHa WING is not accepting new sign-ups.
+- If you compare undiscounted prices, the entry plans cost almost the same per month (¥968 versus ¥990 on 36 months, ¥1,089 versus ¥1,100 on 12 months, ¥1,210 for both on 6 months). The conditions below matter more than the price.
+- If you can wait a few months, you could hold out for the next campaign. In autumn 2026, ConoHa WING discounted at sign-up, while Xserver offered half back on a later claim and then 30% off at sign-up.
 - If you want to check the control panel and behavior before committing, Xserver has the 10-day free trial. Note that using WordPress Quick Start removes the trial.
-- If you may use it only for days or weeks, or have not decided whether to continue, ConoHa WING has regular pricing: billed by the hour, with no minimum term. It does not come with a free domain.
+- If you may use it only for days or weeks, or have not decided whether to continue, ConoHa WING has regular pricing once sign-ups reopen: billed by the hour, with no minimum term. It does not come with a free domain.
 - If you want a 12-month contract to see how things go, watch the number of free domains. Xserver Standard gives one on 12 months; ConoHa WING's WING Pack gives up to two regardless of term.
 - If the second domain matters to you, the choices differ: eight types at ConoHa WING, three at Xserver, overlapping on .online and .site.
 - If you want to ask questions by chat, look at how each lists its channels. Within the pages this site checked, Xserver states a chat channel and its hours, while ConoHa WING's pricing page says "phone and email support."
@@ -229,4 +266,4 @@ Xserver, as [its dissection](/en/articles/xserver) describes, is a company that 
 In other words, this site reads the difference between the two as less about which is cheaper and more about where each put the freedom to leave. ConoHa WING places that freedom in a separate pricing type, regular pricing, and has you give it up in exchange for the discount. Xserver places it in the first 10 days, and then locks in with the prepaid term. Shared hosting is a business where the cost per contract falls as more customers stay longer, so both designs are presumed to point the same way: a wide entrance that leads to long-term contracts.
 :::
 
-ConoHa WING and Xserver have almost identical numbers on their entry plans. What differs is the shape of the contract: whether you take the discount up front or receive it later, and whether the freedom to try lives in hourly billing or in ten free days. The monthly figures may be different by next week. What changes less easily is the design behind the price lists — a company that grew out of a VPS, and one that has kept selling shared hosting.
+ConoHa WING and Xserver have almost identical numbers on their entry plans. Their undiscounted monthly prices are nearly the same too. What differs is the shape of the contract: whether the freedom to try lives in hourly billing or in ten free days. The monthly figures, and whether sign-ups are open, may be different by next week. What changes less easily is the design behind the price lists — a company that grew out of a VPS, and one that has kept selling shared hosting.

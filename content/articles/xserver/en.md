@@ -1,13 +1,13 @@
 ---
 service: "Xserver"
 title: "A Shared Server From ¥990 a Month Opens Up to AI Agents — Xserver Is Rebuilding Japan's Biggest WordPress Home, 30% of the Market, Around an API and MCP"
-description: "Xserver is the rental server that claims the No. 1 share in Japan. It started in Osaka in 2003 and has grown to 2.5 million hosted sites and ¥8.35 billion in revenue, and in 2026 this veteran of shared hosting shipped a REST API, a CLI, and an official MCP server in quick succession. A dissection — from official news posts, manuals, and company pages — of a web server that runs nginx alongside Apache, new machines with 5th-gen EPYC and NVMe, the acquisition of the free Cocoon theme business, prepaid long-term pricing, and flat A8.net rewards next to a 20% friend-referral program."
+description: "Xserver is the rental server that claims the No. 1 share in Japan. It started in Osaka in 2003 and has grown to 2.5 million hosted sites and ¥8.35 billion in revenue, and in 2026 this veteran of shared hosting shipped a REST API, a CLI, and an official MCP server in quick succession. A dissection — from official news posts, manuals, and company pages — of a web server that runs nginx alongside Apache, new machines with 5th-gen EPYC and NVMe, the acquisition of the free Cocoon theme business, prepaid long-term pricing, the response to the PHP vulnerabilities and the leak from a contractor in October 2026, and flat A8.net rewards next to a 20% friend-referral program."
 lead: "\"Add the domain example.com and install WordPress\" — in May 2026, Xserver wrote in an official announcement that asking an AI assistant exactly that is now enough to configure a server. The company that claims the No. 1 share in Japan and has become a default home for WordPress sites, on shared servers that cost from ¥990 a month on a 36-month contract, has opened API and MCP doors next to its control panel. This is a dissection of how a 23-year-old shared hosting business is built and how it makes money."
 category: dev-tool
 tags: [hosting, wordpress, api, mcp, small-business]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://www.xserver.ne.jp/"
 # Affiliate link placeholder: the owner must join the Xserver program on A8.net
 # (see https://www.xserver.ne.jp/affiliate.php — flat reward per contract by plan) before enabling this block.
@@ -170,6 +170,21 @@ sources:
   - label: "XServer Business official: Business partner program (Japanese)"
     url: "https://business.xserver.ne.jp/partner/"
     accessedAt: "2026-09-28"
+  - label: "Xserver news: temporary closure of official sites and control panels as a preventive safety measure (2026-10-22, Japanese)"
+    url: "https://www.xserver.ne.jp/news_detail.php?view_id=19734"
+    accessedAt: "2026-12-22"
+  - label: "Xserver official: response to the PHP vulnerabilities CVE-2026-109618 and CVE-2026-109619, and FAQ (Japanese)"
+    url: "https://www.xserver.ne.jp/php_vulnerability.php"
+    accessedAt: "2026-12-22"
+  - label: "Datadog Security Labs: PHP2Shell (CVE-2026-109618, CVE-2026-109619)"
+    url: "https://securitylabs.datadoghq.com/articles/php2shell-critical-vulnerabilities-in-php/"
+    accessedAt: "2026-12-22"
+  - label: "Xserver news: apology and notice on the leak from a contracted email delivery service (2026-10-23, updated October 29, Japanese)"
+    url: "https://www.xserver.ne.jp/news_detail.php?view_id=19739"
+    accessedAt: "2026-12-22"
+  - label: "Xserver news: response to the PHP vulnerabilities published on December 17 (2026-12-18, Japanese)"
+    url: "https://www.xserver.ne.jp/news_detail.php?view_id=20224"
+    accessedAt: "2026-12-22"
 ---
 
 When someone in Japan starts a blog, or a small company builds its website, the first name that comes up in many "which server should I pick" articles is Xserver. It is not a flashy new cloud. It is an Osaka company that has spent 23 years selling shared servers for roughly ¥1,000 a month. In 2026, that company opened a series of doors that let AI agents operate a server without going through the control panel.
@@ -230,12 +245,26 @@ In our observation (2026-09-28), shared server hostnames (sv13001.xserver.jp and
 The official MCP server on npm, xserver-mcp, was registered on April 22, 2026, and reached version 1.5.0 on September 8, 1.6.0 on October 20 and 1.6.1 on October 26 (still the latest as of December 21, 2026). It is MIT-licensed, and its maintainer address is developer@xserver.co.jp. The manual gives setup examples for Cursor, Claude Desktop, VS Code (GitHub Copilot), Claude Code, and Codex. The MCP server exposes the same functions as the XServer API: domains and subdomains, free SSL, DNS records, mail accounts, WordPress installation, MySQL, FTP, SSH keys, cron, PHP versions, and access and error logs.
 :::
 
+## Autumn 2026: a preventive closure, and a leak from a contractor
+
+:::fact
+According to Xserver's official news, at 16:00 on October 21, 2026 it closed access to its service sites and control panels. It says this was a preventive measure, because details and a fix for a vulnerability in PHP, which its own systems use, were due to be published that night, and not a response to unauthorized access. The control panels came back at around 9:30 the next day, and the service sites and new sign-ups for every service at around 20:10. Customers' servers kept running, and it says website display and email were not affected. The vulnerabilities were CVE-2026-109618 and CVE-2026-109619, known as "PHP2Shell"; according to Datadog's analysis, they can let an outsider run code on PHP that serves HTTP. According to Xserver's status page, it put mitigations in place by 12:00 on October 21, before publication, then moved PHP 8.2–8.5 to the fixed releases, patched the end-of-life versions 5.1–8.1 itself, and finished on every server at 6:20 on October 26. For a separate set of PHP vulnerabilities published on December 17, it says it had completed measures on all versions from 5.1 to 8.5 by 12:00 the next day.
+:::
+
+:::fact
+On the same October 21, the company behind Blastmail, an outside service Xserver used to send news and campaign emails, disclosed unauthorized access and an information leak. According to Xserver's October 23 notice (updated on the 29th), the entire recipient list it had registered was leaked, including 459,679 email addresses, 380,384 names, 115,702 company names, and 316,453 entries for the service in use. Login passwords, postal addresses, phone numbers, and payment information were not included, and no unauthorized access to its own systems or control panels has been confirmed. The company said it would stop using Blastmail and move to a delivery system it develops itself, and warned customers about suspicious emails that impersonate it.
+:::
+
+:::guess
+The two events show how far a defender's reach goes. For the PHP it runs itself, the company could put mitigations in place half a day before publication and even patch old versions that are no longer supported. For a shared host carrying sites that still run on old PHP, sparing customers that work appears to be part of the product's value. A list leaking from an outside service entrusted with email delivery, on the other hand, cannot be prevented by hardening your own servers. What leaked is the very fact of being an Xserver customer, so it is safer to assume that impersonation emails using it will continue for some time.
+:::
+
 ## Business model
 
 Xserver's revenue rests on shared hosting fees. Its pricing stands out in two ways: the longer you prepay, the lower the monthly price, and campaigns run almost constantly.
 
 :::fact
-According to the pricing page (as of September 28, 2026), there is no setup fee, and the monthly price including tax for Standard is ¥1,320 on a 3-month contract, ¥1,100 on 12 months, and ¥990 on 36 months. On a 36-month contract, Premium is ¥1,980 and Business ¥3,960, with 500GB, 600GB, and 700GB of NVMe disk respectively. The whole contract period is paid up front, and every plan comes with a 10-day free trial. From September 7 to October 5, 2026, a campaign refunded half the fee on new contracts of 12 months or longer (an effective ¥495 a month for Standard on a 36-month contract). After that, campaign prices of up to 30% off applied from 17:00 on October 5 to 17:00 on November 4, 2026, bringing Standard on a 36-month contract to ¥693 a month (pricing page, checked 2026-10-13). When checked on December 15, 2026, neither the pricing page nor the top page showed a campaign, and the regular price table above applied. For new contracts, custom domains stay free for as long as the contract lasts: one on a 12-month Standard contract, two on Standard contracts of 24 months or more, and two on every Premium or Business contract. From December 2025, Xserver ended the discount it had given to 1-, 3-, and 6-month auto-renewals, and told customers that switching to 12 months or longer would keep their monthly price unchanged.
+According to the pricing page (as of September 28, 2026), there is no setup fee, and the monthly price including tax for Standard is ¥1,320 on a 3-month contract, ¥1,100 on 12 months, and ¥990 on 36 months. On a 36-month contract, Premium is ¥1,980 and Business ¥3,960, with 500GB, 600GB, and 700GB of NVMe disk respectively. The whole contract period is paid up front, and every plan comes with a 10-day free trial. From September 7 to October 5, 2026, a campaign refunded half the fee on new contracts of 12 months or longer (an effective ¥495 a month for Standard on a 36-month contract). After that, campaign prices of up to 30% off applied from 17:00 on October 5 to 17:00 on November 4, 2026, bringing Standard on a 36-month contract to ¥693 a month (pricing page, checked 2026-10-13). When checked on December 15 and 22, 2026, neither the pricing page nor the top page showed a campaign, and the regular price table above applied. For new contracts, custom domains stay free for as long as the contract lasts: one on a 12-month Standard contract, two on Standard contracts of 24 months or more, and two on every Premium or Business contract. From December 2025, Xserver ended the discount it had given to 1-, 3-, and 6-month auto-renewals, and told customers that switching to 12 months or longer would keep their monthly price unchanged.
 :::
 
 :::fact

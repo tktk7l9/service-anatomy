@@ -1,13 +1,16 @@
 ---
 service: "Lolipop!"
 title: "A ¥121-a-Month Shared Host Added MCP, AI Agents, an AI Gateway, and a Deploy Platform in Six Months — Dissecting Why Lolipop!, 380,000 Contracts and 25 Years In, Is Rebuilding Itself as \"the Server AI Agents Choose\""
-description: "Lolipop!, run by GMO Pepabo, is a Japanese shared hosting service that launched in November 2001. It had 380,000 contracts at the end of June 2026 and ¥1,348 million in revenue in the first half of 2026. Its five plans run from the ¥121-a-month Economy to the ¥2,420 Enterprise, and the unit price on a 36-month contract is up to 2.2 times lower than on a one-month contract. Between April and September 2026 it launched, in quick succession, an AI Agent Cloud that runs OpenClaw in one click, Deploy Now for publishing with a single npx command, an AI Gateway that calls models from 14 providers through one key, a public API and MCP server, and a skill.md written for AI coding agents to read. Using GMO Pepabo's earnings presentation, press releases, the official pricing, spec, and reseller pages, the Pepabo Tech Portal tech stack list, and this site's own observations, the article dissects the pricing ladder, shared servers on OpenStack and bare metal, and the relationship between investment in the new AI services and profit."
-lead: "Open the Lolipop! pricing page and the ¥121-a-month Economy and ¥330 Lite plans are what you see first. In the same navigation, 2026 added \"MCP server and public API,\" \"AI Agent Skills,\" \"AI Agent Cloud,\" \"AI Gateway,\" and \"Deploy Now.\" A 25-year-old Japanese shared host rewrote its signboard in six months, from the assumption that a person works the control panel in a browser to the assumption that an AI agent works it through an API. The cost of that investment appears, as a concrete number, in the parent company's earnings presentation under the reasons operating profit fell."
+description: "Lolipop!, run by GMO Pepabo, is a Japanese shared hosting service that launched in November 2001. It had 380,000 contracts at the end of June 2026 and ¥1,348 million in revenue in the first half of 2026. Its five plans run from the ¥121-a-month Economy to the ¥2,420 Enterprise, and the unit price on a 36-month contract is up to 2.2 times lower than on a one-month contract. Between April and September 2026 it launched, in quick succession, an AI Agent Cloud that runs OpenClaw in one click, Deploy Now for publishing with a single npx command, an AI Gateway that calls models from 14 providers through one key, a public API and MCP server, and a skill.md written for AI coding agents to read. Using GMO Pepabo's earnings presentation, press releases, the official pricing, spec, and reseller pages, the Pepabo Tech Portal tech stack list, and this site's own observations, the article dissects the pricing ladder, shared servers on OpenStack and bare metal, the relationship between investment in the new AI services and profit, the stop on new sign-ups since October 2026, and the leak of 516,564 customer records announced in November."
+lead: "Open the Lolipop! pricing page and the ¥121-a-month Economy and ¥330 Lite plans are what you see first. In the same navigation, 2026 added \"MCP server and public API,\" \"AI Agent Skills,\" \"AI Agent Cloud,\" \"AI Gateway,\" and \"Deploy Now.\" A 25-year-old Japanese shared host rewrote its signboard in six months, from the assumption that a person works the control panel in a browser to the assumption that an AI agent works it through an API. The cost of that investment appears, as a concrete number, in the parent company's earnings presentation under the reasons operating profit fell. And since October 24, new sign-ups under that signboard have been closed."
 category: dev-tool
 tags: [hosting, wordpress, ai, mcp, small-business, ai-agent, vibe-coding]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
+expires:
+  - date: "2027-01-31"
+    claim: "The stop on new rental-server sign-ups, free trials included (since October 24, 2026; still in place when checked on December 22), and follow-ups on the investigation and prevention measures"
 serviceUrl: "https://lolipop.jp/"
 # Affiliate link placeholder: Lolipop's official "取次店制度" (https://lolipop.jp/partner/) is a
 # referral scheme for web agencies and freelancers who introduce clients (rewards per plan:
@@ -23,7 +26,7 @@ serviceUrl: "https://lolipop.jp/"
 vendor: "GMO Pepabo, Inc."
 origin: "JP"
 heroTheme: "lolipop"
-scores: { product: 4.0, ux: 3.5, tech: 4.0, business: 3.5 }
+scores: { product: 3.5, ux: 3.5, tech: 3.5, business: 3.5 }
 techStack:
   - layer: "Shared servers (OS and web server)"
     name: "Ubuntu + nginx + Apache HTTP Server (Economy to Standard) / LiteSpeed Web Server (6.3, High Speed and Enterprise)"
@@ -127,9 +130,18 @@ sources:
   - label: "logmi Finance: GMO Pepabo results briefing for Q3 FY2026 (2026-11-13, Japanese)"
     url: "https://finance.logmi.jp/articles/386445"
     accessedAt: "2026-12-21"
+  - label: "Lolipop! official: suspension of new sign-ups and some features (updated 2026-11-26, Japanese)"
+    url: "https://lolipop.jp/info/news/8246/"
+    accessedAt: "2026-12-22"
+  - label: "Lolipop! official: notice of an information leak through unauthorized access (2026-11-27, Japanese)"
+    url: "https://lolipop.jp/info/news/8279/"
+    accessedAt: "2026-12-22"
+  - label: "@IT: about 110,000 passwords stored in plain text in the Lolipop! leak affecting about 510,000 (2026-12-01, Japanese)"
+    url: "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news032.html"
+    accessedAt: "2026-12-22"
 ---
 
-Lolipop! is a Japanese shared hosting service that GMO Pepabo has run since 2001. It rents shared servers from ¥121 a month, mostly for WordPress sites and email. On top of that base, 2026 stacked five new services for AI agents in six months. A business of renting cheap servers in volume and a signboard reading "domestic infrastructure for AI" now live under the same brand.
+Lolipop! is a Japanese shared hosting service that GMO Pepabo has run since 2001. It rents shared servers from ¥121 a month, mostly for WordPress sites and email. On top of that base, 2026 stacked five new services for AI agents in six months. A business of renting cheap servers in volume and a signboard reading "domestic infrastructure for AI" now live under the same brand. When we checked on December 22, 2026, however, new sign-ups for the rental server were closed, and in November the company had announced a leak of customer information.
 
 ## Service overview
 
@@ -186,6 +198,22 @@ According to the Pepabo Tech Portal interview of 2026-09-30 (part 2), Deploy Now
 The shared servers themselves appear to sit on the company's own bare metal and OpenStack private cloud (the Nyah network seen in this site's observation), and a ¥121 monthly price presumably holds only because owned equipment keeps the cost down. The 2026 services add, outside those shared servers, an independent server per AI agent (AI Agent Cloud), containers that start only when accessed (Deploy Now), and a front door to each vendor's LLMs (AI Gateway), each billed on a different unit from the shared host's prepaid long-term contracts. Deploy Now's disposable build environments and sleep-and-wake behavior presumably reuse the container platforms listed in the tech stack, such as Kubernetes and haconiwa. The design of skill.md, which has the AI drive a browser on its own, can also be read as the flip side of a control panel that only got a public API in July 2026 and still has operations that are not exposed through it.
 :::
 
+## Autumn 2026: sign-ups closed, and a leak of 510,000 records
+
+:::fact
+According to Lolipop!'s official notice, it stopped new sign-ups, free trials included, at 14:08 on October 24, 2026. Existing services (website display, email, and logging in to the user page) remain available. It then stopped WebDAV in the early hours of October 25 and new sign-ups for the backup option on the 28th, and since November 26 it has also stopped handing over backup data on request. No date is given for reopening, and when we checked on December 22, the top page still said it was not accepting new applications.
+:::
+
+:::fact
+According to a notice dated November 27, there was unauthorized access to an internal system, and customer information was taken out through the company's data analysis platform. It covers 516,564 records from the rental server, Deploy Now, AI Homepage, and AI Agent Cloud, with names, postal codes, prefectures, email addresses, and, for some customers, dates of birth. On November 24 the company detected suspicious data downloads in its audit logs, disabled the credentials used, and cut off the route. Also leaked were 8,322 FTP and WebDAV passwords the company had set provisionally, 4,170 initial passwords for accounts created through Muumuu Domain, and 105,608 Basic-authentication IDs and passwords from the access restriction feature; these had been stored in plain text. The affected passwords were force-reset by the next day, and the company says it is changing how they are stored. Credit card and bank account information is not included, and customers' websites were not the cause. The route of the intrusion has not been made public. Some data of customers who had already left was also still there.
+:::
+
+:::guess
+That the data left through a data analysis platform, not the server platform, shows that the safety of shared hosting is not decided by server settings alone. Basic-authentication passwords can normally be stored as hashes in the file placed on the server, so the original values were presumably kept for convenience, for example to show them again in the control panel. A service that has run for 25 years tends to keep storage decisions made long ago. If it is going to add services that open operations to AI agents, taking stock of these old layers appears to come first.
+:::
+
+If you use Lolipop!, follow the official guidance to set your FTP and Basic-authentication passwords again, and change them on any other service where you used the same ones.
+
 ## Business model
 
 Revenue rests on shared hosting fees (380,000 contracts) and the paid options and new services stacked on top. The parent company's earnings presentation counts the AI-related services inside Lolipop! and states plainly that the investment is pulling operating profit down.
@@ -206,4 +234,4 @@ Set against the unit prices, the ¥4,400 reward for a new Standard contract (¥6
 The 2026 AI services show up in the accounts, at least for the first half, as cost rather than profit. Pricing Deploy Now's Free plan at ¥0, AI Gateway with no monthly base fee, and AI Agent Cloud at ¥1,200 a month appears to put building a track record for the "services chosen by AI agents" strategy ahead of near-term revenue. The 380,000 shared hosting contracts were built on people placing WordPress sites, and when that demand shifts toward having AI agents build sites, whether higher-priced services can be added for the same customers is presumably what the parent company's "higher revenue per customer" will consist of.
 :::
 
-A company that has sold a ¥121-a-month server for 25 years added an MCP server, an execution environment for AI agents, an AI gateway, and a deploy platform in six months. The cost is written in the earnings presentation as a reason operating profit fell, and revenue is still carried by shared hosting. Whether a business of renting cheap servers in volume grows into domestic infrastructure for AI agents will show up on the same line of the same document next year.
+A company that has sold a ¥121-a-month server for 25 years added an MCP server, an execution environment for AI agents, an AI gateway, and a deploy platform in six months. The cost is written in the earnings presentation as a reason operating profit fell, and revenue is still carried by shared hosting. Whether a business of renting cheap servers in volume grows into domestic infrastructure for AI agents will show up on the same line of the same document next year. Before that, the company has to reopen the sign-ups it closed and explain the cause of the leak and how it will prevent another.
