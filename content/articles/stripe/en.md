@@ -6,7 +6,7 @@ lead: "Few people have ever seen Stripe's product on a screen. Developers call a
 category: saas
 tags: [payments, fintech, api, ruby, developer-experience, merchant-of-record, sales-tax, ai-agent]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-03"
 serviceUrl: "https://stripe.com/"
 expires:
@@ -166,6 +166,12 @@ sources:
   - label: "Stripe newsroom: Stripe and Anthropic help entrepreneurs run their business inside Claude Duet (2026-10-21)"
     url: "https://stripe.com/newsroom/news/anthropic-and-stripe"
     accessedAt: "2026-12-21"
+  - label: "Stripe Newsroom: announcement marking 10 years in Japan (2026-09-30)"
+    url: "https://stripe.com/jp/newsroom/news/stripe-marks-10-years-in-japan-with-new-products-to-accelerate-the-growth-of-digital-businesses"
+    accessedAt: "2026-12-22"
+  - label: "Stripe docs: Terminal countries and payment methods"
+    url: "https://docs.stripe.com/terminal/payments/collect-card-payment/supported-card-brands"
+    accessedAt: "2026-12-22"
 ---
 
 Stripe provides the infrastructure for online payments. Brothers Patrick and John Collison, from Ireland, founded it in the US in 2010 with the mission to "increase the GDP of the internet." End users almost never see a Stripe screen; its product is an API running behind the payment buttons of online stores and SaaS apps. In 2026 the scope of that product widened sharply. The company that sells payment parts also became a "seller" that takes on tax, chargebacks and buyer questions, and it has been buying in usage metering, AI model routing and small-business lending.
@@ -237,6 +243,10 @@ Stripe's revenue centers on payment processing fees and extends into software fo
 
 :::fact
 This site read the official pricing pages for Japan, the UK and Canada on November 3, 2026. The US pricing page (stripe.com/us/pricing) redirected from this site's location via /ja-us/pricing and /pricing to the Japanese page and could not be read, so US rates are not included. On standard pricing, online card payments are 3.6% per successful charge in Japan (plus 2% if currency conversion is required); in the UK, 1.5% + 20p for standard UK cards, 2.8% + 20p for premium UK cards, 2.5% + 20p for European Economic Area cards and 3.15% + 20p for other international cards (each plus 2% if currency conversion is required); and in Canada, 2.9% + CA$0.30 for domestic cards, plus 0.5% for manually entered cards, 0.8% for international cards and 2% for currency conversion. The Japanese page also lists konbini payments at 3.6% (minimum ¥120), PayPay at 3.98% (9.48% for digital-content businesses), bank transfers at 1.5% and a ¥1,500 dispute fee. Common parts include Billing pay-as-you-go at 0.7% of Billing volume, Invoicing Starter at 0.4% per paid invoice and Revenue Recognition at 0.25% of transaction volume. The Japanese page lists usage-based Metronome as its own line, with a startup plan at $0.04 per 1,000 ingested events plus 0.8% of invoiced amounts.
+:::
+
+:::fact
+The line-up for Japan widened in the autumn of 2026. According to the announcement at Stripe Tour Tokyo 2026 on September 30, more than 150,000 businesses in Japan use Stripe, and 45,000 adopted it during 2025. The same announcement added early access to d Barai, au PAY, Rakuten Pay, Merpay and AEON Pay (online payments first), Tap to Pay on Android, the Stripe Reader T600 countertop reader, and a "cost-plus" pricing model that shows card network costs and Stripe's own fee separately. Stripe Capital, which advances business funds, is due to start in Japan in early 2027 in partnership with Sumitomo Mitsui Card. For in-person payments, the Terminal docs checked on December 22 list Japan among the regular supported countries, without the earlier preview label. The [comparison with Square](/en/compare/square-vs-stripe), its rival at the counter, is a separate piece.
 :::
 
 :::fact
