@@ -6,13 +6,13 @@ lead: "\"Equipment procurement costs have risen sharply, and it has become diffi
 category: dev-tool
 tags: [hosting, vps, small-business, api, mcp, ai-agent, multiplayer]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-10-13"
 expires:
   - date: "2026-12-25"
     claim: "The end of new orders for the business plans (12:00 on December 25, 2026). Rewrite it as past once it has passed"
   - date: "2026-12-27"
-    claim: "The resumption of new orders for the 4 GB to 64 GB plans (the pricing page says between December 23 and 27). Check whether they resumed and rewrite"
+    claim: "The resumption of new orders for the 4 GB to 64 GB plans and XServer VPS Cloud (the pricing page says between December 23 and 27). Check whether they resumed and rewrite"
   - date: "2027-01-27"
     claim: "The home page's XServer VPS Cloud pop-up (\"until 1/27 | contract term + 3 months free\"; no year is shown)"
   - date: "2027-03-31"
@@ -184,6 +184,9 @@ sources:
   - label: "Xserver official: Friend referral program (XServer VPS benefits and prohibited acts)"
     url: "https://www.xserver.ne.jp/friend.php"
     accessedAt: "2026-10-13"
+  - label: "XServer VPS Cloud news: new and additional orders suspended (2026-12-18, Japanese)"
+    url: "https://vpscloud.xserver.ne.jp/news/detail.php?view_id=20229"
+    accessedAt: "2026-12-22"
 ---
 
 XServer VPS is a Japanese service that rents out virtual private servers (VPS), on which users decide everything from the choice of OS to the software they install, paid in advance for terms of one to 36 months. It is run by XServer Inc., the company that sells [Xserver](/en/articles/xserver) and [Shin Rental Server](/en/articles/shin-rental-server), both dissected on this site, and in 2026 the same "XServer API" gateway opened for the VPS as well. Its two banners are multiplayer game servers that come up the moment you sign up and a testing ground for AI tools such as Claude Code and Dify. In the summer of 2026, this VPS, which advertises "overwhelming cost performance," had to face rising equipment costs and more orders than expected through both its inventory and its price tags. This site has also dissected [DigitalOcean](/en/articles/digitalocean) and [ConoHa WING](/en/articles/conoha-wing), which can be read alongside this article when choosing where to host.
@@ -251,7 +254,7 @@ According to the news index and the individual notices (checked 2026-10-13), the
 The amounts in the table come from the August 3 notice. Of the 36 combinations of contract term and plan, the smallest increase is 19.7%, on the 4 GB 36-month contract and others, and the largest is 32.4%, on the 2 GB one-month contract; the total paid for the 2 GB plan on a 36-month contract goes from 35,640 yen to 45,540 yen (this site's calculation).
 
 :::fact
-The same course continued into the autumn. According to a notice of November 25, 2026 (checked December 15, as are the following), citing the sharp rise in equipment procurement costs and the tight inventory left by more orders than expected, new orders for the 4 GB to 64 GB plans were suspended from that day (the 2 GB plan can still be ordered, and existing customers can still add plans of 4 GB or more), and people newly needing 4 GB of memory or more were pointed to XServer VPS Cloud. It says it will announce when orders resume once that is decided. On December 21, the pricing and specifications page said orders for the 4 GB and larger plans are scheduled to resume between Wednesday, December 23 and Sunday, December 27, 2026. Another notice the same day said that, with XServer VPS Cloud launched, orders for the business plans would end in stages: new orders from people without a business plan contract are accepted until 12:00 on December 25, 2026, and additional orders from current customers until 12:00 on March 31, 2027. Servers under contract can still be used after that, including renewals and changes between capacity plans. From November 30, a migration campaign lets customers put the remaining term of an XServer VPS contract toward the first payment for XServer VPS Cloud (the free plans, business plans, Windows Server and GPU servers are excluded). The "double referral bonus campaign" from 11:00 on December 2 to March 31, 2027, which raises the rate of the friend referral program and the existing-customer discount from the usual 10% to 20%, covers XServer VPS Cloud, XServer VPS for Windows Server, XServer Fixed IP Access and XServer Cloud PC, and does not include the regular XServer VPS.
+The same course continued into the autumn. According to a notice of November 25, 2026 (checked December 15, as are the following), citing the sharp rise in equipment procurement costs and the tight inventory left by more orders than expected, new orders for the 4 GB to 64 GB plans were suspended from that day (the 2 GB plan can still be ordered, and existing customers can still add plans of 4 GB or more), and people newly needing 4 GB of memory or more were pointed to XServer VPS Cloud. It says it will announce when orders resume once that is decided. On December 21, the pricing and specifications page said orders for the 4 GB and larger plans are scheduled to resume between Wednesday, December 23 and Sunday, December 27, 2026. But XServer VPS Cloud, the service it had pointed people to, also stopped new and additional orders on every plan at 17:00 on December 18, citing tight stock after more orders than expected, and plans to resume in the same window. Another notice of November 25 said that, with XServer VPS Cloud launched, orders for the business plans would end in stages: new orders from people without a business plan contract are accepted until 12:00 on December 25, 2026, and additional orders from current customers until 12:00 on March 31, 2027. Servers under contract can still be used after that, including renewals and changes between capacity plans. From November 30, a migration campaign lets customers put the remaining term of an XServer VPS contract toward the first payment for XServer VPS Cloud (the free plans, business plans, Windows Server and GPU servers are excluded). The "double referral bonus campaign" from 11:00 on December 2 to March 31, 2027, which raises the rate of the friend referral program and the existing-customer discount from the usual 10% to 20%, covers XServer VPS Cloud, XServer VPS for Windows Server, XServer Fixed IP Access and XServer Cloud PC, and does not include the regular XServer VPS.
 :::
 
 :::guess

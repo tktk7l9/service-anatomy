@@ -2,13 +2,15 @@
 service: "ConoHa VPS"
 title: "Letting Claude Create Servers but Not ChatGPT — Dissecting ConoHa VPS, Which Pairs Hourly Billing From 1.3 Yen With Prepaid Plans Up to 56% Off Over 36 Months and Has Opened Five Doors to AI Agents"
 description: "ConoHa VPS is a VPS (virtual private server) service that GMO Internet, Inc. offers under its ConoHa brand, which the then GMO Internet (now GMO Internet Group) launched in July 2013 as a new VPS brand. It sells nine plans from 512 MB to 128 GB of memory in two ways, hourly billing from 1.3 yen an hour with a monthly cap and \"Matome-Toku,\" which prepays 1 to 36 months, on an OpenStack platform with free data transfer. On a 36-month term Matome-Toku runs up to 56% below hourly billing (from 326 yen a month); a campaign until 16:00 on October 29, 2026 took the first term up to 66% below (from 293 yen a month), but campaign prices apply only at sign-up, not at renewal. This site counted 13 OS families and 31 app templates plus 38 startup scripts, and since September 25 the seven AI-agent scripts such as Claude Code, Codex CLI, OpenClaw and Hermes Agent ship with a management script for \"Guard,\" a malicious-package blocker. After an open-source MCP server in July 2025, it published a remote MCP server, a Claude connector and a ChatGPT plugin in 2026, but servers cannot be created or resized from the ChatGPT plugin. Using the pricing and campaign pages, template lists, MCP and API documentation, release notes, membership terms, affiliate and partner programs, press releases, earnings materials and this site's own observations, the article dissects the two ways of pricing and how permissions are divided among the doors opened to AI agents."
-lead: "\"Using the plugin will not change your ConoHa VPS byGMO charges\" — that is how GMO Internet explained, on September 1, 2026, the launch of a plugin for operating its VPS from ChatGPT. The plugin cannot create new servers or resize them, the operations that would incur new charges. The Claude connector launched in August, on the other hand, takes requests in plain Japanese all the way up to creating a server. This article dissects, from public information alone, how much a VPS that has long paired hourly billing with prepaid discounts has handed over to AI agents."
+lead: "\"Using the plugin will not change your ConoHa VPS byGMO charges\" — that is how GMO Internet explained, on September 1, 2026, the launch of a plugin for operating its VPS from ChatGPT. The plugin cannot create new servers or resize them, the operations that would incur new charges. The Claude connector launched in August, on the other hand, takes requests in plain Japanese all the way up to creating a server. This article dissects, from public information alone, how much a VPS that has long paired hourly billing with prepaid discounts has handed over to AI agents. As of December 22, 2026, though, no one can create a new server, by hand or through an AI agent."
 category: dev-tool
 tags: [hosting, vps, small-business, api, mcp, ai-agent, security]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-10-13"
 expires:
+  - date: "2027-01-15"
+    claim: "The stop on new ConoHa VPS sign-ups (since November 14, 2026; additional servers for existing customers also stopped since December 9; end date undecided)"
   - date: "2027-02-20"
     claim: "The statement treating the FY2026 Q3 earnings materials as the latest (replace the figures once full-year results are out and check how the Desktop Cloud breach costs were booked)"
 serviceUrl: "https://vps.conoha.jp/"
@@ -175,9 +177,18 @@ sources:
   - label: "GMO Internet, Inc.: FY2026 Q3 earnings call transcript"
     url: "https://internet.gmo/pdf/presen/gmointernet_fy2026q3_j_script.pdf"
     accessedAt: "2026-12-15"
+  - label: "ConoHa news: new sign-ups resume (2026-11-13, Japanese)"
+    url: "https://www.conoha.jp/news/?ap=2015055009"
+    accessedAt: "2026-12-22"
+  - label: "ConoHa news: new sign-ups stopped for emergency maintenance (2026-11-14, Japanese)"
+    url: "https://www.conoha.jp/news/?ap=2015055013"
+    accessedAt: "2026-12-22"
+  - label: "ConoHa news: new orders by existing customers suspended (2026-12-09, Japanese)"
+    url: "https://www.conoha.jp/news/?btn_id=news--news_service-news&ap=2015055082"
+    accessedAt: "2026-12-22"
 ---
 
-ConoHa VPS is a Japanese service that rents out virtual private servers (VPS), on which users install whatever OS and software they like, either billed hourly or paid in advance for 1 to 36 months. It is run by GMO Internet, Inc., which also runs [ConoHa WING](/en/articles/conoha-wing) and [Onamae.com](/en/articles/onamae), both dissected on this site. In October 2026 the home page carries the line "ConoHa VPS, making self-hosting easier," and puts forward its use as a place to keep AI agents running around the clock. In the same year, doors for operating the VPS itself from Claude and ChatGPT opened one after another. This site has also dissected [XServer VPS](/en/articles/xserver-vps), [Sakura Rental Server](/en/articles/sakura-rental-server) and [DigitalOcean](/en/articles/digitalocean), which can be read alongside this article when choosing where to host.
+ConoHa VPS is a Japanese service that rents out virtual private servers (VPS), on which users install whatever OS and software they like, either billed hourly or paid in advance for 1 to 36 months. It is run by GMO Internet, Inc., which also runs [ConoHa WING](/en/articles/conoha-wing) and [Onamae.com](/en/articles/onamae), both dissected on this site. In October 2026 the home page carries the line "ConoHa VPS, making self-hosting easier," and puts forward its use as a place to keep AI agents running around the clock. In the same year, doors for operating the VPS itself from Claude and ChatGPT opened one after another. New sign-ups have been closed since November 14, 2026, however. This site has also dissected [XServer VPS](/en/articles/xserver-vps), [Sakura Rental Server](/en/articles/sakura-rental-server) and [DigitalOcean](/en/articles/digitalocean), which can be read alongside this article when choosing where to host.
 
 ## Service overview
 
@@ -244,6 +255,16 @@ The table is based on the release notes, the MCP documentation and the press rel
 That only the ChatGPT plugin, though built on the same remote MCP server, leaves out the operations that incur charges reads as a decision to narrow permissions to fit the users each door expects. The press release lists operation from a smartphone among the plugin's advantages and states plainly that charges do not change, so the company appears to have expected uses such as a user without server expertise rebooting a server while out, and to have withheld from the start the operations that could raise the bill unintentionally. Claude Code, Codex CLI and Claude, meanwhile, are handed creation and resizing, with users asked to confirm the operations that cannot be undone. Taken together with the home page answering the worry that "AI agents on a local PC stop when you close it" with round-the-clock operation, and with Guard bundled into the AI-agent startup scripts, ConoHa VPS is presumably being sold not only as a tool that AI agents operate but also as a place where AI agents live.
 :::
 
+## Autumn to winter 2026: a VPS where no new server can be created
+
+:::fact
+According to ConoHa's news posts, it stopped new sign-ups on October 24, 2026, citing emergency maintenance. The notice for the reopening at 16:00 on November 13 explains that it had carried out security checks and preventive measures on each service following unauthorized access to "お名前.com デスクトップクラウド" (Onamae.com Desktop Cloud), run by the same company. It stopped them again at 16:55 the next day, and from 16:00 on December 9 extended the stop to existing customers. On ConoHa VPS, that rules out new servers (including those created from saved images or backups, or through the API) and new DB servers. If you delete a server during the stop, you cannot create the same one until orders reopen; rebuilding an existing server still works. The end date is "undecided."
+:::
+
+:::guess
+The appeal of an hourly VPS is that you create a server when you need it and delete it when you do not. While even creation through the API is stopped, the doors for asking an AI agent to "create a server" lose their central function. For current customers, keeping servers rather than deleting them becomes the safer choice, so the lightness of hourly billing appears to be lost for the time being.
+:::
+
 ## Business model
 
 The business centers on VPS fees collected through hourly billing and Matome-Toku, topped by automatic backups, extra storage, object storage, the network bandwidth upgrade, Windows Server and GPU servers. Winning customers is left to time-limited campaigns, affiliate programs on A8.net and Moshimo Affiliate, and a partner program for web production companies.
@@ -256,4 +277,4 @@ According to the affiliate page (checked 2026-10-13), the program is offered thr
 That the rewards for three months or longer on 2 GB to 96 GB sit almost exactly at the hourly billing monthly caps appears to reflect a policy of paying roughly one month of the regular fee per referral. The partner program, meanwhile, keeps paying 15% at every renewal. This reads as a two-tier sales channel that leaves one-off sign-ups to blogs and comparison sites and long-running contracts to web production companies. A design in which the campaign discount applies only to the first term, so that in the campaign that ended on October 29 the 2 GB plan on a 36-month contract rose from 677 to 903 yen a month at renewal, 33.4% more (this site's calculation), reads as attracting customers with the entry price tag and recovering the unit price at renewal. If the statement that servers created through the API are billed hourly applies, servers that AI agents create for testing would presumably run on hourly billing, which costs more per month than Matome-Toku. The earnings materials, however, show no figures for ConoHa VPS alone, the explanations of the domain and rental server business cite the solid existing business plus GPU cloud (H200, B300) utilization (second quarter) and higher domain transactions and incentives (third quarter) as the reasons for higher revenue and profit, and how much the AI agent integration contributes to new customers and retention cannot be read from public information.
 :::
 
-The ConoHa VPS service that began in 2013 has paired hourly billing with a monthly cap and Matome-Toku, which gets cheaper the longer you prepay, and has shortened the path to a running server with templates and scripts. In just over a year since the first MCP beta, the doors for handing that operation to AI agents have widened to a remote MCP server, Claude and ChatGPT, and whether each door can create servers has been decided door by door. How this attempt to sell both a place to keep AI agents running around the clock and tools that AI agents can use will show up in the new-customer acquisition and retention the company has named as its goals cannot yet be read from the figures in its published earnings materials.
+The ConoHa VPS service that began in 2013 has paired hourly billing with a monthly cap and Matome-Toku, which gets cheaper the longer you prepay, and has shortened the path to a running server with templates and scripts. In just over a year since the first MCP beta, the doors for handing that operation to AI agents have widened to a remote MCP server, Claude and ChatGPT, and whether each door can create servers has been decided door by door. While new orders have been stopped since November 2026, that line is the same at every door: none of them can. How this attempt to sell both a place to keep AI agents running around the clock and tools that AI agents can use will show up in the new-customer acquisition and retention the company has named as its goals cannot yet be read from the figures in its published earnings materials.
