@@ -6,8 +6,8 @@ lead: "A terminal multiplexer splits your terminal and keeps your work alive aft
 category: dev-tool
 tags: [terminal, rust, open-source, webassembly, developer-tools]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://zellij.dev/"
 vendor: "zellij-org"
 origin: "AT"
@@ -24,6 +24,11 @@ techStack:
     confidence: confirmed
     evidence: "The 0.44.0 release post says a new client/server contract was created and is enforced with protocol buffers; the repository is split into zellij-client and zellij-server crates"
     evidenceUrl: "https://zellij.dev/news/remote-sessions-windows-cli/"
+  - layer: "Status reporting"
+    name: "OSC 7501 (Program Status Protocol)"
+    confidence: confirmed
+    evidence: "The 0.46.0 release article says programs signal through OSC 7501 that they need attention, and the reports gather in the attention inbox"
+    evidenceUrl: "https://zellij.dev/news/terminal-inbox-session-previews/"
   - layer: "Plugin runtime"
     name: "WebAssembly / WASI (wasmi)"
     confidence: confirmed
@@ -137,6 +142,9 @@ sources:
   - label: "GitHub Sponsors: imsnif (donation goal, sponsor count)"
     url: "https://github.com/sponsors/imsnif"
     accessedAt: "2026-10-02"
+  - label: "Zellij: on Rex being closed source (2026-12-08)"
+    url: "https://zellij.dev/news/rex-closed-source/"
+    accessedAt: "2026-12-22"
   - label: "Zellij 0.46 release post (built-in terminal, attention inbox, session previews, 2026-11-11)"
     url: "https://zellij.dev/news/terminal-inbox-session-previews/"
     accessedAt: "2026-12-21"
@@ -220,7 +228,11 @@ In the 0.45.0 release post of 20 August 2026 the maintainer announced that Zelli
 The same page lists what the paid service does not change. Zellij stays free and open source under the same licence. There is no "community edition" and no "pro edition". Nothing is removed or left unbuilt to make the hosted service more attractive. The built-in web client stays fully featured, and sharing over your own infrastructure remains a first-class path. There are no ads, no telemetry and no data collection, and no account is needed to use Zellij. On funding, the page says development has been funded entirely by recurring donations and the maintainers' savings; that this model "works, but it is fragile, and it scales poorly with the amount of work the project requires"; that the realistic alternatives are advertising, venture capital, selling user data or selling a service; that selling a service is the only one that does not degrade the project or its users; and that Zellij.online is not funded by venture capital or private equity.
 :::
 
-Much is not public. Neither the explainer page nor the landing page gives Zellij.online's price, the scope of the free tier or a general-availability date. The actual monthly donation total, the number of Zellij users, and the operating company's revenue and headcount cannot be determined from public information. The amounts contributed by the sponsors credited in the README are also not stated.
+:::fact
+Presenting where the money comes from as a trait of its own also shows in how the project later responded to a competitor. After the company of [Ghostty](/en/articles/ghostty)'s author and others released [Rex](/en/articles/rex) to everyone on December 3, an article on Zellij's official site dated December 8 said that Rex "offers no fundamental capability Zellij and similar tools don't already provide" and took issue with its closed source and with it taking venture capital without presenting a business plan. Of Zellij itself, it says it is "developed and funded by its community". The same article praises OSC 7501 and credits it to Rex's creators. This is the view of a competitor.
+:::
+
+Much is not public. As of December 22 the service is still in closed beta, and neither the explainer page nor the landing page gives Zellij.online's price, the scope of the free tier or a general-availability date. The actual monthly donation total, the number of Zellij users, and the operating company's revenue and headcount cannot be determined from public information. The amounts contributed by the sponsors credited in the README are also not stated.
 
 :::guess
 This looks like a careful attempt at a common fork in the road for open-source sustainability. A multiplexer runs entirely on the user's machine, so the project carries no server costs but also has no natural point at which to charge. Donations depend on goodwill. The actual monthly total is not public, but judging from 269 sponsors and a $5,000 monthly goal described as break-even, they are presumably at most around the scale of one full-time developer's living costs. The response is to sell not the tool but the chores around it: certificates, open ports and NAT traversal. Because the project has promised to keep self-hosting first-class, the paid service would have to earn its price from saved effort alone, with no feature gap to lean on.

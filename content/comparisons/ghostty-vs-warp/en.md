@@ -5,13 +5,13 @@ lead: "A terminal is a tool almost nobody is used to paying for. Ghostty did not
 slugA: "ghostty"
 slugB: "warp"
 publishedAt: "2026-10-02"
-updatedAt: "2026-12-21"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 sources:
   - label: "Ghostty official: About (the three goals of fast, feature-rich and native; libghostty; a free-time project)"
     url: "https://ghostty.org/docs/about"
     accessedAt: "2026-10-02"
-  - label: "Ghostty official: Features (supported platforms, Metal/OpenGL, Windows planned for the future)"
+  - label: "Ghostty official: Features (supported platforms, Metal/OpenGL, Windows still planned for the future when checked in October)"
     url: "https://ghostty.org/docs/features"
     accessedAt: "2026-10-02"
   - label: "Ghostty official: Download (how to get it on macOS and Linux, latest version 1.3.1)"
@@ -19,7 +19,7 @@ sources:
     accessedAt: "2026-10-02"
   - label: "Ghostty official: Financial Support (Hack Club fiscal sponsorship, use of funds, $60 per hour, BDFL, 7% fee)"
     url: "https://ghostty.org/docs/sponsor"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-22"
   - label: "Mitchell Hashimoto: Ghostty Is Now Non-Profit (2025-12-03)"
     url: "https://mitchellh.com/writing/ghostty-non-profit"
     accessedAt: "2026-10-02"
@@ -58,7 +58,7 @@ sources:
     accessedAt: "2026-10-02"
   - label: "Warp official docs: Privacy and data control (telemetry)"
     url: "https://docs.warp.dev/support-and-community/privacy-and-security/privacy/"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-22"
   - label: "Warp official: pricing page"
     url: "https://www.warp.dev/pricing"
     accessedAt: "2026-10-02"
@@ -77,6 +77,12 @@ sources:
   - label: "Warp official blog: Warp Drive and the Series B (2023-06-21)"
     url: "https://www.warp.dev/blog/warp-drive-series-b"
     accessedAt: "2026-10-02"
+  - label: "Ghostty official: 1.4.0 release notes (Windows app dropped from the roadmap, libghostty outlook, 2026-10-27)"
+    url: "https://ghostty.org/docs/install/release-notes/1-4-0"
+    accessedAt: "2026-12-22"
+  - label: "UsagePricing: record of the Warp Factories pricing change (2026-11-19)"
+    url: "https://www.usagepricing.com/blueprint/activity/warp-2026-11-19-factories-start-scale-plans"
+    accessedAt: "2026-12-22"
 ---
 
 [Ghostty](/en/articles/ghostty) and [Warp](/en/articles/warp) are both described as GPU-rendered terminals written in native code. They start close together. But line up who owns each one, what is open, and where the money comes from, and the two give nearly opposite answers. This article does not rank them. This site has not used either one hands-on; what follows compares what each side's official documents and public repositories say.
@@ -110,7 +116,7 @@ This difference appears to come from what each wants to put on screen. Ghostty s
 Both publish source code. What is open, and which way the chosen licence points, differ.
 
 :::fact
-Ghostty is under the MIT licence, per the official Financial Support page and the GitHub repository. The README describes libghostty as a library anyone can use "to build a terminal emulator or embed a terminal into their own applications," and says libghostty-vt, the first piece split out, is usable from Zig and C and is compatible with macOS, Linux, Windows and WebAssembly. The same README also says libghostty has not been tagged with a version yet and that the API signatures are still in flux.
+Ghostty is under the MIT licence, per the official Financial Support page and the GitHub repository. The README describes libghostty as a library anyone can use "to build a terminal emulator or embed a terminal into their own applications," and says libghostty-vt, the first piece split out, is usable from Zig and C and is compatible with macOS, Linux, Windows and WebAssembly. The same README also says libghostty has not been tagged with a version yet and that the API signatures are still in flux. The 1.4.0 release notes (October 27, 2026) expect a 1.0 tag before Ghostty 1.5, planned for March 2027.
 :::
 
 :::fact
@@ -132,7 +138,7 @@ For Ghostty, the official About, Features and Download pages this site checked (
 :::
 
 :::fact
-Warp announced on its official blog on November 22, 2024 that it can be used without creating an account. According to the official docs, the first launch must be online; at that point a unique user ID is created to meter AI usage, and if the user stays logged out it is attached to an anonymous user account. After the initial setup, the core terminal features work offline. On telemetry, Warp publishes the list of events it sends, lets users watch traffic in the in-app Network Log, and lets them turn off "Help improve Warp" and crash reports in settings. The same page carries a note that telemetry must be enabled to use AI features on the Free plan, while paid plans can opt out and keep using AI. It says Warp uses Sentry for crash reporting and RudderStack for app analytics.
+Warp announced on its official blog on November 22, 2024 that it can be used without creating an account. According to the official docs, the first launch must be online; at that point a unique user ID is created to meter AI usage, and if the user stays logged out it is attached to an anonymous user account. After the initial setup, the core terminal features work offline. On telemetry, Warp publishes the list of events it sends, lets users watch traffic in the in-app Network Log, and lets them turn off "Help improve Warp" and crash reports in settings. In October the page carried a note that telemetry must be enabled to use AI features on the Free plan; we did not find it in the version updated on December 11. It says Warp uses Sentry for crash reporting and RudderStack for app analytics.
 :::
 
 AI is where the difference is clearest. Warp has a built-in agent that runs commands when asked in plain language in the input, and goes as far as a platform for running many agents in the cloud. Ghostty's official pages list no such features.
@@ -145,7 +151,7 @@ The two are not mutually exclusive, though. Warp's official blog (August 4, 2026
 What this suggests is that, for Warp, the terminal window is no longer the only entrance. Making the agent run in other terminals appears to follow from the product for sale moving from the window to the amount of agent work. Seen from Ghostty's side, not building in AI is presumably less a missing feature than the result of keeping its role to the terminal layer. Which agent runs on top of it is left to the user.
 :::
 
-Supported operating systems differ as well. Ghostty's official Features page says it runs on macOS and Linux and that Windows support is planned for the future. The official binary is the macOS one; Linux relies on each distribution's packages. Warp's download page lists builds for macOS, Windows and Linux.
+Supported operating systems differ as well, and the gap has widened. Ghostty runs on macOS and Linux. In October Windows was still listed as planned for the future, but the 1.4.0 release notes say the project has dropped any roadmap for a Windows app. The library, libghostty, does build on Windows, so a Windows terminal is something someone else would build on top of it. The official Ghostty binary is the macOS one; Linux relies on each distribution's packages. Warp's download page lists builds for macOS, Windows and Linux.
 
 ## Where the money comes from is where they are furthest apart
 
@@ -156,7 +162,7 @@ On December 3, 2025, Ghostty came under the fiscal sponsorship of Hack Club, a U
 :::
 
 :::fact
-Warp is a venture-backed company. According to TechCrunch (April 5, 2022), it raised a $6 million seed round led by GV and a $17 million Series A led by Dylan Field, co-founder of Figma. Its official blog (June 21, 2023) announced a $50 million Series B led by Sequoia Capital. The publicly announced total comes to $73 million (the sum is this site's calculation). Revenue comes from monthly plans and credits: per the pricing page (checked on October 2, 2026), Free is $0, Build is $20 a month with 1,500 credits, Max is $200 a month with 18,000 credits, Business is $50 per user per month, and Enterprise is custom. According to the official docs, the Free plan does not include bundled AI usage for the built-in agent. The README of the public repository names OpenAI as the founding sponsor of the repository.
+Warp is a venture-backed company. According to TechCrunch (April 5, 2022), it raised a $6 million seed round led by GV and a $17 million Series A led by Dylan Field, co-founder of Figma. Its official blog (June 21, 2023) announced a $50 million Series B led by Sequoia Capital. The publicly announced total comes to $73 million (the sum is this site's calculation). Revenue comes from monthly plans and credits: per the pricing page (checked on October 2, 2026), Free is $0, Build is $20 a month with 1,500 credits, Max is $200 a month with 18,000 credits, Business is $50 per user per month, and Enterprise is custom. According to the official docs, the Free plan does not include bundled AI usage for the built-in agent. The README of the public repository names OpenAI as the founding sponsor of the repository. Warp Factories in the cloud has had a separate price list since November 19, 2026, with Start at $3.50 per agent hour and Scale at $250 a month per team (as recorded by UsagePricing).
 :::
 
 :::pull
@@ -166,7 +172,7 @@ Ghostty shows where the money goes, one transaction at a time. Warp shows where 
 The two amounts are different kinds of money and cannot simply be compared: one is a running total of donations, the other a running total of investment. Even so, public information supports two statements: the scale of funding differs by three orders of magnitude, and one side carries no expectation of a return to investors while the other does. Warp's founder, Zach Lloyd, writes in the open-source announcement that opening the client comes from the desire to build a successful business, and that although Warp is a VC-funded startup, it does not have the resources to compete on price or massively subsidize usage.
 
 :::guess
-Each form appears to carry its own uncertainty. Ghostty removed the worry about a future change of direction through structure, while its creator himself describes the project as being in an "abnormally fortunate position" to have him as a backer, so broadening its funding is presumably still ahead. Warp has more money and people to put into development, while it needs to produce revenue, so the line between what is free and what is sold may keep moving. Warp has in fact, over a few years, dropped the login requirement, changed its pricing unit from request counts to the amount of work, and opened its client. That can be read as responding to its users, and it can also be read as a reason to assume the line will move.
+Each form appears to carry its own uncertainty. Ghostty removed the worry about a future change of direction through structure, while its creator himself describes the project as being in an "abnormally fortunate position" to have him as a backer, so broadening its funding is presumably still ahead. Warp has more money and people to put into development, while it needs to produce revenue, so the line between what is free and what is sold may keep moving. Warp has in fact, over a few years, dropped the login requirement, changed its pricing unit from request counts to the amount of work, moved its cloud product from seats to working hours, and opened its client. That can be read as responding to its users, and it can also be read as a reason to assume the line will move.
 :::
 
 ## What a user is actually choosing between

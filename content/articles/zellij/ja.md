@@ -6,8 +6,8 @@ lead: "ターミナルを分割し、切断しても作業を残す「マルチ�
 category: dev-tool
 tags: [terminal, rust, open-source, webassembly, developer-tools]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://zellij.dev/"
 vendor: "zellij-org"
 origin: "AT"
@@ -24,6 +24,11 @@ techStack:
     confidence: confirmed
     evidence: "0.44.0のリリース記事に「新しいクライアント/サーバー間の契約をProtocol Buffersで作成し強制した」と記載。リポジトリもzellij-client / zellij-serverのクレートに分かれている"
     evidenceUrl: "https://zellij.dev/news/remote-sessions-windows-cli/"
+  - layer: "状態の報告"
+    name: "OSC 7501 (Program Status Protocol)"
+    confidence: confirmed
+    evidence: "0.46.0のリリース記事に、プログラムがOSC 7501で注意が必要なことを知らせ、attention inboxに集まると記載"
+    evidenceUrl: "https://zellij.dev/news/terminal-inbox-session-previews/"
   - layer: "プラグイン実行環境"
     name: "WebAssembly / WASI (wasmi)"
     confidence: confirmed
@@ -137,6 +142,9 @@ sources:
   - label: "GitHub Sponsors: imsnif（寄付の目標額、スポンサー数）"
     url: "https://github.com/sponsors/imsnif"
     accessedAt: "2026-10-02"
+  - label: "Zellij公式: Rexが非公開ソースであることについて（2026-12-08）"
+    url: "https://zellij.dev/news/rex-closed-source/"
+    accessedAt: "2026-12-22"
   - label: "Zellij 0.46 リリース記事（内蔵ターミナル、attention inbox、セッションプレビュー・2026-11-11）"
     url: "https://zellij.dev/news/terminal-inbox-session-previews/"
     accessedAt: "2026-12-21"
@@ -220,7 +228,11 @@ UIをプラグインとして作る方針は、少人数での開発を成り立
 同じ説明ページは、有料サービスを始めても変えないことを列挙している。Zellijは同じライセンスのまま無料のOSSであり続ける。「community edition」と「pro edition」の区別は設けない。ホスト型サービスを魅力的に見せるために機能を外したり作らずにおいたりはしない。内蔵Webクライアントは全機能のまま残り、自前のインフラでの共有は第一級の経路であり続ける。広告、テレメトリ、データ収集は行わない。Zellijの利用にアカウントは要らない。資金については、開発は継続的な寄付とメンテナの貯金だけで賄われてきたこと、その方式は「機能しているが脆く、必要な作業量に対して伸びにくい」こと、現実的な選択肢は広告・ベンチャーキャピタル・ユーザーデータの販売・サービスの販売であり、最後のものだけがプロジェクトと利用者を損なわないと考えて試していること、Zellij.online はベンチャーキャピタルやプライベートエクイティの資金を受けていないことが書かれている。
 :::
 
-公開されていないことも多い。Zellij.online の料金、無料枠の範囲、一般提供の時期は、説明ページにもランディングページにも記載がなかった。寄付の実際の月額、Zellijの利用者数、運営法人の売上や人員も公開情報からは分からない。READMEに載るスポンサー企業の支援額も不明だ。
+:::fact
+資金の出どころを自分の特徴として語る姿勢は、その後の競合への反応にも出ている。[Ghostty](/ja/articles/ghostty)の作者らの会社が12月3日に[Rex](/ja/articles/rex)を一般公開すると、Zellijの公式サイトは12月8日の記事で、Rexには「Zellijや似た道具がすでに持っていない根本的な能力はない」とし、ソースが非公開で、ベンチャー資金を受けながら事業の計画を示していない点を問題にした。自らについては「コミュニティが開発し、資金を出している」と書く。同じ記事は、OSC 7501という仕組みは高く評価し、Rexの作り手の功績だと認めている。競合する側からの見解である。
+:::
+
+公開されていないことも多い。12月22日の時点でもクローズドベータのままで、Zellij.online の料金、無料枠の範囲、一般提供の時期は、説明ページにもランディングページにも記載がなかった。寄付の実際の月額、Zellijの利用者数、運営法人の売上や人員も公開情報からは分からない。READMEに載るスポンサー企業の支援額も不明だ。
 
 :::guess
 この構造は、OSSの持続可能性をめぐるよくある分岐点を、かなり慎重に渡ろうとしているものとみられる。マルチプレクサは個人の端末で完結する道具で、運営側にサーバー費用が発生しない代わりに、課金の接点もない。寄付は善意に依存する。実際の月額は公開されていないが、スポンサー269という数字と、収支が合う水準として掲げられた月5,000ドルという目標から推し量るかぎり、多くてもフルタイム開発者1人の生計に届くかどうかという規模だと推測される。そこで選ばれたのが、道具そのものではなく「道具の外側にある面倒」、つまり証明書・ポート開放・NAT越えを肩代わりするサービスを売るという形だ。セルフホストの経路を第一級のまま残すと公約しているため、有料版の価値は機能の差ではなく手間の差だけで成り立つ必要がある。

@@ -695,6 +695,12 @@
     "image": "https://resend.com/static/cover.jpg",
     "fetchedAt": "2026-11-02"
   },
+  "rex": {
+    "url": "https://superlogical.com/rex",
+    "title": "Rex",
+    "fetchedAt": "2026-12-22",
+    "siteName": "Superlogical"
+  },
   "sakura-rental-server": {
     "url": "https://rs.sakura.ad.jp/",
     "title": "さくらのレンタルサーバ | 高速・安定WordPressなら！無料2週間お試し",

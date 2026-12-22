@@ -6,8 +6,8 @@ lead: "A terminal is a tool people expect to get for free. Ghostty did not add a
 category: dev-tool
 tags: [terminal, open-source, zig, nonprofit, developer-tools]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://ghostty.org/"
 vendor: "Ghostty (fiscal sponsor: Hack Club)"
 origin: "US"
@@ -77,7 +77,7 @@ sources:
   - label: "Ghostty official: About (the three criteria of fast, feature-rich, native; libghostty; a free-time project)"
     url: "https://ghostty.org/docs/about"
     accessedAt: "2026-10-01"
-  - label: "Ghostty official: Features (supported platforms, Metal/OpenGL, Windows planned for the future)"
+  - label: "Ghostty official: Features (supported platforms, Metal/OpenGL, Windows still planned for the future when checked in October)"
     url: "https://ghostty.org/docs/features"
     accessedAt: "2026-10-01"
   - label: "Ghostty official: Configuration (zero-configuration philosophy, key = value syntax, config GUI planned)"
@@ -124,7 +124,13 @@ sources:
     accessedAt: "2026-10-01"
   - label: "Ghostty official: 1.4.0 release notes (2026-10-27)"
     url: "https://ghostty.org/docs/install/release-notes/1-4-0"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-22"
+  - label: "Mitchell Hashimoto: Superlogical (2026-07-29)"
+    url: "https://mitchellh.com/writing/superlogical"
+    accessedAt: "2026-12-22"
+  - label: "Zellij: on Rex being closed source (Aram Drevekenin, 2026-12-08)"
+    url: "https://zellij.dev/news/rex-closed-source/"
+    accessedAt: "2026-12-22"
 ---
 
 Articles about developer tools usually end by reading the pricing page. Ghostty has no pricing page. It has no paid edition, no team plan, and no cloud feature. What it has is source code under the MIT license, a non-profit arrangement that receives donations, and a ledger published one transaction at a time. This article uses only public information to look at what Ghostty builds and how it intends to keep going. We have not evaluated Ghostty hands-on. Every statement here about behavior or speed is a summary of what the official documents say.
@@ -160,10 +166,10 @@ We have not evaluated the app on a real machine, so this section reads the desig
 - **The entry point differs by platform.** The project officially distributes prebuilt binaries only for macOS, which require macOS 13 or later. Linux relies on each distribution's packages, and the documents say those are built independently of the Ghostty project.
 
 :::fact
-The 1.3.0 release notes list, as highly requested features, scrollback search, native scrollbars, click-to-move-cursor inside shell prompts, notifications when a long-running command finishes, and key tables that allow tmux-like modal keybindings. Search is described as running on a dedicated thread that operates concurrently with terminal I/O. The notes for the following 1.4.0 (2026-10-27, 172 contributors and 2,889 commits) say idle scrollback is now compressed, cutting physical memory for typical text history by 70-90%, with the default limit raised from 10 MB to 50 MB; that animation and relative placements complete the published Kitty graphics spec; and that hidden tabs now release their GPU resources. On Linux, GTK 4.18 and libadwaita 1.7 are now required, which Ubuntu 24.04 LTS does not meet, so its users are pointed to an older release or the Flatpak. libghostty is not part of 1.4.0, and a 1.0 tag is expected before 1.5, planned for March 2027.
+The 1.3.0 release notes list, as highly requested features, scrollback search, native scrollbars, click-to-move-cursor inside shell prompts, notifications when a long-running command finishes, and key tables that allow tmux-like modal keybindings. Search is described as running on a dedicated thread that operates concurrently with terminal I/O. The notes for the following 1.4.0 (2026-10-27, 172 contributors and 2,889 commits) say idle scrollback is now compressed, cutting physical memory for typical text history by 70-90%, with the default limit raised from 10 MB to 50 MB; that animation and relative placements complete the published Kitty graphics spec; and that hidden tabs now release their GPU resources. The release also fixes nine security advisories, including issues in paste protection and Kitty graphics. On Linux, GTK 4.18 and libadwaita 1.7 are now required, which Ubuntu 24.04 LTS does not meet, so its users are pointed to an older release or the Flatpak. libghostty is not part of 1.4.0, and a 1.0 tag is expected before 1.5, planned for March 2027.
 :::
 
-The documents also state what is not supported. Windows is described as "planned for the future," and there was no Windows build on the download page when we checked. On text, individual grapheme clusters in Arabic and Hebrew are rendered correctly, but only left-to-right text is supported. The sixth roadmap item, "Ghostty-only Terminal Control Sequences," has not been started; the stated reason is caution about adding fragmentation to the terminal ecosystem.
+The documents also state what is not supported. In October the features page still described Windows as "planned for the future," but the 1.4.0 release notes (October 27, 2026) say the project has decided to drop any roadmap for Windows support in the Ghostty GUI. The library, libghostty, still builds on Windows and is tested there in CI. On text, individual grapheme clusters in Arabic and Hebrew are rendered correctly, but only left-to-right text is supported. The sixth roadmap item, "Ghostty-only Terminal Control Sequences," has not been started; the stated reason is caution about adding fragmentation to the terminal ecosystem.
 
 :::guess
 Putting configuration in text and leaving interface components to the operating system appears to be a design narrowed to one kind of user: developers who live in a terminal. The absence of a configuration GUI may be a step up for newcomers, but polishing the defaults first so that nothing needs configuring looks like an attempt to lower that step by a different route.
@@ -190,7 +196,7 @@ The Linux app was rewritten in August 2025. According to the author's post (2025
 The official website is an ordinary web stack. The response we observed on October 1, 2026 with `curl -sI https://ghostty.org/` included `server: Vercel`, `x-vercel-cache: HIT`, and `x-nextjs-prerender: 1`. The site's source is public too, and its `package.json` lists Next.js 16 and React 19.2.4. Each documentation page carries an "Edit on GitHub" link.
 
 :::guess
-That the library's design is discussed ahead of the app suggests Ghostty's center of gravity is less "one terminal app" and more "a shared component for terminal functionality." The author points to editors, CI log viewers, and hosting consoles each implementing terminal emulation on their own, and argues that a shared component is needed. That libghostty-vt already targets Windows and WebAssembly while no Windows app is offered appears to reflect that order of priorities.
+That the library's design is discussed ahead of the app suggests Ghostty's center of gravity is less "one terminal app" and more "a shared component for terminal functionality." The author points to editors, CI log viewers, and hosting consoles each implementing terminal emulation on their own, and argues that a shared component is needed. The 1.4.0 decision to drop a Windows app from the roadmap while keeping libghostty usable on Windows and WebAssembly appears to make that order of priorities explicit: a Windows app can be built by someone else on top of libghostty.
 :::
 
 ## Business Model
@@ -221,10 +227,14 @@ This structure appears to be designed not to create revenue but to close off the
 On sustainability, dependence on the author personally still appears to be large. The author himself describes having himself as the backer as an "abnormally fortunate position" and writes that he envisions a future where Ghostty is supported more equally by a broader community. Judging from the total raised and the $60-per-hour contracts, the current scale of funding is presumably at the level of paying a small number of people for limited hours. Whether the project reaches a state that continues without its author seems likely to depend on how widely donations spread and on whether companies that use libghostty take part financially. The author has said funding goals and a budget will come later; when we checked, we did not find them on the official Financial Support page or in the author's announcement.
 :::
 
+:::fact
+The author now holds another position as well. In an article dated July 29, 2026, Mitchell Hashimoto announced a new company, Superlogical, whose first product would be a terminal multiplexer. The article says that Ghostty's mission, governance, license and roadmap do not change and that there is no intention of ever commercializing it, and explains that the company will build on the same MIT-licensed libghostty that anyone can use and contribute shared improvements upstream. The resulting product is [Rex](/en/articles/rex), released to everyone on December 3: free, but without published source. In an article dated December 8, the author of Zellij pointed out that the person with the final say over libghostty is also a founder of the company that makes Rex, and argued that the nonprofit structure alone cannot prevent the library's direction from leaning toward the company's needs. This is the view of a competitor.
+:::
+
 ## Our Assessment
 
-We scored product 4.5, UX 4.0, tech 4.5, and business 3.5. For product, we credited a clear goal — meeting three criteria at once — and continued releases after 1.0, and deducted for the absence of a Windows app and a release cadence measured in half-years. For UX, we credited the principle of following each operating system's conventions and defaults that work without configuration, and deducted for the absence of a configuration GUI and of right-to-left text support. We have not tried the app on a real machine, so this score rates the published design principles. For tech, we credited the separation of a shared core from native interfaces and the plan to ship that core as a library, and deducted because libghostty has no tagged version yet.
+We scored product 4.5, UX 4.0, tech 4.5, and business 3.5. For product, we credited a clear goal — meeting three criteria at once — and continued releases after 1.0, and deducted for the absence of a Windows app, now with no plan to build one, and a release cadence measured in half-years. For UX, we credited the principle of following each operating system's conventions and defaults that work without configuration, and deducted for the absence of a configuration GUI and of right-to-left text support. We have not tried the app on a real machine, so this score rates the published design principles. For tech, we credited the separation of a shared core from native interfaces and the plan to ship that core as a library, and deducted because libghostty has no tagged version yet.
 
-The 3.5 for business is not a deduction for having no revenue. A structure that cannot be sold, a mechanism under which the author cannot be paid, and a ledger public at the transaction level are a high standard of design for trust. On top of that, we reflected uncertainty about sustainability: funding is concentrated in the author, we could not confirm funding goals or a budget, and the arrangement is less than a year old.
+The 3.5 for business is not a deduction for having no revenue. A structure that cannot be sold, a mechanism under which the author cannot be paid, and a ledger public at the transaction level are a high standard of design for trust. On top of that, we reflected uncertainty about sustainability: funding is concentrated in the author, we could not confirm funding goals or a budget, the arrangement is only about a year old, and the author has started a company that uses libghostty.
 
 A product with no pricing page still has a business design. Ghostty's was to decide first not what to sell, but what to make unsellable.
