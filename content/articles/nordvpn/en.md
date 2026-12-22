@@ -6,7 +6,7 @@ lead: "NordVPN's renewal prices sit not on the product site but in a fixed table
 category: consumer-app
 tags: [vpn, privacy, security, subscription]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 expires:
   - date: "2026-12-31"
@@ -229,6 +229,12 @@ sources:
   - label: "ESET Ireland: NordVPN reveals breach at datacenter provider (2019-10-23; press report, as NordVPN's own statement is on nordvpn.com and could not be fetched)"
     url: "https://blog.eset.ie/2019/10/23/nordvpn-reveals-breach-at-datacenter-provider/"
     accessedAt: "2026-11-02"
+  - label: "TechRadar: another lawsuit against NordVPN over auto-renewal (2026-04-28)"
+    url: "https://www.techradar.com/vpn/vpn-services/nordvpn-hit-with-yet-another-lawsuit-over-difficult-to-cancel-auto-renewal-subscriptions"
+    accessedAt: "2026-12-22"
+  - label: "Settlement Insight: the lawsuits against NordVPN and their status (December 2026)"
+    url: "https://settlementinsight.com/nordvpn-lawsuit"
+    accessedAt: "2026-12-22"
 ---
 
 NordVPN is a subscription built around a VPN, which encrypts traffic and hides the source IP address, with blocking of malicious sites and malware, data leak monitoring and more added on top. Its operator, Nord Security, began in Lithuania in 2012 and runs the password manager NordPass, the encrypted storage NordLocker, the business product NordLayer and the eSIM Saily in the same family. This anatomy has one limit that should be stated first. On November 2, 2026, apart from robots.txt, our requests for `nordvpn.com` pages were refused by a Cloudflare challenge (`cf-mitigated: challenge`). We did not try to get around it, for example by posing as a browser, and we did not read the pricing page, feature pages, official blog or affiliate page. So this article has no first-term discount prices and no feature comparison by plan. What follows is assembled from the sources we were allowed to fetch: Nord Account's legal pages, the help center, Nord Security's site, GitHub and the Japanese App Store.
@@ -308,6 +314,16 @@ The in-app purchase list on the Japanese App Store (checked 2026-11-02, unchange
 
 :::guess
 This setup appears to follow a pattern common among long-prepaid VPNs: discount the first one or two years, then collect the list price each year. Comparing the 11,800 yen for 12 months on the App Store with the 21,960 yen renewal for Basic on the web suggests that the same year can cost different amounts depending on channel and timing. But the page does not say whether the former is a first-term price or how tax is treated, so this is not a like-for-like comparison. Gathering renewal prices on the account site's legal page could be a way to manage each country's currency in one table, or a way to give legal explanations a home apart from the purchase screen. Compared with [Surfshark](/en/articles/surfshark), which draws its table with a script according to the viewer's location on a separate page, NordVPN's table is easier to check because the same content can be read from anywhere.
+:::
+
+### Auto-renewal, contested in the United States
+
+:::fact
+This way of renewing has led to lawsuits in the United States. According to TechRadar (2026-04-28), a class action filed in Virginia on April 10, 2026 says that the terms of auto-renewal and the way to cancel are not clearly shown at sign-up, and seeks at least $100 million in damages. It also challenges charging the card 14 days before the renewal date. At least four similar complaints were filed in 2024 and 2025. Nord says that the terms are clearly presented at the point of purchase, that it sends reminders 30 days before a long-term plan renews, and that its practices comply with consumer protection law. According to Settlement Insight's summary, the parties in the New York case reported to the court that they had agreed in principle on a settlement at a mediation on April 14, but no terms had been published as of December 2026.
+:::
+
+:::guess
+No court has ruled that the practice is illegal. Still, the arrangement seen above, a table of renewal prices on a separate page and higher than the first term, appears to be a form that invites dispute. Turning off auto-renewal on the day of sign-up, or putting a reminder a month before the renewal date, avoids a misunderstanding.
 :::
 
 ## Business model

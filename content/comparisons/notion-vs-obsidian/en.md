@@ -5,7 +5,7 @@ lead: "Notion built a 100-million-user SaaS by holding your notes; Obsidian buil
 slugA: "notion"
 slugB: "obsidian"
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 sources:
   - label: "Notion official blog: Herding elephants — storing every element as a block in Postgres (2021)"
@@ -26,6 +26,12 @@ sources:
   - label: "Obsidian Pricing (Sync's E2E encryption, pricing structure)"
     url: "https://obsidian.md/pricing"
     accessedAt: "2026-12-21"
+  - label: "Notion: Fireworks AI incident (security advisory, updated 2026-11-12)"
+    url: "https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor"
+    accessedAt: "2026-12-22"
+  - label: "Elastic Security Labs: Phantom in the vault (2026-04-14)"
+    url: "https://www.elastic.co/security-labs/phantom-in-the-vault"
+    accessedAt: "2026-12-22"
 ---
 
 [Notion](/en/articles/notion) and [Obsidian](/en/articles/obsidian) both deal in notes. Same category — productivity — and both articles carry the note-taking tag. Yet cross-referencing both articles' techStack mechanically turns up exactly one shared technology: Cloudflare. And it isn't anything that powers a note — it was observed at the layer that serves both companies' websites. Two products handling the same thing pass each other almost completely in their technology.
@@ -49,6 +55,16 @@ A team of fewer than 10 appears to be a consequence of this design. If you don't
 :::
 
 Correction (September 28, 2026). The first version described Obsidian's team as "about 10" people. The official About page lists seven team members as of September 28, 2026 (two co-founders, the CEO, three in engineering, and one in customer success), and the team-size wording in this article has been revised to match. The matching result — Cloudflare as the only technology the two techStacks share — was unchanged when we re-observed both sites on the same day. When we checked again on December 21, 2026, the About page still listed the same seven people (plus the office cat), and both the statement that Obsidian is 100% supported by its users rather than investors and the description of Sync's end-to-end encryption (AES-256) were unchanged.
+
+## The incidents of 2026 followed the data's address too
+
+:::fact
+According to Notion's security advisory (updated November 12, 2026), Fireworks AI, an outside vendor that ran some of the models behind Notion AI, suffered unauthorized access, and Notion AI chat transcripts stored there were taken. Fewer than 1% of workspaces were affected, and Notion says its own systems were not breached. On the other side, Elastic Security Labs described on April 14, 2026 a method that invites a target into a shared Obsidian vault and runs commands planted in a community plugin. It does not exploit a flaw in Obsidian, and it works only when the target turns on syncing of plugins.
+:::
+
+:::guess
+The incident on the holding side happened at a vendor one step beyond the company that users had entrusted, and there was little users could have done to prevent it. The attack on the not-holding side went after the user's own machine, and the last push was the user's own click. Rather than one being safer than the other, what one relies on when something goes wrong, the company's response or one's own caution, appears to swap with where the data lives.
+:::
 
 ## Business models follow the data's address
 

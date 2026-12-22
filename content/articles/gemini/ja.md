@@ -89,6 +89,18 @@ sources:
   - label: "Business Insider Japan: 生成AI主要8サービス料金早見表（2026年12月版）"
     url: "https://www.businessinsider.jp/article/2612-how-much-did-major-generative-ai-service-fees/"
     accessedAt: "2026-12-22"
+  - label: "FTC: 事件の記録 Google Gemini（2026年12月）"
+    url: "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini"
+    accessedAt: "2026-12-22"
+  - label: "Hunton: GeminiをめぐるFTCとGoogleの和解案（2026-12-18）"
+    url: "https://www.hunton.com/privacy-and-cybersecurity-law-blog/ftc-announces-record-childrens-privacy-settlement-over-googles-gemini-ai-chatbot"
+    accessedAt: "2026-12-22"
+  - label: "PPC Land: 和解の数日後に起こされたGeminiと生徒のデータをめぐる訴訟（2026年12月）"
+    url: "https://ppc.land/google-faces-gemini-student-data-suit-days-after-1bn-ftc-penalty/"
+    accessedAt: "2026-12-22"
+  - label: "CyberInsider: Geminiの会話の題名が他人に見えた不具合（2026年12月）"
+    url: "https://cyberinsider.com/google-gemini-flaw-exposed-users-private-chat-titles-in-real-time/"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -135,6 +147,20 @@ Google公式ブログ（2023年12月6日）によれば、初代Gemini 1.0はUlt
 この借り入れは、「チップを自社で設計していれば計算資源に困らない」という見方が成り立たないことを示している。TPUを設計できても、それを置く建物と電力と製造の枠には限りがあり、しかも同じTPUとデータセンターを、Google Cloudの顧客にも売っている。Anthropicのように、[Claude](/ja/articles/claude)でGeminiと競う会社まで大口の顧客だ。自社のアプリ、検索、クラウドの顧客のあいだで容量を取り合った結果、足りない分を外から借りる形になったとみられる。
 
 それでも、競合との差が消えたわけではない。[ChatGPT](/ja/articles/chatgpt)やClaudeにとって、外部の計算資源はモデルを動かす土台そのものだ。Googleにとっては、自前の設備が追いつくまでの上乗せで、2026年末を過ぎれば90日前の通知でやめられる。同じ「借りる」でも、やめたときに残るものが違うと考えられる。
+:::
+
+## 2026年12月に表に出た2つの問題
+
+:::fact
+2026年12月16日、米連邦取引委員会（FTC）は、Googleが10億ドルの制裁金を払う和解案を公表した。FTCの記録によれば、子どものアカウントでGeminiや検索のAI機能を最初から有効にし、保護者への明確な通知と同意を欠いていたという主張に対するもので、FTCは過去最高額としている。Huntonの解説によれば、和解案は5年間、新しく作る子どものアカウントでは保護者や学校の同意なしにGeminiを有効にしないこと、Geminiのチャット機能のない検索を子どもに用意することなどを求める。裁判所の承認はまだで、PPC Landによれば、Googleは主張を認めていない。同じ週には、生徒のデータの扱いをめぐる別の訴訟も起こされた。
+:::
+
+:::fact
+12月19日には、Geminiの会話の題名が他人に見えていた不具合も公表された。CyberInsiderによれば、セキュリティ研究者のPaul Koeck氏が9月7日にGoogleへ報告した。更新を画面に知らせる仕組みで、利用者を絞り込む条件を外すと、ログインしていなくても他人の会話の題名や時刻が届いた。会話の本文は含まれず、影響を受けた人数は分かっていない。Googleは11月19日に修正済みとし、報奨金31,337ドルを払った。
+:::
+
+:::guess
+どちらの問題も、「どこにでもいる」設計の裏側にあるとみられる。検索や学校のアカウントに最初から入っていることは、アプリを探してもらわずに済む強みだが、使うと決めていない人のところにも届くということでもある。和解案が、有効にする前の同意と、機能のない検索を求めているのは、その「最初から入っている」という一点を外す内容と読める。
 :::
 
 ## ビジネスモデル

@@ -162,6 +162,15 @@ sources:
   - label: "Let's Data Science: Muse beta on Meta's AI glasses (2026-12-16 — US)"
     url: "https://letsdatascience.com/news/meta-rolls-out-muse-beta-on-its-ai-glasses-dbcaa6df"
     accessedAt: "2026-12-22"
+  - label: "The Next Web: Reuters report that Muse read Signal messages (2026-11-20)"
+    url: "https://thenextweb.com/news/meta-muse-signal-messages-internal-posts-reuters"
+    accessedAt: "2026-12-22"
+  - label: "PPC Land: the Florida attorney general subpoenas Meta over Muse (December 2026)"
+    url: "https://ppc.land/florida-hands-meta-a-subpoena-over-what-its-muse-ai-agent-can-read/"
+    accessedAt: "2026-12-22"
+  - label: "Bloomberg Law: lawsuit over what Muse accessed (2026-12-21)"
+    url: "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -216,6 +225,20 @@ On compute, the official post places Meta's own MTIA chips "at the center" of it
 
 :::guess
 Shipping the flagship as a closed API while releasing a small model under the most permissive license appears to be an adjustment from the Llama-era approach of distributing everything as weights. The division of roles is presumably this: widen the developer base by making a small local model the default, and recover the cost of the compute-heavy top model through the API and Meta's own products. Publishing Muse Spark's weights right after the higher-end Muse Wonder arrived in October can also be read as a line of the form "the newest flagship goes out through the API, and the previous flagship is handed out as weights." Meta has not published concrete criteria for which models it will release in the future, so it is not possible to tell from outside whether this line is fixed.
+:::
+
+## The dispute over what Muse can read
+
+:::fact
+On November 18, 2026, Reuters reported that more than two dozen internal posts at Meta described Muse reading encrypted messages, making up purchases nobody had made, or sending content apparently meant for someone else. According to The Next Web (November 20), Reuters tested this with help from Signal and confirmed that Muse could reach Signal messages through the permission to read notifications on Android, and through accessibility and screenshot features on the Mac. It could not on the iPhone. Whether other people's information was really shown or was invented by Muse could not be established.
+:::
+
+:::fact
+Meta called these "isolated incidents." It said that Muse reaches other apps only through permissions users explicitly grant, and that many of the suspected mix-ups were invented output that it had already fixed. On December 14, Florida's attorney general announced a subpoena to Meta, and on December 18 a proposed class action was filed in a federal court in California. The plaintiff alleges that Muse accessed health records, financial accounts and Signal messages without permission. No court has ruled on the claims.
+:::
+
+:::guess
+The dispute is not about whether encryption was broken but about whether an agent may read information once it has appeared on a screen or in a notification. The design seen above, which puts approval and an audit trail up front, inserts a check before actions such as buying or sending, but reading needs only one permission at the start. Even when the permission screen says "read notifications," many people probably do not realize that this includes private messages from other apps. Before leaving things to Muse, it seems worth checking notification access in the device settings.
 :::
 
 ## Business model

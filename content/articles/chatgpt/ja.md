@@ -101,6 +101,18 @@ sources:
   - label: "24/7 Wall St.（Yahoo Finance掲載）: 上場の時期・現金流出・Microsoftの持分（2026-12-17）"
     url: "https://finance.yahoo.com/markets/stocks/articles/openai-could-ipo-filing-public-123239219.html"
     accessedAt: "2026-12-22"
+  - label: "PPC Land: 報道各社によるChatGPTの著作権侵害の主張（2026年12月）"
+    url: "https://ppc.land/nyt-and-ziff-davis-say-chatgpt-copied-their-work-48-000-times/"
+    accessedAt: "2026-12-22"
+  - label: "The Desk: NewsweekによるOpenAIへの集団訴訟（2026年12月）"
+    url: "https://thedesk.net/2026/12/newsweek-files-proposed-class-action-lawsuit-openai-chatgpt/"
+    accessedAt: "2026-12-22"
+  - label: "TechCrunch: 銃撃事件をめぐる訴訟でOpenAIが棄却を求める（2026-12-07）"
+    url: "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+    accessedAt: "2026-12-22"
+  - label: "TechCrunch: 4州によるAI企業への訴訟（2026-12-16）"
+    url: "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -158,6 +170,20 @@ OpenAI公式のAPI料金ページ（2026年12月22日確認）に載る主力モ
 
 :::guess
 最上位と最下位の単価は80倍離れている。無料の12億人には最も安いLunaを当て、強いモデルは払う人にだけ渡す。この開きがあるから、文字の会話を無料で回数の制限なく提供できるとみられる。計算基盤をMicrosoft、Oracle、Nvidia、AMD、CoreWeaveに分けているのは、1社の供給に縛られないためと推測される。拡張の仕組みに競合の標準を選んだのも、囲い込みより早く開発者を集めるほうを取った判断と考えられる。
+:::
+
+## 2026年の暮れに重なった3種類の裁判
+
+:::fact
+1つ目は著作権だ。New York TimesやZiff Davisなどの報道各社の訴訟は、ニューヨーク州南部の連邦地裁にまとめて審理されている。PPC Landによれば、各社は11月25日、ChatGPTが質問に答えるために記事を取り込んだことが著作権の侵害にあたると、正式な審理の前に認めるよう求めた。OpenAIは、公正な利用にあたるなどと反論している。12月には、Newsweekも同じ裁判所に集団訴訟を起こした。
+:::
+
+:::fact
+2つ目は、会話の中に危険の兆しがあったときの責任だ。TechCrunch（2026-12-07）によれば、2026年2月にカナダの学校で起きた銃撃事件の被害者と遺族が、OpenAIは事前に警察へ知らせるべきだったとして訴えている。OpenAIは、通報する法的な義務はなく、利用者の行動の責任は負えないとして、訴えを退けるよう求めた。3つ目は開発の進め方だ。12月16日、ロードアイランド、ケンタッキー、ニューメキシコ、ニューハンプシャーの4州が、OpenAI、Anthropic、Google、Metaなど米中のAI企業をまとめて訴え、危険度の高いAIの開発と公開を、独立した確認が済むまで止めることなどを求めた。どの裁判も、判断はまだ出ていない。
+:::
+
+:::guess
+3つの裁判は、入れたもの（記事）、交わしたもの（会話）、作り方（開発）という別々の場所を問うている。上場を目指す会社にとっては、1つずつの賠償額より、どの義務が新しく生まれるかのほうが重いとみられる。会話を見て通報する義務が認められれば、週に12億人の会話をどこまで見るかという設計そのものに関わる。
 :::
 
 ## ビジネスモデル

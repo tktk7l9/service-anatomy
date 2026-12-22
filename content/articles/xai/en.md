@@ -151,6 +151,18 @@ sources:
   - label: "Bloomberg Law: SpaceX Completes $60 Billion Acquisition of AI Startup Cursor (2026-08-14)"
     url: "https://news.bloomberglaw.com/mergers-and-acquisitions/spacex-completes-its-60-billion-cursor-acquisition"
     accessedAt: "2026-10-01"
+  - label: "European Commission: investigation into Grok and the recommender systems of X under the Digital Services Act (2026-01-26)"
+    url: "https://digital-strategy.ec.europa.eu/en/news/commission-investigates-grok-and-xs-recommender-systems-under-digital-services-act"
+    accessedAt: "2026-12-22"
+  - label: "Ofcom: update on the investigation into X and Grok (2026-10-14)"
+    url: "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ofcom-update-monitoring-xs-response-to-hate-and-terror-content-and-grok-investigation-latest"
+    accessedAt: "2026-12-22"
+  - label: "New Mexico Department of Justice: lawsuit against xAI and others (2026-12-01)"
+    url: "https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/"
+    accessedAt: "2026-12-22"
+  - label: "Business & Human Rights Centre: lawsuits over Grok centralized in a federal court in Arkansas (2026-12-18)"
+    url: "https://www.business-humanrights.org/en/latest-news/usa-spacexai-faces-consolidated-arkansas-lawsuits-over-grok-chatbots-alleged-sexually-explicit-deepfakes-of-children-and-adults/"
+    accessedAt: "2026-12-22"
 ---
 
 AI companies usually sell models. They build a capable model and recover the cost through monthly app subscriptions and metered API usage. xAI walked the same road, but the IPO prospectus published in 2026 shows a second product: the compute in the data centres it built to train those models. This article is not about [X](/en/articles/x) the social network. It is about the AI company that makes Grok.
@@ -218,6 +230,20 @@ Benchmarks need to be read with the publisher in mind. The company's announcemen
 
 :::guess
 The job postings suggest a backend leaning on Rust, JAX in the training stack, and Kubernetes across bare metal and cloud for government work. Postings describe the experience being sought, however, and are not documentation of the company-wide architecture. The only firm point is that the API posting states outright that most of the backend is Rust. Making the API callable from the OpenAI SDK as-is appears to be a latecomer's choice to minimise switching effort. Serving every docs page as Markdown when .md is appended, and publishing llms.txt and an MCP server, is presumably a design aimed at being read by coding agents before human developers.
+:::
+
+## Investigations and lawsuits over image generation
+
+:::fact
+Grok's image generation has been under investigation by authorities in several countries since early 2026, because it could be used to make sexual images of real people without their consent. On January 26, the European Commission began examining, under the Digital Services Act, whether X assessed and reduced the risks before deploying Grok's functions in the EU. In an update on October 14, the UK's Ofcom said that the investigation into X it opened in January continues with a focus on how illegal content is handled. According to the same update, the company has blocked making or viewing images of real people in revealing clothing, and has restricted sexual images in the UK in the standalone Grok as well. Neither body has reached a conclusion on whether the rules were broken.
+:::
+
+:::fact
+In the United States the matter is in court. On December 1, 2026, New Mexico's Department of Justice sued xAI and Elon Musk in a state court, alleging violations of the state's Unfair Practices Act, among other claims. According to the Business & Human Rights Centre, 12 lawsuits by people who say they were harmed were centralized on December 14 in the federal court for the Western District of Arkansas. They argue that safeguards were inadequate, and eight more could join. No court has ruled on the claims yet.
+:::
+
+:::guess
+That Grok lives inside X appears to be both the source of how fast it spreads and a factor that widens its responsibility. Ofcom says it can examine Grok on X, but could not investigate image creation in the standalone Grok because of gaps in what the law covers. As long as image generation is one of the pillars of the business, where to draw the line on what cannot be made probably shapes the product as much as the performance of the model.
 :::
 
 ## Business model

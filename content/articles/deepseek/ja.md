@@ -151,6 +151,9 @@ sources:
   - label: "Fortune: DeepSeekの米連邦政府での利用禁止と中国側の反発（2026-10-20、英語）"
     url: "https://fortune.com/2026/10/20/china-deepseek-us-ban-ai-national-security/"
     accessedAt: "2026-12-22"
+  - label: "TechCrunch: 4州によるAI企業への訴訟（2026-12-16）"
+    url: "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -221,6 +224,10 @@ DeepSeek-V4.1-Flashの公式モデルカードによれば、同モデルは552B
 
 :::guess
 同じ解説は、「DeepSeekの実装」が何を指すかを命令が定義しておらず、公開された重みを自社のサーバーで動かす場合や、それをもとに調整したモデルが含まれるかは、はっきりしないと指摘する。重みを公開して広く使わせるというDeepSeekの広め方は、使う場所を中国のサーバーから切り離せることが強みだった。命令の範囲が重みにまで及ぶと読まれれば、政府と取引のある会社は、どこで動かすかに関係なく避けるようになるとみられる。
+:::
+
+:::fact
+2026年12月16日には、ロードアイランド、ケンタッキー、ニューメキシコ、ニューハンプシャーの4州がまとめて起こした訴訟でも、DeepSeekは被告の1社になった。TechCrunchによれば、OpenAIやAnthropicなどの米国の企業と、Alibaba、Moonshot AI、Z.aiを含む中国の企業が並び、危険度の高いAIの開発と公開を、安全性が独立して確かめられるまで止めることなどを求められている。裁判所の判断はまだない。
 :::
 
 ## ビジネスモデル
