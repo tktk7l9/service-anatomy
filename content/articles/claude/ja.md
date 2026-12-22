@@ -92,6 +92,15 @@ sources:
   - label: "TechCrunch: 4州によるAI企業への訴訟（2026-12-16）"
     url: "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
     accessedAt: "2026-12-22"
+  - label: "Anthropic公式ヘルプ: How long do you store my data?"
+    url: "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data"
+    accessedAt: "2026-12-22"
+  - label: "Anthropic公式ヘルプ: モデル改善の設定の変え方"
+    url: "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings"
+    accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: Claude（2026-12-13確認）"
+    url: "https://isittrainingonme.com/app/anthropic/"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -104,6 +113,10 @@ Anthropicの公式サイトは現在、研究・安全性の話をするanthropi
 
 :::fact
 Anthropicの公式発表（2026年11月18日）によれば、Anthropic, PBCはクラスA普通株式の新規株式公開の価格を1株83ドルに決めた。売り出しは9億8,000万株（うち9億5,635万1,354株を会社が、2,364万8,646株を既存株主が売り出す）で、引受会社には最大1億4,700万株の追加購入権がある。Nasdaq Global Select Marketにティッカー「ANT」で上場し、2026年11月19日に取引を始めた。11月20日の完了の発表によれば、引受会社が追加購入権をすべて使い、売り出しは11億2,700万株・総額約935億ドル（うち会社の受け取り約916億ドル、手数料等の控除前）になった。同時に7社へ非上場のクラスN株3億1,325万3,007株を同じ83ドルで約260億ドル分割り当てており、合計の調達額は約1,195億ドルとされる。Fast Companyによれば、初日は111.50ドルで始まり、97.17ドル（公開価格比17%高）で引けた。12月18日には時価総額が初めて2兆ドルを超えて引けたとQuartzが伝えている。
+:::
+
+:::fact
+話した内容がAIの学習に使われるかどうかは、個人向けと法人向けで分かれる。Free、Pro、Max（これらのアカウントで使うClaude Codeを含む）では、設定のプライバシーにある「Help Improve our AI models」がオンの間、チャットやコーディングの記録が学習に使われることがあり、公式ヘルプ（2026年12月22日確認）によれば、個人を特定できない形で最長5年間保存される。オフにすれば新しい会話は使われず、シークレットチャットはオンでも使われない。ただし、安全性の審査に回った会話は例外になる。各社の規約を調べているサイトIs It Training on Me?（2026年12月13日確認）は、個人向けを「自分でオフにしない限り使われる」と整理している。Claude for WorkやAPIなどの法人向けでは、顧客の内容を学習に使わないと契約に書かれている。
 :::
 
 :::pull

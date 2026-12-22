@@ -65,6 +65,15 @@ sources:
   - label: "Lovable official blog: first tender offer (2026-12-16)"
     url: "https://lovable.dev/blog/first-tender-offer"
     accessedAt: "2026-12-22"
+  - label: "Lovable docs: data opt-out for AI model training (from 2026-09-09)"
+    url: "https://docs.lovable.dev/features/business/data-opt-out"
+    accessedAt: "2026-12-22"
+  - label: "Cursor: Data Use & Privacy Overview (updated 2026-09-03)"
+    url: "https://cursor.com/data-use"
+    accessedAt: "2026-12-22"
+  - label: "Grok Build (formerly Cursor) help: Privacy and data"
+    url: "https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy"
+    accessedAt: "2026-12-22"
 ---
 
 [Cursor](/en/articles/cursor) and [Lovable](/en/articles/lovable) both grew, at strikingly similar speed, in the same market — having AI build an app from conversation or code. Yet a mechanical comparison of their tech stacks finds just one shared entry: Anthropic, a provider of AI models. And where each chose to bring a layer in-house, on top of an otherwise borrowed foundation, points in completely different directions. In August 2026 that difference showed up in ownership too: Cursor was acquired by SpaceX. On November 30 it was merged with SpaceXSI's coding products and renamed **Grok Build**. This piece uses the old name, Cursor, for the period before that.
@@ -83,6 +92,10 @@ What Cursor brought in-house is the "intelligence" layer. It delegates the edito
 
 :::guess
 This difference in choice likely reflects the two companies placing value on different parts of the same phenomenon: AI writing code. Cursor's users are already developers who can write code themselves, and what they judge the product on is the precision and speed of editing itself — so owning the model layer becomes a direct differentiator. Lovable's users include non-engineers who just want to build an app from conversation, and for them the value lies in "something functional comes out the other end" — the reliability of the backend that keeps the generated app running matters more to the experience than model sophistication. Even within the same "AI developer tool" category, the assumed technical sophistication of the target user appears to determine which layer is worth owning. Note that Composer sits on an open-source checkpoint and Lovable Cloud on Supabase's open-source foundation, so both acts of in-housing look closer to reworking a borrowed base into the company's own product than to building from scratch.
+:::
+
+:::fact
+The two also handle training on what you build in much the same way. According to Lovable's docs, since September 9, 2026 content from Free and Pro users may be used to train its own AI models unless they switch it off, while Business and Enterprise are excluded by default. Cursor's official overview says that when Privacy Mode is off, code and prompts may be used to train models; on teams, Privacy Mode is on for everyone from the start.
 :::
 
 Correction (October 2, 2026). Until now this piece said a mechanical comparison of the two tech stacks found zero shared technology, which was wrong. The Cursor dissection's techStack was missing its third-party model providers, and the Lovable dissection's techStack was missing its generative AI model provider. With both confirmed against primary sources and added, the mechanical comparison returns Anthropic as shared technology. We also replaced the passage that guessed at which AI models Lovable uses with a statement based on Anthropic's official customer story, and added that Composer and Lovable Cloud each sit on an open-source base.

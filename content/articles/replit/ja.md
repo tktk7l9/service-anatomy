@@ -142,6 +142,12 @@ sources:
   - label: "Unite.AI: Replit Acquires Cline to Expand Enterprise AI Deployment Options（2026年12月）"
     url: "https://unite.ai/replit-acquires-cline-to-expand-enterprise-ai-deployment-options"
     accessedAt: "2026-12-22"
+  - label: "Replit公式ドキュメント: Model improvement（学習への利用と設定）"
+    url: "https://docs.replit.com/legal-and-security-info/model-improvement"
+    accessedAt: "2026-12-22"
+  - label: "Venpo: ReplitがProの「学習に使わない」約束をやめた（2026-09-09）"
+    url: "https://venpo.com/blog/replit-dropped-its-no-training-promise-for-pro-customers"
+    accessedAt: "2026-12-22"
 ---
 
 ReplitはAIの会社になる前に、9年間ブラウザで動く開発環境の会社だった。その9年間の資産——誰のパソコンにも頼らず、クラウドの中でコードを書き、動かし、公開する仕組み——が、AIエージェントにアプリを丸ごと作らせる時代になって、急に意味を持った。エージェントが自由に手を動かせる場所と、失敗したときに戻せる仕組みを、もともと自分で持っていたからだ。
@@ -168,6 +174,10 @@ TechCrunch（2025-10-02）によれば、Replitの年間経常収益は2021年�
 
 :::guess
 Replitの強みは、何もかもを自分のクラウドの中に置くことだった。その会社が、利用者の環境の中で動くエージェントを買ったのは、売上の半分を超えた法人の要望に合わせたものとみられる。コードを外へ出せない企業には、よくできたクラウドほど使えない。巻き戻せる基盤を持つReplitと、相手の環境で動くClineをどうつなぐのかは、まだ示されていない。
+:::
+
+:::fact
+書いたコードやプロンプトがAIの学習に使われるかどうかは、プランで分かれる。公式ドキュメント（2026年12月22日確認）によれば、Replitは利用者のプロンプト、指示、生成された応答などを自社のモデルとAI機能の開発に使い、Proの利用者は設定の「Model Improvement」をオフにすれば、その後の内容を外せる。Enterpriseの内容は学習に使わない。契約書の変更を追うVenpoによれば、Proも以前は「学習に使わない」と約束する契約だったが、2026年9月上旬にProとEnterpriseの契約が分かれ、Proからはその約束がなくなった。
 :::
 
 :::pull

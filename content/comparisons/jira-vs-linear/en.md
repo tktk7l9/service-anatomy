@@ -65,6 +65,12 @@ sources:
   - label: "Linear blog: Post mortem on Linear security incident on March 24th, 2026"
     url: "https://linear.app/now/linear-incident-on-mar-24th-2026"
     accessedAt: "2026-12-22"
+  - label: "Atlassian: Data contribution FAQs (what is used to improve its AI, and the defaults)"
+    url: "https://www.atlassian.com/trust/ai/data-contribution/faqs"
+    accessedAt: "2026-12-22"
+  - label: "Linear: AI Services Addendum (effective 2026-11-13)"
+    url: "https://linear.app/legal/ai-addendum"
+    accessedAt: "2026-12-22"
 ---
 
 [Jira](/en/articles/jira) and [Linear](/en/articles/linear) are often mentioned side by side as tools for software teams to track issues. Jira launched in 2002 and spread on the flexibility to mirror any organization's process. Linear writes to a local database first and syncs afterwards, and has sold the speed of an action that is finished the moment you click. Putting the two dissections side by side, the difference lies not in the number of features but in what each adapts to the customer and what each asks the customer to adapt to.
@@ -132,6 +138,9 @@ According to the Rovo licensing page (checked 2026-10-07), paid Jira plans inclu
 
 :::guess
 Jira appears to hand a little AI to every user and charge according to how much the whole organization uses, aiming to spread AI as "everyone's tool." Linear carved out only the heavy work of generating code and running jobs automatically and charges close to cost, which can be read as a choice not to mix AI costs into the seat price. The former can be read as absorbing inference costs into the unit price of a credit, and the latter as showing customers the cost as it is.
+:::
+:::fact
+On whether what you type is used to train AI, the two give clearly different answers. Under customer terms that took effect on August 17, 2026, Atlassian began using customer data to improve its own AI. For work item titles, descriptions and comments, contribution starts out on for Free and Standard, and an admin can change it; metadata contribution can be switched off only on Enterprise (official FAQ). Linear, in an addendum effective November 13, 2026, promises not to use customer data, including prompts and outputs, to train its own models, and forbids its model providers from doing so.
 :::
 
 ## Entry points for agents

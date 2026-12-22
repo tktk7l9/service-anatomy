@@ -139,6 +139,9 @@ sources:
   - label: "The Next Web: Lovableの公開プロジェクトが48日間見える状態だった件（2026-04-21、英語）"
     url: "https://thenextweb.com/news/lovable-vibe-coding-security-crisis-exposed"
     accessedAt: "2026-12-22"
+  - label: "Lovable公式ドキュメント: AIの学習への利用とオプトアウト（2026-09-09から）"
+    url: "https://docs.lovable.dev/features/business/data-opt-out"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -151,6 +154,10 @@ Lovable公式ブログによれば、2025年2月にCreandumがリードする1,5
 
 :::fact
 TechCrunch（2026-12-17）によれば、LovableはWebアプリに加えて、iOSとAndroidのネイティブアプリも会話で作れるようにした。アプリはExpoとReact Nativeで作られ、全プランで使える。署名用の証明書、ストアの掲載情報とスクリーンショット、プライバシー情報、審査用のテストアカウントといったストア申請の手順までを同じ流れで扱い、審査の指摘を貼り付ければLovableが直す。消費するのはWebアプリと同じクレジットで、年末までは最初のモバイルアプリの追加が1アカウント1回・20クレジットまで無料とされる。
+:::
+
+:::fact
+作ったアプリの内容がAIの学習に使われるかどうかは、2026年9月9日に変わった。公式ドキュメントによれば、この日から、FreeとProの利用者の内容は、本人がオフにしない限り、Lovable自身のAIモデルの学習に使われることがある。設定は、アカウント設定の「AI model training」にあり、無料で変えられる。オフにしても、それまでに作られた学習用のデータやモデルからは取り消されない。BusinessとEnterpriseのワークスペースは初めから対象外で、作ったアプリの利用者のデータは、どのプランでも使わないとしている。
 :::
 
 :::pull

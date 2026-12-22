@@ -111,6 +111,12 @@ sources:
   - label: "Unite.AI: Cursor Traces Breach to Access Key Exposed by Fireworks AI（2026-11-13）"
     url: "https://www.unite.ai/cursor-traces-breach-to-access-key-exposed-by-fireworks-ai/"
     accessedAt: "2026-12-22"
+  - label: "Cursor公式: Data Use & Privacy Overview（2026-09-03更新）"
+    url: "https://cursor.com/data-use"
+    accessedAt: "2026-12-22"
+  - label: "Grok Build（旧Cursor）公式ヘルプ: Privacy and data"
+    url: "https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy"
+    accessedAt: "2026-12-22"
 ---
 
 拡張機能として作れば、開発は数ヶ月早く終わったはずだ。CursorはあえてVS Codeをフォークするという回り道を選んだ。[Linear](/ja/articles/linear)と同じく「開発者ツールの速度」を追求するこの会社は、公式発表によれば2025年1月に経常収益が1億ドルを超え、同年11月には年換算売上が10億ドルを超えた。
@@ -121,6 +127,10 @@ CursorはAIをエディタの奥深くに統合したコードエディタだ。
 
 :::fact
 Cursor公式ドキュメントによれば、CursorはVS Codeのコードベース（オープンソース版のCode - OSS）を土台にしており、既存VS Codeの拡張機能・テーマ・設定・キーバインドを一括移行できる。公式ブログによれば、2025年6月のSeries C時点でARRは5億ドルを超え、NVIDIA・Uber・Adobeを含むFortune 500の半数以上が利用していた。5ヶ月後のSeries D（2025年11月）では年換算売上が10億ドルを超え、従業員は300名超と説明されている。そして公式ブログ（2026年8月14日）は、CursorがSpaceXに正式に買収されたと発表した。SpaceXSIの公式ブログ（2026年11月30日）によれば、CursorはGrok Buildのデスクトップアプリになり、SpaceXSIのGrok Build TUIがそのターミナル版になった。IDE・エージェントのセッション・他社モデルはそれまでどおり動くとされ、Slackなどでの呼び出しは12月7日から@Cursorではなく@Buildになった。Grok Buildのドキュメントも「Grok Build is based upon the VS Code codebase」と書いている。
+:::
+
+:::fact
+書いたコードがAIの学習に使われるかどうかは、「プライバシーモード」で決まる。公式の説明（2026年9月3日更新）によれば、オフのときは、コードベースのデータ、プロンプト、エディタでの操作、コードの断片を保存し、AI機能の改善とモデルの学習に使うことがある。オンにすれば、コードは学習に使われない。チームでは全員が初めからオンで、管理者が固定できる。個人の初期設定は、確認したページには書かれていなかった。
 :::
 
 :::pull

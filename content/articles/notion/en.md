@@ -96,6 +96,9 @@ sources:
   - label: "Cybersecurity.com (Japan): Notion vendor breach leaks AI chats, reaching about 20 listed Japanese companies (December 2026, in Japanese)"
     url: "https://cybersecurity-jp.com/news/120741"
     accessedAt: "2026-12-22"
+  - label: "Notion Help Center: Notion AI security & privacy practices"
+    url: "https://www.notion.com/help/notion-ai-security-practices"
+    accessedAt: "2026-12-22"
 ---
 
 Notes, wikis, task boards, databases — features that normally become separate apps. Notion bet on expressing all of them with a single abstraction: the block. The bet paid off as product flexibility, but it charged engineering a heavy price — every user's every piece of content converges into one colossal table. Here we dissect the flagship of the cloud-side approach, the exact opposite of the local-file bet made by [Obsidian](/en/articles/obsidian).
@@ -106,6 +109,10 @@ Notion is a collaboration tool that bills itself as the all-in-one workspace. In
 
 :::fact
 Per the official blog, Notion reached 100 million users in 2024. Forbes (April 2024) reported it as a company valued at $10 billion. The data scale is documented first-hand too — the official engineering blog discloses that block rows in Postgres grew from more than 20 billion in early 2021 to over 200 billion by 2024, hundreds of terabytes even compressed.
+:::
+
+:::fact
+On whether what you write is used to train AI, the official help page (checked December 22, 2026) says that "by default, neither Notion nor our AI providers use your Customer Data to train any models," and that contracts with the providers forbid it too. What differs is how long the AI provider keeps the content: it is deleted within 30 days on Free, Plus and Business, while on Enterprise most models keep nothing after responding.
 :::
 
 :::pull

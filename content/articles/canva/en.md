@@ -85,6 +85,12 @@ sources:
   - label: "innovaTopia: extortion group claims 200 million rows from Canva; contract documents leaked via an outside tool in September (2026-10-17, in Japanese)"
     url: "https://innovatopia.jp/cyber-security/cyber-security-news/118944/"
     accessedAt: "2026-12-22"
+  - label: "Canva Trust Center: Privacy (what content is used to improve AI)"
+    url: "https://www.canva.com/trust/privacy/"
+    accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: Canva (checked 2026-12-13)"
+    url: "https://isittrainingonme.com/app/canva/"
+    accessedAt: "2026-12-22"
 ---
 
 A student founder rejected by more than 100 venture capitalists grew a company to a $42 billion valuation while keeping outside-capital dependence to a minimum. Up to that point, Canva was a model of contrarian, financially disciplined growth. In 2026 that discipline met a new opponent: the cost of AI.
@@ -95,6 +101,10 @@ Canva is a browser-based design tool built around the premise that you don't nee
 
 :::fact
 Per Bloomberg (August 2025), Canva reached a $42 billion valuation in an August 2025 employee share sale (up from $37 billion in July of the same year), and is reportedly profitable for eight consecutive years. Paid subscribers were also reported at over 29 million. Per Canva's official newsroom review of 2025, 260 million people use Canva every month, revenue reached $3.5 billion in 2025, and 95% of the Fortune 500 use the product. Before founding Canva, Perkins was rejected by more than 100 investors.
+:::
+
+:::fact
+Whether your designs are used to improve AI depends on the kind of account. According to Canva's Trust Center (checked December 22, 2026), content in personal accounts is used in line with your privacy settings, which you can change at any time. Content from Business, team and Enterprise accounts is not used, and neither is students' content in Canva Education. Is It Training on Me?, a site that tracks vendors' terms (checked December 13, 2026), concludes that on Free and Pro your content is used unless you switch it off. The switch is under privacy in the account settings.
 :::
 
 :::pull

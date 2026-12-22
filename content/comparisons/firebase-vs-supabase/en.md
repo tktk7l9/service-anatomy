@@ -5,7 +5,7 @@ lead: "When you want an app backend without running one yourself, Firebase and S
 slugA: "firebase"
 slugB: "supabase"
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 expires:
   - date: "2027-02-01"
@@ -106,6 +106,12 @@ sources:
   - label: "Supabase (PR Newswire): Supabase announces $150M in new funding and Turso acquisition (2026-10-02)"
     url: "https://www.prnewswire.com/news-releases/supabase-announces-150m-in-new-funding-and-turso-acquisition-302896752.html"
     accessedAt: "2026-12-21"
+  - label: "MrBruh: Firewreck 2.0 (a survey of misconfigured Firebase projects, 2026-01-28)"
+    url: "https://mrbruh.com/firewreck2/"
+    accessedAt: "2026-12-22"
+  - label: "TechCrunch: Some Supabase customers are publicly exposing reams of data (2026-09-25)"
+    url: "https://techcrunch.com/2026/09/25/some-supabase-customers-are-publicly-exposing-reams-of-peoples-data-to-the-web/"
+    accessedAt: "2026-12-22"
 ---
 
 [Firebase](/en/articles/firebase) and [Supabase](/en/articles/supabase) are both listed as ways to get an app backend without running servers. Supabase keeps an official comparison page of its own, and its architecture document says it "is not a 1-to-1 mapping of Firebase." The feature names are alike, but read the rows of the price lists and the billing units turn out to be different things. This article reads both companies' official pages on November 2, 2026 and lines up the numbers and conditions as written. We have not operated either service for this piece; we are comparing public pricing pages and documentation. Prices change, so check the official pages before you choose. Amounts are in US dollars as shown, and tax treatment could not be read from the amounts on either price list. Supabase's comparison page is written by a competitor, so we rely on it only where Supabase describes its own product.
@@ -205,6 +211,10 @@ The dividing line here appears to come before the shape of the data: it is when 
 Firebase's access control is Security Rules, written in a dedicated language for Firestore, Realtime Database and Cloud Storage. Per the official comparison, Firestore rules generally do not cascade and Realtime Database rules do. Server SDK access is secured by IAM. Using `get()` or `exists()` in Firestore rules bills a read for each document read.
 
 Supabase's control is Postgres Row Level Security, written as SQL policies. Its docs warn: "A table in an exposed schema without RLS is readable and writable by any role with a grant on it. Enable RLS on every table in an exposed schema."
+:::
+
+:::fact
+Mistakes in these rules turn up at scale on both sides. For Firebase, a survey published by the researcher MrBruh on January 28, 2026 checked about 800,000 top Google Play apps whose configuration could be extracted, and in 11,126 of them an outsider could count the entries in a collection named `users`. For Supabase, TechCrunch reported on September 25, 2026 that the security company UpGuard had found about 16,000 databases from which personal data could be read by outsiders. The methods and the populations differ, so the two counts cannot be compared. Both companies say that customers control these settings.
 :::
 
 :::guess

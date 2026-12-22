@@ -111,6 +111,12 @@ sources:
   - label: "Unite.AI: Cursor Traces Breach to Access Key Exposed by Fireworks AI (2026-11-13)"
     url: "https://www.unite.ai/cursor-traces-breach-to-access-key-exposed-by-fireworks-ai/"
     accessedAt: "2026-12-22"
+  - label: "Cursor: Data Use & Privacy Overview (updated 2026-09-03)"
+    url: "https://cursor.com/data-use"
+    accessedAt: "2026-12-22"
+  - label: "Grok Build (formerly Cursor) help: Privacy and data"
+    url: "https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy"
+    accessedAt: "2026-12-22"
 ---
 
 Building it as a plugin would have shipped months faster. Cursor chose the detour of forking VS Code instead. Like [Linear](/en/articles/linear), the company competes on "developer tool speed"; per its official announcements, recurring revenue passed $100 million in January 2025 and annualized revenue passed $1 billion in November of the same year.
@@ -121,6 +127,10 @@ Cursor is a code editor with AI integrated deep into the editor itself. It is bu
 
 :::fact
 Per Cursor's official documentation, Cursor is built on the VS Code codebase (the open-source Code - OSS), with bulk migration available for existing VS Code extensions, themes, settings, and keybindings. Per the official blog, ARR had passed $500 million at the June 2025 Series C, when over half of the Fortune 500, including NVIDIA, Uber, and Adobe, were using it. Five months later, the Series D post (November 2025) reported over $1 billion in annualized revenue and a team of more than 300. On August 14, 2026, the official blog announced that Cursor had officially been acquired by SpaceX. Per SpaceXSI's official blog (November 30, 2026), Cursor became the Grok Build desktop app, and SpaceXSI's Grok Build TUI became its terminal companion. The IDE, agent sessions and third-party models are said to keep working as before, and from December 7 the mention in apps such as Slack changed from @Cursor to @Build. The Grok Build docs also state that "Grok Build is based upon the VS Code codebase."
+:::
+
+:::fact
+Whether your code is used to train AI is decided by "Privacy Mode." According to the official overview (updated September 3, 2026), when it is off, codebase data, prompts, editor actions and code snippets may be stored and used to improve AI features and train models. With it on, your code is never used for training. On teams it is on for every member from the start, and an admin can lock it. The pages we checked do not state the default for individuals.
 :::
 
 :::pull

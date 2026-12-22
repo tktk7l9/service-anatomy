@@ -104,6 +104,12 @@ sources:
   - label: "Triple Frontiers: Googleの検索と広告技術の独占禁止訴訟の救済と控訴（2026-12-22閲覧）"
     url: "https://www.triplefrontiers.com/technology/google-search-antitrust-remedies/"
     accessedAt: "2026-12-22"
+  - label: "9to5Google: Geminiの履歴とAIの学習の設定が分かれる（2026-11-24）"
+    url: "https://9to5google.com/2026/11/24/gemini-history-ai-training/"
+    accessedAt: "2026-12-22"
+  - label: "Google公式ヘルプ: Gemini アプリのプライバシー ハブ（2026-12-14版）"
+    url: "https://support.google.com/gemini/answer/13594961?hl=en"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -116,6 +122,10 @@ Alphabetの発表によれば、Geminiアプリの月間利用者は2025年第3�
 
 :::fact
 モデルの世代は2026年秋にGemini 4へ移り、名前も数字と「Pro・Flash」から元素名に変わった。Google公式ブログ（日本版）によれば、2026年11月11日に提供が始まったGemini 4 Carbonは「最も強力なモデル」で、大半のソフトウェア開発やナレッジワークには引き続きGemini 4 Argonが最適とされる。11月18日に発表されたGemini 4 Neonは、最難関の長期タスクを担うCarbonと日常的な高速実行を担うHydrogenの中間に位置づけられている。Google DeepMind公式のモデルページでは、2026年12月21日時点で、これらに加えて12月発表のGemini Heliumや、マルチモーダル特化のGemini Omniなどが並ぶ。
+:::
+
+:::fact
+話した内容がAIの学習に使われるかどうかは、2026年11月に設定の形が変わった。9to5Googleによれば、履歴の保存と学習への利用を1つにまとめていた「アクティビティの保存（Keep Activity）」が、「Gemini History」の中で、履歴を残す設定と、チャットの内容をAIの学習に使う設定の2つに分かれた。学習に使う設定は初めからオンで、音声やGemini Liveの動画、画面の共有は自分で選んだときだけ使われる。公式のプライバシーハブ（2026年12月14日版）によれば、履歴は初期設定で18カ月後に自動で消え、オフにしても約2カ月は残る。人が確認したチャットは、本人が消しても最長3年間保存される。
 :::
 
 :::pull

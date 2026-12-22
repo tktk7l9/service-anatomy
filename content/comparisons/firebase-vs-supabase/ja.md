@@ -5,7 +5,7 @@ lead: "アプリのバックエンドを自分で持たずに済ませたいと�
 slugA: "firebase"
 slugB: "supabase"
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 expires:
   - date: "2027-02-01"
@@ -106,6 +106,12 @@ sources:
   - label: "Supabase（PR Newswire）: 1億5,000万ドルの追加調達とTursoの買収（2026-10-02）"
     url: "https://www.prnewswire.com/news-releases/supabase-announces-150m-in-new-funding-and-turso-acquisition-302896752.html"
     accessedAt: "2026-12-21"
+  - label: "MrBruh: Firewreck 2.0（Firebaseの設定の誤りの調査、2026-01-28）"
+    url: "https://mrbruh.com/firewreck2/"
+    accessedAt: "2026-12-22"
+  - label: "TechCrunch: Supabaseの一部の利用者のデータが公開状態に（2026-09-25）"
+    url: "https://techcrunch.com/2026/09/25/some-supabase-customers-are-publicly-exposing-reams-of-peoples-data-to-the-web/"
+    accessedAt: "2026-12-22"
 ---
 
 [Firebase](/ja/articles/firebase)と[Supabase](/ja/articles/supabase)は、どちらも「サーバーを持たずにアプリのバックエンドを用意するサービス」として並べられる。Supabase自身も、公式の比較ページを持ち、アーキテクチャ文書で「Firebaseと1対1の対応ではない」と書いている。機能の名前は似ているが、料金表の行を読むと、課金の単位が別物だと分かる。この記事は、両社の公式ページを2026年11月2日に読み、書かれている数字と条件をそのまま並べる。当サイトは両サービスを運用した体験を書いているのではなく、公開されている料金表とドキュメントを突き合わせている。料金は改定されるので、選ぶ前に必ず公式ページを確認してほしい。金額はどちらも公式ページのドル表記で、税の扱いは両社の料金表の金額からは読み取れなかった。Supabaseの比較ページは競合側が書いたものなので、本記事ではSupabaseが自社の製品について述べている部分だけを根拠に使う。
@@ -205,6 +211,10 @@ FirebaseにもPostgresの選択肢はある。SQL Connect（2026年4月にData C
 Firebaseのアクセス制御はSecurity Rulesで、Firestore、Realtime Database、Cloud Storageに対して専用の言語で書く。公式の比較ページによれば、Firestoreのルールは原則としてカスケードせず、Realtime Databaseのルールはカスケードする。サーバーSDKからのアクセスはIAMで守られる。Firestoreのルールで `get()` や `exists()` を使うと、読んだドキュメント分の読み取りが課金される。
 
 SupabaseのアクセスのしくみはPostgresのRow Level Securityで、SQLのポリシーとして書く。公式ドキュメントは「公開されたスキーマのテーブルにRLSがなければ、権限を持つどのロールからも読み書きできる。公開スキーマのすべてのテーブルでRLSを有効にすること」と警告している。
+:::
+
+:::fact
+書き誤りは、どちらの側でも大きな規模で見つかっている。Firebaseでは、研究者のMrBruh氏が2026年1月28日に公開した調査で、Google Playの上位アプリのうち設定を取り出せた約80万本を調べ、1万1,126本で `users` という名前のデータの件数を外から数えられた。Supabaseでは、2026年9月25日のTechCrunchによれば、セキュリティ会社のUpGuardが、個人の情報が外から読めるデータベースを約1万6,000件見つけた。調べ方も母数も違うので、件数の多い少ないは比べられない。どちらの会社も、設定は利用者が決めるものだと説明している。
 :::
 
 :::guess

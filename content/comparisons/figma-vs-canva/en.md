@@ -44,6 +44,12 @@ sources:
   - label: "TechCrunch: Canva lays off over 1,200 people amid slowing growth (2026-11-04)"
     url: "https://techcrunch.com/2026/11/04/canva-lays-off-over-1200-people-amid-slowing-growth/"
     accessedAt: "2026-12-22"
+  - label: "Canva Trust Center: Privacy (what content is used to improve AI)"
+    url: "https://www.canva.com/trust/privacy/"
+    accessedAt: "2026-12-22"
+  - label: "Figma Help Center: Control AI features and content training settings (checked 2026-12-22)"
+    url: "https://help.figma.com/hc/en-us/articles/17725942479127"
+    accessedAt: "2026-12-22"
 ---
 
 [Figma](/en/articles/figma) and [Canva](/en/articles/canva) are both called design tools. Yet cross-referencing both articles' techStack mechanically turns up only two shared technologies. AWS and Amazon S3 — neither one a product feature, both the foundation underneath. The two companies stand on the same cloud, and nothing they put on top of it overlaps.
@@ -78,6 +84,24 @@ Canva's capital story is closer to self-sufficiency. As the [Canva](/en/articles
 How the money comes in appears to mirror how the technology was built. Figma concentrated outside capital into the high fixed cost of a custom engine, raising its performance ceiling. Canva, holding itself to the constraint of profitability, widened its feature range with off-the-shelf parts. August 2025 — in the same month, Figma chose to enter the public market, and Canva chose to hand employees liquidity while staying private. Each choice appears to sit on the straight-line extension of each company's architecture.
 
 In 2026, though, the weak point of assembling from off-the-shelf parts showed as well. With AI built on models bought from outside, the cost of supply grows with every use. Building its own models into the December release can be read as a correction by Canva: make just the most expensive part yourself.
+:::
+
+## Where each draws the line on AI training
+
+Both companies decide by type of contract whether your designs are used to train AI, but they draw the line in different places.
+
+:::fact
+From the official pages of both (checked December 22, 2026):
+
+| Contract | Figma | Canva |
+| --- | --- | --- |
+| Individuals and small teams | On from the start for Starter and Professional; a team admin can turn it off | Personal accounts follow your privacy settings, which you can change at any time |
+| Companies | Off from the start for Organization and Enterprise | Content from Business, team and Enterprise accounts is not used |
+| Schools | Not stated on the pages checked | Students' content in Canva Education is not used |
+:::
+
+:::guess
+The point to watch at Figma is probably that training starts out on even for the paid Professional plan. At Canva, signing up as a team takes you out of scope, while a small team on Figma needs its admin to go and check the setting.
 :::
 
 Figma and Canva chose opposite ways of building — in technology and in capital — under the same label of "design tool." That the shared technologies came down to just two pieces of foundation — AWS and Amazon S3 — meant not "two different industries" but "two different buildings on the same land." Building what off-the-shelf can't do versus assembling what off-the-shelf does best — the takeaway from this matchup isn't which is right, but that a choice dictated by who you serve runs consistently from the rendering engine all the way to how you go public.

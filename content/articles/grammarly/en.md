@@ -136,6 +136,9 @@ sources:
   - label: "Settlement Insight: Grammarly Lawsuit — Expert Review Case"
     url: "https://settlementinsight.com/grammarly-lawsuit"
     accessedAt: "2026-12-22"
+  - label: "Grammarly Support: Product Improvement and Training Control"
+    url: "https://support.grammarly.com/hc/en-us/articles/25555503115277-Product-Improvement-and-Training-Control"
+    accessedAt: "2026-12-22"
 ---
 
 Grammarly is an AI writing assistant that sits on top of browsers, email and word processors, underlining errors in the English you are writing in red and suggesting rewrites and changes of tone. Where [DeepL](/en/articles/deepl), dissected on this site, grew from translation into rewriting, Grammarly went the other way: it started with English proofreading and now also offers generative AI features of the kind found in [ChatGPT](/en/articles/chatgpt). In October 2025 the company changed its name from Grammarly to Superhuman. Grammarly as a product remains at the center of the new company's suite.
@@ -150,6 +153,10 @@ According to the official About Us page (checked 2026-10-10), Grammarly was foun
 
 :::fact
 According to the pricing page (checked 2026-10-10), Free corrects mistakes and shows writing tone and includes 100 AI prompts a month for generating text; Pro adds full-sentence rewrites, tone adjustment, and detection of plagiarism and AI-generated text, with 2,000 AI prompts per member a month; Enterprise has unlimited prompts, is delivered through Superhuman Go, and adds bring-your-own-key encryption (BYOK) and data loss prevention. Pro is displayed at $12 a month, and in the price list embedded in the page as seen from this site's location (Japan), annual billing was $144, monthly $30 and quarterly $60. According to an announcement on September 10, 2025, Grammarly expanded beyond English for the first time that day, adding grammar and spelling correction and paragraph rewrites in Spanish, French, Portuguese, German and Italian. The languages page (checked 2026-10-10) lists 23 languages with writing support, English and those five plus Turkish, Polish, Dutch, Vietnamese, Indonesian, Korean, Hindi and others. Japanese is not on that list; it appears, with Chinese and Korean, among the 19 target languages of the paid in-line translation feature.
+:::
+
+:::fact
+Whether the text you have corrected is used to train AI depends on how you bought the product. According to the help center (checked December 22, 2026), "Data Training" starts out on for individuals, and people on Free or a single-user Pro plan can switch it off themselves. It also starts out on for multi-user Pro and Business plans bought on the website, where only an admin can change it. It is off by default for Enterprise, for contracts made through sales and for all education accounts. With it off, what you type is not used for training, though data other than content, such as writing statistics, may still be.
 :::
 
 :::pull
