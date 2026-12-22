@@ -68,6 +68,12 @@ sources:
   - label: "Squarespace: Pricing (shown in yen when viewed from Japan)"
     url: "https://www.squarespace.com/pricing"
     accessedAt: "2026-10-07"
+  - label: "PetaPixel: Squarespace Is Increasing Prices By Up to 26% (2026-07-17)"
+    url: "https://petapixel.com/2026/07/17/squarespace-is-increasing-prices-by-up-to-26/"
+    accessedAt: "2026-12-22"
+  - label: "DIY Photography: Squarespace Now Says Its Price Increase Was “An Error” (2026-07-24)"
+    url: "https://www.diyphotography.net/squarespace-now-says-its-price-increase-was-an-error/"
+    accessedAt: "2026-12-22"
   - label: "Squarespace Help Center: Selling on the Basic, Core, Plus, and Advanced plans"
     url: "https://support.squarespace.com/hc/en-us/articles/29215717722637-Selling-on-the-Basic-Core-Plus-and-Advanced-plans"
     accessedAt: "2026-10-07"
@@ -139,6 +145,10 @@ According to the official company page (as of 2026-10-07), Squarespace was found
 
 :::fact
 According to the pricing page (checked 2026-10-07, viewed from Japan), Basic costs ¥1,480 a month on monthly billing or ¥1,180 a month on annual billing, Core ¥2,580 or ¥2,080, and Advanced ¥3,800 or ¥3,040. The structured data embedded in the page explains that Squarespace prices its plans per billing country, so customers in other countries see a different currency and amount. There is no free plan: every site starts with a 14-day free trial that needs no credit card, and annual plans include a free domain for a year. According to the help center, the current plans are Basic, Core, Plus and Advanced, which replaced the older Personal, Business, Commerce Basic and Commerce Advanced plans. Only Basic charges a 2% online store transaction fee, and the digital products fee falls from 7% on Basic to 5% on Core, 1% on Plus and 0% on Advanced.
+:::
+
+:::fact
+US prices went up in July 2026. According to PetaPixel (2026-07-17), annual-billing prices rose from $16 to $19 a month on Basic, $23 to $29 on Core and $39 to $49 on Plus, while Advanced stayed at $99. The US pricing page seen on December 22 shows these higher prices. Existing subscribers were notified by email too, but according to DIY Photography (2026-07-24), Squarespace then emailed some of them a correction, saying it had "misapplied prices on certain plans," with a lower amount. The report found no public announcement. This site has not been able to confirm whether prices in yen changed.
 :::
 
 :::pull

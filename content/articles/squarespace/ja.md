@@ -68,6 +68,12 @@ sources:
   - label: "Squarespace: Pricing（日本からの表示は円建て）"
     url: "https://www.squarespace.com/pricing"
     accessedAt: "2026-10-07"
+  - label: "PetaPixel: Squarespace Is Increasing Prices By Up to 26%（2026-07-17）"
+    url: "https://petapixel.com/2026/07/17/squarespace-is-increasing-prices-by-up-to-26/"
+    accessedAt: "2026-12-22"
+  - label: "DIY Photography: Squarespace Now Says Its Price Increase Was “An Error”（2026-07-24）"
+    url: "https://www.diyphotography.net/squarespace-now-says-its-price-increase-was-an-error/"
+    accessedAt: "2026-12-22"
   - label: "Squarespace Help Center: Selling on the Basic, Core, Plus, and Advanced plans"
     url: "https://support.squarespace.com/hc/en-us/articles/29215717722637-Selling-on-the-Basic-Core-Plus-and-Advanced-plans"
     accessedAt: "2026-10-07"
@@ -139,6 +145,10 @@ Squarespaceは、Webサイトの作成と公開、ドメインの登録、ネッ
 
 :::fact
 料金ページ（2026-10-07確認・日本からの表示）によれば、プランはベーシックが月払いで月1,480円・年払いで月額換算1,180円、コアが同2,580円・2,080円、アドバンスが同3,800円・3,040円。ページに埋め込まれた構造化データは、価格は請求先の国ごとに決まり、ほかの国では通貨も金額も違うと説明する。無料プランはなく、すべてのサイトはクレジットカードなしの14日間の無料トライアルから始まり、年払いならドメインが1年間無料になる。ヘルプセンターによれば、現行のプランはベーシック・コア・プラス・アドバンスの4つで、パーソナル・ビジネス・コマースベーシック・コマースアドバンスの旧プランを置き換えた。オンラインストアの取引手数料はベーシックだけ2%で、デジタル商品の取引手数料はベーシック7%・コア5%・プラス1%・アドバンス0%と、上のプランほど下がる。
+:::
+
+:::fact
+米国では2026年7月に値上げがあった。PetaPixel（2026-07-17）によれば、年払いの月額は、ベーシックが16ドルから19ドル、コアが23ドルから29ドル、プラスが39ドルから49ドルになり、アドバンスは99ドルのままだった。12月22日に見た米国の料金ページも、この値上げ後の額を示す。既存の契約者にもメールで案内が届いたが、DIY Photography（2026-07-24）によれば、同社は一部の契約者に「一部のプランの価格を誤って適用した」と訂正のメールを送り、低い額を示し直した。公の発表は見当たらなかったという。日本円の価格が変わったかどうかは、当サイトでは確かめられていない。
 :::
 
 :::pull
