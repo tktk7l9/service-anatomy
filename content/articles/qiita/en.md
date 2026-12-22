@@ -6,7 +6,7 @@ lead: "Qiita's pages have no button to sell an article and no badge to tip a wri
 category: media
 tags: [tech-blog, community, markdown, ruby-on-rails, react, aws, advertising, ai]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://qiita.com/"
 # Affiliate link placeholder: no public affiliate or referral program was found for Qiita or
@@ -120,6 +120,9 @@ sources:
   - label: "PR TIMES (Ateam Holdings): Qiita Advent Calendar 2026 announced (2026-06-29, Japanese)"
     url: "https://prtimes.jp/main/html/rd/p/000002767.000001348.html"
     accessedAt: "2026-12-21"
+  - label: "Qiita Blog: Apology and report on a bug in Qiita Advent Calendar (2026-12-04, in Japanese)"
+    url: "https://blog.qiita.com/adventcalendar-2026-apology-and-report/"
+    accessedAt: "2026-12-22"
 ---
 
 Qiita is where Japanese engineers turn technical knowledge into articles and share them. Launched in 2011, it has long been the place you land when you search for an error message in Japanese. The later arrival [Zenn](/en/articles/zenn) made paying writers its headline feature. Qiita, for fifteen years, has charged neither writers nor readers. The ones who pay are companies that want to reach engineers.
@@ -182,6 +185,10 @@ According to the transcript of the parent company Ateam Holdings' full-year brie
 
 :::fact
 One place where companies buy engineers' attention is the year-end "Qiita Advent Calendar." According to a press release from Ateam Holdings (2026-06-29), the 16th edition in 2026 opened its event site on October 30, takes posts from December 1 to 25, and plans to announce winners on January 22, 2027. The same release says the 2025 edition set records with more than 10,000 participants and more than 23,000 articles, that participants in AI, machine learning and data science calendars grew to 537 (246% of the previous year), and that sponsors' prizes totaled ¥2 million, as it invited sponsors for 2026.
+:::
+
+:::fact
+During the 2026 edition, a bug was found that exposed articles before their publication date. According to the apology and report on Qiita Blog (December 4, 2026), the URLs and titles registered in calendar slots that had not opened yet, including limited-share Qiita articles and pages outside Qiita, could be read by third parties from the page's data, although they were not displayed on screen. This lasted about five years, from November 2021 until 11:05 on December 4, 2026; an outside report the evening before led to the fix. Qiita says it cannot rule out that third parties obtained the URLs and advises anyone who does not want an article seen to delete it and create a new one. Other limited-share articles were not affected, it says.
 :::
 
 :::guess

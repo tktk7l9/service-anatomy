@@ -6,7 +6,7 @@ lead: "Send a request to netflix.com and the via header lines up an AWS us-west-
 category: media
 tags: [streaming, video, aws, cdn, microservices]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.netflix.com/"
 vendor: "Netflix, Inc."
@@ -68,6 +68,15 @@ sources:
   - label: "InfoQ (news report): Netflix's zero-configuration service mesh (2023-09 — adoption of Envoy)"
     url: "https://www.infoq.com/news/2023/09/zero-config-service-mesh-netflix"
     accessedAt: "2026-09-28"
+  - label: "MediaDogs: Netflix raises prices in Japan for the first time in about two years (2026-11-15, in Japanese)"
+    url: "https://mediadogs.jp/2026/11/15/netflix-price-increase-2026/"
+    accessedAt: "2026-12-22"
+  - label: "ASCII: Netflix Raises Prices: Ad-Supported Plan Jumps to ¥990/Month (2026-11-16)"
+    url: "https://ascii.jp/en/elem/000/004/451/4451909/"
+    accessedAt: "2026-12-22"
+  - label: "Engadget: Paramount agrees to buy Warner Bros. Discovery, pays Netflix $2.8 billion for breakup (2026-02-27)"
+    url: "https://www.engadget.com/entertainment/paramount-agrees-to-buy-warner-bros-discovery-pays-netflix-28-billion-for-breakup-215936514.html"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -111,6 +120,14 @@ Netflix's revenue centers on subscriptions, with advertising emerging as a secon
 
 :::fact
 Fiscal 2025 delivered $45.2 billion in revenue at a 29.5% operating margin, improved from 26.7% the prior year on the twin engines of pricing and advertising. Ad revenue exceeded $1.5 billion, 2.5x year over year, and was expected to roughly double to about $3 billion in 2026 (reaffirmed with the Q2 results in July 2026). The Q3 2026 shareholder letter of October 20, 2026 lowered the 2026 ad revenue outlook to about $2.7 billion, citing a slightly slower rollout of some ad product capabilities. Q3 revenue was $12.9 billion (up 12% year over year) at a 34.6% operating margin (versus 28.2% a year earlier), and the company expects full-year 2026 revenue of $51.1 billion (up 13%) at a 31.5% operating margin. Free cash flow reached $9.5 billion.
+:::
+
+:::fact
+Price increases continued in 2026. According to MediaDogs, every plan went up in the United States in March, taking Standard to $19.99. In Japan, on November 14, Standard with ads rose from ¥890 to ¥990 a month, Standard from ¥1,590 to ¥1,790, and Premium from ¥2,290 to ¥2,590 (tax included). Existing members move to the new prices from their billing dates on or after December 14. The service launched in Japan in 2015 at ¥650 before tax, and this is the fourth increase after 2018, 2021 and 2024. For people who subscribe through a mobile carrier or another partner, the notice and the timing depend on that company.
+:::
+
+:::fact
+Growing by acquisition was a path Netflix nearly took and then left. According to Engadget, Netflix had an agreement to buy the film and TV business of Warner Bros. Discovery, but in February 2026 that company's board judged Paramount Skydance's offer of $31 a share to be superior, and Netflix did not make a counteroffer. The $2.8 billion owed for breaking the agreement was paid by Paramount.
 :::
 
 :::guess

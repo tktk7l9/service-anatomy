@@ -6,7 +6,7 @@ lead: "Up to 12 friends. A notification arrives once an hour, and you have that 
 category: consumer-app
 tags: [video, social, closed-sns, bereal, gen-z]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://apps.apple.com/jp/app/setlog/id6587576438"
 vendor: "New Chat Inc."
@@ -43,6 +43,9 @@ sources:
   - label: "DG Daiwa Ventures: investment in New Chat Inc.'s seed round (PR TIMES, 2026-09-09)"
     url: "https://prtimes.jp/main/html/rd/p/000000130.000076641.html"
     accessedAt: "2026-10-06"
+  - label: "Keitai Watch: Developers of App Store Awards 2026 winners setlog and Darekare on designing the experience (2026-12-04, in Japanese)"
+    url: "https://k-tai.watch.impress.co.jp/docs/news/2161649.html"
+    accessedAt: "2026-12-22"
 ---
 
 Around the time BeReal started exhausting Gen Z with the anxiety of "post within two minutes or get caught being late," a small app that first caught fire in Korea turned that exact fatigue into a product. setlog made a lighter social network by shooting fewer moments and removing the freedom to edit them.
@@ -61,6 +64,10 @@ Per Impress Watch (June 2026), setlog sends a notification once an hour and user
 
 :::fact
 As of December 21, 2026, the Japanese App Store page showed an average rating of 4.6 from about 110,000 ratings and listed the app at #1 among free apps in Social Networking. In December alone, seven updates shipped, from version 2.8.8 to 2.9.4, and their notes only mention bug fixes and similar general changes.
+:::
+
+:::fact
+On December 3, 2026, Apple named setlog a winner in the Cultural Impact category of the 2026 App Store Awards. According to Keitai Watch (December 4, 2026), it has about 10 million users and more than 2 billion videos posted a month, and it spread without marketing. CEO Devin Doty said the videos are all landscape so that they capture the atmosphere of a place rather than a single object, and that the aim is to reach a wider range of generations.
 :::
 
 :::pull

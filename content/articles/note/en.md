@@ -93,6 +93,12 @@ sources:
   - label: "Media Innovation: note passes 100 million public pieces of content (2026-12-22, in Japanese)"
     url: "https://media-innovation.jp/article/2026/12/22/144268.html"
     accessedAt: "2026-12-22"
+  - label: "Web Tantosha Forum: KADOKAWA enters a capital and business alliance with note, taking 5.22% of voting rights for about 2.2 billion yen (2026-03-25, in Japanese)"
+    url: "https://webtan.impress.co.jp/n/2026/03/25/52386"
+    accessedAt: "2026-12-22"
+  - label: "note IR: Capital and business alliance with NAVER and fundraising by third-party allotment (2025-11-05, in Japanese)"
+    url: "https://note.com/note_ir/n/n18cf97a0453f"
+    accessedAt: "2026-12-22"
 ---
 
 note is a media platform where anyone can publish articles for free or for a price. Since 2014, personal diaries, corporate PR and posts from ministries and local governments have sat side by side in the same place. Where [Shizuka na Internet](/en/articles/sizu-me) sells smallness and [Ghost](/en/articles/ghost) sells writers' independence, note has built "a big place with no rankings." And in 2026, that place is becoming somewhere AI reads.
@@ -155,6 +161,10 @@ The presentation's explanation of fees sets the platform fee at 10% for single p
 
 :::fact
 In November 2026 two new revenue lines tied to AI were added. According to Impress Watch (2026-11-18), note receives payment from a major AI company for the AI referencing note articles when it answers questions, and distributes it to creators according to how often their articles were referenced. Eligible are the free, publicly visible text of articles published from April to July that were referenced; paid sections, images, audio and video are excluded. No application is needed, and note pays out in mid-December after deducting its operating fee. Because this pays for reference rather than training, creators are eligible whether or not they joined the AI-training compensation program or opted out of training, and whether it continues after the current contract will be decided in talks with AI companies. According to GameBusiness.jp (2026-11-26), the corporate "note pro" plan added "note pro MCP (beta)" at no extra charge, letting Claude and ChatGPT bulk-import drafts, search and bulk-edit past articles, and total up page views and other metrics.
+:::
+
+:::fact
+Capital alliances with other companies continued as well. According to note IR, on November 5, 2025 it announced an alliance with South Korea's NAVER and a third-party share allotment of about ¥2 billion (the new shares dilute existing ones by 8.6%). It rests on generative AI technology, links between the two companies' services and joint development of works, starting with a project by Tales & Co. and LINE Manga to find new authors. On March 24, 2026, KADOKAWA announced an alliance in which it invests about ¥2.2 billion for 5.22% of voting rights. According to Web Tantosha Forum, the two will turn more note posts into books, use the note pro platform for some of KADOKAWA's websites, and jointly test the distribution of data for AI in a way that pays rights holders. The largest use of the funds is investment in M&A and capital alliances (about ¥1.281 billion).
 :::
 
 :::guess

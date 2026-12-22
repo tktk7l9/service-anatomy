@@ -1,12 +1,12 @@
 ---
 service: "Make"
 title: "1万クレジット9ドル、超過分は25%増し、紹介料は12カ月35% — 「モジュールが動いた回数」で課金するMake（旧Integromat）の設計"
-description: "チェコ・プラハ発の自動化プラットフォームMake（旧Integromat）は、2020年にCelonisが1億ドル超で買収し、2022年にMakeへ改名した。料金はZapier型の「タスク」ではなく、モジュールが動いた回数＝クレジットで決まり、Coreは1万クレジット9ドルから。超過分は25%増しで、AIモジュールはトークン数でクレジットが変わる。公式の料金ページ、ヘルプセンター、開発者ドキュメント、プレスリリース、アフィリエイト規約、GitHubの公開リポジトリ、当サイトの実観測から、Make自前のAIプロバイダーの段階モデルの中身がGPT-5 nanoとGPT-5 miniであること、35%を12カ月払うアフィリエイト、Cloudflareの後ろにあるAWSまでを解剖する。"
+description: "チェコ・プラハ発の自動化プラットフォームMake（旧Integromat）は、2020年にCelonisが1億ドル超で買収し、2022年にMakeへ改名した。料金はZapier型の「タスク」ではなく、モジュールが動いた回数＝クレジットで決まり、Coreは1万クレジット9ドルから。超過分は25%増しで、AIモジュールはトークン数でクレジットが変わる。公式の料金ページ、ヘルプセンター、開発者ドキュメント、プレスリリース、アフィリエイト規約、GitHubの公開リポジトリ、当サイトの実観測から、12月10日にGPT-5系からGPT-6系へ替わったMake自前のAIプロバイダーの段階モデル、35%を12カ月払うアフィリエイト、Cloudflareの後ろにあるAWSまでを解剖する。"
 lead: "Makeの料金ページには「Coreプラン 月9ドル（1万クレジット）」とある。この1クレジットは、原則としてシナリオの中のモジュールが1回動いた回数だ。フォームの回答が10件届けば、後続の3つのモジュールは10回ずつ動いて、合計31クレジットが消える。AIを使えばトークン数でも減る。足りなくなれば25%増しで買い足す。1万クレジットで9ドル、つまり1クレジット0.09セントの単価は、こうして「何をつないだか」ではなく「何回動いたか」で請求書に変わる。2012年にチェコで生まれ、2020年にCelonisへ1億ドル超で売られ、2022年にIntegromatからMakeへ改名したこの会社の設計を解剖する。"
 category: saas
 tags: [no-code, automation, ai, mcp, aws, small-business]
 publishedAt: "2026-09-30"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.make.com/en"
 # Affiliate link placeholder: Make runs its own public affiliate program
@@ -39,10 +39,10 @@ techStack:
     evidence: "開発者ドキュメントに、Make MCPサーバーはLLMなどのAIシステムからシナリオの実行、シナリオと接続・Webhookの閲覧と変更、チームと組織の管理を行うためのもので、接続先は https://mcp.make.com（OAuth）か https://<MAKE_ZONE>/mcp/u/<MCP_TOKEN>、またはAuthorizationヘッダーにトークンを載せた https://<MAKE_ZONE>/mcp と明記。GitHubのintegromat/make-mcp-serverはTypeScript製・MITライセンスで、MAKE_API_KEY・MAKE_ZONE・MAKE_TEAMを環境変数に取り、オンデマンドのシナリオをツールとして公開する。READMEは、クラウド版が出たので多くの用途ではそちらを勧めると書く"
     evidenceUrl: "https://developers.make.com/mcp-server"
   - layer: "Make自前のAIプロバイダーのモデル"
-    name: "OpenAI GPT-5 nano (Small / Medium) + GPT-5 mini (Large)"
+    name: "OpenAI GPT-6 Luna (Small / Medium) + GPT-6.1 Terra (Large)"
     confidence: confirmed
-    evidence: "ヘルプセンターのCreditsページ（2026-09-30時点）の表に、Make's AI ProviderのSmallは「GPT-5 nano with minimal reasoning」、Mediumは「GPT-5 nano with low reasoning」、Largeは「GPT-5 mini」で、1クレジットあたりの入力トークンはSmall/Mediumが18,080・Largeが3,616、出力トークンは2,260・452と明記。有料プランでは自分のOpenAIやAnthropicの接続を使い、トークン代をプロバイダーへ直接払うこともできる"
-    evidenceUrl: "https://help.make.com/credits"
+    evidence: "ヘルプセンターの告知に、2026年12月10日からMake's AI ProviderのSmallとMediumはgpt-5-nanoからgpt-6-lunaへ、Largeはgpt-5-miniからgpt-6.1-terraへ移ると明記。1クレジットあたりのトークンは、入力27万2,000トークンまでの依頼で、Small/Mediumが入力9,040・出力1,808、Largeが入力904・出力181。有料プランでは自分のOpenAIやAnthropicの接続を使い、トークン代をプロバイダーへ直接払うこともできる"
+    evidenceUrl: "https://help.make.com/make-ai-credit-usage-and-models-update-on-dec-10"
   - layer: "エッジ・ボット対策"
     name: "Cloudflare (managed challenge on www, proxy on app zones)"
     confidence: likely
@@ -151,6 +151,15 @@ sources:
   - label: "Make公式ブログ: 2026年の振り返り（2026-12-17）"
     url: "https://www.make.com/blog/a-lookback-at-2026-at-make"
     accessedAt: "2026-12-21"
+  - label: "Make Help Center: Make AI credit usage and models update on Dec 10"
+    url: "https://help.make.com/make-ai-credit-usage-and-models-update-on-dec-10"
+    accessedAt: "2026-12-22"
+  - label: "PricingSaaS: Make raises Core, Pro and Teams prices, trims annual discount to flat 25%（2026-12-21）"
+    url: "https://pricingsaas.com/companies/make/diffs/2026W52"
+    accessedAt: "2026-12-22"
+  - label: "PricingSaaS: Make pricing history"
+    url: "https://pricingsaas.com/companies/make"
+    accessedAt: "2026-12-22"
 ---
 
 Makeは、[Zapier](/ja/articles/zapier)と同じ「アプリをつなぐ自動化」の分野に属する、チェコ・プラハ発の自動化プラットフォームだ。Google Sheetsに行が増えたらSlackに知らせる、フォームの回答ごとに書類を作ってメールする、といった「シナリオ」を、キャンバス上にモジュールを並べて作る。2012年にIntegromatとして生まれ、2020年にドイツのプロセスマイニング企業Celonisが買収し、2022年にMakeへ改名した。料金の単位は「モジュールが動いた回数」で、この単位の選び方に、この会社の設計が詰まっている。
@@ -165,6 +174,10 @@ TechCrunch（2020-10-14）によれば、CelonisはチェコのIntegromatを買�
 
 :::fact
 公式の料金ページ（2026-09-30時点・米ドル・月払い表示）によれば、Freeは月1,000クレジット・有効なシナリオ2本・実行間隔は最短15分・データ転送512MB・ファイル5MB・実行時間5分まで。Coreは1万クレジットで月9ドル、有効なシナリオは無制限、間隔は1分まで、データ転送5GB、ファイル100MB、実行時間40分。Proは同じ1万クレジットで月16ドル（ファイル250MB）、Teamsは月29ドル（ファイル500MB）、Enterpriseは個別見積もり（ファイル1,000MB）。年払いは「15%以上お得」とあり、クレジットは期間の終わりに失効する。同じページは、シナリオが行う各アクションが一定のクレジットを消費し、ほとんどのアクションは1クレジットだが、Make's AI Providerを使う一部の高度な機能はそれ以上使うと書く。
+:::
+
+:::fact
+価格は12月に続けて動いた。料金ページの変化を記録するPricingSaaSによれば、Core・Pro・Teamsの表示価格は12月13日に月1〜2ドル下がり、20日に月12ドル・21ドル・38ドルへ上がった。年払いの割引は29〜31%から、3プランとも25%になった。当サイトが9月に確認した額（9ドル・16ドル・29ドル）とは水準が違い、同じ記録では8月の時点でも12ドル・21ドル・38ドルだったので、見る場所や時期で表示が変わっている可能性がある。契約する前に、自分の画面に出る額を確かめたい。
 :::
 
 :::fact
@@ -203,8 +216,12 @@ Makeの体験は、「何が起きたかを全部見せる」方向に寄せて�
 ヘルプセンターのCreditsページ（2026-09-30時点）によれば、Make's AI Providerは全プランで使え、利用者はOpenAIやAnthropicのアカウントを持たずに済む代わりに、トークン数と操作数に応じたクレジットをMakeに払う。段階モデルのSmallは「GPT-5 nano with minimal reasoning」、Mediumは「GPT-5 nano with low reasoning」、Largeは「GPT-5 mini」で、1クレジットあたりの入力トークンはSmall・Mediumが18,080、Largeが3,616、出力トークンは2,260と452だ。段階モデルのほかにOpenAIやAnthropicの個別モデルも選べ、表ではGPT-5.5やClaude Opus 5が入力180・出力30〜36トークンで1クレジットと、Smallの100分の1ほどの量で1クレジットになる。有料プランでは自分のOpenAIやAnthropic Claudeなどの接続を使え、その場合Makeには操作数分のクレジットを、トークン代はプロバイダーへ直接払う。2025年11月6日の変更前は、自分の接続を使えるのはPro以上だけだった。Credit usage for AI agentsページによれば、AIエージェントの実行は「1操作1クレジット＋トークン分」、知識ファイル（PDF/DOCX）の取り込みは「1操作1クレジット＋1ページ10トークン＋説明生成と埋め込みのトークン分」で、埋め込みはファイルをRAG用のベクトルデータベースに入れるための処理だと説明されている。
 :::
 
+:::fact
+この段階モデルは12月に入れ替わった。ヘルプセンターの告知によれば、2026年12月10日からSmallとMediumはgpt-6-luna、Largeはgpt-6.1-terraになり、1クレジットで処理できるトークンは、SmallとMediumが入力18,080から9,040・出力2,260から1,808へ、Largeが入力3,616から904・出力452から181へ減った（入力が27万2,000トークンまでの依頼の場合）。同じ処理に要るクレジットは、SmallとMediumで1.25〜2倍、Largeで2.5〜4倍になる。期日までに別のモデルを選ばなかった利用者は、自動で新しいモデルへ移る。AI Web Searchも、入力・出力・検索を別々に数える形に変わり、検索1回に10クレジットがかかる。たくさん読んで長く答える使い方は安く、少しだけ読んで短く答える使い方は最大で10クレジットほど高くなると説明している。
+:::
+
 :::guess
-自社サイトはCloudflareの後ろにあり、curlにもヘッドレスChromeにもマネージドチャレンジを返す。アプリのゾーン（eu1・eu2・us1）とWebhookの受け口もCloudflare経由で、受け口は「Make Gateway」と名乗る自前の層とみられる。実行基盤はAWS（バケット名の eu-west-1 はアイルランド）で、GitHub組織の公開リポジトリがTypeScriptとNode.js向けのフォーク（isolated-vm、node-imap）に偏っていることから、バックエンドはNode.jsで書かれ、利用者のカスタム関数のような信頼できないコードを隔離して動かす仕組みを持つと推測される。段階モデルのSmall・Medium・Largeがすべて安価なOpenAIのモデル（GPT-5 nano・mini）で構成されているのは、既定の段階を「アカウント不要で安く始められる入口」として置く設計だとみられる。同じプロバイダーで上位モデルを選べば1クレジットで処理できるトークンは大きく減るので、性能を求める利用者はクレジットを多く使うか、自分のAPIキーを持ち込んでトークン代をプロバイダーへ直接払うかを選ぶことになる。
+自社サイトはCloudflareの後ろにあり、curlにもヘッドレスChromeにもマネージドチャレンジを返す。アプリのゾーン（eu1・eu2・us1）とWebhookの受け口もCloudflare経由で、受け口は「Make Gateway」と名乗る自前の層とみられる。実行基盤はAWS（バケット名の eu-west-1 はアイルランド）で、GitHub組織の公開リポジトリがTypeScriptとNode.js向けのフォーク（isolated-vm、node-imap）に偏っていることから、バックエンドはNode.jsで書かれ、利用者のカスタム関数のような信頼できないコードを隔離して動かす仕組みを持つと推測される。段階モデルのSmall・Medium・Largeが、12月の入れ替えまですべて安価なOpenAIのモデル（GPT-5 nano・mini）で構成されていたのは、既定の段階を「アカウント不要で安く始められる入口」として置く設計だったとみられる。入れ替え後のLargeは1クレジットで処理できる量が4分の1になり、入口の安さより性能を取ったと読める。同じプロバイダーで上位モデルを選べば1クレジットで処理できるトークンは大きく減るので、性能を求める利用者はクレジットを多く使うか、自分のAPIキーを持ち込んでトークン代をプロバイダーへ直接払うかを選ぶことになる。
 :::
 
 ## ビジネスモデル

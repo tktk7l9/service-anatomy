@@ -6,7 +6,7 @@ lead: "netflix.comにリクエストを送ると、viaヘッダーにAWS us-west
 category: media
 tags: [streaming, video, aws, cdn, microservices]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.netflix.com/"
 vendor: "Netflix, Inc."
@@ -68,6 +68,15 @@ sources:
   - label: "InfoQ（報道）: Netflixのゼロ設定サービスメッシュ（2023-09・Envoyの採用）"
     url: "https://www.infoq.com/news/2023/09/zero-config-service-mesh-netflix"
     accessedAt: "2026-09-28"
+  - label: "MediaDogs: Netflixが約2年ぶり値上げ、広告つき990円・プレミアム2590円に（2026-11-15）"
+    url: "https://mediadogs.jp/2026/11/15/netflix-price-increase-2026/"
+    accessedAt: "2026-12-22"
+  - label: "ASCII: Netflixが値上げ、広告つきプランは月990円に（2026-11-16、英語版）"
+    url: "https://ascii.jp/en/elem/000/004/451/4451909/"
+    accessedAt: "2026-12-22"
+  - label: "Engadget: ParamountがWarner Bros. Discoveryを買収へ、Netflixに28億ドルを支払う（2026-02-27）"
+    url: "https://www.engadget.com/entertainment/paramount-agrees-to-buy-warner-bros-discovery-pays-netflix-28-billion-for-breakup-215936514.html"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -111,6 +120,14 @@ Netflixの収益はサブスクリプションを中核に、広告付きプラ�
 
 :::fact
 2025年度は売上452億ドル・営業利益率29.5%と、値上げと広告の両輪で利益率が前年の26.7%から改善した。広告収入は15億ドル超で前年比2.5倍、2026年は約30億ドルへほぼ倍増する見込みとされていた（2026年7月の第2四半期決算でも維持）。2026年10月20日の第3四半期株主向けレターでは、一部の広告機能の提供が少し遅れたとして、2026年の広告収入の見通しを約27億ドルへ下げた。同四半期の売上は129億ドル（前年同期比12%増）、営業利益率は34.6%（前年同期は28.2%）で、2026年通期は売上511億ドル（13%増）、営業利益率31.5%を見込む。フリーキャッシュフローは95億ドルに達した。
+:::
+
+:::fact
+値上げは2026年も続いた。MediaDogsによれば、米国では3月に全プランが上がり、スタンダードは19.99ドルになった。日本でも11月14日に、広告つきが890円から990円、スタンダードが1,590円から1,790円、プレミアムが2,290円から2,590円になった（いずれも税込・月額）。既存の会員は、12月14日以降の請求日から順に新料金へ移る。2015年の日本上陸時は税抜650円からで、値上げは2018年、2021年、2024年に続いて4回目にあたる。通信会社などを通じて契約している場合は、案内も適用時期もその会社による。
+:::
+
+:::fact
+買収で大きくなる道は、いったん選びかけて降りた。Engadgetによれば、NetflixはWarner Bros. Discoveryの映像部門を買う契約を結んでいたが、2026年2月、同社の取締役会がParamount Skydanceの1株31ドルの提案を上と判断し、Netflixは対抗案を出さなかった。契約を破棄する対価の28億ドルは、Paramountが支払った。
 :::
 
 :::guess
