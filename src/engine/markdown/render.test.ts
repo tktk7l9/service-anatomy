@@ -37,6 +37,11 @@ describe("renderMarkdown", () => {
     expect(html.match(/<table>/g)).toHaveLength(2);
   });
 
+  it("turns an empty header cell into a plain cell", () => {
+    const html = renderMarkdown("|  | A | B |\n| - | - | - |\n| price | 1 | 2 |");
+    expect(html).toContain("<td></td>\n<th>A</th>");
+  });
+
   it("uses the default English table label", () => {
     expect(renderMarkdown("| a |\n| - |\n| 1 |")).toContain('aria-label="Table 1"');
   });

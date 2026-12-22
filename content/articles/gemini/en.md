@@ -110,6 +110,12 @@ sources:
   - label: "Google Help: Gemini Apps Privacy Hub (version of 2026-12-14)"
     url: "https://support.google.com/gemini/answer/13594961?hl=en"
     accessedAt: "2026-12-22"
+  - label: "HelenTech: Gemini tasks become free in six countries including Japan (2026-11-18, Japanese)"
+    url: "https://helentech.jp/news-gemini-tasks-free-six-countries-93752/"
+    accessedAt: "2026-12-22"
+  - label: "Android Authority: Gemini Agent launch (2026-12-14)"
+    url: "https://www.androidauthority.com/google-gemini-agent-launch-3746276/"
+    accessedAt: "2026-12-22"
 aiTraining:
   plans:
     - name: "Personal accounts (18 and over)"
@@ -130,6 +136,10 @@ According to Alphabet, monthly users of the Gemini app grew from 650 million in 
 
 :::fact
 In autumn 2026 the models moved to the Gemini 4 generation, and the names changed from numbers plus "Pro" and "Flash" to chemical elements. Per Google's official blog (Japan edition), Gemini 4 Carbon, available from November 11, 2026, is its "most powerful model," while Gemini 4 Argon remains the best fit for most software engineering and knowledge work. Gemini 4 Neon, announced on November 18, sits between Carbon, for the hardest long-running tasks, and Hydrogen, for fast everyday execution. As of December 21, 2026, the official Google DeepMind model page lists these along with December's Gemini Helium and the multimodal-focused Gemini Omni, among others.
+:::
+
+:::fact
+Beyond answering, it now takes on work. A paid feature announced in May 2026 as "Gemini Spark" was renamed "Tasks" in the autumn and, according to HelenTech, was opened to free users on November 17 in six countries including Japan. It carries out jobs you give it in the background. On December 14 a free "Agent" began, which reaches out by itself with a summary of the day's schedule or an unpaid bill. According to Android Authority it is available in the US, Canada, Australia and South Korea; Japan is not yet included. Google plans to add more countries in early 2027.
 :::
 
 :::fact
