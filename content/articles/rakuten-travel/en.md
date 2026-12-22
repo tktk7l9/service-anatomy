@@ -1,12 +1,12 @@
 ---
 service: "Rakuten Travel"
 title: "Who Pays for the Points and the Top Spots? — How Rakuten Travel Runs Its Ecosystem on the Hotels' Wallet"
-description: "Rakuten Travel is one of Japan's largest hotel booking sites. It gives travelers a higher point multiplier on Rakuten Ichiba and a bonus program whose discounts grow the more they stay, and it gives hotels higher placement in search results and bookings sent by affiliates. We dissect where the money for all of this comes from, using Rakuten Group's earnings materials, the official site's terms, the Japan Fair Trade Commission's commitment decision and the Rakuten Web Service API documentation."
+description: "Rakuten Travel is one of Japan's largest hotel booking sites. In October 2026 it disclosed unauthorized access to its overseas hotel and multilingual booking sites. It gives travelers a higher point multiplier on Rakuten Ichiba and a bonus program whose discounts grow the more they stay, and it gives hotels higher placement in search results and bookings sent by affiliates. We dissect where the money for all of this comes from, using Rakuten Group's earnings materials, the official site's terms, the Japan Fair Trade Commission's commitment decision and the Rakuten Web Service API documentation."
 lead: "Rakuten Travel is Rakuten Group's travel booking service, covering hotels and ryokan, flight-and-hotel packages and even rental cars. Book a family trip here once a month and your points on Rakuten Ichiba shopping go up by one multiplier. From the traveler's side, the perks stack up layer on layer. But where does the money for those discounts, the points, the top spots in search results, and the rewards paid to affiliate sites come from? We dissect it from the official terms, the earnings materials and the Japan Fair Trade Commission's announcement."
 category: consumer-app
 tags: [travel, marketplace, e-commerce, family, ai]
 publishedAt: "2026-09-29"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://travel.rakuten.co.jp/"
 # Affiliate link placeholder: the owner must join Rakuten Affiliate (https://affiliate.rakuten.co.jp/)
@@ -103,6 +103,9 @@ sources:
   - label: "Netshop Tanto-sha Forum: Rakuten's domestic e-commerce GMS for January–September 2026 (2026-11-16)"
     url: "https://netshop.impress.co.jp/e/2026/11/16/17043"
     accessedAt: "2026-12-21"
+  - label: "Travel Voice: Unauthorized access at Rakuten Travel, up to 2.6 million records on overseas hotel booking and 860,000 on the multilingual site (2026-10-26, in Japanese)"
+    url: "https://www.travelvoice.jp/20261026-160742"
+    accessedAt: "2026-12-22"
 ---
 
 Book the hotel for a family trip on Rakuten Travel, and your points on that month's Rakuten Ichiba shopping go up by one multiplier. Stay often enough, and certain hotels get cheaper still. From the traveler's side, the perks stack up layer on layer. So whose wallet pays for those points and discounts, for the top spots in search results, and for the rewards on referral links pasted into travel blogs? Read the official terms and past reporting closely and a large part of the answer appears to sit with the hotels.
@@ -144,6 +147,16 @@ The official Rakuten Web Service documentation opens Rakuten Travel's hotel sear
 
 :::guess
 In our own observation, the desktop top page is answered by Apache behind Akamai and consists of server-assembled HTML loading jQuery (the file header reads v1.5.2) and Swiper. The common header that shows member rank, points and bonus program information, by contrast, is built from Web Components (Custom Elements and Shadow DOM) delivered as content-hashed ES modules. It appears that Rakuten keeps its long-lived page templates as they are and replaces only the part that shows your state as a Rakuten member with independent, newer-style components. That the header carries points, ranks and perks mirrors how the UX in the previous section centers on "the rewards of staying a member." For the AI agent, the name of the language model has not been published, and we could not confirm what it runs on.
+:::
+
+## The unauthorized access disclosed in October 2026
+
+:::fact
+According to Travel Voice (2026-10-26), Rakuten Group announced on October 26, 2026 that two of Rakuten Travel's booking sites had suffered unauthorized access. On the overseas hotel booking site, run by its subsidiary Rakuten Travel Xchange, it noticed the anomaly on September 10 and finished fixing the system on September 16. The data that may have leaked covers up to about 2.6 million records on logged-in users, such as names, email addresses and phone numbers, and up to about 40,000 records on people who booked. Up to about 36,000 of the latter include payment details such as the last four digits of a card, the cardholder's name and the expiry date. On the multilingual booking site, it noticed the problem on October 20 and finished the fix the next day; up to about 860,000 records on logged-in users, such as email addresses, and up to about 40,000 on staff accounts at accommodations are affected. Full card numbers, security codes, passwords and postal addresses are not included, and no secondary damage had been confirmed at the time of the announcement.
+:::
+
+:::guess
+The two sites are entrances for international use, added around the core service where people book domestic stays in Japanese. The convenience of one Rakuten ID connecting everything appears to have a flip side: a problem on a site at the edge can reach the names and contact details of the members at the center.
 :::
 
 ## Business model

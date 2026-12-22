@@ -6,7 +6,7 @@ lead: "A $4-a-month virtual machine with one vCPU. DigitalOcean grew up as the \
 category: dev-tool
 tags: [cloud, hosting, vps, ai-inference, indie-dev]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.digitalocean.com/"
 # affiliate: TODO(owner) — join the DigitalOcean Affiliate Program (via CJ) first, then uncomment and paste the tracking URL (same URL in ja.md).
@@ -76,6 +76,9 @@ sources:
   - label: "DigitalOcean official: Affiliate Program (commission terms)"
     url: "https://www.digitalocean.com/affiliates"
     accessedAt: "2026-09-28"
+  - label: "The Inference: DigitalOcean raises its 2027 growth target to 60% and files to sell $1 billion of new shares the same day (2026-11-05)"
+    url: "https://theinference.org/article/digitalocean-raises-its-2027-growth-target-to-60-and-files-to-sell-1-billion-of-new-shares-the-same-day"
+    accessedAt: "2026-12-22"
 ---
 
 For $4 a month, you get a Linux server of your own. That simplicity is how DigitalOcean drew in indie developers who flinched at the consoles of the hyperscale clouds. Today the same company is signing nine-figure annual contracts with AI companies. The small size of the front door and the size of the customers now driving revenue — the distance between the two is the key to reading DigitalOcean in 2026.
@@ -126,7 +129,7 @@ DigitalOcean earns usage-based revenue from Droplets, databases, storage, GPUs, 
 :::fact
 Q2 2026 revenue (announced August 4, 2026) was $281 million, up 29% year over year. ARR reached $1,125 million, of which AI customer ARR was $234 million, up 212%. Revenue from customers spending more than $83,333 a month (over $1 million annualized) made up 23% of the total and grew 214%. In the same quarter the company signed its first nine-figure annual customer commitments with AI-native companies, extending weighted average contract life from 1.6 years to over 3 years. Remaining performance obligations (RPO) grew from $71 million a year earlier to $894 million, and full-year 2026 revenue guidance was raised to $1.170–$1.180 billion (up 30–31%). Note that since Q4 2025, users spending $500 or less per month (formerly called Builders) have been excluded from the customer count.
 
-In Q3 2026 (announced November 3, 2026) revenue grew faster still: $321 million, up 40% year over year. ARR reached $1,285 million (up 40%) and AI customer ARR $376 million (up 288%). Customers above $1 million annualized accounted for 30% of revenue, up 273%. RPO stood at $800 million, of which $345 million is expected to be recognized over the next 12 months. The company secured an additional 20 MW of data center capacity for 2028, bringing the total to about 180 MW, and set up a $785 million equipment lease facility to fund the expansion. Full-year 2026 revenue guidance was raised again, to $1.208–$1.211 billion (up about 34%).
+In Q3 2026 (announced November 3, 2026) revenue grew faster still: $321 million, up 40% year over year. ARR reached $1,285 million (up 40%) and AI customer ARR $376 million (up 288%). Customers above $1 million annualized accounted for 30% of revenue, up 273%. RPO stood at $800 million, of which $345 million is expected to be recognized over the next 12 months. The company secured an additional 20 MW of data center capacity for 2028, bringing the total to about 180 MW, and set up a $785 million equipment lease facility to fund the expansion. Full-year 2026 revenue guidance was raised again, to $1.208–$1.211 billion (up about 34%). According to The Inference, the 2027 growth target also rose from more than 50% to 60% or more, and on the same day the company set up a program to sell up to $1 billion of new shares on the market. Its finance lease and equipment financing liabilities grew from $130.5 million at the end of 2025 to $923.6 million in September 2026.
 :::
 
 :::fact

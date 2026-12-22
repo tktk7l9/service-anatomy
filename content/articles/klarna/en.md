@@ -6,7 +6,7 @@ lead: "A year after proudly announcing AI could handle the work of 700 customer 
 category: saas
 tags: [fintech, bnpl, ai, customer-service, ipo]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.klarna.com/"
 vendor: "Klarna Group plc"
@@ -46,6 +46,9 @@ sources:
   - label: "Forbes: Klarna Reverses AI Push, Says Customers Prefer Human Support (2025-05 — quoting the CEO's Bloomberg remarks)"
     url: "https://www.forbes.com/sites/quickerbettertech/2025/05/18/business-tech-news-klarna-reverses-on-ai-says-customers-like-talking-to-people/"
     accessedAt: "2026-07-20"
+  - label: "Quartz: Sweden designates Klarna a systemically important bank (2026-12-18)"
+    url: "https://qz.com/sweden-klarna-systemically-important-bank-regulation-121826"
+    accessedAt: "2026-12-22"
 ---
 
 AI could do the work of 700 employees — that's what the company proudly announced. A little over a year later, the same CEO admitted the company "went too far" and quality suffered, and called human operators back. While most companies only ever publicize their AI adoption wins, Klarna has kept exposing real measured data to the world, failures included.
@@ -97,6 +100,10 @@ Per its official IR release (February 2026), full-year 2025 revenue was $3.5 bil
 
 :::fact
 Per its later official IR release (August 18, 2026), second-quarter 2026 (three months) revenue was $1.042 billion (up 27% year over year), adjusted operating income was $91 million (up 214%), and IFRS net income was $9 million (versus a $53 million loss a year earlier). Adjusted operating income for the first half of 2026 was $159 million, already above the $65 million for all of 2025. At the same time, the company guided third-quarter 2026 adjusted operating income to $5–15 million, calling Q3 its "investment quarter." The actual third quarter of 2026 (announced November 17, 2026) brought GMV of $36.1 billion (up 10% year over year; up 24% in the US) and revenue of $1,009 million (up 12%). Adjusted operating income came in at $21 million, above that guidance, while IFRS showed a net loss of $65 million (a $30 million improvement on a year earlier). Active consumers reached 122 million (up 7%) and merchants 1.35 million (up 59%), and provisions for credit losses were 0.56% of GMV (versus 0.72% a year earlier). Full-year 2026 adjusted operating income guidance was reiterated at $280–$300 million.
+:::
+
+:::fact
+In December 2026 its weight as a bank grew too. According to Quartz (2026-12-18), the Swedish National Debt Office designated Klarna Bank a systemically important bank, one whose failure could disrupt the wider financial system. Three banks were added, bringing the total to 11. Klarna's minimum level of own funds and eligible liabilities, held in case of failure, is set at 21.04% of risk-weighted exposure and applies from December 31, 2029. Klarna said the designation stems from its growing deposit base in Sweden and that nothing changes for its customers.
 :::
 
 :::guess

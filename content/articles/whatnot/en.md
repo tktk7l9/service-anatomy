@@ -6,7 +6,7 @@ lead: "The biggest weakness of secondhand e-commerce was that photos and text co
 category: consumer-app
 tags: [live-shopping, marketplace, collectibles, e-commerce, creator-economy]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.whatnot.com/"
 vendor: "Whatnot Inc."
@@ -43,6 +43,9 @@ sources:
   - label: "Whatnot official blog: Black Friday Weekend Live (2026-11-17; 0% commission and other offers)"
     url: "https://blog.teamwhatnot.com/unitedstates/blackfridayweekendlive"
     accessedAt: "2026-12-21"
+  - label: "Baseball America: Arbitration claims over card breaks on Whatnot (2026-03-16, citing The Athletic)"
+    url: "https://www.baseballamerica.com/stories/lawsuit-accuses-breaking-platform-whatnot-of-being-unregulated-online-casino-for-sports-cards-report/"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -90,6 +93,10 @@ Per aggregated Wikipedia reporting, Whatnot's revenue comes from seller fees and
 
 :::guess
 The valuation more than doubling from Series E to Series F within a few months, then nearly doubling again at Series G, likely reflects investor enthusiasm for the live commerce category itself, layered on top of the rapid GMV growth. A dominant roughly-60% share in collectibles plausibly provides a revenue base sturdy enough to absorb the experimentation cost of extending the same format into other categories, and the push into food looks like an attempt to reduce reliance on a single category while establishing live commerce as a format in its own right, rather than a collectibles company.
+:::
+
+:::fact
+"Breaks," the livestreams in which participants split the contents of a box or pack of cards, are also the subject of a legal dispute. According to Baseball America (2026-03-16), citing The Athletic, about 30 users filed 15 arbitration claims in California, arguing that randomized breaks, in which a wheel or dice decide who gets which cards or teams, amount to a lottery prohibited by state law. They seek restitution, spending limits and warnings, among other things. Whatnot called the claims unfounded and said, "Gambling isn't allowed on Whatnot, and we strictly enforce this policy." We have not found any announcement of a ruling.
 :::
 
 A trust problem photos and text couldn't fully solve got solved by a livestream — showing the item in real time instead. What this dissection of Whatnot reveals is a company still mid-growth, reusing an experience design refined in the hardest-to-trust category (collectibles) to test how far the format itself can generalize, starting with a category carrying an entirely different kind of trust problem: food.

@@ -1,12 +1,12 @@
 ---
 service: "Notion"
 title: "The 'Everything Is a Block' Bet — The Single Data Model That Carried Notion to 100 Million Users"
-description: "Docs, databases, wikis — Notion represents them all with one primitive: the block. We dissect the Postgres sharding behind 200 billion blocks, the S3 + Hudi + Kafka data lake, and the freemium-to-Fortune-500 business, straight from the official engineering blog."
+description: "Docs, databases, wikis — Notion represents them all with one primitive: the block. We dissect the Postgres sharding behind 200 billion blocks, the S3 + Hudi + Kafka data lake, the freemium-to-Fortune-500 business, and the AI chat leak through a vendor disclosed in November 2026, from the official engineering blog and security advisory."
 lead: "A page, a bullet point, a database row — inside Notion they are all the same thing: a block. This one design decision produced the product's flexibility and its engineering pain in equal measure. How did it scale to 100 million users and 200 billion blocks? We dissect it through the primary sources: Notion's own engineering blog."
 category: productivity
 tags: [note-taking, collaboration, block-editor, postgres, saas]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.notion.com/"
 vendor: "Notion Labs"
@@ -87,6 +87,15 @@ sources:
   - label: "Notion help: Standard, Select & Notion credits: eligible features"
     url: "https://www.notion.com/help/standard-select-and-notion-credits-eligible-features"
     accessedAt: "2026-12-21"
+  - label: "Notion: Fireworks AI incident (security advisory, updated 2026-11-12)"
+    url: "https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor"
+    accessedAt: "2026-12-22"
+  - label: "BleepingComputer: Notion says Fireworks breach exposed customer AI chat transcripts (2026-11-11)"
+    url: "https://www.bleepingcomputer.com/news/security/notion-says-fireworks-breach-exposed-customer-ai-chat-transcripts/"
+    accessedAt: "2026-12-22"
+  - label: "Cybersecurity.com (Japan): Notion vendor breach leaks AI chats, reaching about 20 listed Japanese companies (December 2026, in Japanese)"
+    url: "https://cybersecurity-jp.com/news/120741"
+    accessedAt: "2026-12-22"
 ---
 
 Notes, wikis, task boards, databases — features that normally become separate apps. Notion bet on expressing all of them with a single abstraction: the block. The bet paid off as product flexibility, but it charged engineering a heavy price — every user's every piece of content converges into one colossal table. Here we dissect the flagship of the cloud-side approach, the exact opposite of the local-file bet made by [Obsidian](/en/articles/obsidian).
@@ -124,6 +133,20 @@ Per the official engineering blog, all Notion content is stored in PostgreSQL as
 
 :::guess
 Headers show the marketing site (notion.com) is served by Next.js + Vercel + Cloudflare, while the app itself (notion.so) sits behind Cloudflare and reveals nothing about its internals; the official blog also stays away from application-layer languages and frameworks. The single block abstraction likely pays a dividend in the AI era — uniform structure makes content tractable for search, summarization, and agent manipulation, and the speed of Notion AI's rollout is plausibly a return on that data model.
+:::
+
+## The AI chat leak disclosed in November 2026
+
+:::fact
+According to Notion's security advisory (updated November 12, 2026), Fireworks AI, an outside vendor that ran some of the models behind Notion AI, suffered unauthorized access, and Notion AI chat transcripts stored there were taken. They came from the data behind Insights, a feature that shows administrators how AI is used. Fewer than 1% of workspaces were affected, and most transcripts carried no label for their author or workspace. Notion says its own systems were not breached and no other features were affected. It heard from Fireworks AI on November 2, cut the connection the next day and had deleted its data there by November 4. The final scope became clear on November 8, and affected customers were contacted on November 9. Notion then disabled Insights, revoked the Notion API keys found in the transcripts and reported other vendors' keys to the companies that issued them.
+:::
+
+:::fact
+According to BleepingComputer (2026-11-11), Notion says Fireworks AI had contractually committed to zero data retention for Notion's data. Cybersecurity.com in Japan, citing the Nikkei, reports that about 20 listed Japanese companies had announced a leak or a possible leak by December 10. Kirin Holdings, Seiko Epson and Mercari are among them; in Kirin's case the chats held names and contact details of 260 people, including employees and job applicants.
+:::
+
+:::guess
+The strength of gathering a company's knowledge in one form, the block, and letting AI read it appears to come with a matching weakness: where the words spoken to that AI end up. What leaked was not the pages themselves but conversations left with an outside vendor for the sake of an analytics feature for administrators. For users, knowing which feature sends what to whom probably says more about how safe their data is than a contract clause promising that nothing is kept.
 :::
 
 ## Business model
