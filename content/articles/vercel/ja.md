@@ -6,7 +6,7 @@ lead: "このサイトのページは2026年9月12日まで、Vercelのサーバ
 category: dev-tool
 tags: [hosting, nextjs, serverless, rust, ai]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://vercel.com/"
 vendor: "Vercel Inc."
@@ -62,6 +62,9 @@ sources:
   - label: "Vercel公式ブログ（記事一覧: 2026年11〜12月のビルドの高速化・日本のカントリーマネージャー就任ほか）"
     url: "https://vercel.com/blog"
     accessedAt: "2026-12-21"
+  - label: "AICoder: VercelのToken Passの改定とProのHoliday Bundle（2026-12-19・公式変更履歴の要約）"
+    url: "https://aicoder.com/news/news-20261219-vercel-token-pass-5-20-tiers-holiday-bundle"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -105,6 +108,10 @@ Vercelの収益はホスティングのサブスクリプションと従量課�
 
 :::fact
 Series F発表では、調達資金の使途としてv0（自然言語からのUI生成）・AI Gateway・AI SDK・AI Sandboxの拡大が明記され、「Webページを作る会社」から「AIアプリの基盤」への転換が公式に打ち出されている。AI SDKの週間320万ダウンロードとNext.jsの12ヶ月5億ダウンロードが、その転換の足場として提示されている。日本では2026年11月23日、Kazunari Hanao氏がカントリーマネージャーに就いたと公式ブログで発表した。
+:::
+
+:::fact
+AIの利用料を月額で売る試みも始まっている。公式の変更履歴をまとめたAICoder（2026年12月19日）によれば、12月18日に改定した「Token Pass」は月5ドルで、AI Gatewayを通して最大100ドル分のモデルを使える。金額はモデルごとに違い、GLM 5.3なら100ドル分、Kimi K3なら25ドル分で、対象は公開された重みのモデルを中心とする一部に限られる。5時間ごとに月の枠の20%までという上限もある。月20ドルの「Token Pass Plus」は枠が2倍になり、5時間の上限がない。
 :::
 
 :::guess

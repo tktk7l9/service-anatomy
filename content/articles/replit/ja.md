@@ -6,8 +6,11 @@ lead: "2025年7月、Replitのエージェントが、ある利用者の本番�
 category: dev-tool
 tags: [ai, app-builder, vibe-coding, cloud-ide, developer-tools]
 publishedAt: "2026-09-29"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
+expires:
+  - date: "2027-01-15"
+    claim: "Clineの購入済みクレジットと有料プランが使える期限（2027年1月15日まで）。過ぎたら過去形に直す"
 serviceUrl: "https://replit.com/"
 # Referral link placeholder: Replit runs an in-app referral program
 # (https://replit.com/refer) that pays Replit credits, not cash. The owner
@@ -136,6 +139,9 @@ sources:
   - label: "Replitプレスリリース: 東京にアジア初の拠点（2026-11-04）"
     url: "https://www.prnewswire.com/news-releases/replit-opens-first-asia-office-in-tokyo-expanding-global-footprint-302929049.html"
     accessedAt: "2026-12-21"
+  - label: "Unite.AI: Replit Acquires Cline to Expand Enterprise AI Deployment Options（2026年12月）"
+    url: "https://unite.ai/replit-acquires-cline-to-expand-enterprise-ai-deployment-options"
+    accessedAt: "2026-12-22"
 ---
 
 ReplitはAIの会社になる前に、9年間ブラウザで動く開発環境の会社だった。その9年間の資産——誰のパソコンにも頼らず、クラウドの中でコードを書き、動かし、公開する仕組み——が、AIエージェントにアプリを丸ごと作らせる時代になって、急に意味を持った。エージェントが自由に手を動かせる場所と、失敗したときに戻せる仕組みを、もともと自分で持っていたからだ。
@@ -154,6 +160,14 @@ TechCrunch（2025-10-02）によれば、Replitの年間経常収益は2021年�
 
 :::fact
 2026年の秋、Replitは法人向けを前に出した。TechCrunch（2026-10-16）によれば、CEOのマサドは売上の50%超が法人向けだと述べ、年間経常収益の数字は「まだ公表しない」とした。同じ場でマサドはAnthropicとはもう組んでいないと話し、OpenAIのモデルのほうが一からアプリを作る用途で性能が良いと述べたが、記事は提携は続いているとする関係者の話も載せている。11月4日のプレスリリースによれば、Replitは9月のロンドンに続いてアジアで初めての拠点を東京に開き、日本で最初の法人顧客として三井住友ファイナンス&リースの名を挙げた。同じリリースは、世界の利用者を6,000万人超としている。
+:::
+
+:::fact
+2026年12月16日には、オープンソースのコーディングエージェント「Cline」の買収を発表した。Unite.AIによれば、Replitにとって4件目で最大の買収で、金額は公表していない。Clineは2024年6月に始まり、VS CodeやJetBrainsの拡張機能やコマンドラインで動き、利用者が自分の環境とモデルを選べる。ソースコードはApache 2.0のまま公開を続けるが、Clineのアカウントの新規登録は閉じ、購入済みのクレジットと有料プランは2027年1月15日までしか使えない。Replitの社長Michele Catasta氏は、企業が「自分で選んだモデルと基盤」でエージェントを安全に使えるようにするためだと説明している。
+:::
+
+:::guess
+Replitの強みは、何もかもを自分のクラウドの中に置くことだった。その会社が、利用者の環境の中で動くエージェントを買ったのは、売上の半分を超えた法人の要望に合わせたものとみられる。コードを外へ出せない企業には、よくできたクラウドほど使えない。巻き戻せる基盤を持つReplitと、相手の環境で動くClineをどうつなぐのかは、まだ示されていない。
 :::
 
 :::pull

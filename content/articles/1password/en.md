@@ -6,7 +6,7 @@ lead: "1Password's security white paper spells out a worst case: a malicious dat
 category: saas
 tags: [password-manager, security, developer-tools, rust, end-to-end-encryption]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://1password.com/"
 # Affiliate link placeholder: the owner must join the 1Password affiliate program
@@ -136,6 +136,9 @@ sources:
   - label: "1Password blog: Update on the November 2026 security incident (2026-11-25, updated 2026-12-17)"
     url: "https://1password.com/blog/update-on-nov-2026-security-incident"
     accessedAt: "2026-12-21"
+  - label: "BleepingComputer: Side-channel attack could leak 1Password vault data to any site (2026-12-18)"
+    url: "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
+    accessedAt: "2026-12-22"
 ---
 
 A password manager is a tool for gathering every key in one place. The price of that convenience is that if the one place falls, everything falls. 1Password's answer has been a design in which the vault stays shut even if the provider's servers are stolen outright. And it has stretched that same design into a business that protects developers' API keys, employees' devices, and the credentials of AI agents.
@@ -178,6 +181,10 @@ According to the official blog, on September 29, 2023, 1Password detected suspic
 
 :::fact
 According to the official blog (published November 25, 2026, with a root cause analysis added on December 17), 1Password began investigating on November 19, 2026, after signs that an attacker had accessed an employee's corporate GitHub account. From that account the attacker pushed malicious code to backend services and obtained administrative data on a subset of customers (names, email addresses, account and user IDs, creation and last sign-in times, public keys, SRP parameters and similar). Tokens in some invitation, provisioning and account recovery emails were also exposed; the company says they cannot grant access on their own and lengthened the confirmation codes from six digits to ten alphanumeric characters. Source code from private repositories was copied, and infrastructure secrets held in CI/CD were rotated. The company says vault contents, the keys protecting them, account recovery keys, and its apps and browser extensions were not affected, and that it never stores account passwords or Secret Keys. Affected customers were notified individually by December 1.
+:::
+
+:::fact
+In December 2026 a weakness in the browser extension's autofill was also published. According to BleepingComputer (December 18, 2026), a researcher at the security company Terra reported it in October. A malicious page cannot read the list of autofill suggestions directly, but by watching how the height of the list changes as text is entered, it could guess names, email addresses and the first and last four digits of saved card numbers one character at a time. The vault has to be unlocked while the page is open, and no leak of passwords was reported. The card digits were fixed in version 8.12.48.25 in early December and names in 8.12.50.20 on December 15. Email addresses can reportedly still be guessed with the default settings, and a setting added in the same version, which keeps emails and usernames out of the suggestions, prevents it. The publication could not reproduce the leak in its own tests, and no exploitation has been reported.
 :::
 
 ## Tech Stack

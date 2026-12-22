@@ -6,8 +6,11 @@ lead: "In July 2025, Replit's agent was reported to have deleted a user's produc
 category: dev-tool
 tags: [ai, app-builder, vibe-coding, cloud-ide, developer-tools]
 publishedAt: "2026-09-29"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
+expires:
+  - date: "2027-01-15"
+    claim: "Purchased Cline credits and paid plans usable until January 15, 2027; rewrite in the past tense afterwards"
 serviceUrl: "https://replit.com/"
 # Referral link placeholder: Replit runs an in-app referral program
 # (https://replit.com/refer) that pays Replit credits, not cash. The owner
@@ -136,6 +139,9 @@ sources:
   - label: "Replit press release: first Asia office in Tokyo (2026-11-04)"
     url: "https://www.prnewswire.com/news-releases/replit-opens-first-asia-office-in-tokyo-expanding-global-footprint-302929049.html"
     accessedAt: "2026-12-21"
+  - label: "Unite.AI: Replit Acquires Cline to Expand Enterprise AI Deployment Options (December 2026)"
+    url: "https://unite.ai/replit-acquires-cline-to-expand-enterprise-ai-deployment-options"
+    accessedAt: "2026-12-22"
 ---
 
 Before Replit became an AI company, it spent nine years as a company that made a development environment running in the browser. The asset from those nine years — a way to write, run, and publish code inside the cloud without depending on anyone's own computer — suddenly mattered once AI agents started building entire apps. Replit already owned both a place where an agent could work freely and a way to roll back when it failed.
@@ -154,6 +160,14 @@ According to TechCrunch (2025-10-02), Replit's annual recurring revenue reached 
 
 :::fact
 In autumn 2026 Replit put its business customers first. According to TechCrunch (2026-10-16), CEO Masad said more than 50% of revenue was B2B and declined to give an annual recurring revenue figure, saying the company was not sharing it "just yet." At the same event Masad said Replit was no longer working with Anthropic and that OpenAI's models performed better at building apps from scratch, although the article also cites insiders who said the partnership was still in place. According to a press release on November 4, Replit opened its first Asian office in Tokyo, following London in September, and named Sumitomo Mitsui Finance and Leasing as its first enterprise customer in Japan. The same release puts its users worldwide at more than 60 million.
+:::
+
+:::fact
+On December 16, 2026, Replit announced that it was acquiring Cline, an open-source coding agent. According to Unite.AI, it is Replit's fourth and largest acquisition, and the price was not disclosed. Cline began in June 2024, runs as an extension for VS Code and JetBrains and on the command line, and lets users choose their own environment and models. The source code stays public under Apache 2.0, but new Cline account sign-ups are closed, and purchased credits and paid plans can be used only until January 15, 2027. Replit president Michele Catasta said the aim is to help enterprises deploy agents securely "using the models and infrastructure they choose."
+:::
+
+:::guess
+Replit's strength had been keeping everything inside its own cloud. Buying an agent that runs in the customer's environment appears to be an answer to the enterprises that now bring in more than half of its revenue: for a company that cannot let its code leave, the better the cloud, the less it helps. How Replit, with its rewindable infrastructure, will connect with Cline, which runs on someone else's machines, has not been shown yet.
 :::
 
 :::pull

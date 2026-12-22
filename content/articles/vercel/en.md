@@ -6,7 +6,7 @@ lead: "Until September 12, 2026, the pages of this site were delivered from Verc
 category: dev-tool
 tags: [hosting, nextjs, serverless, rust, ai]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://vercel.com/"
 vendor: "Vercel Inc."
@@ -62,6 +62,9 @@ sources:
   - label: "Vercel official blog (post index: November–December 2026 posts on faster builds, a Japan country manager and more)"
     url: "https://vercel.com/blog"
     accessedAt: "2026-12-21"
+  - label: "AICoder: Vercel Launches $5 and $20 Token Pass Tiers Alongside $10 Pro Holiday Bundle (2026-12-19, summary of the official changelog)"
+    url: "https://aicoder.com/news/news-20261219-vercel-token-pass-5-20-tiers-holiday-bundle"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -105,6 +108,10 @@ Vercel's revenue is hosting subscriptions plus usage-based billing, climbing fro
 
 :::fact
 The Series F post names the uses of the new capital: scaling v0 (UI generation from natural language), the AI Gateway, the AI SDK, and AI Sandbox — an official repositioning from "the company for web pages" to "the platform for AI applications," with the AI SDK's 3.2 million weekly downloads and Next.js's 500 million annual downloads presented as its footing. In Japan, the official blog announced on November 23, 2026 that Kazunari Hanao had joined as Country Manager.
+:::
+
+:::fact
+Vercel has also begun selling AI usage as a monthly fee. According to AICoder (December 19, 2026), which summarized the official changelog, the Token Pass revised on December 18 costs $5 a month and covers up to $100 of model usage through the AI Gateway. The amount differs by model: $100 for GLM 5.3, for example, and $25 for Kimi K3, and it applies only to a selection made up mainly of open-weight models. There is also a cap of 20% of the monthly allowance in each five-hour window. Token Pass Plus, at $20 a month, doubles the allowance and has no five-hour cap.
 :::
 
 :::guess
