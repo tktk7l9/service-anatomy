@@ -48,7 +48,8 @@ tech editorial (magazine-style) design.
   So anything that needs a server at request time (a dynamic route, `dynamicParams` left on, ISR,
   Server Actions, `next/image`) works in `next dev` / `next start` and fails in production:
   `scripts/check-static-routes.mjs`, the last step of `npm run build`, fails the build for the
-  first four. After upgrading `@opennextjs/cloudflare`, check that `.open-next/worker.js` still
+  first four. `build.command` in `wrangler.jsonc` copies the prerendered pages into the assets
+  before every upload; without it the preview builds (plain wrangler) have no pages. After upgrading `@opennextjs/cloudflare`, check that `.open-next/worker.js` still
   imports the same two files as `worker.ts` and that `npm run preview` serves an article and a 404.
 - **Every route is SSG** (`generateStaticParams` + `dynamicParams = false`). 861 pages are
   generated at build time. Read the Markdown in `content/` **only at build time** —

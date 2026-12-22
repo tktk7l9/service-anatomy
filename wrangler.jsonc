@@ -17,6 +17,13 @@
   "compatibility_date": "2026-09-14",
   // Required to run Next.js. The date must be 2024-09-23 or later.
   "compatibility_flags": ["nodejs_compat"],
+  // Copies the prerendered pages into the assets directory before every wrangler command that
+  // bundles the Worker. `opennextjs-cloudflare deploy` does this itself, but the preview builds
+  // upload with plain wrangler: they shipped without the pages, so every article was a 404 there.
+  // The Worker has no Next server to fall back on, so it must never be uploaded without them.
+  "build": {
+    "command": "npx opennextjs-cloudflare populateCache local",
+  },
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS",

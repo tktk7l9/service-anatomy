@@ -106,6 +106,12 @@ describe("worker entry", () => {
     expect(readFileSync("wrangler.jsonc", "utf8")).toContain('"main": "worker.ts"');
   });
 
+  it("wrangler copies the prerendered pages into the assets on every upload", () => {
+    expect(readFileSync("wrangler.jsonc", "utf8")).toContain(
+      '"command": "npx opennextjs-cloudflare populateCache local"',
+    );
+  });
+
   it("the build runs the static route check", () => {
     const { scripts } = JSON.parse(readFileSync("package.json", "utf8"));
     expect(scripts.build).toBe("next build && node scripts/check-static-routes.mjs");
