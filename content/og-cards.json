@@ -664,6 +664,12 @@
     "siteName": "楽天トラベル",
     "fetchedAt": "2026-09-29"
   },
+  "raycast": {
+    "url": "https://www.raycast.com",
+    "title": "Raycast",
+    "fetchedAt": "2026-12-22",
+    "siteName": "Raycast"
+  },
   "render": {
     "url": "https://render.com/",
     "title": "Render | The cloud for builders",
