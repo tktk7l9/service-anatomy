@@ -6,14 +6,14 @@ slugA: "1password"
 slugB: "bitwarden"
 publishedAt: "2026-10-10"
 updatedAt: "2026-12-22"
-lastVerified: "2026-10-10"
+lastVerified: "2026-12-22"
 sources:
   - label: "1Password公式: 料金ページ（個人・ファミリー）"
     url: "https://1password.com/pricing/password-manager"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-22"
   - label: "1Password公式: 料金ページ（Teams Starter Pack・Business）"
     url: "https://1password.com/business-pricing"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-22"
   - label: "1Password公式プレスリリース: ARR4億ドル突破と経営陣の拡充（2025-11-06）"
     url: "https://1password.com/press/2025/nov/1password-strengthens-leadership-amid-growth-milestone"
     accessedAt: "2026-10-10"
@@ -31,10 +31,13 @@ sources:
     accessedAt: "2026-10-10"
   - label: "1Password公式: Affiliate program"
     url: "https://1password.com/affiliate"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-22"
+  - label: "PartnerStack: 1Passwordのプログラムの掲載ページ"
+    url: "https://market.partnerstack.com/page/1password"
+    accessedAt: "2026-12-22"
   - label: "Bitwarden: Pricing"
     url: "https://bitwarden.com/pricing/"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-22"
   - label: "Bitwarden Blog: Bitwarden launches enhanced premium plan（2026-01-21）"
     url: "https://bitwarden.com/blog/bitwarden-launches-enhanced-premium-plan/"
     accessedAt: "2026-10-10"
@@ -43,13 +46,16 @@ sources:
     accessedAt: "2026-10-10"
   - label: "Bitwarden: About（利用者数・経営陣）"
     url: "https://bitwarden.com/about/"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-22"
+  - label: "Bitwarden公式ブログ: My first 100 days at Bitwarden（CEOのMike Sullivan氏、2026-05-18）"
+    url: "https://bitwarden.com/blog/my-first-100-days-at-bitwarden/"
+    accessedAt: "2026-12-22"
   - label: "Bitwarden Help: Bitwarden Security White Paper"
     url: "https://bitwarden.com/help/bitwarden-security-white-paper/"
     accessedAt: "2026-10-10"
   - label: "Bitwarden Help: Server Regions"
     url: "https://bitwarden.com/help/server-geographies/"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-22"
   - label: "Bitwarden Help: Install and deploy Bitwarden lite"
     url: "https://bitwarden.com/help/install-and-deploy-lite/"
     accessedAt: "2026-10-10"
@@ -61,7 +67,7 @@ sources:
     accessedAt: "2026-10-10"
   - label: "Bitwarden: Become a Partner"
     url: "https://bitwarden.com/partners/become-a-partner/"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-22"
   - label: "GitHub: bitwarden/server（README・LICENSE）"
     url: "https://github.com/bitwarden/server"
     accessedAt: "2026-10-10"
@@ -73,7 +79,10 @@ sources:
     accessedAt: "2026-12-21"
   - label: "1Password公式ブログ: 2026年11月のセキュリティインシデントについて（2026-11-25）"
     url: "https://1password.com/blog/update-on-nov-2026-security-incident"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-22"
+  - label: "1Password公式ブログ: 2026年11月のインシデントの根本原因と対策（2026-12-17）"
+    url: "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+    accessedAt: "2026-12-22"
   - label: "Bitwarden公式ブログ: Delivering post-quantum cryptography（2026-12-07）"
     url: "https://bitwarden.com/blog/delivering-post-quantum-cryptography/"
     accessedAt: "2026-12-21"
@@ -84,7 +93,7 @@ sources:
 
 [1Password](/ja/articles/1password)と[Bitwarden](/ja/articles/bitwarden)は、パスワードやパスキーを端末で暗号化してから預かり、ブラウザ、デスクトップ、スマートフォンで同期するパスワード管理サービスとして、並べて比べられることが多い。1Passwordは2005年にカナダで生まれ、14年間を外部資本なしで経営したあと、企業向けのアクセス管理へ広がった。Bitwardenは2016年にオープンソースのパスワード管理として生まれ、無料プランと自社運用を看板に、個人から企業へ広がった。2本の解剖記事を重ねると、2社の違いは暗号の強さよりも、誰に払わせ、何を見せるかに出ている。
 
-この記事は、両社の公式の料金ページ、セキュリティ白書、プレスリリース、公式ブログ、ヘルプ、GitHubを2026年10月10日に読み直してまとめた。当サイトは両方のアプリを同じ条件で使って使い心地や入力の補完の精度を測ってはおらず、体感の優劣は扱わない。
+この記事は、両社の公式の料金ページ、セキュリティ白書、プレスリリース、公式ブログ、ヘルプ、GitHubを2026年10月10日に読み直してまとめ、料金、会社概要、1Passwordの11月の事故の報告は12月22日に読み直した。当サイトは両方のアプリを同じ条件で使って使い心地や入力の補完の精度を測ってはおらず、体感の優劣は扱わない。
 
 ## 規模：ARRを公表する非公開企業と、利用者の数を公表するオープンソース
 
@@ -99,7 +108,7 @@ sources:
 | 創業 | 2005年（カナダ） | 2016年（米国サンタバーバラ） |
 | 資本 | 非公開、2019年以降に外部資本を受け入れ | 非公開、2022年にPSG主導で1億ドル |
 | 公表している規模 | ARR4億ドル超（2026年10月に5億ドル超）、売上の75%以上が法人 | 利用者1,500万人超、企業8万社超、売上は非公表 |
-| 法人顧客 | 18万社（料金ページは20万社） | 8万社超 |
+| 法人顧客 | 20万社超（2026年10月） | 8万社超 |
 | ソースコード | 非公開（SDKなど一部をGitHubで公開） | GitHubで公開（AGPL/GPLと自社ライセンスの二本立て） |
 
 :::pull
@@ -109,7 +118,7 @@ sources:
 ## 値段の付け方：必ず払うか、無料から始めるか
 
 :::fact
-1Passwordの料金ページ（2026-10-10確認・米ドル・年払い）によれば、個人向けのIndividualは月3.99ドル、家族を5人まで招待できるFamiliesは月5.99ドルで、新規の顧客が年払いにすると初年度はそれぞれ2.99ドルと4.49ドルになる。無料プランはなく、14日間の無料トライアルから始まる。法人向けは、10人までのTeams Starter Packが月24.95ドル（年299.40ドル）、Businessが1人あたり月8.99ドル（年107.88ドル）で、Businessの利用者全員に家族向けのFamiliesが無料で付く。Bitwardenの料金ページ（同日確認・米ドル・年払い・税別）によれば、無料プランで件数も台数も無制限に同期でき、Premiumは月1.65ドル（年19.80ドル）、最大6人のFamiliesは月3.99ドル（年47.88ドル）、法人向けのTeamsは1人あたり月4ドル、Enterpriseは1人あたり月6ドルで、Enterpriseの利用者全員にFamiliesが無料で付く。公式ブログ（2026-01-21）によれば、Premiumの料金はこの年19.80ドルに改められ、既存の契約者には次の年の更新に限り25%の割引が付いた。
+1Passwordの料金ページ（2026-12-22確認・米ドル・年払い）によれば、個人向けのIndividualは月3.99ドル、家族を5人まで招待できるFamiliesは月5.99ドルで、新規の顧客が年払いにすると初年度はそれぞれ2.99ドルと4.49ドルになる。無料プランはなく、14日間の無料トライアルから始まる。法人向けは、10人までのTeams Starter Packが月24.95ドル（年299.40ドル）、Businessが1人あたり月8.99ドル（年107.88ドル）で、Businessの利用者全員に家族向けのFamiliesが無料で付く。Bitwardenの料金ページ（同日確認・米ドル・年払い・税別）によれば、無料プランで件数も台数も無制限に同期でき、Premiumは月1.65ドル（年19.80ドル）、最大6人のFamiliesは月3.99ドル（年47.88ドル）、法人向けのTeamsは1人あたり月4ドル、Enterpriseは1人あたり月6ドルで、Enterpriseの利用者全員にFamiliesが無料で付く。公式ブログ（2026-01-21）によれば、Premiumの料金はこの年19.80ドルに改められ、既存の契約者には次の年の更新に限り25%の割引が付いた。無料プランについては、2026年に就任したCEOのMike Sullivan氏が5月18日の公式ブログで「Bitwardenには常に無料版がある」「この約束は恒久的だ」と書いた。
 :::
 
 | 項目 | 1Password | Bitwarden |
@@ -139,11 +148,11 @@ sources:
 | 地域 | 米国・カナダ・EUのAWS | 米国・EUのAzure（登録時に選ぶ） |
 
 :::fact
-2026年11月25日の1Passwordの公式ブログによれば、同社は11月19日、従業員の業務用GitHubアカウントを使った侵入を受け、攻撃者がバックエンドのサービスから一部の顧客の管理用データ（氏名、メールアドレス、公開鍵など）を取得した。同社は、金庫の中身と、それを守る鍵は影響を受けておらず、アカウントのパスワードとSecret Keyはそもそも保存していないと説明する。Bitwardenの公式ブログ（2026年12月7日）によれば、同社は署名のML-DSAを2026.11.0から新しいアカウントに入れ、共有と緊急アクセスの鍵交換を2027年に従来の暗号と組み合わせたML-KEMへ移す。
+2026年11月25日の1Passwordの公式ブログによれば、同社は11月19日、従業員の業務用GitHubアカウントを使った侵入を受け、攻撃者がバックエンドのサービスから一部の顧客の管理用データ（氏名、メールアドレス、公開鍵など）を取得した。同社は、金庫の中身と、それを守る鍵は影響を受けておらず、アカウントのパスワードとSecret Keyはそもそも保存していないと説明する。12月17日の根本原因の分析によれば、入口は偽の採用面接で、採用担当を装った相手が開発者の個人のパソコンに不正なコードを動かさせた。対象は米国の環境だけだった。Bitwardenの公式ブログ（2026年12月7日）によれば、同社は署名のML-DSAを2026.11.0から新しいアカウントに入れ、共有と緊急アクセスの鍵交換を2027年に従来の暗号と組み合わせたML-KEMへ移す。
 :::
 
 :::fact
-Bitwardenにも2026年の事故がある。BleepingComputerによれば、4月22日の約1時間半、npmで配られるコマンドライン版の2026.4.0に、開発者のトークンやクラウドの資格情報を盗むコードが入った。同社は、利用者の保管庫のデータが見られた証拠はなく、影響はこの版を入れた人に限られると説明した。どちらの事故も保管庫の中身には届いていないが、入口は1Passwordが従業員のアカウント、Bitwardenがソフトウェアを配る経路と、違っていた。
+Bitwardenにも2026年の事故がある。BleepingComputerによれば、4月22日の約1時間半、npmで配られるコマンドライン版の2026.4.0に、開発者のトークンやクラウドの資格情報を盗むコードが入った。同社は、利用者の保管庫のデータが見られた証拠はなく、影響はこの版を入れた人に限られると説明した。どちらの事故も保管庫の中身には届いていないが、入口は1Passwordが開発者個人のパソコンと従業員のアカウント、Bitwardenがソフトウェアを配る経路と、違っていた。
 :::
 
 :::guess
@@ -175,7 +184,7 @@ Bitwardenのサーバーのリポジトリ（GitHub）のREADMEによれば、�
 ## 紹介の仕組み
 
 :::fact
-1Passwordのアフィリエイトのページ（2026-10-10確認）によれば、Commission Junctionで運営するプログラムは、登録1件につき2ドルと、初年または初月の支払いの25%（最低2ドル）を払う。Bitwardenには公式のアフィリエイトのページが見当たらず、当サイトの実観測（2026-10-10）では bitwarden.com/affiliates/ は404を返した。パートナーのページは、MSP、再販、技術パートナーの3種類を申し込みフォームで募る。
+1Passwordのアフィリエイトのページは、12月22日に見ると販売代理店・MSP・技術提携を募るパートナープログラムの案内に変わっており（10月にはCommission Junctionでの紹介の条件を載せていた）、提携の仲介サービスPartnerStackに、初年度の契約の25%を払う紹介のプログラムが載っている。Bitwardenには公式のアフィリエイトのページが見当たらず、当サイトの実観測（2026-10-10）では bitwarden.com/affiliates/ は404を返した。パートナーのページは、MSP、再販、技術パートナーの3種類を申し込みフォームで募る。
 :::
 
 ## 技術構成の重なりは、RustとElectronの2件

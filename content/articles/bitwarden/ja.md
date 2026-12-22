@@ -68,10 +68,16 @@ techStack:
 sources:
   - label: "Bitwarden: About（会社概要・経営陣・利用者数）"
     url: "https://bitwarden.com/about/"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-22"
+  - label: "Bitwarden公式ブログ: My first 100 days at Bitwarden（CEOのMike Sullivan氏、2026-05-18）"
+    url: "https://bitwarden.com/blog/my-first-100-days-at-bitwarden/"
+    accessedAt: "2026-12-22"
+  - label: "It's FOSS: Things Are Quietly Changing at Bitwarden, and People Are Worried（2026-05-19）"
+    url: "https://itsfoss.com/news/bitwarden-quiet-changes/"
+    accessedAt: "2026-12-22"
   - label: "Bitwarden: Pricing"
     url: "https://bitwarden.com/pricing/"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-22"
   - label: "Bitwarden: 料金（日本語版）"
     url: "https://bitwarden.com/ja-jp/pricing/"
     accessedAt: "2026-10-10"
@@ -110,7 +116,7 @@ sources:
     accessedAt: "2026-10-10"
   - label: "Bitwarden: Become a Partner（MSP・再販・技術パートナー）"
     url: "https://bitwarden.com/partners/become-a-partner/"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-22"
   - label: "Bitwarden: Newsfeed（2026-07-28の1,500万人・8万社のプレスリリース、2026-09-09のCPO就任など）"
     url: "https://bitwarden.com/newsfeed/"
     accessedAt: "2026-10-10"
@@ -154,7 +160,11 @@ Bitwardenは、個人向けのFree・Premium・Families、法人向けのTeams�
 :::
 
 :::fact
-料金ページ（2026-10-10確認・米ドル・年払い・税別）によれば、Freeは台数も件数も無制限で、パスキーの保存と利用、もう1人との無料の共有、暗号化してデータを送るBitwarden Sendを含む。Premiumは月1.65ドル（年19.80ドル）で、認証アプリの統合、ファイルの添付、緊急アクセス、セキュリティのレポートが付く。Familiesは最大6人で月3.99ドル（年47.88ドル）。法人向けのTeamsは1人あたり月4ドルで、イベントログ、ディレクトリの同期、SCIMによる自動のプロビジョニングを含み、Enterpriseは1人あたり月6ドルで、SSO、ポリシー、自社運用、保管庫の危険を可視化するAccess Intelligenceに加えて、全員に家族向けのFamiliesが無料で付く。日本語の料金ページも同じ米ドルの価格を示す。公式ブログ（2026-01-21）によれば、PremiumとFamiliesに保管庫の健全性の警告、弱いパスワードの助言、5倍の添付の容量（合計5GB）、2要素認証の鍵の上限の倍増を足し、「拡張した価値を反映して」料金を改めた。既存の契約者には更新の15日前に通知し、Premiumと一部の古いFamiliesの契約者には次の年の更新に限り25%の割引を付ける。基本の無料プランは変えないとした。
+経営陣は2026年の前半に入れ替わった。It's FOSS（2026-05-19）によれば、長くCEOを務めたMichael Crandell氏は2月に助言役へ退き、Acquiaなどを率いたSullivan氏が後を継ぎ、4月にはCFOも交代したが、会社はどちらも発表しなかった。個人向けの製品ページから「Always free（いつまでも無料）」の表記が4月半ばに消え、5月14日より後に戻ったことも話題になり、同誌は、社員がRedditでマーケティング部門の見落としだと説明したと伝える。Sullivan氏は5月18日の公式ブログで「Bitwardenには常に無料版がある」「この約束は恒久的だ」と書き、オープンソースはBitwardenが作るすべての土台で変わらないとし、変更をするときは理由を伝えるとした。料金ページのFreeには、12月22日の時点で「Always free」と書かれている。
+:::
+
+:::fact
+料金ページ（2026-12-22確認・米ドル・年払い・税別）によれば、Freeは台数も件数も無制限で、パスキーの保存と利用、もう1人との無料の共有、暗号化してデータを送るBitwarden Sendを含む。Premiumは月1.65ドル（年19.80ドル）で、認証アプリの統合、ファイルの添付、緊急アクセス、セキュリティのレポートが付く。Familiesは最大6人で月3.99ドル（年47.88ドル）。法人向けのTeamsは1人あたり月4ドルで、イベントログ、ディレクトリの同期、SCIMによる自動のプロビジョニングを含み、Enterpriseは1人あたり月6ドルで、SSO、ポリシー、自社運用、保管庫の危険を可視化するAccess Intelligenceに加えて、全員に家族向けのFamiliesが無料で付く。日本語の料金ページも同じ米ドルの価格を示す。公式ブログ（2026-01-21）によれば、PremiumとFamiliesに保管庫の健全性の警告、弱いパスワードの助言、5倍の添付の容量（合計5GB）、2要素認証の鍵の上限の倍増を足し、「拡張した価値を反映して」料金を改めた。既存の契約者には更新の15日前に通知し、Premiumと一部の古いFamiliesの契約者には次の年の更新に限り25%の割引を付ける。基本の無料プランは変えないとした。
 :::
 
 :::pull
@@ -216,7 +226,7 @@ GitHubのbitwarden/serverのREADME（2026-10-10確認）によれば、サーバ
 稼ぎ方は、個人向けのPremiumとFamilies、法人向けのTeamsとEnterpriseの年払いの料金だ。無料プランとオープンソースで利用者を集め、企業の席と、MSPや再販の経路で稼ぐ。
 
 :::fact
-パートナーのページ（2026-10-10確認）は、Bitwardenを顧客に運用代行で提供するMSP、ライセンスを再販する再販パートナー、連携を作る技術パートナーの3種類を申し込みフォームで募る。ニュース一覧には、2026年9月8日のオーストラリアの販売代理店Leader Cloudとの提携が並ぶ。公式のアフィリエイトのページは見当たらず、当サイトの実観測（2026-10-10）では bitwarden.com/affiliates/ は404を返した。料金ページによれば、Enterpriseの利用者全員にFamiliesが無料で付き、会社概要のFAQは、事業は有料の法人向けと個人向けのプランに基づくと書く。2022年の1億ドルの出資の記事は、基本の無料版、オープンソース、自社運用、法人向けの高度な機能という方針を、出資のあとも守ると約束した。
+パートナーのページ（2026-12-22確認）は、Bitwardenを顧客に運用代行で提供するMSP、ライセンスを再販する再販パートナー、連携を作る技術パートナーの3種類を申し込みフォームで募る。ニュース一覧には、2026年9月8日のオーストラリアの販売代理店Leader Cloudとの提携が並ぶ。公式のアフィリエイトのページは見当たらず、当サイトの実観測（2026-10-10）では bitwarden.com/affiliates/ は404を返した。料金ページによれば、Enterpriseの利用者全員にFamiliesが無料で付き、会社概要のFAQは、事業は有料の法人向けと個人向けのプランに基づくと書く。2022年の1億ドルの出資の記事は、基本の無料版、オープンソース、自社運用、法人向けの高度な機能という方針を、出資のあとも守ると約束した。
 :::
 
 :::guess

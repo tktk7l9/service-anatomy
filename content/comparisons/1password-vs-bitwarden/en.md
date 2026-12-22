@@ -6,14 +6,14 @@ slugA: "1password"
 slugB: "bitwarden"
 publishedAt: "2026-10-10"
 updatedAt: "2026-12-22"
-lastVerified: "2026-10-10"
+lastVerified: "2026-12-22"
 sources:
   - label: "1Password official: Pricing (Individual and Families)"
     url: "https://1password.com/pricing/password-manager"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-22"
   - label: "1Password official: Pricing (Teams Starter Pack and Business)"
     url: "https://1password.com/business-pricing"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-22"
   - label: "1Password official press release: $400M ARR milestone and executive appointments (2025-11-06)"
     url: "https://1password.com/press/2025/nov/1password-strengthens-leadership-amid-growth-milestone"
     accessedAt: "2026-10-10"
@@ -31,10 +31,13 @@ sources:
     accessedAt: "2026-10-10"
   - label: "1Password official: Affiliate program"
     url: "https://1password.com/affiliate"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-22"
+  - label: "PartnerStack: 1Password program listing"
+    url: "https://market.partnerstack.com/page/1password"
+    accessedAt: "2026-12-22"
   - label: "Bitwarden: Pricing"
     url: "https://bitwarden.com/pricing/"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-22"
   - label: "Bitwarden Blog: Bitwarden launches enhanced premium plan (2026-01-21)"
     url: "https://bitwarden.com/blog/bitwarden-launches-enhanced-premium-plan/"
     accessedAt: "2026-10-10"
@@ -43,13 +46,16 @@ sources:
     accessedAt: "2026-10-10"
   - label: "Bitwarden: About (user counts and leadership)"
     url: "https://bitwarden.com/about/"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-22"
+  - label: "Bitwarden Blog: My first 100 days at Bitwarden (CEO Mike Sullivan, 2026-05-18)"
+    url: "https://bitwarden.com/blog/my-first-100-days-at-bitwarden/"
+    accessedAt: "2026-12-22"
   - label: "Bitwarden Help: Bitwarden Security White Paper"
     url: "https://bitwarden.com/help/bitwarden-security-white-paper/"
     accessedAt: "2026-10-10"
   - label: "Bitwarden Help: Server Regions"
     url: "https://bitwarden.com/help/server-geographies/"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-22"
   - label: "Bitwarden Help: Install and deploy Bitwarden lite"
     url: "https://bitwarden.com/help/install-and-deploy-lite/"
     accessedAt: "2026-10-10"
@@ -61,7 +67,7 @@ sources:
     accessedAt: "2026-10-10"
   - label: "Bitwarden: Become a Partner"
     url: "https://bitwarden.com/partners/become-a-partner/"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-22"
   - label: "GitHub: bitwarden/server (README and LICENSE)"
     url: "https://github.com/bitwarden/server"
     accessedAt: "2026-10-10"
@@ -73,7 +79,10 @@ sources:
     accessedAt: "2026-12-21"
   - label: "1Password blog: Update on the November 2026 security incident (2026-11-25)"
     url: "https://1password.com/blog/update-on-nov-2026-security-incident"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-22"
+  - label: "1Password Blog: Root cause and remediation of the November 2026 incident (2026-12-17)"
+    url: "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+    accessedAt: "2026-12-22"
   - label: "Bitwarden blog: Delivering post-quantum cryptography (2026-12-07)"
     url: "https://bitwarden.com/blog/delivering-post-quantum-cryptography/"
     accessedAt: "2026-12-21"
@@ -84,7 +93,7 @@ sources:
 
 [1Password](/en/articles/1password) and [Bitwarden](/en/articles/bitwarden) are often compared side by side as password managers that encrypt passwords and passkeys on the device before storing them and sync across browsers, desktops and phones. 1Password was born in Canada in 2005, ran for 14 years without outside capital, and then expanded into access management for businesses. Bitwarden was born in 2016 as an open-source password manager and grew from individuals to businesses on the strength of its free plan and self-hosting. Laid over each other, the two articles show that the difference between the companies lies less in the strength of their cryptography than in whom they make pay and what they let you see.
 
-This article was assembled by rereading both companies' official pricing pages, security white papers, press releases, official blogs, help centers and GitHub repositories on October 10, 2026. This site has not used both apps under the same conditions to measure usability or the accuracy of autofill, so it does not judge which feels better.
+This article was assembled by rereading both companies' official pricing pages, security white papers, press releases, official blogs, help centers and GitHub repositories on October 10, 2026; the pricing pages, the company page and 1Password's reports on its November incident were reread on December 22. This site has not used both apps under the same conditions to measure usability or the accuracy of autofill, so it does not judge which feels better.
 
 ## Scale: a private company that publishes ARR, and an open-source one that publishes user counts
 
@@ -99,7 +108,7 @@ According to 1Password's press release (2025-11-06), the company surpassed $400 
 | Founded | 2005 (Canada) | 2016 (Santa Barbara, US) |
 | Capital | Private; outside capital since 2019 | Private; $100 million led by PSG in 2022 |
 | Published scale | ARR above $400 million ($500 million in October 2026); over 75% of revenue from businesses | Over 15 million users, over 80,000 businesses; revenue undisclosed |
-| Business customers | 180,000 (pricing page says 200,000) | Over 80,000 |
+| Business customers | Over 200,000 (October 2026) | Over 80,000 |
 | Source code | Closed (SDKs and some components on GitHub) | Published on GitHub (dual AGPL/GPL and Bitwarden licenses) |
 
 :::pull
@@ -109,7 +118,7 @@ According to 1Password's press release (2025-11-06), the company surpassed $400 
 ## Pricing: pay from day one, or start free
 
 :::fact
-According to 1Password's pricing page (checked 2026-10-10, US dollars, annual billing), Individual costs $3.99 a month and Families, which lets you invite up to five family members, $5.99 a month; new customers on annual billing pay $2.99 and $4.49 respectively in the first year. There is no free plan; everyone starts with a 14-day free trial. For businesses, the Teams Starter Pack for up to 10 people costs $24.95 a month ($299.40 a year) and Business $8.99 per user per month ($107.88 a year), with every Business user getting Families free. According to Bitwarden's pricing page (same day, US dollars, annual billing, taxes not included), the free plan syncs unlimited items on unlimited devices; Premium costs $1.65 a month ($19.80 a year), Families for up to six people $3.99 a month ($47.88 a year), Teams $4 per user per month and Enterprise $6 per user per month, with every Enterprise user getting Families free. According to the official blog (2026-01-21), Premium was repriced at that $19.80 a year, with existing subscribers getting a 25% discount on their next annual renewal only.
+According to 1Password's pricing page (checked 2026-12-22, US dollars, annual billing), Individual costs $3.99 a month and Families, which lets you invite up to five family members, $5.99 a month; new customers on annual billing pay $2.99 and $4.49 respectively in the first year. There is no free plan; everyone starts with a 14-day free trial. For businesses, the Teams Starter Pack for up to 10 people costs $24.95 a month ($299.40 a year) and Business $8.99 per user per month ($107.88 a year), with every Business user getting Families free. According to Bitwarden's pricing page (same day, US dollars, annual billing, taxes not included), the free plan syncs unlimited items on unlimited devices; Premium costs $1.65 a month ($19.80 a year), Families for up to six people $3.99 a month ($47.88 a year), Teams $4 per user per month and Enterprise $6 per user per month, with every Enterprise user getting Families free. According to the official blog (2026-01-21), Premium was repriced at that $19.80 a year, with existing subscribers getting a 25% discount on their next annual renewal only. On the free plan, CEO Mike Sullivan, who took over in 2026, wrote in an official blog post of May 18 that "Bitwarden will always have a free version" and that "That commitment is permanent."
 :::
 
 | Item | 1Password | Bitwarden |
@@ -139,11 +148,11 @@ According to 1Password's security white paper, a 26-character Secret Key held on
 | Regions | AWS in the US, Canada and the EU | Azure in the US and the EU (chosen at sign-up) |
 
 :::fact
-According to 1Password's official blog (November 25, 2026), an intrusion through an employee's corporate GitHub account on November 19 let an attacker obtain administrative data on a subset of customers (names, email addresses, public keys and similar) from backend services. The company says vault contents and the keys protecting them were not affected, and that it never stores account passwords or Secret Keys. According to Bitwarden's official blog (December 7, 2026), Bitwarden is giving new accounts ML-DSA signature keys from release 2026.11.0 and moving key exchange for sharing and emergency access to ML-KEM, combined with classical cryptography, in 2027.
+According to 1Password's official blog (November 25, 2026), an intrusion through an employee's corporate GitHub account on November 19 let an attacker obtain administrative data on a subset of customers (names, email addresses, public keys and similar) from backend services. The company says vault contents and the keys protecting them were not affected, and that it never stores account passwords or Secret Keys. According to the root cause analysis of December 17, the way in was a fake job interview: someone posing as a recruiter got a developer to run malicious code on a personal computer. Only the US environment was affected. According to Bitwarden's official blog (December 7, 2026), Bitwarden is giving new accounts ML-DSA signature keys from release 2026.11.0 and moving key exchange for sharing and emergency access to ML-KEM, combined with classical cryptography, in 2027.
 :::
 
 :::fact
-Bitwarden had an incident in 2026 as well. According to BleepingComputer, for about an hour and a half on April 22, version 2026.4.0 of its command-line package on npm carried code that stole developers' tokens and cloud credentials. The company said it found no evidence that users' vault data was accessed and that only people who installed that version were affected. Neither incident reached the contents of vaults, but the way in differed: an employee's account at 1Password, the path that delivers software at Bitwarden.
+Bitwarden had an incident in 2026 as well. According to BleepingComputer, for about an hour and a half on April 22, version 2026.4.0 of its command-line package on npm carried code that stole developers' tokens and cloud credentials. The company said it found no evidence that users' vault data was accessed and that only people who installed that version were affected. Neither incident reached the contents of vaults, but the way in differed: a developer's personal computer and an employee's account at 1Password, the path that delivers software at Bitwarden.
 :::
 
 :::guess
@@ -175,7 +184,7 @@ Both companies appear to see their next market not in employee seats but in the 
 ## Referral programs
 
 :::fact
-According to 1Password's affiliate page (checked 2026-10-10), its program on Commission Junction pays $2 for each completed sign-up and 25% of the first year's or first month's payment ($2 minimum). Bitwarden has no official affiliate page that could be found; this site's own observation (2026-10-10) found bitwarden.com/affiliates/ returning 404. Its partner page recruits three kinds of partners, MSPs, resellers and technology partners, through an application form.
+On December 22, 1Password's affiliate page showed its Partner Program, which recruits channel partners, MSPs and technology partners (in October it listed referral terms on Commission Junction), while the partnership marketplace PartnerStack listed a referral program that pays 25% on first-year signups. Bitwarden has no official affiliate page that could be found; this site's own observation (2026-10-10) found bitwarden.com/affiliates/ returning 404. Its partner page recruits three kinds of partners, MSPs, resellers and technology partners, through an application form.
 :::
 
 ## The tech stack overlap is two items: Rust and Electron
