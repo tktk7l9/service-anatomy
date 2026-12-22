@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter_Tight } from "next/font/google";
+import localFont from "next/font/local";
 import { Analytics } from "@/components/analytics";
 import "./globals.css";
 
@@ -10,8 +10,13 @@ import "./globals.css";
 // ~190KB of render-blocking CSS and pushed LH perf below 80, measured).
 // display: "optional" — with swap, LCP (h1) is dragged along by the repaint when the font arrives,
 // and LCP balloons under throttling (measured: it made the CI Lighthouse guard unstable).
-const interTight = Inter_Tight({
-  subsets: ["latin"],
+//
+// Self-hosted instead of next/font/google: the same latin characters with only the 400-700
+// weights the CSS uses, 28 KB instead of 45 KB on every first visit. The file is the one built by
+// acro-finder's scripts/build-fonts.py from the google/fonts source (license: fonts/OFL.txt).
+const interTight = localFont({
+  src: "./fonts/inter-tight.woff2",
+  weight: "400 700",
   variable: "--font-display",
   display: "optional",
 });
