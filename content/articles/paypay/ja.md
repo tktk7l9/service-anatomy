@@ -6,7 +6,7 @@ lead: "PayPayの年次報告書には、創業から2024年3月期まで毎年�
 category: consumer-app
 tags: [fintech, payments, mobile-app, points, ipo, microservices, rust, kafka]
 publishedAt: "2026-10-07"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://paypay.ne.jp/"
 # Affiliate link placeholder: the official site shows no consumer affiliate program for the PayPay
@@ -93,6 +93,15 @@ sources:
   - label: "ケータイ Watch: PayPay 2027年3月期第2四半期決算（2026-11-04）"
     url: "https://k-tai.watch.impress.co.jp/docs/news/2153395.html"
     accessedAt: "2026-12-21"
+  - label: "ITmedia Mobile: GoogleやAppleなどのアカウント乗っ取りでPayPay不正利用の事例（2026-11-20）"
+    url: "https://www.itmedia.co.jp/mobile/articles/2611/20/news069.html"
+    accessedAt: "2026-12-22"
+  - label: "ITmedia Mobile: PayPay、セキュリティ対策は「万全を期すべく総点検している最中」と中山社長（2026-11-04）"
+    url: "https://www.itmedia.co.jp/mobile/articles/2611/04/news061.html"
+    accessedAt: "2026-12-22"
+  - label: "ケータイ Watch: PayPayで障害、クレカ機能で 25日夜～（2026-11-25）"
+    url: "https://k-tai.watch.impress.co.jp/docs/news/2159303.html"
+    accessedAt: "2026-12-22"
 ---
 
 PayPayは、スマートフォンでQRコードを読み取るか見せるかして支払う決済アプリだ。2018年に始まり、街の小さな店から公共料金の請求書まで、日本の「現金以外の払い方」の入口になった。運営のPayPay株式会社は2026年3月に米国のNasdaqに上場し、いまは決済の上にクレジットカード、銀行、証券、そして生命保険を重ねる会社として自らを説明している。当サイトが解剖した[Square](/ja/articles/square)が店の側からキャッシュレスを広げたのに対し、PayPayは利用者の側から広げてきた。
@@ -139,6 +148,20 @@ PayPayのプロダクトブログ（2019-04-19）は、話題になった「100�
 
 :::guess
 PayPayの基盤は、作り直すのではなく、費用や性能の限界が見えた部品から入れ替えてきた形とみられる。書き込みが集中する決済のデータベースはAuroraからTiDBへ、トラフィックをすべて受けるゲートウェイの共通処理はJavaとNode.jsからRustのサイドカーへ移った。どちらも「アプリの書き方はそのままで、一番重いところだけを差し替える」選び方で、毎日3,000万件を処理しながら止めずに移すための現実的な手順と推測される。2019年の記事が「100億円キャンペーンを支えるシステム」としてこの構成を紹介していたことからは、急激な利用の伸びに耐えることを最優先に、各チームが独立して作れるマイクロサービスと、実績のあるJavaを選んだ初期の判断が、今も土台として残っているとみられる。
+:::
+
+## 不正利用と補償
+
+:::fact
+ITmedia Mobile（2026年11月20日）によれば、PayPayは、連携しているApple、Google、Yahoo! JAPANのアカウントを乗っ取られ、そこからPayPayに入られて使われる例を最近確認したとして注意を呼びかけた。PayPayの側の検知だけでは見つけにくい手口で、それぞれのアカウントで2要素認証を有効にし、パスワードを使い回さないことが勧められている。不正に使われた分は全額を補償するが、被害の日から60日以内の申請や、警察への被害届などが条件になる。同じ媒体の別の記事は、SMSのリンクからアプリを開かせ、数回のタップで残高を送らせる「送金詐欺」が春から増えているとも伝えた。
+:::
+
+:::fact
+11月4日の決算会見で、中山一郎社長は、AIを使った脆弱性の診断や早い検知、ネットワークの確認を含めて総点検をしている最中だと説明した。11月25日の夜には、PayPayクレジットでの支払いや、他社カードの利用券の購入などができない障害が起きたが、サイバー攻撃や不正アクセスは確認されていないという。残高での支払いは使えた。
+:::
+
+:::guess
+PayPayのログインを固くしても、入口につないだ別の会社のアカウントが弱ければ、そこから開いてしまう。登録者が7,300万人になると、守る対象はアプリの中だけでなく、利用者が持つほかのアカウントや、SMSを受け取る習慣にまで広がるとみられる。
 :::
 
 ## ビジネスモデル

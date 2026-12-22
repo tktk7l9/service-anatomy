@@ -6,7 +6,7 @@ lead: "「月299円」と大きく書かれた料金の下に、小さく「48�
 category: dev-tool
 tags: [hosting, website-builder, ai, mcp, small-business, vibe-coding]
 publishedAt: "2026-09-30"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.hostinger.com/"
 # Affiliate link placeholder: Hostinger runs its own public affiliate program
@@ -132,6 +132,9 @@ sources:
   - label: "Hostinger公式ブログ: GPUホスティングの開始（2026-12-16）"
     url: "https://www.hostinger.com/blog/gpu-hosting-launch/"
     accessedAt: "2026-12-21"
+  - label: "Hostinger公式ブログ: Hostinger deploys protections against php2shell PHP vulnerabilities（2026-10、10-23更新）"
+    url: "https://www.hostinger.com/blog/protecting-php2shell/"
+    accessedAt: "2026-12-22"
 ---
 
 Hostingerは、日本ではまだ知名度の低いレンタルサーバー会社だ。だが世界では、2025年に460万件の顧客と2億7,540万ユーロの売上を持ち、4年連続で50%以上伸びている。売っているのは、月数百円のレンタルサーバーと、その上に載せたAIのサイト作成ツールとエージェントだ。安売りに見える料金の裏に、現金を先に集め、紹介者に厚く払い、更新で回収する設計がある。
@@ -185,6 +188,16 @@ AI Builderの中身は、公式ブログの製品アップデート一覧から�
 
 :::guess
 自社サイトはCloudflareの後ろに置き、管理画面はマネージドチャレンジで守っている。共用サーバーの基盤はLiteSpeedとNVMeで、AI Builderのバックエンドは「自前」と説明されるものの、データベースのエンジンやAI Builderの実行基盤は公開されていない。2019年の侵害が「APIサーバーへの権限昇格」だったことを考えると、2025年以降にAPIとMCPを外部のAIエージェントへ大きく開いた判断は、毎分90リクエストの上限やPKCE付きOAuthのような境界の設計とセットで見るべきだと推測される。fireactionsのようなCI基盤を自前の物理サーバーで動かす姿勢からは、クラウド利用料ではなく自社の機器で原価を抑える方針がうかがえる。
+:::
+
+## PHPの緊急の修正で分かれた、任せる契約と自分で持つ契約
+
+:::fact
+2026年10月21日に公開されたPHPの重大な欠陥（CVE-2026-109618、CVE-2026-109619、通称PHP2Shell）について、Hostingerの公式ブログは、攻撃の型を遮るファイアウォールの規則を先に入れ、悪用に使われる機能を無効にしてから修正版を配り、10月22日6時44分（UTC）に展開を終えたと説明している。対象はVPSを除くすべてのプランで、利用者の作業は要らない。Web、クラウド、cPanelのホスティングでは、開発元の支えが終わった版を含むPHP 5.2から8.5までに修正を入れた。VPSではPHPの管理が利用者の仕事なので、すぐに修正版へ上げるよう求めている。
+:::
+
+:::guess
+同じ会社の中でも、共用サーバーの利用者は寝ているあいだに直り、VPSの利用者は自分で直すことになった。値段と自由度の差として語られがちな2つの契約の違いは、非常時に誰が手を動かすかの違いでもある。
 :::
 
 ## ビジネスモデル

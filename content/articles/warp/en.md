@@ -191,6 +191,9 @@ sources:
   - label: "Warp official docs: Factories billing (Start, Scale, Enterprise)"
     url: "https://docs.warp.dev/support-and-community/plans-and-billing/factory-billing/"
     accessedAt: "2026-12-22"
+  - label: "AgentBeam: Warp Breach — Agent Traces Exposed (a review of the BleepingComputer report, 2026-10-27)"
+    url: "https://agentbeam.com/blog/warp-vendor-breach-agent-traces-telemetry-claimed-vs-verified"
+    accessedAt: "2026-12-22"
 ---
 
 A terminal is a tool developers open every day and almost never pay for. One ships with every operating system, and capable alternatives are available as open source. Warp raised venture money to build that unpaid-for tool, which is why it has redrawn the line between what is free and what is sold several times in five years. Following that line shows where developer tools are trying to earn money in the AI era.
@@ -255,6 +258,16 @@ Where the open-source line is drawn appears to overlap closely with where the mo
 
 :::guess
 The home-built terminal stack was originally a choice for speed and expressiveness, but it appears to have become an asset in the agent era. The Agent CLI post says the CLI is built on Warp's terminal infrastructure and puts a pseudoterminal layer between the agent and the shell, which lets the agent drive full-screen apps such as vim or a database REPL. Holding terminal input and output in structured form as blocks is presumably what gives the agent a way to know what is happening on screen.
+:::
+
+## An agent's footprints leaking from another company
+
+:::fact
+In October 2026, an outside vendor used by Warp was attacked, and there was unauthorized access to agent traces, the records of what agents did, and to telemetry. According to AgentBeam's review of the BleepingComputer report (October 27), about 1% of users may be affected, and Warp notified those it could identify and is investigating with CrowdStrike and law enforcement. The vendor has not been named, and it has not been confirmed whether the traces contained source code, prompts or credentials. The same article points out that free plans cannot turn telemetry off if they want AI features, and that redaction of secrets is off by default.
+:::
+
+:::guess
+Environment variables and API keys pass through a terminal as they are. What used to stay on one's own screen when a person typed it is handed outside as a record for improvement once an agent is involved. For people who use Warp, turning on secret redaction and replacing any keys an agent has seen appears to be the safe course.
 :::
 
 ## Business Model

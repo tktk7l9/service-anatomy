@@ -67,6 +67,15 @@ sources:
   - label: "Cloudflare Docs: Observability pricing（ログとトレースの料金、2026-12-21確認）"
     url: "https://developers.cloudflare.com/observability/pricing/"
     accessedAt: "2026-12-22"
+  - label: "Cloudflare公式ブログ: Code Orange: Fail Small — our resilience plan following recent incidents"
+    url: "https://blog.cloudflare.com/fail-small-resilience-plan/"
+    accessedAt: "2026-12-22"
+  - label: "Cloudflare公式ブログ: Code Orange: Fail Small is complete（2026-05-01）"
+    url: "https://blog.cloudflare.com/code-orange-fail-small-complete/"
+    accessedAt: "2026-12-22"
+  - label: "Startup Fortune: Cloudflare's Thanksgiving Incident Hit Its Dashboard and API, Not Its CDN（2026-11）"
+    url: "https://startupfortune.com/cloudflares-thanksgiving-incident-hit-its-dashboard-and-api-not-its-cdn/"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -106,6 +115,20 @@ Cloudflareの中核プロキシは、長年使ったNGINXを「規模がNGINXを
 
 :::guess
 PingoraとWorkersに共通するのは、「汎用の実行単位（プロセス・コンテナ）は、エッジの規模では重すぎる」という判断とみられる。348都市すべてで全サービスを動かす設計では、1リクエストあたりの固定費が積の形で効いてくるため、isolateやシングルバイナリのRustプロキシのような軽量な実行単位への投資が最も回収効率が高い。Pingoraを買収や既製品でなく自作した上でOSS化までする動きは、採用広報であると同時に、「エッジのデファクト実装」を自社設計で押さえる標準化戦略の一環と推測される。
+:::
+
+## 地面が揺れるとき
+
+:::fact
+2025年の終わりに、Cloudflareは世界規模の障害を続けて起こした。公式ブログによれば、11月18日はボット判定の設定の自動更新をきっかけに、約2時間10分にわたって通信をうまく届けられず、12月5日はセキュリティの設定の変更で、同社を通るアプリケーションの28%が約25分止まった。どちらも、誤った設定が数秒で世界中に行き渡ったことが共通の原因で、ソフトウェアには段階を踏む配り方があったのに、設定にはなかったと説明している。11月の障害では、ログインの確認に使うTurnstileも止まり、管理画面に入れなくなる人が出た。
+:::
+
+:::fact
+同社はこれを受けた全社の計画「Code Orange: Fail Small」を、2026年5月1日の公式ブログで完了したと報告した。設定の変更も様子を見ながら少しずつ配り、異常があれば自動で戻す。新しい設定が読めないときは、直前の正常な設定で動き続ける。18の重要なサービスには非常時の入口を用意し、200人を超える訓練もした。ただ、2026年11月26日には管理画面とAPIが約2時間不安定になった。このときは、キャッシュの配信とエッジの防御には影響がなかったとしている。
+:::
+
+:::guess
+設定が数秒で世界中に届く速さは、攻撃を防ぐうえでの強みであり、間違いも同じ速さで広げる。当サイトの解剖138本のうち60本のtechStackに名前がある会社の障害は、多くのサービスが同時に止まることを意味する。11月26日に影響が管理画面とAPIにとどまったことは、壊れる範囲を小さくする設計が効き始めた兆しとも読めるが、原因が公表されていないため、断定はできない。
 :::
 
 ## ビジネスモデル

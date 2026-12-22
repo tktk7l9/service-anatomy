@@ -67,6 +67,15 @@ sources:
   - label: "Cloudflare Docs: Observability pricing (logs and traces, checked 2026-12-21)"
     url: "https://developers.cloudflare.com/observability/pricing/"
     accessedAt: "2026-12-22"
+  - label: "Cloudflare blog: Code Orange: Fail Small — our resilience plan following recent incidents"
+    url: "https://blog.cloudflare.com/fail-small-resilience-plan/"
+    accessedAt: "2026-12-22"
+  - label: "Cloudflare blog: Code Orange: Fail Small is complete (2026-05-01)"
+    url: "https://blog.cloudflare.com/code-orange-fail-small-complete/"
+    accessedAt: "2026-12-22"
+  - label: "Startup Fortune: Cloudflare's Thanksgiving Incident Hit Its Dashboard and API, Not Its CDN (2026-11)"
+    url: "https://startupfortune.com/cloudflares-thanksgiving-incident-hit-its-dashboard-and-api-not-its-cdn/"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -106,6 +115,20 @@ Cloudflare's core proxy is Pingora, built in-house to replace NGINX after the co
 
 :::guess
 What Pingora and Workers share appears to be a single judgment: generic execution units — processes, containers — are too heavy at edge scale. In a design that runs every service in all 348 cities, per-request fixed costs multiply, so investment in lightweight execution units — isolates, a single-binary Rust proxy — pays back fastest. Building Pingora in-house rather than buying, and then open-sourcing it, reads as recruiting PR but also as a standardization play: keeping the de facto edge implementation under Cloudflare's own design.
+:::
+
+## When the ground shakes
+
+:::fact
+At the end of 2025, Cloudflare had two global outages in close succession. According to its official blog, on November 18 an automatic update to its bot management configuration left it unable to deliver traffic properly for about 2 hours and 10 minutes, and on December 5 a change to a security setting stopped 28% of the applications behind it for about 25 minutes. The shared cause was a wrong configuration reaching the whole world within seconds: software was released in stages, the company explained, but configuration was not. In the November outage Turnstile, used to verify sign-ins, also went down, and some people could not get into the dashboard.
+:::
+
+:::fact
+On May 1, 2026, the official blog reported that the company-wide plan that followed, "Code Orange: Fail Small", was complete. Configuration changes now also go out gradually while their effect is watched, and are rolled back automatically if something goes wrong. When a new configuration cannot be read, systems keep running on the last good one. Eighteen key services have an emergency way in, and more than 200 people took part in a drill. Still, on November 26, 2026, the dashboard and API were unstable for about two hours. Cloudflare said cache delivery and edge security were not affected.
+:::
+
+:::guess
+The speed at which a setting reaches the whole world in seconds is a strength against attacks, and it spreads mistakes just as fast. When a company named in the tech stack of 60 of this site's 138 anatomies has an outage, many services stop at once. That the impact on November 26 stayed within the dashboard and API can be read as a sign that designing for smaller failures has begun to work, but since no cause has been published, this cannot be stated with certainty.
 :::
 
 ## Business model

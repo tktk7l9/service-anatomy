@@ -6,7 +6,7 @@ lead: "The data center list in Kinsta's documentation reads ap-tokyo-1, ap-osaka
 category: dev-tool
 tags: [hosting, wordpress, cloudflare, cdn, paas, security, cloud-migration, oracle-cloud]
 publishedAt: "2026-10-07"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://kinsta.com/"
 # Affiliate link placeholder: Kinsta runs its own affiliate program on a custom-built dashboard
@@ -111,6 +111,9 @@ sources:
   - label: "Kinsta: Kinsta Names Jon Penland New CEO and Matt Reid as CMO (2025-09-09)"
     url: "https://kinsta.com/blog/kinsta-names-jon-penland-new-ceo-and-matt-reid-as-cmo/"
     accessedAt: "2026-10-07"
+  - label: "Kinsta: Security Advisories and Notices"
+    url: "https://kinsta.com/security-notices/"
+    accessedAt: "2026-12-22"
 ---
 
 Kinsta is a managed hosting service that looks after WordPress sites and takes on server maintenance, caching, security, migrations and backups. Unlike shared hosting such as [Xserver](/en/articles/xserver) or [ConoHa WING](/en/articles/conoha-wing), dissected on this site, it gives each site its own isolated container and serves agencies and businesses that depend on their sites for revenue, with higher prices and hands-on support. It also has a Japanese website and pricing page. In 2026, Kinsta moved its platform from Google Cloud, which it long held up as a selling point, to Oracle Cloud, finishing the migration of every site in December.
@@ -161,6 +164,10 @@ According to the official changelog, Kinsta announced a free Cloudflare integrat
 
 :::guess
 Kinsta's documentation does not give a reason for the move to OCI. In a design that assigns one container per site and lets it use 12 CPUs by default, the unit price of virtual machines directly drives margins, so cloud costs were presumably one of the main reasons. Being able to move customers' sites in 30 regions with less than a minute of downtime, changing only IP addresses and connection details, appears to rest on each site being sealed in a container and on DNS and the traffic entry point being handed to Cloudflare. Keeping the entry point separate from its own cloud can be read as what gave Kinsta the freedom to swap the cloud underneath.
+:::
+
+:::fact
+How the platform responds to vulnerabilities is recorded one by one in the official security notices. For the critical PHP flaws published on October 21, 2026 (CVE-2026-109618 and CVE-2026-109619), Kinsta first added firewall rules to block attacks and by the next day had rolled out fixes for 7.4 through 8.5 across the platform, including suspended environments. Responses to flaws in PHP, nginx, the Linux kernel, MariaDB and others continued in November and December, and most need nothing from customers. The exception is a December 2 notice that asks customers to check the SSH keys registered in MyKinsta, in preparation for quantum computers. It recommends 384-bit ECDSA or 4,096-bit RSA, and will phase out Ed25519 and 3,072-bit RSA.
 :::
 
 ## Narrowing to WordPress

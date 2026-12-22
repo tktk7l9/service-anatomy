@@ -6,7 +6,7 @@ lead: "mixhost's price table shows two prices for every contract length: a disco
 category: dev-tool
 tags: [hosting, wordpress, small-business, php, litespeed, cpanel]
 publishedAt: "2026-10-10"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://mixhost.jp/"
 # Affiliate link placeholder: mixhost distributes its ads only through two affiliate networks,
@@ -127,6 +127,9 @@ sources:
   - label: "mixhost news: Launch of mixhost AI Builder (2026-12-02, Japanese)"
     url: "https://mixhost.jp/news/1994"
     accessedAt: "2026-12-21"
+  - label: "mixhost news: response to the critical PHP vulnerabilities completed (2026-10-22, in Japanese)"
+    url: "https://mixhost.jp/news/1974"
+    accessedAt: "2026-12-22"
 ---
 
 mixhost is a Japanese shared hosting service for WordPress blogs and small business websites. Where [Xserver](/en/articles/xserver), [ConoHa WING](/en/articles/conoha-wing), [Lolipop!](/en/articles/lolipop) and [Sakura Rental Server](/en/articles/sakura-rental-server), all dissected on this site, are backed by large IT groups or long histories, mixhost is run by an Osaka company founded in 2016. For its control panel it uses cPanel, which mixhost itself describes as having the world's largest market share, and every plan allows adult sites and reselling. Among Japanese shared hosts, it is built a little differently and allows a little more.
@@ -177,6 +180,10 @@ According to official news posts, mixhost began rolling out PHP 8.5 on January 2
 
 :::guess
 The combination of cPanel, LiteSpeed, CloudLinux, Imunify360 and WHMCS appears to be a stack of off-the-shelf components widely used by hosting companies overseas. Assembling the control panel and billing from licensed products rather than building them makes it possible to offer a range of features close to that of large rivals. The trade-off is that license fees grow with the customer base, so price increases for those components presumably weigh on margins. The company profile's main business partners include Sakura Internet, GMO Internet and Akamai Technologies, which run data centers, clouds and CDNs, but which partner handles what is not disclosed.
+:::
+
+:::fact
+According to the official notice, the response to the critical PHP flaws published on October 21, 2026 (CVE-2026-109618 and CVE-2026-109619) was finished on all servers at around 10:18 the next day. CloudLinux, which mixhost runs on, also issues fixes for versions the developers no longer support, so PHP 5.2 through 8.5 are covered. The version number does not change with the fix, and customers have nothing to do. Those on versions older than 8.2 are encouraged to move to a newer one.
 :::
 
 ## The April 2025 price cut

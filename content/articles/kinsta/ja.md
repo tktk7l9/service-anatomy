@@ -6,7 +6,7 @@ lead: "Kinstaのドキュメントのデータセンター一覧には、ap-toky
 category: dev-tool
 tags: [hosting, wordpress, cloudflare, cdn, paas, security, cloud-migration, oracle-cloud]
 publishedAt: "2026-10-07"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://kinsta.com/"
 # Affiliate link placeholder: Kinsta runs its own affiliate program on a custom-built dashboard
@@ -111,6 +111,9 @@ sources:
   - label: "Kinsta: Kinsta Names Jon Penland New CEO and Matt Reid as CMO（2025-09-09）"
     url: "https://kinsta.com/blog/kinsta-names-jon-penland-new-ceo-and-matt-reid-as-cmo/"
     accessedAt: "2026-10-07"
+  - label: "Kinsta公式: Security Advisories and Notices"
+    url: "https://kinsta.com/security-notices/"
+    accessedAt: "2026-12-22"
 ---
 
 Kinstaは、WordPressのサイトを預かり、サーバーの保守、キャッシュ、セキュリティ、移行、バックアップまでを引き受けるマネージドホスティングだ。当サイトが解剖した[エックスサーバー](/ja/articles/xserver)や[ConoHa WING](/ja/articles/conoha-wing)のような共用サーバーとは違い、サイトごとに独立したコンテナを割り当て、高い料金と手厚いサポートで、制作会社や売上をサイトに頼る事業者を相手にする。日本語のサイトと料金ページもある。そのKinstaが2026年、長く看板にしてきたGoogle Cloudから、Oracle Cloudへ基盤を移し、12月にすべてのサイトの移行を終えた。
@@ -161,6 +164,10 @@ Kinstaの体験は、「サーバーのことを考えなくていい」を、�
 
 :::guess
 OCIへの移行の理由を、Kinstaのドキュメントは書いていない。1サイトに1つのコンテナを割り当て、標準で12 CPUを使わせる設計では、仮想マシンの単価がそのまま利益率を左右するため、クラウドの費用が大きな理由の一つになったと推測される。30の地域の顧客のサイトを、IPアドレスと接続先を変えるだけで1分未満の停止で移せるのは、各サイトがコンテナに閉じていて、DNSと通信の入口をCloudflareに預けているからとみられる。入口を自社のクラウドから切り離しておいたことが、土台のクラウドを入れ替える自由につながったと読める。
+:::
+
+:::fact
+基盤で見つかった脆弱性への対応は、公式のセキュリティのお知らせに1件ずつ残る。2026年10月21日に公開されたPHPの重大な欠陥（CVE-2026-109618、CVE-2026-109619）では、先に攻撃を遮るファイアウォールの規則を入れ、翌22日までに7.4から8.5の修正を、止めてある環境も含めて全体に配った。11月から12月にも、PHP、nginx、Linuxカーネル、MariaDBなどへの対応が続き、ほとんどは利用者の作業が要らない。例外は12月2日の案内で、量子計算機に備えた準備として、MyKinstaに登録したSSHの鍵の確認を求めている。384ビットのECDSAか4,096ビットのRSAを勧め、Ed25519と3,072ビットのRSAは段階的に使えなくする。
 :::
 
 ## WordPressに絞る

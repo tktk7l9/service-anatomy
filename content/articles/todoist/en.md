@@ -6,7 +6,7 @@ lead: "Type a task name into Todoist together with \"every other Tuesday\", \"#W
 category: productivity
 tags: [task-management, productivity, sync-engine, python, voice-ai]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.todoist.com/"
 # Affiliate link placeholder: the owner must join the Todoist affiliate program
@@ -157,6 +157,9 @@ sources:
   - label: "1Password: Affiliate program (for comparison)"
     url: "https://1password.com/affiliate"
     accessedAt: "2026-09-28"
+  - label: "Todoist Help: Security incident in November 2026 (updated 2026-12-21)"
+    url: "https://www.todoist.com/help/todoist/get-started/security-incident-in-november-2026-cG0EIACNU"
+    accessedAt: "2026-12-22"
 ---
 
 A to-do app is one of the easiest pieces of software to build and one of the easiest to leave. A paper note or the reminders app that ships with every phone will do in a pinch. In that market Todoist has kept sharpening two things — how fast you can get a task in, and how instantly the same list appears on every device — and gathered more than 50 million users without leaning on outside capital.
@@ -210,6 +213,20 @@ In this site's observation (2026-09-28), the sync endpoint on api.todoist.com re
 
 :::guess
 Ramble's audio goes through Doist's backend to Gemini 2.5 Flash Live rather than straight from the device to Google. The likely reason is to pass the user's project names and labels in as context, and to feed the model's tool calls into the existing task operations. The press release says audio is never stored, and the official Ramble page says only that usage data may be kept temporarily on Doist's own servers for debugging and improvement. Improving accuracy without a pile of recordings means tuning on outcomes — whether a task was successfully created end to end — and the press release publishing that success rate over time appears to reflect exactly that.
+:::
+
+## The November 2026 intrusion, and secrets written in notes
+
+:::fact
+According to the official report (updated December 21, 2026), someone broke into Todoist's internal infrastructure between November 22 and 23, 2026. Using a stolen development credential, the attacker altered automated workflows, went through an employee's work account to production databases, and exported records. How the first credential was stolen is unknown. For about 6% of users, email addresses, account creation dates and password hashes in an old format (SHA1) were involved. For about 0.003%, Todoist API tokens and Slack integration tokens were included, and for some of them the contents of tasks and comments were read.
+:::
+
+:::fact
+What stands out is that what users had written in their tasks was itself searched. For about 0.001%, strings resembling cryptocurrency recovery phrases, keys and passwords were looked up by keyword and pattern. For the roughly 0.001% who had connected Outlook, email subjects, senders and up to the first 255 characters of messages were read. Todoist disabled the affected passwords, revoked tokens, turned off the Outlook add-in and had emailed those affected by November 25. It asks people who wrote keys or passwords in tasks to replace them at the issuer, because deleting them is not enough.
+:::
+
+:::guess
+A tool where anything that comes to mind can be written down at once also becomes a temporary place for keys and passwords. The attacker appears to have known this and gone looking. That hashes in an old format were still there also shows that the longer a service runs, the more cleaning up old designs becomes part of its defense. Keeping secrets in a dedicated tool such as [1Password](/en/articles/1password) is probably the surest precaution on the user's side.
 :::
 
 ## Business model
