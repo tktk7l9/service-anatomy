@@ -23,6 +23,18 @@ const eslintConfig = defineConfig([
     // which ESLint 10 removed. Pin the version from the installed package.
     settings: { react: { version: reactPkg.version } },
   },
+  {
+    // next/link fetches every linked page as soon as the link is on screen. IntentLink waits for
+    // hover, touch or focus (src/components/intent-link.tsx).
+    files: ["src/**/*.{ts,tsx}"],
+    ignores: ["src/components/intent-link.tsx"],
+    rules: {
+      "no-restricted-imports": [
+        "error",
+        { name: "next/link", message: "Use IntentLink from @/components/intent-link." },
+      ],
+    },
+  },
 ]);
 
 export default eslintConfig;

@@ -470,7 +470,7 @@ describe("components smoke", () => {
   });
 
   it("MobileNav toggles with the button and closes on link click and Escape", () => {
-    render(<MobileNav locale="ja" dict={ja} />);
+    render(<MobileNav locale="ja" labels={ja.nav} />);
     const button = screen.getByRole("button", { name: ja.nav.menu });
     expect(button).toHaveAttribute("aria-expanded", "false");
     expect(screen.queryByRole("navigation")).toBeNull();

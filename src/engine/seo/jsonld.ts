@@ -64,14 +64,19 @@ export function buildBreadcrumbList(items: BreadcrumbItem[]): object {
   };
 }
 
-export function buildItemList(items: BreadcrumbItem[]): object {
+/**
+ * ItemList of a listing page. Entries carry only position and url (all a "summary page" list
+ * needs): the titles are already in the links, and the RSC payload repeats this JSON, so names
+ * counted twice in the HTML size.
+ * https://developers.google.com/search/docs/appearance/structured-data/carousel
+ */
+export function buildItemList(items: { url: string }[]): object {
   return {
     "@context": "https://schema.org",
     "@type": "ItemList",
     itemListElement: items.map((item, i) => ({
       "@type": "ListItem",
       position: i + 1,
-      name: item.name,
       url: item.url,
     })),
   };

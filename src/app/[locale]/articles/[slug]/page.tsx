@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { IntentLink } from "@/components/intent-link";
 import { notFound } from "next/navigation";
 import { ArticleBody } from "@/components/article-body";
 import { ArticleCard } from "@/components/article-card";
@@ -125,9 +125,9 @@ export default async function ArticlePage({
 
       <header className="article-header">
         <p className="kicker">
-          <Link href={`/${locale}/category/${frontmatter.category}`}>
+          <IntentLink href={`/${locale}/category/${frontmatter.category}`}>
             {dict.categories[frontmatter.category]}
-          </Link>
+          </IntentLink>
           <time dateTime={frontmatter.publishedAt}>
             {formatDate(frontmatter.publishedAt, locale)}
           </time>
@@ -189,7 +189,7 @@ export default async function ArticlePage({
               <ul className="compare-list">
                 {comparisons.map((entry) => (
                   <li key={entry.comparison.slug} className="compare-list-item">
-                    <Link href={`/${locale}/compare/${entry.comparison.slug}`}>
+                    <IntentLink href={`/${locale}/compare/${entry.comparison.slug}`}>
                       {comparisonHasAdvertising(entry, locale) && (
                         <p className="kicker">
                           <span className="kicker-pr">{dict.article.affiliatePr}</span>
@@ -199,7 +199,7 @@ export default async function ArticlePage({
                       <p className="compare-list-lead">
                         {dict.article.comparedWith}: {entry.other[locale].frontmatter.service}
                       </p>
-                    </Link>
+                    </IntentLink>
                   </li>
                 ))}
               </ul>
@@ -209,7 +209,7 @@ export default async function ArticlePage({
           <ul className="tag-list">
             {frontmatter.tags.map((tag) => (
               <li key={tag}>
-                <Link href={`/${locale}/tag/${tag}`}>#{tag}</Link>
+                <IntentLink href={`/${locale}/tag/${tag}`}>#{tag}</IntentLink>
               </li>
             ))}
           </ul>

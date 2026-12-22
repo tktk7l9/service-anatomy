@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import { IntentLink } from "./intent-link";
 import { usePathname } from "next/navigation";
 import type { Locale } from "@/i18n/config";
 
@@ -15,8 +15,8 @@ export function LocaleSwitcher({ locale, label }: { locale: Locale; label: strin
       ? pathname.replace(LOCALE_SEGMENT, `/${next}`)
       : `/${next}`;
   return (
-    <Link href={target} className="locale-switch" rel="alternate" hrefLang={next}>
+    <IntentLink href={target} className="locale-switch" rel="alternate" hrefLang={next}>
       {label}
-    </Link>
+    </IntentLink>
   );
 }

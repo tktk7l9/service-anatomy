@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { IntentLink } from "@/components/intent-link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/json-ld";
 import {
@@ -51,7 +51,6 @@ export default async function CompareIndexPage({
 
   const itemList = buildItemList(
     ALL_COMPARISONS.map((comparison) => ({
-      name: comparison[locale].frontmatter.title,
       url: `${BASE_URL}/${locale}/compare/${comparison.slug}`,
     })),
   );
@@ -76,7 +75,7 @@ export default async function CompareIndexPage({
           const { frontmatter } = comparison[locale];
           return (
             <li key={comparison.slug} className="compare-list-item">
-              <Link href={`/${locale}/compare/${comparison.slug}`}>
+              <IntentLink href={`/${locale}/compare/${comparison.slug}`}>
                 {hasAdvertising(comparison, locale) && (
                   <p className="kicker">
                     <span className="kicker-pr">{dict.article.affiliatePr}</span>
@@ -84,7 +83,7 @@ export default async function CompareIndexPage({
                 )}
                 <p className="compare-list-title">{frontmatter.title}</p>
                 <p className="compare-list-lead">{frontmatter.lead}</p>
-              </Link>
+              </IntentLink>
             </li>
           );
         })}

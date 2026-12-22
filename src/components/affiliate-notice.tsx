@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { IntentLink } from "./intent-link";
 import { DISCLOSURE_PATH } from "@/engine/articles/disclosure";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -16,7 +16,7 @@ export function AffiliateNotice({ locale, dict }: { locale: Locale; dict: Dictio
       <span className="affiliate-card-pr">{dict.article.affiliatePr}</span>
       <span>
         {dict.article.affiliateNotice}{" "}
-        <Link href={`/${locale}${DISCLOSURE_PATH}`}>{dict.article.affiliateNoticeLink}</Link>
+        <IntentLink href={`/${locale}${DISCLOSURE_PATH}`}>{dict.article.affiliateNoticeLink}</IntentLink>
       </span>
     </p>
   );

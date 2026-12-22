@@ -59,7 +59,6 @@ export default async function CategoryPage({
 
   const itemList = buildItemList(
     articles.map((article) => ({
-      name: article[locale].frontmatter.title,
       url: `${BASE_URL}/${locale}/articles/${article.slug}`,
     })),
   );

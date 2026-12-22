@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { IntentLink } from "@/components/intent-link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/json-ld";
 import { ALL_ARTICLES } from "@/engine/articles";
@@ -49,7 +49,6 @@ export default async function ArticlesIndexPage({
 
   const itemList = buildItemList(
     ALL_ARTICLES.map((article) => ({
-      name: article[locale].frontmatter.title,
       url: `${BASE_URL}/${locale}/articles/${article.slug}`,
     })),
   );
@@ -75,7 +74,7 @@ export default async function ArticlesIndexPage({
           const { frontmatter } = article[locale];
           return (
             <li key={article.slug}>
-              <Link href={`/${locale}/articles/${article.slug}`}>
+              <IntentLink href={`/${locale}/articles/${article.slug}`}>
                 <p className="kicker">
                   <span>{dict.categories[frontmatter.category]}</span>
                   {/* Same disclosure rule as the cards: articles with affiliate links say so (text label). */}
@@ -88,7 +87,7 @@ export default async function ArticlesIndexPage({
                 </p>
                 <h2 className="article-index-title">{frontmatter.title}</h2>
                 <p className="article-index-service">{frontmatter.service}</p>
-              </Link>
+              </IntentLink>
             </li>
           );
         })}

@@ -56,7 +56,6 @@ export default async function TechPage({
 
   const itemList = buildItemList(
     articles.map((article) => ({
-      name: article[locale].frontmatter.title,
       url: `${BASE_URL}/${locale}/articles/${article.slug}`,
     })),
   );

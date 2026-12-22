@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { IntentLink } from "./intent-link";
 import { DISCLOSURE_PATH } from "@/engine/articles/disclosure";
 import { GITHUB_URL } from "@/engine/site";
 import type { Locale } from "@/i18n/config";
@@ -11,7 +11,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
         <p>{dict.footer.disclaimer}</p>
         <p>{dict.footer.trademark}</p>
         <p>
-          <Link href={`/${locale}${DISCLOSURE_PATH}`}>{dict.footer.disclosure}</Link>
+          <IntentLink href={`/${locale}${DISCLOSURE_PATH}`}>{dict.footer.disclosure}</IntentLink>
         </p>
         <p>
           © {new Date().getFullYear()} {dict.meta.siteName} ·{" "}

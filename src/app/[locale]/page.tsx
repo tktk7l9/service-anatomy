@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { IntentLink } from "@/components/intent-link";
 import { notFound } from "next/navigation";
 import { ArticleCard } from "@/components/article-card";
 import { JsonLd } from "@/components/json-ld";
@@ -26,7 +26,7 @@ function renderTagline(tagline: string) {
 
 // The home page shows the latest article plus this many recent ones and links to the full index
 // (/[locale]/articles). Listing every article here made the HTML grow with each batch: each card
-// inlines its HeroArt SVG and the RSC payload repeats it, so "/" reached ~780 KB raw and pushed the
+// inlines its HeroArt SVG (and the RSC payload repeated it then), so "/" reached ~780 KB raw and pushed the
 // LCP text (the hero lead) back on mobile. 12 fills the auto-fill grid evenly at 2, 3 and 4 columns.
 const HOME_RECENT_COUNT = 12;
 
@@ -53,7 +53,6 @@ export default async function HomePage({
   // The ItemList describes what this page shows; the full list lives on the articles index.
   const itemList = buildItemList(
     (featured ? [featured, ...recent] : []).map((article) => ({
-      name: article[locale].frontmatter.title,
       url: `${BASE_URL}/${locale}/articles/${article.slug}`,
     })),
   );
@@ -70,9 +69,9 @@ export default async function HomePage({
           <ul className="tag-list">
             {categories.map((category) => (
               <li key={category}>
-                <Link href={`/${locale}/category/${category}`}>
+                <IntentLink href={`/${locale}/category/${category}`}>
                   {dict.categories[category]}
-                </Link>
+                </IntentLink>
               </li>
             ))}
           </ul>
@@ -94,10 +93,10 @@ export default async function HomePage({
             </>
           )}
           <p className="home-more">
-            <Link href={`/${locale}/articles`}>
+            <IntentLink href={`/${locale}/articles`}>
               {dict.home.viewAll.replace("{count}", String(ALL_ARTICLES.length))}
               <span aria-hidden="true"> →</span>
-            </Link>
+            </IntentLink>
           </p>
         </>
       ) : (

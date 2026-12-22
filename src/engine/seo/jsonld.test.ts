@@ -51,9 +51,12 @@ describe("seo/jsonld", () => {
   });
 
   it("buildItemList", () => {
-    const data = buildItemList([{ name: "A", url: "https://example.com/a" }]) as {
+    const data = buildItemList([{ url: "https://example.com/a" }]) as {
       itemListElement: Record<string, unknown>[];
     };
-    expect(data.itemListElement[0].url).toBe("https://example.com/a");
+    // Position and url only: a name per entry would be counted twice in the HTML size.
+    expect(data.itemListElement).toEqual([
+      { "@type": "ListItem", position: 1, url: "https://example.com/a" },
+    ]);
   });
 });
