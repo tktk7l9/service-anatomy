@@ -125,6 +125,12 @@ sources:
   - label: "Ghostty official: 1.4.0 release notes (2026-10-27)"
     url: "https://ghostty.org/docs/install/release-notes/1-4-0"
     accessedAt: "2026-12-22"
+  - label: "Mitchell Hashimoto: Superlogical (2026-07-29)"
+    url: "https://mitchellh.com/writing/superlogical"
+    accessedAt: "2026-12-22"
+  - label: "Zellij: on Rex being closed source (Aram Drevekenin, 2026-12-08)"
+    url: "https://zellij.dev/news/rex-closed-source/"
+    accessedAt: "2026-12-22"
 ---
 
 Articles about developer tools usually end by reading the pricing page. Ghostty has no pricing page. It has no paid edition, no team plan, and no cloud feature. What it has is source code under the MIT license, a non-profit arrangement that receives donations, and a ledger published one transaction at a time. This article uses only public information to look at what Ghostty builds and how it intends to keep going. We have not evaluated Ghostty hands-on. Every statement here about behavior or speed is a summary of what the official documents say.
@@ -221,10 +227,14 @@ This structure appears to be designed not to create revenue but to close off the
 On sustainability, dependence on the author personally still appears to be large. The author himself describes having himself as the backer as an "abnormally fortunate position" and writes that he envisions a future where Ghostty is supported more equally by a broader community. Judging from the total raised and the $60-per-hour contracts, the current scale of funding is presumably at the level of paying a small number of people for limited hours. Whether the project reaches a state that continues without its author seems likely to depend on how widely donations spread and on whether companies that use libghostty take part financially. The author has said funding goals and a budget will come later; when we checked, we did not find them on the official Financial Support page or in the author's announcement.
 :::
 
+:::fact
+The author now holds another position as well. In an article dated July 29, 2026, Mitchell Hashimoto announced a new company, Superlogical, whose first product would be a terminal multiplexer. The article says that Ghostty's mission, governance, license and roadmap do not change and that there is no intention of ever commercializing it, and explains that the company will build on the same MIT-licensed libghostty that anyone can use and contribute shared improvements upstream. The resulting product is [Rex](/en/articles/rex), released to everyone on December 3: free, but without published source. In an article dated December 8, the author of Zellij pointed out that the person with the final say over libghostty is also a founder of the company that makes Rex, and argued that the nonprofit structure alone cannot prevent the library's direction from leaning toward the company's needs. This is the view of a competitor.
+:::
+
 ## Our Assessment
 
 We scored product 4.5, UX 4.0, tech 4.5, and business 3.5. For product, we credited a clear goal — meeting three criteria at once — and continued releases after 1.0, and deducted for the absence of a Windows app, now with no plan to build one, and a release cadence measured in half-years. For UX, we credited the principle of following each operating system's conventions and defaults that work without configuration, and deducted for the absence of a configuration GUI and of right-to-left text support. We have not tried the app on a real machine, so this score rates the published design principles. For tech, we credited the separation of a shared core from native interfaces and the plan to ship that core as a library, and deducted because libghostty has no tagged version yet.
 
-The 3.5 for business is not a deduction for having no revenue. A structure that cannot be sold, a mechanism under which the author cannot be paid, and a ledger public at the transaction level are a high standard of design for trust. On top of that, we reflected uncertainty about sustainability: funding is concentrated in the author, we could not confirm funding goals or a budget, and the arrangement is less than a year old.
+The 3.5 for business is not a deduction for having no revenue. A structure that cannot be sold, a mechanism under which the author cannot be paid, and a ledger public at the transaction level are a high standard of design for trust. On top of that, we reflected uncertainty about sustainability: funding is concentrated in the author, we could not confirm funding goals or a budget, the arrangement is only about a year old, and the author has started a company that uses libghostty.
 
 A product with no pricing page still has a business design. Ghostty's was to decide first not what to sell, but what to make unsellable.
