@@ -189,6 +189,9 @@ sources:
   - label: "Google Workspace Updates: Bringing the Gemini agent and new admin controls to Google Workspace Business plans（2026-12-16）"
     url: "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
     accessedAt: "2026-12-22"
+  - label: "Google公式ヘルプ: Google Workspaceの生成AIに関するプライバシー ハブ（2026-12-10更新）"
+    url: "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub"
+    accessedAt: "2026-12-22"
 ---
 
 Google Workspaceは、Google LLCが提供する仕事向けのアプリのまとまりだ。独自ドメインのGmail、カレンダー、ドライブ、Meet、ドキュメント、スプレッドシート、スライドに、Geminiのアシスタント、Gemini Notebook、動画のVids、自動化のStudioまでを1つの契約に束ね、ユーザー1人ごとの月額で売る。当サイトは、Workspaceに組み込まれたAIの側を[Gemini](/ja/articles/gemini)で、仕事のドキュメントを扱う別の道具を[Notion](/ja/articles/notion)で解剖した。Workspaceは、一般向けに無料でも提供しているGmailやドライブに、独自ドメイン、管理、保存容量、AIの上限を足して、1席ずつ値段を付ける。独自ドメインの取得は、[お名前.com](/ja/articles/onamae)と[ムームードメイン](/ja/articles/muumuu-domain)の解剖で扱った。本稿は、料金表の作り方、席に含めたAI、紹介者と販売パートナーに開いた窓口、そしてGoogle Cloudの数字の中に置かれた売上を、公開情報だけで解剖する。
@@ -203,6 +206,10 @@ Google Workspaceは、Business（Starter・Standard・Plus）とEnterpriseのエ
 
 :::fact
 料金ページ（2026-10-13確認・ユーザー1人あたりの月額・税別）によれば、年間プランの通常の価格はBusiness Starterが800円、Business Standardが1,600円、Business Plusが2,500円で、Enterpriseは営業担当者への問い合わせになる。管理者ヘルプは、日本円のフレキシブル プランを月額950円・1,900円・3,000円、年間プランを800円・1,600円・2,500円とし、いずれも消費税10%を含まないと注記する。料金ページは、組織内で共有するストレージ プールをユーザー1人あたりStarterで30GB、Standardで2TB、PlusとEnterprise Plusで5TBとし、Meetの参加者の上限を100人・150人・500人・1,000人、会議の長さの上限をどのエディションでも24時間とする。StarterのGeminiは、GmailとVidsのGemini、Geminiアプリの「基本的なアクセス」などで、「各種 Workspace アプリ内の Gemini」の欄は「制限あり」と表示される。Standard以上は、ドキュメント・スプレッドシート・スライド・ドライブ・Meet・ChatのGemini、複雑なタスクに対応するGoogleの最も高性能なAIモデル、Gemini Notebookの「より広いアクセス」を含む。録画とノイズ キャンセリング、予約ページ、ドキュメントとPDFの電子署名はStandardから、Vaultと高度なエンドポイント管理はPlusから使え、データ損失防止（DLP）、コンテキストアウェア アクセス、Enterprise Data Regions、S/MIMEの暗号化はEnterpriseの列に並ぶ。2段階認証プロセスと高度な保護機能プログラムはすべてのエディションに付く。トップページと料金ページは、すべてのプランに14日間の無料試用があるとし、Starter・Standard・Plusは最大300人、Enterpriseはユーザー数の上限も下限もないとする。
+:::
+
+:::fact
+会社の契約で使うと、入力した内容の扱いは個人の[Gemini](/ja/articles/gemini)と変わる。公式のプライバシー ハブ（2026年12月10日更新）は、「Workspaceは、お客様の事前の許可や指示なしに、顧客データをモデルの学習に使用しない」と書き、Geminiアプリのチャットやアップロードしたファイルも、許可がなければ人が確認することはないとする。Geminiアプリの履歴の保存期間は管理者が3、18、36カ月から選び、初期設定は18カ月だ。
 :::
 
 :::pull

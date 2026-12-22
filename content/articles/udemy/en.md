@@ -137,6 +137,9 @@ sources:
   - label: "Have I Been Pwned: Udemy Data Breach (added 2026-04-26)"
     url: "https://haveibeenpwned.com/Breach/Udemy"
     accessedAt: "2026-12-22"
+  - label: "Udemy: GenAI Program Instructor FAQs (updated 2025-10-15)"
+    url: "https://teach.udemy.com/genai-program-faqs/"
+    accessedAt: "2026-12-22"
 ---
 
 Udemy grew into a marketplace where anyone could publish a course and anyone could buy one at a time. Plenty of engineers in Japan have bought a single programming course there. Read the annual report, though, and the main breadwinner has long since changed. What holds Udemy up today is subscriptions: companies paying for every employee seat, and individuals paying a flat fee.
@@ -155,6 +158,10 @@ On December 17, 2025, Udemy agreed to combine with Coursera. According to Course
 
 :::fact
 In Japan, Benesse Corporation has been Udemy's exclusive business partner since 2015. According to Benesse's official page, Udemy provides the platform and courses while Benesse runs initiatives that help university students and working adults build skills and advance their careers through learning. Benesse invested $50 million in February 2020, and a September 2025 press release says learners in Japan passed 2.2 million at the end of June 2025. Udemy's 10-K says 66% of Udemy Business revenue in the Asia Pacific region came through the Benesse partnership.
+:::
+
+:::fact
+For instructors, how generative AI uses their courses is part of the terms. According to the official FAQ for instructors (updated October 15, 2025), courses join the generative AI program automatically unless the instructor opts out during a window offered once a year. New instructors can opt out any time before publishing their first course. The FAQ also mentions that content may be used to train or fine-tune models. Opting out means losing AI-driven exposure and the AI tools for instructors, while courses still appear in search, recommendations and captions.
 :::
 
 :::pull
