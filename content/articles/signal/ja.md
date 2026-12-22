@@ -87,6 +87,12 @@ sources:
   - label: "BleepingComputer: Signal adds security warnings for social engineering, phishing attacks（2026-05-12）"
     url: "https://www.bleepingcomputer.com/news/security/signal-adds-security-warnings-for-social-engineering-phishing-attacks/"
     accessedAt: "2026-12-22"
+  - label: "A Digital Boom: Signalはカナダを離れるのか（2026-12-17）"
+    url: "https://adigitalboom.com/news/is-signal-leaving-canada/"
+    accessedAt: "2026-12-22"
+  - label: "CyberInsider: カナダで法案C-22が成立（2026-12-10）"
+    url: "https://cyberinsider.com/canada-bill-c-22-lawful-access-privacy/"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -166,6 +172,10 @@ Signalの収益の柱は寄付だ。広告もデータ販売も持たない。�
 
 :::fact
 EUでは、児童の性的虐待の画像を見つけるためにメッセージの走査を求める、通称「Chat Control」の議論が続いている。CyberInsiderによれば、Signalは、暗号化された会話を走査させる法律ができれば欧州の市場から離れると表明している。2026年の経過をまとめたWikipediaによれば、事業者が自主的に走査することを認める時限の規則は4月3日にいったん切れ、7月に新しい規則（2026/1881）として復活して、2028年4月3日まで続く。恒久的な法律の交渉は、反対派の元欧州議会議員Patrick Breyer氏のブログによれば、2026年12月8日の夜に合意のないまま終わり、2027年に再開される可能性がある。
+:::
+
+:::fact
+カナダでも同じ問いが現実になった。2026年12月16日、指定した事業者に通信の記録を最長6か月保存させることなどができる法律（法案C-22）が成立した。A Digital Boom（12月17日）によれば、Signalの副社長Udbhav Tiwari氏は6月に下院の委員会で、「頼ってくれる人々を裏切るか、市場を離れるかの選択を迫られたら、私たちは離れる」と述べていた。成立後の新しい声明は見当たらず、事業者の義務を定める部分が始まる日も決まっていない。
 :::
 
 :::guess

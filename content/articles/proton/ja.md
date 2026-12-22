@@ -6,7 +6,7 @@ lead: "Protonの公式ブログには、自社をこう説明するくだりが�
 category: consumer-app
 tags: [privacy, email, vpn, end-to-end-encryption, open-source, security]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://proton.me/"
 # Affiliate link placeholder: the owner must join the Proton Partners Program
@@ -137,6 +137,9 @@ sources:
   - label: "1Password公式: Affiliate program（比較用）"
     url: "https://1password.com/affiliate"
     accessedAt: "2026-09-28"
+  - label: "TechRadar: Proton VPNがカナダの設備投資を停止（2026-12-18）"
+    url: "https://www.techradar.com/vpn/vpn-privacy-security/proton-vpn-halts-canadian-infrastructure-investment-and-warns-of-server-exit-over-bill-c-22"
+    accessedAt: "2026-12-22"
 ---
 
 暗号化メールやVPNは、「中身を見ない」と約束する商売だ。だが無料のメールもVPNも、たいていは広告か、利用者のデータか、投資家のお金で支えられている。Protonはそのどれにも頼らないと公言し、無料プランを配りながら、有料の利用者だけで事業を回している。約束を守る仕組みを、暗号の設計とサーバーの持ち方、そして会社の持ち主にまで埋め込んでいるのが、Protonの特徴だ。
@@ -191,6 +194,10 @@ heise onlineによれば、スイスでは通信監視令（VÜPF）の改正案
 
 :::fact
 その後、改正案を作り直して意見聴取をやり直すよう求める動議が、2025年12月に全州議会、2026年3月に国民議会で可決された。連邦参事会は2026年2月、改正案を取り下げずに、企業への影響の外部評価を経て2回目の意見聴取にかけると決めた（inside-it.ch）。2026年5月のRepublikの報道によれば、一部のIT企業に示された非公開の改訂案では、義務の対象が利用者5,000人から10万人超に引き上げられ、エンドツーエンド暗号化には手を付けないとされた一方、利用者の本人確認と利用データの保存は残っていた。Protonの広報責任者はこの案を「受け入れられない」と述べ、アンディ・イェンCEOは、改正がそのまま施行されれば本社を国外に移すとしたうえで、ドイツとノルウェーのデータセンターにすでに9,000万スイスフランを投資したと語っている。当サイトは2026年12月21日時点で、改正の最終案を確認できていない。
+:::
+
+:::fact
+スイスの外でも、似た問いが出ている。カナダでは2026年12月16日、指定した事業者に通信の記録（IPアドレスや接続時刻など）を最長6か月保存させることができる法律（法案C-22）が成立した。TechRadar（12月18日）によれば、Proton VPNの責任者David Peterson氏は、スイスの手続きを経ない外国の監視命令に従うことは犯罪にあたるとして従わない考えを示し、カナダの設備への投資を止めたと述べた。2022年にインドで行ったように、サーバーを国境の外へ移す可能性も挙げている。
 :::
 
 :::guess

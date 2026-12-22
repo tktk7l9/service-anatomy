@@ -6,7 +6,7 @@ lead: "Surfsharkの料金ページで、Starterの24か月プランの欄には�
 category: consumer-app
 tags: [vpn, privacy, security, subscription]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-22"
 lastVerified: "2026-10-13"
 expires:
   - date: "2026-12-31"
@@ -181,6 +181,12 @@ sources:
   - label: "Surfsharkヘルプセンター: Surfsharkは無料トライアルを提供していますか？"
     url: "https://support.surfshark.com/hc/ja/articles/360026123554-Surfshark%E3%81%AF%E7%84%A1%E6%96%99%E3%83%88%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%AB%E3%82%92%E6%8F%90%E4%BE%9B%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%8B"
     accessedAt: "2026-10-13"
+  - label: "TechRadar: SurfsharkとNordVPNはカナダに残るが撤退の余地も残す（2026-12-21）"
+    url: "https://www.techradar.com/vpn/vpn-privacy-security/surfshark-and-nordvpn-stay-put-in-canada-after-bill-c-22-passes-but-leave-an-exit-on-the-table"
+    accessedAt: "2026-12-22"
+  - label: "CyberInsider: カナダで法案C-22が成立（2026-12-10）"
+    url: "https://cyberinsider.com/canada-bill-c-22-lawful-access-privacy/"
+    accessedAt: "2026-12-22"
 ---
 
 Surfsharkは、通信を暗号化して接続元のIPアドレスを隠すVPNを核に、詐欺対策、アンチウイルス、データ漏洩の通知、別名の個人情報や転送用のメールアドレス、個人情報の削除までを1つのアカウントに束ねたサブスクリプションだ。日本語のサイトとヘルプセンターを持ち、東京に80台のVPNサーバーを置く。VPNを選ぶとき、運営会社がどの国の法律の下にいるかは商品の一部になる（[Proton](/ja/articles/proton)や[MillenVPN](/ja/articles/millenvpn)の解剖も参照）。Surfsharkはノーログのページで、自社の本社を、企業に利用者データの保存や報告を義務づけていないオランダに置いていると説明する。
@@ -224,6 +230,10 @@ SurfsharkのUXは、1つのアカウントに機能を足していく束と、�
 
 :::fact
 利用規約と、2026年10月12日更新のプライバシーポリシーは、訪問先のIPアドレス、閲覧履歴、セッション情報、使用帯域幅、接続のタイムスタンプ、ネットワークトラフィックなど、オンラインの活動の情報を集めないとする。そのうえで、不正利用の防止とVPNの機能のために、サーバーがユーザーID、IPアドレス、VPNサーバーへの接続のタイムスタンプを一時的に保存し、セッション終了後15分以内に自動で削除すると書く。メールアドレスと暗号化されたパスワード、契約と支払いの情報は、サブスクリプションが有効な間と最後のログインから2年間保存される。2023年1月25日の日付の公式ブログ（英語版）は、4大監査法人の1つであるDeloitteがノーログポリシーの順守について独立した保証手続きを行ったと告げ、対象にサーバーの構成、展開のプロセス、VPNサーバーの構成、API、SDN、社員への聞き取りを挙げた。引用されたDeloitteの結論は、英語版では「properly prepared, in all material respects, in accordance with Surfshark’s description of its no-logs policy」、日本語版の訳では「Surfsharkのノーログポリシーの基準に従い適切に運営され」となっている。2025年6月16日の公式ブログは、Deloitteによる2度目の保証として、標準・静的・マルチポートのVPNサーバーの評価などを挙げ、詳しい報告書（ISAE 3000）はSurfsharkのアカウントで読めるとする。トラストセンターは、Cure53の監査（2018年のブラウザ拡張機能、2021年のインフラ、2026年のインフラとDausos）とSecuRingの2025年の2つの評価も並べ、2026年1月23日の公式ブログは、SecuRingのインフラ監査で重大な脆弱性は見つからず、SSL/TLSの設定の改善点1件を直したとする。surfshark.comのrobots.txtは、名前に「Nologs-assurance」「ISAE_3000」「InfrastructureTestReport」を含む3つのPDFへのクロールを禁じており（最後のものはトラストセンターがSecuRingの報告書としてリンクする）、当サイトはこれらのPDFを取得していない。2026年10月13日に確認した透明性レポートの日本語版（4〜6月の件数）は、2026年4月にアムステルダム地方裁判所の令状に応じたが、開示できたのはアカウントの存在の確認と支払い関連の情報だけだったと書いていた。11月2日の7〜9月の版は、政府機関からの問い合わせを23件、令状を0件とする。
+:::
+
+:::fact
+ノーログの約束は、国の法律とぶつかることがある。カナダでは2026年12月16日、指定した事業者に通信の記録を最長6か月保存させることができる法律（法案C-22）が成立した。事業者の義務を定める部分はまだ始まっておらず、細かい規則もこれから決まる。TechRadar（12月21日）によれば、Surfsharkは、カナダの外に拠点があるため利用者へのサービスは変わらないとし、ノーログの方針を守るために離れる必要が出た場合はカナダのサーバーを撤去すると述べた。その決定はまだしていない。
 :::
 
 :::guess

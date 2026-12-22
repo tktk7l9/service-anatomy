@@ -235,6 +235,12 @@ sources:
   - label: "Settlement Insight: the lawsuits against NordVPN and their status (December 2026)"
     url: "https://settlementinsight.com/nordvpn-lawsuit"
     accessedAt: "2026-12-22"
+  - label: "TechRadar: Surfshark and NordVPN stay put in Canada after Bill C-22 passes (2026-12-21)"
+    url: "https://www.techradar.com/vpn/vpn-privacy-security/surfshark-and-nordvpn-stay-put-in-canada-after-bill-c-22-passes-but-leave-an-exit-on-the-table"
+    accessedAt: "2026-12-22"
+  - label: "CyberInsider: Canada passes controversial Bill C-22 (2026-12-10)"
+    url: "https://cyberinsider.com/canada-bill-c-22-lawful-access-privacy/"
+    accessedAt: "2026-12-22"
 ---
 
 NordVPN is a subscription built around a VPN, which encrypts traffic and hides the source IP address, with blocking of malicious sites and malware, data leak monitoring and more added on top. Its operator, Nord Security, began in Lithuania in 2012 and runs the password manager NordPass, the encrypted storage NordLocker, the business product NordLayer and the eSIM Saily in the same family. This anatomy has one limit that should be stated first. On November 2, 2026, apart from robots.txt, our requests for `nordvpn.com` pages were refused by a Cloudflare challenge (`cf-mitigated: challenge`). We did not try to get around it, for example by posing as a browser, and we did not read the pricing page, feature pages, official blog or affiliate page. So this article has no first-term discount prices and no feature comparison by plan. What follows is assembled from the sources we were allowed to fetch: Nord Account's legal pages, the help center, Nord Security's site, GitHub and the Japanese App Store.
@@ -283,6 +289,10 @@ The NordSecurity organization on GitHub (checked 2026-11-02, 62 repositories thr
 
 :::fact
 The NordVPN privacy notice (version of July 20, 2026) says internet activity is not monitored, recorded or stored, and that used bandwidth, traffic logs, IP addresses and browsing information are not stored. It then lists what is processed: last session information used to limit concurrent sessions, deleted automatically within 15 minutes after a session ends, and whether the user used the service in the last 90 days, kept to prevent abuse and dispute unfair chargebacks. It states plainly that dedicated IPs and dedicated servers are linked to the user's email and account information, and that SmartDNS stores the IP address once activated. Apps may collect the device's country or city, operating system, the server and protocol in use and similar data together with an identifier randomly generated on the device, and the privacy label on the Japanese App Store (self-reported by the developer) lists email address and user ID under data linked to the user. Requests for data must go through a process recognized by Panamanian law, such as a mutual legal assistance treaty. On outside review, an announcement of February 18, 2025 reports NordVPN's fifth assurance engagement, commissioned from Deloitte Audit Lithuania. Under ISAE 3000 (Revised), Deloitte had access from November 18 to December 20, 2024 and reviewed the configuration and deployment processes of standard, Double VPN, Onion Over VPN, obfuscated and P2P servers. Earlier assessments took place in 2018, 2020, 2022 and 2023, and the full report is available to users after logging in to Nord Account. As for a past incident, an ESET Ireland article of October 23, 2019 relays NordVPN's account: in March 2018 an insecure remote management system left by a data center provider in Finland was exploited, one of about 3,000 servers was affected, a TLS key that has since expired was exposed, and no user activity logs or credentials were involved. NordVPN's own statement is on nordvpn.com and we could not read it.
+:::
+
+:::fact
+On December 16, 2026, a Canadian law (Bill C-22) took its final step, allowing the government to require designated providers to keep communications records for up to six months. The part that sets out providers' duties is not yet in force, and the detailed rules are still to be written. According to TechRadar (December 21), NordVPN said its service continues as usual because it is not based in Canada, called the powers overbroad, and said it will watch the law's scope and enforcement.
 :::
 
 :::guess

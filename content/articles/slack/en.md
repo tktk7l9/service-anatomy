@@ -6,7 +6,7 @@ lead: "On Slack's Free plan, past conversations you can no longer see are not go
 category: saas
 tags: [business-chat, collaboration, b2b, salesforce, ai-agent, api-platform, hack, vitess]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 expires:
   - date: "2027-01-31"
@@ -175,6 +175,9 @@ sources:
   - label: "Engineering at Slack: Shipyard (2026-07-14)"
     url: "https://slack.engineering/shipyard-how-we-built-slacks-next-generation-ec2-platform/"
     accessedAt: "2026-11-02"
+  - label: "CPI: Slack challenges Microsoft's defense in UK antitrust lawsuit (2026-12-20)"
+    url: "https://www.pymnts.com/cpi-posts/slack-challenges-microsofts-defense-in-uk-antitrust-lawsuit/"
+    accessedAt: "2026-12-22"
 ---
 
 Slack is a business chat that gathers work conversations into channels. Where [Chatwork](/en/articles/chatwork) made it easy to reach people outside your company, Slack built its value on putting conversations in open channels and being able to search them later. That quality of being readable later has now become the product boundary itself. The past you can see for free stops at 90 days. How widely the AI can read differs by plan. How much an outside app can pull out changes by orders of magnitude depending on whether it goes through the Marketplace.
@@ -271,6 +274,10 @@ According to the developer changelog, in 2026 Slack has been adding pieces that 
 
 :::fact
 According to Salesforce's earnings release for the second quarter of fiscal 2027 (May to July 2026), revenue was $11.345 billion, up 11% year on year. Slack's revenue is not disclosed separately. The disclosure categories were revised in the first quarter of fiscal 2027, and Slack now sits within "Agentforce Apps" ($7.193 billion in the second quarter, up 8% in constant currency) alongside Agentforce Sales, Agentforce Service and others. For the quarter, the company said Slack delivered its fastest quarterly Net New Annual Order Value growth since acquisition and that Slackbot users grew over 150% quarter on quarter. Agentforce annual recurring revenue exceeded $1.5 billion, up over 240% year on year, but the definition includes Slackbot and Headless 360 from the second quarter. Agentic Work Units delivered across Agentforce and Slack reached 7.0 billion to date, with 3.2 billion in the second quarter. Full-year revenue guidance at the second quarter was $46.1 billion to $46.4 billion. According to the earnings release for the third quarter (August to October 2026) on December 2, revenue was $11.6 billion, up 13% year on year (including $470 million from the acquired Informatica). The company said Slack new logos grew 41% year on year and that Slackbot passed 2 million monthly active users, up 75% quarter on quarter. Agentic Work Units are now given as 15.2 billion to date "across the Salesforce Platform," with 7.2 billion in the third quarter, and from this quarter they include the Fin and Qualified agents. Full-year revenue guidance was raised to $46.25 billion to $46.40 billion.
+:::
+
+:::fact
+On price, the rival is Teams, which is sold together with Microsoft 365. In April 2026, Slack and Salesforce sued Microsoft for damages at the High Court in London, saying that bundling Teams with Office restricted competition. According to CPI (December 20, 2026), Microsoft answers that Slack's growth slowed because its voice and video conferencing was limited and that the case lacks merit, while Slack, in a filing reported in December, replies that the slowdown came from Microsoft's business practices, not from its own technology. No ruling has been reported yet.
 :::
 
 :::guess

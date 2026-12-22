@@ -62,6 +62,12 @@ sources:
   - label: "Music Business Worldwide: Spotify cuts around 400 jobs (2026-12-09)"
     url: "https://www.musicbusinessworldwide.com/spotify-cuts-around-400-jobs-approximately-5-of-its-global-workforce/"
     accessedAt: "2026-12-22"
+  - label: "TorrentFreak: Anna's Archive loses $322 million Spotify piracy case (2026-04-15)"
+    url: "https://torrentfreak.com/annas-archive-loses-322-million-spotify-piracy-case-without-a-fight/"
+    accessedAt: "2026-12-22"
+  - label: "Music Business Worldwide: Anna's Archive says it is locked out of its servers (2026-12-17)"
+    url: "https://www.musicbusinessworldwide.com/annas-archive-sued-by-spotify-and-the-majors-over-86m-track-scrape-says-it-is-locked-out-of-its-servers-this-will-likely-be-the-end/"
+    accessedAt: "2026-12-22"
 ---
 
 Squads, tribes, chapters, guilds — anyone in the agile world knows these four words. Companies everywhere have tried to copy this organizational model as "the Spotify model." But Spotify itself set the framework aside over a decade ago. Behind the legend, what's still actually running is quieter, and operates at a far larger scale.
@@ -95,6 +101,10 @@ Spotify's UX centers on machine-learning-driven curation, polished to minimize t
 
 :::fact
 Per the official engineering blog, Spotify migrated to Google Cloud Platform in stages starting in 2016 and had retired all four of its self-operated data centers by 2018. Event delivery infrastructure originally depended on an older Kafka version paired with Hadoop, but migrated to Google Cloud Pub/Sub in 2016-2017, fully decommissioning the old system in February 2017. An official blog post from April 2023 describes a shift to "Fleet Management" — automatically applying changes across thousands of repositories at once rather than case by case — citing a Log4j vulnerability fix deployed to 80% of production within 9 hours. The same post notes a single Java runtime upgrade once took eight months and roughly 2,000 semi-automated pull requests. An official incident report from May 2025 states that Spotify uses Envoy Proxy for its networking perimeter, the first software to receive users' traffic.
+:::
+
+:::fact
+The recordings themselves have been taken, too. In December 2025, the shadow library Anna's Archive announced that it had collected audio files for 86 million tracks from Spotify and released some of them. Spotify and the three major labels sued, and according to TorrentFreak, a federal court in New York on April 14, 2026 ordered the operators, who never appeared, to pay $322.2 million. Of that, $300 million is for Spotify: $2,500 for each of 120,000 files whose copy protection was circumvented. According to Music Business Worldwide, the operators posted on December 16 that they had been locked out of their servers and that this would likely be the end. Who they are remains unknown.
 :::
 
 :::guess

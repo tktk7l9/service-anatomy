@@ -96,6 +96,9 @@ sources:
   - label: "Perplexity AI Magazine: Perplexity's Legal Battles in 2026 (a compiled list of the lawsuits; an outlet separate from Perplexity)"
     url: "https://perplexityaimagazine.com/perplexity-hub/perplexity-lawsuits-explained-2026/"
     accessedAt: "2026-12-22"
+  - label: "MediaPost: Amazon's suit against Perplexity goes ahead in part (December 2026)"
+    url: "https://www.mediapost.com/publications/article/419778/"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -157,7 +160,7 @@ Lawsuits have increased since autumn 2025. Among news organizations, Dow Jones, 
 :::
 
 :::fact
-The fight over Comet is becoming a precedent for AI agents in general. In November 2025, Amazon sued, arguing that Comet shopping on Amazon on a user's behalf amounts to unauthorized access, and in March 2026 a federal district court granted a preliminary injunction. On August 4, the Ninth Circuit vacated it. According to Jones Day's commentary, the court held that on the current record it is the user, not Perplexity, who "accesses" Amazon's computers. The ruling is limited to the current record, and the case continues. Separately, two Comet users filed a proposed class action in federal court in San Francisco, alleging that URLs were sent to the company even when sharing of browsing history was turned off (Malwarebytes, 2026-12-02).
+The fight over Comet is becoming a precedent for AI agents in general. In November 2025, Amazon sued, arguing that Comet shopping on Amazon on a user's behalf amounts to unauthorized access, and in March 2026 a federal district court granted a preliminary injunction. On August 4, the Ninth Circuit vacated it. According to Jones Day's commentary, the court held that on the current record it is the user, not Perplexity, who "accesses" Amazon's computers. The ruling is limited to the current record, and the case continues. According to MediaPost, Amazon reworked its claims, and in December the district court dismissed some over the desktop version of Comet while letting Amazon pursue the claim that the iOS version connected to Amazon directly from Perplexity's servers. Perplexity says it turned that feature off in May. Separately, two Comet users filed a proposed class action in federal court in San Francisco, alleging that URLs were sent to the company even when sharing of browsing history was turned off (Malwarebytes, 2026-12-02).
 :::
 
 :::guess

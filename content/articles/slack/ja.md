@@ -6,7 +6,7 @@ lead: "Slackのフリープランで見えなくなった過去の会話は、�
 category: saas
 tags: [business-chat, collaboration, b2b, salesforce, ai-agent, api-platform, hack, vitess]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 expires:
   - date: "2027-01-31"
@@ -175,6 +175,9 @@ sources:
   - label: "Engineering at Slack: Shipyard（2026-07-14）"
     url: "https://slack.engineering/shipyard-how-we-built-slacks-next-generation-ec2-platform/"
     accessedAt: "2026-11-02"
+  - label: "CPI: SlackがMicrosoftの反論に再反論、英国の独占禁止訴訟（2026-12-20）"
+    url: "https://www.pymnts.com/cpi-posts/slack-challenges-microsofts-defense-in-uk-antitrust-lawsuit/"
+    accessedAt: "2026-12-22"
 ---
 
 Slackは、チャンネルを単位に仕事の会話を集めるビジネスチャットだ。[Chatwork](/ja/articles/chatwork)が社外の人とすぐ話せることを入口にしたのに対し、Slackは会話を公開のチャンネルに置いて後から検索できることを価値にしてきた。その「後から読める」という性質は今、そのまま商品の境界線になっている。無料で見える過去は90日まで。AIが読める幅はプランごとに違う。外部アプリが取り出せる量は、Marketplaceを通るかどうかで桁が変わる。
@@ -271,6 +274,10 @@ Slackの開発者向け変更履歴（2025-05-29）によれば、Marketplaceの
 
 :::fact
 Salesforceの2027年度第2四半期（2026年5〜7月）の決算プレスリリースによれば、売上高は113億4,500万ドルで前年同期比11%増。Slackの売上は単独で開示されていない。2027年度第1四半期に開示区分が改められ、SlackはAgentforce Sales、Agentforce Serviceなどと同じ「Agentforce Apps」（第2四半期71億9,300万ドル、為替一定で8%増）に含まれる。同社はこの四半期について、Slackの正味新規年間受注額（NNAOV）の伸びが買収以来で最も速く、Slackbotの利用者が前四半期比で150%超増えたと説明した。Agentforceの年間経常収益（ARR）は15億ドル超で前年同期比240%超増だが、第2四半期からSlackbotとHeadless 360を含む定義になっている。AgentforceとSlack全体で提供したAgentic Work Unitsは累計70億、第2四半期に32億。第2四半期時点の通期の売上高予想は461億〜464億ドルだった。12月2日の第3四半期（2026年8〜10月）の決算プレスリリースによれば、売上高は116億ドルで前年同期比13%増（買収したInformaticaの4億7,000万ドルを含む）。同社は、Slackの新規顧客数が前年同期比41%増え、Slackbotの月間アクティブユーザーが200万を超えて前四半期比75%増えたと説明した。Agentic Work Unitsは「Salesforce Platform全体」で累計152億、第3四半期に72億とされ、この四半期からFinとQualifiedのエージェントの分も含む。通期の売上高予想は462億5,000万〜464億ドルに引き上げられた。
+:::
+
+:::fact
+値段の競争相手は、Microsoft 365と組み合わせて売られるTeamsだ。SlackとSalesforceは2026年4月、TeamsとOfficeの抱き合わせで競争を妨げられたとして、Microsoftに損害賠償を求める訴えをロンドンの高等法院に起こした。CPI（2026年12月20日）によれば、Microsoftは、Slackの伸びが鈍ったのは音声とビデオ会議の機能が限られていたためで、訴えに根拠はないと反論し、Slackは12月に伝えられた書面で、伸びの鈍化は技術ではなくMicrosoftの売り方によるものだと再反論した。裁判所の判断はまだ伝えられていない。
 :::
 
 :::guess

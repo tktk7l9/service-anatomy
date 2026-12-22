@@ -135,6 +135,9 @@ sources:
   - label: "Hostinger blog: Hostinger deploys protections against php2shell PHP vulnerabilities (2026-10, updated 10-23)"
     url: "https://www.hostinger.com/blog/protecting-php2shell/"
     accessedAt: "2026-12-22"
+  - label: "Hostinger: Unauthorized access to our Phoenix server (November 2026 incident report)"
+    url: "https://www.hostinger.com/blog/phoenix-server-incident-2026/"
+    accessedAt: "2026-12-22"
 ---
 
 Hostinger is still little known in Japan. Worldwide, though, it had 4.6 million customers and €275.4 million in revenue in 2025, and it has grown by more than 50% for four consecutive years. What it sells is web hosting for a few hundred yen a month, plus an AI site builder and an agent stacked on top. Behind the bargain-looking price sits a design that collects cash first, pays referrers generously, and recoups on renewal.
@@ -184,6 +187,10 @@ The support AI has also moved in stages. In May 2025, Kodee for VPS began handli
 
 :::fact
 According to the official blog post of 2019-08-25 (updated 2019-11-25), on August 23 an unauthorized party obtained an authorization token and used it to escalate privileges to the company's internal RESTful API server. The API database held the usernames, email addresses, hashed passwords, first names, and IP addresses of about 14 million customers. The company said financial data was unaffected because it never stores payment card or other sensitive financial data on its servers, and that customer websites and data remained untouched; it reset the passwords of all customers. The November update lists code rewrites, a dedicated security team, auto-rotating credentials, two-factor authentication, and a database restructuring that isolates sensitive data.
+:::
+
+:::fact
+There was another intrusion in November 2026. According to Hostinger's own report, on November 5 an attacker came in through a vulnerable CMS on a customer's site, used an unknown flaw in LiteSpeed Web Server to break out of the account's isolation, and gained administrator rights on one shared server in Phoenix. On about 400 accounts, the attacker ran code or read credentials, including database credentials and access tokens. Hostinger noticed on the 9th, cut off the access, moved the accounts to other servers, restored affected sites from backups made before the attack, emailed the customers concerned and notified the authority. It says it found no evidence that its own management, backup or login systems were compromised. LiteSpeed's fix (6.3.7 Build 9) came out on the 10th and was on every shared server the same day.
 :::
 
 :::guess

@@ -87,6 +87,12 @@ sources:
   - label: "BleepingComputer: Signal adds security warnings for social engineering, phishing attacks (2026-05-12)"
     url: "https://www.bleepingcomputer.com/news/security/signal-adds-security-warnings-for-social-engineering-phishing-attacks/"
     accessedAt: "2026-12-22"
+  - label: "A Digital Boom: Is Signal leaving Canada? (2026-12-17)"
+    url: "https://adigitalboom.com/news/is-signal-leaving-canada/"
+    accessedAt: "2026-12-22"
+  - label: "CyberInsider: Canada passes controversial Bill C-22 (2026-12-10)"
+    url: "https://cyberinsider.com/canada-bill-c-22-lawful-access-privacy/"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -166,6 +172,10 @@ Publishing the entire cost structure is itself, arguably, the sales activity of 
 
 :::fact
 In the EU, debate continues over what is commonly called "Chat Control," proposals to have messages scanned in order to find images of child sexual abuse. According to CyberInsider, Signal has said it will leave the European market if a law forces encrypted conversations to be scanned. According to Wikipedia's account of 2026, the temporary rule that lets providers scan voluntarily lapsed on April 3, returned in July as a new regulation (2026/1881), and runs until April 3, 2028. Negotiations on a permanent law ended without agreement on the night of December 8, 2026, according to the blog of Patrick Breyer, a former member of the European Parliament who opposes it, and may resume in 2027.
+:::
+
+:::fact
+The same question has become real in Canada. On December 16, 2026, a law (Bill C-22) took its final step there, allowing the government, among other things, to require designated providers to keep communications records for up to six months. According to A Digital Boom (December 17), Signal vice-president Udbhav Tiwari had told a House of Commons committee in June: "If we are ever forced to choose between betraying the people who rely on us and leaving a market, we will leave." The site found no new statement since the law passed, and there is no start date yet for the part that sets out providers' duties.
 :::
 
 :::guess

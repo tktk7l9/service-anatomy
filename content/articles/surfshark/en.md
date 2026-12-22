@@ -6,7 +6,7 @@ lead: "On Surfshark's pricing page, the Starter 24-month plan carries a \"+3 EXT
 category: consumer-app
 tags: [vpn, privacy, security, subscription]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-22"
 lastVerified: "2026-10-13"
 expires:
   - date: "2026-12-31"
@@ -181,6 +181,12 @@ sources:
   - label: "Surfshark Help Center: Does Surfshark offer a free trial? (Japanese)"
     url: "https://support.surfshark.com/hc/ja/articles/360026123554-Surfshark%E3%81%AF%E7%84%A1%E6%96%99%E3%83%88%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%AB%E3%82%92%E6%8F%90%E4%BE%9B%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%8B"
     accessedAt: "2026-10-13"
+  - label: "TechRadar: Surfshark and NordVPN stay put in Canada after Bill C-22 passes (2026-12-21)"
+    url: "https://www.techradar.com/vpn/vpn-privacy-security/surfshark-and-nordvpn-stay-put-in-canada-after-bill-c-22-passes-but-leave-an-exit-on-the-table"
+    accessedAt: "2026-12-22"
+  - label: "CyberInsider: Canada passes controversial Bill C-22 (2026-12-10)"
+    url: "https://cyberinsider.com/canada-bill-c-22-lawful-access-privacy/"
+    accessedAt: "2026-12-22"
 ---
 
 Surfshark is a subscription built around a VPN, which encrypts traffic and hides the user's IP address, that bundles scam protection, antivirus, data leak notifications, alternative identities and forwarding email addresses, and personal data removal into one account. It has a Japanese-language site and help center and runs 80 VPN servers in Tokyo. When choosing a VPN, which country's laws the operator works under is itself part of the product (see also the [Proton](/en/articles/proton) and [MillenVPN](/en/articles/millenvpn) dissections). On its no-logs page, Surfshark says its headquarters are in the Netherlands, a country that does not require companies to store or report user data.
@@ -224,6 +230,10 @@ According to the protocols page (checked 2026-10-13), Surfshark offers Dausos, W
 
 :::fact
 The terms of service and the privacy policy (the latter updated October 12, 2026) say Surfshark does not collect information about online activity such as visited IP addresses, browsing history, session information, used bandwidth, connection time stamps or network traffic. They add that, to prevent abuse and keep the VPN working, servers temporarily store the user ID, IP address and time stamps of connections to a VPN server, and that this information is automatically deleted within 15 minutes after the session ends. The email address, encrypted password and subscription and payment details are kept while the subscription is active and for two years after the last login. A blog post dated January 25, 2023 (English version) announced that Deloitte, one of the Big Four auditing firms, had performed independent assurance procedures on compliance with the no-logs policy, covering server configuration, the deployment process, VPN server configuration, APIs, SDN and interviews with employees. The Deloitte conclusion it quotes reads "properly prepared, in all material respects, in accordance with Surfshark’s description of its no-logs policy" in English, while the Japanese version translates it as 「Surfsharkのノーログポリシーの基準に従い適切に運営され」 (properly operated in accordance with the standards of Surfshark's no-logs policy). A post on June 16, 2025 described a second assurance by Deloitte, including an assessment of standard, static and multiport VPN servers, and said the detailed report (ISAE 3000) is available in the Surfshark account. The Trust Center also lists audits by Cure53 (browser extensions in 2018, infrastructure in 2021, infrastructure and Dausos in 2026) and two assessments by SecuRing in 2025, and a blog post on January 23, 2026 said SecuRing's infrastructure audit found no critical vulnerabilities and that one SSL/TLS configuration improvement was resolved. The robots.txt of surfshark.com disallows crawling of three PDFs whose names contain "Nologs-assurance," "ISAE_3000" and "InfrastructureTestReport" (the Trust Center links the last as SecuRing's report), and this site did not fetch them. The Japanese version of the transparency report checked on October 13, 2026 (April to June figures) said that in April 2026 Surfshark complied with a warrant issued by the Amsterdam District Court, and that the only information it could disclose was confirmation that an account existed and payment-related information. The July to September version checked on November 2 lists 23 government inquiries and 0 warrants.
+:::
+
+:::fact
+A no-logs promise can collide with national law. On December 16, 2026, a Canadian law (Bill C-22) took its final step, allowing the government to require designated providers to keep communications records for up to six months. The part that sets out providers' duties is not yet in force, and the detailed rules are still to be written. According to TechRadar (December 21), Surfshark said its service to users will not change because it is based outside Canada, and that it would remove its Canadian servers if leaving became necessary to uphold its no-logs policy. It has not made that decision.
 :::
 
 :::guess

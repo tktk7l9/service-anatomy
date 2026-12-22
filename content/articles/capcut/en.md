@@ -6,7 +6,7 @@ lead: "A video made in CapCut doesn't necessarily end up on TikTok. The same vid
 category: consumer-app
 tags: [video-editing, mobile-app, ai-tools, bytedance, creator-tools]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.capcut.com/"
 vendor: "ByteDance Ltd."
@@ -73,6 +73,9 @@ sources:
   - label: "South China Morning Post: CapCut's ChatGPT plugin goes live (2026-12-01)"
     url: "https://www.scmp.com/tech/article/3376451/bytedances-capcut-lands-chatgpt-chinese-ai-firms-press-advantage-video"
     accessedAt: "2026-12-21"
+  - label: "Our-time (Japan): CapCut Pro prices and how it differs from the free version (checked 2026-11-05, in Japanese)"
+    url: "https://our-time.jp/posts/capcut_pro"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -120,6 +123,10 @@ CapCut's revenue rests on a two-tier structure: consumer freemium, with monetiza
 
 :::fact
 Per aggregated Wikipedia reporting, CapCut runs a freemium model — a free tier alongside a paid Pro tier that includes cloud storage and advanced features. For businesses and marketers, a separate service, Pippit, is built on CapCut's technology and positioned on its official site as a video/image generation tool for product marketing, advertising, and e-commerce. A July 2023 class-action lawsuit alleged the app collected biometric and location data without consent; most claims were reported dismissed in September 2025. In January 2025, the app was temporarily suspended in the US alongside TikTok, and restored within the same month. On pricing, CapCut's official help page (dated April 8, 2026) describes an upgraded Pro plan (AI credits raised from 550 to 1,200, cloud storage from 100GB to 1TB) and a new, cheaper Standard plan. The help page gives no prices, saying they vary by region and platform. A Newsweek report (February 17, 2026) says the annual Pro price went from about $77 to $179.99.
+:::
+
+:::fact
+What a paid plan costs depends on where it is bought. According to a check by the Japanese site Our-time on November 5, 2026, Pro was ¥2,180 a month and Standard ¥1,080 a month in Japan's App Store. The reference prices on the official pricing page are in dollars: Pro at $19.99 a month or $179.99 a year, and Ultra above it at $79 a month or $900 a year. Pro includes 4K 60fps export on the desktop, exporting Pro assets without a watermark, 1,200 credits a month for AI generation and 1 TB of cloud storage. The cloud storage newly given to free users has been reduced to 0 GB.
 :::
 
 :::guess

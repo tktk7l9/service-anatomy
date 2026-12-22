@@ -6,7 +6,7 @@ lead: "\"Up to 3 GB for ¥968, unlimited data past 20 GB for ¥3,168.\" Rakuten 
 category: consumer-app
 tags: [telecom, subscription, family, open-ran, cdn]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://network.mobile.rakuten.co.jp/"
 # Affiliate link placeholder: the owner must join Moshimo Affiliate (https://af.moshimo.com/)
@@ -108,6 +108,12 @@ sources:
   - label: "jetstream: Rakuten Mobile Q3 FY2026 results (Japanese)"
     url: "https://jetstream.blog/?p=229159"
     accessedAt: "2026-12-21"
+  - label: "INTERNET Watch: Communications ministry issues guidance to Rakuten Mobile (2025-08-19, in Japanese)"
+    url: "https://internet.watch.impress.co.jp/docs/news/2040240.html"
+    accessedAt: "2026-12-22"
+  - label: "Security NEXT: Administrative guidance for Rakuten Mobile (2025-08-22, in Japanese)"
+    url: "https://www.security-next.com/173662"
+    accessedAt: "2026-12-22"
 ---
 
 Rakuten Mobile is the fourth mobile carrier in Japan, launched by Rakuten Group in 2019. Its pricing is close to a single pay-for-what-you-use plan, and even unlimited data stays in the ¥3,000 range per month. Judging the company by its price list alone, though, misses half the picture. The earnings materials count the uplift in group sales that subscribers generate on Rakuten Ichiba and other services in the mobile business's revenue per line (ARPU).
@@ -154,6 +160,10 @@ The February 12, 2019 press release from Rakuten Mobile Network (now Rakuten Mob
 
 :::fact
 According to Rakuten Group's Q2 FY2026 earnings presentation, Rakuten Mobile's network-related capital spending was ¥39.3 billion in the second quarter, and the FY2026 plan of ¥200 billion is unchanged. It has brought pre-construction work such as site negotiations in-house and says about 90% of the pre-construction work toward its 2026 target for new transmitting sites is done. 5G has been built at 25 of the 30 stations on the JR Yamanote Line, with the remaining five planned within 2026. For satellite communications, it aims to start a commercial service using the satellites of U.S.-based AST SpaceMobile from Q4 2026. Since then, according to a press release on November 9, 2026, Rakuten Group (51%) and AST SpaceMobile's Japanese subsidiary (49%) agreed to set up a new company, "Rakuten AST." With up to ¥148 billion over about three years from the Ministry of Internal Affairs and Communications' J-LEO program, it aims to build a satellite network and start domestic operation within a project period ending in March 2029. Separately, Rakuten Mobile plans to begin testing direct satellite-to-phone service in a commercial environment within 2026.
+:::
+
+:::fact
+It has also been reprimanded over account security. According to INTERNET Watch and Security NEXT, from November 2023 to February 2025 a group of juveniles logged in to the my Rakuten Mobile portal with IDs and passwords obtained by unknown means and took out eSIM lines while posing as the account holders. Information on at least 4,609 people and 7,002 lines was taken, and the numbers they had called or exchanged SMS with could be viewed. Rakuten Mobile says the login details did not leak from inside the company. It learned of the case on February 27, 2025 but reported it to the communications ministry only on June 17. On August 19 the ministry issued administrative guidance over the leak of communications secrets and the late report, asking for a fundamental review of its controls and for quarterly reports for a year after January 2026.
 :::
 
 :::guess
