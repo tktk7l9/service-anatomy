@@ -29,16 +29,16 @@ function pageProblems(file, html) {
   const pathname = file.replace(/(?:index)?\.html$/, "");
 
   // The CSP (src/lib/csp.ts) blocks inline scripts and styles. ld+json is data, not a script.
-  for (const [tag] of html.matchAll(/<script\b[^>]*>/g)) {
+  for (const [tag] of html.matchAll(/<script\b[^>]*>/gi)) {
     if (!/\ssrc="/.test(tag) && !tag.includes('type="application/ld+json"')) found.push(`inline script: ${tag}`);
   }
-  if (/<style\b/.test(html)) found.push("inline <style>");
-  if (/<[a-z][^<>]*\sstyle=/.test(html)) found.push("style attribute");
-  if (/<[a-z][^<>]*\son[a-z]+=/.test(html)) found.push("inline event handler");
+  if (/<style\b/i.test(html)) found.push("inline <style>");
+  if (/<[a-z][^<>]*\sstyle=/i.test(html)) found.push("style attribute");
+  if (/<[a-z][^<>]*\son[a-z]+=/i.test(html)) found.push("inline event handler");
 
   // The CSP allows external images only from the origins listed for the page.
   const allowed = imageOrigins[pathname.replace(/^\/(?:ja|en)(?=\/)/, "")] ?? [];
-  for (const [, src] of html.matchAll(/<img\b[^>]*?\ssrc="(https?:[^"]+)"/g)) {
+  for (const [, src] of html.matchAll(/<img\b[^>]*?\ssrc="(https?:[^"]+)"/gi)) {
     const { origin } = new URL(src);
     if (!allowed.includes(origin)) found.push(`image blocked by the CSP: ${origin}`);
   }
