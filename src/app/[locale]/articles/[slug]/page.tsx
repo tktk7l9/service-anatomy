@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { IntentLink } from "@/components/intent-link";
 import { notFound } from "next/navigation";
+import { AiTrainingBox } from "@/components/ai-training";
 import { ArticleBody } from "@/components/article-body";
 import { ArticleCard } from "@/components/article-card";
 import { HeroArt } from "@/components/hero-art";
@@ -173,6 +174,14 @@ export default async function ArticlePage({
         <Toc entries={toc} label={dict.article.toc} />
         <div>
           <ArticleBody html={html} frontmatter={frontmatter} locale={locale} dict={dict} />
+
+          {frontmatter.aiTraining && (
+            <AiTrainingBox
+              sides={[{ service: frontmatter.service, training: frontmatter.aiTraining }]}
+              locale={locale}
+              dict={dict}
+            />
+          )}
 
           {ogCard && (
             <LinkCard card={ogCard} service={frontmatter.service} label={dict.article.visitService} />

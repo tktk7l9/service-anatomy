@@ -116,6 +116,15 @@ sources:
   - label: "Is It Training on Me?: ChatGPT（2026-12-20確認、OpenAIのヘルプを引用）"
     url: "https://isittrainingonme.com/app/openai/"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Free・Plus・Pro"
+      use: on
+    - name: "Business・Enterprise・Edu"
+      use: off
+  note: "設定の「データ コントロール」にある「すべての人のためにモデルを改善する」をオフにすると、その後の会話は使われない。評価ボタンで送った内容は使われることがある。"
+  sourceUrls:
+    - "https://isittrainingonme.com/app/openai/"
 ---
 
 ## サービス解説

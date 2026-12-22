@@ -101,6 +101,16 @@ sources:
   - label: "Is It Training on Me?: Claude (checked 2026-12-13)"
     url: "https://isittrainingonme.com/app/anthropic/"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Free, Pro, Max (including Claude Code)"
+      use: on
+    - name: "Claude for Work, API"
+      use: none
+  note: "Turn off \"Help Improve our AI models\" under Privacy and new conversations are not used. Incognito chats are never used. Conversations flagged for safety review are an exception."
+  sourceUrls:
+    - "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings"
+    - "https://isittrainingonme.com/app/anthropic/"
 ---
 
 ## Service overview

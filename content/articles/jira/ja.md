@@ -125,6 +125,15 @@ sources:
   - label: "Atlassian公式: Data contribution FAQs（AIの改善に使うデータの範囲と初期設定）"
     url: "https://www.atlassian.com/trust/ai/data-contribution/faqs"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Free・Standard"
+      use: on
+    - name: "Premium・Enterprise"
+      use: off
+  note: "課題の題名や説明などの中身は、組織の管理者がどのプランでもオフにできる。ストーリーポイントの数などのメタデータは、Enterprise以外では止められない。"
+  sourceUrls:
+    - "https://www.atlassian.com/trust/ai/data-contribution/faqs"
 ---
 
 Jiraは、ソフトウェア開発チームが課題（チケット）を起票し、決めたワークフローに沿って進め、ボードやバックログで見渡すための課題管理ツールだ。2002年にAtlassianの最初の製品として公開され、24年かけて開発チームの定番になった。当サイトの[Linear](/ja/articles/linear)の解剖で、速さの比較相手として最初に名前が挙がるのもJiraだ。2026年のJiraは、自社運用版の終了、基盤の作り直し、AIの値付けという3つの切り替えを同時に進めている。

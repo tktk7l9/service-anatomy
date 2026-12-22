@@ -142,6 +142,15 @@ sources:
   - label: "Lovable公式ドキュメント: AIの学習への利用とオプトアウト（2026-09-09から）"
     url: "https://docs.lovable.dev/features/business/data-opt-out"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Free・Pro"
+      use: on
+    - name: "Business・Enterprise"
+      use: none
+  note: "アカウント設定の「AI model training」でオフにできる。それまでに作られた学習用のデータやモデルからは取り消されない。"
+  sourceUrls:
+    - "https://docs.lovable.dev/features/business/data-opt-out"
 ---
 
 ## サービス解説

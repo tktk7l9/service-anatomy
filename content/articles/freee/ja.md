@@ -119,6 +119,14 @@ sources:
   - label: "freee公式: freee Agent Hub・freee AIアシスタント利用特約（2027-01-12から適用）"
     url: "https://www.freee.co.jp/terms/ai/"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "freee AIアシスタント"
+      use: unstated
+  note: "利用特約は、入出力のデータを品質の評価や改善、新しい機能の開発に使うと定めるが、モデルの学習に使うかは名指しで書いていない。2027年1月12日から新しい特約が適用される。"
+  sourceUrls:
+    - "https://www.freee.co.jp/terms/ai-assistant/"
+    - "https://www.freee.co.jp/terms/ai/"
 ---
 
 freeeは、確定申告の季節とともに大きくなってきた会社だ。その会社が2026年、決算資料の見出しに「AIに選ばれるSaaS」と書いた。人が画面で帳簿をつける道具から、AIエージェントが代わりに帳簿をつける先の「記録の置き場」へ。日本のクラウド会計の代表格が、自分の役割を書き換えようとしている。

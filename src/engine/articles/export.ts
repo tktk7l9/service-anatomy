@@ -1,4 +1,5 @@
 import { locales, type Localized } from "@/i18n/config";
+import type { AiTrainingUse } from "./ai-training";
 import type { Article } from "./load";
 import type { Confidence, Scores } from "./schema";
 import type { CategoryId } from "./taxonomy";
@@ -21,6 +22,13 @@ export interface AnatomySource {
   accessedAt: string;
 }
 
+/** Whether user content trains AI. The values of `use` are described in ai-training.ts. */
+export interface AnatomyAiTraining {
+  plans: { name: Localized<string>; use: AiTrainingUse }[];
+  note: Localized<string>;
+  sourceUrls: string[];
+}
+
 export interface AnatomyArticle {
   slug: string;
   url: Localized<string>;
@@ -38,6 +46,7 @@ export interface AnatomyArticle {
   scores: Scores;
   techStack: AnatomyTechEntry[];
   sources: AnatomySource[];
+  aiTraining?: AnatomyAiTraining;
 }
 
 export interface AnatomyExport {
@@ -54,8 +63,22 @@ function localized(article: Article, pick: (file: Article["ja"]) => string): Loc
   ) as Localized<string>;
 }
 
+function exportAiTraining(article: Article): AnatomyAiTraining | undefined {
+  const ja = article.ja.frontmatter.aiTraining;
+  const en = article.en.frontmatter.aiTraining;
+  if (!ja || !en) {
+    return undefined;
+  }
+  return {
+    plans: ja.plans.map((plan, i) => ({ name: { ja: plan.name, en: en.plans[i].name }, use: plan.use })),
+    note: { ja: ja.note, en: en.note },
+    sourceUrls: ja.sourceUrls,
+  };
+}
+
 function exportArticle(article: Article, baseUrl: string): AnatomyArticle {
   const ja = article.ja.frontmatter;
+  const aiTraining = exportAiTraining(article);
   return {
     slug: article.slug,
     url: Object.fromEntries(
@@ -85,6 +108,7 @@ function exportArticle(article: Article, baseUrl: string): AnatomyArticle {
       url: source.url,
       accessedAt: source.accessedAt,
     })),
+    ...(aiTraining && { aiTraining }),
   };
 }
 

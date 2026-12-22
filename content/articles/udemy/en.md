@@ -140,6 +140,13 @@ sources:
   - label: "Udemy: GenAI Program Instructor FAQs (updated 2025-10-15)"
     url: "https://teach.udemy.com/genai-program-faqs/"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Instructors' courses"
+      use: on
+  note: "Instructors can leave the generative AI program during a window offered once a year. New instructors can leave any time before publishing their first course."
+  sourceUrls:
+    - "https://teach.udemy.com/genai-program-faqs/"
 ---
 
 Udemy grew into a marketplace where anyone could publish a course and anyone could buy one at a time. Plenty of engineers in Japan have bought a single programming course there. Read the annual report, though, and the main breadwinner has long since changed. What holds Udemy up today is subscriptions: companies paying for every employee seat, and individuals paying a flat fee.

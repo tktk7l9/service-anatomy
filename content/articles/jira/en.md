@@ -125,6 +125,15 @@ sources:
   - label: "Atlassian: Data contribution FAQs (what is used to improve its AI, and the defaults)"
     url: "https://www.atlassian.com/trust/ai/data-contribution/faqs"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Free, Standard"
+      use: on
+    - name: "Premium, Enterprise"
+      use: off
+  note: "An organization admin can turn off the use of content such as titles and descriptions on any plan. Metadata, such as story point counts, can be switched off only on Enterprise."
+  sourceUrls:
+    - "https://www.atlassian.com/trust/ai/data-contribution/faqs"
 ---
 
 Jira is an issue tracker where software teams file issues (tickets), move them through a workflow they define, and keep track of them on boards and backlogs. Atlassian launched it as its first product in 2002, and over 24 years it became a staple of development teams. In this site's dissection of [Linear](/en/articles/linear), Jira is also the first name that comes up as the benchmark for slowness. In 2026, Jira is going through three switches at once: ending its self-managed edition, rebuilding its platform, and pricing AI.

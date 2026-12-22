@@ -148,6 +148,21 @@ sources:
   - label: "Venpo: ReplitがProの「学習に使わない」約束をやめた（2026-09-09）"
     url: "https://venpo.com/blog/replit-dropped-its-no-training-promise-for-pro-customers"
     accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: Replitの学習の止め方（2026-12-13確認）"
+    url: "https://isittrainingonme.com/app/replit/opt-out/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Starter・Core"
+      use: always
+    - name: "Pro"
+      use: on
+    - name: "Enterprise"
+      use: none
+  note: "Proは設定の「Model Improvement」でオフにでき、その後の内容が外れる。StarterとCoreには止める設定がなく、断るにはProに上げる必要がある。"
+  sourceUrls:
+    - "https://docs.replit.com/legal-and-security-info/model-improvement"
+    - "https://isittrainingonme.com/app/replit/opt-out/"
 ---
 
 ReplitはAIの会社になる前に、9年間ブラウザで動く開発環境の会社だった。その9年間の資産——誰のパソコンにも頼らず、クラウドの中でコードを書き、動かし、公開する仕組み——が、AIエージェントにアプリを丸ごと作らせる時代になって、急に意味を持った。エージェントが自由に手を動かせる場所と、失敗したときに戻せる仕組みを、もともと自分で持っていたからだ。
@@ -177,7 +192,7 @@ Replitの強みは、何もかもを自分のクラウドの中に置くこと�
 :::
 
 :::fact
-書いたコードやプロンプトがAIの学習に使われるかどうかは、プランで分かれる。公式ドキュメント（2026年12月22日確認）によれば、Replitは利用者のプロンプト、指示、生成された応答などを自社のモデルとAI機能の開発に使い、Proの利用者は設定の「Model Improvement」をオフにすれば、その後の内容を外せる。Enterpriseの内容は学習に使わない。契約書の変更を追うVenpoによれば、Proも以前は「学習に使わない」と約束する契約だったが、2026年9月上旬にProとEnterpriseの契約が分かれ、Proからはその約束がなくなった。
+書いたコードやプロンプトがAIの学習に使われるかどうかは、プランで分かれる。公式ドキュメント（2026年12月22日確認）によれば、Replitは利用者のプロンプト、指示、生成された応答などを自社のモデルとAI機能の開発に使い、Proの利用者は設定の「Model Improvement」をオフにすれば、その後の内容を外せる。Enterpriseの内容は学習に使わない。Is It Training on Me?（2026年12月13日確認）によれば、StarterとCoreには止める設定がなく、断るにはProに上げる必要がある。契約書の変更を追うVenpoによれば、Proも以前は「学習に使わない」と約束する契約だったが、2026年9月上旬にProとEnterpriseの契約が分かれ、Proからはその約束がなくなった。
 :::
 
 :::pull

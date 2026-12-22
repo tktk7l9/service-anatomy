@@ -108,6 +108,14 @@ sources:
   - label: "note Help: FAQ on the AI training compensation program (in Japanese)"
     url: "https://www.help-note.com/hc/ja/articles/44723422427417-note%E3%81%AEAI%E5%AD%A6%E7%BF%92%E5%AF%BE%E4%BE%A1%E9%82%84%E5%85%83%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Text of your articles (paid ones included)"
+      use: on
+  note: "Joining the AI training compensation program is the default, which puts your text among the data offered to AI companies. You can leave for the whole account or per article."
+  sourceUrls:
+    - "https://www.help-note.com/hc/ja/articles/47621851095449--AI%E5%AD%A6%E7%BF%92%E5%AF%BE%E4%BE%A1%E9%82%84%E5%85%83%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-%E3%81%AE%E5%8F%82%E5%8A%A0%E8%A8%AD%E5%AE%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6"
+    - "https://www.help-note.com/hc/ja/articles/44723422427417-note%E3%81%AEAI%E5%AD%A6%E7%BF%92%E5%AF%BE%E4%BE%A1%E9%82%84%E5%85%83%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F"
 ---
 
 note is a media platform where anyone can publish articles for free or for a price. Since 2014, personal diaries, corporate PR and posts from ministries and local governments have sat side by side in the same place. Where [Shizuka na Internet](/en/articles/sizu-me) sells smallness and [Ghost](/en/articles/ghost) sells writers' independence, note has built "a big place with no rankings." And in 2026, that place is becoming somewhere AI reads.

@@ -197,6 +197,14 @@ sources:
   - label: "Unite.AI: OpenAIのDecisions APIが一般提供に（2026-10-22）"
     url: "https://unite.ai/openai-makes-decisions-api-generally-available-with-gpt-6-luna"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "すべて"
+      use: none
+  note: "利用者の入力でモデルを学習・微調整しないと書いている。技術ログや統計などは、契約でサービスの改善に使える。"
+  sourceUrls:
+    - "https://typesafe.ai/legal/privacy-policy"
+    - "https://docs.typesafe.ai/models"
 ---
 
 チャットAIは、人に読ませる文章を返す。プログラムがその答えを使うには、文章を読み解いて、形が合っているかを確かめる必要がある。TypeSafe AIは、この手間を「モデルの側で無くす」ことに賭けた会社だ。同社のモデルは文章を1文字も書かない。返すのは、あらかじめ決めた選択肢のどれか、点数、はい/いいえの確率だけである。

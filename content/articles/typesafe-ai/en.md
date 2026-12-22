@@ -197,6 +197,14 @@ sources:
   - label: "Unite.AI: OpenAI's Decisions API becomes generally available (2026-10-22)"
     url: "https://unite.ai/openai-makes-decisions-api-generally-available-with-gpt-6-luna"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "All"
+      use: none
+  note: "It says user inputs are not used to train or fine-tune models. Under the contract, technical logs and statistics can be used to improve the service."
+  sourceUrls:
+    - "https://typesafe.ai/legal/privacy-policy"
+    - "https://docs.typesafe.ai/models"
 ---
 
 A chat AI returns text meant for a person to read. For a program to use that answer, something has to parse the text and check that it has the right shape. TypeSafe AI is a bet on removing that step on the model's side. Its model does not write a single character of prose. It returns one of the options you defined in advance, a score, or the probability of a yes.

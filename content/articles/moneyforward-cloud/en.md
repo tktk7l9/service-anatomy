@@ -117,6 +117,13 @@ sources:
   - label: "Money Forward Cloud: AI Service Special Terms (revised 2026-07-31, in Japanese)"
     url: "https://biz.moneyforward.com/ai-agreement/"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Data entered into the AI services"
+      use: on
+  note: "You can stop it only where that AI service has an opt-out function. Check each one before you start."
+  sourceUrls:
+    - "https://biz.moneyforward.com/ai-agreement/"
 ---
 
 In Money Forward Cloud's earnings materials, sole proprietors always sit on a small line: ¥3.12B of a ¥47.67B SaaS ARR at the end of May 2026, the latest breakdown available. Yet by headcount of paying customers, they are a block as large as the corporate one. In December 2026, the price for those sole proprietors was reset. We read what Money Forward — long known for its household-budget app — adjusted through the price of its tax-filing software.

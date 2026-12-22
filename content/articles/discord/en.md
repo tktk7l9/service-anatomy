@@ -102,6 +102,14 @@ sources:
   - label: "Pryv: Does Discord Use Your Data for AI?"
     url: "https://www.pryv.ai/guides/does-discord-use-your-data-for-ai"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Messages and other data"
+      use: unstated
+  note: "The policy says data may be used for machine learning such as age estimation, but says nothing about large language models. Use for improvement can be turned off with \"Use Data to Improve Discord.\""
+  sourceUrls:
+    - "https://ppc.land/discords-december-15-policy-names-ad-ids-it-collects-on-sponsored-content/"
+    - "https://www.pryv.ai/guides/does-discord-use-your-data-for-ai"
 ---
 
 Born in 2015 as lightweight voice chat for gaming sessions, Discord somehow became the default "standing hangout" for everything — study groups, OSS projects, fandoms, AI communities. Under the hood it is not a playground for fashionable tech. It is a showcase of pragmatism: don't replace it until it hurts; when it hurts, replace it without hesitation.

@@ -117,6 +117,16 @@ sources:
   - label: "Grok Build (formerly Cursor) help: Privacy and data"
     url: "https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Individuals"
+      use: unstated
+    - name: "Teams"
+      use: off
+  note: "With \"Privacy Mode\" off your code may be used; with it on it is not. Teams start with it on, but the pages we checked do not state the default for individuals, so open the setting and look."
+  sourceUrls:
+    - "https://cursor.com/data-use"
+    - "https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy"
 ---
 
 Building it as a plugin would have shipped months faster. Cursor chose the detour of forking VS Code instead. Like [Linear](/en/articles/linear), the company competes on "developer tool speed"; per its official announcements, recurring revenue passed $100 million in January 2025 and annualized revenue passed $1 billion in November of the same year.

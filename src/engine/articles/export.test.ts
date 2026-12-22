@@ -52,6 +52,32 @@ describe("articles/export", () => {
     expect(JSON.stringify(exported)).not.toContain("pixel.example.net");
   });
 
+  it("aiTraining is written out in both languages, and only when both have it", () => {
+    const training = (name: string, note: string) => ({
+      plans: [{ name, use: "on" as const }],
+      note,
+      sourceUrls: ["https://example.com"],
+    });
+    const both = makeArticle(
+      "both",
+      { aiTraining: training("個人", "設定でオフにできる。") },
+      { aiTraining: training("Individuals", "Can be turned off.") },
+    );
+    const jaOnly = makeArticle("ja-only", { aiTraining: training("個人", "設定でオフにできる。") }, {});
+    const [first, second, third] = buildAnatomyExport(
+      [both, jaOnly, makeArticle("none")],
+      BASE,
+      "2026-07-17",
+    ).articles;
+    expect(first.aiTraining).toEqual({
+      plans: [{ name: { ja: "個人", en: "Individuals" }, use: "on" }],
+      note: { ja: "設定でオフにできる。", en: "Can be turned off." },
+      sourceUrls: ["https://example.com"],
+    });
+    expect(second).not.toHaveProperty("aiTraining");
+    expect(third).not.toHaveProperty("aiTraining");
+  });
+
   it("techStack is written out preserving whether evidenceUrl is present", () => {
     const withUrl = {
       layer: "Frontend",

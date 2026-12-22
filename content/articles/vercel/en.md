@@ -80,6 +80,17 @@ sources:
   - label: "Vercel changelog: Updates to Terms of Service (AI training, 2026-03-17)"
     url: "https://vercel.com/changelog/updates-to-terms-of-service-march-2026"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Hobby, Pro trials"
+      use: on
+    - name: "Pro"
+      use: off
+    - name: "Enterprise"
+      use: none
+  note: "Turn it off under Data Preferences in the team settings or per project. What has already been shared cannot be taken back."
+  sourceUrls:
+    - "https://vercel.com/changelog/updates-to-terms-of-service-march-2026"
 ---
 
 ## Service overview

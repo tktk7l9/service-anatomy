@@ -192,6 +192,13 @@ sources:
   - label: "Google公式ヘルプ: Google Workspaceの生成AIに関するプライバシー ハブ（2026-12-10更新）"
     url: "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "会社や学校の契約"
+      use: off
+  note: "事前の許可や指示がない限り、顧客のデータをモデルの学習に使わず、人が確認することもないとしている。"
+  sourceUrls:
+    - "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub"
 ---
 
 Google Workspaceは、Google LLCが提供する仕事向けのアプリのまとまりだ。独自ドメインのGmail、カレンダー、ドライブ、Meet、ドキュメント、スプレッドシート、スライドに、Geminiのアシスタント、Gemini Notebook、動画のVids、自動化のStudioまでを1つの契約に束ね、ユーザー1人ごとの月額で売る。当サイトは、Workspaceに組み込まれたAIの側を[Gemini](/ja/articles/gemini)で、仕事のドキュメントを扱う別の道具を[Notion](/ja/articles/notion)で解剖した。Workspaceは、一般向けに無料でも提供しているGmailやドライブに、独自ドメイン、管理、保存容量、AIの上限を足して、1席ずつ値段を付ける。独自ドメインの取得は、[お名前.com](/ja/articles/onamae)と[ムームードメイン](/ja/articles/muumuu-domain)の解剖で扱った。本稿は、料金表の作り方、席に含めたAI、紹介者と販売パートナーに開いた窓口、そしてGoogle Cloudの数字の中に置かれた売上を、公開情報だけで解剖する。

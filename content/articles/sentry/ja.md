@@ -122,6 +122,13 @@ sources:
   - label: "Sentryヘルプ: Seer Pricing Changes & Code Review Deprecation（2026-12-08から）"
     url: "https://www.sentry.help/en/articles/18300945-seer-pricing-changes-code-review-deprecation-december-8-2026"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Seer（AI機能）"
+      use: none
+  note: "アプリのデータ、エラー情報、ソースコードをAIモデルの学習に使わないと、料金ドキュメントに書いている。"
+  sourceUrls:
+    - "https://docs.sentry.io/pricing/"
 ---
 
 アプリが本番で落ちたとき、どの行で、どのユーザーの、どのリリースから壊れたのかを教えてくれる。Sentryはその用途の定番として、多くの開発者が最初に入れるエラー監視ツールだ。そして珍しいことに、そのサーバーのコードはほぼすべてGitHubで公開されている。にもかかわらず、Sentryは自分たちのソフトウェアを「オープンソース」とは呼ばない線引きを、自らライセンスを書いてまで引いた。この記事は、その線がどこに引かれ、料金と構成がその線とどう噛み合っているかを読み解く。

@@ -156,6 +156,15 @@ sources:
   - label: "ElevenLabs公式ヘルプ: データがAIモデルの改善に使われるか"
     url: "https://elevenlabs.io/docs/help-center/legal/is-my-data-used-to-improve-eleven-labs-ai-models"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Enterprise以外"
+      use: on
+    - name: "Enterprise"
+      use: off
+  note: "プロフィールの「Terms and privacy」にある「Improve the models for everyone」をオフにすると、その後のデータは使われない。声のクローンを作る前に確かめたい。"
+  sourceUrls:
+    - "https://elevenlabs.io/docs/help-center/legal/is-my-data-used-to-improve-eleven-labs-ai-models"
 ---
 
 合成音声は長いあいだ「それっぽいが機械の声」だった。ElevenLabsはそこへ、感情の抑揚まで乗る声を、開発者が1行のAPI呼び出しで使える値段で出した。いまでは個人のYouTube動画のナレーションから、大企業の電話窓口までが同じ会社の声で話している。

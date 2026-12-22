@@ -192,6 +192,13 @@ sources:
   - label: "Google Workspace Help: Generative AI in Google Workspace Privacy Hub (updated 2026-12-10)"
     url: "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Work and school contracts"
+      use: off
+  note: "Customer data is not used to train models, and not checked by human reviewers, without prior permission or instruction."
+  sourceUrls:
+    - "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub"
 ---
 
 Google Workspace is Google LLC's bundle of apps for work. It packs Gmail on your own domain, Calendar, Drive, Meet, Docs, Sheets and Slides, together with Gemini's assistant, Gemini Notebook, Vids for video and Studio for automation, into one contract sold per user per month. This site has dissected the AI side built into Workspace in [Gemini](/en/articles/gemini), and another tool for working documents in [Notion](/en/articles/notion). Workspace takes Gmail and Drive, which Google also offers to the general public for free, adds a custom domain, administration, storage and AI usage limits, and puts a price on each seat. Getting a custom domain was covered in this site's dissections of [Onamae.com](/en/articles/onamae) and [Muumuu Domain](/en/articles/muumuu-domain). This article dissects, from public information alone, how the price list is built, the AI folded into the seat, the doors opened to referrers and resellers, and the revenue placed inside Google Cloud's numbers.

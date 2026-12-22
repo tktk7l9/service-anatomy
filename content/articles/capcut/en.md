@@ -79,6 +79,13 @@ sources:
   - label: "CapCut privacy policy (United States, updated 2026-04-15)"
     url: "https://www.capcut.com/clause/privacy-policy"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Your videos and other content (US policy)"
+      use: always
+  note: "The opt-out in the US privacy policy covers the sale and sharing of data for advertising. We have not checked the terms that apply elsewhere."
+  sourceUrls:
+    - "https://www.capcut.com/clause/privacy-policy"
 ---
 
 ## Service overview

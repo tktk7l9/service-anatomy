@@ -102,6 +102,14 @@ sources:
   - label: "Pryv: DiscordはデータをAIに使うか"
     url: "https://www.pryv.ai/guides/does-discord-use-your-data-for-ai"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "メッセージなどのデータ"
+      use: unstated
+  note: "年齢層の推定などの機械学習に使うことはあると書くが、大規模言語モデルの学習に使うかは述べていない。改善のための利用は「Use Data to Improve Discord」でオフにできる。"
+  sourceUrls:
+    - "https://ppc.land/discords-december-15-policy-names-ad-ids-it-collects-on-sponsored-content/"
+    - "https://www.pryv.ai/guides/does-discord-use-your-data-for-ai"
 ---
 
 2015年、ゲーム中に使える軽い音声チャットとして生まれたDiscordは、いつの間にか勉強会・OSS・推し活・AIコミュニティまで、あらゆる「常設の溜まり場」の既定値になった。その裏側は、流行の技術を次々と試す実験場ではない。「困るまで替えない、困ったら躊躇なく替える」という現実主義の見本市だ。

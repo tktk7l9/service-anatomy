@@ -198,6 +198,16 @@ expires:
     claim: "GitHubのAzureマルチリージョン展開への移行（来年初めに完了見込み）。完了したかを確認する"
   - date: "2027-05-17"
     claim: "MAI Code 2とMAI Code 2 Flashの販促価格（2027年5月17日まで）。その後の単価を確認する"
+aiTraining:
+  plans:
+    - name: "Free・Pro・Pro+・Max"
+      use: on
+    - name: "Business・Enterprise"
+      use: none
+  note: "「Allow GitHub to use my data for AI model training」をDisabledにすると止められる。有料組織のメンバーのアカウントは対象外。"
+  sourceUrls:
+    - "https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies"
+    - "https://github.com/orgs/community/discussions/188488"
 ---
 
 GitHub Copilotを説明するときに、いまも「AIペアプログラマー」という呼び名が使われることがある。ただ料金表を開くと、そこに並んでいるのは別の商品だ。月10ドルの定額で売り出された補完ツールは、2026年6月1日にトークン単位の従量課金へ移った。補完だけは枠の外に残り、チャットとエージェントは1クレジット0.01ドルのメーターで測られる。本稿は、当サイトが2026年11月2日に読んだ公式の料金表・ドキュメントと、MicrosoftのIRサイトに載る決算説明会の記録から、Copilotが何を売る商品になったのかを解剖する。当サイトは製品を長期間使い込んだ体験を書いているのではなく、公開情報を突き合わせている。

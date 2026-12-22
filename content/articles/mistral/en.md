@@ -130,6 +130,18 @@ sources:
   - label: "PYMNTS: annualized run rate above $400 million, from a Financial Times interview (2026-02-11)"
     url: "https://www.pymnts.com/artificial-intelligence-2/2026/mistral-pushes-eu-ai-freedom-as-revenues-top-400-million/"
     accessedAt: "2026-12-22"
+  - label: "Mistral Help Center: Can I opt out of my input or output data being used for training?"
+    url: "https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Vibe (individuals)"
+      use: on
+    - name: "Vibe (Enterprise)"
+      use: off
+  note: "Turn it off in the settings or the Admin panel on the web, or under \"Data & Account Controls\" in the mobile apps. The API has a separate setting."
+  sourceUrls:
+    - "https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training"
 ---
 
 ## Service overview
@@ -158,7 +170,7 @@ This section is based on observing public pages and documentation, not on hands-
 - **Many entry points.** The pricing page lists the web, a CLI, IDE extensions (VS Code and JetBrains), and mobile (iOS and Android). The CLI documentation says it supports any model served behind an OpenAI-compatible API, so it can connect to self-hosted models as well.
 - **Usage limits are mostly relative.** Many rows are expressed against the free plan — "up to 6x" messages, "up to 40x" image generations — rather than as absolute counts. The FAQ gives one concrete example (Flash answers: 150 per day on Pro, 200 per day on Team), but it is hard to see the full set of limits in numbers before subscribing.
 
-On training use of data, the "Model training" row of the pricing table shows "Opt-out." The privacy policy states that inputs and outputs are used to train models and that users can object from their account settings.
+On training use of data, the "Model training" row of the pricing table shows "Opt-out." The privacy policy states that inputs and outputs are used to train models and that users can object from their account settings. According to the help center (checked December 22, 2026), individuals using Vibe are included from the start and can switch it off in the settings or the Admin panel; in the mobile apps it is under "Data & Account Controls" in "Settings." Enterprise is excluded from the start. The API has a setting of its own, which has to be turned off separately.
 
 ## Tech stack
 

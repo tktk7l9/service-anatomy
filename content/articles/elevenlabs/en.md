@@ -156,6 +156,15 @@ sources:
   - label: "ElevenLabs Help: Is my data used to improve ElevenLabs AI models?"
     url: "https://elevenlabs.io/docs/help-center/legal/is-my-data-used-to-improve-eleven-labs-ai-models"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Everyone except Enterprise"
+      use: on
+    - name: "Enterprise"
+      use: off
+  note: "Turn off \"Improve the models for everyone\" under \"Terms and privacy\" in the profile menu, and later data is not used. Check this before you clone a voice."
+  sourceUrls:
+    - "https://elevenlabs.io/docs/help-center/legal/is-my-data-used-to-improve-eleven-labs-ai-models"
 ---
 
 For a long time, synthetic speech meant a voice that sounded plausible but unmistakably machine-made. ElevenLabs shipped voices that carry emotional inflection, at a price where a developer can use them with a single API call. Today, everything from an individual's YouTube narration to a large company's phone line is speaking in voices from the same company.

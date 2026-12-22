@@ -198,6 +198,16 @@ expires:
     claim: "GitHub's migration to a multi-region deployment in Azure (expected to finish early next year). Check whether it has finished"
   - date: "2027-05-17"
     claim: "The promotional prices of MAI Code 2 and MAI Code 2 Flash (until May 17, 2027). Check the prices that follow"
+aiTraining:
+  plans:
+    - name: "Free, Pro, Pro+, Max"
+      use: on
+    - name: "Business, Enterprise"
+      use: none
+  note: "Set \"Allow GitHub to use my data for AI model training\" to Disabled. Accounts that belong to a paid organization are excluded."
+  sourceUrls:
+    - "https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies"
+    - "https://github.com/orgs/community/discussions/188488"
 ---
 
 GitHub Copilot is still sometimes described as an "AI pair programmer." Open the price list, though, and a different product appears. The autocomplete tool launched at a flat $10 a month moved to token-based usage billing on June 1, 2026. Completions alone stay outside; chat and agents run on a meter at $0.01 per credit. This piece reads the official price lists and documentation, and the earnings-call records on Microsoft's investor relations site, all accessed on November 2, 2026, to work out what Copilot now sells. We are not reporting on long-term hands-on use; we are comparing public information.

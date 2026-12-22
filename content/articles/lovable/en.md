@@ -142,6 +142,15 @@ sources:
   - label: "Lovable docs: data opt-out for AI model training (from 2026-09-09)"
     url: "https://docs.lovable.dev/features/business/data-opt-out"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Free, Pro"
+      use: on
+    - name: "Business, Enterprise"
+      use: none
+  note: "Turn off \"AI model training\" in the account preferences. Content is not pulled back out of datasets or models already made."
+  sourceUrls:
+    - "https://docs.lovable.dev/features/business/data-opt-out"
 ---
 
 ## Service overview

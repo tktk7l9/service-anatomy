@@ -163,6 +163,19 @@ sources:
   - label: "Business & Human Rights Centre: lawsuits over Grok centralized in a federal court in Arkansas (2026-12-18)"
     url: "https://www.business-humanrights.org/en/latest-news/usa-spacexai-faces-consolidated-arkansas-lawsuits-over-grok-chatbots-alleged-sexually-explicit-deepfakes-of-children-and-adults/"
     accessedAt: "2026-12-22"
+  - label: "Gage Academy: AI vendor data ledger, Grok consumer app (checked 2026-09-15)"
+    url: "https://www.gage.academy/tools/ai-vendor-data-ledger/records/AVD-2026-0016-grok-consumer-app"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Grok (signed-in individuals)"
+      use: on
+    - name: "API"
+      use: off
+  note: "Turn off \"Improve the model\" under \"Data Controls.\" Private Chat conversations are not used. Grok inside X follows the settings of X."
+  sourceUrls:
+    - "https://www.gage.academy/tools/ai-vendor-data-ledger/records/AVD-2026-0016-grok-consumer-app"
+    - "https://docs.grok.com/developers/faq/security"
 ---
 
 AI companies usually sell models. They build a capable model and recover the cost through monthly app subscriptions and metered API usage. xAI walked the same road, but the IPO prospectus published in 2026 shows a second product: the compute in the data centres it built to train those models. This article is not about [X](/en/articles/x) the social network. It is about the AI company that makes Grok.
@@ -179,6 +192,10 @@ According to the Form S-1 SpaceX filed with the SEC (2026-05-20), xAI was founde
 
 :::fact
 The name changed twice. The Verge (2026-05-06) reported that the company first called itself "SpaceXAI" in the announcement of its partnership with Anthropic, and quoted Elon Musk as saying that "xAI will be dissolved as a separate company, so it will just be SpaceXAI, the AI products from SpaceX." According to Business Insider (2026-07-06), the handle of the xAI account on X changed to SpaceXAI and a new logo was unveiled. The same article reports that SpaceX went public in June 2026, raising $75 billion at a valuation of around $1.77 trillion. Then Fox Business (2026-10-04) reported that Musk said SpaceXAI would become "SpaceXSI", after a US executive order said "Super Intelligence" reflects the technology's capabilities better than "AI". In what we could check on 2026-12-22, the official docs write the company name as "SpaceXSI", and the footer of grok.com's pricing page reads "SpaceX Super Intelligence LLC". The docs and API domains have moved from x.ai to grok.com. The xAI name remains in the App Store copyright line (xAI Inc.) and in the address of the job board.
+:::
+
+:::fact
+What you tell Grok is handled differently in the app and in the API. According to a ledger of vendors' official documents kept by Gage Academy (checked September 15, 2026), conversations of signed-in Grok users may be used for training from the start. You can switch that off with "Improve the model" under "Data Controls" in the settings, and Private Chat conversations are not used and are deleted within 30 days. For the API, the official docs say the company "never trains on your API inputs or outputs without your explicit permission," and that it keeps them for 30 days to look into misuse. Grok inside X is covered by the terms and settings of [X](/en/articles/x).
 :::
 
 :::pull

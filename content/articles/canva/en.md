@@ -91,6 +91,16 @@ sources:
   - label: "Is It Training on Me?: Canva (checked 2026-12-13)"
     url: "https://isittrainingonme.com/app/canva/"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Personal (Free, Pro)"
+      use: on
+    - name: "Business, teams, Enterprise, students"
+      use: none
+  note: "Turn it off under privacy in the account settings."
+  sourceUrls:
+    - "https://www.canva.com/trust/privacy/"
+    - "https://isittrainingonme.com/app/canva/"
 ---
 
 A student founder rejected by more than 100 venture capitalists grew a company to a $42 billion valuation while keeping outside-capital dependence to a minimum. Up to that point, Canva was a model of contrarian, financially disciplined growth. In 2026 that discipline met a new opponent: the cost of AI.

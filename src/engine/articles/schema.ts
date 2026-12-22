@@ -10,6 +10,7 @@ import {
   type SourceRef,
 } from "@/engine/content/validators";
 import { parseExpires, type ExpiringClaim } from "@/engine/content/expires";
+import { parseAiTraining, type AiTraining } from "./ai-training";
 import { isCategoryId, type CategoryId } from "./taxonomy";
 
 // Hand-written validator for article frontmatter. Shared primitives live in engine/content/validators.ts
@@ -80,6 +81,8 @@ export interface ArticleFrontmatter {
   affiliate?: AffiliateLink;
   /** Time-limited statements in the body, listed for review after their last valid day (see engine/content/expires.ts). */
   expires?: ExpiringClaim[];
+  /** Whether user content trains AI, per plan (see ai-training.ts). Set it when the body answers this. */
+  aiTraining?: AiTraining;
 }
 
 function parseCategory(obj: Record<string, unknown>, context: string): CategoryId {
@@ -212,6 +215,7 @@ function parseAffiliate(obj: Record<string, unknown>, context: string): Affiliat
 
 export function parseFrontmatter(data: unknown, context: string): ArticleFrontmatter {
   const obj = asRecord(data, context, "frontmatter");
+  const sources = parseSources(obj, context);
   return {
     service: requireString(obj, "service", context),
     title: requireString(obj, "title", context),
@@ -228,9 +232,10 @@ export function parseFrontmatter(data: unknown, context: string): ArticleFrontma
     heroTheme: requireString(obj, "heroTheme", context),
     scores: parseScores(obj, context),
     techStack: parseTechStack(obj, context),
-    sources: parseSources(obj, context),
+    sources,
     revisions: parseRevisions(obj, context),
     affiliate: parseAffiliate(obj, context),
     expires: parseExpires(obj, context),
+    aiTraining: parseAiTraining(obj, sources, context),
   };
 }

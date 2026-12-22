@@ -139,6 +139,17 @@ sources:
   - label: "Grammarly Support: Product Improvement and Training Control"
     url: "https://support.grammarly.com/hc/en-us/articles/25555503115277-Product-Improvement-and-Training-Control"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Free, single-user Pro"
+      use: on
+    - name: "Multi-user Pro and Business bought online"
+      use: on
+    - name: "Enterprise, contracts through sales, education"
+      use: off
+  note: "Turn off \"Data Training.\" In multi-user accounts only an admin can change it. Data other than content, such as writing statistics, may be used even when it is off."
+  sourceUrls:
+    - "https://support.grammarly.com/hc/en-us/articles/25555503115277-Product-Improvement-and-Training-Control"
 ---
 
 Grammarly is an AI writing assistant that sits on top of browsers, email and word processors, underlining errors in the English you are writing in red and suggesting rewrites and changes of tone. Where [DeepL](/en/articles/deepl), dissected on this site, grew from translation into rewriting, Grammarly went the other way: it started with English proofreading and now also offers generative AI features of the kind found in [ChatGPT](/en/articles/chatgpt). In October 2025 the company changed its name from Grammarly to Superhuman. Grammarly as a product remains at the center of the new company's suite.

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { IntentLink } from "@/components/intent-link";
 import { notFound } from "next/navigation";
 import { AffiliateNotice } from "@/components/affiliate-notice";
+import { AiTrainingBox } from "@/components/ai-training";
 import { ComparisonAffiliates } from "@/components/comparison-affiliates";
 import { ComparisonScorecard } from "@/components/comparison-scorecard";
 import { ComparisonTechStack } from "@/components/comparison-techstack";
@@ -83,6 +84,8 @@ export default async function ComparePage({
   });
   const serviceA = articleA[locale].frontmatter.service;
   const serviceB = articleB[locale].frontmatter.service;
+  const trainingA = articleA[locale].frontmatter.aiTraining;
+  const trainingB = articleB[locale].frontmatter.aiTraining;
   const diff = techOverlap(articleA[locale].frontmatter.techStack, articleB[locale].frontmatter.techStack);
   const url = `${BASE_URL}/${locale}/compare/${comparison.slug}`;
   // Affiliate links come from the two compared articles. This one list drives both the notice
@@ -144,6 +147,17 @@ export default async function ComparePage({
       <ComparisonTechStack diff={diff} serviceA={serviceA} serviceB={serviceB} locale={locale} dict={dict} />
 
       <div className="prose" dangerouslySetInnerHTML={{ __html: html }} />
+
+      {trainingA && trainingB && (
+        <AiTrainingBox
+          sides={[
+            { service: serviceA, training: trainingA },
+            { service: serviceB, training: trainingB },
+          ]}
+          locale={locale}
+          dict={dict}
+        />
+      )}
 
       <ComparisonAffiliates slots={affiliates} locale={locale} dict={dict} />
 

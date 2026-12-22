@@ -83,6 +83,15 @@ sources:
   - label: "Bloomberg Law: Startup founder must arbitrate AI training claims against Figma (2026-05-11)"
     url: "https://news.bloomberglaw.com/litigation/startup-founder-must-arbitrate-ai-training-claims-against-figma"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Starter, Professional"
+      use: on
+    - name: "Organization, Enterprise"
+      use: none
+  note: "A team admin can turn off \"content training.\" Only new content and edits from then on are excluded."
+  sourceUrls:
+    - "https://help.figma.com/hc/en-us/articles/17725942479127"
 ---
 
 A browser is for displaying documents and forms — not for running a game engine. That was the conventional wisdom circa 2015. Figma broke it, embedding a C++ rendering engine compiled to WebAssembly inside the browser, enabling multiple people to edit the same canvas simultaneously. That technical bet became the foundation for turning a corporate crisis — a $20 billion acquisition falling apart — into an independent IPO victory.
