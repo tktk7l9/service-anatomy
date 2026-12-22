@@ -63,6 +63,22 @@ sources:
   - label: "Obsidian公式ヘルプ: Plugin security"
     url: "https://obsidian.md/help/plugin-security"
     accessedAt: "2026-12-22"
+  - label: "Obsidian公式: プライバシー"
+    url: "https://obsidian.md/privacy"
+    accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: Obsidian（2026-12-13確認）"
+    url: "https://isittrainingonme.com/app/obsidian/opt-out/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "手元のノートと、初期設定のSync"
+      use: none
+    - name: "標準の暗号化を選んだSync"
+      use: unstated
+  note: "ノートは端末に保存され、会社は中身を読めない。外部のAIにつなぐプラグインを使うときは、つなぎ先の規約が当てはまる。"
+  sourceUrls:
+    - "https://obsidian.md/privacy"
+    - "https://isittrainingonme.com/app/obsidian/opt-out/"
 ---
 
 NotionやEvernoteが「クラウドにすべてを預ける」方向へ進んだ10年間、その逆——「すべてを手元のファイルに残す」——を選んで世界的プロダクトになったのがObsidianだ。VCの資金を一円も入れず、10人に満たないチーム（と1匹のオフィス猫）で運営されるこのノートアプリを解剖する。
@@ -73,6 +89,10 @@ Obsidianは、ローカルのMarkdownファイルを「Vault」と呼ぶただ�
 
 :::fact
 公式のAboutページによれば、創業は2020年、共同創業者はShida Li氏とErica Xu氏で、現CEOはSteph Ango（kepano）氏。同ページに掲載されているメンバーは7名（2026年12月21日時点。共同創業者2名、CEO、エンジニアリング担当3名、カスタマーサクセス担当1名）で、「100% supported by our users, not investors」と投資家資金に頼らない方針を明記している。掲げる原則は Yours / Durable / Private / Malleable / Independent の5つで、「データは端末に保存され、運営からはアクセス不能」とされる。アプリは個人・商用を問わず無料で使える。
+:::
+
+:::fact
+ノートが手元のファイルであることは、AIの学習を考えるときにも効いてくる。公式のプライバシーのページは、データはすべて端末に保存され、サーバーには送らないと書いている。Syncも初期設定のエンドツーエンド暗号化なら、Obsidianのチームは中身を読めない。Is It Training on Me?（2026年12月13日確認）によれば、標準の暗号化を選んだ場合は会社が鍵を持ち、学習についての説明は公式の文書に見当たらない。外部のAIにつなぐプラグインを入れたときは、つなぎ先の規約が当てはまる。
 :::
 
 :::pull

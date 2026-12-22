@@ -6,7 +6,7 @@ lead: "In August 2023, SBI Securities announced what it called the \"Zero Revolu
 category: consumer-app
 tags: [fintech, securities, investing, nisa, aws, points]
 publishedAt: "2026-09-29"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.sbisec.co.jp/"
 # Affiliate link placeholder: the owner must join the SBI Securities program on
@@ -91,6 +91,12 @@ sources:
   - label: "SBI Securities: notice on reaching 17 million comprehensive securities accounts (2026-10-15)"
     url: "https://search.sbisec.co.jp/v2/popwin/info/home/irpress/home_prestory261015_021530.pdf"
     accessedAt: "2026-12-21"
+  - label: "SBI Securities: system failure in the FX securities-collateral service (2026-10-14, PDF, in Japanese)"
+    url: "https://search.sbisec.co.jp/v2/popwin/info/home/irpress/home_prestory261014_011000.pdf"
+    accessedAt: "2026-12-22"
+  - label: "Voix: the SBI Securities FX collateral failure and its response (October 2026, in Japanese)"
+    url: "https://voix.jp/money/stock-trading/34127/"
+    accessedAt: "2026-12-22"
 ---
 
 For a long time, a brokerage made its money by taking a fee on every trade. Online brokers won customers from full-service firms by cutting that fee, but in 2023 SBI Securities cut the commission on Japanese stock trades to zero. Two and a half years later, its results are at a record high. What replaced the fee shows up in the pie chart of its earnings presentation, in the way its trading system is built, and in its web of point partnerships.
@@ -144,6 +150,10 @@ In our observation (2026-09-29), responses from www.sbisec.co.jp passed through 
 
 :::guess
 That Windows-31J HTML and long-standing URLs such as /ETGate/ remain in front of the new cloud platform suggests the migration started as a "move" rather than a "rebuild." That fits the Cloud Watch report that the applications were moved to EC2 almost unchanged. To move a system handling over ¥2 trillion of trades a day without stopping it, swapping only the platform underneath while leaving screens and URLs unchanged keeps the impact on customers and the risk small. Putting infrastructure as code and deliberate failure testing in place first is likely the groundwork for repeating the same process when the screens and business systems are rebuilt later.
+:::
+
+:::fact
+A mistake in outsourced work has also hit customers' trades directly. According to SBI Securities' announcement (October 14, 2026), from the start of trading on October 12 until 5:30 a.m. on October 13, its service for using stocks and other securities as FX collateral failed to reflect the collateral's value, and 779 accounts went through forced liquidations that should not have happened. The cause was an operator's error at Internet Initiative Japan, which does part of the work subcontracted from SBI Liquidity Market, the company entrusted with running the FX system; the system was also built without checking that all the required files had arrived. It restored 407 accounts that had made no trades or transfers since, and said it would handle the other 372 one by one. It said this was not unauthorized access.
 :::
 
 ## Business model

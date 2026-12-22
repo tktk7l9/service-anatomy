@@ -63,6 +63,22 @@ sources:
   - label: "Obsidian Help: Plugin security"
     url: "https://obsidian.md/help/plugin-security"
     accessedAt: "2026-12-22"
+  - label: "Obsidian: Privacy"
+    url: "https://obsidian.md/privacy"
+    accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: Obsidian (checked 2026-12-13)"
+    url: "https://isittrainingonme.com/app/obsidian/opt-out/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Local notes, and Sync with its default encryption"
+      use: none
+    - name: "Sync with standard encryption"
+      use: unstated
+  note: "Notes stay on your device and the company cannot read them. If you use a plugin that connects to an outside AI, that service's terms apply."
+  sourceUrls:
+    - "https://obsidian.md/privacy"
+    - "https://isittrainingonme.com/app/obsidian/opt-out/"
 ---
 
 While Notion and Evernote spent a decade moving everything into the cloud, Obsidian chose the opposite — keep everything in files on your own machine — and became a global product for it. This is a dissection of a note-taking app run by fewer than ten people (plus one office cat) with zero venture capital.
@@ -73,6 +89,10 @@ Obsidian manages local Markdown files in a plain folder called a Vault. Notes co
 
 :::fact
 According to the official About page, the company was founded in 2020 by Shida Li and Erica Xu, with Steph Ango (kepano) as the current CEO. The page lists seven team members (as of December 21, 2026: two co-founders, the CEO, three in engineering, and one in customer success), and the site states it is "100% supported by our users, not investors." Its five principles are Yours / Durable / Private / Malleable / Independent, including the statement that your data is stored on your device, inaccessible to the company. The app is free for both personal and commercial use.
+:::
+
+:::fact
+That your notes are local files also matters for AI training. The official privacy page says all data is saved on your device and never sent to its servers. With Sync, the default end-to-end encryption means even the Obsidian team cannot read your notes. According to Is It Training on Me? (checked December 13, 2026), if you choose standard encryption instead, the company holds the key, and its documents do not mention training. If you add a plugin that connects to an outside AI, that service's terms apply.
 :::
 
 :::pull

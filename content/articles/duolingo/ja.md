@@ -112,6 +112,18 @@ sources:
   - label: "Yahoo Finance: Duolingo sued by its own investors over AI（2026-12-06）"
     url: "https://finance.yahoo.com/markets/stocks/articles/duolingo-sued-own-investors-over-001613535.html"
     accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: Duolingo（2026-12-13確認）"
+    url: "https://isittrainingonme.com/app/duolingo/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "話した音声"
+      use: on
+    - name: "ビデオ通話などで入力した文章"
+      use: always
+  note: "音声は、アプリの設定で製品の改善のための共有をオフにできる。文章を止める設定は見つかっていない。子どもの音声は対象外。第三者のまとめによる内容で、ポリシーの本文は直接取得できていない。"
+  sourceUrls:
+    - "https://isittrainingonme.com/app/duolingo/"
 ---
 
 語学アプリは無数にあるが、「アプリを開かないと落ち着かない」状態まで人を持っていけるのはDuolingoだけだ。教材の質ではなく継続の設計で勝つ——このプロダクト哲学は賛否両方の議論を生みながら、6,000万人を超える人を毎日連れ戻し続けている。
@@ -122,6 +134,10 @@ Duolingoは無料で始められる語学学習アプリだ。レッスンは数
 
 :::fact
 公式IRリリース（2025年第3四半期）によれば、DAU（1日あたり利用者）は5,000万人を突破し、前年同期比でDAUは36%、売上は41%成長した。最新の2026年第3四半期の株主レター（2026年11月3日）では、DAUは6,490万人（前年同期比29%増）、MAUは1億5,310万人（13%増）、有料会員は1,310万人（14%増）に達している。プランは無料（広告つき）、Super Duolingo（広告なし等）、2023年3月に発表した最上位のDuolingo Max（GPT-4を使ったRoleplayなどの会話機能つき）の三層だった。このうちMaxは、2026年11月に新規の販売を終えた。
+:::
+
+:::fact
+練習で話した声や書いた文章は、DuolingoのAIの学習にも使われうる。Is It Training on Me?（2026年12月13日確認）が引くプライバシーポリシーは、送った文章と音声の録音や文字起こしを作り、自社のAIモデルの学習を含む製品の改善に使うことがあると定めている。音声はアプリの設定で共有をオフにできるが、ビデオ通話などで入力した文章を止める設定は見つからなかったという。子どもの利用者の音声は、製品の改善のためには共有しないとしている。ポリシーの本文は、当サイトでは直接取得できていない。
 :::
 
 :::pull

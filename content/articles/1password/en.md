@@ -139,6 +139,16 @@ sources:
   - label: "BleepingComputer: Side-channel attack could leak 1Password vault data to any site (2026-12-18)"
     url: "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
     accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: 1Password (checked 2026-12-13)"
+    url: "https://isittrainingonme.com/app/1password/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Vault contents"
+      use: none
+  note: "The company cannot decrypt it. The privacy policy says contact, service and diagnostic data may be processed \"to develop and train new technology.\""
+  sourceUrls:
+    - "https://isittrainingonme.com/app/1password/"
 ---
 
 A password manager is a tool for gathering every key in one place. The price of that convenience is that if the one place falls, everything falls. 1Password's answer has been a design in which the vault stays shut even if the provider's servers are stolen outright. And it has stretched that same design into a business that protects developers' API keys, employees' devices, and the credentials of AI agents.
@@ -157,6 +167,10 @@ According to an official press release dated November 6, 2025, 1Password passed 
 
 :::fact
 According to an official press release dated October 22, 2026, ARR passed $500 million. ARR grew about 90% year over year in the third quarter of fiscal 2026, business customers number more than 200,000 and account for over 75% of ARR, and 85% of the Forbes AI 50 use 1Password. It cites gross retention above 90% and a double-digit free cash flow margin. Its developer and AI security tools are used in 16% of business accounts, and monthly active non-human identities grew 500% year over year. The enterprise vault protects more than 1.6 billion credentials and secrets.
+:::
+
+:::fact
+Because the company cannot read what is in your vaults, they cannot be used to train AI either. The privacy policy, as quoted by Is It Training on Me? (checked December 13, 2026), says 1Password is unable to decrypt that data without your account password and Secret Key. It also says that contact information, service data and diagnostic data may be processed "to develop and train new technology."
 :::
 
 :::pull

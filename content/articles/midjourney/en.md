@@ -82,6 +82,20 @@ sources:
   - label: "Datapacts: Disney, Universal and Warner Bros. v. Midjourney (docket summary as of 2026-11-16)"
     url: "https://datapacts.com/cases/disney-midjourney/"
     accessedAt: "2026-12-22"
+  - label: "Midjourney: AB2013 Documentation (sources of training data, updated 2026-01-20)"
+    url: "https://docs.midjourney.com/hc/en-us/articles/42829949256205-AB2013-Documentation"
+    accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: Midjourney (checked 2026-12-13)"
+    url: "https://isittrainingonme.com/app/midjourney/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Prompts and other content you provide"
+      use: always
+  note: "There is no setting to decline. People in the EEA, the UK and Switzerland can object to the processing of their personal data. Stealth mode does not affect training."
+  sourceUrls:
+    - "https://docs.midjourney.com/hc/en-us/articles/42829949256205-AB2013-Documentation"
+    - "https://isittrainingonme.com/app/midjourney/"
 ---
 
 Most startups build an app first. Midjourney skipped that step: it rented a single [Discord](/en/articles/discord) server, turned one command, `/imagine`, into its entire product, and reached profitability without ever taking outside capital. Today its own website is the main entrance, and in 2026 it even announced an ultrasound scanner for the whole body. This looks at what a company that started in a borrowed place did with the freedom its profits bought.
@@ -96,6 +110,10 @@ In a September 2022 Forbes interview, Holz stated, "Our Discord is over two mill
 
 :::fact
 On June 17, 2026, in San Francisco, Midjourney announced a division called Midjourney Medical and a full-body ultrasound scanner, its first hardware product. According to The Next Web (2026-06-18), a platform slowly lowers a person standing in a shallow pool while a ring of sensors images the whole body in about 60 seconds. It was built with ultrasound-chip technology licensed from Butterfly Network in November 2025. It does not have the FDA clearance needed for diagnosis, and for now it can only produce maps of body composition. The company plans to open a spa in San Francisco with nine or ten scanners around the end of 2027. Holz's claim that it surpasses MRI has not been verified by a third party.
+:::
+
+:::fact
+The prompts you type also go into training Midjourney's models. An official document under a California law, AB 2013 (updated January 20, 2026), lists "data our users provide through use of the Midjourney service" among the sources of its training data, and says it has been collecting that data since 2022. According to Is It Training on Me? (checked December 13, 2026), there is no setting to decline. The privacy policy gives people in the European Economic Area, the UK and Switzerland a right to object to the processing of their personal data. Stealth mode changes who can see your images, not whether they are used for training.
 :::
 
 :::pull

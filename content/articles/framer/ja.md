@@ -124,6 +124,18 @@ sources:
   - label: "PricingSaaS Pulse: Framerの料金ページの変更履歴（2026-12-21）"
     url: "https://pricingsaas.com/companies/framer/diffs/2026W52"
     accessedAt: "2026-12-22"
+  - label: "Framer公式: AI Notice 第1.3版（2026-11-12施行）"
+    url: "https://www.framer.com/legal/ai-notice"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Enterprise以外"
+      use: on
+    - name: "Enterprise"
+      use: none
+  note: "ワークスペースの設定で、AIモデルの学習をオフにできる。その後の内容から使われなくなる。"
+  sourceUrls:
+    - "https://www.framer.com/legal/ai-notice"
 ---
 
 デザインツールの多くは、作ったものを別の誰かに渡すところで役目を終える。画面の案はエンジニアが組み直し、動く試作品は本番のコードにはならない。Framerは長くその「渡す前」の道具だったが、伸びが止まったところで、渡さずにそのまま公開する道具へ作り直した。キャンバスで並べた要素が、そのままReactで動く本番のサイトになる。Framerの特徴は、その変換をデザイナーから見えない場所で引き受け、配信とAIまでを1つの製品に抱え込んでいることだ。
@@ -138,6 +150,10 @@ The Next Webによれば、共同創業者のKoen BokとJorn van Dijkは、Koen 
 
 :::fact
 Framer公式ブログ（2025-08-28）によれば、Framerは評価額20億ドルでシリーズD 1億ドルを調達した。主導したのは既存株主のMeritechとAtomicoで、WiLとHVも参加した。同じ記事は、数十万のサイトがFramerで動き、毎月50万人超が使っていること、直近1年は損益がほぼ均衡していること、Y Combinatorの直近のバッチの半分近くがFramerでサイトを公開したことを挙げ、利用企業としてPerplexity・Cal.com・Miro・Scale AI・Mixpanel・Zapierなどを並べている。
+:::
+
+:::fact
+AI機能に入れた指示や、作ったデザインが学習に使われるかどうかも、プランで分かれる。公式の「AI Notice」第1.3版（2026年11月12日施行）によれば、Enterprise以外のプランでは、ワークスペースの設定でオフにしない限り、入力と出力をFramerのAIモデルの学習と改善に使える。オフにすると、その後の内容は使われない。Enterpriseの内容は学習に使わず、外部のモデル提供元が自社のモデルの学習に使うことも認めていない。
 :::
 
 :::pull

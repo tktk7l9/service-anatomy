@@ -123,6 +123,16 @@ sources:
   - label: "n8n公式コミュニティ: n8n Academyに影響したセキュリティ事故の続報（2026年12月）"
     url: "https://community.n8n.io/t/update-security-incident-affecting-the-n8n-academy/337282"
     accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: n8n（2026-10-19確認）"
+    url: "https://isittrainingonme.com/app/n8n/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "ワークフローのデータ・AIアシスタント"
+      use: none
+  note: "クラウド版ではAIアシスタントが初めからオンで、使えばデータは外部のAIサービスへ送られる。提供元の学習には使われないとしている。"
+  sourceUrls:
+    - "https://isittrainingonme.com/app/n8n/"
 ---
 
 n8nは、ノードをつないで業務の自動化やAIエージェントを作るワークフローツールだ。[Make](/ja/articles/make)や[Zapier](/ja/articles/zapier)と同じ市場にいるが、ソースコードを公開し、自分のサーバーで無料で動かせる点が違う。その「無料で動く」部分がGitHubのスター20万件と170万人の月間アクティブビルダーを集め、「動かしてあげる」部分と「大企業向けの機能」が売上になっている。
@@ -137,6 +147,10 @@ n8n GmbHはベルリンのNovalisstr. 10に登記され、代表はJan Oberhause
 
 :::fact
 公式ブログの2025年10月9日の記事によれば、n8nはAccel主導でMeritech、Redpoint、Evantic、Visionaries Club、NVentures（NVIDIA）、T.Capitalと既存投資家のFelicis、Sequoia、Highland Europe、HV Capitalから1億8,000万ドルのシリーズCを調達し、評価額は25億ドル、累計調達額は2億4,000万ドルになった。同記事は2025年にユーザーが6倍、売上が10倍になったこと、GitHubスターが16万2,000であることを挙げ、「n8nがAIで作るための既定のプラットフォームになる。より重要なのは、AIをデプロイするための」と書いている。2026年5月12日の記事によれば、SAPがn8nに出資し、評価額は1年足らず前の2倍以上の52億ドルになった。同記事は月間アクティブビルダー170万人、1,400社以上のエンタープライズ顧客を挙げ、n8nをSAPのJoule Studioにネイティブに組み込むとしている。
+:::
+
+:::fact
+ワークフローを通るデータについて、n8nは学習に使わない立場を取る。Is It Training on Me?（2026年10月19日確認）によれば、プライバシーポリシーは、サイトとサービスで扱う個人データをAIの学習に使わないとし、公式ドキュメントは、AIアシスタントに渡した内容が、提供元のモデルの学習にも使われないと書いている。ただし、クラウド版ではAIアシスタントが初めからオンで、使えばデータは外部のAIサービスへ送られる。
 :::
 
 :::pull

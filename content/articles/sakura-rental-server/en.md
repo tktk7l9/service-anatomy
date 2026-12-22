@@ -123,6 +123,9 @@ sources:
   - label: "Sakura Internet support site: Sakura Rental Server outage (2026-12-21, in Japanese)"
     url: "https://support.sakura.ad.jp/mainte/mainteentry.php?id=40351"
     accessedAt: "2026-12-22"
+  - label: "Sakura support site: response to the PHP vulnerabilities (2026-10-22, updated 11-09, in Japanese)"
+    url: "https://help.sakura.ad.jp/notification/n-2700"
+    accessedAt: "2026-12-22"
 ---
 
 Sakura Rental Server is shared hosting: many customers split one server. It holds anything from a WordPress blog to a company website and email, starting at a few hundred yen a month. It is one of Japan's standard choices alongside [Xserver](/en/articles/xserver), [ConoHa WING](/en/articles/conoha-wing) and [Lolipop](/en/articles/lolipop), all dissected on this site. While those three opened entry points for AI agents one after another in 2026, Sakura Rental Server added, in February, a feature that blocks access from AI crawlers and assistants. Then in August, it disclosed unauthorized access to its own servers.
@@ -187,6 +190,10 @@ In December, connection outages followed one after another. According to ASCII.j
 
 :::fact
 In autumn, new sign-ups stopped for a different reason. According to Sakura's support site, on October 16, 2026 it stopped new orders for Sakura Rental Server, the mail-only plans, and Managed Server to investigate and deal with the impact of a Linux kernel vulnerability (CVE-2026-99999, known as PwnEscape), and reopened at 10:30 on October 22. It says existing plans ran as usual.
+:::
+
+:::fact
+On October 21, critical flaws in PHP (CVE-2026-109618 and CVE-2026-109619, nicknamed PHP2Shell) were made public too. According to Sakura's support site (posted October 22, 2026, updated November 9), it patched every version that can be chosen in the control panel, from PHP 5.2 to 8.3. Versions 8.1 and older have no fixed release from the developers, so only the fix was brought in and the version number shown does not change. Work on related functions ended with the staging feature on November 9. People who installed PHP themselves have to fix it themselves.
 :::
 
 ## Business model

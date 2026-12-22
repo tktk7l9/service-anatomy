@@ -108,6 +108,20 @@ sources:
   - label: "Mississippi Free Press: Blueskyがミシシッピ州の成人向けに再開（2025-12-10）"
     url: "https://www.mississippifreepress.org/bluesky-is-back-for-mississippi-adults-but-larger-social-giants-still-havent-implemented-required-age-checks/"
     accessedAt: "2026-12-22"
+  - label: "Bluesky公式アカウント: 投稿を生成AIの学習に使わない（2024-11-15）"
+    url: "https://bsky.app/profile/bsky.app/post/3layuzbto2c2x"
+    accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: Bluesky（2026-09-10確認）"
+    url: "https://isittrainingonme.com/app/bluesky/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "投稿（生成AIの学習）"
+      use: none
+  note: "公式アカウントでの約束で、プライバシーポリシーには記載がない。公開の投稿を外から集める第三者には及ばない。"
+  sourceUrls:
+    - "https://bsky.app/profile/bsky.app/post/3layuzbto2c2x"
+    - "https://isittrainingonme.com/app/bluesky/"
 ---
 
 TwitterがXになる過程で、世界は「SNSは運営の持ち物で、ユーザーは間借り人」という当たり前を再確認させられた。Blueskyはその当たり前への技術的な反論だ。アカウント・データ・フォローグラフを運営から切り離せる設計を、理念ではなくプロトコル仕様として実装した。2026年は、その仕様が会社の外へ広がる一方で、アプリの勢いが落ちた年になった。
@@ -127,6 +141,10 @@ Blueskyは一見、往年のTwitterによく似たマイクロブログSNSだ。
 :::
 
 2026年4月には、大規模なDDoS攻撃による障害も経験した。公式ブログは4月20日の時点で、アプリは16日の夜からおおむね安定しており、非公開の利用者データへの不正アクセスの証拠はないと書いている。
+
+:::fact
+投稿をAIの学習に使わないことも、早くから約束している。Blueskyは2024年11月15日の公式アカウントの投稿で、利用者の内容を生成AIの学習に使っておらず、「そうするつもりもない」と書いた。Is It Training on Me?（2026年9月10日確認）によれば、プライバシーポリシーには学習についての記載がない。また、開かれたネットワークなので、この約束は、公開の投稿を外から集める第三者には及ばない。
+:::
 
 :::pull
 Blueskyの製品は「Xの代替アプリ」ではない。「SNSの運営を交代可能にする仕様」であり、アプリはその実演にすぎない。

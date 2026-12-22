@@ -141,6 +141,18 @@ sources:
   - label: "Zapier Status: Security incident affecting npm packages (2025-11-24)"
     url: "https://status.zapier.com/incidents/01KAV9DDHMYT7R6MFHSB8C09E3"
     accessedAt: "2026-12-22"
+  - label: "Zapier: AI Automation Platform information (training use and opting out, 2026-07-02)"
+    url: "https://zapier.com/legal/automation-platform-information"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Everyone except Enterprise"
+      use: on
+    - name: "Enterprise"
+      use: off
+  note: "Opt out at any time through the form linked from the official page. Model providers are barred by contract from training on the data."
+  sourceUrls:
+    - "https://zapier.com/legal/automation-platform-information"
 ---
 
 Zapier connects apps so that "when this happens, do that" runs by itself. It shares a market with [Make](/en/articles/make) and [n8n](/en/articles/n8n), and it is the oldest player with the most apps connected. In the fourteen years since its 2012 launch the company has not raised again, and its valuation reached $5 billion. In all that time the price list has never let go of one unit: the task.
@@ -155,6 +167,10 @@ According to the official press page (as of 2026-10-06), Zapier connects more th
 
 :::fact
 According to the official pricing page (as of 2026-10-06, annual billing shown), Free is $0 a month for 100 tasks a month, two-step Zaps, and unlimited Zaps, Tables and Forms. Professional starts at $19.99 a month (the 750-task tier) with multi-step Zaps, unlimited premium apps, webhooks, and email and live chat support (live chat from the 2,000-task tier). Team starts at $69 a month with 25 users, shared Zaps and folders, shared app connections, SAML SSO, and priority support. Enterprise is priced on request with unlimited users, advanced admin permissions, annual task limits, observability, and a technical account manager. Paid task tiers run from 750 to 2 million in 17 steps, and yearly billing is shown as "Save 33%." Polling time is 15 minutes on Free, 2 minutes on Professional, and 1 minute on Team and Enterprise. Included Code by Zapier runtime is 1 second on Free, 30 seconds on Professional and Team, and 2 minutes on Enterprise. A new account starts a 14-day Professional trial with no credit card required.
+:::
+
+:::fact
+Whether data from your connected apps is used to train AI depends, by default, on the plan. According to the official platform information (dated July 2, 2026), Enterprise customers are automatically opted out of having their content used for model training and improvement. Customers on other plans may opt out at any time through a form. The outside companies that supply the models are barred by contract from training on the data. If you bring your own key, for example from OpenAI, your agreement with that company applies.
 :::
 
 :::pull

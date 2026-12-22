@@ -124,6 +124,18 @@ sources:
   - label: "PricingSaaS Pulse: changes to Framer's pricing page (2026-12-21)"
     url: "https://pricingsaas.com/companies/framer/diffs/2026W52"
     accessedAt: "2026-12-22"
+  - label: "Framer: AI Notice, version 1.3 (effective 2026-11-12)"
+    url: "https://www.framer.com/legal/ai-notice"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Everyone except Enterprise"
+      use: on
+    - name: "Enterprise"
+      use: none
+  note: "Turn off AI model training in the workspace settings. It applies to content from then on."
+  sourceUrls:
+    - "https://www.framer.com/legal/ai-notice"
 ---
 
 Most design tools finish their job at the handoff. Screen mockups get rebuilt by engineers, and clickable prototypes never become production code. For years Framer was a tool for the stage before that handoff. When its growth stalled, it rebuilt itself into a tool that skips the handoff and publishes directly. Elements laid out on the canvas become a production site running on React. What sets Framer apart is that it takes on that conversion out of the designer's sight, and folds hosting and AI into the same product.
@@ -138,6 +150,10 @@ According to The Next Web, co-founders Koen Bok and Jorn van Dijk worked as prod
 
 :::fact
 According to Framer's official blog (2025-08-28), Framer raised a $100 million Series D at a $2 billion valuation, led by existing investors Meritech and Atomico with participation from WiL and HV. The same post says hundreds of thousands of sites run on Framer, more than half a million people use it each month, the company has been break-even for the past year, and close to half of the latest Y Combinator batch launched with Framer. It lists customers including Perplexity, Cal.com, Miro, Scale AI, Mixpanel and Zapier.
+:::
+
+:::fact
+Whether your prompts and the designs made with AI are used for training also depends on the plan. According to version 1.3 of Framer's AI Notice (effective November 12, 2026), on every plan except Enterprise, inputs and outputs may be used to train and improve Framer's AI models unless training is turned off in the workspace settings. Once it is off, later content is not used. Enterprise content is not used for training, and outside model providers may not train their own models on customers' content.
 :::
 
 :::pull

@@ -171,6 +171,20 @@ sources:
   - label: "Bloomberg Law: lawsuit over what Muse accessed (2026-12-21)"
     url: "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app"
     accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: Meta AI (checked 2026-12-20)"
+    url: "https://isittrainingonme.com/app/metaai/"
+    accessedAt: "2026-12-22"
+  - label: "DeleteMe: how to opt out of Meta AI training (updated 2026-11-06)"
+    url: "https://joindeleteme.com/ai-privacy-settings/how-to-opt-out-of-meta-ai-training/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Public posts and chats with Meta AI"
+      use: on
+  note: "There is no switch in the apps. You submit an objection form from Meta's privacy page: a formal right in the EU and the UK, reviewed case by case in the US, and effective only for training that starts later."
+  sourceUrls:
+    - "https://isittrainingonme.com/app/metaai/"
+    - "https://joindeleteme.com/ai-privacy-settings/how-to-opt-out-of-meta-ai-training/"
 ---
 
 ## Service overview
@@ -185,6 +199,10 @@ According to the official blog, Muse Spark was announced on April 8, 2026 as the
 
 :::fact
 Availability in Japan differs by product. According to Meta's Japanese newsroom, Meta AI has been rolling out in Japan in stages since November 2025. The Muse agent had no decided date for Japan when it was announced in September, but it launched there on October 23, 2026. It runs in the iOS and Android apps and on muse.ai, and many basic features are free. The announcement lists Gmail, Google Calendar, Instagram, Stripe, Shopify, Trip.com and others as connected services, and says work is under way with the Japanese services Mercari, Money Forward ME and Ticket Pia. This article did not operate Muse hands-on; everything written about Muse is based on official pages and announcements.
+:::
+
+:::fact
+Your public posts and what you tell Meta AI are used to train Meta's models. According to Is It Training on Me? (checked December 20, 2026), private messages with friends and family are not used unless someone in the chat shares them with the AI. There is no switch in the apps; you have to submit an objection form from Meta's privacy page, and it applies only to training that starts afterwards. DeleteMe (updated November 6, 2026) says that objecting is a formal right in the EU and the UK, while in the United States requests are reviewed one by one and may not be granted.
 :::
 
 :::pull
