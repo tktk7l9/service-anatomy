@@ -5,7 +5,7 @@ lead: "When choosing a tool for sending email, the first question is not the pri
 slugA: "beehiiv"
 slugB: "mailchimp"
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 expires:
   - date: "2026-12-31"
@@ -15,7 +15,16 @@ expires:
 sources:
   - label: "beehiiv: Markdown version of Pricing (price table, features by plan, FAQ)"
     url: "https://www.beehiiv.com/pricing.md"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-22"
+  - label: "beehiiv blog: new pricing and plan names (2026-10-01)"
+    url: "https://www.beehiiv.com/blog/beehiiv-pricing-2026"
+    accessedAt: "2026-12-22"
+  - label: "Net Influencer: beehiiv Raises Prices, Faces Pushback From Creators (2026-10-06)"
+    url: "https://www.netinfluencer.com/beehiiv-raises-prices-faces-pushback-from-creators/"
+    accessedAt: "2026-12-22"
+  - label: "usagepricing.com: record of changes to the beehiiv pricing page (2026-12-01)"
+    url: "https://www.usagepricing.com/blueprint/activity/beehiiv-2026-12-01-free-advanced-website-builder"
+    accessedAt: "2026-12-22"
   - label: "beehiiv: Pricing"
     url: "https://www.beehiiv.com/pricing"
     accessedAt: "2026-11-02"
@@ -89,7 +98,7 @@ sources:
 ## Billing units and free tiers
 
 :::fact
-beehiiv's Markdown pricing page says price depends on subscriber tiers, in US dollars. Free costs $0 for up to 2,500 subscribers, and sends are unlimited on every plan. Lite is sold through 100,000 and Pro through the 250,000 tier, with Enterprise beyond that and for custom terms. Annual billing has a per-month equivalent: at 1,000 subscribers Lite is $59 a month, or $49 a month billed annually.
+beehiiv's Markdown pricing page says price depends on subscriber tiers, in US dollars. Free costs $0 for up to 2,500 subscribers, and sends are unlimited on every plan. Lite is sold through 100,000 and Pro through the 250,000 tier, with Enterprise beyond that and for custom terms. Annual billing has a per-month equivalent: at 1,000 subscribers Lite is $59 a month, or $49 a month billed annually. These prices follow the change of October 1, 2026, when monthly billing at 10,000 subscribers rose from $109 to $139 on Lite and from $219 to $239 on Pro. The beehiiv figures in the table below were still the same when we checked again on December 22, 2026.
 
 Mailchimp's pricing data uses JPY as the base when viewed from Japan, and notes that USD figures are converted estimates. Displayed prices exclude VAT. Free allows 250 contacts, 500 sends a month and 250 a day. Paid send limits are 10 to 15 times the contact limit. The help center says subscribed, unsubscribed and non-subscribed contacts all count, while archived, cleaned and deleted contacts do not. Past the limit, Free stops sending and paid plans continue, billing add-on blocks.
 
@@ -119,6 +128,8 @@ beehiiv's meter runs on readers. Mailchimp's runs on both contacts and sends. Fo
 beehiiv's pricing FAQ says it takes 0% of paid subscription revenue, and writers keep what they earn minus Stripe's standard fee of 2.9% + $0.30 per transaction. Lite adds the ad network, recommendations, 0% on paid subscriptions, digital products, community and email automations. The ad network and recommendations are marked as not in trial and not in all regions, and the Ad Network FAQ says payouts require Stripe Express, with no PayPal or Wise.
 
 In Mailchimp's comparison table, Free has no automation flows, Essentials allows up to 4 steps, and Standard and Premium allow up to 200 flows. Standard and up add sending custom-coded templates, generative AI features, multivariate testing and predictive segments, and Premium adds phone support and enterprise SSO. SMS is a paid-plan add-on for the US, Canada, European countries and Australia. The Mailchimp pricing and help pages we read did not describe a feature for charging subscriptions or a network that pays publishers for ads.
+
+On December 1, 2026, beehiiv added its advanced website builder to every plan, including Free. Custom pages are 1 on Free, 10 on Lite (5 before) and unlimited from Pro.
 
 Seats are 1, 2, 10 and unlimited on beehiiv, and 1, 3, 5 and unlimited on Mailchimp. Removing branding starts at Pro on beehiiv and Essentials on Mailchimp. Support on beehiiv Free is the beehiiv Agent, with humans from Lite. On Mailchimp Free it is email for the first 30 days, with 24/7 email and chat from Essentials.
 :::

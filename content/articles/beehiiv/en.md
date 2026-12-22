@@ -96,7 +96,16 @@ sources:
     accessedAt: "2026-10-11"
   - label: "beehiiv official: Markdown twin of Pricing (price table by subscriber count, features by plan)"
     url: "https://www.beehiiv.com/pricing.md"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-22"
+  - label: "beehiiv blog: new pricing and plan names (2026-10-01)"
+    url: "https://www.beehiiv.com/blog/beehiiv-pricing-2026"
+    accessedAt: "2026-12-22"
+  - label: "Net Influencer: beehiiv Raises Prices, Faces Pushback From Creators (2026-10-06)"
+    url: "https://www.netinfluencer.com/beehiiv-raises-prices-faces-pushback-from-creators/"
+    accessedAt: "2026-12-22"
+  - label: "usagepricing.com: record of changes to the beehiiv pricing page (2026-12-01, website builder and custom pages)"
+    url: "https://www.usagepricing.com/blueprint/activity/beehiiv-2026-12-01-free-advanced-website-builder"
+    accessedAt: "2026-12-22"
   - label: "beehiiv official: About (founders, headcount, Q2 2026 figures)"
     url: "https://www.beehiiv.com/about"
     accessedAt: "2026-10-11"
@@ -197,7 +206,7 @@ According to the About page (checked 2026-10-11), beehiiv was founded in 2021 by
 :::
 
 :::fact
-According to the pricing page (checked 2026-10-11, US dollars), the default view is "up to 1,000 subscribers, billed annually": Free is $0, Lite $49 a month, Pro $95 a month, and Enterprise custom. According to the page's Markdown twin (/pricing.md), monthly billing at the same 1,000 tier is $59 for Lite and $109 for Pro, and the annual totals are $588 for Lite and $1,140 for Pro. Prices rise with subscriber tiers: Free goes up to 2,500 subscribers, Lite is sold up to the 100,000 tier ($399 a month billed annually, $469 monthly), and Pro up to the 250,000+ tier ($869 and $999 respectively). The FAQ says yearly billing saves up to 20% over monthly, but the price table works out to 13% to 17%. According to the same FAQ, every plan includes unlimited email sends, and beehiiv takes 0% of paid subscription and digital product revenue: writers keep what they earn minus [Stripe](/en/articles/stripe)'s standard processing fee of 2.9% + $0.30 per transaction. Lite adds the ad network, paid subscriptions, automations and MCP write access; Pro adds removal of beehiiv branding, AI bot control, the Send API and up to 10 publications; Enterprise adds SSO (SAML), dedicated IPs, a no-training and zero-retention setting, and bring-your-own AI model keys. The Markdown twin notes that the Ad Network and Recommendations added on Lite are "not in trial; not in all regions." A product update on August 20, 2026 called the upper plan "Max," but the plans listed on the pricing page on 2026-10-11 were Free, Lite, Pro and Enterprise. Rechecked on December 21, 2026, /pricing.md showed the same prices and subscriber tiers, with "Community" and "beehiiv Agent (Write Access)" added as new items in the Lite feature list. In the comparison table, write access for the beehiiv Agent is available on Lite and above, not on Free.
+According to the pricing page (checked 2026-10-11, US dollars), the default view is "up to 1,000 subscribers, billed annually": Free is $0, Lite $49 a month, Pro $95 a month, and Enterprise custom. According to the page's Markdown twin (/pricing.md), monthly billing at the same 1,000 tier is $59 for Lite and $109 for Pro, and the annual totals are $588 for Lite and $1,140 for Pro. Prices rise with subscriber tiers: Free goes up to 2,500 subscribers, Lite is sold up to the 100,000 tier ($399 a month billed annually, $469 monthly), and Pro up to the 250,000+ tier ($869 and $999 respectively). The FAQ says yearly billing saves up to 20% over monthly, but the price table works out to 13% to 17%. According to the same FAQ, every plan includes unlimited email sends, and beehiiv takes 0% of paid subscription and digital product revenue: writers keep what they earn minus [Stripe](/en/articles/stripe)'s standard processing fee of 2.9% + $0.30 per transaction. Lite adds the ad network, paid subscriptions, automations and MCP write access; Pro adds removal of beehiiv branding, AI bot control, the Send API and up to 10 publications; Enterprise adds SSO (SAML), dedicated IPs, a no-training and zero-retention setting, and bring-your-own AI model keys. The Markdown twin notes that the Ad Network and Recommendations added on Lite are "not in trial; not in all regions." These plan names date from the price change of October 1, 2026; before that, the first three were Launch, Scale and Max. Rechecked on December 21, 2026, /pricing.md showed the same prices and subscriber tiers, with "Community" and "beehiiv Agent (Write Access)" added as new items in the Lite feature list. In the comparison table, write access for the beehiiv Agent is available on Lite and above, not on Free. On December 1, the advanced website builder was added to every plan, including Free, and the number of custom pages on Lite went from 5 to 10.
 :::
 
 :::pull
@@ -263,6 +272,10 @@ The pillars of revenue are plan fees that rise with subscriber count and the mon
 
 :::fact
 The Series A post of June 21, 2023 said that in addition to recurring SaaS revenue, the company had three other meaningful revenue streams: the ad network, Boosts and courses. The same post says it did not spend a dollar on acquisition for the first 12 months and that about 90% of monthly growth remained organic, that is, unpaid. Revenue went from about $90,000 in December 2022 (the CEO's blog of November 16, 2023), through a $4 million run rate in June 2023, nearly $7 million expected for 2023, nearly $2 million a month in November 2024 and passing $20 million ARR in July 2025, to $32 million annualized in November 2025. A job posted on September 24, 2026 cites more than $30 million ARR and 100% year-over-year growth. According to the post of November 19, 2025, users have earned more than $45 million on the platform, and the company estimates more than $100 million more earned off-platform but on its rails, such as sponsorships newsletters secure themselves. According to the official partner page (checked 2026-10-11), a referral program pays up to 60% of the revenue from each referred paying customer, monthly, for a full year: the first conversion makes a partner Bronze (50%), and lifetime conversions move them up to Silver (55%) and Gold (60%). Cookies last 60 days, referred users get a 14-day trial and 20% off their first 3 months, payouts are made on the 15th of each month through Dub.co, and more than $2 million has been paid to partners so far. Search ads on Bing or Google (especially on branded terms or domain names) are prohibited, while ads on Meta, LinkedIn and other social platforms are allowed.
+:::
+
+:::fact
+On October 1, 2026, beehiiv raised its prices and renamed its plans: Launch became Free, Scale became Lite and Max became Pro. According to Net Influencer (October 6, 2026), monthly billing at 10,000 subscribers rose from $109 to $139 on Lite (about 28%) and from $219 to $239 on Pro (about 9%). CEO Denk's blog post calls it the second pricing update in nearly five years and says existing customers move to the new prices at their first renewal on or after November 1, 2026, and annual customers when their term ends. The same Net Influencer article reports complaints from writers who had switched to beehiiv, one saying the increase came as ad offers and rates had fallen, another that it came before promised features, alongside a view that beehiiv is still a bargain next to Substack for those who charge for subscriptions.
 :::
 
 :::fact

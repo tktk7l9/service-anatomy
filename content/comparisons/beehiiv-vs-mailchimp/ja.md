@@ -5,7 +5,7 @@ lead: "メールを送る道具を選ぶとき、最初に聞くべきなのは�
 slugA: "beehiiv"
 slugB: "mailchimp"
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 expires:
   - date: "2026-12-31"
@@ -15,7 +15,16 @@ expires:
 sources:
   - label: "beehiiv: PricingのMarkdown版（料金表・プランごとの機能・FAQ）"
     url: "https://www.beehiiv.com/pricing.md"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-22"
+  - label: "beehiiv公式ブログ: 料金とプラン名の改定（2026-10-01）"
+    url: "https://www.beehiiv.com/blog/beehiiv-pricing-2026"
+    accessedAt: "2026-12-22"
+  - label: "Net Influencer: beehiiv Raises Prices, Faces Pushback From Creators（2026-10-06）"
+    url: "https://www.netinfluencer.com/beehiiv-raises-prices-faces-pushback-from-creators/"
+    accessedAt: "2026-12-22"
+  - label: "usagepricing.com: beehiivの料金ページの変更の記録（2026-12-01）"
+    url: "https://www.usagepricing.com/blueprint/activity/beehiiv-2026-12-01-free-advanced-website-builder"
+    accessedAt: "2026-12-22"
   - label: "beehiiv: Pricing"
     url: "https://www.beehiiv.com/pricing"
     accessedAt: "2026-11-02"
@@ -89,7 +98,7 @@ sources:
 ## 料金の単位と無料枠
 
 :::fact
-beehiivのMarkdown版の料金ページによれば、料金は購読者数の段階で決まり、米ドル建て。Freeは0ドルで購読者2,500人まで、メールの送信は全プランで無制限だ。Liteは10万人まで、Proは25万人の段階まで売られ、その先と個別の条件はEnterprise。年払いの月あたりの額もあり、1,000人の段階でLiteは月59ドル、年払いなら月49ドル相当になる。
+beehiivのMarkdown版の料金ページによれば、料金は購読者数の段階で決まり、米ドル建て。Freeは0ドルで購読者2,500人まで、メールの送信は全プランで無制限だ。Liteは10万人まで、Proは25万人の段階まで売られ、その先と個別の条件はEnterprise。年払いの月あたりの額もあり、1,000人の段階でLiteは月59ドル、年払いなら月49ドル相当になる。この料金は2026年10月1日の改定後のもので、購読者1万人の月払いは、Liteが109ドルから139ドルへ、Proが219ドルから239ドルへ上がった。2026年12月22日に見直した時点でも、下の表のbeehiivの値は変わっていない。
 
 Mailchimpの料金データは、日本からの閲覧ではJPYが基準で、USDの表示は換算の見積もりだと注記される。表示価格にVATは含まれない。Freeは連絡先250、月500通、1日250通まで。有料プランの送信上限は連絡先の上限の10倍から15倍。ヘルプによれば、購読中、配信停止、購読していない連絡先のすべてが数に入り、数に入らないのはアーカイブ、クリーニング済み、削除済みだ。上限を超えると、Freeは送信が止まり、有料プランは止まらずに追加のブロックが請求される。
 
@@ -119,6 +128,8 @@ beehiivのメーターは読者の人数で回り、Mailchimpのメーターは�
 beehiivの料金ページのFAQは、有料購読の売上から0%しか取らず、書き手はStripeの標準手数料（1件あたり2.9%＋0.30ドル）を引いた分を受け取ると書く。Liteで広告ネットワーク、おすすめ、有料購読の0%、デジタル商品、コミュニティ、メールの自動化が加わる。広告ネットワークとおすすめには「試用中は不可・一部の地域では不可」と注記され、Ad NetworkのFAQは、収益の受け取りはStripe Expressのみで、PayPalやWiseには対応しないと書く。
 
 Mailchimpの比較表では、自動化のフローはFreeになく、Essentialsは4ステップまで、StandardとPremiumは最大200フロー。Standard以上にカスタムコードのテンプレートの送信、生成AIの機能、多変量テスト、予測セグメントが並び、Premiumに電話サポートとエンタープライズSSOが加わる。SMSは有料プランのアドオンで、対応国は米国、カナダ、欧州の国々、オーストラリアだ。当サイトが読んだMailchimpの料金ページとヘルプには、購読料の課金の機能や、書き手が広告を受け取るネットワークの記載はなかった。
+
+beehiivでは2026年12月1日に、上位版のWebサイトビルダーがFreeを含む全プランに入った。作れるカスタムページは、Freeが1、Liteが10（それまでは5）、Pro以上は無制限だ。
 
 シートはbeehiivが1、2、10、無制限、Mailchimpが1、3、5、無制限。ブランド表示を消せるのはbeehiivがPro以上、MailchimpがEssentials以上だ。サポートはbeehiivのFreeがbeehiiv Agent、Liteから人の対応で、MailchimpのFreeは最初の30日のメールのみ、Essentialsから24時間のメールとチャットになる。
 :::
