@@ -6,7 +6,7 @@ lead: "PayPay's annual report says the company recorded a loss every year from i
 category: consumer-app
 tags: [fintech, payments, mobile-app, points, ipo, microservices, rust, kafka]
 publishedAt: "2026-10-07"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://paypay.ne.jp/"
 # Affiliate link placeholder: the official site shows no consumer affiliate program for the PayPay
@@ -93,6 +93,15 @@ sources:
   - label: "Keitai Watch: PayPay results for the second quarter of the fiscal year ending March 2027 (2026-11-04, Japanese)"
     url: "https://k-tai.watch.impress.co.jp/docs/news/2153395.html"
     accessedAt: "2026-12-21"
+  - label: "ITmedia Mobile: PayPay misuse through hijacked Google and Apple accounts (2026-11-20, in Japanese)"
+    url: "https://www.itmedia.co.jp/mobile/articles/2611/20/news069.html"
+    accessedAt: "2026-12-22"
+  - label: "ITmedia Mobile: PayPay is in the middle of a full security review, says CEO (2026-11-04, in Japanese)"
+    url: "https://www.itmedia.co.jp/mobile/articles/2611/04/news061.html"
+    accessedAt: "2026-12-22"
+  - label: "Keitai Watch: outage of card functions at PayPay from the night of the 25th (2026-11-25, in Japanese)"
+    url: "https://k-tai.watch.impress.co.jp/docs/news/2159303.html"
+    accessedAt: "2026-12-22"
 ---
 
 PayPay is a payment app: you pay by scanning a QR code with your smartphone or by showing one. Launched in 2018, it became Japan's front door to paying without cash, from small neighborhood shops to utility bills. Its operator, PayPay Corporation, listed on Nasdaq in March 2026, and it now describes itself as a company that stacks credit cards, banking, securities and, soon, life insurance on top of payments. Where [Square](/en/articles/square), dissected earlier on this site, spread cashless payments from the merchant side, PayPay spread them from the user side.
@@ -139,6 +148,20 @@ According to "Scaling PayPay with Rust" (February 19, 2025), PayPay has run on J
 
 :::guess
 PayPay's platform appears to have evolved not by rewriting but by replacing the parts where cost or performance limits became visible. The payment database, where writes concentrate, moved from Aurora to TiDB, and the common logic of the gateways that receive all traffic moved from Java and Node.js into Rust sidecars. Both follow the same pattern of leaving how applications are written unchanged and swapping out only the heaviest part, presumably a practical way to migrate without stopping a system that processes 30 million payments a day. That the 2019 post presented this design as the system behind the "¥10 billion campaign" suggests the early decision to prioritize surviving explosive growth, with microservices each team could build independently and proven Java, still forms the foundation today.
+:::
+
+## Misuse and compensation
+
+:::fact
+According to ITmedia Mobile (November 20, 2026), PayPay warned that it had recently confirmed cases in which someone hijacked a linked Apple, Google or Yahoo! JAPAN account, signed in to PayPay from there and used it. The method is hard to catch with PayPay's own detection, and users are advised to turn on two-factor authentication for each linked account and not to reuse passwords. PayPay compensates unauthorized use in full, on conditions that include applying within 60 days of the damage and filing a report with the police. Another article from the same outlet says that "transfer fraud", in which a link in a text message opens the app and a few taps send the balance away, has been increasing since spring.
+:::
+
+:::fact
+At the earnings briefing on November 4, CEO Ichiro Nakayama said the company was in the middle of a full review, including AI-based vulnerability checks, early detection and checks of its network. On the night of November 25, an outage stopped payments with PayPay Credit and purchases of vouchers for using other companies' cards, among other functions, but PayPay said no cyberattack or unauthorized access had been confirmed. Payments from the balance kept working.
+:::
+
+:::guess
+However firmly PayPay's own sign-in is locked, a weak account at another company linked to the entrance opens the door. With 73 million registered users, what needs protecting appears to extend beyond the app to the other accounts people hold and to their habits around text messages.
 :::
 
 ## Business model

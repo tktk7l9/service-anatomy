@@ -139,6 +139,9 @@ sources:
   - label: "@IT: about 110,000 passwords stored in plain text in the Lolipop! leak affecting about 510,000 (2026-12-01, Japanese)"
     url: "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news032.html"
     accessedAt: "2026-12-22"
+  - label: "Lolipop! official: report on the PHP vulnerability maintenance and its course (in Japanese)"
+    url: "https://lolipop.jp/info/news/8239/"
+    accessedAt: "2026-12-22"
 ---
 
 Lolipop! is a Japanese shared hosting service that GMO Pepabo has run since 2001. It rents shared servers from ¥121 a month, mostly for WordPress sites and email. On top of that base, 2026 stacked five new services for AI agents in six months. A business of renting cheap servers in volume and a signboard reading "domestic infrastructure for AI" now live under the same brand. When we checked on December 22, 2026, however, new sign-ups for the rental server were closed, and in November the company had announced a leak of customer information.
@@ -196,6 +199,16 @@ According to the Pepabo Tech Portal interview of 2026-09-30 (part 2), Deploy Now
 
 :::guess
 The shared servers themselves appear to sit on the company's own bare metal and OpenStack private cloud (the Nyah network seen in this site's observation), and a ¥121 monthly price presumably holds only because owned equipment keeps the cost down. The 2026 services add, outside those shared servers, an independent server per AI agent (AI Agent Cloud), containers that start only when accessed (Deploy Now), and a front door to each vendor's LLMs (AI Gateway), each billed on a different unit from the shared host's prepaid long-term contracts. Deploy Now's disposable build environments and sleep-and-wake behavior presumably reuse the container platforms listed in the tech stack, such as Kubernetes and haconiwa. The design of skill.md, which has the AI drive a browser on its own, can also be read as the flip side of a control panel that only got a public API in July 2026 and still has operations that are not exposed through it.
+:::
+
+## Early on October 22, customers' sites go dark
+
+:::fact
+On the night of October 21, 2026, details and fixes were published for two flaws in PHP (CVE-2026-109618 and CVE-2026-109619, known as PHP2Shell) that could let outsiders run programs without signing in. According to Lolipop!'s official report, it stopped showing customers' sites on some servers at around 3:09 on October 22 and resumed at around 13:00. Because the stop was applied per server, sites on fixed versions and sites that do not use PHP also became unavailable. Official fixed releases existed only for 8.2 and later, so it applied the fix code provided by the PHP developers to 7.4 through 8.1, and its own fixes based on the official ones to 5.3 through 7.3. It says it saw traffic that appeared to target the flaws, but has not confirmed any unauthorized access or leak.
+:::
+
+:::guess
+Letting customers choose versions the developers no longer support, as far back as 5.3 from nearly 20 years ago, is welcome to people with old sites. In return, the company has to fix flaws itself each time one is found. The half-day stop appears to have shown how heavy that breadth of versions becomes in an emergency.
 :::
 
 ## Autumn 2026: sign-ups closed, and a leak of 510,000 records

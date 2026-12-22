@@ -6,7 +6,7 @@ lead: "Under the large \"¥299/mo\" on the pricing page, a smaller line reads: 4
 category: dev-tool
 tags: [hosting, website-builder, ai, mcp, small-business, vibe-coding]
 publishedAt: "2026-09-30"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.hostinger.com/"
 # Affiliate link placeholder: Hostinger runs its own public affiliate program
@@ -132,6 +132,9 @@ sources:
   - label: "Hostinger blog: launch of GPU hosting (2026-12-16)"
     url: "https://www.hostinger.com/blog/gpu-hosting-launch/"
     accessedAt: "2026-12-21"
+  - label: "Hostinger blog: Hostinger deploys protections against php2shell PHP vulnerabilities (2026-10, updated 10-23)"
+    url: "https://www.hostinger.com/blog/protecting-php2shell/"
+    accessedAt: "2026-12-22"
 ---
 
 Hostinger is still little known in Japan. Worldwide, though, it had 4.6 million customers and €275.4 million in revenue in 2025, and it has grown by more than 50% for four consecutive years. What it sells is web hosting for a few hundred yen a month, plus an AI site builder and an agent stacked on top. Behind the bargain-looking price sits a design that collects cash first, pays referrers generously, and recoups on renewal.
@@ -185,6 +188,16 @@ According to the official blog post of 2019-08-25 (updated 2019-11-25), on Augus
 
 :::guess
 The company's own website sits behind Cloudflare, and the control panel is protected by a managed challenge. Shared hosting runs on LiteSpeed and NVMe, and while the AI Builder backend is described as "native," neither the database engine nor the runtime that executes AI Builder apps is disclosed. Given that the 2019 breach was a privilege escalation into the API server, the decision from 2025 onward to open the API and MCP widely to outside AI agents is best read together with boundary design such as the 90 requests per minute limit and OAuth with PKCE. The choice to run CI infrastructure like fireactions on its own physical servers suggests a policy of holding down costs with owned hardware rather than cloud fees.
+:::
+
+## An emergency PHP fix, and who does the work
+
+:::fact
+On the critical PHP flaws published on October 21, 2026 (CVE-2026-109618 and CVE-2026-109619, known as PHP2Shell), Hostinger's official blog says it first added firewall rules that block the attack patterns and turned off the feature used for exploitation, then rolled out the fixed builds, finishing at 06:44 UTC on October 22. All plans except VPS are covered, with nothing for customers to do. On web, cloud and cPanel hosting, it patched PHP 5.2 through 8.5, including versions the developers no longer support. On a VPS, managing PHP is the customer's job, so it asks them to update to a fixed version right away.
+:::
+
+:::guess
+Within the same company, shared hosting customers were fixed while they slept, and VPS customers had to fix things themselves. The difference between the two contracts is usually described in terms of price and freedom, but it is also a difference in who does the work in an emergency.
 :::
 
 ## Business model

@@ -6,7 +6,7 @@ lead: "mixhostの料金表には、契約期間ごとに2つの値段が並ぶ�
 category: dev-tool
 tags: [hosting, wordpress, small-business, php, litespeed, cpanel]
 publishedAt: "2026-10-10"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://mixhost.jp/"
 # Affiliate link placeholder: mixhost distributes its ads only through two affiliate networks,
@@ -127,6 +127,9 @@ sources:
   - label: "mixhostニュース: 「mixhost AI Builder」提供開始のお知らせ（2026-12-02）"
     url: "https://mixhost.jp/news/1994"
     accessedAt: "2026-12-21"
+  - label: "mixhostのお知らせ: 【完了】PHPの重大な脆弱性への対応について（2026-10-22）"
+    url: "https://mixhost.jp/news/1974"
+    accessedAt: "2026-12-22"
 ---
 
 mixhostは、WordPressのブログや小さな会社のサイトを置くための国内のレンタルサーバーだ。当サイトが解剖した[エックスサーバー](/ja/articles/xserver)や[ConoHa WING](/ja/articles/conoha-wing)、[ロリポップ！](/ja/articles/lolipop)、[さくらのレンタルサーバ](/ja/articles/sakura-rental-server)が、大手のIT企業のグループや長い歴史を背景に持つのに対し、mixhostは2016年に設立された大阪の会社が運営する。管理画面には、mixhost自身が「世界シェアNo.1」と紹介するcPanelを採用し、アダルトサイトの運営や再販も全プランで認める。国内の共用サーバーのなかでは、作り方も、許す範囲も、少し違う場所に立っている。
@@ -177,6 +180,10 @@ mixhostのお知らせによれば、2026年10月27日に、マイページへ�
 
 :::guess
 cPanel、LiteSpeed、CloudLinux、Imunify360、WHMCSという組み合わせは、海外のホスティング会社で広く使われる市販の部品の構成とみられる。管理画面や課金の仕組みを自社で作らずに既製品のライセンスで組み立てることで、機能の幅を大手に近づけられる。その代わり、ライセンスの費用は利用者が増えるほど積み上がり、部品の値上げが利益率に響きやすい構造と推測される。会社概要の主要取引先には、データセンターやクラウド、CDNを手がけるさくらインターネット、GMOインターネット、アカマイ・テクノロジーズが並ぶが、どの会社が何を担っているかは公開されていない。
+:::
+
+:::fact
+2026年10月21日に公開されたPHPの重大な欠陥（CVE-2026-109618、CVE-2026-109619）への対応は、公式のお知らせによれば、翌22日10時18分ごろに全サーバーで終わった。採用しているCloudLinuxが、開発元の支えの終わった版にも修正を出しているため、対象はPHP 5.2から8.5まで。版の番号は修正の前後で変わらず、利用者の作業は要らない。8.2より古い版を使う人には、新しい版への切り替えを勧めている。
 :::
 
 ## 2025年4月の値下げ
