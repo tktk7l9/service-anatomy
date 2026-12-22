@@ -1,13 +1,13 @@
 ---
 service: "Bluesky"
-title: "The Test Bed for a Social Network You Can Move Out Of — Bluesky's Protocol Bet With 43 Million Users"
-description: "Dissecting Bluesky, the decentralized social network: the AT Protocol federation that separates PDS, Relay, and AppView; account portability via DIDs; stackable moderation; the $100M Series B; and the still-unfinished business model — from official documentation."
-lead: "Every complaint about social media shares one root: your account and your audience are hostages of the operator. Bluesky implements 'move out with your whole account' as a technical specification, and is testing it on 43 million real users. We dissect the protocol design and the unfinished business behind it."
+title: "48 Million Signed Up, Half as Many Show Up — Bluesky Is Betting on a Spec You Can Move Out With, Not an App"
+description: "Dissecting Bluesky, the decentralized social network: the AT Protocol federation that separates PDS, Relay, and AppView; account portability via DIDs; stackable moderation; Spaces for limited audiences; and a plan to earn from payments rather than ads — from official announcements and press reports."
+lead: "Every complaint about social media shares one root: your account and your audience are hostages of the operator. Bluesky implements 'move out with your whole account' as a technical specification. Registrations have grown to about 48 million, but by one estimate half as many people open the app each month as in late 2024. The company is shifting its weight to the protocol anyway."
 category: media
 tags: [social-media, decentralized, at-protocol, open-source, community]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://bsky.app/"
 vendor: "Bluesky Social, PBC"
 origin: "US"
@@ -62,21 +62,65 @@ sources:
     accessedAt: "2026-07-17"
   - label: "Bluesky official blog: Bluesky names Toni Schneider CEO (2026-07-10)"
     url: "https://bsky.social/about/blog/07-10-2026-toni-schneider-ceo"
-    accessedAt: "2026-09-28"
-  - label: "Wikipedia (aggregated): Bluesky (registered users as of 2026-10-14)"
-    url: "https://en.wikipedia.org/wiki/Bluesky"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-22"
+  - label: "TechCrunch: active user estimates (Similarweb, 2026-08-11)"
+    url: "https://techcrunch.com/2026/08/11/blueskys-active-user-base-is-shrinking-as-its-focus-expands-beyond-the-app/"
+    accessedAt: "2026-12-22"
+  - label: "Skyscraper: registered users over time (third-party counter, December 2026)"
+    url: "https://getskyscraper.com/blog/how-many-people-use-bluesky-2026-user-growth"
+    accessedAt: "2026-12-22"
+  - label: "Bluesky official blog: service interruption and DDoS update (2026-04-20)"
+    url: "https://bsky.social/about/blog/04-20-2026-bluesky-service-interruption-update3"
+    accessedAt: "2026-12-22"
+  - label: "Bluesky official blog: the moderation inbox (2026-10-30)"
+    url: "https://bsky.social/about/blog/10-30-2026-moderation-inbox"
+    accessedAt: "2026-12-22"
+  - label: "TechCrunch: Attie, an AI app for building custom feeds (2026-03-28)"
+    url: "https://techcrunch.com/2026/03/28/bluesky-leans-into-ai-with-attie-an-app-for-building-custom-feeds/"
+    accessedAt: "2026-12-22"
+  - label: "TechCrunch: research features in Attie (2026-07-24)"
+    url: "https://techcrunch.com/?p=3146304"
+    accessedAt: "2026-12-22"
+  - label: "TechCrunch: building games and sites with Attie (2026-10-15)"
+    url: "https://techcrunch.com/?p=3178080"
+    accessedAt: "2026-12-22"
+  - label: "AT Protocol official blog: the ATP working group at the IETF (2026-04-02)"
+    url: "https://atproto.com/blog/kicking-off-the-atp-working-group"
+    accessedAt: "2026-12-22"
+  - label: "Public Ledger of Credentials Organization: formation announcement (2026-09-28)"
+    url: "https://blog.plcred.org/3mwlphq42d227"
+    accessedAt: "2026-12-22"
+  - label: "AT Protocol official blog: Spaces public beta (2026-12-01)"
+    url: "https://atproto.com/blog/the-spaces-public-beta-is-now-live"
+    accessedAt: "2026-12-22"
+  - label: "TechCrunch: plans for payments (2026-10-15)"
+    url: "https://techcrunch.com/2026/10/15/bluesky-wants-to-make-it-easier-to-buy-sell-and-fundraise-on-the-network/"
+    accessedAt: "2026-12-22"
+  - label: "Bluesky official blog: profile links (2026-10-22)"
+    url: "https://bsky.social/about/blog/10-22-2026-introducing-profile-links"
+    accessedAt: "2026-12-22"
+  - label: "Ivris Tech: summary of the CEO interview with The Verge (secondary)"
+    url: "https://ivristech.com/bluesky-monetization-2026-affiliate-model/"
+    accessedAt: "2026-12-22"
 ---
 
-As Twitter turned into X, the world was reminded of an unspoken default: a social network belongs to its operator, and users are tenants. Bluesky is the technical rebuttal. It implements the separation of accounts, data, and follow graphs from the operator — not as an ideal but as protocol specification — and is now validating it under the real traffic of 43 million users.
+As Twitter turned into X, the world was reminded of an unspoken default: a social network belongs to its operator, and users are tenants. Bluesky is the technical rebuttal. It implements the separation of accounts, data, and follow graphs from the operator, not as an ideal but as protocol specification. In 2026 that specification spread beyond the company while the app itself lost momentum.
 
 ## What the service is
 
 At first glance, Bluesky is a microblogging network that looks a lot like vintage Twitter. But the real product is the AT Protocol (atproto) beneath it; the Bluesky app is officially just one application on the protocol.
 
 :::fact
-Per the official blog (March 2026), Bluesky raised a $100 million Series B led by Bain Capital Crypto in April 2025 (over $120 million raised in total). Users grew from 13 million at the October 2024 Series A to more than 43 million; the network holds roughly 20 billion public records (posts, likes, and so on); over 1,000 atproto apps are used weekly and SDKs are downloaded 400,000+ times monthly. The operator is a public benefit corporation, and founding CEO Jay Graber moved to the role of Chief Innovation Officer. Toni Schneider, interim CEO since March 2026, was named CEO in an official blog post on July 10, 2026. The official user figure remains "more than 43 million," while Wikipedia's aggregated figure puts registered users at over 47 million as of October 14, 2026.
+Per the official blog (March 2026), Bluesky raised a $100 million Series B led by Bain Capital Crypto in April 2025 (over $120 million raised in total). The network holds roughly 20 billion public records (posts, likes, and so on); over 1,000 atproto apps are used weekly and SDKs are downloaded 400,000+ times monthly. The operator is a public benefit corporation. Founding CEO Jay Graber moved to the role of Chief Innovation Officer, and Toni Schneider, interim CEO since March 2026, became CEO on July 10. Schneider was the founding CEO of Automattic, the company behind WordPress.com.
 :::
+
+User numbers have to be read in two parts: everyone who ever signed up, and the people using it now.
+
+:::fact
+Registrations stood at 47,948,492 on December 1, 2026 and passed 48.1 million on December 8, per a third-party counter (Bluesky Stats by Jaz, cited by Skyscraper). Bluesky does not publish daily or monthly active users. Similarweb estimates reported by TechCrunch (August 11, 2026) put the mobile app's monthly users at 10.7 million in Q2 2026, down about 52% from an average of roughly 22.1 million in Q4 2024, with about 3 million daily users in July 2026. In the same estimates Threads had 147 million daily users and X had 123.7 million. The figures cover the mobile app only, not the web version or third-party clients.
+:::
+
+April 2026 also brought outages from a large DDoS attack. As of April 20 the official blog said the app had been largely stable since the evening of April 16 and that there was no evidence of unauthorized access to private user data.
 
 :::pull
 Bluesky's product is not "an X alternative app." It is a specification that makes the operator of a social network replaceable — the app is merely the demonstration.
@@ -90,8 +134,9 @@ Bluesky's experience design commits to being a decentralized network that never 
 
 - **Conservative surface, radical substance.** The UI follows old Twitter's grammar almost exactly, minimizing switching costs. The complexity of federation is deliberately sunk into the protocol layer and hidden from the surface.
 - **Feeds you can choose — and build.** Instead of a single For You algorithm, custom feeds can be selected or authored. It is the feature where the ideology shows most: editorial control of the timeline shifts from operator to user.
-- **Moderation is stackable too.** By subscribing to labelers, users choose whose judgments about unwanted content to adopt — aiming at a third path between one central standard and lawlessness.
-- **The weaknesses: network effects, and explaining it to normal people.** A social network without your friends is dead on arrival, and the value of DIDs and PDSes stays invisible until you need to migrate. Like insurance, the product proves its worth only after the disaster — structurally hard to market.
+- **Moderation is stackable too.** By subscribing to labelers, users choose whose judgments about unwanted content to adopt — aiming at a third path between one central standard and lawlessness. On October 30, 2026 a "moderation inbox" entered beta, gathering your reports, actions taken on your account, and appeals inside the app.
+- **AI lives in a separate app.** Attie, announced in March 2026, is a standalone app that builds custom feeds from plain-language requests. It added topic research in July and, in October, tools for making and publishing simple games, sites, and polls. It is free, per TechCrunch (July 24).
+- **The weaknesses: network effects, and explaining it to normal people.** A social network without your friends is dead on arrival, and the value of DIDs and PDSes stays invisible until you need to migrate. Like insurance, the product proves its worth only after the disaster — structurally hard to market. Estimates of falling usage alongside rising registrations can be read as that weakness showing up in the numbers.
 
 ## Tech stack
 
@@ -105,16 +150,30 @@ Per official documentation, the network splits into three roles: the PDS (person
 This is pragmatic decentralization — federate in principle, but run the working system centrally first. The official docs themselves expect Relays to converge on a few large full-network providers plus a long tail of partial ones, given the resource demands; the design reads as "a replaceable center," not pure P2P. The sharpest divergence from ActivityPub (Mastodon and kin) is putting account portability at the spec's center — a visible lesson learned from federations that force users to choose a server on day one.
 :::
 
-## Business model
-
-The most unfinished organ in this dissection is monetization.
+2026 was also the year the specification started moving out of the company's hands.
 
 :::fact
-The official blog frames the Series B as funding growth and open social infrastructure; no advertising revenue or established subscription revenue has been disclosed. The company is a public benefit corporation and has repeatedly stated its intent to avoid dependence on surveillance advertising.
+On standards, the IETF created an Authenticated Transfer Protocol (ATP) working group (official blog, April 2). Its initial scope is the data structure of public repositories, how they are synchronized, the AT URI scheme, and requirements for resolving account identifiers. Labeling and moderation, and non-public data, are out of scope. For the PLC directory, which manages account identifiers, a registered Swiss association called the Public Ledger of Credentials Organization announced its formation on September 28. Bluesky provided the bootstrap funding, and the association plans to take over the directory's assets and operations.
+:::
+
+:::fact
+The other change is that a specification built around public data gained places only some people can see. The mechanism, called Spaces, reached alpha in August and public beta on December 1. Per the official blog, data still lives in each person's own PDS, and only people granted access can see what is inside. It is enabled across the network, including Bluesky, and more than 1,300 PDS hosts turned it on within 24 hours.
 :::
 
 :::guess
-Reports point to a subscription called Bluesky+, and monetization will likely combine "charges that don't distort the experience" — custom domains, premium features, developer services. Whether subscriptions alone can carry infrastructure costs at 43-million-user scale is unknown; the $100 million is effectively a runway for inventing the revenue model. And the structural dilemma remains: the more the protocol succeeds, the more replaceable Bluesky the company becomes. How it resolves that — through the PBC structure and first-mover advantages inside its own ecosystem — is the real thing to watch in this experiment.
+Handing standards and identifiers to outside bodies appears meant to back the promise of a replaceable operator with structure rather than goodwill. The weakest point of that promise was that Bluesky itself runs the identifier ledger. Once the handover is done there will be one weak point fewer, but as of this writing it is still a plan.
 :::
 
-What Bluesky is trying to prove is not that social media can be good, but that you can leave when it turns bad. People only settle where an exit is guaranteed — and this 43-million-person social experiment is the first attempt to answer a decade-old question about who owns social media with an implementation instead of an argument.
+## Business model
+
+The most unfinished organ in this dissection is monetization, though its direction came into view during 2026.
+
+:::fact
+The official blog frames the Series B as funding growth and open social infrastructure, and no advertising or subscription revenue has been disclosed. At TechCrunch Disrupt on October 15, 2026, Schneider and COO Rose Wang said payments would arrive "in the coming months." The feature would let people financially support posts and accounts they like, as a first step toward revenue without ads. Wang rejected the idea that advertising is an inevitable step that ruins the network. No fees, launch date, or payment provider were given. On October 22 profiles gained a links section, where links to support sites such as Patreon and Ko-fi appear as prominent green buttons.
+:::
+
+:::guess
+In an August interview on a podcast from The Verge, Schneider reportedly leaned toward taking a share of the subscription and shopping revenue that Bluesky generates, putting it as "We make money when everybody else makes money" (per a summary by Ivris Tech). Rather than the paid plan reported earlier as Bluesky+, the company appears to be choosing to be the route money travels through. Fee income, however, scales with how many people are there and how much money moves. If the estimates of falling usage are right, both have to grow while the $100 million lasts. The structural dilemma also remains: the more the protocol succeeds, the more replaceable Bluesky the company becomes. How it resolves that, through the PBC structure and its head start inside its own ecosystem, is the real thing to watch.
+:::
+
+What Bluesky is trying to prove is not that social media can be good, but that you can leave when it turns bad. People only settle where an exit is guaranteed. The 2026 numbers pose the question from the other side: what makes people stay in a place they can leave at any time? The specification has begun to spread beyond the company. What it needs next is a reason to open the app every day.
