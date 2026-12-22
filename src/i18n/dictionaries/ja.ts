@@ -90,6 +90,13 @@ const ja = {
     allTitle: "すべての解剖記事",
     allLead: "公開したすべての解剖記事を、新しい順に並べています。",
   },
+  filter: {
+    articles: "サービス名やタイトルでしぼり込む",
+    tech: "技術名でしぼり込む",
+    comparisons: "サービス名やタイトルでしぼり込む",
+    count: "{count}件を表示中",
+    empty: "当てはまる項目がありません",
+  },
   tech: {
     indexTitle: "技術データベース",
     indexLead:

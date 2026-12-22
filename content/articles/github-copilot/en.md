@@ -6,7 +6,7 @@ lead: "\"A quick chat question and a multi-hour autonomous coding session can co
 category: dev-tool
 tags: [ai, developer-tools, code-assistant, coding-agent, github, usage-based-pricing]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 serviceUrl: "https://github.com/features/copilot"
 vendor: "GitHub, Inc. (owned by Microsoft)"
@@ -72,16 +72,16 @@ sources:
     accessedAt: "2026-11-02"
   - label: "GitHub Docs: Plans for GitHub Copilot (plans, allowances, models)"
     url: "https://docs.github.com/en/copilot/get-started/plans"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-22"
   - label: "GitHub: Copilot plan comparison page"
     url: "https://github.com/features/copilot/plans"
     accessedAt: "2026-11-02"
   - label: "GitHub Docs: Usage-based billing for individuals"
     url: "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-22"
   - label: "GitHub Docs: Usage-based billing for organizations and enterprises"
     url: "https://docs.github.com/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/billing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-22"
   - label: "GitHub Docs: Models and pricing (per-model token rates)"
     url: "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"
     accessedAt: "2026-12-21"
@@ -123,7 +123,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "GitHub Docs: About third-party agents"
     url: "https://docs.github.com/en/copilot/concepts/agents/about-third-party-agents"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-22"
   - label: "GitHub Docs: About Copilot code review"
     url: "https://docs.github.com/en/copilot/concepts/code-review/code-review"
     accessedAt: "2026-11-02"
@@ -135,7 +135,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "GitHub Docs: Hosting of models for GitHub Copilot"
     url: "https://docs.github.com/en/copilot/reference/ai-models/model-hosting"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-22"
   - label: "GitHub Changelog: MAI-Code-1-Flash available on more Copilot surfaces (2026-06-18)"
     url: "https://github.blog/changelog/2026-06-18-mai-code-1-flash-available-on-more-copilot-surfaces/"
     accessedAt: "2026-11-02"
@@ -172,11 +172,25 @@ sources:
   - label: "GitHub: microsoft/vscode-copilot-chat (archived repository)"
     url: "https://github.com/microsoft/vscode-copilot-chat"
     accessedAt: "2026-11-02"
+  - label: "GitHub Changelog: GitHub Copilot models deprecated on December 14, 2026 (2026-12-15)"
+    url: "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/"
+    accessedAt: "2026-12-22"
+  - label: "GitHub Changelog: Kimi K3.1 Pro is now available in GitHub Copilot (2026-12-15)"
+    url: "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/"
+    accessedAt: "2026-12-22"
+  - label: "GitHub Changelog: GPT-6.3 Astra in GitHub Copilot (2026-12-11)"
+    url: "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
+    accessedAt: "2026-12-22"
+  - label: "GitHub Changelog: Copilot code review: Max, Adaptive, security scans, and holiday discount (2026-12-15)"
+    url: "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
+    accessedAt: "2026-12-22"
 expires:
   - date: "2026-12-31"
-    claim: "The flex allotments of Pro, Pro+ and Max (500, 3,100 and 10,000 credits). They are described as variable, so check the current amounts"
-  - date: "2026-12-31"
     claim: "The 30% model-cost discount on Copilot Fusion for paid plans (extended from November 30 to December 31, checked 2026-12-15). Check what applies after it ends"
+  - date: "2027-01-13"
+    claim: "Balanced being the default effort level of Copilot code review (scheduled to change to Adaptive on January 14, 2027). Rewrite once it has changed"
+  - date: "2027-01-31"
+    claim: "The flex allotments of Pro, Pro+ and Max (500, 3,100 and 10,000 credits). They are described as variable, so check the current amounts"
   - date: "2027-03-31"
     claim: "GitHub's migration to a multi-region deployment in Azure (expected to finish early next year). Check whether it has finished"
   - date: "2027-05-17"
@@ -207,7 +221,9 @@ The current plans are below (official docs, accessed 2026-11-02). All prices are
 | Enterprise | $39 per granted seat/month | 3,900 per user (pooled across the organization) | Priority access to premium models |
 | Copilot access | $0 for GitHub Enterprise Cloud license holders; $10 per user/month for Copilot Standalone | No included allowance; usage billed separately | Priority access to premium models |
 
-According to the model table in the docs, Claude Sonnet 5.5, Grok 4.7, Kimi K3 and MAI-Code-1.1-Flash are available from Pro, while Claude Opus 5.5, Claude Fable 5.1, GPT-5.6 Sol and GPT-6.1 Sol start at Pro+. Completions and next edit suggestions do not consume credits and are unlimited on paid plans. Copilot is not currently available for GitHub Enterprise Server.
+According to the model table in the docs, Claude Sonnet 5.5, Grok 4.7, Kimi K3 and MAI-Code-1.1-Flash are available from Pro, while Claude Opus 5.5, Claude Fable 5.1, GPT-5.6 Sol and GPT-6.1 Sol start at Pro+ (read on November 2, 2026). Completions and next edit suggestions do not consume credits and are unlimited on paid plans. Copilot is not currently available for GitHub Enterprise Server.
+
+The models on offer turn over within weeks. According to GitHub's changelog, Claude Fable 5, Claude Haiku 4.5 (except on annual individual plans), Gemini 3.8 Flash, Gemini 4 Argon and Grok 4.6 were retired from most Copilot experiences on December 14, 2026, and Kimi K3 was announced to follow on December 18. Kimi K3.1 Pro arrived from Pro up, and GPT-6.3 Astra from Pro+ up. The model table in the plans documentation we read on December 22 also lists Claude Opus 5.6, Sonnet 5.6 and Fable 5.2 and Gemini 4 Neon.
 :::
 
 :::fact
@@ -227,7 +243,7 @@ The UX question for Copilot has moved from how good the screens are to how littl
 - **Completions stayed like running water.** Completions and next edit suggestions sit outside credits and keep working even under a $0 organization budget. The feature developers touch most during the day was taken off the meter. That can also be read as protecting the entry point where the monthly fee is felt.
 - **The product is drifting back to not asking you to pick a model.** According to the official Octoverse, 63% of paying developers used auto selection at least once in September 2026, and 61% of those who chose models themselves used more than one. Paying users touched 47 distinct models that month. Having multiplied the choices, GitHub is now trying to replace them with a choice of effort, Standard, High or Max, in Copilot Fusion.
 - **The unit of work became the pull request.** The cloud agent can be started by assigning an issue, from the Agents tab, or by a mention on a pull request, and it is corrected through review requests and comments. Nothing new has to be learned; the agent rides on a routine developers already know.
-- **Cost remains hard to read.** The price of a request depends on the model and the tokens. Even the code review estimates are wide: $0.05 to $1 for Lite, $0.25 to $5 for the default Balanced, and $1.50 to $25 for Max in public preview, with Actions minutes on top. The docs provide alerts and budgets, but they ask for decisions a flat fee never required.
+- **Cost remains hard to read.** The price of a request depends on the model and the tokens. Even the code review estimates are wide: $0.05 to $1 for Lite, $0.25 to $5 for the default Balanced, and $1.50 to $25 for Max, with Actions minutes on top. On December 15, 2026 GitHub added Adaptive, which picks one of the three from the complexity and risk of the pull request, and the default is due to change from Balanced to Adaptive on January 14, 2027. The docs provide alerts and budgets, but they ask for decisions a flat fee never required.
 - **Running out now behaves differently.** The automatic fallback to a cheaper model is gone. Individuals set an extra budget, upgrade for the difference, or wait for the reset on the first of the month. Organization admins can stop usage with per-user budgets.
 
 :::fact
@@ -257,7 +273,7 @@ GitHub's changelog says Fusion Max scored 60 on the Artificial Analysis Coding A
 :::
 
 :::fact
-According to the official model hosting page, GitHub has a zero data retention agreement with OpenAI and a similar one with Anthropic for generally available features, though Claude Fable 5 and 5.1 are not covered by default and some beta or preview features are excluded. GitHub hosts Kimi K3 on Fireworks AI, and prompts and completions are not sent to Moonshot AI.
+According to the official model hosting page, GitHub has a zero data retention agreement with OpenAI and a similar one with Anthropic for generally available features, though Claude Fable 5, 5.1 and 5.2 are not covered by default and some beta or preview features are excluded. GitHub hosts Kimi K3 on Fireworks AI, and prompts and completions are not sent to Moonshot AI. Its successor, Kimi K3.1 Pro, is also hosted on Fireworks AI and is off by default for Business and Enterprise.
 
 On the client side, Microsoft announced on May 19, 2025 that it would open source the Copilot Chat extension. The MIT-licensed microsoft/vscode-copilot-chat repository was archived on May 20, 2026, and its README says development moved into the main VS Code repository. The surfaces GitHub's changelog names for MAI-Code-1-Flash include Copilot CLI, the cloud agent, the Copilot app, Copilot Chat on GitHub, Visual Studio, GitHub Mobile, JetBrains IDEs, Eclipse and Xcode.
 :::

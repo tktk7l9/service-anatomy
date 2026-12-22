@@ -88,6 +88,13 @@ const en: Dictionary = {
     allTitle: "All dissections",
     allLead: "Every published dissection, newest first.",
   },
+  filter: {
+    articles: "Filter by service or title",
+    tech: "Filter by technology",
+    comparisons: "Filter by service or title",
+    count: "Showing {count}",
+    empty: "Nothing matches",
+  },
   tech: {
     indexTitle: "Tech Index",
     indexLead:

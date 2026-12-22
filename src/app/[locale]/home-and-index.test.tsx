@@ -1,4 +1,4 @@
-import { render, screen, within } from "@testing-library/react";
+import { fireEvent, render, screen, within } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import { Header } from "@/components/header";
 import { ALL_ARTICLES } from "@/engine/articles";
@@ -52,6 +52,16 @@ describe("articles index page", () => {
     expect(container.querySelectorAll("h1")).toHaveLength(1);
     expect(container.querySelectorAll(".article-index h2")).toHaveLength(ALL_ARTICLES.length);
     expect(container.querySelector("h3")).toBeNull();
+  });
+
+  it("filters the list by service name", async () => {
+    render(await ArticlesIndexPage({ params: Promise.resolve({ locale: "ja" }) }));
+    fireEvent.change(screen.getByRole("searchbox", { name: "サービス名やタイトルでしぼり込む" }), {
+      target: { value: "github copilot" },
+    });
+    const shown = screen.getAllByRole("listitem").map((item) => within(item).getByRole("link"));
+    expect(shown.length).toBeLessThan(ALL_ARTICLES.length);
+    expect(shown.map((link) => link.getAttribute("href"))).toContain("/ja/articles/github-copilot");
   });
 
   it("is canonical at /{locale}/articles with ja/en alternates", async () => {

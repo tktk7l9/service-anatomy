@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/json-ld";
+import { ListFilter } from "@/components/list-filter";
 import { TechIndexList } from "@/components/tech-index-list";
 import { allTech } from "@/engine/articles";
 import { languageAlternates } from "@/engine/seo/alternates";
@@ -59,7 +60,14 @@ export default async function TechIndexPage({
         <h1>{dict.tech.indexTitle}</h1>
         <p className="count">{dict.tech.indexLead}</p>
       </header>
+      <ListFilter
+        listId="tech-index"
+        label={dict.filter.tech}
+        countTemplate={dict.filter.count}
+        emptyMessage={dict.filter.empty}
+      />
       <TechIndexList
+        id="tech-index"
         locale={locale}
         rows={tech.map(({ slug, name, count }) => [slug, name, count] as const)}
       />

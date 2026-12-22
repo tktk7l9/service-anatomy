@@ -6,7 +6,7 @@ lead: "「手軽な質問と数時間の自律コーディングが、利用者�
 category: dev-tool
 tags: [ai, developer-tools, code-assistant, coding-agent, github, usage-based-pricing]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 serviceUrl: "https://github.com/features/copilot"
 vendor: "GitHub, Inc.（Microsoft傘下）"
@@ -72,16 +72,16 @@ sources:
     accessedAt: "2026-11-02"
   - label: "GitHub公式ドキュメント: Plans for GitHub Copilot（プラン・枠・モデル）"
     url: "https://docs.github.com/en/copilot/get-started/plans"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-22"
   - label: "GitHub公式: Copilotのプラン比較ページ"
     url: "https://github.com/features/copilot/plans"
     accessedAt: "2026-11-02"
   - label: "GitHub公式ドキュメント: Usage-based billing for individuals"
     url: "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-22"
   - label: "GitHub公式ドキュメント: Usage-based billing for organizations and enterprises"
     url: "https://docs.github.com/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/billing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-22"
   - label: "GitHub公式ドキュメント: Models and pricing（モデル別のトークン単価）"
     url: "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"
     accessedAt: "2026-12-21"
@@ -123,7 +123,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "GitHub公式ドキュメント: About third-party agents"
     url: "https://docs.github.com/en/copilot/concepts/agents/about-third-party-agents"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-22"
   - label: "GitHub公式ドキュメント: About Copilot code review"
     url: "https://docs.github.com/en/copilot/concepts/code-review/code-review"
     accessedAt: "2026-11-02"
@@ -135,7 +135,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "GitHub公式ドキュメント: Hosting of models for GitHub Copilot"
     url: "https://docs.github.com/en/copilot/reference/ai-models/model-hosting"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-22"
   - label: "GitHub Changelog: MAI-Code-1-Flash available on more Copilot surfaces（2026-06-18）"
     url: "https://github.blog/changelog/2026-06-18-mai-code-1-flash-available-on-more-copilot-surfaces/"
     accessedAt: "2026-11-02"
@@ -172,11 +172,25 @@ sources:
   - label: "GitHub: microsoft/vscode-copilot-chat（アーカイブ済みリポジトリ）"
     url: "https://github.com/microsoft/vscode-copilot-chat"
     accessedAt: "2026-11-02"
+  - label: "GitHub Changelog: GitHub Copilot models deprecated on December 14, 2026（2026-12-15）"
+    url: "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/"
+    accessedAt: "2026-12-22"
+  - label: "GitHub Changelog: Kimi K3.1 Pro is now available in GitHub Copilot（2026-12-15）"
+    url: "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/"
+    accessedAt: "2026-12-22"
+  - label: "GitHub Changelog: GPT-6.3 Astra in GitHub Copilot（2026-12-11）"
+    url: "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
+    accessedAt: "2026-12-22"
+  - label: "GitHub Changelog: Copilot code review: Max, Adaptive, security scans, and holiday discount（2026-12-15）"
+    url: "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
+    accessedAt: "2026-12-22"
 expires:
   - date: "2026-12-31"
-    claim: "Pro・Pro+・Maxのフレックス枠（500・3,100・10,000クレジット）。可変とされているので現在の枠を確認する"
-  - date: "2026-12-31"
     claim: "有料プランのCopilot Fusionのモデル費用30%割引（11月30日までから12月31日までに延長、2026-12-15確認）。終了後の扱いを確認する"
+  - date: "2027-01-13"
+    claim: "Copilotコードレビューの既定の努力量がBalancedであること（2027年1月14日にAdaptiveへ変わる予定）。変わったあとの記述に直す"
+  - date: "2027-01-31"
+    claim: "Pro・Pro+・Maxのフレックス枠（500・3,100・10,000クレジット）。可変とされているので現在の枠を確認する"
   - date: "2027-03-31"
     claim: "GitHubのAzureマルチリージョン展開への移行（来年初めに完了見込み）。完了したかを確認する"
   - date: "2027-05-17"
@@ -207,7 +221,9 @@ Microsoftの発表（2018年6月4日）によれば、MicrosoftはGitHubを75億
 | Enterprise | 付与した席あたり月39ドル | 1人あたり3,900（組織でプール） | プレミアムモデルへの優先アクセス |
 | Copilot access | GitHub Enterprise Cloudのライセンス保有者は0ドル、Copilot Standaloneは1人月10ドル | 含まれる枠なし、利用分は別途課金 | プレミアムモデルへの優先アクセス |
 
-ドキュメントのモデル表によれば、Claude Sonnet 5.5、Grok 4.7、Kimi K3、MAI-Code-1.1-FlashはProから使えるが、Claude Opus 5.5、Claude Fable 5.1、GPT-5.6 Sol、GPT-6.1 SolはPro+以上である。補完とNext Edit Suggestionsはクレジットを消費せず、有料プランでは無制限とされている。Copilotは現時点でGitHub Enterprise Serverでは使えない。
+ドキュメントのモデル表によれば、Claude Sonnet 5.5、Grok 4.7、Kimi K3、MAI-Code-1.1-FlashはProから使えるが、Claude Opus 5.5、Claude Fable 5.1、GPT-5.6 Sol、GPT-6.1 SolはPro+以上である（2026-11-02閲覧）。補完とNext Edit Suggestionsはクレジットを消費せず、有料プランでは無制限とされている。Copilotは現時点でGitHub Enterprise Serverでは使えない。
+
+選べるモデルは数週間単位で入れ替わる。GitHubのChangelogによれば、2026年12月14日にClaude Fable 5、Claude Haiku 4.5（年払いの個人契約を除く）、Gemini 3.8 Flash、Gemini 4 Argon、Grok 4.6の提供がほとんどの機能で終わり、Kimi K3も12月18日で終わると告知された。代わりにKimi K3.1 ProがProから、GPT-6.3 AstraがPro+以上で使えるようになった。12月22日に読んだプランのドキュメントのモデル表には、Claude Opus 5.6・Sonnet 5.6・Fable 5.2、Gemini 4 Neonなども並んでいる。
 :::
 
 :::fact
@@ -227,7 +243,7 @@ CopilotのUXの論点は、画面の出来よりも、利用者がコストを�
 - **補完は「水道」のまま残した**。補完とNext Edit Suggestionsはクレジットの外に置かれ、組織の予算が0ドルでも止まらない。開発者が1日に最も多く触れる機能を、メーターの対象から外した設計である。月額の価値を体感する入口を守ったとも読める。
 - **モデルを選ばせないほうへ戻ってきた**。公式のOctoverseによれば、2026年9月に有料の開発者の63%が自動選択を少なくとも1回使い、自分でモデルを選んだ利用者の61%が複数のモデルを使った。有料利用者が使ったモデルは9月に47種類に達している。選択肢を増やしたあと、Copilot Fusionで「標準・高・最大」という努力量の選択に置き換えようとしている。
 - **作業の単位がプルリクエストになった**。クラウドエージェントはIssueの割り当て、Agentsタブ、プルリクエストでのメンションから起動でき、レビュー依頼とコメントで結果を直させる。新しい操作を覚えさせず、開発者がすでに知っている手順に載せている。
-- **費用の読みにくさは残る**。1回の依頼の費用はモデルとトークン量で変わる。コードレビューの目安でさえ、Liteが1回0.05〜1ドル、既定のBalancedが0.25〜5ドル、公開プレビューのMaxが1.5〜25ドルと幅があり、これにActionsの分数が加わる。ドキュメントは残高の警告や予算の設定を用意するが、定額の頃にはなかった判断を利用者に求めている。
+- **費用の読みにくさは残る**。1回の依頼の費用はモデルとトークン量で変わる。コードレビューの目安でさえ、Liteが1回0.05〜1ドル、既定のBalancedが0.25〜5ドル、Maxが1.5〜25ドルと幅があり、これにActionsの分数が加わる。2026年12月15日には、プルリクエストの複雑さとリスクを見て3段階から選ぶAdaptiveが加わり、2027年1月14日には既定がBalancedからAdaptiveへ変わる予定だ。ドキュメントは残高の警告や予算の設定を用意するが、定額の頃にはなかった判断を利用者に求めている。
 - **枠が尽きたときの振る舞いが変わった**。2026年6月以前のような低コストモデルへの自動切り替えはなくなり、個人は追加の予算を設定するか、差額でアップグレードするか、毎月1日のリセットを待つ。組織の管理者は、利用者ごとの予算で利用を止められる。
 
 :::fact
@@ -257,7 +273,7 @@ GitHubのChangelogは、Fusion MaxがArtificial AnalysisのCoding Agent Indexで
 :::
 
 :::fact
-公式のモデルホスティングのページによれば、GitHubはOpenAIとゼロデータ保持の契約を結び、Anthropicとも一般提供の機能について同様の契約があるが、Claude Fable 5と5.1は既定では対象外で、ベータやプレビューの一部の機能も除かれる。Kimi K3はGitHubがFireworks AI上で配信し、プロンプトと出力はMoonshot AIに送られない。
+公式のモデルホスティングのページによれば、GitHubはOpenAIとゼロデータ保持の契約を結び、Anthropicとも一般提供の機能について同様の契約があるが、Claude Fable 5・5.1・5.2は既定では対象外で、ベータやプレビューの一部の機能も除かれる。Kimi K3はGitHubがFireworks AI上で配信し、プロンプトと出力はMoonshot AIに送られない。後継のKimi K3.1 Proも同じくFireworks AI上で配信され、BusinessとEnterpriseでは既定でオフになっている。
 
 クライアント側では、Microsoftが2025年5月19日にCopilot Chat拡張のオープンソース化を発表した。MITライセンスのリポジトリmicrosoft/vscode-copilot-chatは2026年5月20日にアーカイブされ、READMEは開発がVS Code本体のリポジトリへ移ったと説明している。MAI-Code-1-Flashの提供先としてChangelogが挙げる環境には、Copilot CLI、クラウドエージェント、Copilotアプリ、GitHub上のCopilot Chat、Visual Studio、GitHub Mobile、JetBrains IDE、Eclipse、Xcodeが並ぶ。
 :::
