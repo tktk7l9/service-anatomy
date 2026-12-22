@@ -110,6 +110,12 @@ sources:
   - label: "Google公式ヘルプ: Gemini アプリのプライバシー ハブ（2026-12-14版）"
     url: "https://support.google.com/gemini/answer/13594961?hl=en"
     accessedAt: "2026-12-22"
+  - label: "HelenTech: Geminiのタスクが無料に。日本など6か国（2026-11-18）"
+    url: "https://helentech.jp/news-gemini-tasks-free-six-countries-93752/"
+    accessedAt: "2026-12-22"
+  - label: "Android Authority: Gemini Agentの提供開始（2026-12-14）"
+    url: "https://www.androidauthority.com/google-gemini-agent-launch-3746276/"
+    accessedAt: "2026-12-22"
 aiTraining:
   plans:
     - name: "個人のアカウント（18歳以上）"
@@ -130,6 +136,10 @@ Alphabetの発表によれば、Geminiアプリの月間利用者は2025年第3�
 
 :::fact
 モデルの世代は2026年秋にGemini 4へ移り、名前も数字と「Pro・Flash」から元素名に変わった。Google公式ブログ（日本版）によれば、2026年11月11日に提供が始まったGemini 4 Carbonは「最も強力なモデル」で、大半のソフトウェア開発やナレッジワークには引き続きGemini 4 Argonが最適とされる。11月18日に発表されたGemini 4 Neonは、最難関の長期タスクを担うCarbonと日常的な高速実行を担うHydrogenの中間に位置づけられている。Google DeepMind公式のモデルページでは、2026年12月21日時点で、これらに加えて12月発表のGemini Heliumや、マルチモーダル特化のGemini Omniなどが並ぶ。
+:::
+
+:::fact
+答えるだけでなく、作業を引き受ける機能も加わった。2026年5月に「Gemini Spark」として発表された有料の機能は、秋に「タスク」と名前を変え、HelenTechによれば11月17日に、日本を含む6か国で無料の利用者にも開放された。頼んだ作業を裏で進める。12月14日には、朝の予定のまとめや未払いの請求を自分から知らせる「エージェント」が無料で始まった。Android Authorityによれば、使えるのは米国、カナダ、オーストラリア、韓国で、日本はまだ入っていない。Googleは2027年の早い時期に国を増やすとしている。
 :::
 
 :::fact
