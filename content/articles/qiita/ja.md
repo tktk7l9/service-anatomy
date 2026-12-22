@@ -6,7 +6,7 @@ lead: "Qiitaの画面には、記事を売るボタンも、書き手に贈る�
 category: media
 tags: [tech-blog, community, markdown, ruby-on-rails, react, aws, advertising, ai]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://qiita.com/"
 # Affiliate link placeholder: no public affiliate or referral program was found for Qiita or
@@ -120,6 +120,9 @@ sources:
   - label: "PR TIMES（エイチームホールディングス）: 「Qiita Advent Calendar 2026」開催決定（2026-06-29）"
     url: "https://prtimes.jp/main/html/rd/p/000002767.000001348.html"
     accessedAt: "2026-12-21"
+  - label: "Qiita Blog: Qiita Advent Calendar の不具合に関するお詫びとご報告（2026-12-04）"
+    url: "https://blog.qiita.com/adventcalendar-2026-apology-and-report/"
+    accessedAt: "2026-12-22"
 ---
 
 Qiitaは、エンジニアが技術の知識を記事にして共有するサービスだ。2011年に公開され、日本のエンジニアが「調べたら出てくる場所」として長く使われてきた。後発の[Zenn](/ja/articles/zenn)が書き手に売上を返す仕組みを看板にしたのに対し、Qiitaは15年間、書き手にも読み手にも課金していない。お金を払うのは、エンジニアに届きたい企業だ。
@@ -182,6 +185,10 @@ Qiita for Business（2026-10-06時点）は、企業向けのメニューとし�
 
 :::fact
 企業がエンジニアの注目を買う場として、年末の「Qiita Advent Calendar」がある。エイチームホールディングスのプレスリリース（2026-06-29）によれば、16回目となる2026年版は特設サイトを10月30日に開き、記事の投稿期間は12月1日〜25日、受賞の発表は2027年1月22日の予定。同じリリースは、2025年版の参加者が1万人超、記事が2.3万本超でいずれも過去最多だったこと、AI・機械学習・データサイエンス分野のカレンダー参加者が537人（前年比246%）に増えたこと、協賛企業の賞品が総額200万円分だったことを挙げ、2026年版の協賛企業を募っている。
+:::
+
+:::fact
+その2026年版の開催中に、公開前の記事が外から分かる不具合が見つかった。Qiita Blogのお詫びと報告（2026年12月4日）によれば、カレンダーの公開日前の枠に登録された、限定共有の記事やQiita以外の記事のURLとタイトルが、ページのデータから第三者にも取得できる状態だった。画面には表示されていない。期間は2021年11月から2026年12月4日11時5分までの約5年で、前日の夜に外部から報告を受けて直した。第三者がURLを取得した可能性は否定できないとして、見られたくない場合は、記事を削除して作り直すよう案内している。それ以外の限定共有記事は対象外だという。
 :::
 
 :::guess

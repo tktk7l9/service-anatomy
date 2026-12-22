@@ -1,12 +1,12 @@
 ---
 service: "Make"
 title: "$9 for 10,000 Credits, Overage at +25%, and 35% to the Referrer for 12 Months — How Make (formerly Integromat) Bills You per Module Run"
-description: "Make, the automation platform from Prague, was bought by Celonis for more than $100 million in 2020 and renamed from Integromat in 2022. It does not bill Zapier-style \"tasks\": it bills credits, one per module run, from $9 for 10,000 on the Core plan. Overage costs 25% more, and AI modules burn credits by the token. From the official pricing page, help center, developer docs, press releases, affiliate terms, public GitHub repositories and our own observations, this piece dissects the GPT-5 nano and GPT-5 mini behind the tiered models of Make's own AI provider, the affiliate program that pays 35% for 12 months, and the AWS deployment sitting behind Cloudflare."
+description: "Make, the automation platform from Prague, was bought by Celonis for more than $100 million in 2020 and renamed from Integromat in 2022. It does not bill Zapier-style \"tasks\": it bills credits, one per module run, from $9 for 10,000 on the Core plan. Overage costs 25% more, and AI modules burn credits by the token. From the official pricing page, help center, developer docs, press releases, affiliate terms, public GitHub repositories and our own observations, this piece dissects the tiered models of Make's own AI provider, which moved from GPT-5 to GPT-6 models on December 10, the affiliate program that pays 35% for 12 months, and the AWS deployment sitting behind Cloudflare."
 lead: "Make's pricing page says \"Core plan, $9 a month for 10,000 credits.\" A credit is, as a rule, one run of one module inside a scenario. If a form gets 10 responses, the three modules downstream each run 10 times, and 31 credits are gone. Route anything through AI and tokens eat credits too. Run out, and you top up at 25% over the plan rate. That is how 0.09 cents per credit turns into an invoice that depends not on what you connected but on how many times it moved. This piece dissects the design of a company born in the Czech Republic in 2012, sold to Celonis for more than $100 million in 2020, and renamed from Integromat to Make in 2022."
 category: saas
 tags: [no-code, automation, ai, mcp, aws, small-business]
 publishedAt: "2026-09-30"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.make.com/en"
 # Affiliate link placeholder: Make runs its own public affiliate program
@@ -39,10 +39,10 @@ techStack:
     evidence: "The developer docs state that the Make MCP server lets AI systems such as LLMs run scenarios, view and modify scenarios with their connections and webhooks, and manage teams and organizations, connecting via https://mcp.make.com (OAuth), https://<MAKE_ZONE>/mcp/u/<MCP_TOKEN>, or https://<MAKE_ZONE>/mcp with the token in the Authorization header. GitHub's integromat/make-mcp-server is TypeScript under the MIT license, takes MAKE_API_KEY, MAKE_ZONE and MAKE_TEAM as environment variables, and exposes on-demand scenarios as tools. Its README recommends the newer cloud-based version for most use cases"
     evidenceUrl: "https://developers.make.com/mcp-server"
   - layer: "Models behind Make's own AI provider"
-    name: "OpenAI GPT-5 nano (Small / Medium) + GPT-5 mini (Large)"
+    name: "OpenAI GPT-6 Luna (Small / Medium) + GPT-6.1 Terra (Large)"
     confidence: confirmed
-    evidence: "The help center's Credits page (as of 2026-09-30) lists Make's AI Provider tiers as Small = \"GPT-5 nano with minimal reasoning\", Medium = \"GPT-5 nano with low reasoning\" and Large = \"GPT-5 mini\", with 18,080 input tokens per credit for Small/Medium and 3,616 for Large, and 2,260 / 452 output tokens per credit. Paid plans can instead bring their own OpenAI or Anthropic connection and pay the provider directly for tokens"
-    evidenceUrl: "https://help.make.com/credits"
+    evidence: "A help center notice says that from December 10, 2026 the Small and Medium tiers of Make's AI Provider move from gpt-5-nano to gpt-6-luna and Large moves from gpt-5-mini to gpt-6.1-terra. For requests up to 272,000 input tokens, one credit buys 9,040 input or 1,808 output tokens on Small/Medium and 904 or 181 on Large. Paid plans can instead bring their own OpenAI or Anthropic connection and pay the provider directly for tokens"
+    evidenceUrl: "https://help.make.com/make-ai-credit-usage-and-models-update-on-dec-10"
   - layer: "Edge / bot protection"
     name: "Cloudflare (managed challenge on www, proxy on app zones)"
     confidence: likely
@@ -151,6 +151,15 @@ sources:
   - label: "Make blog: a lookback at 2026 (2026-12-17)"
     url: "https://www.make.com/blog/a-lookback-at-2026-at-make"
     accessedAt: "2026-12-21"
+  - label: "Make Help Center: Make AI credit usage and models update on Dec 10"
+    url: "https://help.make.com/make-ai-credit-usage-and-models-update-on-dec-10"
+    accessedAt: "2026-12-22"
+  - label: "PricingSaaS: Make raises Core, Pro and Teams prices, trims annual discount to flat 25% (2026-12-21)"
+    url: "https://pricingsaas.com/companies/make/diffs/2026W52"
+    accessedAt: "2026-12-22"
+  - label: "PricingSaaS: Make pricing history"
+    url: "https://pricingsaas.com/companies/make"
+    accessedAt: "2026-12-22"
 ---
 
 Make is the automation platform from Prague in the same app-connecting automation category as [Zapier](/en/articles/zapier). You build "scenarios" — post to Slack when a row lands in Google Sheets, generate and email a document for every form response — by laying modules out on a canvas. It was born as Integromat in 2012, bought by the German process-mining company Celonis in 2020, and renamed Make in 2022. Its unit of billing is "the number of times a module ran," and the choice of that unit holds most of the company's design.
@@ -165,6 +174,10 @@ According to TechCrunch (2020-10-14), Celonis acquired the Czech company Integro
 
 :::fact
 According to the official pricing page (as of 2026-09-30, USD, monthly billing shown), Free includes 1,000 credits a month, 2 active scenarios, a 15-minute minimum interval between runs, 512MB of data transfer, 5MB files and 5 minutes of execution time. Core is $9 a month for 10,000 credits with unlimited active scenarios, intervals down to one minute, 5GB of data transfer, 100MB files and 40 minutes of execution. Pro is $16 a month for the same 10,000 credits (250MB files), Teams $29 (500MB files) and Enterprise custom (1,000MB files). Annual billing "saves 15% or more," and credits expire at the end of the term. The same page says each action a scenario performs consumes a certain number of credits — most actions consume 1 credit, while some advanced features leveraging Make's AI Provider may use more.
+:::
+
+:::fact
+Prices moved twice in December. PricingSaaS, which records changes to pricing pages, reports that the displayed prices of Core, Pro and Teams dropped by $1 to $2 a month on December 13 and rose to $12, $21 and $38 on December 20, while the annual discount went from 29–31% to a flat 25% on all three. The level differs from what this site saw in September ($9, $16 and $29), and the same record already had $12, $21 and $38 in August, so the figures shown may depend on where and when the page is opened. Check the amount on your own screen before subscribing.
 :::
 
 :::fact
@@ -203,8 +216,12 @@ According to the developer docs, the Make API lives under {zone_url}/api/v2/, wh
 According to the help center's Credits page (as of 2026-09-30), Make's AI Provider is available on all plans; users skip creating OpenAI or Anthropic accounts and instead pay Make credits based on tokens and operations. The tiered models are Small = "GPT-5 nano with minimal reasoning", Medium = "GPT-5 nano with low reasoning" and Large = "GPT-5 mini", at 18,080 input tokens per credit for Small and Medium, 3,616 for Large, and 2,260 and 452 output tokens per credit. Besides the tiers, individual OpenAI and Anthropic models can be chosen; in the same table GPT-5.5 and Claude Opus 5 are at 180 input and 30–36 output tokens per credit, so a credit buys roughly a hundredth of the tokens it buys on Small. Paid plans can use their own OpenAI or Anthropic Claude connection, paying Make for operations and the provider for tokens; before the November 6, 2025 change, custom connections were limited to Pro and above. According to the Credit usage for AI agents page, running an agent costs 1 credit per operation plus token-based credits, and ingesting a knowledge file (PDF/DOCX) costs 1 credit per operation plus 10 tokens per page plus tokens for description generation and embeddings, where embedding converts chunks of the file into vectors stored in a RAG vector database.
 :::
 
+:::fact
+These tiered models were replaced in December. According to a help center notice, from December 10, 2026 Small and Medium run on gpt-6-luna and Large on gpt-6.1-terra. The tokens one credit buys fell from 18,080 to 9,040 input and from 2,260 to 1,808 output on Small and Medium, and from 3,616 to 904 input and from 452 to 181 output on Large (for requests of up to 272,000 input tokens). The same job therefore needs 1.25 to 2 times the credits on Small and Medium and 2.5 to 4 times on Large. Users who had not chosen another model by then were moved automatically. AI Web Search now counts input, output and searches separately, at 10 credits per search. Make explains that runs that read a lot and answer at length get cheaper, while runs that read little and answer briefly can cost up to about 10 credits more.
+:::
+
 :::guess
-The marketing site sits behind Cloudflare and answers both curl and headless Chrome with a managed challenge. The app zones (eu1, eu2, us1) and the webhook ingress also go through Cloudflare, and the ingress announces itself as an in-house layer called "Make Gateway." Execution runs on AWS (the bucket name's eu-west-1 is Ireland), and because the organization's public repositories lean toward TypeScript and Node.js forks (isolated-vm, node-imap), the backend appears to be written in Node.js with a mechanism for running untrusted code, such as users' custom functions, in isolation. That all three tiers of Make's AI Provider are built on inexpensive OpenAI models (GPT-5 nano and mini) suggests the default tiers are positioned as a cheap, no-account-needed on-ramp. Picking a higher-end model on the same provider sharply cuts the tokens a credit buys, so users who want more capability choose between spending more credits and bringing their own API key to pay the provider for tokens directly.
+The marketing site sits behind Cloudflare and answers both curl and headless Chrome with a managed challenge. The app zones (eu1, eu2, us1) and the webhook ingress also go through Cloudflare, and the ingress announces itself as an in-house layer called "Make Gateway." Execution runs on AWS (the bucket name's eu-west-1 is Ireland), and because the organization's public repositories lean toward TypeScript and Node.js forks (isolated-vm, node-imap), the backend appears to be written in Node.js with a mechanism for running untrusted code, such as users' custom functions, in isolation. That all three tiers of Make's AI Provider were built on inexpensive OpenAI models (GPT-5 nano and mini) until the December change suggests the default tiers were positioned as a cheap, no-account-needed on-ramp. Since then a credit buys a quarter of the tokens it did on Large, which reads as choosing capability over a cheap entry. Picking a higher-end model on the same provider sharply cuts the tokens a credit buys, so users who want more capability choose between spending more credits and bringing their own API key to pay the provider for tokens directly.
 :::
 
 ## Business model

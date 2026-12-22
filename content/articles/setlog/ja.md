@@ -6,7 +6,7 @@ lead: "友人と最大12人。1時間ごとに来る通知に合わせて2秒だ
 category: consumer-app
 tags: [video, social, closed-sns, bereal, gen-z]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://apps.apple.com/jp/app/setlog/id6587576438"
 vendor: "New Chat Inc."
@@ -43,6 +43,9 @@ sources:
   - label: "DG Daiwa Ventures: New Chat Inc.のシードラウンドに出資（PR TIMES・2026-09-09）"
     url: "https://prtimes.jp/main/html/rd/p/000000130.000076641.html"
     accessedAt: "2026-10-06"
+  - label: "ケータイ Watch: 2026年App Store Awards受賞の「setlog」「ダレカレ」、開発者が明かす体験づくりのこだわり（2026-12-04）"
+    url: "https://k-tai.watch.impress.co.jp/docs/news/2161649.html"
+    accessedAt: "2026-12-22"
 ---
 
 BeRealが「2分以内に投稿しないと遅刻がバレる」という緊張でZ世代を疲れさせ始めた頃、韓国で火がついた小さなアプリがその疲労そのものを製品にした。setlogは、撮る瞬間を減らし、編集する自由を奪うことで、かえって「気楽なSNS」を作り上げた。
@@ -61,6 +64,10 @@ Impress Watch（2026年6月）によれば、setlogは1時間ごとに届く通�
 
 :::fact
 2026年12月21日時点の日本のApp Storeページでは、評価は約11万件で平均4.6、カテゴリは「ソーシャルネットワーキング」の無料ランキング1位と表示されていた。12月だけでもバージョン2.8.8から2.9.4まで7回の更新が出ており、更新内容はいずれも不具合修正などの一般的な記載にとどまる。
+:::
+
+:::fact
+2026年12月3日、Appleが発表した2026年のApp Store Awardsで、setlogは文化に影響を与えたアプリの部門に選ばれた。ケータイ Watch（2026年12月4日）によれば、利用者は約1,000万人、投稿される動画は月20億本を超え、宣伝をせずに広がったという。CEOのDevin Doty氏は、動画をすべて横長にしているのは、一つの物よりもその場の雰囲気を写すためだと説明し、今後は幅広い世代での利用を目指すとしている。
 :::
 
 :::pull

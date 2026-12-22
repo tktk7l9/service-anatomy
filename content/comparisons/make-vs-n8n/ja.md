@@ -5,7 +5,7 @@ lead: "どちらもノードをつないで業務を自動化するツールで�
 slugA: "make"
 slugB: "n8n"
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-10-06"
 sources:
   - label: "Make公式: Pricing"
@@ -59,6 +59,12 @@ sources:
   - label: "AlternativeTo: n8n v3 has been released as the new stable release（2026-12-03）"
     url: "https://alternativeto.net/news/2026/12/n8n-v3-has-been-released-as-the-workflow-automation-platform-s-new-stable-release/"
     accessedAt: "2026-12-21"
+  - label: "Make Help Center: Make AI credit usage and models update on Dec 10"
+    url: "https://help.make.com/make-ai-credit-usage-and-models-update-on-dec-10"
+    accessedAt: "2026-12-22"
+  - label: "PricingSaaS: Make raises Core, Pro and Teams prices, trims annual discount to flat 25%（2026-12-21）"
+    url: "https://pricingsaas.com/companies/make/diffs/2026W52"
+    accessedAt: "2026-12-22"
 ---
 
 [Make](/ja/articles/make)と[n8n](/ja/articles/n8n)は、同じ仕事をする。アプリとアプリをつなぎ、条件で分岐し、AIを呼び、人の手を減らす。どちらも欧州の会社で（Makeはプラハ、n8nはベルリン）、どちらも2025年にAIエージェントを看板に掲げた。2本の解剖記事を重ねると、違いは機能の一覧ではなく、数え方と置き場所に出ている。
@@ -70,7 +76,7 @@ sources:
 料金表の見出しからして、数える単位が違う。
 
 :::fact
-Makeの料金ページ（2026年10月6日確認・米ドル・月払い表示）によれば、Freeは月1,000クレジットで有効なシナリオ2本、実行間隔は最短15分、実行時間5分まで。Coreは1万クレジットで月9ドル、Proは同じ1万クレジットで月16ドル、Teamsは月29ドルで、いずれも有効なシナリオは無制限、間隔は1分まで、実行時間40分まで。Enterpriseは個別見積もり。年払いは「15%以上お得」と表示される。同じページは、シナリオの各モジュールのアクション（Google Sheetに行を足す、Gmailのデータを取るなど）が1クレジットと数えられ、エラーハンドラーとルーターは消費しないと説明する。ヘルプセンターのExtra creditsページは、月9ドルで1万クレジットのプランでは1クレジット0.0009ドル、買い足しは25%増しで1,000クレジットが1.125ドルだと例示している。
+Makeの料金ページ（2026年10月6日確認・米ドル・月払い表示）によれば、Freeは月1,000クレジットで有効なシナリオ2本、実行間隔は最短15分、実行時間5分まで。Coreは1万クレジットで月9ドル、Proは同じ1万クレジットで月16ドル、Teamsは月29ドルで、いずれも有効なシナリオは無制限、間隔は1分まで、実行時間40分まで。Enterpriseは個別見積もり。年払いは「15%以上お得」と表示される。同じページは、シナリオの各モジュールのアクション（Google Sheetに行を足す、Gmailのデータを取るなど）が1クレジットと数えられ、エラーハンドラーとルーターは消費しないと説明する。ヘルプセンターのExtra creditsページは、月9ドルで1万クレジットのプランでは1クレジット0.0009ドル、買い足しは25%増しで1,000クレジットが1.125ドルだと例示している。なお、PricingSaaSの記録では、12月20日からの表示価格はCoreが月12ドル、Proが月21ドル、Teamsが月38ドル、年払いは25%引きで、当サイトが10月に見た額より高い。この記事の計算は10月の額のままにしてある。
 :::
 
 :::fact
@@ -117,7 +123,7 @@ Makeの無料は「小さく使い続ける」ための枠で、n8nの無料は�
 ## AIの課金は、どちらもクレジット
 
 :::fact
-Makeは2025年4月14日のプレスリリースでMake AI Agentsを発表し、20万以上の企業、2,000以上のアプリ、3万以上のアクションを挙げた。[Make](/ja/articles/make)の記事で確認したとおり、ヘルプセンターはMake's AI Providerを全プランで使えるとし、OpenAIやAnthropicのアカウントなしでトークン数と操作数に応じたクレジットをMakeに払う仕組みで、有料プランでは自分のプロバイダー接続を使って操作数分だけMakeに払うこともできる。n8nの料金ページ（2026年10月6日確認）は、AI Agentノード、MCP Server Trigger、MCPクライアント、ツール呼び出しへの人間の承認、ホスト型チャット、「APIキーなしで使えるAIモデル」（Gatewayクレジット）、ワークフローを作るAssistant（Starterで月1,600クレジット、Proで最大9,600）を機能表に並べる。
+Makeは2025年4月14日のプレスリリースでMake AI Agentsを発表し、20万以上の企業、2,000以上のアプリ、3万以上のアクションを挙げた。[Make](/ja/articles/make)の記事で確認したとおり、ヘルプセンターはMake's AI Providerを全プランで使えるとし、OpenAIやAnthropicのアカウントなしでトークン数と操作数に応じたクレジットをMakeに払う仕組みで、有料プランでは自分のプロバイダー接続を使って操作数分だけMakeに払うこともできる。12月10日からは標準の段階モデルがGPT-6系に替わり、同じ処理に要るクレジットがSmallとMediumで1.25〜2倍、Largeで2.5〜4倍に増えた。n8nの料金ページ（2026年10月6日確認）は、AI Agentノード、MCP Server Trigger、MCPクライアント、ツール呼び出しへの人間の承認、ホスト型チャット、「APIキーなしで使えるAIモデル」（Gatewayクレジット）、ワークフローを作るAssistant（Starterで月1,600クレジット、Proで最大9,600）を機能表に並べる。
 :::
 
 | 項目 | Make | n8n |

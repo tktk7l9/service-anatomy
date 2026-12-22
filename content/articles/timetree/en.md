@@ -6,7 +6,7 @@ lead: "Everything written in a calendar has yet to happen. Born in 2015, TimeTre
 category: consumer-app
 tags: [calendar, family, advertising, google-cloud, spanner]
 publishedAt: "2026-08-06"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://timetreeapp.com/"
 vendor: "TimeTree, Inc."
@@ -126,6 +126,9 @@ sources:
   - label: "TimeTree official newsroom: renewed mission and vision — toward a world where everyone can choose their own time, with schedule data and AI (2026-09-01, Japanese)"
     url: "https://timetreeapp.com/intl/ja/newsroom/2026-09-01/mvw-redefine"
     accessedAt: "2026-12-21"
+  - label: "Payment Navi: TimeTree launches the points service TimeTree Rewards (in Japanese)"
+    url: "https://paymentnavi.com/paymentnews/187380.html"
+    accessedAt: "2026-12-22"
 ---
 
 Almost all data in the world is a log of the past. Search history, purchase history, watch history — every one of them records something already finished, and companies pour machine learning over the pile in a desperate attempt to infer what comes next. Yet there is exactly one place where users write down the future by hand: a calendar. TimeTree spent ten years mining that single fact.
@@ -198,6 +201,14 @@ Per official announcements, TimeTree Ads began as a beta in December 2017 and re
 :::
 
 The 2025 announcements show how far this business intends to reach. On June 23 the company partnered with MicroAd to extend future-behavior targeting to connected TV, making it possible to put a family-car ad on the television screen of a household whose child starts elementary school next spring. On October 15 it began offering store-visit measurement using location data from Blogwatcher, tracking how often people who saw an ad later walked into a physical store. The event data is being carried out of the app and wired to television screens and shop doorways.
+
+:::fact
+On December 1, 2026, the company started a points service for users in Japan, TimeTree Rewards. According to Payment Navi, users collect "acorns" by playing in-app games, signing up with partner services or posting shopping receipts, and from 1,400 acorns can exchange them for digital gifts usable at convenience stores and cafes or for payment points. About 25 options were available at launch. The calendar screen and notifications do not change. Registered users in Japan numbered 34 million as of June 2026.
+:::
+
+:::guess
+Points for sign-ups and receipts are generally funded by companies that want registrations and purchase data. Where schedule-based ads deal in "when someone will buy," this deals in what people actually signed up for and bought. Stating that the calendar screen does not change appears meant to add a kind of revenue without eroding trust in a place people open every day.
+:::
 
 :::guess
 The value of ad inventory is set not by how many people it reaches but by knowing when they will buy. Search ads work with intent in the present moment and social ads with accumulated past interest, whereas event data belongs to a third category: dated future intent. Two weeks before a move, a month before a vehicle inspection, six months before a wedding — no other medium can manufacture inventory where the purchase date is known in advance. The event-creation format goes further still, writing the ad into the user's own ledger so that every subsequent glance replays the reminder at no cost. The risks are equally visible. Monetizing something as private as a person's plans makes collision between business growth and privacy expectations hard to avoid, and the fact that Premium has put ad removal at the core of its benefits since launch is the company itself conceding that the ad experience carries a cost. The ¥300 price point suggests subscription is positioned as a release valve for that friction rather than as a primary revenue line.

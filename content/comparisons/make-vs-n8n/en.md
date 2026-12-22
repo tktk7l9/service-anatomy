@@ -5,7 +5,7 @@ lead: "Both connect nodes to automate work, both sell AI agents, and both pay af
 slugA: "make"
 slugB: "n8n"
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-10-06"
 sources:
   - label: "Make: Pricing"
@@ -59,6 +59,12 @@ sources:
   - label: "AlternativeTo: n8n v3 has been released as the new stable release (2026-12-03)"
     url: "https://alternativeto.net/news/2026/12/n8n-v3-has-been-released-as-the-workflow-automation-platform-s-new-stable-release/"
     accessedAt: "2026-12-21"
+  - label: "Make Help Center: Make AI credit usage and models update on Dec 10"
+    url: "https://help.make.com/make-ai-credit-usage-and-models-update-on-dec-10"
+    accessedAt: "2026-12-22"
+  - label: "PricingSaaS: Make raises Core, Pro and Teams prices, trims annual discount to flat 25% (2026-12-21)"
+    url: "https://pricingsaas.com/companies/make/diffs/2026W52"
+    accessedAt: "2026-12-22"
 ---
 
 [Make](/en/articles/make) and [n8n](/en/articles/n8n) do the same job. They connect apps to apps, branch on conditions, call AI, and reduce manual work. Both are European companies (Make in Prague, n8n in Berlin), and both put AI agents on their signboards in 2025. Laid over each other, the two anatomy articles show the difference not in the feature lists but in the counting and the location.
@@ -70,7 +76,7 @@ This article was compiled by re-reading both companies' official pages, help cen
 The unit of counting differs from the headline of the price list onward.
 
 :::fact
-According to the Make pricing page (checked October 6, 2026, in US dollars, monthly billing shown), Free gives 1,000 credits a month, two active scenarios, a minimum interval of 15 minutes, and a 5-minute execution limit. Core is 10,000 credits for $9 a month, Pro is the same 10,000 credits for $16, and Teams is $29, each with unlimited active scenarios, a 1-minute interval, and a 40-minute execution limit. Enterprise is quoted individually. Annual billing is shown as saving 15% or more. The same page explains that each module action in a scenario (adding a Google Sheets row, fetching Gmail data, and so on) counts as one credit, and that error handlers and routers consume none. The Extra credits page in the help center gives the example that on the $9 plan with 10,000 credits one credit costs $0.0009, and that extra credits carry a 25% surcharge, so 1,000 extra credits cost $1.125.
+According to the Make pricing page (checked October 6, 2026, in US dollars, monthly billing shown), Free gives 1,000 credits a month, two active scenarios, a minimum interval of 15 minutes, and a 5-minute execution limit. Core is 10,000 credits for $9 a month, Pro is the same 10,000 credits for $16, and Teams is $29, each with unlimited active scenarios, a 1-minute interval, and a 40-minute execution limit. Enterprise is quoted individually. Annual billing is shown as saving 15% or more. The same page explains that each module action in a scenario (adding a Google Sheets row, fetching Gmail data, and so on) counts as one credit, and that error handlers and routers consume none. The Extra credits page in the help center gives the example that on the $9 plan with 10,000 credits one credit costs $0.0009, and that extra credits carry a 25% surcharge, so 1,000 extra credits cost $1.125. PricingSaaS records that since December 20 the displayed prices have been $12 for Core, $21 for Pro and $38 for Teams a month, with 25% off for annual billing, which is higher than what this site saw in October. The calculations in this article keep the October figures.
 :::
 
 :::fact
@@ -117,7 +123,7 @@ Make's free tier looks like an allowance for keeping small uses running; n8n's l
 ## AI is billed in credits on both
 
 :::fact
-Make announced Make AI Agents in a press release of April 14, 2025, citing more than 200,000 businesses, more than 2,000 apps, and 30,000+ actions. As confirmed in the [Make](/en/articles/make) article, the help center says Make's AI Provider is available on every plan and lets users pay Make in credits based on tokens and operations without an OpenAI or Anthropic account, while paid plans can use the user's own provider connection and pay Make only for operations. The n8n pricing page (checked October 6, 2026) lists in its feature table the AI Agent node, an MCP Server Trigger, an MCP client, human approval for tool calls, hosted chat, "AI models without API keys" (Gateway credits), and an Assistant that builds workflows (1,600 credits a month on Starter, up to 9,600 on Pro).
+Make announced Make AI Agents in a press release of April 14, 2025, citing more than 200,000 businesses, more than 2,000 apps, and 30,000+ actions. As confirmed in the [Make](/en/articles/make) article, the help center says Make's AI Provider is available on every plan and lets users pay Make in credits based on tokens and operations without an OpenAI or Anthropic account, while paid plans can use the user's own provider connection and pay Make only for operations. Since December 10 the default tiers run on GPT-6 models, and the same job needs 1.25 to 2 times the credits on Small and Medium and 2.5 to 4 times on Large. The n8n pricing page (checked October 6, 2026) lists in its feature table the AI Agent node, an MCP Server Trigger, an MCP client, human approval for tool calls, hosted chat, "AI models without API keys" (Gateway credits), and an Assistant that builds workflows (1,600 credits a month on Starter, up to 9,600 on Pro).
 :::
 
 | Item | Make | n8n |
