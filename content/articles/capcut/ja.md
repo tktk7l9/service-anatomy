@@ -6,7 +6,7 @@ lead: "CapCutで作った動画は、TikTokに投稿されるとは限らない�
 category: consumer-app
 tags: [video-editing, mobile-app, ai-tools, bytedance, creator-tools]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.capcut.com/"
 vendor: "ByteDance Ltd."
@@ -73,6 +73,9 @@ sources:
   - label: "報道 South China Morning Post: CapCutのChatGPTプラグイン公開（2026-12-01）"
     url: "https://www.scmp.com/tech/article/3376451/bytedances-capcut-lands-chatgpt-chinese-ai-firms-press-advantage-video"
     accessedAt: "2026-12-21"
+  - label: "アワタイム: CapCut Proの料金と無料版との違い（2026-11-05確認）"
+    url: "https://our-time.jp/posts/capcut_pro"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -120,6 +123,10 @@ CapCutの収益は、コンシューマー向けフリーミアムと、B2B領�
 
 :::fact
 Wikipediaの集約情報によれば、CapCutは無料版とクラウドストレージ・高度機能を含む有料Pro版のフリーミアムモデルを採る。企業・マーケター向けには、CapCutの技術基盤を使う別サービスPippitが用意されており、公式サイトでは商品マーケティング・広告・Eコマース向けの動画/画像生成ツールとして位置づけられている。2023年7月には、生体情報や位置情報を同意なく収集しているとする集団訴訟が提起されたが、2025年9月に大半の請求が却下されたとされる。2025年1月には米国でTikTokと共に一時的なサービス停止措置を受けたが、同月中に復旧した。料金面では、CapCut公式ヘルプ（2026年4月8日付）が、Proプランの強化（AIクレジットを550から1,200へ、クラウド容量を100GBから1TBへ）と、より安価なStandardプランの新設を説明している。金額は地域と端末で異なるとして公式ヘルプには載っていない。Newsweekの報道（2026年2月17日付）は、Proの年額が約77ドルから179.99ドルになったと伝えている。
+:::
+
+:::fact
+有料プランの金額は、買う場所で変わる。アワタイムが2026年11月5日に確かめたところでは、日本のApp StoreではProが月2,180円、Standardが月1,080円だった。公式の料金ページの参考価格はドルで、Proが月19.99ドルまたは年179.99ドル、その上のUltraが月79ドルまたは年900ドル。Proでは、パソコン版での4K・60fpsの書き出し、Pro用素材を透かしなしで書き出すこと、AI生成のための月1,200クレジット、1TBのクラウド保存が使える。無料の利用者に新しく付くクラウドの容量は0GBになった。
 :::
 
 :::guess

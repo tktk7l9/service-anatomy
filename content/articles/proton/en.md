@@ -6,7 +6,7 @@ lead: "Proton's official blog describes the company this way: it depends on no v
 category: consumer-app
 tags: [privacy, email, vpn, end-to-end-encryption, open-source, security]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://proton.me/"
 # Affiliate link placeholder: the owner must join the Proton Partners Program
@@ -137,6 +137,9 @@ sources:
   - label: "1Password: Affiliate program (for comparison)"
     url: "https://1password.com/affiliate"
     accessedAt: "2026-09-28"
+  - label: "TechRadar: Proton VPN halts Canadian infrastructure investment over Bill C-22 (2026-12-18)"
+    url: "https://www.techradar.com/vpn/vpn-privacy-security/proton-vpn-halts-canadian-infrastructure-investment-and-warns-of-server-exit-over-bill-c-22"
+    accessedAt: "2026-12-22"
 ---
 
 Encrypted email and VPNs are businesses built on a promise not to look inside. Yet most free email and free VPNs are paid for by ads, by user data, or by investors' money. Proton says openly that it relies on none of these: it hands out free plans and runs the business on paying users alone. What sets Proton apart is how it embeds the means of keeping that promise into its cryptography, into how it owns its servers, and even into who owns the company.
@@ -191,6 +194,10 @@ According to heise online, a proposed revision of Switzerland's surveillance ord
 
 :::fact
 Since then, a motion asking the government to rework the revision and consult again passed the Council of States in December 2025 and the National Council in March 2026. In February 2026 the Federal Council decided not to withdraw the revision but to send it to a second consultation after an external assessment of its impact on companies (inside-it.ch). According to Republik in May 2026, a confidential revised draft shown to some IT companies raised the threshold for the obligations from 5,000 users to more than 100,000 and left end-to-end encryption untouched, while keeping user identification and the retention of usage data. Proton's head of communications called it "unacceptable," and CEO Andy Yen said Proton would move its headquarters abroad if the revision took effect unchanged, adding that it had already invested 90 million Swiss francs in data centers in Germany and Norway. As of December 21, 2026, we have not been able to confirm a final version of the revision.
+:::
+
+:::fact
+A similar question has come up outside Switzerland. On December 16, 2026, a Canadian law (Bill C-22) took its final step, allowing the government to order designated providers to keep communications records such as IP addresses and connection times for up to six months. According to TechRadar (December 18), David Peterson, who heads Proton VPN, said it will not comply, because following foreign surveillance orders without Swiss legal process is a criminal offence, and that it has paused investment in Canadian infrastructure. He also raised the possibility of moving its servers across the border, as it did with India in 2022.
 :::
 
 :::guess

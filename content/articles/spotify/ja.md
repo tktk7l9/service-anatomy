@@ -62,6 +62,12 @@ sources:
   - label: "Music Business Worldwide: Spotify cuts around 400 jobs（2026-12-09）"
     url: "https://www.musicbusinessworldwide.com/spotify-cuts-around-400-jobs-approximately-5-of-its-global-workforce/"
     accessedAt: "2026-12-22"
+  - label: "TorrentFreak: Anna's Archiveに3億2,200万ドルの支払い命令（2026-04-15）"
+    url: "https://torrentfreak.com/annas-archive-loses-322-million-spotify-piracy-case-without-a-fight/"
+    accessedAt: "2026-12-22"
+  - label: "Music Business Worldwide: Anna's Archiveがサーバーから締め出されたと告知（2026-12-17）"
+    url: "https://www.musicbusinessworldwide.com/annas-archive-sued-by-spotify-and-the-majors-over-86m-track-scrape-says-it-is-locked-out-of-its-servers-this-will-likely-be-the-end/"
+    accessedAt: "2026-12-22"
 ---
 
 「スクワッド」「トライブ」「チャプター」「ギルド」——アジャイル業界でこの4つの単語を知らない人はいないだろう。「Spotifyモデル」として世界中の企業がコピーしようとした組織論だ。だが当のSpotifyは、この型を10年以上前に手放している。伝説の裏側で今も現役なのは、もっと地味で、もっと規模の大きい仕組みだった。
@@ -95,6 +101,10 @@ SpotifyのUXは「機械学習によるキュレーション」を核に据え�
 
 :::fact
 公式エンジニアリングブログによれば、Spotifyは2016年から段階的にGoogle Cloud Platformへ移行し、2018年までに自社運用してきた4つのデータセンターすべてを退役させた。イベント配信基盤はもともと旧バージョンのKafkaとHadoopに依存していたが、2016〜2017年にGoogle Cloud Pub/Subへ移行し、2017年2月に旧システムを完全停止した。2023年4月の公式ブログでは、数千に及ぶリポジトリを個別対応ではなく自動的に一斉変更する「Fleet Management」への転換を報告しており、Log4j脆弱性の修正を9時間で本番環境の80%に展開できた事例を紹介している。あるJavaランタイムの一斉アップグレードには8ヶ月・約2,000件の半自動プルリクエストを要したとも記されている。利用者の通信を最初に受けるネットワーク境界にはEnvoy Proxyを使っていると、2025年5月の公式インシデント報告が明記している。
+:::
+
+:::fact
+音源そのものが持ち出される事件も起きた。影の図書館と呼ばれる「Anna's Archive」は2025年12月、Spotifyから8,600万曲分の音声ファイルを集めたと発表し、一部を公開した。Spotifyと大手レコード会社3社は提訴し、TorrentFreakによれば、ニューヨークの連邦地裁は2026年4月14日、出廷しなかった運営者に計3億2,220万ドルの支払いを命じた。うち3億ドルがSpotifyの分で、コピー防止の仕組みを破った12万曲に1曲2,500ドルを掛けた額だ。Music Business Worldwideによれば、運営者は12月16日、サーバーから締め出されたとして、おそらくこれで終わりだと告知した。運営者の身元は分かっていない。
 :::
 
 :::guess

@@ -111,6 +111,12 @@ sources:
   - label: "AI Layoffs: Block (Square) layoffs November 2026 (updated 2026-12-16)"
     url: "https://ailayoffs.org/companies/block-square"
     accessedAt: "2026-12-22"
+  - label: "Crowdfund Insider: Block agrees to $964.4 million DOJ criminal settlement over Cash App (2026-12-20)"
+    url: "https://www.crowdfundinsider.com/2026/12/330672-block-inc-agrees-to-964-4-million-doj-criminal-settlement-over-cash-app-anti-money-laundering-failures/"
+    accessedAt: "2026-12-22"
+  - label: "Newzino: Terms of the Block settlement and what it admitted (2026-12-21)"
+    url: "https://newzino.com/story/payments-firm-block-agrees-to-964-million-us-settlement-over-cash-app-af6b4c"
+    accessedAt: "2026-12-22"
 ---
 
 For a long time, accepting cards meant a merchant-account review, a fixed terminal and a monthly fee, all bundled together. Square replaced that with a free app, a small reader that plugs into a phone, and a fee paid only when a payment happens. Thirteen years after arriving in Japan, the reader is no longer free, the hardware line has grown to six devices, the fees have come down, and lending and AI now sit behind the payments. What is free and what pays the bills is spelled out plainly in the fee schedule and the parent company's filings.
@@ -184,6 +190,10 @@ According to Block, Inc.'s Form 10-K, the Square segment posted revenue of $8,45
 
 :::fact
 According to Block, Inc.'s Form 10-Q for the second quarter of 2026, Square segment revenue for the quarter was $2,503.6 million (up 16% year over year) and gross profit was $1,160.2 million (up 13%), with Square GPV up 13%, driven primarily by food and beverage sellers. For the third quarter, according to SiliconANGLE (2026-11-03) and Pulse 2.0 (2026-11-06), Square GPV was $76.4 billion (up 14%), its fastest growth since Q1 2023, with U.S. growth accelerating to 10.4%, and Square gross profit was $1.16 billion (up 14%). Block raised its full-year gross profit outlook to $12.63 billion and expects growth of at least 15% in 2027. In February 2026 the company announced a restructuring plan to reduce its workforce by more than 40%, described as aligning its organizational structure with its operating model and strategic priorities; restructuring charges for the first half of 2026 were $495.0 million. According to a summary by AI Layoffs, a second round followed on November 4; the number has not been disclosed, and it is said to affect customer operations, risk operations, and learning and content operations at Cash App and Square. For reference, the Form 10-K states that before the reduction, as of December 31, 2025, the company had 10,205 full-time employees worldwide, 2,472 of them outside the United States.
+:::
+
+:::fact
+The parent company took a heavy hit over its other pillar, Cash App. According to Crowdfund Insider (December 20, 2026) and Newzino, Block, Inc. reached a three-year deferred prosecution agreement with the US Justice Department on December 17 in a criminal case over failings in Cash App's anti-money-laundering controls. The amount is $964.4 million; after credit for $200 million paid to regulators in 2025, the actual payment is about $764.4 million. Block accepted responsibility for not maintaining an adequate program from at least November 2019 to about March 2023, and the charge is to be dismissed after three years if it meets the terms. The reported subject is Cash App; neither article raises any finding about Square's services for sellers.
 :::
 
 :::fact

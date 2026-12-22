@@ -111,6 +111,12 @@ sources:
   - label: "AI Layoffs: Block (Square) layoffs November 2026（2026-12-16更新）"
     url: "https://ailayoffs.org/companies/block-square"
     accessedAt: "2026-12-22"
+  - label: "Crowdfund Insider: BlockがCash Appの資金洗浄対策をめぐり米司法省と9億6,440万ドルで合意（2026-12-20）"
+    url: "https://www.crowdfundinsider.com/2026/12/330672-block-inc-agrees-to-964-4-million-doj-criminal-settlement-over-cash-app-anti-money-laundering-failures/"
+    accessedAt: "2026-12-22"
+  - label: "Newzino: Blockの合意の条件と認めた内容（2026-12-21）"
+    url: "https://newzino.com/story/payments-firm-block-agrees-to-964-million-us-settlement-over-cash-app-af6b4c"
+    accessedAt: "2026-12-22"
 ---
 
 カード決済の導入は長く、加盟店契約の審査と据え置き型の端末と月額料金がセットだった。Squareはそれを、無料のアプリとスマートフォンに挿す小さなリーダーと、決済のたびに払う手数料だけに置き換えた。日本に来て13年、リーダーは有料になり、端末は6種類に増え、手数料は下がり、決済の先に融資とAIがついた。何を無料にし、何で稼いでいるのかは、料金表と親会社の決算書にはっきり書いてある。
@@ -184,6 +190,10 @@ Block, Inc.のForm 10-Kによれば、2025年のSquare部門の売上は84億5,1
 
 :::fact
 Block, Inc.の2026年第2四半期Form 10-Qによれば、同四半期のSquare部門の売上は25億356万ドル（前年同期比16%増）、粗利益は11億6,024万ドル（同13%増）で、Square GPVは13%増、飲食店の加盟店が牽引した。続く第3四半期について、SiliconANGLE（2026-11-03）とPulse 2.0（2026-11-06）によれば、Square GPVは764億ドル（同14%増）で2023年第1四半期以来の高い伸び、米国は10.4%増に加速し、Square部門の粗利益は11億6,000万ドル（同14%増）だった。Blockは通期の粗利益見通しを126億3,000万ドルへ引き上げ、2027年は15%以上の増加を見込むとした。同社は2026年2月に、組織構造を経営モデルと戦略上の優先事項に合わせるためとして従業員を40%超削減する再編計画を発表し、2026年上半期の再編費用は4億9,500万ドルだった。AI Layoffsのまとめによれば、11月4日には2回目の削減を一部の従業員に伝えた。人数は公表されておらず、Cash AppとSquareの顧客対応、リスク管理、教育コンテンツの部門が対象とされる。なおForm 10-Kによれば、再編前の2025年12月末時点の全世界の正社員は10,205名で、うち米国外は2,472名だった。
+:::
+
+:::fact
+親会社は、もう一つの柱であるCash Appで重い負担を負った。Crowdfund Insider（2026年12月20日）とNewzinoによれば、Block, Inc.は12月17日、Cash Appの資金洗浄対策の不備をめぐる刑事事件で、米司法省と3年間の起訴猶予の合意を結んだ。金額は9億6,440万ドルで、2025年に規制当局へ払った2億ドルを差し引いた実際の支払いは約7億6,440万ドル。少なくとも2019年11月から2023年3月ごろまで十分な対策を保っていなかった責任を認め、条件を守れば3年後に起訴は取り下げられる。対象として伝えられているのはCash Appで、Squareの加盟店向けサービスへの指摘は、この2つの記事には見当たらない。
 :::
 
 :::fact

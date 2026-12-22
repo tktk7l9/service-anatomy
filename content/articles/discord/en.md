@@ -87,6 +87,15 @@ sources:
   - label: "Discord: Nitro"
     url: "https://discord.com/nitro"
     accessedAt: "2026-12-22"
+  - label: "FOX 7 Austin: Texas forces Discord to implement UK-style age verification and safety rules (2026-07-27)"
+    url: "https://www.fox7austin.com/news/texas-forces-discord-implement-uk-style-age-verification-safety-rules"
+    accessedAt: "2026-12-22"
+  - label: "Courthouse News Service: Florida AG sues Discord over child safety concerns (2026-10-15)"
+    url: "https://www.courthousenews.com/florida-ag-sues-discord-over-child-safety-concerns/"
+    accessedAt: "2026-12-22"
+  - label: "LegalHelp: State attorney general suits against Discord (accessed 2026-12-22)"
+    url: "https://legalhelp.us/discord-lawsuit-state-ag-suits-texas-order-and-mdl/"
+    accessedAt: "2026-12-22"
 ---
 
 Born in 2015 as lightweight voice chat for gaming sessions, Discord somehow became the default "standing hangout" for everything — study groups, OSS projects, fandoms, AI communities. Under the hood it is not a playground for fashionable tech. It is a showcase of pragmatism: don't replace it until it hurts; when it hurts, replace it without hesitation.
@@ -124,6 +133,10 @@ According to BleepingComputer (October 28, 2026), Discord announced that its Dis
 
 :::fact
 Age checks also reached every user in 2026. In February, Discord announced that it would launch "teen-by-default" worldwide in March, putting everyone on settings for teens until their age is confirmed, then moved it to the second half of the year after a backlash. In an official blog post (2026-02-24), co-founder and CTO Stanislav Vishnevskiy acknowledged that many people came away believing everyone would have to submit a face scan or ID because the company had not explained it well enough. The global rollout began on September 22. According to The Next Web (2026-09-27), signals such as account age, servers joined and activity sort more than 90% of users into adult, teen or unconfirmed without their submitting anything, and Discord says it does not read message content. The rest choose from a credit card check, age information from app stores, a video selfie processed on the device, an ID scan and other methods. Until confirmed as adults, users cannot enter age-restricted channels, and sensitive images are blurred.
+:::
+
+:::fact
+State attorneys general have also kept suing over child safety: New Jersey first, in April 2025, then Nevada, Indiana and Texas in May 2026, and Florida on October 15. They claim, among other things, that Discord's description of its safety does not match reality and that its age checks are insufficient; no court has made findings on those claims. In Texas, Discord agreed in July to a temporary injunction under which it extends the age assurance and default safety settings it uses in the UK to users in that state within 90 days. According to FOX 7 Austin, Discord admits neither the allegations nor liability, and a trial on the merits is set for 2027. On the Florida suit, a Discord spokesperson told Courthouse News Service that its characterization "does not reflect the platform we have built," noting that Discord has no algorithmic feeds, infinite scroll or public likes.
 :::
 
 :::guess

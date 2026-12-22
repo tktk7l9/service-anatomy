@@ -87,6 +87,15 @@ sources:
   - label: "Discord公式: Nitro"
     url: "https://discord.com/nitro"
     accessedAt: "2026-12-22"
+  - label: "FOX 7 Austin: テキサス州でDiscordが英国並みの安全設定に合意（2026-07-27）"
+    url: "https://www.fox7austin.com/news/texas-forces-discord-implement-uk-style-age-verification-safety-rules"
+    accessedAt: "2026-12-22"
+  - label: "Courthouse News Service: フロリダ州司法長官がDiscordを提訴（2026-10-15）"
+    url: "https://www.courthousenews.com/florida-ag-sues-discord-over-child-safety-concerns/"
+    accessedAt: "2026-12-22"
+  - label: "LegalHelp: Discordをめぐる各州の訴訟のまとめ（2026-12-22閲覧）"
+    url: "https://legalhelp.us/discord-lawsuit-state-ag-suits-texas-order-and-mdl/"
+    accessedAt: "2026-12-22"
 ---
 
 2015年、ゲーム中に使える軽い音声チャットとして生まれたDiscordは、いつの間にか勉強会・OSS・推し活・AIコミュニティまで、あらゆる「常設の溜まり場」の既定値になった。その裏側は、流行の技術を次々と試す実験場ではない。「困るまで替えない、困ったら躊躇なく替える」という現実主義の見本市だ。
@@ -120,6 +129,10 @@ BleepingComputer（2026年10月28日）によれば、Discordはメンバー1,00
 
 :::fact
 年齢の確認も、2026年に全利用者へ広がった。Discordは2月、確認が済むまで全員を10代向けの設定にする「teen-by-default」を3月に世界で始めると発表したが、反発を受けて年の後半に延ばした。共同創業者でCTOのStanislav Vishnevskiy氏は公式ブログ（2026-02-24）で、顔の撮影や身分証が全員に必要だと多くの人に受け取られたのは説明が足りなかったからだと認めている。世界展開は9月22日に始まった。The Next Web（2026-09-27）によれば、アカウントの古さや参加しているサーバー、活動の様子から、90%超の利用者は何も出さずに「大人」「10代」「未確認」に振り分けられ、メッセージの中身は読まないという。残りの人は、クレジットカード、アプリストアの年齢の情報、端末の中で処理する自撮りの動画、身分証の読み取りなどから選ぶ。大人と確認されないうちは、年齢制限のあるチャンネルに入れず、刺激の強い画像はぼかされる。
+:::
+
+:::fact
+子どもの安全をめぐって、各州の司法長官による訴えも続いている。ニュージャージー（2025年4月）に始まり、2026年5月にネバダ、インディアナ、テキサス、10月15日にフロリダが加わった。いずれも、安全だという説明が実態と違う、年齢の確認が足りない、といった主張で、裁判所が事実を認定したものではない。テキサスでは7月、Discordが英国向けの年齢確認と安全の初期設定を90日以内に同州の利用者にも広げる仮の差し止め命令に合意した。FOX 7 Austinによれば、Discordは主張も責任も認めておらず、本案の審理は2027年に行われる。フロリダの訴えについて、Discordの広報担当者はCourthouse News Serviceに、訴状の描写は「私たちが作ってきたプラットフォームを反映していない」と述べ、アルゴリズムによるフィードや無限スクロール、公開の「いいね」がないことを挙げた。
 :::
 
 :::guess
