@@ -6,7 +6,7 @@ lead: "Clerkの料金ページには、ほかの認証サービスでは見か�
 category: dev-tool
 tags: [authentication, user-management, nextjs, react, saas, b2b, ai-agent]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://clerk.com/"
 # Affiliate link placeholder: no public affiliate program for Clerk was found (checked
@@ -161,6 +161,9 @@ sources:
   - label: "GitHub Security Advisory: GHSA-vqx2-fgx2-5wq9（CVE-2026-41248）"
     url: "https://github.com/clerk/javascript/security/advisories/GHSA-vqx2-fgx2-5wq9"
     accessedAt: "2026-11-02"
+  - label: "OSV: ClerkのSDKで、組織・課金・再認証の条件を組み合わせた判定をすり抜けられる脆弱性（CVE-2026-42349、2026-04-30）"
+    url: "https://osv.dev/vulnerability/GHSA-w24r-5266-9c3c"
+    accessedAt: "2026-12-22"
   - label: "GitHub: clerk/javascript"
     url: "https://github.com/clerk/javascript"
     accessedAt: "2026-11-02"
@@ -287,7 +290,7 @@ Clerkは自社の基盤について、事後報告の中でかなり具体的に
 :::
 
 :::fact
-セキュリティの面では、公式の概要ページ（2026-08-17最終確認と記載）が、SOC 2 Type 2とHIPAAを2022年5月6日から保持し、EU・英国・スイスとの間はData Privacy Frameworkで個人データを移転すると書く。ISO 27001は持っておらず、基盤の提供元であるGoogle CloudとCloudflareが持つと明記している。地域ごとのデータ保管（データレジデンシー）は「提供していない」とされ、データは米国の基盤に置かれ、副処理者もすべて米国にあるという。概要ページは、Clerk自身のシステムや顧客データの侵害は公に報告されておらず、記録にあるのはオープンソースのSDKの脆弱性で、それぞれ数日で修正してCVEと勧告を公開したと書く。その1つが2026年4月15日に公開されたCVE-2026-41248で、Next.js・Nuxt・Astroのミドルウェアで `createRouteMatcher` を使ったルート保護をすり抜けられるもので、GitHubの勧告では深刻度は「critical」だった。
+セキュリティの面では、公式の概要ページ（2026-08-17最終確認と記載）が、SOC 2 Type 2とHIPAAを2022年5月6日から保持し、EU・英国・スイスとの間はData Privacy Frameworkで個人データを移転すると書く。ISO 27001は持っておらず、基盤の提供元であるGoogle CloudとCloudflareが持つと明記している。地域ごとのデータ保管（データレジデンシー）は「提供していない」とされ、データは米国の基盤に置かれ、副処理者もすべて米国にあるという。概要ページは、Clerk自身のシステムや顧客データの侵害は公に報告されておらず、記録にあるのはオープンソースのSDKの脆弱性で、それぞれ数日で修正してCVEと勧告を公開したと書く。その1つが2026年4月15日に公開されたCVE-2026-41248で、Next.js・Nuxt・Astroのミドルウェアで `createRouteMatcher` を使ったルート保護をすり抜けられるもので、GitHubの勧告では深刻度は「critical」だった。2週間後の4月30日には、CVE-2026-42349も公開された。権限と再認証、課金プランと権限のように条件を組み合わせた `has()` や `auth.protect()` の判定が、満たしていない利用者にも通ることがあるもので、深刻度は「high」（CVSS 8.1）。ログインそのものやセッションは破られず、条件を1つずつ確かめる書き方は影響を受けない。
 :::
 
 :::guess

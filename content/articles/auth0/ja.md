@@ -6,7 +6,7 @@ lead: "Auth0の料金ページには、月2万5,000人まで無料のプラン�
 category: dev-tool
 tags: [authentication, identity, oauth, developer-tools, ai-agent]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 expires:
   - date: "2027-03-15"
@@ -135,6 +135,9 @@ sources:
   - label: "GitHub: auth0/nextjs-auth0（リリース一覧）"
     url: "https://github.com/auth0/nextjs-auth0/releases"
     accessedAt: "2026-11-02"
+  - label: "Okta セキュリティ勧告: Auth0 Next.js SDKのプロキシのキャッシュの不適切な参照（CVE-2026-40155、2026-04-17）"
+    url: "https://trust.okta.com/security-advisories/improper-proxy-cache-lookup-auth0-next-js-sdk-cve-2026-40155"
+    accessedAt: "2026-12-22"
 ---
 
 ログイン機能は、どのアプリにも要るのに、どのアプリの売りにもならない。しかもパスワードの保存、多要素認証、ソーシャルログイン、取引先企業のSSOと、要求は製品が育つほど増え、間違えたときの代償は大きい。Auth0はこの「誰もが作りたくないのに、全員が作らされる部分」を、月間アクティブユーザー（MAU）単位で借りられるサービスにした会社だ。入口を極端に広く取り、製品が本番に近づいたところで課金が始まる。その設計は、Oktaの傘下に入った今、AIエージェントにまで延びている。
@@ -197,6 +200,10 @@ Auth0は、テナントのログインの入口を地域別のドメインで分
 
 :::fact
 AIエージェント向けには、2025年11月19日に「Auth0 for AI Agents」が一般提供になった。Auth0の公式ブログによれば、利用者の認証、Google Drive・Jira・Slackなど外部サービスのOAuthトークンを保管・更新するToken Vault（35以上の連携先に対応）、重要な操作の前に利用者の承認をバックグラウンドで求める非同期の認可（CIBA）、検索拡張生成（RAG）で利用者が見てよい文書だけを答えに使うためのFGA for RAG、の4つで構成される。LangChain・LlamaIndex（JavaScriptとPython）やVercel AI SDKに対応し、当時「Auth for MCP」は早期アクセスとされていた。
+:::
+
+:::fact
+アプリに組み込むSDKの側にも、直す義務は残る。Oktaのセキュリティ勧告（2026-04-17）によれば、Next.js向けのSDK（nextjs-auth0）の4.12.0から4.17.0には、同時に来たリクエストでトークンの取り違えが起きうる欠陥（CVE-2026-40155、CVSS 5.4）があり、4.18.0で直した。影響を受けるのは、`/me/*` と `/my-org/*` へのプロキシ機能を使い、かつDPoPを有効にしている場合に限られる。
 :::
 
 :::guess

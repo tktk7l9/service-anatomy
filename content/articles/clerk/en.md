@@ -6,7 +6,7 @@ lead: "Clerk's pricing page uses a term you will not find at other auth provider
 category: dev-tool
 tags: [authentication, user-management, nextjs, react, saas, b2b, ai-agent]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://clerk.com/"
 # Affiliate link placeholder: no public affiliate program for Clerk was found (checked
@@ -161,6 +161,9 @@ sources:
   - label: "GitHub Security Advisory: GHSA-vqx2-fgx2-5wq9 (CVE-2026-41248)"
     url: "https://github.com/clerk/javascript/security/advisories/GHSA-vqx2-fgx2-5wq9"
     accessedAt: "2026-11-02"
+  - label: "OSV: Authorization bypass in Clerk SDKs when combining organization, billing or reverification checks (CVE-2026-42349, 2026-04-30)"
+    url: "https://osv.dev/vulnerability/GHSA-w24r-5266-9c3c"
+    accessedAt: "2026-12-22"
   - label: "GitHub: clerk/javascript"
     url: "https://github.com/clerk/javascript"
     accessedAt: "2026-11-02"
@@ -287,7 +290,7 @@ The postmortems also show how Clerk tries to keep signed-in users from being loc
 :::
 
 :::fact
-On security, Clerk's overview page (marked "Last reviewed: 2026-08-17") says it has held SOC 2 Type 2 and HIPAA since May 6, 2022, and transfers personal data from the EU, UK and Switzerland under the Data Privacy Framework. It does not hold ISO 27001; its infrastructure providers Google Cloud and Cloudflare do. Regional data residency is "not offered": data is hosted on US infrastructure, with all subprocessors in the USA. The page says no breach of Clerk's own systems or customer data has been publicly reported, and that the issues on record are vulnerabilities in its open-source SDKs, each patched within days and published with a CVE and advisory. One of them is CVE-2026-41248, published April 15, 2026, which allowed bypassing route protection that uses `createRouteMatcher` in Next.js, Nuxt or Astro middleware; the GitHub advisory rates it "critical."
+On security, Clerk's overview page (marked "Last reviewed: 2026-08-17") says it has held SOC 2 Type 2 and HIPAA since May 6, 2022, and transfers personal data from the EU, UK and Switzerland under the Data Privacy Framework. It does not hold ISO 27001; its infrastructure providers Google Cloud and Cloudflare do. Regional data residency is "not offered": data is hosted on US infrastructure, with all subprocessors in the USA. The page says no breach of Clerk's own systems or customer data has been publicly reported, and that the issues on record are vulnerabilities in its open-source SDKs, each patched within days and published with a CVE and advisory. One of them is CVE-2026-41248, published April 15, 2026, which allowed bypassing route protection that uses `createRouteMatcher` in Next.js, Nuxt or Astro middleware; the GitHub advisory rates it "critical." Two weeks later, on April 30, CVE-2026-42349 was published as well: checks in `has()` or `auth.protect()` that combine conditions, such as a permission with reverification or a billing plan with a role, could pass for users who did not meet all of them. It is rated "high" (CVSS 8.1). Sign-in and sessions themselves were not broken, and code that checks one condition at a time was not affected.
 :::
 
 :::guess

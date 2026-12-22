@@ -5,7 +5,7 @@ lead: "When choosing a PaaS where connecting GitHub is enough to run an app, Rai
 slugA: "railway"
 slugB: "render"
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 expires:
   - date: "2026-12-31"
@@ -15,7 +15,7 @@ expires:
 sources:
   - label: "Railway official: Pricing"
     url: "https://railway.com/pricing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-22"
   - label: "Railway docs: Pricing Plans"
     url: "https://docs.railway.com/pricing/plans.md"
     accessedAt: "2026-11-02"
@@ -186,7 +186,7 @@ The two "frees" have entirely different shapes.
 | Item | Railway | Render |
 | --- | --- | --- |
 | On signup | One-time $5 credit for 30 days (no credit card needed) | Hobby workspace with no time limit |
-| Ongoing free allowance | Free plan after the trial ($1 per month) | 750 free web service hours per month |
+| Ongoing free allowance | Free plan after the trial ($5 per month, checked December 22, 2026; it was $1 when checked on November 2) | 750 free web service hours per month |
 | Free specs | Up to 0.5GB and 1 vCPU per service, 1 project, 3 services | 0.1 CPU, 512MB |
 | What stops it | Usage beyond the credit; optional Serverless sleeps after 5 minutes without outbound traffic | Spins down after 15 minutes without inbound traffic; about one minute to wake on the next request |
 | Databases | A normal service, with up to 0.5GB of volume | Postgres 1GB expires in 30 days; Key Value loses data on restart |
@@ -197,7 +197,7 @@ According to Railway's docs, during periods of high demand Pro and above are pri
 :::
 
 :::guess
-For learning or prototyping where a public URL is all you need, Render's free tier appears the easier to understand. It sleeps but wakes, so you can leave things there with no time limit within 750 hours a month, as long as you design around the database vanishing after 30 days. Railway's Free has only $1 a month, so in practice the decision after the 30-day trial seems to be whether to move to the $5 Hobby plan. For someone who wants to keep something running cheaply all the time, that $5 is the more straightforward path.
+For learning or prototyping where a public URL is all you need, Render's free tier appears the easier to understand. It sleeps but wakes, so you can leave things there with no time limit within 750 hours a month, as long as you design around the database vanishing after 30 days. When we checked in December, Railway's Free had grown to $5 a month, and services now sleep when idle and wake on a request. By the published unit prices, keeping the maximum 0.5GB of memory in use for 30 days comes to almost exactly $5, so it appears to have moved closer to a tier where a small prototype can stay for free. On Free, though, custom domains and cron jobs are available only during the trial and there is a single project, so for anything you want to show people, the $5 Hobby plan seems the more straightforward path.
 :::
 
 ## Deploys and scaling

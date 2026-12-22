@@ -6,7 +6,7 @@ lead: "Auth0's pricing page lists a free plan for up to 25,000 monthly active us
 category: dev-tool
 tags: [authentication, identity, oauth, developer-tools, ai-agent]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 expires:
   - date: "2027-03-15"
@@ -135,6 +135,9 @@ sources:
   - label: "GitHub: auth0/nextjs-auth0 (releases)"
     url: "https://github.com/auth0/nextjs-auth0/releases"
     accessedAt: "2026-11-02"
+  - label: "Okta security advisory: Improper proxy cache lookup in the Auth0 Next.js SDK (CVE-2026-40155, 2026-04-17)"
+    url: "https://trust.okta.com/security-advisories/improper-proxy-cache-lookup-auth0-next-js-sdk-cve-2026-40155"
+    accessedAt: "2026-12-22"
 ---
 
 Every app needs login, and no app wins customers because of it. The demands also grow as a product does — password storage, multi-factor authentication, social login, SSO for business customers — and getting any of it wrong is expensive. Auth0 turned this part, the one nobody wants to build and everyone has to, into something you rent by the monthly active user (MAU). It opens the door very wide and starts charging as a product approaches production. Now that it sits inside Okta, the same design is reaching all the way to AI agents.
@@ -197,6 +200,10 @@ Authorization — who can access what — is handled by a separate service, Auth
 
 :::fact
 For AI agents, "Auth0 for AI Agents" became generally available on November 19, 2025. According to Auth0's official blog, it consists of four parts: user authentication; Token Vault, which stores and refreshes OAuth tokens for third-party services such as Google Drive, Jira, and Slack (with 35+ supported app integrations); asynchronous authorization (CIBA), which asks the user for approval in the background before critical actions; and FGA for RAG, which makes sure retrieval-augmented generation answers only from documents the user is allowed to see. It supports LangChain and LlamaIndex (JavaScript and Python) and the Vercel AI SDK, and at the time "Auth for MCP" was in Early Access.
+:::
+
+:::fact
+The SDK built into an app still has to be kept up to date. According to an Okta security advisory (2026-04-17), versions 4.12.0 through 4.17.0 of the Next.js SDK (nextjs-auth0) had a flaw in which simultaneous requests could look up the wrong token result (CVE-2026-40155, CVSS 5.4), fixed in 4.18.0. Only apps that use the proxy handler for `/me/*` and `/my-org/*` with DPoP enabled are affected.
 :::
 
 :::guess
