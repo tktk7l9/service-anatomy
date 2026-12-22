@@ -1,7 +1,7 @@
 ---
 service: "Zapier"
 title: "A $5 Billion Valuation on $1.3 Million Raised in 2012, 10,000+ Apps, and One AI Call Costing 1 to 5 Tasks — Dissecting Zapier, the Company That Counts Everything in \"Tasks\""
-description: "Zapier, the automation service that came out of Y Combinator in 2012, connects more than 10,000 apps, serves 3.4 million businesses, and employs 800+ people across 40 countries. Pricing runs from Free at 100 tasks a month through Professional at $19.99 a month (annual, 750 tasks), Team at $69, and Enterprise. Since June 15, 2026, AI steps cost 1, 3 or 5 tasks depending on the model tier and an MCP tool call costs 2 (from December 2026, free until January 5, 2027 and 1 after that), so every new feature is sold in the same unit. Using the official pricing page, help center, press page, engineering blog, GitHub and this site's own observations, the article dissects how the task currency is built, the Python, Django, RabbitMQ, Kafka and Go foundation, a sales model without a public affiliate program, and the Next Gen Zaps of September 2026."
+description: "Zapier, the automation service that came out of Y Combinator in 2012, connects more than 10,000 apps, serves 3.4 million businesses, and employs 800+ people across 40 countries. Pricing runs from Free at 100 tasks a month through Professional at $19.99 a month (annual, 750 tasks), Team at $69, and Enterprise. Since June 15, 2026, AI steps cost 1, 3 or 5 tasks depending on the model tier and an MCP tool call costs 2 (from December 2026, free until January 5, 2027 and 1 after that), so every new feature is sold in the same unit. Using the official pricing page, help center, press page, engineering blog, GitHub and this site's own observations, the article dissects how the task currency is built, the Python, Django, RabbitMQ, Kafka and Go foundation, the referral program that opened to applications in November 2026, and the Next Gen Zaps of September 2026."
 lead: "Zapier's pricing page says how many tasks each step costs. An app action is 1 task, a Filter or Formatter is 0, an AI step is 1 on a standard model, 3 on an advanced one and 5 on a premium one, and an MCP tool call from an outside AI client is 2 (1 from January 5, 2027). A company that raised only $1.3 million in 2012 and was valued at $5 billion in 2021 has not added a new price tag for every new feature; it has re-counted each one in the same currency. The currency is the task. This article dissects how that currency is made and what it carries, using public information alone."
 category: saas
 tags: [automation, no-code, ai, mcp, python, django, kafka, remote-work]
@@ -12,13 +12,12 @@ expires:
   - date: "2027-01-05"
     claim: "Zapier MCP tool calls are free until noon US Eastern time on January 5, 2027. Check on the pricing page that a successful call then costs 1 task"
 serviceUrl: "https://zapier.com/"
-# Affiliate link placeholder: Zapier has no public affiliate program as of 2026-10-06.
-# Zapier staff wrote in the community on 2025-01-08 that "Zapier does not currently have an
-# affiliate program"; referral rewards exist only inside the Solution Partner Program
-# (https://zapier.com/l/solution-partner, consultants and agencies) and an invitation-only
-# Ambassador/Affiliate program run on PartnerStack (terms posted 2025-01-17 at
-# https://zapier.com/legal/ambassador-affiliate-terms, rates stated only inside the portal).
-# Leave this block commented out until the owner is accepted into one of those programs.
+# Affiliate link placeholder: Zapier accepts applications to its Ambassador & Affiliate Program
+# on PartnerStack (https://market.partnerstack.com/page/zapier, $100 per new paying customer,
+# 90-day cookie as of 2026-12-22). The terms posted 2026-11-06 at
+# https://zapier.com/legal/ambassador-affiliate-terms replaced the invitation-only ones of
+# 2025-01-17: one-time fixed reward, 35-day hold, no ads bidding on Zapier marks.
+# Leave this block commented out until the owner has applied and been accepted.
 # Keep the url identical in ja.md and en.md (parity.ts checks it).
 # affiliate:
 #   url: "https://<zapier-partnerstack-referral-link>"
@@ -123,9 +122,18 @@ sources:
   - label: "Zapier: Security & Compliance"
     url: "https://zapier.com/security-compliance"
     accessedAt: "2026-10-06"
-  - label: "Zapier: Ambassador & Affiliate Program Terms (2025-01-17)"
+  - label: "Zapier: Ambassador & Affiliate Program Terms (2026-11-06)"
     url: "https://zapier.com/legal/ambassador-affiliate-terms"
-    accessedAt: "2026-10-06"
+    accessedAt: "2026-12-22"
+  - label: "PartnerStack: Zapier's program listing"
+    url: "https://market.partnerstack.com/page/zapier"
+    accessedAt: "2026-12-22"
+  - label: "Zapier Blog: Zapier Agents is now AI by Zapier (2026-10-06)"
+    url: "https://zapier.com/blog/zapier-agents-is-now-ai-by-zapier/"
+    accessedAt: "2026-12-22"
+  - label: "Zapier Help Center: Migrating from Agents to AI by Zapier"
+    url: "https://help.zapier.com/hc/en-us/articles/47402591569805"
+    accessedAt: "2026-12-22"
   - label: "Zapier: Solution Partner Program"
     url: "https://zapier.com/l/solution-partner"
     accessedAt: "2026-10-06"
@@ -186,8 +194,8 @@ Zapier's experience is organized around having one unit to count. However many a
 - **Only successful actions count as tasks**. According to the pricing page FAQ, triggers do not count, checking (polling) for new data is never charged, and failed actions do not count. Steps using the built-in tools, such as Tables, Forms, Filter, Formatter, Paths, Delay, Looping, Sub-Zap, Digest, Zapier Manager and Storage, cost 0 tasks. Where [Make](/en/articles/make) counts every module except routers and error handlers as a credit, Zapier counts only the moments when something was done to an app.
 - **AI uses the same currency, with a price by tier**. According to the official "Task usage rates" page, an AI by Zapier step costs 1 task on standard models, 3 on advanced models and 5 on premium models, and each tool call the model makes adds the same amount. Connecting your own model provider costs 1 task. The help center says this model-based pricing started on June 15, 2026 and that new steps default to the advanced tier (3x). An MCP tool call from an outside AI client was 2 tasks as of October 2026; on December 21 the rate had been changed to free until 12 p.m. ET on January 5, 2027 and 1 task per successful call after that. Lead Router is 5 tasks per lead, and a Code by Zapier step is 1 task per run, with 1 more task per 30 seconds beyond the plan's allowance.
 - **Going over the limit does not stop you, but 3x does**. According to the help center (updated 2026-08-15), reaching the plan's task limit switches the account to pay-per-task billing at a rate that depends on the plan and billing cycle, and Zaps stop once usage reaches "3 times your plan's task limit." The Free plan has no pay-per-task option.
-- **More products, same price list**. The pricing page says Zap workflows, AI steps, code, MCP and the SDK all draw from the same task allocation, with no separate budgets by product. Interfaces has been renamed "Forms," and both Forms and Tables are included in every plan. Meanwhile Zapier Functions, the hosted code product, is "winding down on September 1, 2026" and being consolidated into Code by Zapier.
-- **Toward workflows that repair themselves**. According to a community post of 2026-09-23, Next Gen Zaps were unveiled at ZapConnect 2026: lists can be processed with no 500-item loop cap, and a monitoring agent watches runs, diagnoses failures, and applies or suggests a fix ("self-healing workflows"). They are available on paid plans only.
+- **More products, same price list**. The pricing page says Zap workflows, AI steps, code, MCP and the SDK all draw from the same task allocation, with no separate budgets by product. Interfaces has been renamed "Forms," and both Forms and Tables are included in every plan. Meanwhile Zapier Functions, the hosted code product, is "winding down on September 1, 2026" and being consolidated into Code by Zapier. Zapier Agents, which has been billed in separate "activities," has also been on its way out since October 2026: users are being guided to AI by Zapier, which bills in the same tasks. The help center (updated 2026-10-01) says no date has been set to turn Agents off and that affected users will be emailed with enough notice to migrate. A run that goes past 75 tasks (the default, adjustable up to 500) pauses its AI step for a person to review.
+- **Toward workflows that repair themselves**. According to a community post of 2026-09-23, Next Gen Zaps were unveiled at ZapConnect 2026: lists can be processed with no 500-item loop cap, and a monitoring agent watches runs, diagnoses failures, and applies or suggests a fix ("self-healing workflows"). At the announcement they were for paid plans only; the pricing page checked on December 22 lists them as a beta on every plan (one action on Free).
 
 The flip side of a single currency is that the price of every new feature is set by how many tasks it costs. That new AI steps default to the 3x tier, or how many tasks one MCP call costs (2, then free for a period, then 1), is not visible from the tier table alone. Keeping one unit has moved the job of reading the conversion table onto the user.
 
@@ -222,7 +230,7 @@ Half a year earlier, on November 24, 2025, Zapier's public packages had actually
 :::
 
 :::guess
-Each stage on its own was a known kind of loose setting; joined together they became a serious risk. Zapier holds connections to more than 9,000 apps and also runs users' code in its own environment. The sources of its convenience, connecting anything and running code of your choice, appear to translate directly into the breadth of what it has to protect.
+Each stage on its own was a known kind of loose setting; joined together they became a serious risk. Zapier holds connections to more than 10,000 apps and also runs users' code in its own environment. The sources of its convenience, connecting anything and running code of your choice, appear to translate directly into the breadth of what it has to protect.
 :::
 
 ## Business model
@@ -234,15 +242,15 @@ According to the official pricing page (as of 2026-10-06), Professional starts a
 :::
 
 :::fact
-As of 2026-10-06, Zapier has no public affiliate program that anyone can join. In the official community, a staff member replied on 2025-01-08 that "Zapier does not currently have an affiliate program" and that a referral benefit exists for partners in the Experts program. The official Solution Partner Program page (the rebranded Zapier Experts Program) says the program for consultants and agencies includes "a referral benefit, rewarding partners with commissions for referring net-new customers to Zapier." Separately, Ambassador & Affiliate Program terms dated January 17, 2025 cover social media creators and affiliates aged 18 or over "who have been invited to apply or who have been approved," paid through a referral link on the zapier.partnerstack.com portal "a certain percentage of the total cost of the Customer's subscription plan(s)" for "a certain period of time, as set forth in the Partner Portal." The rate and period are not stated in the terms; add-on charges and taxes are excluded, and rewards are calculated monthly and paid electronically within 30 days of month end.
+Zapier's referral program changed shape in November 2026. In the official community, a staff member replied on 2025-01-08 that "Zapier does not currently have an affiliate program" and that a referral benefit exists for partners in the Experts program, and the Ambassador & Affiliate Program terms read on October 6, 2026 (dated January 17, 2025) covered social media creators and affiliates "who have been invited to apply or who have been approved," paid "a certain percentage" of the customer's subscription for "a certain period of time." Under the new terms posted on November 6, 2026, anyone aged 18 or over can apply through the Partner Portal, and Zapier decides whether to accept. The reward is a one-time fixed amount for each new customer who creates an account within 90 days of clicking the referral link and becomes a paying customer, with nothing for renewals or add-ons. The PartnerStack listing (checked December 22) puts it at $100 per customer. It is paid after a 35-day hold period, by the end of the following month, and ads that use Zapier's marks as keywords, coupon and cashback sites, and referring yourself are forbidden unless Zapier approves in writing. The official Solution Partner Program page (the rebranded Zapier Experts Program) says the program for consultants and agencies includes "a referral benefit, rewarding partners with commissions for referring net-new customers to Zapier."
 :::
 
 :::guess
-Making the task a single currency appears to let Zapier price new features by conversion rate rather than by changing the tiers. Defaulting AI steps to the 3x tier and charging tasks for MCP calls raises usage inside the existing tiers and moves customers up a tier or into pay-per-task. Making MCP free for a limited period in December 2026 and then cutting its rate from 2 to 1 appears to show that the same exchange rate can also be turned to encourage adoption. Where [n8n](/en/articles/n8n) puts "one execution, steps not counted" in its headline and [Make](/en/articles/make) counts every module as a credit, Zapier counts only app actions, makes the built-in tools free to reduce the friction of adding steps, and weights AI and outside calls more heavily. Reaching a $5 billion valuation without raising again, and saying so on the press page, suggests the revenue has been built on this staircase of tiers and overage. Having no public affiliate program, and limiting referral rewards to consultants and invited creators, is presumably because the 10,000+ app partners and the 3.4 million-business customer base do the acquiring, so broad referral fees are not needed.
+Making the task a single currency appears to let Zapier price new features by conversion rate rather than by changing the tiers. Defaulting AI steps to the 3x tier and charging tasks for MCP calls raises usage inside the existing tiers and moves customers up a tier or into pay-per-task. Making MCP free for a limited period in December 2026 and then cutting its rate from 2 to 1 appears to show that the same exchange rate can also be turned to encourage adoption. Where [n8n](/en/articles/n8n) puts "one execution, steps not counted" in its headline and [Make](/en/articles/make) counts every module as a credit, Zapier counts only app actions, makes the built-in tools free to reduce the friction of adding steps, and weights AI and outside calls more heavily. Reaching a $5 billion valuation without raising again, and saying so on the press page, suggests the revenue has been built on this staircase of tiers and overage. Referral rewards were long limited to consultants and invited creators, presumably because the 10,000+ app partners and the 3.4 million-business customer base did the acquiring, so broad referral fees were not needed. Opening applications in November 2026 and moving from a percentage to a fixed amount per customer appears to widen that entrance while keeping its cost predictable.
 :::
 
 :::guess
-In 2026 Zapier folded Functions into Code by Zapier, renamed Interfaces back to "Forms," and led with "self-healing" Next Gen Zaps. Fewer product names and narrower entry points for people are moving in parallel with more entry points for AI agents (MCP, SDK, llms.txt). Both appear to be preparation for a shift from people building Zaps to AI consuming tasks, and the further that shift goes, the heavier each task becomes and the more billing grows within the same tier.
+In 2026 Zapier folded Functions into Code by Zapier, renamed Interfaces back to "Forms," began moving Agents into AI by Zapier, and led with "self-healing" Next Gen Zaps. Fewer product names and narrower entry points for people are moving in parallel with more entry points for AI agents (MCP, SDK, llms.txt). Both appear to be preparation for a shift from people building Zaps to AI consuming tasks, and the further that shift goes, the heavier each task becomes and the more billing grows within the same tier.
 :::
 
 A company written in Django in 2012, grown on $1.3 million, and now connecting 10,000 apps did not change the unit on its invoice when the AI era arrived. It changed the exchange rate. One AI call is 1, 3 or 5; one call from outside goes from 2 to 1. The consistency of counting everything in tasks shifts the work of decoding the price list onto the user while protecting the company's currency.

@@ -1,7 +1,7 @@
 ---
 service: "Zapier"
 title: "調達は2012年の130万ドルだけで評価額50億ドル、1万以上のアプリ、AIの1回の呼び出しは1〜5タスク — すべてを「タスク」という通貨で数えるZapierを解剖する"
-description: "2012年にY Combinatorから出た自動化サービスZapierは、1万以上のアプリをつなぎ、340万社が使い、800人超が40カ国から働く。料金はFreeの月100タスクから、Professional月19.99ドル（年払い・750タスク）、Team月69ドル、Enterpriseまで。2026年6月15日からはAIステップがモデルの階層ごとに1・3・5タスク、MCPのツール呼び出しは2タスク（2026年12月からは2027年1月5日まで無料、その後1タスク）と、新しい機能を「タスク」に換算して売る設計になった。公式の料金ページ、ヘルプセンター、プレスページ、エンジニアリングブログ、GitHub、当サイトの実観測から、タスクという通貨の作り方、Python・Django・RabbitMQ・Kafka・Goの基盤、公開アフィリエイトを持たない販売の形、2026年9月のNext Gen Zapsまでを解剖する。"
+description: "2012年にY Combinatorから出た自動化サービスZapierは、1万以上のアプリをつなぎ、340万社が使い、800人超が40カ国から働く。料金はFreeの月100タスクから、Professional月19.99ドル（年払い・750タスク）、Team月69ドル、Enterpriseまで。2026年6月15日からはAIステップがモデルの階層ごとに1・3・5タスク、MCPのツール呼び出しは2タスク（2026年12月からは2027年1月5日まで無料、その後1タスク）と、新しい機能を「タスク」に換算して売る設計になった。公式の料金ページ、ヘルプセンター、プレスページ、エンジニアリングブログ、GitHub、当サイトの実観測から、タスクという通貨の作り方、Python・Django・RabbitMQ・Kafka・Goの基盤、2026年11月に応募制になった紹介プログラム、2026年9月のNext Gen Zapsまでを解剖する。"
 lead: "Zapierの料金ページには、ステップごとに「何タスクか」が書いてある。アプリのアクションは1タスク、FilterやFormatterは0タスク、AIのステップは標準モデルなら1、高度なモデルなら3、最上位なら5、外のAIからのMCPツール呼び出しは2（2027年1月5日以降は1）。2012年に130万ドルを調達しただけで、2021年に50億ドルの評価額をつけた会社は、新しい機能を出すたびに値札を増やすのではなく、同じ通貨で数え直してきた。通貨は「タスク」だ。その通貨がどう作られ、何を支えているかを、公開情報だけで解剖する。"
 category: saas
 tags: [automation, no-code, ai, mcp, python, django, kafka, remote-work]
@@ -12,13 +12,12 @@ expires:
   - date: "2027-01-05"
     claim: "Zapier MCPのツール呼び出しが無料（2027年1月5日正午・米東部時間まで）。以後は成功した呼び出し1回につき1タスクになっているかを料金ページで確認する"
 serviceUrl: "https://zapier.com/"
-# Affiliate link placeholder: Zapier has no public affiliate program as of 2026-10-06.
-# Zapier staff wrote in the community on 2025-01-08 that "Zapier does not currently have an
-# affiliate program"; referral rewards exist only inside the Solution Partner Program
-# (https://zapier.com/l/solution-partner, consultants and agencies) and an invitation-only
-# Ambassador/Affiliate program run on PartnerStack (terms posted 2025-01-17 at
-# https://zapier.com/legal/ambassador-affiliate-terms, rates stated only inside the portal).
-# Leave this block commented out until the owner is accepted into one of those programs.
+# Affiliate link placeholder: Zapier accepts applications to its Ambassador & Affiliate Program
+# on PartnerStack (https://market.partnerstack.com/page/zapier, $100 per new paying customer,
+# 90-day cookie as of 2026-12-22). The terms posted 2026-11-06 at
+# https://zapier.com/legal/ambassador-affiliate-terms replaced the invitation-only ones of
+# 2025-01-17: one-time fixed reward, 35-day hold, no ads bidding on Zapier marks.
+# Leave this block commented out until the owner has applied and been accepted.
 # Keep the url identical in ja.md and en.md (parity.ts checks it).
 # affiliate:
 #   url: "https://<zapier-partnerstack-referral-link>"
@@ -123,9 +122,18 @@ sources:
   - label: "Zapier公式: Security & Compliance"
     url: "https://zapier.com/security-compliance"
     accessedAt: "2026-10-06"
-  - label: "Zapier公式: Ambassador & Affiliate Program Terms（2025-01-17）"
+  - label: "Zapier公式: Ambassador & Affiliate Program Terms（2026-11-06）"
     url: "https://zapier.com/legal/ambassador-affiliate-terms"
-    accessedAt: "2026-10-06"
+    accessedAt: "2026-12-22"
+  - label: "PartnerStack: Zapierの募集ページ"
+    url: "https://market.partnerstack.com/page/zapier"
+    accessedAt: "2026-12-22"
+  - label: "Zapier公式ブログ: Zapier Agents is now AI by Zapier（2026-10-06）"
+    url: "https://zapier.com/blog/zapier-agents-is-now-ai-by-zapier/"
+    accessedAt: "2026-12-22"
+  - label: "Zapierヘルプセンター: Migrating from Agents to AI by Zapier"
+    url: "https://help.zapier.com/hc/en-us/articles/47402591569805"
+    accessedAt: "2026-12-22"
   - label: "Zapier公式: Solution Partner Program"
     url: "https://zapier.com/l/solution-partner"
     accessedAt: "2026-10-06"
@@ -186,8 +194,8 @@ Zapierの体験は「数える単位をひとつにする」ことに向けら�
 - **タスクは「成功したアクション」だけ数える**。料金ページのFAQによれば、トリガーはタスクに数えず、新しいデータを確認するポーリングにも課金せず、失敗したアクションも数えない。Tables、Forms、Filter、Formatter、Paths、Delay、Looping、Sub-Zap、Digest、Zapier Manager、Storageといった組み込みツールのステップは0タスクだ。[Make](/ja/articles/make)がルーターとエラーハンドラー以外のすべてのモジュールを1クレジットと数えるのに対し、Zapierは「アプリに対して何かをした」ときだけ数える。
 - **AIは同じ通貨で、階層で値段が変わる**。公式の「Task usage rates」ページによれば、AI by Zapierのステップは標準モデルが1タスク、高度なモデルが3タスク、最上位のモデルが5タスクで、モデルがツールを呼ぶたびに同じ数が加算される。自分のモデル提供者のアカウントをつなげば1タスク。ヘルプセンターによれば、このモデル別の課金は2026年6月15日に始まり、新しいステップの既定は高度なモデル（3倍）だ。外のAIクライアントからのMCPツール呼び出しは2026年10月時点で1回2タスクだったが、12月21日の確認では2027年1月5日正午（米東部時間）まで無料、以後は成功した呼び出し1回につき1タスクに改められていた。Lead Routerは1件5タスク、Code by Zapierは1実行1タスクで、プランの持ち時間を超えると30秒ごとに1タスク増える。
 - **上限を超えても止まらないが、3倍で止まる**。ヘルプセンター（2026-08-15更新）によれば、プランのタスク上限に達すると自動で従量課金（pay-per-task）に切り替わり、その単価はプランと支払い周期で異なる。ただし「プランのタスク上限の3倍」に達するとZapは止まる。無料プランには従量課金がない。
-- **製品が増えても料金表は増えない**。料金ページは「Zap workflows、AIステップ、コード、MCP、SDKは同じタスク枠から使い、製品ごとに別のタスク予算はない」と書く。Interfacesは「Forms」に改名され、Tablesとともに全プランに含まれる。一方で、コードを書いて動かすZapier Functionsは「2026年9月1日に終了し、Code by Zapierに統合する」と告知されている。
-- **ワークフローを「自己修復」させる方向へ**。公式コミュニティの投稿（2026-09-23）によれば、ZapConnect 2026でNext Gen Zapsが発表され、500件のループ上限なしにリストを処理でき、監視エージェントが実行を見て失敗を診断し修正を適用または提案する「自己修復ワークフロー」が入る。対象は有料プランのみだ。
+- **製品が増えても料金表は増えない**。料金ページは「Zap workflows、AIステップ、コード、MCP、SDKは同じタスク枠から使い、製品ごとに別のタスク予算はない」と書く。Interfacesは「Forms」に改名され、Tablesとともに全プランに含まれる。一方で、コードを書いて動かすZapier Functionsは「2026年9月1日に終了し、Code by Zapierに統合する」と告知されている。別枠の「アクティビティ」で課金してきたZapier Agentsも、2026年10月から、同じタスクで課金するAI by Zapierへの移行が案内されている。ヘルプセンター（2026-10-01更新）によれば、Agentsを止める日はまだ決まっておらず、影響を受ける利用者には移行に足りる余裕をもってメールで知らせるという。1回の実行が75タスク（既定値。500まで変更できる）を超えると、AIのステップは止まって人の確認を待つ。
+- **ワークフローを「自己修復」させる方向へ**。公式コミュニティの投稿（2026-09-23）によれば、ZapConnect 2026でNext Gen Zapsが発表され、500件のループ上限なしにリストを処理でき、監視エージェントが実行を見て失敗を診断し修正を適用または提案する「自己修復ワークフロー」が入る。発表の時点で対象は有料プランのみだったが、12月22日に確認した料金ページは、ベータ版として全プランの機能に挙げている（Freeはアクション1つまで）。
 
 一方で、同じ通貨で数えることは、新しい機能の値段が「何タスクか」で決まることでもある。AIステップの既定が3倍の階層であることや、MCPの1呼び出しが何タスクか（2タスクから、無料期間を経て1タスクへ変わる）は、料金ページの帯だけを見ていると分からない。通貨をひとつにした分、換算表を読む必要が利用者に移っている。
 
@@ -222,7 +230,7 @@ Zapierの基盤は、2012年のDjangoのモノリスを捨てずに、周りを�
 :::
 
 :::guess
-どの段も、単独では知られた設定の甘さで、つながったことで大きな危険になった。Zapierは、9,000を超えるアプリの接続を預かり、利用者のコードも自社の環境で動かす。便利さの源である「何でもつながる」と「好きなコードを書ける」が、そのまま守る範囲の広さになっているとみられる。
+どの段も、単独では知られた設定の甘さで、つながったことで大きな危険になった。Zapierは、1万を超えるアプリの接続を預かり、利用者のコードも自社の環境で動かす。便利さの源である「何でもつながる」と「好きなコードを書ける」が、そのまま守る範囲の広さになっているとみられる。
 :::
 
 ## ビジネスモデル
@@ -234,15 +242,15 @@ Zapierの基盤は、2012年のDjangoのモノリスを捨てずに、周りを�
 :::
 
 :::fact
-Zapierには、2026年10月6日時点で一般に申し込める公開アフィリエイトプログラムがない。公式コミュニティでスタッフは2025年1月8日に「Zapierには現在アフィリエイトプログラムはない。Expertsプログラムのパートナーには紹介報酬がある」と回答している。公式のSolution Partner Program（旧Zapier Experts Program）のページは、コンサルタントや代理店向けに「新規顧客の紹介に対する手数料」を含むと書く。別に、2025年1月17日付のAmbassador & Affiliate Program規約があり、18歳以上で「招待されたか承認された」SNSのクリエイターとアフィリエイターが、zapier.partnerstack.com のポータル経由の紹介リンクで、顧客のサブスクリプション代金の「一定の割合を一定期間」受け取る。料率と期間は規約には書かれず「パートナーポータルに定める」とされ、アドオン料金や税は対象外、支払いは月次集計で月末から30日以内の電子送金だ。
+Zapierの紹介プログラムは、2026年11月に形が変わった。公式コミュニティでスタッフは2025年1月8日に「Zapierには現在アフィリエイトプログラムはない。Expertsプログラムのパートナーには紹介報酬がある」と回答しており、2026年10月6日に確認したAmbassador & Affiliate Program規約（2025年1月17日付）も、「招待されたか承認された」SNSのクリエイターとアフィリエイターが、顧客のサブスクリプション代金の「一定の割合を一定期間」受け取るものだった。2026年11月6日付の新しい規約では、18歳以上なら誰でもパートナーポータルから応募でき、Zapierが可否を決める。報酬は、紹介リンクのクリックから90日以内にアカウントを作って有料になった新規顧客1件につき一度きりの定額で、更新やアドオンには付かない。PartnerStackの募集ページ（12月22日確認）は、その額を1件100ドルと書く。支払いは35日の保留期間のあと翌月末までで、書面での承認がない限り、Zapierの名称をキーワードにした広告、クーポンサイトやキャッシュバックサイトでの紹介、自分自身の紹介は禁じられている。公式のSolution Partner Program（旧Zapier Experts Program）のページは、コンサルタントや代理店向けに「新規顧客の紹介に対する手数料」を含むと書く。
 :::
 
 :::guess
-「タスク」をひとつの通貨にした設計は、新機能の値付けを帯の価格ではなく換算率で行える点に利点があるとみられる。AIステップを3倍の階層に既定で置き、MCPの呼び出しにタスクを割り当てれば、既存の帯のまま使用量が増え、上の帯か従量課金へ移る。2026年12月にMCPを期間限定で無料にし、その後の単価を2から1へ下げたことは、同じ換算率を普及を促す方向にも動かせることを示しているとみられる。[n8n](/ja/articles/n8n)が「実行1回を1と数え、ステップは数えない」ことを見出しにし、[Make](/ja/articles/make)がすべてのモジュールを1クレジットと数えるのに対し、Zapierはアプリのアクションだけを数え、組み込みツールを無料にして「ステップを足す摩擦」を減らしつつ、AIと外部呼び出しには重みをつけている。増資なしで評価額50億ドルに達したこと、プレスページがそれを誇ることは、売上の積み上がり方が帯の階段と従量課金に支えられてきたことを示すと推測される。公開アフィリエイトを持たず、紹介報酬をコンサルタントと招待制のクリエイターに限っているのは、1万以上のアプリ側のパートナーと340万社の顧客基盤が集客の中心で、紹介料を広く払う必要が薄いからとみられる。
+「タスク」をひとつの通貨にした設計は、新機能の値付けを帯の価格ではなく換算率で行える点に利点があるとみられる。AIステップを3倍の階層に既定で置き、MCPの呼び出しにタスクを割り当てれば、既存の帯のまま使用量が増え、上の帯か従量課金へ移る。2026年12月にMCPを期間限定で無料にし、その後の単価を2から1へ下げたことは、同じ換算率を普及を促す方向にも動かせることを示しているとみられる。[n8n](/ja/articles/n8n)が「実行1回を1と数え、ステップは数えない」ことを見出しにし、[Make](/ja/articles/make)がすべてのモジュールを1クレジットと数えるのに対し、Zapierはアプリのアクションだけを数え、組み込みツールを無料にして「ステップを足す摩擦」を減らしつつ、AIと外部呼び出しには重みをつけている。増資なしで評価額50億ドルに達したこと、プレスページがそれを誇ることは、売上の積み上がり方が帯の階段と従量課金に支えられてきたことを示すと推測される。紹介報酬を長くコンサルタントと招待制のクリエイターに限っていたのは、1万以上のアプリ側のパートナーと340万社の顧客基盤が集客の中心で、紹介料を広く払う必要が薄かったからとみられる。2026年11月に応募を開き、代金の割合ではなく1件ごとの定額に変えたのは、紹介の費用を読みやすくしたまま入口を広げるためと推測される。
 :::
 
 :::guess
-2026年のZapierは、Functionsを畳んでCode by Zapierに寄せ、Interfacesを「Forms」に戻し、Next Gen Zapsで「自己修復」を打ち出した。製品の名前を減らして入口を絞る動きと、AIエージェントが使う入口（MCP・SDK・llms.txt）を増やす動きが同時に進んでいる。どちらも「人がZapを組む」から「AIがタスクを使う」への移行に備えた整理とみられ、その移行が進むほど、1タスクの中身が重くなり、同じ帯で請求が伸びる構造になると推測される。
+2026年のZapierは、Functionsを畳んでCode by Zapierに寄せ、Interfacesを「Forms」に戻し、AgentsをAI by Zapierへ移し始め、Next Gen Zapsで「自己修復」を打ち出した。製品の名前を減らして入口を絞る動きと、AIエージェントが使う入口（MCP・SDK・llms.txt）を増やす動きが同時に進んでいる。どちらも「人がZapを組む」から「AIがタスクを使う」への移行に備えた整理とみられ、その移行が進むほど、1タスクの中身が重くなり、同じ帯で請求が伸びる構造になると推測される。
 :::
 
 2012年にDjangoで書かれ、130万ドルだけで育ち、1万のアプリをつないだ会社は、AIの時代になっても請求書の単位を変えなかった。変えたのは換算率だ。AIの1回は1でも3でも5でもあり、外からの1回は2から1へ変わる。すべてをタスクで数えるという一貫性が、料金表を読み解く手間を利用者に移しながら、会社の通貨を守っている。
