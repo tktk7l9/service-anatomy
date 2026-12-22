@@ -90,6 +90,9 @@ sources:
   - label: "PricingSaaS Pulse: changes to Linear's pricing page (2026-12-21)"
     url: "https://pricingsaas.com/companies/linear/diffs/2026W52"
     accessedAt: "2026-12-22"
+  - label: "Linear blog: Post mortem on Linear security incident on March 24th, 2026"
+    url: "https://linear.app/now/linear-incident-on-mar-24th-2026"
+    accessedAt: "2026-12-22"
 ---
 
 People open Jira or Asana with an unconscious habit of waiting a beat. Linear declared that wait the enemy. Born in 2019, this issue tracker achieved speed through architecture rather than features, and spread to more than 40,000 companies including OpenAI. If [Obsidian](/en/articles/obsidian) practiced local-first thinking for notes, Linear practiced it for team SaaS.
@@ -135,6 +138,16 @@ According to Linear's official blog (2026-08-18), every change is recorded as a 
 
 :::guess
 Our observation shows Google's load balancer (via: 1.1 google) behind Cloudflare, suggesting Google Cloud as the production platform. The 2026 posts show Postgres kept as the source of truth for the change log while only the heavy reads move to a dedicated index — a pragmatic build that uses the log as delivery infrastructure rather than duplicating application state. Avoiding CRDTs looks like a domain judgment call: in issue tracking, concurrent-edit conflicts are rare enough that server ordering suffices.
+:::
+
+## The hour when a speed improvement removed the walls
+
+:::fact
+According to the official post-mortem, from 00:07 to 01:10 UTC on March 24, 2026, limits on who can see which team weakened at Linear, and workspace members and guests could receive issues, comments, attachments and more from private teams they did not belong to. A change that skips permission lookups for speed was meant to be tried only in-house, but the code used by all other workspaces had a variable shadowing bug, and the per-user filter dropped out. No error was raised. During that hour the process that syncs a full copy of the data to the client ran about 7,000 times, and the data also spread through notification emails and API integrations. Nothing left a workspace, no credentials or API keys were exposed, and no evidence of abuse was found.
+:::
+
+:::guess
+Linear's speed comes from a design that keeps data synced on the user's side. In that design, if the server hands over too much even once, the surplus stays on people's devices. That appears to be why Linear had to force everyone's screens to reload and end mobile sessions. The source of the speed and the weight of the cleanup after an accident come from the same mechanism.
 :::
 
 ## Business model

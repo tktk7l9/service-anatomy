@@ -99,6 +99,9 @@ sources:
   - label: "note IR: Capital and business alliance with NAVER and fundraising by third-party allotment (2025-11-05, in Japanese)"
     url: "https://note.com/note_ir/n/n18cf97a0453f"
     accessedAt: "2026-12-22"
+  - label: "note inc.: impact of unauthorized access to the outside service Studio and the logistics contractor OPENLOGI (2026-11-27)"
+    url: "https://note.jp/n/n41f0c251cf1e"
+    accessedAt: "2026-12-22"
 ---
 
 note is a media platform where anyone can publish articles for free or for a price. Since 2014, personal diaries, corporate PR and posts from ministries and local governments have sat side by side in the same place. Where [Shizuka na Internet](/en/articles/sizu-me) sells smallness and [Ghost](/en/articles/ghost) sells writers' independence, note has built "a big place with no rankings." And in 2026, that place is becoming somewhere AI reads.
@@ -145,6 +148,10 @@ In an event report published on April 6, 2026, note's engineers showed the archi
 
 :::guess
 note's technical choices appear consistent in avoiding full rewrites and splitting along boundaries instead. The frontend carves features out into independent Next.js apps that coexist with the old Nuxt code. The recommendation pipeline connects the subsidiary, the data platform and the main service asynchronously through Snowflake, S3 and SQS so that each can change only its own part. Envoy showing up behind CloudFront is presumably consistent with routing different paths to different apps. Using the Flash-Lite line rather than a top-tier model for tagging appears to be a choice to keep down the cost of processing more than 2 million posts a month in near real time.
+:::
+
+:::fact
+On November 27, 2026, note inc. announced that unauthorized access at two outside companies had affected some of the information it had entrusted to them. At [Studio](/en/articles/studio), used to build information pages, 4,136 entries sent to two forms up to 2022 are covered (including duplicates and internal tests), most of them email address registrations. At the logistics contractor OPENLOGI, the data includes the names and addresses of seven people who were sent products in 2019. The company says its own systems were not accessed and that no note passwords or credit card details are included.
 :::
 
 ## Business model

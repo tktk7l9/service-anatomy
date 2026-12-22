@@ -175,6 +175,12 @@ sources:
   - label: "Yahoo Finance (Investing.com): Stripe could reach $200 billion valuation in share sale, WSJ reports (2026-11-24)"
     url: "https://sg.finance.yahoo.com/news/stripe-could-reach-200-billion-150706370.html"
     accessedAt: "2026-12-22"
+  - label: "Cybernews: Stripe hit by alleged data breach, customer data exposed (2026-08-19, updated 08-21)"
+    url: "https://cybernews.com/security/stripe-data-breach-cybercrime-forum/"
+    accessedAt: "2026-12-22"
+  - label: "Settlement Insight: Stripe Data Breach — 659 Merchant Keys Leaked (2026-10)"
+    url: "https://settlementinsight.com/stripe-data-breach-lawsuit"
+    accessedAt: "2026-12-22"
 ---
 
 Stripe provides the infrastructure for online payments. Brothers Patrick and John Collison, from Ireland, founded it in the US in 2010 with the mission to "increase the GDP of the internet." End users almost never see a Stripe screen; its product is an API running behind the payment buttons of online stores and SaaS apps. In 2026 the scope of that product widened sharply. The company that sells payment parts also became a "seller" that takes on tax, chargebacks and buyer questions, and it has been buying in usage metering, AI model routing and small-business lending.
@@ -238,6 +244,16 @@ Radar, the fraud detection product, moved from an XGBoost + DNN ensemble to a DN
 
 :::guess
 Stripe's technology choices appear to follow a consistent pattern: start with off-the-shelf tools and take ownership of the internals once scale outgrows their assumptions. It kept Ruby and built its own type checker, formatter and test selection; kept MongoDB and built its own DBaaS and remediation automation; and replaced Envoy after a decade of use. Each was an addition or a swap rather than a rewrite, which suggests a judgment that, in payments where nothing can stop, building the surrounding tools costs less than the risk of migrating a language or a database. What stands out in the 2026 posts is running AI agents on top of those home-built tools. Minions, Agentic MLE and claimable sandboxes are all designed so that agents can use existing development infrastructure (devboxes, CI, the feature platform) as is. Years of investment in internal developer infrastructure presumably now translate directly into a productivity gap in the age of agents.
+:::
+
+## One key opens a store's ledger
+
+:::fact
+In August 2026, about 35 GB of data said to contain customer records and secret API keys from stores using Stripe was posted for free on a cybercrime forum. According to Cybernews, it includes customer names and contact details, payment amounts and coupons. Hudson Rock counts 669 stores, and Ransomnews counts 659 keys. It is not clear that Stripe itself was breached; the view offered is that keys leaked from individual stores were used to pull the data through the normal API. When and where the keys leaked is also unknown. A review as of October found no official explanation from Stripe.
+:::
+
+:::guess
+That developers can add payments in a few lines also means that a one-line key can read a store's whole ledger. What stores can do appears to be using restricted keys limited to each purpose, keeping keys out of code, and replacing them regularly.
 :::
 
 ## Business Model

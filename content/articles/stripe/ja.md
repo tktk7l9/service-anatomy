@@ -175,6 +175,12 @@ sources:
   - label: "Yahoo Finance（Investing.com）: Stripe could reach $200 billion valuation in share sale, WSJ reports（2026-11-24）"
     url: "https://sg.finance.yahoo.com/news/stripe-could-reach-200-billion-150706370.html"
     accessedAt: "2026-12-22"
+  - label: "Cybernews: Stripe hit by alleged data breach, customer data exposed（2026-08-19、08-21更新）"
+    url: "https://cybernews.com/security/stripe-data-breach-cybercrime-forum/"
+    accessedAt: "2026-12-22"
+  - label: "Settlement Insight: Stripe Data Breach — 659 Merchant Keys Leaked（2026-10）"
+    url: "https://settlementinsight.com/stripe-data-breach-lawsuit"
+    accessedAt: "2026-12-22"
 ---
 
 Stripeはオンライン決済のインフラを提供する。2010年にアイルランド出身のPatrick・John Collison兄弟が米国で創業し、「インターネットのGDPを増やす」をミッションに掲げる。エンドユーザーがStripeの画面を見ることはほとんどない。ECサイトやSaaSの決済ボタンの裏側で、APIとして動くのがこの会社の製品だ。その製品の範囲が、2026年に大きく広がった。決済の部品を売る会社が、税とチャージバックと購入者の問い合わせを丸ごと引き受ける「売り手」にもなり、従量課金の計測、AIモデルへの振り分け、中小企業向けの融資まで買い足している。
@@ -238,6 +244,16 @@ CIを速く保つ仕組みは、Selective Test Execution（社内ではSTE）と
 
 :::guess
 Stripeの技術の選び方には、一貫した型があるとみられる。既製の道具で始め、規模が既製の道具の前提を超えたところで、中身を自分で持つ。Rubyは捨てずに型チェッカーと整形ツールとテストの選び方を自作し、MongoDBは捨てずにDBaaSと復旧の自動化を自作し、Envoyは10年使ったあとに置き換えた。どれも「書き換え」ではなく「足す」か「差し替える」で、決済のように止められない領域では、言語やデータベースを移す危険より、周りの道具を作る費用のほうが安いという判断と考えられる。2026年の記事で目立つのは、その自作の道具の上でAIエージェントを動かす話だ。Minionsも、Agentic MLEも、claimable sandboxも、エージェントが既存の開発基盤（devbox、CI、特徴量の基盤）をそのまま使えるようにする設計になっている。何年も投資してきた社内の開発基盤が、エージェントの時代にそのまま生産性の差になっていると推測される。
+:::
+
+## 鍵1本で店の台帳が開く
+
+:::fact
+2026年8月、Stripeを使う店の顧客の記録とAPIの秘密の鍵を集めたとされる約35GBのデータが、犯罪者の集まる掲示板に無料で公開された。Cybernewsによれば、顧客の氏名と連絡先、決済の金額、クーポンなどが含まれ、店の数はHudson Rockの集計で669、Ransomnewsの集計で659の鍵とされる。Stripe本体の侵害だったかは明らかでなく、店ごとに漏れた鍵を使い、通常のAPIから引き出されたという見方が示されている。鍵がいつ、どこから漏れたかも分かっていない。10月の時点の整理では、Stripeの公式な説明は見つかっていない。
+:::
+
+:::guess
+開発者が数行で決済を組み込めることは、数行の鍵で店の台帳全体を読めることでもある。できることの範囲を絞った制限付きキーを用途ごとに使い、鍵をコードに書かず、定期的に作り直すことが、店の側でできる備えになるとみられる。
 :::
 
 ## ビジネスモデル

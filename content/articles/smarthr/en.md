@@ -93,6 +93,9 @@ sources:
   - label: "SmartHR: Notice on the unauthorized access to a vendor of the AI features of Notion (second report, 2026-12-14, in Japanese)"
     url: "https://smarthr.co.jp/news/info/20261214/"
     accessedAt: "2026-12-22"
+  - label: "SmartHR: Notice on a leak through unauthorized access to the CX platform KARTE (2026-11-26, in Japanese)"
+    url: "https://smarthr.co.jp/news/info/20261126/"
+    accessedAt: "2026-12-22"
 ---
 
 Every B2B SaaS textbook says to enter through a narrow workflow with acute pain. SmartHR chose the paperwork every Japanese company suffers through annually: employee onboarding and the year-end tax adjustment. As our first article in the SaaS category, we dissect Japan's flagship example of wedging in through labor management — where it holds the #1 share — and expanding into an HR data platform.
@@ -141,7 +144,7 @@ From the labor-management wedge, SmartHR has expanded into talent management (ev
 :::
 
 :::fact
-According to a Bloomberg report carried by Toyo Keizai Online (July 2026), SmartHR held off on the Tokyo Stock Exchange listing it had aimed for in 2026 because it and investors did not agree on the market value. In December it published two notices about personal information. One, a second report on December 14, concerns unauthorized access to a vendor behind the AI features of Notion, which the company uses internally. The other, on December 21, says that through a mistake in a work procedure, a management sheet with the names, companies and email addresses of 1,137 business contacts became visible to one person at a business partner. SmartHR says it removed the access at once and confirmed from logs that the data had not been exported. Neither notice describes the employee data that customer companies entrust to it as affected.
+According to a Bloomberg report carried by Toyo Keizai Online (July 2026), SmartHR held off on the Tokyo Stock Exchange listing it had aimed for in 2026 because it and investors did not agree on the market value. On November 26 it announced that 561 email addresses and 60,000 hashed email addresses in data from May to July 2023 may have leaked through unauthorized access to KARTE, an outside tool whose contract it had ended in February. In December it published two notices about personal information. One, a second report on December 14, concerns unauthorized access to a vendor behind the AI features of Notion, which the company uses internally. The other, on December 21, says that through a mistake in a work procedure, a management sheet with the names, companies and email addresses of 1,137 business contacts became visible to one person at a business partner. SmartHR says it removed the access at once and confirmed from logs that the data had not been exported. None of the three notices describes the employee data that customer companies entrust to it as affected.
 :::
 
 :::guess

@@ -147,6 +147,12 @@ sources:
   - label: "Music Business Worldwide: ElevenLabs in early talks to raise at $33B valuation (2026-11-26)"
     url: "https://www.musicbusinessworldwide.com/elevenlabs-in-early-talks-to-raise-at-33b-valuation-more-than-six-times-that-of-ai-music-rival-suno-report/"
     accessedAt: "2026-12-22"
+  - label: "Sifted: ElevenLabs hit with fresh lawsuit over use of voices (2026-05-13)"
+    url: "https://sifted.eu/articles/elevenlabs-lawsuit-2026"
+    accessedAt: "2026-12-22"
+  - label: "OpenClassActions: Nine Tech Companies Sued Over AI Voice Training Under Illinois BIPA (2026)"
+    url: "https://openclassactions.com/news/ai/voice-ai-bipa-lawsuits-tech-companies-illinois-2026.php"
+    accessedAt: "2026-12-22"
 ---
 
 For a long time, synthetic speech meant a voice that sounded plausible but unmistakably machine-made. ElevenLabs shipped voices that carry emotional inflection, at a price where a developer can use them with a single API call. Today, everything from an individual's YouTube narration to a large company's phone line is speaking in voices from the same company.
@@ -203,6 +209,16 @@ Our observation (2026-09-28) found api.elevenlabs.io returning server: uvicorn a
 
 :::guess
 Generating SDKs with Fern and offering llms.txt, Markdown responses, and an MCP server all point the same way: keep the API specification as a single source of truth and mechanically produce front doors for humans and for AI from it. For a company whose models and products keep multiplying, this is presumably a design for not having to chase SDKs and docs by hand. Now that developers increasingly touch APIs through AI coding agents, having a front door that agents can read likely speeds up adoption in its own right.
+:::
+
+## Whose voice is it? The question goes to court
+
+:::fact
+In May 2026, seven journalists and voice actors sued ElevenLabs in the federal court for the Northern District of Illinois, saying recordings of their voices were used to train models without their consent. According to Sifted, it is the second legal action against the company over its use of voices. According to OpenClassActions, Microsoft, NVIDIA, Meta, Adobe, Amazon, Google, Apple and Samsung were sued in the same court the same week. The claims rest on laws including Illinois's biometric privacy act (BIPA), which requires written consent before features of a face or voice are collected. ElevenLabs has asked for the case to be dismissed, arguing among other things that the court has no jurisdiction, and no ruling was found in the records reviewed through mid-October.
+:::
+
+:::guess
+ElevenLabs has made a selling point of its marketplace paying the owners of voices. What is disputed here comes before that: the voices used while the model was being trained. Whether payment to voice owners extends back to that entrance appears to be the industry's next question.
 :::
 
 ## Business Model
