@@ -1,13 +1,13 @@
 ---
 service: "Meta AI"
 title: "The AI Is Free, the Capex Is $130 Billion-Plus — How Meta AI and Muse Are Meant to Pay for Themselves"
-description: "A dissection of Meta AI and the new Muse agent as presented on Meta's official site, ai.meta.com. A free assistant, Muse Glimmer released under Apache 2.0, a Meta Model API that starts at $0.07 per million tokens, and Meta One from $2.99 a month. How a company that earns about 98% of its revenue from ads plans to recover $130-145 billion of annual capital expenditure — read only from its filings and official announcements."
-lead: "Meta gives away its conversational assistant, Meta AI, and has published the weights of its 30B-parameter Muse Glimmer model under Apache 2.0. At the same time, its 2026 capital expenditure outlook is $130-145 billion. Of the $60.8 billion in revenue for April-June 2026, $59.36 billion was advertising. Where does a company that puts almost no price tag on the AI itself intend to earn it back? This piece reads the design from three announcements that landed in September 2026 — Muse, Meta One, and Meta Enterprise Platform — and from the company's SEC filings."
+description: "A dissection of Meta AI and the new Muse agent as presented on Meta's official site, ai.meta.com. A free assistant, Muse Glimmer released under Apache 2.0, a Meta Model API that starts at $0.07 per million tokens, and Meta One from $2.99 a month. How a company that earns about 98% of its revenue from ads plans to recover $135-145 billion of annual capital expenditure — read only from its filings and official announcements."
+lead: "Meta gives away its conversational assistant, Meta AI, and has published the weights of its 30B-parameter Muse Glimmer model under Apache 2.0. At the same time, its 2026 capital expenditure outlook is $135-145 billion. Of the $64.6 billion in revenue for July-September 2026, $63.06 billion was advertising. Where does a company that puts almost no price tag on the AI itself intend to earn it back? This piece reads the design from three announcements that landed in September 2026 — Muse, Meta One, and Meta Enterprise Platform — and from the company's SEC filings."
 category: ai-tool
 tags: [ai-assistant, ai-agent, llm, open-source, advertising]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://ai.meta.com/"
 vendor: "Meta Platforms, Inc."
 origin: "US"
@@ -83,7 +83,7 @@ sources:
     accessedAt: "2026-10-01"
   - label: "Meta Model API docs: Pricing and rate limits (standard-mode prices, end of the contributor mode)"
     url: "https://dev.meta.ai/docs/pricing-rate-limits"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-22"
   - label: "Meta developer site: Muse Code product page ($5 / $15 / $50 monthly plans)"
     url: "https://dev.meta.ai/products/muse-code"
     accessedAt: "2026-10-01"
@@ -93,7 +93,7 @@ sources:
   - label: "Meta Newsroom: Introducing Muse (2026-09-08 — Muse Secure VM, no data sharing with ad systems)"
     url: "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
     accessedAt: "2026-10-02"
-  - label: "Meta Newsroom Japan: Muse announcement (2026-09-09 — availability in Japan undecided)"
+  - label: "Meta Newsroom Japan: Muse announcement (2026-09-09 — availability in Japan undecided at the time)"
     url: "https://about.fb.com/ja/news/2026/09/introducing-muse-personal-ai-agent/"
     accessedAt: "2026-10-01"
   - label: "Meta Newsroom: Muse for Small Business (2026-09-29 — available in the US and Canada)"
@@ -134,7 +134,7 @@ sources:
     accessedAt: "2026-11-03"
   - label: "Meta IR: Meta Reports Third Quarter 2026 Results (2026-10-21)"
     url: "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-22"
   - label: "ClickOrlando: Meta Q3 revenue tops estimates and Zuckerberg says Muse accounts have topped 10 million (2026-10-21)"
     url: "https://www.clickorlando.com/business/2026/10/21/meta-q3-revenue-tops-estimates-and-zuckerberg-says-muse-accounts-have-topped-10-million/"
     accessedAt: "2026-12-21"
@@ -144,6 +144,24 @@ sources:
   - label: "Hugging Face: Muse-Spark-Open-816B-A42B (2026-10-15, Muse Model License, 816B total / 42B active)"
     url: "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B"
     accessedAt: "2026-12-21"
+  - label: "Meta Newsroom Japan: Muse launches in Japan (2026-10-23 — iOS, Android and muse.ai; Japanese partner services)"
+    url: "https://about.fb.com/ja/news/2026/10/muse-personal-ai-agent/"
+    accessedAt: "2026-12-22"
+  - label: "Meta Newsroom: Muse now in the EU (2026-12-07 — ages 18 and over, no data sharing with ad systems)"
+    url: "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+    accessedAt: "2026-12-22"
+  - label: "Meta Newsroom: Muse Charm (2026-12-03 — $299, US only)"
+    url: "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+    accessedAt: "2026-12-22"
+  - label: "PPC Land: Muse launch dates by country (US, Canada, Australia, UK, EU)"
+    url: "https://ppc.land/metas-muse-reaches-the-eu-with-no-named-partners-after-15-in-the-uk/"
+    accessedAt: "2026-12-22"
+  - label: "Uravation (in Japanese): Muse plans and prices (official help page checked by the author on 2026-12-08)"
+    url: "https://uravation.com/media/meta-muse-pricing-2026-11/"
+    accessedAt: "2026-12-22"
+  - label: "Let's Data Science: Muse beta on Meta's AI glasses (2026-12-16 — US)"
+    url: "https://letsdatascience.com/news/meta-rolls-out-muse-beta-on-its-ai-glasses-dbcaa6df"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -157,7 +175,7 @@ According to the official blog, Muse Spark was announced on April 8, 2026 as the
 :::
 
 :::fact
-Availability in Japan differs by product. According to Meta's Japanese newsroom, Meta AI has been rolling out in Japan in stages since November 2025. For the Muse agent, however, the Japanese announcement states that availability in Japan is undecided at this time. This article did not operate Muse hands-on; everything written about Muse is based on official pages and announcements.
+Availability in Japan differs by product. According to Meta's Japanese newsroom, Meta AI has been rolling out in Japan in stages since November 2025. The Muse agent had no decided date for Japan when it was announced in September, but it launched there on October 23, 2026. It runs in the iOS and Android apps and on muse.ai, and many basic features are free. The announcement lists Gmail, Google Calendar, Instagram, Stripe, Shopify, Trip.com and others as connected services, and says work is under way with the Japanese services Mercari, Money Forward ME and Ticket Pia. This article did not operate Muse hands-on; everything written about Muse is based on official pages and announcements.
 :::
 
 :::pull
@@ -174,7 +192,7 @@ The design that can be read from the public pages leans toward one thing: not ma
 - **You talk to the agent as a message thread.** Muse takes instructions in the Muse app, on muse.ai, or directly in WhatsApp, the same way you would message a person. Meta puts "no learning curve" at the center of the design.
 - **Approval and audit are placed up front.** Before actions such as sending an email or making a purchase, Muse asks for confirmation, and permission can be granted once, always, or denied. Meta says people can see an audit trail of what Muse has done and what it plans to do.
 - **There are many names and domains.** ai.meta.com (overview), meta.ai (assistant), muse.ai (agent), dev.meta.ai (developers) and research.meta.ai (research) are split by role, and llama.com redirects to the developer site. A first-time visitor has to work out whether Meta AI or Muse is the right one for the job.
-- **Regional differences are large.** Muse is limited to the US and Canada, and new Meta AI features have also been announced as rolling out "in select markets" first. What a user in Japan can touch today is Meta AI.
+- **Regional differences are narrowing.** Muse started in the US on September 8 and in Canada on September 18, then reached Japan on October 23, Australia and the UK in November, and the EU on December 7 (ages 18 and over). The beta on AI glasses and the dedicated Muse Charm device remain US-only, however, and new Meta AI features are often announced as rolling out "in select markets" first. What you can use still depends on the country.
 
 :::guess
 Placing the assistant inside existing apps and making the agent work as a WhatsApp conversation appears to prioritize using the distribution Meta already has over competing on polish as a standalone app. Per the earnings release, 3.60 billion people on average used Meta's family of apps daily in June 2026. Not needing anyone to install something new is presumably the strongest asset here. In exchange, the confusion that comes with more names and domains seems to be left for users to absorb for the time being.
@@ -189,7 +207,7 @@ Models are released in two different ways. The flagship Muse Spark is served thr
 :::
 
 :::fact
-The agent's runtime is also described publicly. Muse runs on a dedicated virtual machine per person, the Muse Secure VM, and nothing Muse does reaches the internet unless a Sentinel agent on the same machine approves it. Passwords and payment methods go into storage that Muse cannot see. For payments, Link by Stripe generates a one-time-use card number. Meta says it will introduce Muse Confidential VM later this year, encrypted with a key only the person holds.
+The agent's runtime is also described publicly. Muse runs on a dedicated virtual machine per person, the Muse Secure VM, and nothing Muse does reaches the internet unless a Sentinel agent on the same machine approves it. Passwords and payment methods go into storage that Muse cannot see. For payments, Link by Stripe generates a one-time-use card number. In September Meta said it would introduce Muse Confidential VM, encrypted with a key only the person holds, before the end of the year; as far as this site could confirm on December 22, 2026, no launch had been announced.
 :::
 
 :::fact
@@ -209,7 +227,7 @@ According to the earnings press release for the second quarter of 2026 (April-Ju
 :::
 
 :::fact
-According to the press release for the following third quarter (July to September, released 2026-10-21), revenue was $64.60 billion (up 26% year on year), of which advertising was $63.06 billion, other revenue $1.10 billion and Reality Labs $443 million. Ad impressions rose 10% and the average price per ad 14%. Capital expenditures were $34.91 billion in the quarter, and the full-year 2026 outlook was narrowed to $135-145 billion. Operating margin was 20%, including a $9.89 billion charge tied to the August settlement with state attorneys general. For 2027 Meta gives no full-year revenue outlook, but says it will keep investing aggressively in the core business and AI and narrow Reality Labs losses to around $15 billion. According to same-day reporting, Zuckerberg told analysts that Muse, launched in August, had passed 10 million accounts in the U.S. and Canada, that about 25% of them use it on any given day, and that Meta aims to improve its compute cost efficiency more than tenfold over the next year so that Muse can be profitable once its revenue lines are at scale.
+According to the press release for the following third quarter (July to September, released 2026-10-21), revenue was $64.60 billion (up 26% year on year), of which advertising was $63.06 billion, other revenue $1.10 billion and Reality Labs $443 million. Ad impressions rose 10% and the average price per ad 14%. Capital expenditures were $34.91 billion in the quarter, and the full-year 2026 outlook was narrowed to $135-145 billion. Operating margin was 20%, including a $9.89 billion charge tied to the August settlement with state attorneys general. For 2027 Meta gives no full-year revenue outlook, but says it will keep investing aggressively in the core business and AI and narrow Reality Labs losses to around $15 billion. According to same-day reporting, Zuckerberg told analysts that Muse, launched in September, had passed 10 million accounts in the U.S. and Canada, that about 25% of them use it on any given day, and that Meta aims to improve its compute cost efficiency more than tenfold over the next year so that Muse can be profitable once its revenue lines are at scale.
 :::
 
 :::fact
@@ -220,11 +238,11 @@ Laid side by side, the official materials point to four routes for earning the i
 
 **The first is advertising itself.** The first purposes the 10-Q lists are recommendations and advertising tools — not a new charge, but a way to make the existing business more efficient. Against a business that brings in $59 billion a quarter, an improvement of a few percent is a large sum.
 
-**The second is subscriptions built around usage limits.** Meta One, announced on September 15, keeps "the core experience across our apps and Meta AI" free, per the announcement, and sells expanded usage of the most compute-intensive AI features. In the US, single product plans start at $2.99 a month, the Core bundle is $7.99 and Premium is $19.99, with creator and business bundles from $14.99. In Japan the equivalents are from 239 yen, 949 yen, 2,900 yen and from 2,000 yen a month (tax included). Meta reports 15 million subscriptions and trials to date. Muse is likewise "free for most of what people need," with paid plans for those who hit the limit — but no price could be confirmed on the public pages.
+**The second is subscriptions built around usage limits.** Meta One, announced on September 15, keeps "the core experience across our apps and Meta AI" free, per the announcement, and sells expanded usage of the most compute-intensive AI features. In the US, single product plans start at $2.99 a month, the Core bundle is $7.99 and Premium is $19.99, with creator and business bundles from $14.99. In Japan the equivalents are from 239 yen, 949 yen, 2,900 yen and from 2,000 yen a month (tax included). Meta reports 15 million subscriptions and trials to date. Muse is likewise "free for most of what people need," with paid plans for those who hit the limit. According to an article by Uravation, whose author checked the official help page on December 8, Power costs $20 a month (500 million Muse tokens a week) and Maximum $100 a month (3 billion Muse tokens a week), and the Japanese help page shows no yen price either. The body of the help page could not be read from this article's environment, so these figures are second-hand.
 
 **The third is developers and enterprises.** On the Meta Model API standard mode, per million input and output tokens, Muse Wonder costs $4 and $20, Muse Spark $1.25 and $4.25, and the lightweight Muse Ember 1.1 $0.07 and $0.35. The "contributor" mode of Muse Spark, which cost $0.10 for input and $0.20 for output in return for letting Meta use prompts and completions to train future models, was removed from the Model API and Muse Code pay-as-you-go on December 16, 2026, according to the pricing page, and requests to it now fail. Muse Code, the coding agent for the terminal, comes in three plans at $5, $15 and $50 a month. On September 28, Meta announced Meta Enterprise Platform as "the next major pillar of our business," bringing the Muse agent, Meta Business Agent, the API and Muse Code to businesses.
 
-**The fourth is agents for businesses, and devices.** Meta says more than one million businesses were already using a Meta Business Agent on WhatsApp and Messenger at announcement; getting started is free, and access will move to paid subscription offerings. The connectors that plug third-party services into Muse include the Shopify catalogue, a list of retailers, Shop Pay and PayPal. At Connect 2026, Meta previewed bringing Muse to its AI glasses and a dedicated device called Muse Charm.
+**The fourth is agents for businesses, and devices.** Meta says more than one million businesses were already using a Meta Business Agent on WhatsApp and Messenger at announcement; getting started is free, and access will move to paid subscription offerings. The connectors that plug third-party services into Muse include the Shopify catalogue, a list of retailers, Shop Pay and PayPal. The device plans previewed at Connect 2026 have started too: the dedicated Muse Charm went on sale on December 3 for $299, and a beta of Muse on AI glasses began on December 16, both in the US. The price of Muse Charm includes 12 months of 5G service, after which a paid wireless plan is required.
 
 :::fact
 The Muse announcement states that "Muse doesn't share a person's conversations or the data in their VM with Meta's ad systems." The muse.ai home page carries a statement to the same effect. Meta also says people can opt out of their interactions being used to train its AI models.
@@ -239,9 +257,9 @@ The official site also offers a clue as to why the models are given away. The Op
 :::
 
 :::guess
-For now the sizes are asymmetric. Other revenue — which includes subscriptions and paid WhatsApp messaging — was $1 billion in the quarter. Its growth rate is high, but it is an order of magnitude smaller than the $31.08 billion of capital expenditure in the same quarter. The recovery therefore seems to depend, for the time being, on growth in the advertising business rather than on new charges. Read another way, having advertising as an existing source of income is what lets Meta fund the wait, from its own cash, until the new revenue lines grow. Meta itself notes in the 10-Q risk factors that if its investments are not successful longer-term, its business and financial performance could be harmed.
+For now the sizes are asymmetric. Other revenue — which includes subscriptions and paid WhatsApp messaging — was $1.10 billion in the third quarter. That is about 59% more than the $690 million of a year earlier, but an order of magnitude smaller than the $34.91 billion of capital expenditure in the same quarter. The recovery therefore seems to depend, for the time being, on growth in the advertising business rather than on new charges. Read another way, having advertising as an existing source of income is what lets Meta fund the wait, from its own cash, until the new revenue lines grow. Meta itself notes in the 10-Q risk factors that if its investments are not successful longer-term, its business and financial performance could be harmed.
 :::
 
-Finally, what could not be confirmed. The price of Muse's paid plans, the number of users of Meta AI and of Muse, revenue from the Meta Model API or Muse Code, and the portion of capital expenditure that is specifically for AI were not disclosed in the public materials consulted here. The investor relations site that hosts earnings call transcripts could not be retrieved from this article's environment, so statements about earnings are limited to the press release and 10-Q filed with the SEC.
+Finally, what could not be confirmed. The number of users of Meta AI, the number of Muse users outside the US and Canada, revenue from the Meta Model API or Muse Code, and the portion of capital expenditure that is specifically for AI were not disclosed in the public materials consulted here. Earnings call transcripts could not be retrieved from this article's environment, so statements about earnings rely on the press releases, the 10-Q and press reports.
 
 More is being handed out, and the places that carry a price tag are few. The assistant is free, the small model is Apache 2.0, the flagship model is pay-as-you-go, and the agent charges only for use beyond the limit. And most of the bill is still being paid by ads. What ai.meta.com shows is less a company selling AI than a company using AI to grow the business it already has, while buying time to raise its next pillar.
