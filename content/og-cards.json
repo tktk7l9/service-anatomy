@@ -377,6 +377,12 @@
     "siteName": "不動産・賃貸・住宅情報（マンション・一戸建て）ならLIFULL HOME'S【ライフルホームズ】",
     "fetchedAt": "2026-09-28"
   },
+  "line": {
+    "url": "https://line.me/",
+    "title": "LINE",
+    "fetchedAt": "2026-12-22",
+    "siteName": "LINE"
+  },
   "linear": {
     "url": "https://linear.app/",
     "title": "Linear – The system for product development",
