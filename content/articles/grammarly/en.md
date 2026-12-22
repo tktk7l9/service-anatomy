@@ -6,7 +6,7 @@ lead: "Grammarly's red underlines appear on their own, in the middle of a senten
 category: ai-tool
 tags: [ai, ai-assistant, llm, writing, aws, kubernetes]
 publishedAt: "2026-10-10"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.grammarly.com/"
 # Affiliate link placeholder: Grammarly runs its own affiliate program
@@ -130,6 +130,12 @@ sources:
   - label: "Superhuman blog: Superhuman Acquires Hoop (2026-12-01)"
     url: "https://blog.superhuman.com/superhuman-acquires-hoop/"
     accessedAt: "2026-12-21"
+  - label: "Nieman Lab: Journalist Julia Angwin files class action lawsuit over Grammarly AI feature (2026-03-12)"
+    url: "https://www.niemanlab.org/2026/03/journalist-julia-angwin-files-class-action-lawsuit-over-grammarlys-ai-sloppelgangers/"
+    accessedAt: "2026-12-22"
+  - label: "Settlement Insight: Grammarly Lawsuit — Expert Review Case"
+    url: "https://settlementinsight.com/grammarly-lawsuit"
+    accessedAt: "2026-12-22"
 ---
 
 Grammarly is an AI writing assistant that sits on top of browsers, email and word processors, underlining errors in the English you are writing in red and suggesting rewrites and changes of tone. Where [DeepL](/en/articles/deepl), dissected on this site, grew from translation into rewriting, Grammarly went the other way: it started with English proofreading and now also offers generative AI features of the kind found in [ChatGPT](/en/articles/chatgpt). In October 2025 the company changed its name from Grammarly to Superhuman. Grammarly as a product remains at the center of the new company's suite.
@@ -192,11 +198,16 @@ On December 17, 2024, Grammarly announced its acquisition of Coda, the document 
 | July 2025 | Acquisition of the email app Superhuman announced |
 | September 2025 | Support for five languages beyond English |
 | October 2025 | Company renamed Superhuman; Superhuman Go announced |
+| March 2026 | Expert Review disabled; class action over the use of names |
 | June–September 2026 | GPTZero acquisition (agreed and completed), Superhuman Docs, Fathom acquisition |
 | December 2026 | Acquires the task manager Hoop |
 
 :::fact
 According to Superhuman's official blog (December 1, 2026), the company acquired the AI task manager Hoop. Hoop was started in 2022 by people from the team behind Trello, which Atlassian bought in 2017, and the Hoop team will now build "Superhuman Tasks," a task list that updates itself from email, Slack and meeting transcripts. Tasks are to appear in Superhuman Mail, in Fathom meeting notes and as comments in Superhuman Docs, and users will be able to ask Superhuman Go to complete them. Terms were not disclosed, and Superhuman Tasks is at the stage of taking sign-ups for early access. The same post puts Superhuman's users at 40 million.
+:::
+
+:::fact
+One feature was withdrawn. According to Nieman Lab (March 12, 2026), "Expert Review" had AI comment on a user's writing in the form of advice presented under the names of journalists, academics and authors. Julia Angwin, one of the journalists named, filed a class action in federal court in New York on March 11, 2026, saying the names were used without consent. Superhuman disabled the feature. CEO Shishir Mehrotra said it had "missed the mark," that it was taken down before the claim was filed and had very little usage, and that the company considers the claims without merit and will defend against them. According to Settlement Insight, the case has been paused for mediation since June, and no settlement or ruling has been made public.
 :::
 
 :::guess

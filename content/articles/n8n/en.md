@@ -6,7 +6,7 @@ lead: "The n8n pricing page says that pricing is based on workflow executions, r
 category: saas
 tags: [automation, no-code, ai, open-source, mcp, self-hosted, ai-agent, typescript]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://n8n.io/"
 # Affiliate link placeholder: n8n runs its own public affiliate program
@@ -117,6 +117,9 @@ sources:
   - label: "AlternativeTo: n8n v3 has been released as the new stable release (2026-12-03)"
     url: "https://alternativeto.net/news/2026/12/n8n-v3-has-been-released-as-the-workflow-automation-platform-s-new-stable-release/"
     accessedAt: "2026-12-21"
+  - label: "n8n Community: Security update — 10 December 2026"
+    url: "https://community.n8n.io/t/security-update-10-december-2026/335101"
+    accessedAt: "2026-12-22"
 ---
 
 n8n is a workflow tool for building business automations and AI agents by connecting nodes. It plays in the same market as [Make](/en/articles/make) and [Zapier](/en/articles/zapier), but differs in publishing its source code and letting you run it free on your own server. The "runs free" part gathered 200,000 GitHub stars and 1.7 million monthly active builders; the "we run it for you" part and the "features for large companies" part are the revenue.
@@ -170,7 +173,7 @@ According to the official blog post "Introducing n8n 2.0" of 2025-12-08, 2.0.0 w
 :::
 
 :::fact
-According to GitHub's Security Advisories (retrieved through the API on 2026-10-06), n8n-io/n8n has published 210 advisories: 14 in 2025 and 196 in 2026 (through September 30), with 22 rated critical, 95 high, 91 medium, and 2 low. On some days 18 were published at once (June 10 and September 2, 2026). Among them, GHSA-v4pr-fm98-w9pg (CVE-2026-21858, published 2026-01-07, CVSS 10.0) allows an unauthenticated remote attacker to access files on the underlying server through the execution of certain form-based workflows; it affects versions from 1.65.0 up to but not including 1.121.0 and was fixed in 1.121.0. No official workaround was available, and restricting publicly accessible webhook and form endpoints until upgrading was given as a temporary mitigation.
+According to GitHub's Security Advisories (retrieved through the API on 2026-10-06), n8n-io/n8n has published 210 advisories: 14 in 2025 and 196 in 2026 (through September 30), with 22 rated critical, 95 high, 91 medium, and 2 low. On some days 18 were published at once (June 10 and September 2, 2026). Among them, GHSA-v4pr-fm98-w9pg (CVE-2026-21858, published 2026-01-07, CVSS 10.0) allows an unauthenticated remote attacker to access files on the underlying server through the execution of certain form-based workflows; it affects versions from 1.65.0 up to but not including 1.121.0 and was fixed in 1.121.0. No official workaround was available, and restricting publicly accessible webhook and form endpoints until upgrading was given as a temporary mitigation. Advisories have kept coming: according to the official community, eight were published together on December 10 (two high, six medium) and fixed in versions 3.5.6, 2.50.9 and 1.123.106, among others. Cloud instances are updated automatically, while self-hosted ones need an upgrade.
 :::
 
 :::guess

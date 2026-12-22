@@ -6,7 +6,7 @@ lead: "The conventional wisdom was that browsers weren't built to run game engin
 category: productivity
 tags: [design-tool, webassembly, collaboration, rust, ipo]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.figma.com/"
 vendor: "Figma, Inc."
@@ -68,6 +68,15 @@ sources:
   - label: "The Register: Figma files for IPO in wake of abandoned Adobe acquisition (2025-04)"
     url: "https://www.theregister.com/2025/04/16/adobe_figma_ipo/"
     accessedAt: "2026-07-20"
+  - label: "BigGo Finance: Summary of the Figma Q3 2026 earnings call (2026-11-04)"
+    url: "https://finance.biggo.com/news/US_FIG_2026-11-04"
+    accessedAt: "2026-12-22"
+  - label: "Figma Help Center: AI credits on the Education plan"
+    url: "https://help.figma.com/hc/en-us/articles/37611757713431-AI-credits-on-the-Education-plan"
+    accessedAt: "2026-12-22"
+  - label: "Figma Forum: Why did my Figma Education AI credits drop from 3,000 to 500 in December? (2026-12)"
+    url: "https://forum.figma.com/report-a-problem-6/why-did-my-figma-education-ai-credits-drop-from-3-000-to-500-in-december-60613"
+    accessedAt: "2026-12-22"
 ---
 
 A browser is for displaying documents and forms — not for running a game engine. That was the conventional wisdom circa 2015. Figma broke it, embedding a C++ rendering engine compiled to WebAssembly inside the browser, enabling multiple people to edit the same canvas simultaneously. That technical bet became the foundation for turning a corporate crisis — a $20 billion acquisition falling apart — into an independent IPO victory.
@@ -113,6 +122,10 @@ Figma's revenue is seat-based SaaS, but its business history is defined by an M&
 
 :::fact
 In September 2022, Adobe announced its intent to acquire Figma for roughly $20 billion (split roughly evenly between cash and stock), but with no clear path to European and UK regulatory approval, the deal was mutually terminated in December 2023. Per the termination agreement, Adobe paid Figma a $1 billion breakup fee. Figma subsequently listed on the New York Stock Exchange on July 31, 2025, at $33 per share. In Q3 2026 (announced November 4, 2026), its revenue was $391.4 million, up 43% year over year. GAAP operating loss was $119.2 million (a -30% operating margin), while non-GAAP operating income was $47.0 million (12%). Net dollar retention was 131%, and 1,717 customers had more than $100,000 in ARR. Full-year 2026 revenue guidance was raised to $1.497–$1.499 billion (about 42% growth).
+:::
+
+:::fact
+A second axis, AI usage, has begun to sit on top of the price per seat. According to the help center, the Professional plan includes 3,000 AI credits a month for Full seats and 500 for other seats. According to BigGo Finance's summary of the third-quarter earnings call, weekly credit users at customers paying more than $10,000 a year grew by nearly 50% from early in the quarter to the end of October. Credit consumption by Figma Agent rose 2.5 times through its general release on October 6, and the MCP server, through which outside AI tools read and write designs, has about 1 million weekly actives and accounts for 5% of all consumption. Non-GAAP gross margin fell from 85% to 82%, which the company attributed to absorbing inference costs before that release. In December, users posted on the forum that credits on the Education plan had dropped from 3,000 to 500; support replied that Education allowances can vary by region.
 :::
 
 Correction (November 3, 2026). The first version gave the listing date as August 1, 2025. That was wrong. According to Figma's announcement, trading began on July 31; August 1 was the expected closing date of the offering.

@@ -5,7 +5,7 @@ lead: "当サイトの1Passwordの記事は「サーバーが盗まれても解�
 slugA: "1password"
 slugB: "bitwarden"
 publishedAt: "2026-10-10"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-10-10"
 sources:
   - label: "1Password公式: 料金ページ（個人・ファミリー）"
@@ -77,6 +77,9 @@ sources:
   - label: "Bitwarden公式ブログ: Delivering post-quantum cryptography（2026-12-07）"
     url: "https://bitwarden.com/blog/delivering-post-quantum-cryptography/"
     accessedAt: "2026-12-21"
+  - label: "BleepingComputer: Bitwarden CLI npm package compromised to steal developer credentials（2026-04-23）"
+    url: "https://www.bleepingcomputer.com/news/security/bitwarden-cli-npm-package-compromised-to-steal-developer-credentials/"
+    accessedAt: "2026-12-22"
 ---
 
 [1Password](/ja/articles/1password)と[Bitwarden](/ja/articles/bitwarden)は、パスワードやパスキーを端末で暗号化してから預かり、ブラウザ、デスクトップ、スマートフォンで同期するパスワード管理サービスとして、並べて比べられることが多い。1Passwordは2005年にカナダで生まれ、14年間を外部資本なしで経営したあと、企業向けのアクセス管理へ広がった。Bitwardenは2016年にオープンソースのパスワード管理として生まれ、無料プランと自社運用を看板に、個人から企業へ広がった。2本の解剖記事を重ねると、2社の違いは暗号の強さよりも、誰に払わせ、何を見せるかに出ている。
@@ -137,6 +140,10 @@ sources:
 
 :::fact
 2026年11月25日の1Passwordの公式ブログによれば、同社は11月19日、従業員の業務用GitHubアカウントを使った侵入を受け、攻撃者がバックエンドのサービスから一部の顧客の管理用データ（氏名、メールアドレス、公開鍵など）を取得した。同社は、金庫の中身と、それを守る鍵は影響を受けておらず、アカウントのパスワードとSecret Keyはそもそも保存していないと説明する。Bitwardenの公式ブログ（2026年12月7日）によれば、同社は署名のML-DSAを2026.11.0から新しいアカウントに入れ、共有と緊急アクセスの鍵交換を2027年に従来の暗号と組み合わせたML-KEMへ移す。
+:::
+
+:::fact
+Bitwardenにも2026年の事故がある。BleepingComputerによれば、4月22日の約1時間半、npmで配られるコマンドライン版の2026.4.0に、開発者のトークンやクラウドの資格情報を盗むコードが入った。同社は、利用者の保管庫のデータが見られた証拠はなく、影響はこの版を入れた人に限られると説明した。どちらの事故も保管庫の中身には届いていないが、入口は1Passwordが従業員のアカウント、Bitwardenがソフトウェアを配る経路と、違っていた。
 :::
 
 :::guess

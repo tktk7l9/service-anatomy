@@ -6,7 +6,7 @@ lead: "Bitwardenの公式ブログは、2022年に1億ドルの出資を受け�
 category: saas
 tags: [password-manager, security, open-source, end-to-end-encryption, azure, rust, ai-agent]
 publishedAt: "2026-10-10"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://bitwarden.com/"
 # Affiliate link placeholder: no public affiliate program was found (https://bitwarden.com/affiliates/
@@ -138,6 +138,9 @@ sources:
   - label: "Bitwarden公式ブログ（記事一覧）"
     url: "https://bitwarden.com/blog/"
     accessedAt: "2026-12-21"
+  - label: "BleepingComputer: Bitwarden CLI npm package compromised to steal developer credentials（2026-04-23）"
+    url: "https://www.bleepingcomputer.com/news/security/bitwarden-cli-npm-package-compromised-to-steal-developer-credentials/"
+    accessedAt: "2026-12-22"
 ---
 
 Bitwardenは、パスワードやパスキー、カード番号などを暗号化して預かり、ブラウザの拡張機能、デスクトップ、スマートフォンのあいだで同期するパスワード管理サービスだ。当サイトが解剖した[1Password](/ja/articles/1password)と同じ市場にいるが、立ち位置は対照的で、無料プランで台数も件数も無制限に使え、ソースコードはすべてGitHubで公開され、自分のサーバーに置くこともできる。日本語のサイトと料金ページもある。その会社が2026年、有料プランの値段を改め、AIエージェントに資格情報を渡す仕組みをオープンソースで出した。
@@ -188,6 +191,14 @@ GitHubのbitwarden/serverのREADME（2026-10-10確認）によれば、サーバ
 
 :::guess
 サーバーがC#とSQL Serverで書かれていることと、クラウドがMicrosoft Azureであることは、同じ系統の技術をそろえて運用を簡単にする選択とみられる。白書がTDEのような保存時の暗号化を説明しているのは、端末で暗号化された保管庫をさらにAzureの側でも暗号化する二重の守りで、サーバーが盗まれても解けないという前提を、設計と運用の両方で支えているとみられる。SDKをRustに寄せたのは、Web、デスクトップ、モバイルの各クライアントで同じ暗号の実装を使い回すためと推測され、1Passwordが共通のコアをRustで書いた方向と重なる。AGPL/GPLの既定と自社ライセンスのディレクトリを分ける作り方は、監査できる透明性を保ちながら、企業向けの機能だけを有償にするオープンコアの線引きと読める。2024年のIssueに創業者が1週間で答えてリポジトリを分けたことからは、オープンソースの信用が事業の土台であることを会社自身が意識していると推測される。
+:::
+
+:::fact
+配布の経路が狙われたこともある。BleepingComputer（2026年4月23日）によれば、2026年4月22日の午後5時57分から7時30分（米国東部時間）の約1時間半、npmで配られるコマンドライン版「@bitwarden/cli」の2026.4.0に、悪意のあるコードが入った。同じ時期のCheckmarxへのサプライチェーン攻撃に連なるもので、入れた端末からnpmやGitHubのトークン、SSHの鍵、AWS・Azure・Google Cloudの資格情報を集め、暗号化して被害者のGitHubの公開リポジトリに置く作りだった。Bitwardenは、利用者の保管庫のデータが見られた、あるいは危険にさらされた証拠はないとし、影響があるのはこの版を入れた人だけだと説明した。入れた人には、端末にあった資格情報をすべて漏れたものとして替えることが勧められている。
+:::
+
+:::guess
+保管庫の暗号は、サーバーが盗まれても解けないように作ってある。この件が示したのは、それとは別に、鍵を扱うプログラムを配る経路も守る必要があるということだとみられる。コマンドライン版は開発者や自動化の環境で使われることが多く、そこには保管庫の外にある資格情報も集まっている。
 :::
 
 ## AIエージェントに鍵を渡す

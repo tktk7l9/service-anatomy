@@ -5,7 +5,7 @@ lead: "This site's 1Password article was about a vault that cannot be opened eve
 slugA: "1password"
 slugB: "bitwarden"
 publishedAt: "2026-10-10"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-10-10"
 sources:
   - label: "1Password official: Pricing (Individual and Families)"
@@ -77,6 +77,9 @@ sources:
   - label: "Bitwarden blog: Delivering post-quantum cryptography (2026-12-07)"
     url: "https://bitwarden.com/blog/delivering-post-quantum-cryptography/"
     accessedAt: "2026-12-21"
+  - label: "BleepingComputer: Bitwarden CLI npm package compromised to steal developer credentials (2026-04-23)"
+    url: "https://www.bleepingcomputer.com/news/security/bitwarden-cli-npm-package-compromised-to-steal-developer-credentials/"
+    accessedAt: "2026-12-22"
 ---
 
 [1Password](/en/articles/1password) and [Bitwarden](/en/articles/bitwarden) are often compared side by side as password managers that encrypt passwords and passkeys on the device before storing them and sync across browsers, desktops and phones. 1Password was born in Canada in 2005, ran for 14 years without outside capital, and then expanded into access management for businesses. Bitwarden was born in 2016 as an open-source password manager and grew from individuals to businesses on the strength of its free plan and self-hosting. Laid over each other, the two articles show that the difference between the companies lies less in the strength of their cryptography than in whom they make pay and what they let you see.
@@ -137,6 +140,10 @@ According to 1Password's security white paper, a 26-character Secret Key held on
 
 :::fact
 According to 1Password's official blog (November 25, 2026), an intrusion through an employee's corporate GitHub account on November 19 let an attacker obtain administrative data on a subset of customers (names, email addresses, public keys and similar) from backend services. The company says vault contents and the keys protecting them were not affected, and that it never stores account passwords or Secret Keys. According to Bitwarden's official blog (December 7, 2026), Bitwarden is giving new accounts ML-DSA signature keys from release 2026.11.0 and moving key exchange for sharing and emergency access to ML-KEM, combined with classical cryptography, in 2027.
+:::
+
+:::fact
+Bitwarden had an incident in 2026 as well. According to BleepingComputer, for about an hour and a half on April 22, version 2026.4.0 of its command-line package on npm carried code that stole developers' tokens and cloud credentials. The company said it found no evidence that users' vault data was accessed and that only people who installed that version were affected. Neither incident reached the contents of vaults, but the way in differed: an employee's account at 1Password, the path that delivers software at Bitwarden.
 :::
 
 :::guess

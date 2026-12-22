@@ -109,6 +109,9 @@ sources:
   - label: "DuoGuides: Duolingo Max Discontinued: What Happens Next In 2026（Maxの契約者の移行先と、各機能の行き先の整理）"
     url: "https://duoguides.com/duolingo-max-discontinued-what-happens-subscription/"
     accessedAt: "2026-12-22"
+  - label: "Yahoo Finance: Duolingo sued by its own investors over AI（2026-12-06）"
+    url: "https://finance.yahoo.com/markets/stocks/articles/duolingo-sued-own-investors-over-001613535.html"
+    accessedAt: "2026-12-22"
 ---
 
 語学アプリは無数にあるが、「アプリを開かないと落ち着かない」状態まで人を持っていけるのはDuolingoだけだ。教材の質ではなく継続の設計で勝つ——このプロダクト哲学は賛否両方の議論を生みながら、6,000万人を超える人を毎日連れ戻し続けている。
@@ -160,6 +163,10 @@ Duolingoの収益は「無料ユーザーを広告とバイラルの燃料にし
 
 :::fact
 AIの会話は、もとは最上位のMaxの目玉だった。決算説明会（2026年11月3日）でCEOのLuis von Ahn氏はMaxを終えることにしたと述べ、CFOのGillian Munson氏は新しい利用者への販売を実質的にやめたと説明した。Video CallはSuperに移し、2026年の終わりまでに有料会員の全員へ広げる。届く人数はMaxのときの約10倍になる。背景は費用で、始めたころ1回およそ0.30ドルだったAIの費用が、主にオープンソースやオープンウェイトのモデルへ移したことで0.01ドルを大きく下回ったという。個人でMaxを契約していた人は、近い料金のSuperのファミリープランへ移る。Maxのファミリープランは当面残り、扱いは2027年に決めるとされる。
+:::
+
+:::fact
+この切り替えと前後して、株主からの訴えも起きた。Yahoo Finance（2026年12月6日）によれば、過去1年半ほどのあいだに株を買った投資家が、広告の増加や上位プランへの勧誘、AIで作った教材、2025年4月のハートからエナジーへの変更が、アプリの質と有料プランの価値を下げたと主張している。記事の時点で、Duolingoはこの訴訟について声明を出していない。いずれも原告の主張で、裁判所の判断は出ていない。
 :::
 
 :::guess

@@ -109,6 +109,9 @@ sources:
   - label: "DuoGuides: Duolingo Max Discontinued: What Happens Next In 2026 (where Max subscribers and features go)"
     url: "https://duoguides.com/duolingo-max-discontinued-what-happens-subscription/"
     accessedAt: "2026-12-22"
+  - label: "Yahoo Finance: Duolingo sued by its own investors over AI (2026-12-06)"
+    url: "https://finance.yahoo.com/markets/stocks/articles/duolingo-sued-own-investors-over-001613535.html"
+    accessedAt: "2026-12-22"
 ---
 
 There are countless language apps, but only Duolingo gets people to the point where *not* opening the app feels wrong. Winning on the design of continuation rather than the quality of teaching materials — that product philosophy has drawn both praise and criticism while bringing more than 60 million people back every single day.
@@ -160,6 +163,10 @@ The free tier carries ads; Super Duolingo sells comfort (no ads, and more) and V
 
 :::fact
 AI conversation used to be the headline feature of Max, the top tier. On the earnings call (November 3, 2026), CEO Luis von Ahn said the company had decided to sunset Max, and CFO Gillian Munson said it had "essentially stopped selling Max to new users." Video Call moves to Super and is to reach all paid users by the end of 2026, about ten times as many people as under Max. Cost is the background: the AI cost, about $0.30 per call at launch, is now "well under $0.01," mainly from moving to open-source or open-weight models. Individual Max subscribers move to a Super Family plan at a similar price. The Max Family plan stays for now, and its future is to be decided in 2027.
+:::
+
+:::fact
+Around the time of this change, shareholders filed suit. According to Yahoo Finance (December 6, 2026), investors who bought shares over roughly the past year and a half allege that more advertising, prompts to buy higher tiers, AI-made lessons and the April 2025 switch from Hearts to Energy lowered the quality of the app and the value of its paid plans. Duolingo had not issued a statement on the suit when the article was published. These are the plaintiffs' claims, and no court has ruled on them.
 :::
 
 :::guess

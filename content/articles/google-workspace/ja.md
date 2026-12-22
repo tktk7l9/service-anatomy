@@ -6,7 +6,7 @@ lead: "Google Workspaceの料金ページを開くと、「年間プラン（1 �
 category: saas
 tags: [productivity, groupware, email, ai, google, small-business, security, subscription]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 expires:
   - date: "2026-12-31"
@@ -186,6 +186,9 @@ sources:
   - label: "Alphabet: 2026年第3四半期 決算発表資料（2026-10-28・PDF）"
     url: "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/2026q3-alphabet-earnings-release.pdf"
     accessedAt: "2026-12-21"
+  - label: "Google Workspace Updates: Bringing the Gemini agent and new admin controls to Google Workspace Business plans（2026-12-16）"
+    url: "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+    accessedAt: "2026-12-22"
 ---
 
 Google Workspaceは、Google LLCが提供する仕事向けのアプリのまとまりだ。独自ドメインのGmail、カレンダー、ドライブ、Meet、ドキュメント、スプレッドシート、スライドに、Geminiのアシスタント、Gemini Notebook、動画のVids、自動化のStudioまでを1つの契約に束ね、ユーザー1人ごとの月額で売る。当サイトは、Workspaceに組み込まれたAIの側を[Gemini](/ja/articles/gemini)で、仕事のドキュメントを扱う別の道具を[Notion](/ja/articles/notion)で解剖した。Workspaceは、一般向けに無料でも提供しているGmailやドライブに、独自ドメイン、管理、保存容量、AIの上限を足して、1席ずつ値段を付ける。独自ドメインの取得は、[お名前.com](/ja/articles/onamae)と[ムームードメイン](/ja/articles/muumuu-domain)の解剖で扱った。本稿は、料金表の作り方、席に含めたAI、紹介者と販売パートナーに開いた窓口、そしてGoogle Cloudの数字の中に置かれた売上を、公開情報だけで解剖する。
@@ -216,6 +219,7 @@ Workspaceの体験は、アプリの画面より先に、契約と設定の入�
 - **試用は14日・10人まで**。管理者ヘルプによれば、申し込むと14日間の無料試用版サブスクリプションが始まり、最大10人のユーザーで機能を試せる。同じヘルプは、Google Workspaceを使うにはお支払い情報の設定が要るとし、試用期間中に請求は発生せず、設定してあれば試用の終了とともに有料のサブスクリプションが自動で始まり、設定しないまま試用が終わるとアカウントは一時停止されるとする。11人目のユーザーを追加するときに試用の終了を選ぶと、有料のサブスクリプションが全員に適用される。一方、紹介プログラムのよくある質問は、アジア太平洋地域の顧客は14日間の試用期間中いつでもお支払い情報とプロモーション コードを入力できるとする。Businessエディションのヘルプは、ストレージ プールは段階的に付与され、購入時は一部だけで、30米ドルのサブスクリプション料金の支払いが済むと上限まで増えるとする。
 - **独自ドメインのメールはDNSの1行で切り替える**。管理者ヘルプによれば、Gmailで独自ドメインのメールを受け取るには、ドメイン登録事業者のシステムでMXレコードを smtp.google.com（優先度1）にし、管理コンソールでGmailを有効にする。2023年より前に使い始めたドメインの aspmx で始まる以前の値も引き続きサポートされ、新しいMXレコードが認識されるまで最長で72時間ほどかかる。よくある質問によれば、ユーザー1人につき最大30個のメール エイリアスを追加できる。
 - **AIは席に含め、上限で区切る**。2025年1月15日のUpdatesブログによれば、GoogleはBusinessとEnterpriseのプランに、アドオンを買わなくてもAIを含めた。管理者ヘルプによれば、生成AIの機能の使用量の上限はエディションごとに異なり、1日の上限は毎日、月間の上限は毎月1日の、いずれも太平洋時間の午前0時（UTC-8）にリセットされ、繰り越しや他のユーザーとの共有はできない。料金ページでは、Gemini Notebookの2人のAIホストによる音声解説の生成が、Starterは1日あたり最大3件、ほかは最大20件だ。上限を引き上げるアドオンとして「AI 拡張アクセス」（英語名 AI Expanded Access）が並ぶ。
+- **AIエージェントも席に含め、既存の客には管理者が開ける**。2026年12月16日のUpdatesブログによれば、作業を任せる「Gemini エージェント」がBusiness Starter・Standard・Plusの料金に含まれる。Starterはウェブとモバイルだけで、StandardとPlusはGmail、ドキュメント、ドライブ、カレンダー、1対1のChatなどの中でも使え、上限も高い。新しい客には12月11日から順に初めから有効で届き、既存の客は管理者が管理コンソールで一度同意するまで使えない（どちらも2027年1月にかけて拡大）。上限を超えて使うための前払いクレジットと、他社のモデルは、すべての組織で初めは切ってある。Google Vaultやデータ リージョンの対象には、開始時点では入っていない。
 - **名前が変わっても、リンクは切らない**。2026年7月16日のUpdatesブログによれば、GoogleはNotebookLMをGemini Notebookに改め、自動のリダイレクトで既存の共有ノートブックとリンクを使い続けられるようにし、モバイルでは利用者がアプリを更新する必要がある場合があるとした。2025年1月の投稿が「Gemini Advanced」「NotebookLM Plus」と呼んでいた機能は、2026年10月の料金ページでは「Gemini アプリ」「Gemini Notebook」の名前で並ぶ。
 - **販売パートナーへ移っても、データは動かない**。管理者ヘルプによれば、有料のサブスクリプションはGoogleと販売パートナーの間、販売パートナー同士の間で移せ、移行はデータやサービスの利用可否に影響せず、取り消せない。販売パートナーへの移行は1暦年に2回までで、移行日以降の請求は販売パートナーから届き、月の途中で移すとその月はGoogleと販売パートナーから2通の請求書が届く。移行後の販売パートナーは、アクセス権を削除しない限り管理コンソールにアクセスできる。
 
