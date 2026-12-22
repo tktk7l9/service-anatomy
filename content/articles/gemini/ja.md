@@ -101,6 +101,9 @@ sources:
   - label: "CyberInsider: Geminiの会話の題名が他人に見えた不具合（2026年12月）"
     url: "https://cyberinsider.com/google-gemini-flaw-exposed-users-private-chat-titles-in-real-time/"
     accessedAt: "2026-12-22"
+  - label: "Triple Frontiers: Googleの検索と広告技術の独占禁止訴訟の救済と控訴（2026-12-22閲覧）"
+    url: "https://www.triplefrontiers.com/technology/google-search-antitrust-remedies/"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -177,6 +180,10 @@ Geminiの収益は、単体のサブスクリプションというより、Googl
 
 :::fact
 Geminiアプリの中の広告は、まだ始まっていない。Search Engine Land（2026-12-07）によれば、Google DeepMindがGeminiの広告の開発を率いる技術責任者を募集していることが、求人票から分かった。Googleは開発について直接のコメントを断っている。設備投資は重い。2026年通年の見通しは1,950億〜2,050億ドルで、2027年はさらに大きく増えるとしている。
+:::
+
+:::fact
+Geminiの配り方そのものも、裁判所の命令の対象になっている。Triple Frontiersの整理によれば、Googleの検索の独占をめぐる裁判で、ワシントンの連邦地裁は2025年12月5日に最終判決を出し、検索、Chrome、Google アシスタント、Geminiアプリの配布について、相手を独占的に縛る契約を6年間禁じた。GoogleのAI製品と結びついた支払いの契約は1年以内に終わらせる必要があり、条件を満たした競合には検索結果の提供も義務づけられる。Googleは2026年1月に控訴し、救済をAI企業にまで広げた点などを争っている。政府側も、端末メーカーなどへの支払いの全面禁止を求めて控訴しており、2026年10月下旬の時点で口頭弁論の日は決まっていなかった。
 :::
 
 :::guess

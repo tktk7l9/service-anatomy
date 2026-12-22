@@ -101,6 +101,9 @@ sources:
   - label: "CyberInsider: the flaw that exposed Gemini chat titles (December 2026)"
     url: "https://cyberinsider.com/google-gemini-flaw-exposed-users-private-chat-titles-in-real-time/"
     accessedAt: "2026-12-22"
+  - label: "Triple Frontiers: Google search antitrust case, remedies and appeals (accessed 2026-12-22)"
+    url: "https://www.triplefrontiers.com/technology/google-search-antitrust-remedies/"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -177,6 +180,10 @@ Supplying models to other companies has become a bigger channel too. In a joint 
 
 :::fact
 Ads inside the Gemini app have not started. According to Search Engine Land (2026-12-07), a job listing showed that Google DeepMind is hiring an engineering director to lead ads in Gemini; Google declined to comment directly on the development. The investment is heavy: Google's outlook for capital expenditures in 2026 is $195 billion to $205 billion, and it expects a significant increase in 2027.
+:::
+
+:::fact
+How Gemini is distributed is itself subject to a court order. According to Triple Frontiers' summary, in the case over Google's search monopoly the federal court in Washington entered its final judgment on December 5, 2025, barring exclusive contracts for distributing Search, Chrome, Google Assistant and the Gemini app for six years. Payment deals tied to a Google AI product must end within one year, and Google must syndicate search results to qualifying rivals. Google appealed in January 2026, challenging among other things the extension of the remedies to AI companies. The government has also appealed, seeking a full ban on payments to distributors such as device makers, and as of late October 2026 no date had been set for oral argument.
 :::
 
 :::guess

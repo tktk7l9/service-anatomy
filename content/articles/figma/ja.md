@@ -77,6 +77,12 @@ sources:
   - label: "Figma Forum: Why did my Figma Education AI credits drop from 3,000 to 500 in December?（2026-12）"
     url: "https://forum.figma.com/report-a-problem-6/why-did-my-figma-education-ai-credits-drop-from-3-000-to-500-in-december-60613"
     accessedAt: "2026-12-22"
+  - label: "Figmaヘルプセンター: AI機能とコンテンツのトレーニングの設定（2026-12-22確認）"
+    url: "https://help.figma.com/hc/en-us/articles/17725942479127"
+    accessedAt: "2026-12-22"
+  - label: "Bloomberg Law: FigmaのAI学習をめぐる訴えは仲裁へ（2026-05-11）"
+    url: "https://news.bloomberglaw.com/litigation/startup-founder-must-arbitrate-ai-training-claims-against-figma"
+    accessedAt: "2026-12-22"
 ---
 
 ブラウザは文書やフォームを表示する場所であって、ゲームエンジンを動かす場所ではない——2015年当時の常識だった。Figmaはこの常識を覆し、C++で書いたレンダリングエンジンをWebAssemblyにコンパイルしてブラウザに埋め込み、複数人が同じキャンバスを同時に編集する体験を実現した。この技術的な賭けが、200億ドルの買収破談という経営上の危機を、自力IPOという勝利に変える土台になった。
@@ -110,6 +116,10 @@ FigmaのUXは「ブラウザの限界を感じさせない」という一点に�
 
 :::fact
 公式ブログによれば、Figmaのレンダリングエンジンは元々C++で書かれ、Emscriptenを介してWebAssemblyにコンパイルされている（この移行により読み込み時間が3倍改善）。描画バックエンドは近年WebGPUへ移行した。同時編集はOT（Operational Transform）でもCRDT（Conflict-free Replicated Data Type）でもない自作の中央集権的プロトコルで、サーバーはRustで実装されている。永続化は用途で分離されており、コメント・ユーザー・チーム等の一般データはPostgreSQL、マルチプレイヤーの変更履歴はDynamoDB上のWrite-Ahead Journalで扱い、ファイル全体のチェックポイントは圧縮してAmazon S3へ保存する。2022年の公式ブログでは、このジャーナルが1日22億件超の変更を処理し、データロス許容時間を60秒から1秒未満に短縮したと報告されている。基盤はAWS上で構築され、当サイトのヘッダー観測でもCloudFront経由の配信を確認できた。
+:::
+
+:::fact
+作ったデザインをAIの学習に使うかどうかは、プランで初期設定が違う。ヘルプセンター（2026年12月22日確認）によれば、StarterとProfessionalでは「コンテンツのトレーニング」が初めからオンで、チームの管理者がオフにできる。OrganizationとEnterpriseではオフで、いまはオンにもできない。オフにしても、除かれるのはその後の新しい内容と編集だけだ。Figmaは、個別の内容ではなく一般的なデザインの型を学ぶのが目的で、個人を特定できる情報は取り除くと説明している。この初期設定をめぐり、同意なく学習に使われたとする集団訴訟が起こされたが、Bloomberg Law（2026年5月11日）によれば、カリフォルニア州北部地区の連邦地裁は、原告が規約に同意していたことを理由に、争いを仲裁に送った。主張の中身についての判断ではない。
 :::
 
 :::guess

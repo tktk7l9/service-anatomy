@@ -75,6 +75,12 @@ sources:
   - label: "PBS News: $400 million settlement over children's data (2026-08)"
     url: "https://pbs.org/newshour/nation/tiktok-reaches-400-million-settlement-with-justice-department-over-childrens-privacy"
     accessedAt: "2026-12-22"
+  - label: "PPC Land: Missouri sues TikTok over accounts it says belong to under-13s (filed 2026-12-17)"
+    url: "https://ppc.land/missouri-sues-tiktok-over-100-000-accounts-it-says-belong-to-under-13s/"
+    accessedAt: "2026-12-22"
+  - label: "RecordingLaw: Texas judge enjoins TikTok 13+ age rating; appeal stays the order (2026-12)"
+    url: "https://www.recordinglaw.com/news/texas-tiktok-age-rating-injunction/"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -128,6 +134,10 @@ Per aggregated Wikipedia reporting, advertising revenue reached $4 billion in 20
 
 :::fact
 On December 17, 2026, the European Commission fined TikTok €1.91 billion under the Digital Services Act, the largest fine under the law to date (BleepingComputer, EUobserver). It found that TikTok had not properly assessed the risks to users' wellbeing from addictive design such as autoplay, infinite scroll and personalized feeds, and that its mitigations, including screen-time controls and parental tools, were insufficient. TikTok must submit an action plan by the end of May 2027 and could face further periodic penalty payments if it does not comply. In the US, TikTok and ByteDance reached a $400 million settlement in August 2026 of a Justice Department lawsuit over children's personal data (PBS News).
+:::
+
+:::fact
+US states keep acting as well. According to PPC Land, Missouri's attorney general sued TikTok in federal court on December 17, 2026 under the federal children's privacy law and the state's consumer protection law, citing among other things 100,000 accounts it says belong to children under 13. In Alabama, a consent decree approved on September 25 sets, among other terms, a default limit of two hours a day for users aged 13 to 17. A Texas court issued a temporary injunction on December 10 ordering TikTok not to present itself as suitable for ages 13 and over in the app stores. According to RecordingLaw, however, TikTok appealed the same day, and the order is stayed during the appeal. No final ruling has been made on the claims in Missouri or Texas.
 :::
 
 :::guess

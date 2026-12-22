@@ -6,7 +6,7 @@ lead: "Firebaseの料金ページで従量プランの列を読んでいくと�
 category: dev-tool
 tags: [baas, backend, database, nosql, google-cloud, serverless, ai-agent, gemini]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 serviceUrl: "https://firebase.google.com/"
 # Affiliate link placeholder: no public affiliate program for Firebase was found (checked
@@ -204,6 +204,9 @@ sources:
   - label: "GitHub: genkit-ai/genkit"
     url: "https://github.com/genkit-ai/genkit"
     accessedAt: "2026-11-02"
+  - label: "MrBruh: Firewreck 2.0（Firebaseの設定の誤りの調査、2026-01-28）"
+    url: "https://mrbruh.com/firewreck2/"
+    accessedAt: "2026-12-22"
 ---
 
 Firebaseは、アプリのバックエンドに必要な部品を、サーバーを持たずに使えるようにするGoogleのプラットフォームだ。認証、データベース、ファイル保管、関数、配信に加えて、Crashlyticsやプッシュ通知まで同じコンソールに並ぶ。[Supabase](/ja/articles/supabase)が既製のOSSを束ねて「Firebaseの代替」を名乗るのに対して、Firebaseが束ねているのはGoogle Cloudの部品だ。この記事は、その束ね方が料金表と請求にどう現れているかを、2026年11月2日に読み直した公式ページから見ていく。当サイトはFirebaseを運用した体験を書いているのではなく、公開されている料金表、ドキュメント、リリースノートを読み合わせている。
@@ -289,6 +292,10 @@ SQL Connectは2026年4月22日にData Connectから改名された。リリー�
 
 :::fact
 App Hostingはサーバー描画のWebアプリ向けで、Next.jsとAngularを標準でサポートする。ブランチにpushするとGoogle Cloud Developer Connectがイベントを送り、Cloud Buildがコンテナを作り、Artifact Registryに置き、Cloud Runの新しいリビジョンに切り替える。リクエストのタイムアウトは5分で、従来のHostingの1分より長い。公式の比較ページは「Hostingの単純な置き換えではない」とし、静的サイトやSPAには従来のHostingを勧める。従来のHostingはSparkで使えるが、App HostingはBlazeが必須だ。利用規約もHostingはFirebase、App HostingはGoogle Cloudと分かれている。
+:::
+
+:::fact
+設定の誤りで中身が誰にでも読める状態は、いまも大きな規模で見つかる。研究者のMrBruh氏が2026年1月28日に公開した調査「Firewreck 2.0」は、Google Playの上位のアプリ約150万本を解析し、Firebaseの設定を取り出せた約80万本のうち1万1,126本で、`users` という名前のデータの件数を外から数えられたとする。件数の合計は約14億3,000万件で、同氏は件数だけを調べ、中身は見ていない。GoogleのVRP（脆弱性の報奨金制度）の担当者は、設定は顧客が選んだもので、危険は文書で説明し、開いたままのルールには週ごとのメールと管理画面の警告を出していると答え、報告は「意図した動作」として閉じられた。同氏は、ログインした人なら誰でも読めるルールには警告が出ないと指摘している。
 :::
 
 :::guess

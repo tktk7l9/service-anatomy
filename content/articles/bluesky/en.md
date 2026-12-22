@@ -102,6 +102,12 @@ sources:
   - label: "Ivris Tech: summary of the CEO interview with The Verge (secondary)"
     url: "https://ivristech.com/bluesky-monetization-2026-affiliate-model/"
     accessedAt: "2026-12-22"
+  - label: "Bluesky: 2025 transparency report (2026-01-29)"
+    url: "https://bsky.social/about/blog/01-29-2026-transparency-report-2025"
+    accessedAt: "2026-12-22"
+  - label: "Mississippi Free Press: Bluesky is back for Mississippi adults (2025-12-10)"
+    url: "https://www.mississippifreepress.org/bluesky-is-back-for-mississippi-adults-but-larger-social-giants-still-havent-implemented-required-age-checks/"
+    accessedAt: "2026-12-22"
 ---
 
 As Twitter turned into X, the world was reminded of an unspoken default: a social network belongs to its operator, and users are tenants. Bluesky is the technical rebuttal. It implements the separation of accounts, data, and follow graphs from the operator, not as an ideal but as protocol specification. In 2026 that specification spread beyond the company while the app itself lost momentum.
@@ -137,6 +143,10 @@ Bluesky's experience design commits to being a decentralized network that never 
 - **Moderation is stackable too.** By subscribing to labelers, users choose whose judgments about unwanted content to adopt — aiming at a third path between one central standard and lawlessness. On October 30, 2026 a "moderation inbox" entered beta, gathering your reports, actions taken on your account, and appeals inside the app.
 - **AI lives in a separate app.** Attie, announced in March 2026, is a standalone app that builds custom feeds from plain-language requests. It added topic research in July and, in October, tools for making and publishing simple games, sites, and polls. It is free, per TechCrunch (July 24).
 - **The weaknesses: network effects, and explaining it to normal people.** A social network without your friends is dead on arrival, and the value of DIDs and PDSes stays invisible until you need to migrate. Like insurance, the product proves its worth only after the disaster — structurally hard to market. Estimates of falling usage alongside rising registrations can be read as that weakness showing up in the numbers.
+
+:::fact
+Decentralized or not, the official app has to deal with age-check laws in each place. According to its 2025 transparency report (January 29, 2026), Bluesky added age assurance to its app for the first time in 2025, using Kids Web Services, which belongs to Epic Games, and checked 274,163 accounts in the UK, 52,924 in the US and 37,873 in Australia. Users outside those jurisdictions are unaffected. In Mississippi it cut off access when the state's law took effect in August 2025, and since December it has let back in only adults who verify that they are 18 or over. According to the Mississippi Free Press, the company criticizes the law for limiting free speech and placing a disproportionate burden on smaller platforms.
+:::
 
 ## Tech stack
 

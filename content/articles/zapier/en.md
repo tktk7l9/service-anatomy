@@ -138,6 +138,9 @@ sources:
   - label: "Help Net Security: Zapier exploit chain shows how known anti-patterns compose into critical risk (2026-05-28)"
     url: "https://www.helpnetsecurity.com/2026/05/28/token-security-zapier-exploit-chain/"
     accessedAt: "2026-12-22"
+  - label: "Zapier Status: Security incident affecting npm packages (2025-11-24)"
+    url: "https://status.zapier.com/incidents/01KAV9DDHMYT7R6MFHSB8C09E3"
+    accessedAt: "2026-12-22"
 ---
 
 Zapier connects apps so that "when this happens, do that" runs by itself. It shares a market with [Make](/en/articles/make) and [n8n](/en/articles/n8n), and it is the oldest player with the most apps connected. In the fourteen years since its 2012 launch the company has not raised again, and its valuation reached $5 billion. In all that time the price list has never let go of one unit: the task.
@@ -196,6 +199,10 @@ Zapier's platform appears to have kept its 2012 Django monolith and decomposed t
 
 :::fact
 In May 2026 the security company Token Security published a five-stage attack path that started from a free account and reached the point of being able to change Zapier's published packages. According to Help Net Security (May 28, 2026), temporary AWS credentials could be read from the memory of the environment that runs users' Python in "Code by Zapier." With those, the researchers could pull internal container images, and the build history of one still held a token for publishing to npm. The packages it could update included one loaded on every screen after login. The report was submitted on February 12; Zapier triaged it within four days, revoked the token and narrowed the permissions by February 16, and confirmed the fix on March 5. It reports no evidence of exploitation, says customer data, credentials and workflows were not reached, and that users need to take no action.
+:::
+
+:::fact
+Half a year earlier, on November 24, 2025, Zapier's public packages had actually been tampered with. According to Zapier's status page, malicious code was injected into some of its npm packages for developers as part of a wider supply-chain attack. The company noticed at about 5:50 UTC, deprecated the affected versions and took Zapier Functions offline as a precaution. It said its products were not known to be affected, and asked developers who had pushed an integration with those packages between 5:50 and 14:03 UTC that day to rotate their secrets and private keys.
 :::
 
 :::guess

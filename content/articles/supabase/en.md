@@ -68,6 +68,12 @@ sources:
   - label: "TechCrunch: Some Supabase customers are publicly exposing reams of data (2026-09-25)"
     url: "https://techcrunch.com/2026/09/25/some-supabase-customers-are-publicly-exposing-reams-of-peoples-data-to-the-web/"
     accessedAt: "2026-12-22"
+  - label: "SafeDep: Fork pull requests stole secrets from CI and preview builds (2026-12-19, updated 2026-12-20)"
+    url: "https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase"
+    accessedAt: "2026-12-22"
+  - label: "OpenSourceMalware: Vercel and Netlify preview builds ran attacker code without a merge (2026-12-21)"
+    url: "https://opensourcemalware.com/blog/github-attack-google-supabase"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -113,6 +119,10 @@ According to TechCrunch (September 25, 2026), the security company UpGuard found
 
 :::guess
 In a design where apps connect straight to the database, forgetting to write row-level permissions leaves the data open to the outside. What was a learning hurdle when people wrote the code appears to have become a risk of publishing without noticing, now that more people leave the building to AI. The growth in which over 60% of new databases arrive through AI tools and this number are presumably two sides of one phenomenon.
+:::
+
+:::fact
+It is not only users' settings: the company's own builds were targeted, too. According to SafeDep, on December 18 and 19, 2026, a throwaway GitHub account sent five pull requests to Supabase's public repository, ran its own code inside Vercel preview builds, and sent encrypted data out. The workflow meant to approve fork builds ran only after the build had finished, so it did not stop them. Whether any secret leaked has not been confirmed. According to OpenSourceMalware, Supabase has not commented publicly, but on December 19 it removed the workflow that had been automatically approving held fork builds.
 :::
 
 ## Business model

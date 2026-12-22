@@ -75,6 +75,12 @@ sources:
   - label: "PBS News: 子どもの個人情報をめぐる4億ドルの和解（2026-08）"
     url: "https://pbs.org/newshour/nation/tiktok-reaches-400-million-settlement-with-justice-department-over-childrens-privacy"
     accessedAt: "2026-12-22"
+  - label: "PPC Land: ミズーリ州がTikTokを提訴（2026-12-17の提訴）"
+    url: "https://ppc.land/missouri-sues-tiktok-over-100-000-accounts-it-says-belong-to-under-13s/"
+    accessedAt: "2026-12-22"
+  - label: "RecordingLaw: テキサス州のTikTokの年齢表示の差し止めと控訴による停止（2026-12）"
+    url: "https://www.recordinglaw.com/news/texas-tiktok-age-rating-injunction/"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -128,6 +134,10 @@ Wikipediaの集約情報によれば、広告収益は2021年に40億ドル、20
 
 :::fact
 欧州委員会は2026年12月17日、デジタルサービス法に基づき、TikTokに同法で過去最大となる19.1億ユーロの制裁金を科した（BleepingComputer、EUobserver）。自動再生や無限スクロール、パーソナライズされたフィードといった中毒性のある設計が利用者の心身に与えるリスクを十分に評価せず、スクリーンタイムの管理や保護者向けの機能などの対策も不十分だったとされる。TikTokは2027年5月末までに行動計画を出す必要があり、従わなければ追加の履行強制金が科される可能性がある。米国では2026年8月、子どもの個人情報をめぐる司法省の訴訟で、TikTokとByteDanceが4億ドルを支払う和解に達した（PBS News）。
+:::
+
+:::fact
+米国では州の動きも続く。PPC Landによれば、ミズーリ州の司法長官は2026年12月17日、13歳未満のものとみられるアカウントが10万件あるなどとして、連邦の子どもの個人情報の法律と州の消費者保護法に基づき、TikTokを連邦地裁に訴えた。アラバマ州とは、13〜17歳の利用を初期設定で1日2時間までにすることなどを定めた同意判決が9月25日に承認されている。テキサス州の裁判所は12月10日、アプリストアで「13歳以上向け」と表示しないよう命じる仮の差し止めを出した。ただしRecordingLawによれば、TikTokが同じ日に控訴し、命令は控訴審のあいだ効力が止まっている。ミズーリとテキサスの主張について、最終的な判断は出ていない。
 :::
 
 :::guess

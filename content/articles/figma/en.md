@@ -77,6 +77,12 @@ sources:
   - label: "Figma Forum: Why did my Figma Education AI credits drop from 3,000 to 500 in December? (2026-12)"
     url: "https://forum.figma.com/report-a-problem-6/why-did-my-figma-education-ai-credits-drop-from-3-000-to-500-in-december-60613"
     accessedAt: "2026-12-22"
+  - label: "Figma Help Center: Control AI features and content training settings (checked 2026-12-22)"
+    url: "https://help.figma.com/hc/en-us/articles/17725942479127"
+    accessedAt: "2026-12-22"
+  - label: "Bloomberg Law: Startup founder must arbitrate AI training claims against Figma (2026-05-11)"
+    url: "https://news.bloomberglaw.com/litigation/startup-founder-must-arbitrate-ai-training-claims-against-figma"
+    accessedAt: "2026-12-22"
 ---
 
 A browser is for displaying documents and forms — not for running a game engine. That was the conventional wisdom circa 2015. Figma broke it, embedding a C++ rendering engine compiled to WebAssembly inside the browser, enabling multiple people to edit the same canvas simultaneously. That technical bet became the foundation for turning a corporate crisis — a $20 billion acquisition falling apart — into an independent IPO victory.
@@ -110,6 +116,10 @@ Figma's UX concentrates its technical investment on a single goal: never let you
 
 :::fact
 Per official blog posts, Figma's rendering engine was originally written in C++ and compiled to WebAssembly via Emscripten (a move that cut load times 3x), with the drawing backend more recently migrated to WebGPU. Real-time collaboration uses neither OT (Operational Transform) nor CRDTs (Conflict-free Replicated Data Types), but a custom, centralized protocol run on Rust servers. Persistence is split by purpose: general data like comments, users, and teams live in PostgreSQL, while multiplayer change history runs through a Write-Ahead Journal on DynamoDB, and whole-file checkpoints are compressed and stored in Amazon S3. A 2022 official post reports that journal processing over 2.2 billion changes per day, cutting worst-case data-loss exposure from 60 seconds to under 1 second. The platform runs on AWS, and our own header observation confirmed delivery via CloudFront.
+:::
+
+:::fact
+Whether your designs are used to train AI depends, by default, on the plan. According to the help center (checked December 22, 2026), "content training" starts out on for Starter and Professional, where a team admin can turn it off. On Organization and Enterprise it is off and currently cannot be turned on. Turning it off only excludes new content and edits from then on. Figma says it aims to learn general design patterns rather than specific content, and that it removes identifying information. A proposed class action claimed that designs were used without consent under these defaults, but according to Bloomberg Law (May 11, 2026), a federal court in the Northern District of California sent the dispute to arbitration because the plaintiff had agreed to the terms of service. It was not a ruling on the merits.
 :::
 
 :::guess
