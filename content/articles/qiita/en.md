@@ -87,6 +87,9 @@ sources:
   - label: "Qiita Blog: Organization feature updates (2026-08-28)"
     url: "https://blog.qiita.com/organization-improvement/"
     accessedAt: "2026-10-06"
+  - label: "Qiita Blog: Article review beta (2026-11-20)"
+    url: "https://blog.qiita.com/article-review-beta/"
+    accessedAt: "2026-12-22"
   - label: "Qiita Blog: Slides feature beta release (2026-07-07)"
     url: "https://blog.qiita.com/slide-beta/"
     accessedAt: "2026-10-06"
@@ -151,7 +154,7 @@ Qiita's experience has been refined as a place where people who are searching la
 
 - **Writers are motivated by numbers and affiliation.** Likes on an article accumulate as Contribution, and an award program recognizes writers at each tier. The 2025 rankings show user counts jumping in the 100–250 and 1,000–2,500 Contribution bands compared with the band just below, which the post reads as many people aiming for the three- and four-digit milestones. Qiita has nothing like [Zenn](/en/articles/zenn)'s paid books or badges that put money in a writer's hands.
 - **Trend ranking was rebuilt.** According to the Qiita Blog (2026-01-28, updated April 23), Qiita changed its trend logic to prioritize "higher-quality, trustworthy information" for engineers, testing it with some users before switching over formally on April 23, 2026. The stated reason is that generative AI and the democratization of technology made sharing information easier but noisier. At the same time it redesigned the reporting form into a two-level choice of category and subcategory.
-- **Organizations as the company's window.** According to the Qiita Blog (2026-08-28), articles tied to an Organization can now show one "PR slot" per organization below the table of contents for hiring or event notices, and article footers now show the organization's X, GitHub, connpass and other links. No extra charge is mentioned for any of it.
+- **Organizations as the company's window.** According to the Qiita Blog (2026-08-28), articles tied to an Organization can now show one "PR slot" per organization below the table of contents for hiring or event notices, and article footers now show the organization's X, GitHub, connpass and other links. On November 20, 2026 a beta of article review followed: before an article is published or updated, members can comment line by line, suggest edits and approve it. No extra charge is mentioned for any of it.
 - **Writing moves closer to the writer's machine.** Qiita CLI lets people write, preview and post from their own editor. The slides feature, released in beta on July 7, 2026, is compatible with Marp, and in September gained visibility settings (only me, link only, members only, public). GitHub Gist integration, on the other hand, ended on February 18, 2026.
 - **The weak spots are the lack of payouts and stale articles.** Fifteen years of articles are a search asset, but many still assume old versions. With no direct income for writers, the motivation to keep articles up to date depends on rating numbers and on their employer's PR.
 

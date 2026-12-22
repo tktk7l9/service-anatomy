@@ -84,13 +84,22 @@ sources:
     accessedAt: "2026-10-06"
   - label: "Zenn: Publication (plans and pricing)"
     url: "https://zenn.dev/publications"
-    accessedAt: "2026-10-06"
+    accessedAt: "2026-12-22"
+  - label: "Zenn: Page for businesses (sponsorship, ads, Publication prices and audience size)"
+    url: "https://zenn.dev/biz-lp"
+    accessedAt: "2026-12-22"
+  - label: "Zenn: Hackathon service for companies"
+    url: "https://zenn.dev/hackathon-lp"
+    accessedAt: "2026-12-22"
   - label: "What's New in Zenn: Revising the Publication terms of use (2026-09-16)"
     url: "https://info.zenn.dev/2026-09-16-update-publication-terms"
     accessedAt: "2026-10-06"
   - label: "What's New in Zenn (announcements, Japanese)"
     url: "https://info.zenn.dev/"
     accessedAt: "2026-12-21"
+  - label: "What's New in Zenn: Changes to the terms of use and privacy policy (2026-12-08)"
+    url: "https://info.zenn.dev/2026-12-08-update-terms-and-privacy-policy"
+    accessedAt: "2026-12-22"
   - label: "Zenn: our policy on writing content with AI (2026-03-10, in Japanese)"
     url: "https://info.zenn.dev/2026-03-10-ai-contents-guideline"
     accessedAt: "2026-12-22"
@@ -122,7 +131,7 @@ Zenn's strength comes from going all-in on the writer's experience, not the read
 - **The weak side is reader-facing discovery.** Trends and topics dominate; there are few paths to older, excellent articles. Heavy reliance on search and social traffic is a challenge shared with most UGC platforms.
 
 :::fact
-According to the official announcements page (checked December 21, 2026), Zenn kept adding features for both writers and readers after October 2026. It added an "Overview" tab to profiles on October 7, user blocking on October 14, an "Ask the Author" question box for Publications on October 16, the Zenn Public API with scrap posting and image upload from Zenn CLI on October 20, embedding diagrams drawn in HTML and CSS into articles (beta) on November 11, and a redesigned Following page called "Timeline" on November 30. On December 9 it introduced a system that detects automated posting and asks for confirmation that a person is operating the account before an article or book suspected of being posted automatically is published. On December 8 it announced revisions to its terms of use and privacy policy. No announcement in this period mentions a change to prices or fees.
+According to the official announcements page (checked December 21, 2026), Zenn kept adding features for both writers and readers after October 2026. It added an "Overview" tab to profiles on October 7, user blocking on October 14, an "Ask the Author" question box for Publications on October 16, the Zenn Public API with scrap posting and image upload from Zenn CLI on October 20, embedding diagrams drawn in HTML and CSS into articles (beta) on November 11, and a redesigned Following page called "Timeline" on November 30. On December 9 it introduced a system that detects automated posting and asks for confirmation that a person is operating the account before an article or book suspected of being posted automatically is published. On December 8 it announced revisions to its terms of use and privacy policy. The terms add machine translation of posts, used only when the writer turns it on (effective January 12, 2027), and the privacy policy now says outside AI services are used for translation, summaries, search and abuse detection, limited to services that do not use the content to train AI models. No announcement in this period mentions a change to prices or fees.
 :::
 :::fact
 An official notice of March 10, 2026 set out how Zenn treats articles written with AI. It does not ban using AI to write, but asks that "people take the lead in sharing information," which it describes as checking the accuracy before publishing and putting your own experience and thinking into the text. Machine-generated text and repeated posts of the same content can count as spam under the terms, with measures up to freezing the account. Articles and books have posting limits per period, and the limits differ by user. For people who want to keep a running log of AI output, it points to "Scraps," where the limit is far looser.
@@ -142,20 +151,26 @@ Cloudflare sits at the front of delivery (we observed server: cloudflare and cf-
 
 ## Business model
 
-Zenn's revenue structure is built on C2C fees and strategic value to its parent company, not ads.
+Zenn's revenue comes from three places: fees on what writers sell, paid plans for organizations, and sponsorship and advertising sold to companies.
 
 :::fact
 In our own check, we found no conventional ad slots in the service. Monetization for individuals consists of book sales (¥0–5,000) and reader-gifted badges — both C2C transactions where money flows to authors. Separately, "Publication Pro," a paid plan for companies and organizations, launched on January 22, 2024, offering a stats dashboard, review features, and banners tailored to the organization's goals; as of July 22, 2026 more than 100 Publications were on Pro (out of more than 1,800 Publications overall). The operator is Classmethod, an AWS consulting company, which stated in its acquisition press release that Zenn would be run independently from its own tech blog, Developers.IO.
 :::
 
 :::fact
-According to Zenn's FAQ "What are the sales and payout fees?" (checked October 6, 2026), a book sale incurs a payment fee of 3.6% of the price (matching Stripe's fee) and a platform fee of 10% of the amount left after it, and each cash withdrawal request costs ¥350; in the FAQ's example a ¥1,000 book leaves the seller ¥868. According to the official Publication page checked the same day, Publication Pro costs ¥9,980 a month or ¥99,800 a year (first 30 days free), and a new plan above it, "Publication Connect" (¥360,000 for six months, ¥60,000 a month), adds a Q&A box on articles, newsletters to followers, repeat-reader analytics, executive reports and priority speaking slots. Zenn revised its Publication terms so it can offer multiple paid plans, effective October 16, 2026 (announced September 16, 2026).
+Zenn also sells companies ways to reach its readers. According to its official page for businesses (checked December 22, 2026), sponsoring the "Zennfes" article contest starts at ¥400,000, running a hackathon at ¥3 million, a hands-on session or seminar at ¥1 million, and an email ad to registered users at ¥300,000 per mailing. The same page gives its scale as of July 2026: 200,000 registered users, 16 million page views a month and 3.3 million unique users a month. According to the hackathon page, six have been held so far, with more than 690 published projects.
+:::
+
+:::fact
+According to Zenn's FAQ "What are the sales and payout fees?" (checked October 6, 2026), a book sale incurs a payment fee of 3.6% of the price (matching Stripe's fee) and a platform fee of 10% of the amount left after it, and each cash withdrawal request costs ¥350; in the FAQ's example a ¥1,000 book leaves the seller ¥868. According to the official Publication page checked the same day, Publication Pro costs ¥9,980 a month or ¥99,800 a year (first 30 days free), and a new plan above it, "Publication Connect" (¥360,000 for six months, ¥60,000 a month; shown as ¥396,000 and ¥66,000 when checked in December, a difference equal to the 10% consumption tax), adds a Q&A box on articles, newsletters to followers, repeat-reader analytics, executive reports and priority speaking slots. Zenn revised its Publication terms so it can offer multiple paid plans, effective October 16, 2026 (announced September 16, 2026).
 :::
 
 :::guess
-Whether book and badge fees plus Publication Pro revenue cover a platform of this scale is not disclosed; standalone profitability is likely limited. For Classmethod, Zenn is better understood as a brand asset that occupies the center of Japan's engineering community, with spillover value in hiring and awareness. The reason catnose gave for the transfer — the weight of an individual holding C2C money — is precisely the kind of model that only stabilizes under a company, making Zenn a textbook case of an exit strategy for solo developers.
+Whether book and badge fees, paid Publication plans and sponsorship cover a platform of this scale is not disclosed. One hackathon at ¥3 million equals the fees (¥132 each) on more than 20,000 sales of a ¥1,000 book, so the company side presumably weighs more in money terms. For Classmethod, Zenn is also a brand asset that occupies the center of Japan's engineering community, with spillover value in hiring and awareness. The reason catnose gave for the transfer — the weight of an individual holding C2C money — is precisely the kind of model that only stabilizes under a company, making Zenn a textbook case of an exit strategy for solo developers.
 :::
 
 A culture built by one person in four and a half months became sustainable on corporate capital — and still runs on the founder's original values: writing feel, fair compensation, and data you can take with you. Zenn remains one of Japan's rare examples where a solo-dev success and an acquisition success turned out to be the same story.
 
 Correction (September 28, 2026). The first version of this article described Zenn's monetization as consisting only of book sales and reader-gifted badges, which was wrong. Since January 22, 2024, Zenn has offered "Publication Pro," a paid plan for companies and organizations, and we have added it. We also narrowed the statement that "no ads are displayed" to what we could confirm ourselves.
+
+Correction (December 22, 2026). This article described Zenn's revenue structure as "C2C fees and strategic value to its parent company, not ads," which was wrong. Zenn also sells contest sponsorship, hackathons and email ads to companies, and we have added that.
