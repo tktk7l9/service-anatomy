@@ -1,5 +1,6 @@
-# Cloudflare Workers static assets. Workers Assets serve these files before the Worker runs,
-# so the headers() in next.config.ts never reach them. Build output under /_next/static/ has
-# content-hashed names and never changes in place.
-/_next/static/*
+# Cloudflare Workers static assets. These files are served without running the Worker
+# (run_worker_first in wrangler.jsonc), so the headers in src/lib/site-worker.ts never reach them.
+# Build output under /_astro/ has content-hashed names and never changes in place.
+/_astro/*
   Cache-Control: public, max-age=31536000, immutable
+  X-Content-Type-Options: nosniff

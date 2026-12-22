@@ -1,0 +1,2 @@
+# Read by worker.ts at bundle time, not a page.
+image-origins.json

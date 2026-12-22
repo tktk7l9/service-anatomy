@@ -1,40 +1,21 @@
+import js from "@eslint/js";
+import astro from "eslint-plugin-astro";
 import { defineConfig, globalIgnores } from "eslint/config";
-import nextVitals from "eslint-config-next/core-web-vitals";
-import nextTs from "eslint-config-next/typescript";
-import reactPkg from "react/package.json" with { type: "json" };
+import tseslint from "typescript-eslint";
 
-const eslintConfig = defineConfig([
-  ...nextVitals,
-  ...nextTs,
-  // Override default ignores of eslint-config-next.
-  globalIgnores([
-    // OpenNext / wrangler output. Linting it produces hundreds of errors.
-    ".open-next/**",
-    ".wrangler/**",
-    // Default ignores of eslint-config-next:
-    ".next/**",
-    "out/**",
-    "build/**",
-    "next-env.d.ts",
-    "coverage/**",
-  ]),
+export default defineConfig([
+  // Build output of Astro and wrangler, and the coverage report.
+  globalIgnores(["dist/**", ".astro/**", ".wrangler/**", "coverage/**"]),
+  js.configs.recommended,
+  tseslint.configs.recommended,
+  astro.configs.recommended,
   {
-    // eslint-plugin-react's `version: "detect"` calls context.getFilename(),
-    // which ESLint 10 removed. Pin the version from the installed package.
-    settings: { react: { version: reactPkg.version } },
+    // TypeScript already reports undefined names, and knows the browser and Node globals.
+    files: ["**/*.{ts,tsx,astro}"],
+    rules: { "no-undef": "off" },
   },
   {
-    // next/link fetches every linked page as soon as the link is on screen. IntentLink waits for
-    // hover, touch or focus (src/components/intent-link.tsx).
-    files: ["src/**/*.{ts,tsx}"],
-    ignores: ["src/components/intent-link.tsx"],
-    rules: {
-      "no-restricted-imports": [
-        "error",
-        { name: "next/link", message: "Use IntentLink from @/components/intent-link." },
-      ],
-    },
+    files: ["scripts/**/*.mjs"],
+    rules: { "no-undef": "off" },
   },
 ]);
-
-export default eslintConfig;

@@ -63,8 +63,7 @@ export function AffiliateCard({
     ? { rel: "sponsored nofollow" }
     : { target: "_blank", rel: "sponsored nofollow noopener" };
   const pixel = affiliate.impressionUrl ? (
-    // A tracking pixel, not content: next/image would proxy it and break the count.
-    // eslint-disable-next-line @next/next/no-img-element
+    // A tracking pixel, not content: it must load from the network's own server to be counted.
     <img
       className="affiliate-card-pixel"
       src={affiliate.impressionUrl}

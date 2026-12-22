@@ -1,0 +1,21 @@
+---
+import type { InferGetStaticPropsType } from "astro";
+import { ALL_ARTICLES } from "@/engine/articles";
+import { getDictionary } from "@/i18n/dictionaries";
+import SiteLayout from "@/layouts/site.astro";
+import { localizedPaths } from "@/lib/localized-paths";
+import { ArticleView, articleMeta } from "@/views/article";
+
+export function getStaticPaths() {
+  return localizedPaths(ALL_ARTICLES, "slug", (article) => article.slug);
+}
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { locale, item: article } = Astro.props;
+const dict = await getDictionary(locale);
+---
+
+<SiteLayout locale={locale} dict={dict} meta={articleMeta(article, locale)}>
+  <ArticleView article={article} locale={locale} dict={dict} />
+</SiteLayout>

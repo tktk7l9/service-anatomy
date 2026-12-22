@@ -1,20 +1,10 @@
 import { describe, expect, it } from "vitest";
 import { ALL_ARTICLES } from "@/engine/articles";
-import { ALL_COMPARISONS, comparisonBySlug, comparisonsFor, resolveComparison } from "./index";
+import { ALL_COMPARISONS, comparisonsFor, resolveComparison } from "./index";
 
 // ALL_COMPARISONS reads the real content/comparisons.
 
 describe("comparisons/index", () => {
-  it("comparisonBySlug returns undefined for an unknown slug", () => {
-    expect(comparisonBySlug("no-such-comparison")).toBeUndefined();
-  });
-
-  it("comparisonBySlug finds every comparison", () => {
-    for (const comparison of ALL_COMPARISONS) {
-      expect(comparisonBySlug(comparison.slug)).toBe(comparison);
-    }
-  });
-
   it("resolveComparison resolves slugA/slugB to real articles", () => {
     for (const comparison of ALL_COMPARISONS) {
       const resolved = resolveComparison(comparison);

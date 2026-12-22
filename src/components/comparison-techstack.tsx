@@ -1,4 +1,3 @@
-import { IntentLink } from "./intent-link";
 import type { TechDiff } from "@/engine/comparisons/diff";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -14,7 +13,7 @@ function TechList({ label, items, locale }: { label: string; items: TechDiff["sh
         <ul className="tag-list">
           {items.map((ref) => (
             <li key={ref.slug}>
-              <IntentLink href={`/${locale}/tech/${ref.slug}`}>{ref.name}</IntentLink>
+              <a href={`/${locale}/tech/${ref.slug}`}>{ref.name}</a>
             </li>
           ))}
         </ul>

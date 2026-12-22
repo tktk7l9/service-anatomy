@@ -1,0 +1,20 @@
+---
+import type { InferGetStaticPropsType } from "astro";
+import { getDictionary } from "@/i18n/dictionaries";
+import SiteLayout from "@/layouts/site.astro";
+import { localizedPaths } from "@/lib/localized-paths";
+import { DisclosureView, disclosureMeta } from "@/views/disclosure";
+
+export function getStaticPaths() {
+  return localizedPaths();
+}
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { locale } = Astro.props;
+const dict = await getDictionary(locale);
+---
+
+<SiteLayout locale={locale} dict={dict} meta={disclosureMeta(dict)}>
+  <DisclosureView locale={locale} dict={dict} />
+</SiteLayout>

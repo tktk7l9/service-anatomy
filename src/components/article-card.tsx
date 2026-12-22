@@ -1,4 +1,3 @@
-import { IntentLink } from "./intent-link";
 import type { Article } from "@/engine/articles";
 import { hasAffiliate } from "@/engine/articles/disclosure";
 import { formatDate } from "@/engine/format/date";
@@ -26,7 +25,7 @@ export function ArticleCard({
   const Title = headingLevel ? (`h${headingLevel}` as const) : featured ? "h2" : "h3";
 
   return (
-    <IntentLink
+    <a
       href={`/${locale}/articles/${article.slug}`}
       className={featured ? "card card-featured" : "card"}
     >
@@ -46,6 +45,6 @@ export function ArticleCard({
           {frontmatter.service} · {readingTime}
         </p>
       </div>
-    </IntentLink>
+    </a>
   );
 }

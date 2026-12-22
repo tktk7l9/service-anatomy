@@ -1,0 +1,25 @@
+---
+// Header, main and footer around the body of every page except the 404.
+import { Footer } from "@/components/footer";
+import { Header } from "@/components/header";
+import { buildPageHead, type PageMeta } from "@/engine/seo/page-head";
+import type { Locale } from "@/i18n/config";
+import type { Dictionary } from "@/i18n/dictionaries";
+import BaseLayout from "./base.astro";
+
+interface Props {
+  locale: Locale;
+  dict: Dictionary;
+  meta: PageMeta;
+}
+
+const { locale, dict, meta } = Astro.props;
+---
+
+<BaseLayout locale={locale} head={buildPageHead(meta, locale, dict.meta)}>
+  {/* Lets keyboard users jump past the header links (WCAG 2.4.1, SHIG 59). */}
+  <a href="#main" class="skip-link">{dict.nav.skipToContent}</a>
+  <Header locale={locale} path={meta.path} dict={dict} />
+  <main id="main" tabindex="-1" class="container"><slot /></main>
+  <Footer locale={locale} dict={dict} />
+</BaseLayout>

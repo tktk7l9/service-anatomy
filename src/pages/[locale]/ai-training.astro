@@ -1,0 +1,20 @@
+---
+import type { InferGetStaticPropsType } from "astro";
+import { getDictionary } from "@/i18n/dictionaries";
+import SiteLayout from "@/layouts/site.astro";
+import { localizedPaths } from "@/lib/localized-paths";
+import { AiTrainingView, aiTrainingMeta } from "@/views/ai-training";
+
+export function getStaticPaths() {
+  return localizedPaths();
+}
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { locale } = Astro.props;
+const dict = await getDictionary(locale);
+---
+
+<SiteLayout locale={locale} dict={dict} meta={aiTrainingMeta(dict)}>
+  <AiTrainingView locale={locale} dict={dict} />
+</SiteLayout>

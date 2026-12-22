@@ -13,22 +13,24 @@ ja/en 完全バイリンガル。
 
 ## 技術構成
 
-- **Next.js 16**（App Router / TypeScript / CSP は Worker が HTML ごとに nonce を付与）
+- **Astro 7**（TypeScript・全ページ静的生成）。画面の部品は React で書き、ビルド時に HTML へ変換する（ブラウザに React は送らない）
+- **配信**: Cloudflare Workers の静的アセット + 小さな Worker（`worker.ts`: リダイレクト・セキュリティヘッダー・CSP）
 - **コンテンツ**: `content/articles/<slug>/{ja.md, en.md}` — gray-matter frontmatter +
   unified（remark-parse / remark-gfm / remark-directive / remark-rehype / rehype-slug / rehype-stringify）
 - **記事内コンポーネント**: `::scorecard` / `::techstack` ディレクティブ → HTML コメントマーカー →
   純関数分割（split.ts）→ React interleave 描画
 - **i18n**: `[locale]` セグメント + `Localized<T>` 型（翻訳漏れは型エラー）
-- **SEO**: sitemap（hreflang alternates）/ BlogPosting JSON-LD / 記事別動的 OG 画像 / RSS 2.0
-- **デザイン**: プレーン CSS + CSS 変数トークン。Web フォントは欧文セリフ（Newsreader・約2KB）のみ。
-  日本語セリフはシステム明朝（ヒラギノ明朝/游明朝）、本文はシステムフォント
+- **SEO**: sitemap（hreflang alternates）/ BlogPosting JSON-LD / 記事別 OG 画像（ビルド時に生成） / RSS 2.0
+- **デザイン**: プレーン CSS + CSS 変数トークン。Web フォントは Inter Tight（欧文・自己ホスト・約28KB）のみ。
+  日本語と本文はシステムフォント
 
 ## 開発コマンド
 
 ```bash
 npm run dev        # 開発サーバー
-npm run build      # 本番ビルド
-npm run typecheck  # tsc --noEmit
+npm run build      # 本番ビルド（dist/ を作り、最後に scripts/check-dist.mjs で検査）
+npm start          # ビルド結果を Worker 経由で表示（本番と同じヘッダー）
+npm run typecheck  # astro check
 npm test           # vitest
 npm run coverage   # カバレッジ（engine/i18n 100% ゲート）
 ```
@@ -40,9 +42,8 @@ npm run coverage   # カバレッジ（engine/i18n 100% ゲート）
 - 目標: Lighthouse mobile 98+ / desktop 100
 - Mozilla Observatory: **A+（score 125・12/12）** — 2026-10-06 に serviceanatomy.com で実測
   - 経緯: 2026-09-14 B（75）→ ビーコンを HTML から外して B+（80）→ 2026-10-06 A+（125）
-  - `content-security-policy`: Worker の入口（`worker.ts`）が HTML の応答ごとに
-    `script-src` の `'unsafe-inline'` を毎リクエストの nonce に置き換え、インライン `<script>` に
-    同じ nonce を付ける（`src/lib/csp-nonce.ts`）。`'strict-dynamic'` は付けない
-  - `subresource-integrity`: ビーコンはハイドレーション後に追加するので HTML に外部スクリプトが無い。
+  - `content-security-policy`: HTML にインラインのスクリプトとスタイルが無いので、`'unsafe-inline'` も
+    nonce も使わない（`src/lib/csp.ts`）。Astro への移行前は Worker が nonce を付けていた。`'strict-dynamic'` は付けない
+  - `subresource-integrity`: ビーコンはページの読み込み後に追加するので HTML に外部スクリプトが無い。
     **SRI は足さない** — `beacon.min.js` はバージョンの付かない URL を Cloudflare が差し替える運用なので、
     `integrity` を固定すると次の更新でビーコンだけ黙って止まる
