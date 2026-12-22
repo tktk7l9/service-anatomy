@@ -5,7 +5,7 @@ lead: "This site's dissection of Linear opens with the line that people open Jir
 slugA: "jira"
 slugB: "linear"
 publishedAt: "2026-10-07"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-10-07"
 sources:
   - label: "Atlassian: Jira pricing"
@@ -53,6 +53,12 @@ sources:
   - label: "Atlassian: Announces First Quarter Fiscal Year 2027 Results (Business Wire, 2026-11-05)"
     url: "https://www.morningstar.com/news/business-wire/20261105890344/atlassian-announces-first-quarter-fiscal-year-2027-results"
     accessedAt: "2026-12-21"
+  - label: "Atlassian: Usage-based pricing (metered capabilities and start date, checked 2026-12-21)"
+    url: "https://www.atlassian.com/licensing/usage-based-pricing"
+    accessedAt: "2026-12-22"
+  - label: "TechHelp Canada: Atlassian Raises Jira and Confluence Cloud Prices Oct. 13 (prices before and after)"
+    url: "https://techhelp.ca/atlassian-jira-confluence-cloud-prices-oct-13/"
+    accessedAt: "2026-12-22"
 ---
 
 [Jira](/en/articles/jira) and [Linear](/en/articles/linear) are often mentioned side by side as tools for software teams to track issues. Jira launched in 2002 and spread on the flexibility to mirror any organization's process. Linear writes to a local database first and syncs afterwards, and has sold the speed of an action that is finished the moment you click. Putting the two dissections side by side, the difference lies not in the number of features but in what each adapts to the customer and what each asks the customer to adapt to.
@@ -88,14 +94,14 @@ Jira grew by adapting to its customers' processes, and Linear by making customer
 Both sell by the user per month, but they draw the line for the free plan differently and change price with headcount differently.
 
 :::fact
-According to the Jira pricing page (checked 2026-10-07), Free covers up to 10 users with 2 GB of storage and 150 automation steps a month. In the price table embedded in the page, Standard on monthly billing costs $9.05 per user per month for the first 100 users (¥1,240 in yen) and Premium $18.30 (¥2,500), falling in graduated steps as headcount grows, with annual billing saving up to 17%. Enterprise is billed annually through sales. According to Linear's pricing page (checked the same day), Free covers unlimited members, 2 teams and up to 250 issues; Basic costs $10 per user per month billed yearly (5 teams, unlimited issues); Business costs $16 (unlimited teams, private teams and guests, Triage Intelligence, Loops and more); and Enterprise is custom and billed annually only.
+According to the Jira pricing page (checked 2026-10-07), Free covers up to 10 users with 2 GB of storage and 150 automation steps a month. In the price table embedded in the page, Standard on monthly billing costs $9.05 per user per month for the first 100 users (¥1,240 in yen) and Premium $18.30 (¥2,500), raised on October 13 to $9.70 and $19.60, falling in graduated steps as headcount grows, with annual billing saving up to 17%. Enterprise is billed annually through sales. According to Linear's pricing page (checked the same day), Free covers unlimited members, 2 teams and up to 250 issues; Basic costs $10 per user per month billed yearly (5 teams, unlimited issues); Business costs $16 (unlimited teams, private teams and guests, Triage Intelligence, Loops and more); and Enterprise is custom and billed annually only.
 :::
 
 | Item | Jira | Linear |
 | --- | --- | --- |
 | Free plan limits | 10 users, 2 GB storage | Unlimited members, 2 teams, 250 issues |
-| Entry paid plan | Standard, $9.05 per user per month (monthly billing, first 100 users) | Basic, $10 per user per month (billed yearly) |
-| Higher paid plan | Premium, $18.30 per user per month (same basis) | Business, $16 per user per month (billed yearly) |
+| Entry paid plan | Standard, $9.70 per user per month (monthly billing, first 100 users) | Basic, $10 per user per month (billed yearly) |
+| Higher paid plan | Premium, $19.60 per user per month (same basis) | Business, $16 per user per month (billed yearly) |
 | Price by headcount | Per-user price falls in graduated steps | No tiers listed on the pricing page |
 | Top plan | Enterprise (annual, through sales, up to 150 sites) | Enterprise (annual, custom quote) |
 
@@ -116,7 +122,7 @@ According to the Rovo licensing page (checked 2026-10-07), paid Jira plans inclu
 | AI included with seats | Rovo on paid plans (25–150 credits per user per month) | All AI features except Coding sessions and Loops |
 | Unit of usage | Rovo credits (10 per basic interaction) | Prepaid balance in US dollars |
 | Paying for more | $0.01 per credit pay-as-you-go (or prepaid packs) | Tokens at provider rates with no markup; sandbox $0.25 per 20 minutes |
-| Organizations that do not use it | Nothing extra within the seat allowance | No charge unless the balance is funded |
+| Organizations that do not use it | Nothing extra within the seat allowance (beyond it, billed automatically since December 3 unless an administrator turns it off) | No charge unless the balance is funded |
 
 :::guess
 Jira appears to hand a little AI to every user and charge according to how much the whole organization uses, aiming to spread AI as "everyone's tool." Linear carved out only the heavy work of generating code and running jobs automatically and charges close to cost, which can be read as a choice not to mix AI costs into the seat price. The former can be read as absorbing inference costs into the unit price of a credit, and the latter as showing customers the cost as it is.

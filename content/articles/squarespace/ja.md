@@ -6,7 +6,7 @@ lead: "Squarespaceが2026年のスーパーボウルに流したCMは、俳優�
 category: saas
 tags: [website-builder, no-code, e-commerce, small-business, ai, google-cloud, payments, domains]
 publishedAt: "2026-10-07"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.squarespace.com/"
 # Affiliate link placeholder: Squarespace runs an official affiliate program on Impact
@@ -122,6 +122,9 @@ sources:
   - label: "Squarespace Engineering: Did Your AI Harness Change Actually Help? Cases From Squarespace（2026-11-25）"
     url: "https://engineering.squarespace.com/blog/2026/did-your-ai-harness-change-actually-help-cases-from-squarespace"
     accessedAt: "2026-12-21"
+  - label: "Investing.com（Yahoo Finance掲載）: Squarespace layoffs fall mostly on product and engineering（2026-11-02）"
+    url: "https://finance.yahoo.com/technology/articles/exclusive-squarespace-layoffs-fall-mostly-184122592.html"
+    accessedAt: "2026-12-22"
 ---
 
 Squarespaceは、テンプレートを選んでドラッグ&ドロップで直すだけで、ポートフォリオや店のサイトを公開できるサイトビルダーだ。予約、ネットショップ、請求書、メールマーケティングまでを同じ管理画面で扱い、写真家やデザイナー、教室や美容室のような小さな事業者を相手にする。当サイトが解剖した[Wix](/ja/articles/wix)と並ぶ定番の一つだが、Wixが創業半年のBase44を買ってアプリ生成に踏み出したのに対し、Squarespaceはデザインとドメイン、そしてその先のお金の流れを固める方向に進んでいる。
@@ -131,7 +134,7 @@ Squarespaceは、テンプレートを選んでドラッグ&ドロップで直�
 Squarespaceは、Webサイトの作成と公開、ドメインの登録、ネットショップと決済、予約のAcuity Scheduling、メールやSNSのマーケティングをまとめて売る。サイトのプランを契約した人に、ドメイン、Google Workspaceのメール、決済、融資を順に重ねていく作りだ。
 
 :::fact
-公式の会社紹介ページ（2026-10-07時点）によれば、Squarespaceは2003年に創業者Anthony Casalena氏のメリーランド大学の寮の部屋で生まれ、社員は1,760人を超え、ニューヨーク、ダブリン、ポルトガルのアヴェイロに拠点を置く。開設以来、数百万のWebサイトが作られたとする。投資会社Permiraの発表（2024-10-17）によれば、同社のファンドによる買収は総額約72億ドルの全額現金で完了し、Squarespaceはニューヨーク証券取引所の上場を外れた。Casalena氏は持ち株の大半を新しい会社に持ち越して最大級の株主の一人であり続け、CEO兼会長を続ける。AccelとGeneral Atlanticも株主に残った。
+公式の会社紹介ページ（2026-10-07時点）によれば、Squarespaceは2003年に創業者Anthony Casalena氏のメリーランド大学の寮の部屋で生まれ、社員は1,760人を超え（2026年11月に約300人、約19%の削減が報じられた。後述）、ニューヨーク、ダブリン、ポルトガルのアヴェイロに拠点を置く。開設以来、数百万のWebサイトが作られたとする。投資会社Permiraの発表（2024-10-17）によれば、同社のファンドによる買収は総額約72億ドルの全額現金で完了し、Squarespaceはニューヨーク証券取引所の上場を外れた。Casalena氏は持ち株の大半を新しい会社に持ち越して最大級の株主の一人であり続け、CEO兼会長を続ける。AccelとGeneral Atlanticも株主に残った。
 :::
 
 :::fact
@@ -168,6 +171,10 @@ Google Cloudの導入事例ページ（2026-10-07確認）は、Squarespaceが�
 
 :::fact
 Squarespaceのエンジニアリングブログ（2026年11月25日）によれば、同社の開発ではコーディングエージェントにClaude Code（モデルはOpus 5.5とSonnet 5.5）を使っており、コードレビュー用のスキルや読み取り専用の許可リストのような設定の変更が本当に効いたかを、答えのわかる課題で約1週間・約1,200回エージェントを走らせて確かめた。コードレビュー用のスキルは見つけたバグの数を有意には増やさず、スタイルの指摘が4〜5倍に増えた一方、読み取り専用の許可リストは1回あたりの承認の確認を2.5回から1.4回に減らし、費用の中央値を10%下げたという。
+:::
+
+:::fact
+その少し前の2026年11月初め、Squarespaceは人員を減らしている。Investing.comによれば、削減は約1,800人のうち約300人（約19%）で、製品と開発のチームが中心だった。会社は、この再編はAIの基盤への投資を増やす計画に結びついたものではないと説明し、退職する人には最低16週分の基本給と、2027年5月までの医療保険を用意するとした。
 :::
 
 :::guess

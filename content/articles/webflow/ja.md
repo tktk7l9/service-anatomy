@@ -6,7 +6,7 @@ lead: "2024年10月、Webflowはアニメーションライブラリの定番GSA
 category: saas
 tags: [website-builder, no-code, design-tool, cloudflare, hosting]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://webflow.com/"
 # Affiliate link placeholder: the owner must apply to the Webflow Affiliate Program
@@ -111,6 +111,9 @@ sources:
   - label: "Webflow公式ブログ: Webflow Conf 2026の主な発表（2026-09）"
     url: "https://webflow.com/blog/webflow-conf-2026-announcements"
     accessedAt: "2026-12-21"
+  - label: "webhosting.today: Wix and Webflow Layoffs Signal AI Shift（2026-06-01）"
+    url: "https://webhosting.today/2026/06/01/wix-cut-1000-jobs-webflow-cut-140-the-website-builder-market-is-splitting/"
+    accessedAt: "2026-12-22"
 ---
 
 Webflowの編集画面を開くと、パネルに並ぶのはflexbox、grid、margin、paddingといったCSSの言葉だ。コードは書かないが、CSSの考え方からは逃がしてくれない。多くのサイトビルダーが「Webを知らなくても作れる」方向を目指すなかで、Webflowは「Webを知っている人が、手でコードを書かずに作れる」方向に進んだ。その会社がいま、アニメーションライブラリを買って無料にし、Cloudflareの上でアプリまで動かし始めている。
@@ -125,6 +128,10 @@ Webflowは、デザイナーやマーケターがビジュアル操作でWebサ�
 
 :::fact
 2024年6月17日のプレスリリースによれば、それまで2年間President兼COOを務めたLinda TongがCEOに就き、共同創業者のVlad Magdalinは取締役会長を続けながらChief Innovation Officerに移った。同年10月15日のプレスリリースでは、自らを「Website Experience Platform（WXP）」と名乗り直し、AIアシスタントとAI Optimizeを発表するとともに、アニメーションライブラリGSAPの開発元GreenSockの事業を買収した。同じリリースは、同年4月にAIでサイトを訪問者ごとに出し分けるIntellimizeを買収したこと、顧客が30万、認定パートナーが1,300超であることにも触れている。2026年9月のWebflow Conf 2026では、コードベースとマーケティングツールを一つの環境につないでエージェントと画面操作の両方で開発する「Source by Webflow」（限定的な研究プレビュー）や、ブリーフからランディングページと広告を作る「Campaigns」、サイト全体を枝分かれさせて大きな公開を準備する「Releases」、キャンバス上でエージェントの作業を見せる「Agent Presence」など、AIエージェントを前提にした機能を並べた（公式ブログ）。
+:::
+
+:::fact
+この転換は人員の削減も伴った。webhosting.today（2026-06-01）によれば、CEOのLinda Tongは2026年5月27日のブログで、企業のチームに向けた「エージェント時代のWebのマーケティング基盤」へ軸足を移すための再編を発表した。Webflowは人数を公表しておらず、同サイトは約140人、社員の約8%と見積もっている。翌28日には、競合の[Wix](/ja/articles/wix)も約1,000人（約20%）の削減を発表した。
 :::
 
 :::fact

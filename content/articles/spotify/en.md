@@ -6,7 +6,7 @@ lead: "Every agile practitioner has heard of 'the Spotify model.' But Spotify it
 category: media
 tags: [music-streaming, cloud-migration, engineering-culture, subscription, audio]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://open.spotify.com/"
 vendor: "Spotify Technology S.A."
@@ -59,6 +59,9 @@ sources:
   - label: "Spotify official engineering blog: incident report on the April 16, 2025 outage (2025-05-09 — Envoy Proxy at the perimeter)"
     url: "https://engineering.atspotify.com/2025/05/incident-report-spotify-outage-on-april-16-2025"
     accessedAt: "2026-09-28"
+  - label: "Music Business Worldwide: Spotify cuts around 400 jobs (2026-12-09)"
+    url: "https://www.musicbusinessworldwide.com/spotify-cuts-around-400-jobs-approximately-5-of-its-global-workforce/"
+    accessedAt: "2026-12-22"
 ---
 
 Squads, tribes, chapters, guilds — anyone in the agile world knows these four words. Companies everywhere have tried to copy this organizational model as "the Spotify model." But Spotify itself set the framework aside over a decade ago. Behind the legend, what's still actually running is quieter, and operates at a far larger scale.
@@ -104,6 +107,10 @@ Spotify's revenue structure leans almost entirely on Premium subscriptions.
 
 :::fact
 Per its shareholder decks, of €17.19 billion in full-year 2025 revenue, Premium subscriber revenue was €15.35 billion (89.3%), with the Ad-Supported business — including advertising revenue — making up roughly the remaining tenth. At the end of 2025, Premium subscribers stood at 290 million and MAU at 751 million. In Q2 2026, revenue was €4.777 billion, of which Premium was €4.331 billion (90.7%) and Ad-Supported €446 million; at the end of June, Premium subscribers were 300 million and MAU 777 million. In its Q3 2026 results on October 22, 2026, revenue was €5.0 billion (up 16% year over year, 14% in constant currency), gross margin 33.0%, and operating income €672 million.
+:::
+
+:::fact
+About seven weeks after those results, on December 9, 2026, Spotify told employees it was cutting about 400 jobs, roughly 5% of its workforce. According to Music Business Worldwide, co-CEOs Alex Norström and Gustav Söderström wrote in a memo that the company is changing its leadership structure, simplifying how it works and concentrating talent in key cities. It proposes closing its Netherlands office and shrinking its engineering presence in Germany, and about 250 more roles may be affected in 2027, subject to consultation with works councils. It expects charges of €40 million to €45 million in the fourth quarter. Full-time headcount was 7,284 at the end of September.
 :::
 
 :::guess

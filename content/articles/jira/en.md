@@ -1,12 +1,12 @@
 ---
 service: "Jira"
 title: "350,000+ Customers and $6.57 Billion in Revenue at Atlassian, Self-Managed Data Center Ending in March 2029 — Dissecting Jira, Which Keeps One PostgreSQL Database per Tenant, Four Million in All, and Is Layering AI Credits on Top of Seat Pricing"
-description: "Jira, the issue tracker Atlassian launched as its first product in 2002, is stretching from a staple of software teams into a place that holds company-wide work and the work of AI agents. Atlassian's revenue for the fiscal year ended June 2026 was $6.572 billion (up 26%), and fourth-quarter cloud revenue was $1.213 billion (up 31% year over year). The self-managed Data Center edition stopped selling to new customers on March 30, 2026 and becomes read-only on March 28, 2029. Free covers up to 10 users, Standard costs $9.05 per user per month for the first 100 users on monthly billing, and paid plans include 25 to 150 Rovo credits per user per month. Using the official pricing and licensing pages, the earnings release and shareholder letters, the Data Center end-of-life notice, Atlassian's engineering blog, GitHub and this site's own observations, the article dissects a platform that keeps one PostgreSQL database per tenant, about four million in all, the rebuild that moves heavy reads into dedicated services, and pricing that layers usage-based AI charges on top of seats."
+description: "Jira, the issue tracker Atlassian launched as its first product in 2002, is stretching from a staple of software teams into a place that holds company-wide work and the work of AI agents. Atlassian's revenue for the fiscal year ended June 2026 was $6.572 billion (up 26%), and fourth-quarter cloud revenue was $1.213 billion (up 31% year over year). The self-managed Data Center edition stopped selling to new customers on March 30, 2026 and becomes read-only on March 28, 2029. Free covers up to 10 users, Standard costs $9.70 per user per month for the first 100 users on monthly billing (raised from $9.05 in October 2026), and paid plans include 25 to 150 Rovo credits per user per month. Using the official pricing and licensing pages, the earnings release and shareholder letters, the Data Center end-of-life notice, Atlassian's engineering blog, GitHub and this site's own observations, the article dissects a platform that keeps one PostgreSQL database per tenant, about four million in all, the rebuild that moves heavy reads into dedicated services, and pricing that layers usage-based AI charges on top of seats."
 lead: "Jira keeps one database for every customer site. There are about four million of them, spread across 13 AWS regions. Born in 2002, the issue tracker is carrying 24 years of flexibility and a plugin architecture through three switches at once in 2026: ending the edition customers run on their own servers by 2029, moving heavy reads into new services, and layering AI credits on top of the price per user. This article dissects, from public information alone, how those three switches show up in the price list, the technology and the financial results."
 category: dev-tool
 tags: [project-management, saas, b2b, cloud-migration, aws, postgres, ai, mcp]
 publishedAt: "2026-10-07"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.atlassian.com/software/jira"
 # Affiliate link placeholder: no public affiliate or referral program for Jira was found
@@ -110,6 +110,12 @@ sources:
   - label: "Atlassian: Announces First Quarter Fiscal Year 2027 Results (Business Wire, 2026-11-05)"
     url: "https://www.morningstar.com/news/business-wire/20261105890344/atlassian-announces-first-quarter-fiscal-year-2027-results"
     accessedAt: "2026-12-21"
+  - label: "Atlassian: Usage-based pricing (metered capabilities and start date, checked 2026-12-21)"
+    url: "https://www.atlassian.com/licensing/usage-based-pricing"
+    accessedAt: "2026-12-22"
+  - label: "TechHelp Canada: Atlassian Raises Jira and Confluence Cloud Prices Oct. 13 (prices before and after)"
+    url: "https://techhelp.ca/atlassian-jira-confluence-cloud-prices-oct-13/"
+    accessedAt: "2026-12-22"
 ---
 
 Jira is an issue tracker where software teams file issues (tickets), move them through a workflow they define, and keep track of them on boards and backlogs. Atlassian launched it as its first product in 2002, and over 24 years it became a staple of development teams. In this site's dissection of [Linear](/en/articles/linear), Jira is also the first name that comes up as the benchmark for slowness. In 2026, Jira is going through three switches at once: ending its self-managed edition, rebuilding its platform, and pricing AI.
@@ -138,7 +144,7 @@ Jira spread on the flexibility to mirror any organization's process. That same f
 
 - **A design that imposes no single method.** The pricing page (checked 2026-10-07) lists, for every plan, unlimited goals, projects, tasks and forms, custom workflows and custom fields, and backlog, list, board, timeline, calendar and summary views. Where [Linear](/en/articles/linear) imposes fixed forms such as cycles and triage, Jira grew up as a tool that takes each organization's process as it is.
 - **Weight was the price of flexibility.** Atlassian's engineering blog (2025-12-15) says Jira was originally built as a plugin system, so serving a single request required calling many components and outside services, which made performance hard to guarantee. With the move to the new platform, the p99 for the initial load of the Issue Navigator fell from about 4 seconds to about 300 milliseconds, and some large customers saw endpoint p99 drop from about 14.4 seconds to about 486 milliseconds.
-- **AI runs on credits attached to seats.** According to the Rovo licensing page (checked 2026-10-07), paid Jira plans include 25 (Standard), 70 (Premium) or 150 (Enterprise) Rovo credits per user per month, pooled across the organization. A basic AI interaction uses 10 credits. When the allowance runs out and extra usage is off, only new AI actions pause until the next month, while no-cost features such as Rovo Search and summaries keep working. Usage beyond the allowance can be paid for at $0.01 per credit.
+- **AI runs on credits attached to seats.** According to the Rovo licensing page (checked 2026-10-07), paid Jira plans include 25 (Standard), 70 (Premium) or 150 (Enterprise) Rovo credits per user per month, pooled across the organization. A basic AI interaction uses 10 credits. When the allowance runs out and extra usage is off, only new AI actions pause until the next month, while no-cost features such as Rovo Search and summaries keep working. Usage beyond the allowance costs $0.01 per credit, and since December 3, 2026 it is billed automatically unless an administrator has turned it off.
 - **A way in for outside AI.** The official atlassian/atlassian-mcp-server on GitHub (as of 2026-10-07) is a remote MCP server that connects Jira, Confluence, Jira Service Management, Bitbucket and Compass to Claude, ChatGPT, Cursor and other tools. According to the shareholder letter (2026-08-06), monthly active users of the MCP server and the Teamwork Graph CLI more than doubled in the quarter to over one million, and Jira work items and Confluence pages generated via MCP rose nearly fourfold from the prior quarter. The letter also says 98% of MCP users were active in the Jira UI in the same month.
 - **The weak spot is the burden of migration.** With Data Center ending, organizations that have run Jira themselves must move to the cloud by March 2029 or negotiate an exception. The more customization and Marketplace apps an environment has accumulated over the years, the heavier that move is likely to be.
 
@@ -171,6 +177,10 @@ According to the Jira pricing page (checked 2026-10-07, monthly billing), Free c
 :::
 
 :::fact
+The price has moved twice since then. According to TechHelp Canada, list prices for the cloud version rose on October 13, 2026: for the first 100 users, Standard went from $9.05 to $9.70 per user per month and Premium from $18.30 to $19.60. The averages for 300 users that the official pricing page shows by default (checked 2026-12-22) rose as well, from $7.91 to $8.48 for Standard and from $14.54 to $15.56 for Premium, about 7% each. Then, according to Atlassian, usage billing began on December 3 for what exceeds the amounts included with seats: Rovo credits, automation steps, Assets objects, and Bitbucket build minutes and storage, among others. For most organizations paying for extra usage is on by default, and administrators can turn it off or set a limit for each item.
+:::
+
+:::fact
 According to the August 6, 2026 earnings release and shareholder letter, revenue for the fourth quarter of the fiscal year ended June 2026 (April–June) was $1.766 billion (up 28% year over year): Cloud $1.213 billion (up 31%), Data Center $462 million (up 21%), and Marketplace and other $91 million. Full-year revenue was $6.572 billion (up 26%), Subscription ARR $6.606 billion (up 23%) and remaining performance obligations $4.817 billion (up 44%). Full-year GAAP operating income was $10 million (a 0.2% margin); excluding stock-based compensation and other items, non-GAAP operating income was $1.996 billion (30%), and free cash flow was $1.319 billion. Customers with more than $10,000 in Cloud ARR numbered 57,334. The letter attributes cloud growth to seat expansion in Jira and Confluence, and explains the Data Center increase by a higher share of contract value being recognized upfront after the end-of-life announcement, plus pricing. Atlassian's targets for the fiscal year ending June 2027 call for total revenue growth of about 13%, Cloud growth of about 25.5% and a Data Center decline of about 17%, citing among other reasons customer purchases that pulled revenue from fiscal 2027 into fiscal 2026.
 :::
 
@@ -183,7 +193,7 @@ According to the same letter, over 80% of the Fortune 500 use Rovo, and customer
 :::
 
 :::guess
-Jira's pricing appears to be moving toward a model that layers usage-based charges for AI on top of seat-based charges. By giving each seat an allowance of credits, pooling them across the organization and charging only for usage beyond it, Atlassian can leave the price unchanged for customers who use little AI while collecting an amount that matches inference costs from those who use a lot. The shareholder letter's emphasis on the correlation between Rovo use and completed work items, and on 98% of MCP users also using the Jira UI, is presumably meant to show investors that seats will not shrink even as AI creates issues from outside the screen.
+Jira's pricing appears to have moved to a model that layers usage-based charges for AI and automation on top of seat-based charges. By giving each seat an allowance of credits, pooling them across the organization and charging only for usage beyond it, Atlassian can leave the price unchanged for customers who use little AI while collecting an amount that matches inference costs from those who use a lot. The shareholder letter's emphasis on the correlation between Rovo use and completed work items, and on 98% of MCP users also using the Jira UI, is presumably meant to show investors that seats will not shrink even as AI creates issues from outside the screen.
 :::
 
 :::guess

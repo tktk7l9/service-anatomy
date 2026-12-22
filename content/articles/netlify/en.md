@@ -6,7 +6,7 @@ lead: "According to Netlify's official blog (September 22, 2026), in the past mo
 category: dev-tool
 tags: [hosting, jamstack, serverless, edge, ai-agent, deno, aws]
 publishedAt: "2026-10-11"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.netlify.com/"
 # Affiliate link placeholder: Netlify Partners (https://www.netlify.com/partners/, checked 2026-10-11)
@@ -174,6 +174,9 @@ sources:
   - label: "Netlify press release: new AI app-building experience as ARR approaches $130 million (2026-11-18)"
     url: "https://www.netlify.com/press/netlify-unveils-new-ai-app-building-experience-as-annual-recurring-revenue-approaches-130-million"
     accessedAt: "2026-12-21"
+  - label: "Netlify Changelog: Netlify Server: announcing GA date and pricing (2026-12-08)"
+    url: "https://www.netlify.com/changelog/2026-12-08-netlify-server-pricing/"
+    accessedAt: "2026-12-22"
 ---
 
 Netlify is a hosting platform for web applications that takes a connected Git repository, or simply a folder dropped onto it, through build and global delivery. It competes in the same market as [Vercel](/en/articles/vercel), dissected on this site, and its 2020 press release described it as a web development platform "based on Git workflows and the modern JAMstack web architecture it pioneered." The difference is that Vercel owns a framework, Next.js, as its front door, while Netlify has no framework of its own as a front door and has sold the promise that every framework runs the same way. It acquired Gatsby in 2023 but pledged to keep Gatsby open source, and its documentation lists setups for many frameworks, including Next.js, Astro and SvelteKit. Between 2025 and 2026, the company rebuilt its pricing, its execution layer, where source code lives, and who does the building, one after another.
@@ -242,7 +245,7 @@ According to the press release (2025-03-26), more than one million sites generat
 | A new AI app-building experience | November 2026 | over 1 million new projects a week, up to 100,000 sign-ups a day |
 
 :::fact
-In a press release dated November 18, 2026, Netlify said it expects ARR of about $130 million by the end of 2026. The same release describes a new experience, rebuilt on Agent Runners, in which users describe an app, build it with supported AI agents and preview the result. It adds "Netlify Server" for real-time connections and longer-running tasks (more than 10,000 already running, with a server environment for each deploy preview) and "Netlify Connectors," over 150 integrations including Notion, Stripe, Airtable and Linear, and is available to most new users first, with a gradual rollout. Users who describe themselves as "new to AI building" grew more than 400% over the last six months, it says.
+In a press release dated November 18, 2026, Netlify said it expects ARR of about $130 million by the end of 2026. The same release describes a new experience, rebuilt on Agent Runners, in which users describe an app, build it with supported AI agents and preview the result. It adds "Netlify Server" for real-time connections and longer-running tasks (more than 10,000 already running, with a server environment for each deploy preview) and "Netlify Connectors," over 150 integrations including Notion, Stripe, Airtable and Linear, and is available to most new users first, with a gradual rollout. Users who describe themselves as "new to AI building" grew more than 400% over the last six months, it says. A follow-up on December 8 set general availability of Netlify Server for January 7, 2027 and priced it at 3 credits per GB-hour of reserved memory (3 credits an hour for the smallest 1 GB size; an instance stops after five idle minutes and uses nothing while stopped). Accounts created on or after December 16, 2026 are already charged, and older accounts are charged from the date of general availability. Teams on the Free plan are never billed; when their credits run out, their projects pause until the next cycle.
 :::
 
 :::guess

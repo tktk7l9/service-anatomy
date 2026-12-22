@@ -6,7 +6,7 @@ lead: "Netlifyの公式ブログ（2026年9月22日）によれば、直近の1�
 category: dev-tool
 tags: [hosting, jamstack, serverless, edge, ai-agent, deno, aws]
 publishedAt: "2026-10-11"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.netlify.com/"
 # Affiliate link placeholder: Netlify Partners (https://www.netlify.com/partners/, checked 2026-10-11)
@@ -174,6 +174,9 @@ sources:
   - label: "Netlify公式プレスリリース: AIでアプリを作る新しい体験とARR1億3,000万ドル見込み（2026-11-18）"
     url: "https://www.netlify.com/press/netlify-unveils-new-ai-app-building-experience-as-annual-recurring-revenue-approaches-130-million"
     accessedAt: "2026-12-21"
+  - label: "Netlify公式 Changelog: Netlify Server: announcing GA date and pricing（2026-12-08）"
+    url: "https://www.netlify.com/changelog/2026-12-08-netlify-server-pricing/"
+    accessedAt: "2026-12-22"
 ---
 
 Netlifyは、Gitリポジトリをつなぐか、フォルダを放り込むだけで、ビルドから世界への配信までを終わらせるWebアプリのホスティングプラットフォームだ。当サイトが解剖した[Vercel](/ja/articles/vercel)と同じ市場にいて、2020年のプレスリリースでは自らを、Gitのワークフローと、自らが先駆けとなったJamstackの構成に基づく開発のプラットフォームと紹介している。違いは、VercelがNext.jsという自前のフレームワークを入口に持つのに対し、Netlifyは入口になる自前のフレームワークを持たず、どのフレームワークでも同じように動かすことを売りにしてきた点にある。2023年にはGatsbyを買収したが、Gatsbyはオープンソースのまま維持すると表明し、ドキュメントはNext.js、Astro、SvelteKitなど多くのフレームワークの設定を並べる。2025年から2026年にかけて、その会社は料金、実行基盤、ソースコードの置き場所、そして「誰が作るのか」を立て続けに作り直した。
@@ -242,7 +245,7 @@ Netlifyの体験は、「デプロイを考えずに済むこと」を10年か�
 | AIでアプリを作る新しい体験 | 2026年11月 | 週100万件超の新規プロジェクト、1日最大10万件の登録 |
 
 :::fact
-2026年11月18日のプレスリリースによれば、Netlifyは2026年末にARRが約1億3,000万ドルに達する見込みだとした。同じ発表で、作りたいアプリを言葉で説明し、対応するAIエージェントで作って試せる新しい体験を、Agent Runnersの上に作り直したと説明する。リアルタイムの通信や長く動く処理を扱う「Netlify Server」（すでに1万台超が稼働、デプロイのプレビューごとに専用の環境）と、Notion・Stripe・Airtable・Linearなど150を超える連携の「Netlify Connectors」が加わり、多くの新規利用者から順に提供されている。直近6か月で「AIでの開発は初めて」と答える利用者は400%超増えたという。
+2026年11月18日のプレスリリースによれば、Netlifyは2026年末にARRが約1億3,000万ドルに達する見込みだとした。同じ発表で、作りたいアプリを言葉で説明し、対応するAIエージェントで作って試せる新しい体験を、Agent Runnersの上に作り直したと説明する。リアルタイムの通信や長く動く処理を扱う「Netlify Server」（すでに1万台超が稼働、デプロイのプレビューごとに専用の環境）と、Notion・Stripe・Airtable・Linearなど150を超える連携の「Netlify Connectors」が加わり、多くの新規利用者から順に提供されている。直近6か月で「AIでの開発は初めて」と答える利用者は400%超増えたという。続く12月8日の発表では、Netlify Serverの一般提供を2027年1月7日とし、料金を確保したメモリ1GBの1時間あたり3クレジットと決めた（1GBの最小サイズで1時間3クレジット。使われないまま5分たつと止まり、止まっている間は消費しない）。2026年12月16日以降に作ったアカウントにはすでに課金され、それより前のアカウントは一般提供の日から課金される。無料プランでは請求は発生せず、クレジットを使い切ると次の月までプロジェクトが止まる。
 :::
 
 :::guess

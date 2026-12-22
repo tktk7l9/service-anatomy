@@ -6,7 +6,7 @@ lead: "What Signal can hand a court subpoena is an account registration date and
 category: consumer-app
 tags: [messaging, encryption, privacy, nonprofit, open-source]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://signal.org/"
 vendor: "Signal Technology Foundation"
@@ -69,6 +69,18 @@ sources:
   - label: "Signal official blog (post index: 2026 posts on pinned messages, Automatic Key Verification and more)"
     url: "https://signal.org/blog/"
     accessedAt: "2026-12-21"
+  - label: "TechCrunch: Signal introduces free and paid backup plans for your chats (2025-09-08)"
+    url: "https://techcrunch.com/2025/09/08/signal-introduces-free-and-paid-backup-plans-for-your-chats"
+    accessedAt: "2026-12-22"
+  - label: "CyberInsider: Signal vows to leave European market if Chat Control becomes law"
+    url: "https://cyberinsider.com/signal-vows-to-leave-european-market-if-chat-control-becomes-law/"
+    accessedAt: "2026-12-22"
+  - label: "Wikipedia: Chat Control (votes in 2026 and Regulation 2026/1881)"
+    url: "https://en.wikipedia.org/wiki/Chat_Control"
+    accessedAt: "2026-12-22"
+  - label: "Patrick Breyer: Chat Control 2.0 Talks End Without Deal (2026-12-09, blog of a former MEP opposed to the bill)"
+    url: "https://www.patrick-breyer.de/en/chat-control-2-0-talks-end-without-deal-eu-member-states-block-child-protection-law/"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -82,6 +94,8 @@ Signal's official government-requests page publishes the subpoenas and search wa
 :::pull
 Not "won't hand it over" — "doesn't have it." That a subpoena response shrinks to two dates is not a policy; it is a consequence of the architecture.
 :::
+
+Correction (December 22, 2026). Earlier versions said Signal had no paid tier, which was wrong. A paid backup at $1.99 a month, which also keeps photos and videos, began in September 2025.
 
 Correction (September 28, 2026). The first version presented the storage, server, bandwidth, SMS and labor figures as the breakdown of "roughly $50 million a year by 2025," which was wrong. The blog's breakdown is annual cost as of 2023, and roughly $50 million is the projection for 2025 (the breakdown does not add up to $50 million). We also removed a comparison with other companies' headcount that we could not source.
 
@@ -114,14 +128,28 @@ Being among the first major messengers to move to post-quantum cryptography sugg
 
 ## Business model
 
-Signal's revenue model is donations. No ads, no data sales, no paid tier.
+Signal lives mainly on donations. It has no ads and sells no data. Its only paid feature is extra backup storage, introduced in September 2025.
 
 :::fact
 The official blog (November 2023) published a full cost breakdown, projecting roughly $50 million a year by 2025. In the 2023 breakdown, SMS verification alone runs about $6 million a year — far exceeding storage ($1.3M) or bandwidth ($2.8M). The organization runs on about 50 full-time staff, with labor costs around $19 million a year (both as of 2023).
 :::
 
+:::fact
+In September 2025 Signal released its first paid feature. According to TechCrunch, it is a backup encrypted with a 64-character key made on the device before it is stored. The free tier keeps text (up to 100MB) and the last 45 days of photos and videos; for $1.99 a month, up to 100GB of all photos and videos can be kept. Signal says it charges in order to cover the cost of storage.
+:::
+
 :::guess
 Publishing the entire cost structure is itself, arguably, the sales activity of a donation model. Having rejected surveillance advertising, transparency is the only lever left for creating a reason to pay — the offered exchange is "we don't monetize your data; in return you get to see our books." Whether $50 million a year can be sustained on donations is an open question, though: bandwidth and verification costs scale with users, meaning growth itself becomes a financial risk — a tension peculiar to nonprofit infrastructure.
+:::
+
+## When the law asks it to have
+
+:::fact
+In the EU, debate continues over what is commonly called "Chat Control," proposals to have messages scanned in order to find images of child sexual abuse. According to CyberInsider, Signal has said it will leave the European market if a law forces encrypted conversations to be scanned. According to Wikipedia's account of 2026, the temporary rule that lets providers scan voluntarily lapsed on April 3, returned in July as a new regulation (2026/1881), and runs until April 3, 2028. Negotiations on a permanent law ended without agreement on the night of December 8, 2026, according to the blog of Patrick Breyer, a former member of the European Parliament who opposes it, and may resume in 2027.
+:::
+
+:::guess
+For Signal this debate appears to be less about price or features than about whether the product can exist. "We cannot hand it over because we do not have it" stops working the moment the law requires having it. The declaration that it would leave reads less as a threat than as the only answer left to an organization that decided first that it would not change the design.
 :::
 
 If our X vs. Bluesky comparison framed "transparency you can view" against "transparency you can exit," Signal's answer is a third kind: there is nothing to view in the first place. Pare the data down until a subpoena yields two dates, publish the books in full, move the cryptography ahead of the quantum era. Thorough not-having is the hardest form a promise can take — trust proven by architecture.

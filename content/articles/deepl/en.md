@@ -6,7 +6,7 @@ lead: "DeepL once spread across the world on word of mouth alone — 'more natur
 category: ai-tool
 tags: [translation, ai, llm, nvidia, b2b]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.deepl.com/ja/translator"
 vendor: "DeepL SE"
@@ -83,13 +83,19 @@ sources:
   - label: "DeepL company profile (official PDF — the Linguee origin story; original 404s, archived via Wayback Machine 2022)"
     url: "https://web.archive.org/web/20220720053339/https://static.deepl.com/files/press/companyProfile_JA.pdf"
     accessedAt: "2026-07-22"
+  - label: "Techzine: DeepL is laying off a quarter of its workforce (2026-05-07)"
+    url: "https://www.techzine.com/news/applications/141136/deepl-is-laying-off-a-quarter-of-its-workforce/"
+    accessedAt: "2026-12-22"
+  - label: "DeepL: Press releases (July to December 2026, including voice translation and the TaskUs partnership)"
+    url: "https://www.deepl.com/en/press-release"
+    accessedAt: "2026-12-22"
 ---
 
 In 2017, a small company in Cologne released a translation service that spread worldwide without an ad budget — purely on the phrase "more natural than Google." A few years later, generative AI began translating as a side effect, and DeepL's position flipped from challenger to defender. We dissect its "specialist fortress" strategy — distinct both from translation-UX reinventors like [Nani Translation](/en/articles/nani-translation) and from the general-purpose LLMs.
 
 ## What the service is
 
-DeepL is a neural machine translation service. Beyond the web and app translator, it offers Pro for businesses, an API for developers, and DeepL Write for editing prose.
+DeepL is a neural machine translation service. Beyond the web and app translator, it offers Pro for businesses, an API for developers, DeepL Write for editing prose, and DeepL Voice for translating meetings and face-to-face conversations.
 
 :::fact
 The company's predecessor is Linguee, a bilingual concordance search engine founded in Cologne in 2009; DeepL Translator launched in August 2017 on top of that parallel-text data asset. As of an AWS-hosted event in 2023, DeepL had over 500,000 paid users and 20,000+ registered companies. In May 2024 it raised $300 million at a $2 billion valuation, and its official July 2024 announcement stated its customer base exceeds 100,000 organizations, including half of the Fortune 500. Its official February 2026 press release puts the figure at over 200,000 business customers across 228 markets.
@@ -128,6 +134,10 @@ DeepL's revenue follows classic freemium — the free translator is the funnel i
 
 :::fact
 The Pro plan sells not just higher limits but explicit data handling: texts are deleted after translation. The May 2024 funding announcement framed the raise around global demand for AI language solutions and a focus on B2B growth.
+:::
+
+:::fact
+2026 was also the year DeepL shrank its staff while shifting toward voice. According to Techzine (2026-05-07), it announced it would cut 250 of its more than 1,000 employees, about a quarter. Founder and CEO Jarek Kutylowski described this as a deliberate reorganization rather than an emergency measure, saying that "the right time to make a move like this is before you have to." According to official press releases, voice-to-voice translation became generally available in more than 30 languages in September, and November brought Aure, a voice model that carries over a speaker's tone, followed by Aure v2, which halves the delay. DeepL says voice usage grew more than eightfold in a year. On December 10 it announced a partnership with TaskUs, a major customer-support outsourcer.
 :::
 
 :::guess

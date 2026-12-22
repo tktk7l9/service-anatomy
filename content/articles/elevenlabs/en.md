@@ -6,7 +6,7 @@ lead: "The API price list reads $0.04 per 1,000 characters and about 100ms. The 
 category: ai-tool
 tags: [ai-voice, text-to-speech, api, voice-agents, creator-economy]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://elevenlabs.io/"
 # Affiliate link placeholder: the owner must sign up for the ElevenLabs affiliate program
@@ -144,6 +144,9 @@ sources:
   - label: "ElevenLabs official: Terms of Service (non-EEA; contracting entity Eleven Labs Inc.)"
     url: "https://elevenlabs.io/terms-of-use"
     accessedAt: "2026-09-28"
+  - label: "Music Business Worldwide: ElevenLabs in early talks to raise at $33B valuation (2026-11-26)"
+    url: "https://www.musicbusinessworldwide.com/elevenlabs-in-early-talks-to-raise-at-33b-valuation-more-than-six-times-that-of-ai-music-rival-suno-report/"
+    accessedAt: "2026-12-22"
 ---
 
 For a long time, synthetic speech meant a voice that sounded plausible but unmistakably machine-made. ElevenLabs shipped voices that carry emotional inflection, at a price where a developer can use them with a single API call. Today, everything from an individual's YouTube narration to a large company's phone line is speaking in voices from the same company.
@@ -160,6 +163,10 @@ According to Wikipedia, ElevenLabs was founded in 2022 by two Poles: Piotr Dąbk
 The official Series D announcement said the company closed 2025 with "over $330 million in ARR." An official blog post on May 5, 2026 put year-end 2025 ARR at $350 million and announced that ARR passed $500 million within the first four months of 2026. The same post says the company has 530 people across more than 50 countries, and that growth was driven by enterprises deploying voice agents in customer support, sales, hiring, and more. The post covers the third close of the Series D, and new investors include institutions such as BlackRock, corporates such as NVIDIA, Santander, and Deutsche Telekom, and actors including Jamie Foxx. The Series D announcement names customers including Deutsche Telekom, Revolut, Meta, Epic Games, Duolingo, and NVIDIA.
 
 An official blog post on September 30, 2026 announced a $300 million employee tender offer, led by Wellington and T. Rowe Price, that values ElevenLabs at $22 billion, double the Series D valuation from February. The same post says enterprise now accounts for 55% of revenue, its agents handle more than 15 million conversations a week (three times February's level), and headcount has passed 800.
+:::
+
+:::fact
+Two months later, talk of the next round was reported. According to Music Business Worldwide, citing a Bloomberg report of November 25, 2026, ElevenLabs is in early talks to raise money at a $33 billion valuation, with the round planned to start in the first quarter of 2027. Annual recurring revenue is said to have reached $700 million, up from $600 million in September. The company declined to comment, and no terms have been settled.
 :::
 
 :::pull

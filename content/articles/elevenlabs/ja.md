@@ -6,7 +6,7 @@ lead: "APIの料金表には「1,000文字あたり0.04ドル」「約100ミリ�
 category: ai-tool
 tags: [ai-voice, text-to-speech, api, voice-agents, creator-economy]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://elevenlabs.io/"
 # Affiliate link placeholder: the owner must sign up for the ElevenLabs affiliate program
@@ -144,6 +144,9 @@ sources:
   - label: "ElevenLabs公式: 利用規約（EEA域外・契約主体 Eleven Labs Inc.）"
     url: "https://elevenlabs.io/terms-of-use"
     accessedAt: "2026-09-28"
+  - label: "Music Business Worldwide: ElevenLabs in early talks to raise at $33B valuation（2026-11-26）"
+    url: "https://www.musicbusinessworldwide.com/elevenlabs-in-early-talks-to-raise-at-33b-valuation-more-than-six-times-that-of-ai-music-rival-suno-report/"
+    accessedAt: "2026-12-22"
 ---
 
 合成音声は長いあいだ「それっぽいが機械の声」だった。ElevenLabsはそこへ、感情の抑揚まで乗る声を、開発者が1行のAPI呼び出しで使える値段で出した。いまでは個人のYouTube動画のナレーションから、大企業の電話窓口までが同じ会社の声で話している。
@@ -160,6 +163,10 @@ Wikipediaによれば、ElevenLabsは2022年に、元Googleのエンジニアだ
 シリーズDの公式発表は、2025年を「3億3,000万ドル超のARR」で終えたと書いた。2026年5月5日の公式ブログは2025年末のARRを3億5,000万ドルとし、2026年の最初の4か月でARR5億ドルを超えたと発表している。同じ記事によれば、従業員は50か国以上に530人で、成長を牽引したのはカスタマーサポート・営業・採用などに音声エージェントを導入する企業だという。この記事はシリーズDの3回目のクローズにあたり、投資家にはBlackRockなどの機関投資家のほか、NVIDIA・Santander・Deutsche Telekomといった事業会社、俳優のジェイミー・フォックスらが加わった。シリーズDの発表は顧客として、Deutsche Telekom・Revolut・Meta・Epic Games・Duolingo・NVIDIAなどの名前を挙げている。
 
 2026年9月30日の公式ブログは、WellingtonとT. Rowe Priceが主導した3億ドルの従業員向けテンダーオファー（株式の売却機会）を完了し、評価額が2月のシリーズDの2倍にあたる220億ドルになったと発表した。同じ記事によれば、売上に占めるエンタープライズの比率は55%、音声エージェントの週あたり会話数は2月の3倍の1,500万件超、従業員は800人超に増えている。
+:::
+
+:::fact
+その2か月後には、次の調達の話が報じられた。Music Business WorldwideがBloombergの報道（2026年11月25日）として伝えたところでは、ElevenLabsは評価額330億ドルでの資金調達に向けた初期の協議をしていて、2027年の第1四半期に始める計画だという。ARRは9月の6億ドルから7億ドルに達したとされる。同社はコメントを控えていて、条件が決まったわけではない。
 :::
 
 :::pull

@@ -6,7 +6,7 @@ lead: "In October 2024, Webflow bought GSAP, the go-to JavaScript animation libr
 category: saas
 tags: [website-builder, no-code, design-tool, cloudflare, hosting]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://webflow.com/"
 # Affiliate link placeholder: the owner must apply to the Webflow Affiliate Program
@@ -111,6 +111,9 @@ sources:
   - label: "Webflow official blog: The biggest announcements from Webflow Conf 2026 (2026-09)"
     url: "https://webflow.com/blog/webflow-conf-2026-announcements"
     accessedAt: "2026-12-21"
+  - label: "webhosting.today: Wix and Webflow Layoffs Signal AI Shift (2026-06-01)"
+    url: "https://webhosting.today/2026/06/01/wix-cut-1000-jobs-webflow-cut-140-the-website-builder-market-is-splitting/"
+    accessedAt: "2026-12-22"
 ---
 
 Open the Webflow editor and the panels speak CSS: flexbox, grid, margin, padding. You don't write code, but you don't get to escape how CSS thinks, either. While many site builders aim for "build a site without knowing the web," Webflow went the other way: "build a site without hand-writing code, if you already know the web." Now that company is buying an animation library to give it away, and running apps on Cloudflare.
@@ -125,6 +128,10 @@ According to its official site, Webflow was founded in 2013 and has raised $335 
 
 :::fact
 A June 17, 2024 press release says Linda Tong, President and COO for the previous two years, became CEO, while co-founder Vlad Magdalin stayed on as Chair of the Board and took a new role as Chief Innovation Officer. An October 15, 2024 release rebranded Webflow as a "Website Experience Platform (WXP)," launched an AI Assistant and AI Optimize, and announced the acquisition of the GreenSock business, the company behind the GSAP animation library. The same release notes that Webflow had acquired Intellimize, which uses AI to personalize sites for each visitor, that April, and that it counts 300,000 customers and more than 1,300 Certified Partners. At Webflow Conf 2026 in September, it announced a slate of agent-oriented features (official blog): "Source by Webflow," which connects a codebase and martech stack in one environment for agentic and visual development (in limited research preview); "Campaigns," which builds landing pages and ads from a brief; "Releases," which branches an entire site to stage large launches; and "Agent Presence," which shows agents working live on the canvas.
+:::
+
+:::fact
+The shift came with job cuts. According to webhosting.today (2026-06-01), CEO Linda Tong announced a restructuring in a blog post on May 27, 2026, to refocus on an "agentic web marketing platform" for enterprise teams. Webflow did not disclose how many people were affected; the site estimates about 140, or roughly 8% of staff. The next day its competitor [Wix](/en/articles/wix) announced cuts of about 1,000 people (about 20%).
 :::
 
 :::fact
