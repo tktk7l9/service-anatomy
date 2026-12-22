@@ -108,6 +108,12 @@ sources:
   - label: "Money Forward: JIIMA certification for digital seamless software (2026-12-03, Japanese)"
     url: "https://corp.moneyforward.com/news/release/service/20261203-mf-press-1/"
     accessedAt: "2026-12-22"
+  - label: "Money Forward: leak of personal information through unauthorized access to the outside service KARTE (2026-11-20, updated 11-30, in Japanese)"
+    url: "https://corp.moneyforward.com/news/info/corp/20261120-mf-press-1/"
+    accessedAt: "2026-12-22"
+  - label: "Money Forward: possible leak through a vendor of Notion (2026-11-19, in Japanese)"
+    url: "https://corp.moneyforward.com/news/info/corp/20261119-mf-press-2/"
+    accessedAt: "2026-12-22"
 ---
 
 In Money Forward Cloud's earnings materials, sole proprietors always sit on a small line: ¥3.12B of a ¥47.67B SaaS ARR at the end of May 2026, the latest breakdown available. Yet by headcount of paying customers, they are a block as large as the corporate one. In December 2026, the price for those sole proprietors was reset. We read what Money Forward — long known for its household-budget app — adjusted through the price of its tax-filing software.
@@ -154,6 +160,20 @@ According to the company's announcement on PR TIMES (2026-03-26), the Cloud Acco
 
 :::guess
 The operations are narrowed to reading and writing the books. Compared with [freee](/en/articles/freee), whose official MCP server exposes operations across 12 APIs, Money Forward appears to have opened up the core of accounting — journal entries and trial balances — first. The support page also points to the guide on feature differences between plans, which reads as keeping what MCP can do within the scope of the subscribed plan. The approach seems to be a thin MCP layer in front of the existing API of a Rails app more than ten years old. That said, the page states that OAuth bypasses Cloud Accounting's member permissions, so the permission model is not simply the same as in the existing screens.
+:::
+
+## Leaks that kept happening outside the core
+
+:::fact
+In autumn 2026, Money Forward announced one leak after another through outside services it uses. According to its November 20 announcement (updated on the 30th), KARTE, a tool for interacting with visitors on websites, was accessed without authorization, and 62,394 identifiers that its systems assign to users, 625 entries giving the prefecture where a company is located, and employees' names and email addresses, among other data, leaked. At the group company Money Forward X, 19,648 email addresses of Mikatano users were included. The day before, on the 19th, it had also announced that the names or email addresses of 4,797 customers, business contacts and others may have leaked through unauthorized access to a vendor behind [Notion](/en/articles/notion) AI, which it uses internally.
+:::
+
+:::fact
+Both announcements say there was no unauthorized access to the services themselves, such as Money Forward Cloud, and that passwords, credit cards and bank account details are not included. Those whose contact details are known are being told individually by email.
+:::
+
+:::guess
+However well the core that holds accounting and payroll data is protected, information handed to tools for improving a website or keeping internal records depends on how well those tools are protected. For companies choosing a cloud accounting service, what is passed to which outside services appears to have become worth checking alongside the safety of the core.
 :::
 
 ## Business Model

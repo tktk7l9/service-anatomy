@@ -147,6 +147,12 @@ sources:
   - label: "Music Business Worldwide: ElevenLabs in early talks to raise at $33B valuation（2026-11-26）"
     url: "https://www.musicbusinessworldwide.com/elevenlabs-in-early-talks-to-raise-at-33b-valuation-more-than-six-times-that-of-ai-music-rival-suno-report/"
     accessedAt: "2026-12-22"
+  - label: "Sifted: ElevenLabs hit with fresh lawsuit over use of voices（2026-05-13）"
+    url: "https://sifted.eu/articles/elevenlabs-lawsuit-2026"
+    accessedAt: "2026-12-22"
+  - label: "OpenClassActions: Nine Tech Companies Sued Over AI Voice Training Under Illinois BIPA（2026）"
+    url: "https://openclassactions.com/news/ai/voice-ai-bipa-lawsuits-tech-companies-illinois-2026.php"
+    accessedAt: "2026-12-22"
 ---
 
 合成音声は長いあいだ「それっぽいが機械の声」だった。ElevenLabsはそこへ、感情の抑揚まで乗る声を、開発者が1行のAPI呼び出しで使える値段で出した。いまでは個人のYouTube動画のナレーションから、大企業の電話窓口までが同じ会社の声で話している。
@@ -203,6 +209,16 @@ Google Cloudの公式発表（2026年2月26日）によれば、両社は複数�
 
 :::guess
 SDKをFernで自動生成し、llms.txtとMarkdown応答とMCPサーバーを用意する——これらはどれも「APIの仕様を1つの正本に置き、そこから人間向け・AI向けの入口を機械的に作る」方向を向いている。モデルと製品の数が増え続ける会社にとって、SDKやドキュメントを手で追いかけないための設計と推測される。開発者がAIのコーディングエージェント越しにAPIを触るのが当たり前になりつつある今、エージェントが読みやすい入口を持つこと自体が導入の速さにつながっているとみられる。
+:::
+
+## 声は誰のものか、法廷へ
+
+:::fact
+2026年5月、ジャーナリストと声優の7人が、声の録音を同意なくモデルの学習に使われたとして、ElevenLabsをイリノイ州北部地区の連邦地裁に訴えた。Siftedによれば、声の扱いをめぐって同社が訴えられるのは2件目になる。OpenClassActionsによれば、同じ週に、Microsoft、NVIDIA、Meta、Adobe、Amazon、Google、Apple、Samsungも同じ裁判所に訴えられた。根拠は、顔や声の特徴を集める前に書面での同意を求めるイリノイ州の生体情報の保護法（BIPA）などだ。ElevenLabsは、裁判所に管轄がないことも含めて訴えの却下を求めていて、10月半ばまでに確認できた範囲では、判断は出ていない。
+:::
+
+:::guess
+ElevenLabsは、マーケットで声の持ち主に報酬を払う仕組みを売りにしてきた。争われているのはその手前、モデルを育てる段階で使った声の扱いである。声の持ち主への支払いを入口まで広げるかどうかが、この業界の次の論点になるとみられる。
 :::
 
 ## ビジネスモデル

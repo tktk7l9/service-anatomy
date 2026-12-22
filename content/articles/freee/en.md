@@ -107,6 +107,9 @@ sources:
   - label: "freee Help Center: qualified electronic books (updated 2026-11-26, Japanese)"
     url: "https://support.freee.co.jp/hc/ja/articles/11680857183897"
     accessedAt: "2026-12-22"
+  - label: "freee: possible leak of freee Mastercard customer information through the email delivery service used by the card issuer Life Card (2026-10-29, in Japanese)"
+    url: "https://corp.freee.co.jp/news/20261029freee_announcement.html"
+    accessedAt: "2026-12-22"
 ---
 
 freee grew up alongside Japan's tax-filing season. In 2026, the same company wrote "a SaaS chosen by AI" into the headings of its investor materials. From a tool where people keep their books on screen, to the "system of record" that AI agents write into on their behalf: the flagship of Japanese cloud accounting is trying to rewrite its own role.
@@ -157,6 +160,10 @@ According to the official GitHub repository, freee-mcp is open source under Apac
 
 :::guess
 Keeping a 14-year-old Rails monolith and laying MCP over it as a thin new layer looks like a rational choice. The logic that keeps the books consistent stays behind the existing APIs, and all the AI gets is validated API calls. Handing over only the references needed via Agent Skills also appears to match the "high token efficiency" the growth document lists as a goal. The design seems to let AI work inside the fence of existing business rules rather than write to the ledger freely.
+:::
+
+:::fact
+On October 29, 2026, freee announced that some information on users of its affiliated card, the freee Mastercard, may have leaked. The email delivery service used by the card's issuer, Life Card, had been accessed without authorization, and no leak from systems or services run by freee has been confirmed. The freee Card Unlimited for companies is not affected. As of the announcement, which items leaked and how many were still under investigation, and Life Card is to contact those affected.
 :::
 
 ## Business model

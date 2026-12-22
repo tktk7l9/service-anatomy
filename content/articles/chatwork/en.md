@@ -100,6 +100,9 @@ sources:
   - label: "Chatwork official account (X): emergency maintenance completed (2026-10-22, Japanese)"
     url: "https://x.com/chatwork_ja/status/2112931039748477350"
     accessedAt: "2026-12-22"
+  - label: "kubell Storage: possible leak of user information at Secure SAMBA (2026-11-20, updated 12-02, in Japanese)"
+    url: "https://www.kubell-storage.com/news/2026/11/samba.html"
+    accessedAt: "2026-12-22"
 ---
 
 Chatwork is a Japanese business chat built to move work communication from email to chat. Group chats, tasks, files and video calls share one screen, and you can talk with people outside your company. Like [Cybozu kintone](/en/articles/cybozu-kintone) and [SmartHR](/en/articles/smarthr), it has worked its way into the middle of small and medium-sized businesses' daily work, yet in 2024 its operator took the word Chatwork out of its company name. The chat is now both a product and a window for taking on work.
@@ -150,6 +153,10 @@ That PHP is still in place also showed in October 2026. According to posts by Ch
 
 :::guess
 Chatwork's platform appears to have evolved by not discarding the PHP monolith all at once: the parts that need volume and reliability, such as messaging, moved to Scala and Kafka first, and in 2026 the rest is being carved up inside a Go GraphQL boundary. PHP, Scala and Go sitting side by side reads as the strata of each migration stage left in place. Keeping domains "parked" inside the Facade API until the microservice operating setup is ready is presumably a choice that prioritizes not adding operational load, much like the 2020 decision to use a single cluster so that a small SRE team could support many applications.
+:::
+
+:::fact
+Another service the group has added had an accident in November 2026. According to kubell Storage, a management page of Secure SAMBA, its file sharing service for companies, could be viewed from outside, and it displayed users' IDs, passwords and folder names. The setting was fixed on November 20, and every customer's password was reset. A follow-up on December 2 found that whoever had obtained the information in October had tried to connect with the credentials of 340 people at 180 companies. No successful sign-ins or changes to files have been confirmed. The announcement does not mention Chatwork.
 :::
 
 ## Business model

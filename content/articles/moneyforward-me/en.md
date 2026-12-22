@@ -6,7 +6,7 @@ lead: "On December 7, 2022, Money Forward ME cut the number of financial service
 category: consumer-app
 tags: [personal-finance, fintech, subscription, ruby-on-rails, flutter, mcp]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://moneyforward.com/me"
 # Affiliate link placeholder: as of 2026-10-01 no public page confirms which ASP
@@ -148,6 +148,9 @@ sources:
   - label: "logmi Finance: Money Forward results briefing for Q3 FY ending November 2026 (2026-10-15, Japanese)"
     url: "https://finance.logmi.jp/articles/385932"
     accessedAt: "2026-12-21"
+  - label: "Money Forward: leak of personal information through unauthorized access to the outside service KARTE (2026-11-20, updated 11-30, in Japanese)"
+    url: "https://corp.moneyforward.com/news/info/corp/20261120-mf-press-1/"
+    accessedAt: "2026-12-22"
 ---
 
 In Money Forward's earnings materials, the budgeting app appears as the Home segment. Of the company's ¥47.67 billion in SaaS ARR, Home's premium subscriptions account for ¥4.02 billion. The product that became the company's face now makes up less than a tenth of its revenue. Even so, users have passed 18.3 million and paying users have passed 673,000, and both keep growing. How much to give away for free: the history of where that line has been drawn is the business of this app.
@@ -207,6 +210,10 @@ The announcement does not mention an SDK or protocol, but OpenAI's developer doc
 
 :::fact
 According to a notice on the official support site, unauthorized access to the source-code hosting service GitHub was disclosed on May 1, 2026, and Money Forward ME's bank account linking was temporarily suspended. Linking resumed institution by institution from May 12, 2026, and all banks were reconnected at 10:50 on June 5, 2026. According to Money Forward, Inc.'s fourth report (2026-06-23), the leak of personal information was limited to what was contained in repositories on GitHub. On top of what the first report disclosed (according to the support site, cardholder names and the last four card digits of 370 business cards issued by a group company), the detailed review found possible leaks of names (100) or email addresses (24) of 124 customers, information on 28 business partners, information on 2,300 employees including former employees, and identifiers for 60,449 customers that cannot identify an individual on their own. The company says there was no unauthorized access to the production database that stores customer information and no leak from the production environment. According to the earnings presentation, countermeasures include stricter management of GitHub authentication, a real-time monitoring setup for development environments, and stronger automatic detection of secrets committed to repositories.
+:::
+
+:::fact
+On November 20, 2026, the company announced that 62,394 identifiers its systems assign to users, among other data, had leaked through unauthorized access to KARTE, an outside tool it used on some web services (the count is from the November 30 update). It says there was no unauthorized access to the production environment of Money Forward ME, and that passwords, credit cards and bank account details had not been passed to KARTE.
 :::
 
 ## Business model
