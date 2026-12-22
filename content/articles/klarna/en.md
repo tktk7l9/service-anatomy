@@ -49,6 +49,9 @@ sources:
   - label: "Quartz: Sweden designates Klarna a systemically important bank (2026-12-18)"
     url: "https://qz.com/sweden-klarna-systemically-important-bank-regulation-121826"
     accessedAt: "2026-12-22"
+  - label: "Crowdfund Insider: Klarna agrees to $16M settlement over FTC buyer protection claims (2026-12-17)"
+    url: "https://www.crowdfundinsider.com/2026/12/330385-bnpl-fintech-klarna-agrees-to-16m-settlement-over-ftc-buyer-protection-claims/"
+    accessedAt: "2026-12-22"
 ---
 
 AI could do the work of 700 employees — that's what the company proudly announced. A little over a year later, the same CEO admitted the company "went too far" and quality suffered, and called human operators back. While most companies only ever publicize their AI adoption wins, Klarna has kept exposing real measured data to the world, failures included.
@@ -84,6 +87,10 @@ Correction (September 28, 2026). The first version described the rehired human o
 
 :::fact
 Per Klarna's official press release (February 2024) and OpenAI's own official page, the AI assistant was built through a partnership with OpenAI, supporting 23 markets in over 35 languages, operating 24/7. In its first month it handled 2.3 million conversations (two-thirds of all customer service chats), reported as equivalent to the full-time work of 700 employees, with an estimated $40 million profit improvement projected for full-year 2024.
+:::
+
+:::fact
+How Klarna describes its purchase protection became an issue in the United States. According to Crowdfund Insider (December 17, 2026), the Federal Trade Commission announced a proposed settlement on December 15 under which Klarna pays $16 million. The FTC alleges that Klarna said buyer protection was always included while excluding flights, hotels, event tickets and purchases made with its One-Time Card, and that it placed those exceptions behind links and nested menus or did not disclose them at all. A past missed payment could also bar someone from making a claim. Klarna neither admits nor denies the allegations and says it has already updated how it explains the protection. The settlement needs a federal judge's approval; if approved, Klarna must file compliance reports for ten years.
 :::
 
 :::guess

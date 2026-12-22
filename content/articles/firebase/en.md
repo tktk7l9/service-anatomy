@@ -6,7 +6,7 @@ lead: "Read down the pay-as-you-go column of Firebase's pricing page and you kee
 category: dev-tool
 tags: [baas, backend, database, nosql, google-cloud, serverless, ai-agent, gemini]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 serviceUrl: "https://firebase.google.com/"
 # Affiliate link placeholder: no public affiliate program for Firebase was found (checked
@@ -204,6 +204,9 @@ sources:
   - label: "GitHub: genkit-ai/genkit"
     url: "https://github.com/genkit-ai/genkit"
     accessedAt: "2026-11-02"
+  - label: "MrBruh: Firewreck 2.0 (a survey of misconfigured Firebase projects, 2026-01-28)"
+    url: "https://mrbruh.com/firewreck2/"
+    accessedAt: "2026-12-22"
 ---
 
 Firebase is Google's platform for using the parts of an app backend without running servers. Authentication, databases, file storage, functions and delivery sit in one console alongside Crashlytics and push notifications. Where [Supabase](/en/articles/supabase) bundles existing open source and calls itself a Firebase alternative, what Firebase bundles is Google Cloud. This article looks at how that bundling shows up in the price list and the bill, using official pages re-read on November 2, 2026. We have not operated Firebase ourselves for this piece; we are reading the public pricing pages, documentation and release notes against each other.
@@ -289,6 +292,10 @@ SQL Connect was renamed from Data Connect on April 22, 2026. The release notes s
 
 :::fact
 App Hosting is for server-rendered web apps, with built-in support for Next.js and Angular. A push to the live branch triggers an event through Google Cloud Developer Connect; Cloud Build creates a container, Artifact Registry stores it, and a new Cloud Run revision takes over. The request timeout is 5 minutes against 1 minute on classic Hosting. The official comparison says App Hosting "is not a drop-in replacement for Firebase Hosting" and suggests classic Hosting for static sites and single-page apps. Classic Hosting works on Spark; App Hosting requires Blaze. The terms differ as well: Firebase terms for Hosting, Google Cloud terms for App Hosting.
+:::
+
+:::fact
+Databases left readable by anyone through a configuration mistake still turn up at scale. "Firewreck 2.0," published by the researcher MrBruh on January 28, 2026, analyzed about 1.5 million top Google Play apps. Of the roughly 800,000 whose Firebase configuration could be extracted, 11,126 let an outsider count the entries in a collection named `users`. The counts add up to about 1.43 billion; the researcher requested only counts and did not look at the contents. The lead of Google's vulnerability reward program answered that customers chose these settings, that the risks are documented, and that weekly emails and console banners flag some open rules; the report was closed as intended behavior. The researcher notes that there is no warning for rules that let any signed-in user read the data.
 :::
 
 :::guess

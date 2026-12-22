@@ -177,6 +177,15 @@ sources:
   - label: "Netlify Changelog: Netlify Server: announcing GA date and pricing (2026-12-08)"
     url: "https://www.netlify.com/changelog/2026-12-08-netlify-server-pricing/"
     accessedAt: "2026-12-22"
+  - label: "SafeDep: Fork pull requests stole secrets from CI and preview builds (2026-12-19, updated 2026-12-20)"
+    url: "https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase"
+    accessedAt: "2026-12-22"
+  - label: "OpenSourceMalware: Vercel and Netlify preview builds ran attacker code without a merge (2026-12-21)"
+    url: "https://opensourcemalware.com/blog/github-attack-google-supabase"
+    accessedAt: "2026-12-22"
+  - label: "The Hacker News: Attackers run malicious code in Gemini CLI and other builds via unmerged pull requests (2026-12-21)"
+    url: "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+    accessedAt: "2026-12-22"
 ---
 
 Netlify is a hosting platform for web applications that takes a connected Git repository, or simply a folder dropped onto it, through build and global delivery. It competes in the same market as [Vercel](/en/articles/vercel), dissected on this site, and its 2020 press release described it as a web development platform "based on Git workflows and the modern JAMstack web architecture it pioneered." The difference is that Vercel owns a framework, Next.js, as its front door, while Netlify has no framework of its own as a front door and has sold the promise that every framework runs the same way. It acquired Gatsby in 2023 but pledged to keep Gatsby open source, and its documentation lists setups for many frameworks, including Next.js, Astro and SvelteKit. Between 2025 and 2026, the company rebuilt its pricing, its execution layer, where source code lives, and who does the building, one after another.
@@ -224,6 +233,10 @@ According to the official blog (2026-09-22), the in-house Git service built for 
 
 :::guess
 Keeping the underlying cloud on AWS while building the layers that decide the experience, such as the edge compute nodes and the Git storage, appears to closely resemble the trade-off seen in the dissection of [Vercel](/en/articles/vercel). Moving Edge Functions from an external execution service to MicroVMs inside its own network appears to be a decision about more than speed: owning the request path brings isolation, debuggability and unit costs back into the company's own hands. The direction from V8 isolates to MicroVMs looks like the opposite of [Cloudflare](/en/articles/cloudflare), which made isolates its banner for Workers, but Netlify was not operating isolates itself; it was renting an outside service, so the comparison that matters is "it decided to own the box it had been renting." A Git storage design that handles concurrent pushes across pods with S3 conditional writes appears to trade replica management for atomicity that is deliberately narrow, one ref at a time, which also seems consistent with the official blog's words: "We don't want to become a Git hosting provider."
+:::
+
+:::fact
+Automatic preview builds also became a foothold for an attack in December 2026. According to SafeDep and OpenSourceMalware, from December 18 to 20 pull requests that rewrote the build commands of public projects were run by preview builds on Vercel and Netlify without ever being merged. On Netlify, the previews of MUI, Mermaid and Starlight were hit. The MUI build sent encrypted data to an outside notification service and queried the cloud's metadata service. The Mermaid and Starlight previews held no sensitive environment variables. The Hacker News reports that no stolen secret has been confirmed.
 :::
 
 ## Who does the building

@@ -52,6 +52,9 @@ sources:
   - label: "European Commission: Commission preliminarily finds Temu in breach of the Digital Services Act for failure to tackle the sale of illegal products (2026-11-17)"
     url: "https://luxembourg.representation.ec.europa.eu/actualites-et-evenements/actualites/commission-preliminarily-finds-temu-breach-digital-services-act-failure-tackle-sale-illegal-products-2026-11-17_en"
     accessedAt: "2026-12-22"
+  - label: "PPC Land: Temu drops forced spin-the-wheel games in the EU after regulators act (announced 2026-11-26)"
+    url: "https://ppc.land/temu-drops-forced-spin-the-wheel-games-in-the-eu-after-regulators-act/"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -76,6 +79,10 @@ Temu's UX commits fully to a design that pushes purchases through low prices and
 - **A high bar for sellers too.** Per the same source, sellers face minimum thresholds — 30 units and $90 in sales within 14 days — meaning both price and supply face strict selection.
 - **Awareness bought at scale through advertising.** Tactics like Super Bowl ad spots buy overwhelming awareness in a short span, favoring an ad-budget-driven growth curve over word of mouth.
 - **Quality and safety concerns keep surfacing in reporting.** Multiple authorities — South Korean regulators (August 2024), an EU toy-safety investigation — have reportedly found products exceeding legal limits for hazardous substances, suggesting the price-first design may come paired with quality-control challenges.
+
+:::fact
+In Europe, the game-like mechanics will have to change. According to PPC Land, Temu offered commitments in response to an action led by the consumer authorities of Belgium, Germany and Ireland, and the network of national authorities (CPC) accepted them on November 26, 2026. Temu will stop forcing games such as "spin the wheel" on its site, in its app and in ads, remove "almost sold out" messages from the main page and product listings, show taxes and fees before checkout, check reviews before publication, and process refunds within 14 days, among other things. The commitments cover the 27 EU countries plus Iceland, Liechtenstein and Norway; they do not say that the apps in Japan or the United States will change. If Temu breaks them, it could face fines of 4% or more of its annual turnover in the countries concerned.
+:::
 
 ## Tech stack
 

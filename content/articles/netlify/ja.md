@@ -177,6 +177,15 @@ sources:
   - label: "Netlify公式 Changelog: Netlify Server: announcing GA date and pricing（2026-12-08）"
     url: "https://www.netlify.com/changelog/2026-12-08-netlify-server-pricing/"
     accessedAt: "2026-12-22"
+  - label: "SafeDep: フォークのPRによる認証情報の窃取（2026-12-19、12-20更新）"
+    url: "https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase"
+    accessedAt: "2026-12-22"
+  - label: "OpenSourceMalware: VercelとNetlifyのプレビューのビルドで攻撃者のコードが動いた件（2026-12-21）"
+    url: "https://opensourcemalware.com/blog/github-attack-google-supabase"
+    accessedAt: "2026-12-22"
+  - label: "The Hacker News: マージされていないPRがビルドで悪意のあるコードを動かす（2026-12-21）"
+    url: "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+    accessedAt: "2026-12-22"
 ---
 
 Netlifyは、Gitリポジトリをつなぐか、フォルダを放り込むだけで、ビルドから世界への配信までを終わらせるWebアプリのホスティングプラットフォームだ。当サイトが解剖した[Vercel](/ja/articles/vercel)と同じ市場にいて、2020年のプレスリリースでは自らを、Gitのワークフローと、自らが先駆けとなったJamstackの構成に基づく開発のプラットフォームと紹介している。違いは、VercelがNext.jsという自前のフレームワークを入口に持つのに対し、Netlifyは入口になる自前のフレームワークを持たず、どのフレームワークでも同じように動かすことを売りにしてきた点にある。2023年にはGatsbyを買収したが、Gatsbyはオープンソースのまま維持すると表明し、ドキュメントはNext.js、Astro、SvelteKitなど多くのフレームワークの設定を並べる。2025年から2026年にかけて、その会社は料金、実行基盤、ソースコードの置き場所、そして「誰が作るのか」を立て続けに作り直した。
@@ -224,6 +233,10 @@ Netlifyの体験は、「デプロイを考えずに済むこと」を10年か�
 
 :::guess
 基盤のクラウドをAWSに置いたまま、エッジの計算ノードやGitストレージといった「体験を決める層」を自作する構図は、[Vercel](/ja/articles/vercel)の解剖で見た割り切りとよく似ているように見える。Edge Functionsを外部の実行サービスからネットワーク内のマイクロVMへ移したのは、速度だけでなく、要求の経路を自分で握ることで隔離とデバッグ、そして原価を自分の手に戻す判断とみられる。V8 isolateからマイクロVMへという方向は、isolateを看板にしてきた[Cloudflare](/ja/articles/cloudflare)のWorkersとは逆に見えるが、Netlifyの場合はisolateを自前で運用していたのではなく外部のサービスに出していたので、比べるべきは「借りていた箱を自分で持つことにした」という点だろう。ポッドをまたぐ多重のpushをS3の条件付き書き込みで捌くGitストレージの設計は、レプリカの管理を自分でやらずに済ませる代わりに、原子性をrefごとに狭く取る割り切りとみられ、公式ブログの「Gitのホスティング事業者になりたいわけではない」という言葉とも整合しているとみられる。
+:::
+
+:::fact
+プレビューの自動ビルドは、2026年12月に攻撃の足場にもなった。SafeDepとOpenSourceMalwareによれば、12月18日から20日にかけて、公開プロジェクトのビルドの命令を書き換えたプルリクエストが、マージされないままVercelやNetlifyのプレビューのビルドで動かされた。NetlifyではMUI、Mermaid、Starlightのプレビューが対象になり、MUIのビルドでは、暗号化したデータが外部の通知サービスへ送られ、クラウドの管理用の情報を問い合わせる動きもあった。MermaidとStarlightのプレビューには、機微な環境変数が入っていなかった。The Hacker Newsは、盗まれた秘密は確認されていないと伝える。
 :::
 
 ## 誰が作るのか

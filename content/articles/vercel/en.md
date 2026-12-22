@@ -68,6 +68,15 @@ sources:
   - label: "Vercel: Vercel April 2026 security incident (closed 2026-10-16)"
     url: "https://vercel.com/kb/bulletin/vercel-april-2026-security-incident"
     accessedAt: "2026-12-22"
+  - label: "SafeDep: Fork pull requests stole secrets from CI and preview builds (2026-12-19, updated 2026-12-20)"
+    url: "https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase"
+    accessedAt: "2026-12-22"
+  - label: "OpenSourceMalware: Vercel and Netlify preview builds ran attacker code without a merge (2026-12-21)"
+    url: "https://opensourcemalware.com/blog/github-attack-google-supabase"
+    accessedAt: "2026-12-22"
+  - label: "The Hacker News: Attackers run malicious code in Gemini CLI and other builds via unmerged pull requests (2026-12-21)"
+    url: "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -113,6 +122,10 @@ On April 19, 2026, Vercel disclosed unauthorized access to its internal systems.
 
 :::guess
 That the way in was not Vercel's own product but an outside AI tool an employee had connected marks this as an incident of a period when giving AI tools access to work accounts became common. From a user's side, whether an environment variable carried the "sensitive" mark appears to have decided whether it leaked. A service that makes deployment easy is also a place that holds a great many of its customers' secrets.
+:::
+
+:::fact
+In December 2026, the preview mechanism itself was used as a way in. According to SafeDep and OpenSourceMalware, from December 18 to 20 throwaway GitHub accounts sent a stream of pull requests to public projects, each changing one line of a build command. None was merged, but where preview builds ran automatically even for pull requests from forks, the attacker's code ran in Vercel's build environment. Supabase, tRPC, Chakra UI, Excalidraw, nodejs.org and Strapi were among the targets, and the scripts tried to read environment variables and the memory of the process that manages the build. The Hacker News reports that no stolen secret has been confirmed. Vercel's Git Fork Protection, which asks for approval before building a fork, held the build of svelte.dev.
 :::
 
 ## Business model

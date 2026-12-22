@@ -68,6 +68,12 @@ sources:
   - label: "TechCrunch: Some Supabase customers are publicly exposing reams of data（2026-09-25）"
     url: "https://techcrunch.com/2026/09/25/some-supabase-customers-are-publicly-exposing-reams-of-peoples-data-to-the-web/"
     accessedAt: "2026-12-22"
+  - label: "SafeDep: フォークのPRによる認証情報の窃取（2026-12-19、12-20更新）"
+    url: "https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase"
+    accessedAt: "2026-12-22"
+  - label: "OpenSourceMalware: VercelとNetlifyのプレビューのビルドで攻撃者のコードが動いた件（2026-12-21）"
+    url: "https://opensourcemalware.com/blog/github-attack-google-supabase"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -113,6 +119,10 @@ HaskellのPostgRESTやEnvoyをそのまま使う判断は、一貫した基準�
 
 :::guess
 データベースにアプリから直接つなぐ設計では、行ごとの権限を書き忘れると、そのまま外へ開いてしまう。人が書いていたころは学習の難しさだった部分が、AIに任せて作る人が増えたことで、気づかれないまま公開される危険に変わったとみられる。新規データベースの6割超がAIツール経由だという伸びと、この数字は、同じ現象の表と裏だと推測される。
+:::
+
+:::fact
+利用者の設定だけでなく、開発元のビルドも狙われた。SafeDepによれば、2026年12月18日から19日にかけて、使い捨てのGitHubアカウントがSupabaseの公開リポジトリに5件のプルリクエストを送り、Vercelのプレビューのビルドの中で自分のコードを動かして、暗号化したデータを外へ送った。フォークのビルドを承認するための仕組みは、ビルドが終わった後に動いていたため止められなかった。秘密が漏れたかどうかは確認されていない。OpenSourceMalwareによれば、Supabaseは公にコメントしていないが、12月19日に、止められたフォークのビルドを自動で承認していたワークフローを取り除いた。
 :::
 
 ## ビジネスモデル

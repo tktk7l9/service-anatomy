@@ -68,6 +68,15 @@ sources:
   - label: "Vercel公式: Vercel April 2026 security incident（2026-10-16に完了）"
     url: "https://vercel.com/kb/bulletin/vercel-april-2026-security-incident"
     accessedAt: "2026-12-22"
+  - label: "SafeDep: フォークのPRによる認証情報の窃取（2026-12-19、12-20更新）"
+    url: "https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase"
+    accessedAt: "2026-12-22"
+  - label: "OpenSourceMalware: VercelとNetlifyのプレビューのビルドで攻撃者のコードが動いた件（2026-12-21）"
+    url: "https://opensourcemalware.com/blog/github-attack-google-supabase"
+    accessedAt: "2026-12-22"
+  - label: "The Hacker News: マージされていないPRがビルドで悪意のあるコードを動かす（2026-12-21）"
+    url: "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -113,6 +122,10 @@ Vercelは2026年4月19日、社内のシステムへの不正アクセスを公�
 
 :::guess
 入口が自社の製品ではなく、従業員がつないだ外部のAIツールだったことは、AIの道具に業務用アカウントの権限を渡す使い方が広がった時期の事故だとみられる。利用者の側から見ると、環境変数に「sensitive」の印を付けていたかどうかが、漏れたかどうかを分けた。デプロイを簡単にするサービスは、顧客の秘密の値を大量に預かる場所でもある。
+:::
+
+:::fact
+2026年12月には、プレビューの仕組みが攻撃の入口に使われた。SafeDepとOpenSourceMalwareによれば、12月18日から20日にかけて、使い捨てのGitHubアカウントが、公開プロジェクトのビルドの命令を1行書き換えたプルリクエストを次々に送った。どれもマージされていないが、フォークからのPRでもプレビューのビルドが自動で動く設定のプロジェクトでは、攻撃者のコードがVercelのビルド環境で実行された。Supabase、tRPC、Chakra UI、Excalidraw、nodejs.org、Strapiなどが対象になり、スクリプトは環境変数やビルドの管理プロセスのメモリを読もうとした。The Hacker Newsは、盗まれた秘密は確認されていないと伝える。フォークのビルドの前に承認を求めるVercelのGit Fork Protectionは、svelte.devのビルドを止めていた。
 :::
 
 ## ビジネスモデル

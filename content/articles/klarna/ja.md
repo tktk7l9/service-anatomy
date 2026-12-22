@@ -49,6 +49,9 @@ sources:
   - label: "Quartz: Sweden designates Klarna a systemically important bank（2026-12-18）"
     url: "https://qz.com/sweden-klarna-systemically-important-bank-regulation-121826"
     accessedAt: "2026-12-22"
+  - label: "Crowdfund Insider: Klarnaが購入者保護の表示をめぐりFTCと1,600万ドルで和解（2026-12-17）"
+    url: "https://www.crowdfundinsider.com/2026/12/330385-bnpl-fintech-klarna-agrees-to-16m-settlement-over-ftc-buyer-protection-claims/"
+    accessedAt: "2026-12-22"
 ---
 
 AIで従業員700人分の仕事をこなせる——そう胸を張った1年余り後、同じCEOが「行き過ぎた、品質が落ちた」と認めて人間のオペレーターを呼び戻した。多くの企業がAI導入の成功事例ばかりを喧伝する中、Klarnaは失敗も含めて実測データを世界に晒し続けている稀有な会社だ。
@@ -84,6 +87,10 @@ KlarnaのUXは、チェックアウト時の摩擦を減らすというBNPL本�
 
 :::fact
 Klarna公式プレスリリース（2024年2月）およびOpenAI公式ページによれば、AIアシスタントはOpenAIとの提携で構築され、23市場・35言語以上に対応し24時間365日稼働、公開1ヶ月で230万件の会話（全顧客対応チャットの3分の2）を処理し、これは従業員700人分のフルタイム業務量に相当すると発表された。2024年通期で4,000万ドルの利益改善を見込むとされた。
+:::
+
+:::fact
+買い物の「保護」の説明は、米国で問題になった。Crowdfund Insider（2026年12月17日）によれば、米連邦取引委員会（FTC）は12月15日、Klarnaが1,600万ドルを払う和解案を公表した。FTCの主張では、Klarnaは購入者の保護が常に付くとうたいながら、航空券、ホテル、イベントのチケットや、One-Time Cardでの支払いを対象から外し、その例外をリンクや入れ子のメニューの奥に置くか、まったく示していなかった。過去に支払いが遅れた人が申し立てできない場合もあったという。Klarnaは主張を認めも否定もしておらず、説明の書き方はすでに改めたとしている。和解には連邦裁判所の承認が要り、承認されれば10年間、規制当局へ順守の報告を出す。
 :::
 
 :::guess
