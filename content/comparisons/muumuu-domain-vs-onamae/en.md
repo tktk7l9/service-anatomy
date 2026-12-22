@@ -5,7 +5,7 @@ lead: "Open Muumuu Domain's terms of service, and Article 2 says the service use
 slugA: "muumuu-domain"
 slugB: "onamae"
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-10-13"
 expires:
   - date: "2026-12-31"
@@ -24,7 +24,7 @@ sources:
     accessedAt: "2026-10-13"
   - label: "Muumuu Domain official: Muumuu Server (monthly price, first two months free)"
     url: "https://muumuu-domain.com/hosting/muumuu-servers"
-    accessedAt: "2026-10-13"
+    accessedAt: "2026-12-22"
   - label: "Muumuu Domain official: Terms of service (registrars, Whois proxy)"
     url: "https://muumuu-domain.com/?mode=kiyaku"
     accessedAt: "2026-10-13"
@@ -121,6 +121,12 @@ sources:
   - label: "Onamae.com notice: Unauthorized access to Onamae.com Rental Server and resumption of service (2026-12-17, updated 2026-12-20, Japanese)"
     url: "https://www.onamae.com/news/article/11718"
     accessedAt: "2026-12-21"
+  - label: "Muumuu Domain news: [partly resumed] [important] temporary suspension of new sign-ups (2026-10-24, updated November 5, Japanese)"
+    url: "https://muumuu-domain.com/information/news/5944"
+    accessedAt: "2026-12-22"
+  - label: "Onamae.com official: rental server (notice of suspended sign-ups, pricing and domain perks, Japanese)"
+    url: "https://www.onamae.com/server/"
+    accessedAt: "2026-12-22"
 ---
 
 [Muumuu Domain](/en/articles/muumuu-domain) and [Onamae.com](/en/articles/onamae) are both Japanese domain services that come up as candidates when an individual or a small business registers a custom domain. Laying the two dissections on top of each other, the two are competitors and, at the same time, stand upstream and downstream of each other, since Muumuu Domain uses Onamae.com as a registrar. The differences show less in the number of TLDs they handle than in how each sets its first-year discount, where it sets renewal fees, when it switches the adjustment fee, and what it must be contracted with for domains to become free.
@@ -196,12 +202,17 @@ According to Muumuu Domain's "domains free forever" page (checked 2026-10-13), c
 :::
 
 :::fact
+As of December 22, 2026, however, neither server can be newly signed up for. Muumuu Server has been closed to new sign-ups since October 24, and its page says "セキュリティ強化のメンテナンスのため新規受付を停止しています" (new sign-ups are suspended for security maintenance). Onamae.com's rental server has stopped taking applications since 18:00 on November 14, and its page says new sign-ups are suspended for temporary maintenance across its rental server services. New registrations of a domain alone resumed at Muumuu Domain on November 5 (starting with some domain types) and at Onamae.com on November 13, and new Google Workspace sign-ups through Muumuu Domain also resumed on November 5.
+:::
+
+:::fact
 Protective options are priced differently too. Article 27 of Muumuu Domain's terms of service lets users publish GMO Pepabo's information in the Whois record in their place free of charge, within the limits set by the upstream registrars and registries, at registration or from the members' page, and says registrar transfers are not possible while the proxy is applied. Onamae.com's Whois privacy costs 1,078 yen a year per domain and is free when ordered together with a new registration. As for options that put an approval step in front of setting changes, Muumuu Domain's domain lock costs 1,320 yen a year per domain and makes changes to four items, Whois information, name servers, changes of administrator and contract settings, subject to a request and an approval. Onamae.com's Domain Protection costs 1,078 yen a year per domain and makes procedures such as name server changes, the domain transfer lock, auto-renewal settings and Whois information changes subject to the registrant's approval. Onamae.com's news posts set the fee for "domains (including options)," and the Domain Protection page also says the fee is added to its price. Muumuu Domain's news posts list new registrations, renewals and transfers of domains as what the fee applies to.
 :::
 
 | Item | Muumuu Domain | Onamae.com |
 | --- | --- | --- |
 | What renewals must be bundled with | Muumuu Server or Google Workspace (Standard plan or higher) | A rental server |
+| Open to new sign-ups now (2026-12-22) | Google Workspace is open; Muumuu Server is closed | The rental server is closed |
 | What becomes free | Registration and renewal | Renewal (registration is 1 yen) |
 | Eligible domains | More than 45 (48 in the list, including .co.jp) | Up to two: the first from 24 TLDs, the second .com only (.co.jp not included) |
 | Monthly price of the bundled service | Muumuu Server 1,430 yen (first two months 0 yen when contracted together) | RS plan 2,398 yen (first month's fee and setup fee free) |

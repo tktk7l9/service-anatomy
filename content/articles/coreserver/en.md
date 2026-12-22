@@ -6,7 +6,7 @@ lead: "CORESERVER's home page introduces the V2 plans as \"月額430円～\" (fr
 category: dev-tool
 tags: [hosting, wordpress, small-business, php, litespeed, backup, api, security, cloudflare]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 expires:
   - date: "2027-01-31"
@@ -184,6 +184,12 @@ sources:
   - label: "FuelPHP Documentation: Session Config (default cookie names)"
     url: "https://fuelphp.com/docs/classes/session/config.html"
     accessedAt: "2026-10-13"
+  - label: "Value Domain news: [resumed] new user registration and new sign-ups (2026-11-09, Japanese)"
+    url: "https://www.value-domain.com/information/detail/?no=20261109-1"
+    accessedAt: "2026-12-22"
+  - label: "Value Domain news: status of the security update for the PHP vulnerabilities (2026-10-22, Japanese)"
+    url: "https://www.value-domain.com/information/detail/?no=20261022-1"
+    accessedAt: "2026-12-22"
 ---
 
 CORESERVER is a shared rental server that GMO DigiRock, Inc., a GMO Internet Group company, has run since 2007. It shares the entrances for accounts, contracts and payments with [Value Domain](/en/articles/value-domain), the same company's domain registration service. In January 2021 it added the LiteSpeed-based "V2" (today's three plans, CORE-X, CORE-Y and CORE-Z) and kept the four earlier Apache-based plans as "V1", so today it sells two generations under one name. The "月額430円～" (from 430 yen a month) on the home page is the monthly price of CORE-X, the cheapest V2 plan, paid 36 months at a time, and on July 1, 2026 the prices of all seven plans went up. This site has also dissected [Xserver](/en/articles/xserver), [Lolipop!](/en/articles/lolipop), [Star Rental Server](/en/articles/star-server) and [ConoHa WING](/en/articles/conoha-wing) as shared rental servers.
@@ -198,6 +204,10 @@ According to GMO DigiRock's company information (checked 2026-10-13), the compan
 
 :::fact
 According to the price page (checked 2026-10-13, tax included), V2's setup fee is 1,650 yen and is waived when a .com, .net, .org, .info, .biz or .jp domain is ordered at the same time, while V1 has no setup fee. On V2, CORE-X (500GB NVMe SSD, 6GB memory allocation, 300% CPU allocation) costs 830 yen a month on a one-month subscription contract, 610 yen on a 12-month contract, 545 yen on a 24-month contract and 430 yen on a 36-month contract. CORE-Y (700GB, 9GB, 600%) costs 1,190, 990, 925 and 760 yen, and CORE-Z (1,000GB, 12GB, 1,200%) 2,990, 2,505, 2,445 and 2,190 yen; the CPU allocation is explained as "CPUの1コア相当のリソースを100とした場合の利用可能なリソース量" (the resources available when one CPU core's worth of resources is counted as 100). V1 lists prices for 1, 3, 6, 12, 24 and 36 months: on a 36-month contract CORE-MINI (300GB SSD) costs 255 yen a month, CORE-A (600GB) 510 yen, CORE-B (800GB) 1,015 yen and CORE-C (1,400GB) 3,165 yen, and on a one-month contract 425, 795, 1,585 and 4,950 yen. CORE-MINI allows up to 50 domains, 200 email addresses and 10 MySQL (MariaDB) databases, while the other six plans are all unlimited. Transfer is described as unlimited on every plan, and a note on V2's "転送量目安" (transfer guideline) says anything beyond the set amount is best effort. Every plan comes with a 30-day free trial, and the home page and price page write "クレジットカード不要" (no credit card required). According to the page on domains effectively free forever, ordering V2 together with a domain and signing a contract of 12 months or longer during the trial makes registration and renewal free for eligible domains (.com, .net, .org, .biz, .info and .jp), with domains managed by other companies and premium domains excluded. According to the FAQ, support consists of an inquiry form accepted 24 hours a day and live chat from 10:00 to 12:00 and 13:00 to 17:00 except weekends and holidays, and callback phone support is available only to customers on V1's CORE-B and CORE-C and V2's CORE-Z.
+:::
+
+:::fact
+According to Value Domain's notice (2026-11-09), Value Domain, where CORESERVER plans are bought, stopped new user registration and new sign-ups from about 14:30 on October 24 to November 8, 2026. It says rental servers under contract and renewals were not affected. As for the critical PHP vulnerabilities published on October 21, a notice on October 22 says the fix had been applied to every PHP version offered on V1 and V2.
 :::
 
 :::pull

@@ -6,7 +6,7 @@ lead: "Look up .com in Value Domain's price list and three rows come up. A .com 
 category: dev-tool
 tags: [domains, hosting, small-business, api, mcp, security, php, cloudflare]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-22"
 lastVerified: "2026-10-13"
 expires:
   - date: "2026-12-31"
@@ -193,6 +193,12 @@ sources:
   - label: "Livewire official documentation: Quickstart (prerequisites, installing with Composer)"
     url: "https://livewire.laravel.com/docs/4.x/quickstart"
     accessedAt: "2026-10-13"
+  - label: "Value Domain news: [resumed] new user registration and new sign-ups (2026-11-09, Japanese)"
+    url: "https://www.value-domain.com/information/detail/?no=20261109-1"
+    accessedAt: "2026-12-22"
+  - label: "Value Domain news: status of the security update for the PHP vulnerabilities (2026-10-22, Japanese)"
+    url: "https://www.value-domain.com/information/detail/?no=20261022-1"
+    accessedAt: "2026-12-22"
 ---
 
 Value Domain is a domain registration service run by GMO DigiRock, Inc., a GMO Internet Group company. The same company also runs the rental servers CORESERVER, Value Server and XREA, and the home page says a single account can manage both domains and rental servers. In the price list, the same TLD appears on a separate row for each registrar, the amounts are shown with the service maintenance adjustment fee (サービス維持調整費) included, and the fee rate is announced in news posts and price sheets (PDF) issued month by month. In 2026 the service merged its login into the new "Value Domain One", and as of October 2026 it also offers an MCP server for AI agents. This site has also dissected [Onamae.com](/en/articles/onamae) and [Muumuu Domain](/en/articles/muumuu-domain) as domain registration services.
@@ -207,6 +213,10 @@ According to GMO DigiRock's company information (checked 2026-10-13), the compan
 
 :::fact
 The price list (checked 2026-10-13, tax included) carries a note below the table: "上記表示金額は、サービス維持調整費率を含みます。" (the amounts shown above include the service maintenance adjustment fee rate). A .com with GMO as the registrar costs 790 yen for a first-year registration and 2,283 yen to renew or transfer, and the home page puts a second or later .com at 1,390 yen. A .net costs 2,090 yen in year one and 2,485 yen to renew, a .jp costs 1,485 yen in year one and 3,889 yen to renew or transfer, and a .co.jp costs 5,177 yen to register, renew or transfer. The 1,485 yen for .jp is, according to a November 2, 2026 news post, a campaign price until January 29, 2027 (regularly 2,035 yen), and the campaign that brought a new .co.jp to 2,000 yen until October 31 (a September 1, 2026 news post) has left the price list. The price box on the home page was marked "（2026.11.30まで）" (until 2026.11.30); on December 15, 2026 it showed the same amounts marked "（2026.12.31まで）". According to an October 28, 2026 news post and its price sheet (PDF), prices from 0:00 on November 1 are "サービス維持調整費率24.5%を含むお支払い額" (payment amounts including the 24.5% service maintenance adjustment fee rate) and apply to domain registrations, renewals and transfers other than those under campaigns. The fee was announced in a December 26, 2022 news post, which cited soaring domestic electricity prices, the weak yen and rising domain procurement costs, said around 10–20% would be added to procedures from February 1, 2023, and planned reviews every one to three months or so. Accounts managing 15 or more domains get a "お得意様割引" (repeat customer discount), which brings a .com to 2,154 yen from the next registration, transfer or renewal. There is also a "ドメイン永久無料" (domain free forever) perk: applying for a CORESERVER V2 plan (CORE-X, Y or Z) together with a domain and signing a contract of 12 months or longer during the trial makes renewals free for eligible domains (.com, .net, .org, .biz, .info and .jp), and makes registration free as well for a domain registered at the same time. Domains managed by other companies and premium domains are excluded.
+:::
+
+:::fact
+According to Value Domain's notice (2026-11-09), new user registration and new sign-ups for its services were stopped from about 14:30 on October 24 to November 8, 2026. The only reason given is maintenance (adjustment work) on the ordering system. It says domains, DNS, rental servers and renewals already under contract were not affected. [Onamae.com](/en/articles/onamae) and [Muumuu Domain](/en/articles/muumuu-domain) in the same group also stopped new sign-ups on the same day.
 :::
 
 :::pull

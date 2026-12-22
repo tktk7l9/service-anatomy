@@ -6,7 +6,7 @@ lead: "Chatworkを含むSaaSドメインの売上は、もうkubellの売上の7
 category: saas
 tags: [business-chat, small-business, b2b, bpaas, scala, php, kubernetes, ai]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://go.chatwork.com/ja/"
 # Affiliate link placeholder: the official site shows only a reseller program (distributors and
@@ -94,6 +94,12 @@ sources:
   - label: "株式会社kubell: 2026年12月期 第3四半期 決算短信（2026-11-13）"
     url: "https://www2.jpx.co.jp/disc/44480/140120261113579368.pdf"
     accessedAt: "2026-12-21"
+  - label: "Chatwork公式アカウント（X）: 緊急メンテナンスのお知らせ（2026-10-21）"
+    url: "https://x.com/chatwork_ja/status/2112882310073004392"
+    accessedAt: "2026-12-22"
+  - label: "Chatwork公式アカウント（X）: 緊急メンテナンス終了のお知らせ（2026-10-22）"
+    url: "https://x.com/chatwork_ja/status/2112931039748477350"
+    accessedAt: "2026-12-22"
 ---
 
 Chatworkは、仕事の連絡をメールからチャットに移すための国産ビジネスチャットだ。グループチャット、タスク、ファイル、ビデオ通話を1つの画面に持ち、社外の人ともつながれる。[サイボウズのkintone](/ja/articles/cybozu-kintone)や[SmartHR](/ja/articles/smarthr)と同じく中小企業の業務の真ん中に入り込んできたが、2024年に運営会社は社名からChatworkを外した。チャットは今、商品であると同時に、業務を請け負う窓口になりつつある。
@@ -136,6 +142,10 @@ kubellのエンジニアブログ「kubell Creator's Note」によれば、Chatw
 
 :::fact
 2026年6月29日の記事によれば、Chatworkは「長年積み上がったモノリスからドメインごとのマイクロサービスへ」段階的に移っている途中で、入口のFacade APIはGoで書かれたGraphQLサーバーだ。マイクロサービスに必要なデプロイの仕組み、認証、監視、SLO、オンコールの体制がまだ揃っていないため、将来切り出すドメインのロジックをFacade APIの中の microservices/ ディレクトリに置き、go-arch-lintで依存の向きを機械的に守っている。当サイトの実観測（2026-10-06）では、紹介サイトの go.chatwork.com は nginx と varnish、Fastlyの応答に付く x-served-by と x-timer を返し、アプリ側の www.chatwork.com は nginx と CloudFront を返して /login.php へリダイレクトした。
+:::
+
+:::fact
+PHPが残っていることは、2026年10月にも表に出た。Chatworkの公式アカウントの投稿によれば、PHPの重大な脆弱性への予防的な対策として、10月21日の23時ごろから22日の0時15分ごろまで緊急メンテナンスを行い、そのあいだChatworkは使えなかった。
 :::
 
 :::guess
