@@ -1,8 +1,8 @@
 ---
 service: "Make"
 title: "$9 for 10,000 Credits, Overage at +25%, and 35% to the Referrer for 12 Months — How Make (formerly Integromat) Bills You per Module Run"
-description: "Make, the automation platform from Prague, was bought by Celonis for more than $100 million in 2020 and renamed from Integromat in 2022. It does not bill Zapier-style \"tasks\": it bills credits, one per module run, from $9 for 10,000 on the Core plan. Overage costs 25% more, and AI modules burn credits by the token. From the official pricing page, help center, developer docs, press releases, affiliate terms, public GitHub repositories and our own observations, this piece dissects the tiered models of Make's own AI provider, which moved from GPT-5 to GPT-6 models on December 10, the affiliate program that pays 35% for 12 months, and the AWS deployment sitting behind Cloudflare."
-lead: "Make's pricing page says \"Core plan, $9 a month for 10,000 credits.\" A credit is, as a rule, one run of one module inside a scenario. If a form gets 10 responses, the three modules downstream each run 10 times, and 31 credits are gone. Route anything through AI and tokens eat credits too. Run out, and you top up at 25% over the plan rate. That is how 0.09 cents per credit turns into an invoice that depends not on what you connected but on how many times it moved. This piece dissects the design of a company born in the Czech Republic in 2012, sold to Celonis for more than $100 million in 2020, and renamed from Integromat to Make in 2022."
+description: "Make, the automation platform from Prague, was bought by Celonis for more than $100 million in 2020 and renamed from Integromat in 2022. It does not bill Zapier-style \"tasks\": it bills credits, one per module run, from $9 a month for 10,000 on the Core plan (annual billing, on the price list that covers most countries outside the US). Overage costs 25% more, and AI modules burn credits by the token. From the official pricing page, help center, developer docs, press releases, affiliate terms, public GitHub repositories and our own observations, this piece dissects the tiered models of Make's own AI provider, which moved from GPT-5 to GPT-6 models on December 10, the affiliate program that pays 35% for 12 months, and the AWS deployment sitting behind Cloudflare."
+lead: "Make's pricing page says \"Core plan, $9 a month for 10,000 credits\" (the annual-billing price shown in Japan and many other countries; the US pays more). A credit is, as a rule, one run of one module inside a scenario. If a form gets 10 responses, the three modules downstream each run 10 times, and 31 credits are gone. Route anything through AI and tokens eat credits too. Run out, and you top up at 25% over the plan rate. That is how 0.09 cents per credit turns into an invoice that depends not on what you connected but on how many times it moved. This piece dissects the design of a company born in the Czech Republic in 2012, sold to Celonis for more than $100 million in 2020, and renamed from Integromat to Make in 2022."
 category: saas
 tags: [no-code, automation, ai, mcp, aws, small-business]
 publishedAt: "2026-09-30"
@@ -157,6 +157,9 @@ sources:
   - label: "PricingSaaS: Make raises Core, Pro and Teams prices, trims annual discount to flat 25% (2026-12-21)"
     url: "https://pricingsaas.com/companies/make/diffs/2026W52"
     accessedAt: "2026-12-22"
+  - label: "Gravity: Make pricing explained (published 2026-10-29, updated 12-10; price lists by country)"
+    url: "https://gravity.fast/blog/make-pricing-explained/"
+    accessedAt: "2026-12-22"
   - label: "PricingSaaS: Make pricing history"
     url: "https://pricingsaas.com/companies/make"
     accessedAt: "2026-12-22"
@@ -173,11 +176,13 @@ According to TechCrunch (2020-10-14), Celonis acquired the Czech company Integro
 :::
 
 :::fact
-According to the official pricing page (as of 2026-09-30, USD, monthly billing shown), Free includes 1,000 credits a month, 2 active scenarios, a 15-minute minimum interval between runs, 512MB of data transfer, 5MB files and 5 minutes of execution time. Core is $9 a month for 10,000 credits with unlimited active scenarios, intervals down to one minute, 5GB of data transfer, 100MB files and 40 minutes of execution. Pro is $16 a month for the same 10,000 credits (250MB files), Teams $29 (500MB files) and Enterprise custom (1,000MB files). Annual billing "saves 15% or more," and credits expire at the end of the term. The same page says each action a scenario performs consumes a certain number of credits — most actions consume 1 credit, while some advanced features leveraging Make's AI Provider may use more.
+According to the official pricing page (as of 2026-09-30, USD, monthly price under annual billing), Free includes 1,000 credits a month, 2 active scenarios, a 15-minute minimum interval between runs, 512MB of data transfer, 5MB files and 5 minutes of execution time. Core is $9 a month for 10,000 credits with unlimited active scenarios, intervals down to one minute, 5GB of data transfer, 100MB files and 40 minutes of execution. Pro is $16 a month for the same 10,000 credits (250MB files), Teams $29 (500MB files) and Enterprise custom (1,000MB files). Annual billing "saves 15% or more" over monthly billing, and credits expire at the end of the term. The same page says each action a scenario performs consumes a certain number of credits — most actions consume 1 credit, while some advanced features leveraging Make's AI Provider may use more.
 :::
 
 :::fact
-Prices moved twice in December. PricingSaaS, which records changes to pricing pages, reports that the displayed prices of Core, Pro and Teams dropped by $1 to $2 a month on December 13 and rose to $12, $21 and $38 on December 20, while the annual discount went from 29–31% to a flat 25% on all three. The level differs from what this site saw in September ($9, $16 and $29), and the same record already had $12, $21 and $38 in August, so the figures shown may depend on where and when the page is opened. Check the amount on your own screen before subscribing.
+The same plan costs a different amount depending on the country. According to Gravity (published 2026-10-29), Make's pricing page returns three price lists by country, all in US dollars. On the list for 13 countries including Japan, Canada, the UK and Germany, 10,000 credits cost $9 a month on Core under annual billing ($10.59 billed monthly), $16 on Pro ($18.82) and $29 on Teams ($34.12). The US list was higher: as of October 23, $12 a month on Core under annual billing ($16 billed monthly), $21 on Pro ($28) and $38 on Teams ($51). India and Australia see a single plan from 5,000 credits at $9 a month (annual). The September prices above are the annual-billing prices of the list that includes Japan.
+
+US prices moved twice in December. PricingSaaS, which records changes to pricing pages, reports that the annual-billing prices dropped to $11, $20 and $36 on December 13 and returned to $12, $21 and $38 on December 20. This site has not been able to confirm whether the prices shown outside the US are still the same. Before subscribing, check the amount on your own screen and whether it is for annual or monthly billing.
 :::
 
 :::fact
@@ -185,7 +190,7 @@ According to the official blog post on its annual event "Waves '26" on October 2
 :::
 
 :::pull
-$9 for 10,000 credits is 0.09 cents per credit. A top-up costs 25% more, 0.1125 cents. Route the same run through AI, and the credit count moves with the token count.
+$9 for 10,000 credits is 0.09 cents per credit (annual billing; at $10.59 billed monthly it is about 0.106 cents). A top-up costs 25% more, 0.1125 cents. Route the same run through AI, and the credit count moves with the token count.
 :::
 
 ::scorecard

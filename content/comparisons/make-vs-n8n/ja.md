@@ -1,25 +1,25 @@
 ---
 title: "Make vs n8n — 1アクションずつ数える課金と、1回の実行で数える課金。閉じたクラウドと、配るソース"
-description: "ワークフロー自動化のMakeとn8nを、2026年10月6日時点の公式ページ・ヘルプ・ドキュメント・リポジトリだけで比較する。Makeはシナリオの各アクションを1クレジットと数え、月9ドルで1万クレジットから。n8nはワークフローの実行1回を1と数え、月20ユーロで2,500回から。Makeは自社のAWS上でしか動かず、n8nはソースを配って自分のサーバーでも動く。無料の形、AIの課金、データを置く場所、親会社と投資家、アフィリエイトの条件を同じ項目で並べ、どちらの数え方が自分の使い方に合うかを決める材料を解剖する。"
+description: "ワークフロー自動化のMakeとn8nを、2026年12月22日時点の公式ページ・ヘルプ・ドキュメント・リポジトリを中心に比較する。Makeはシナリオの各アクションを1クレジットと数え、年払いで月9ドル（日本を含む価格表）の1万クレジットから。n8nはワークフローの実行1回を1と数え、月20ユーロで2,500回から。Makeは自社のAWS上でしか動かず、n8nはソースを配って自分のサーバーでも動く。無料の形、AIの課金、データを置く場所、親会社と投資家、アフィリエイトの条件を同じ項目で並べ、どちらの数え方が自分の使い方に合うかを決める材料を解剖する。"
 lead: "どちらもノードをつないで業務を自動化するツールで、どちらもAIエージェントを売り物にし、どちらもアフィリエイトで12カ月の報酬を払う。違うのは、何を数えて請求するかと、ソースコードをどこに置いているかだ。Makeは1アクションを1クレジットと数え、Celonis傘下のクラウドで動かす。n8nは1回の実行を1と数え、GitHubで配ったソースを自分のサーバーでも動かせる。両社の公式ページを同じ日に読み、数え方と置き場所の違いが料金と事業にどう現れるかを解剖する。"
 slugA: "make"
 slugB: "n8n"
 publishedAt: "2026-10-06"
 updatedAt: "2026-12-22"
-lastVerified: "2026-10-06"
+lastVerified: "2026-12-22"
 sources:
   - label: "Make公式: Pricing"
     url: "https://www.make.com/en/pricing"
     accessedAt: "2026-10-06"
   - label: "Makeヘルプセンター: Extra credits"
     url: "https://help.make.com/extra-credits"
-    accessedAt: "2026-10-06"
+    accessedAt: "2026-12-22"
   - label: "Make公式: Affiliate program"
     url: "https://www.make.com/en/affiliate"
-    accessedAt: "2026-10-06"
+    accessedAt: "2026-12-22"
   - label: "Make公式: Security"
     url: "https://www.make.com/en/security"
-    accessedAt: "2026-10-06"
+    accessedAt: "2026-12-22"
   - label: "Make公式: Make launches AI Agents（2025-04-14）"
     url: "https://www.make.com/en/make-ai-agents-press-release"
     accessedAt: "2026-10-06"
@@ -28,19 +28,19 @@ sources:
     accessedAt: "2026-10-06"
   - label: "n8n公式: Plans and Pricing"
     url: "https://n8n.io/pricing/"
-    accessedAt: "2026-10-06"
+    accessedAt: "2026-12-22"
   - label: "n8n公式: Affiliate program"
     url: "https://n8n.io/affiliates/"
-    accessedAt: "2026-10-06"
+    accessedAt: "2026-12-22"
   - label: "n8n公式ドキュメント: Choose how to use n8n"
     url: "https://docs.n8n.io/choose-how-to-use-n8n"
-    accessedAt: "2026-10-06"
+    accessedAt: "2026-12-22"
   - label: "n8n公式ドキュメント: Try free then choose a plan"
     url: "https://docs.n8n.io/deploy/use-n8n-cloud/start-your-free-trial"
-    accessedAt: "2026-10-06"
+    accessedAt: "2026-12-22"
   - label: "n8n公式ドキュメント: Choose n8n's database"
     url: "https://docs.n8n.io/deploy/host-n8n/configure-n8n/choose-n8ns-database"
-    accessedAt: "2026-10-06"
+    accessedAt: "2026-12-22"
   - label: "n8n公式ブログ: n8n raises $180M Series C（2025-10-09）"
     url: "https://blog.n8n.io/series-c/"
     accessedAt: "2026-10-06"
@@ -49,7 +49,7 @@ sources:
     accessedAt: "2026-10-06"
   - label: "GitHub: n8n-io/n8n（LICENSE.md）"
     url: "https://github.com/n8n-io/n8n/blob/master/LICENSE.md"
-    accessedAt: "2026-10-06"
+    accessedAt: "2026-12-22"
   - label: "GitHub: n8n-io/n8n Security Advisories"
     url: "https://github.com/n8n-io/n8n/security/advisories"
     accessedAt: "2026-10-06"
@@ -65,28 +65,31 @@ sources:
   - label: "PricingSaaS: Make raises Core, Pro and Teams prices, trims annual discount to flat 25%（2026-12-21）"
     url: "https://pricingsaas.com/companies/make/diffs/2026W52"
     accessedAt: "2026-12-22"
+  - label: "Gravity: Make pricing explained（2026-10-29公開、12-10更新。国別の価格表）"
+    url: "https://gravity.fast/blog/make-pricing-explained/"
+    accessedAt: "2026-12-22"
 ---
 
 [Make](/ja/articles/make)と[n8n](/ja/articles/n8n)は、同じ仕事をする。アプリとアプリをつなぎ、条件で分岐し、AIを呼び、人の手を減らす。どちらも欧州の会社で（Makeはプラハ、n8nはベルリン）、どちらも2025年にAIエージェントを看板に掲げた。2本の解剖記事を重ねると、違いは機能の一覧ではなく、数え方と置き場所に出ている。
 
-この記事は、両社の公式ページ・ヘルプ・ドキュメント・リポジトリを2026年10月6日に読み直してまとめた。当サイトはどちらのツールでも同じワークフローを実際に動かして比べてはおらず、使いやすさや速さの優劣は扱わない。
+この記事は、両社の公式ページ・ヘルプ・ドキュメント・リポジトリを2026年10月6日に読んで書き、12月22日に確かめ直した（Makeの料金ページは国ごとの価格表を直接は開けなかったため、下に書いた外部の記録で補った）。当サイトはどちらのツールでも同じワークフローを実際に動かして比べてはおらず、使いやすさや速さの優劣は扱わない。
 
 ## 何を数えて請求するか
 
 料金表の見出しからして、数える単位が違う。
 
 :::fact
-Makeの料金ページ（2026年10月6日確認・米ドル・月払い表示）によれば、Freeは月1,000クレジットで有効なシナリオ2本、実行間隔は最短15分、実行時間5分まで。Coreは1万クレジットで月9ドル、Proは同じ1万クレジットで月16ドル、Teamsは月29ドルで、いずれも有効なシナリオは無制限、間隔は1分まで、実行時間40分まで。Enterpriseは個別見積もり。年払いは「15%以上お得」と表示される。同じページは、シナリオの各モジュールのアクション（Google Sheetに行を足す、Gmailのデータを取るなど）が1クレジットと数えられ、エラーハンドラーとルーターは消費しないと説明する。ヘルプセンターのExtra creditsページは、月9ドルで1万クレジットのプランでは1クレジット0.0009ドル、買い足しは25%増しで1,000クレジットが1.125ドルだと例示している。なお、PricingSaaSの記録では、12月20日からの表示価格はCoreが月12ドル、Proが月21ドル、Teamsが月38ドル、年払いは25%引きで、当サイトが10月に見た額より高い。この記事の計算は10月の額のままにしてある。
+Makeの料金ページ（2026年10月6日確認・米ドル・年払いの月額）によれば、Freeは月1,000クレジットで有効なシナリオ2本、実行間隔は最短15分、実行時間5分まで。Coreは1万クレジットで月9ドル、Proは同じ1万クレジットで月16ドル、Teamsは月29ドルで、いずれも有効なシナリオは無制限、間隔は1分まで、実行時間40分まで。Enterpriseは個別見積もり。月払いより「15%以上お得」と表示される。同じページは、シナリオの各モジュールのアクション（Google Sheetに行を足す、Gmailのデータを取るなど）が1クレジットと数えられ、エラーハンドラーとルーターは消費しないと説明する。ヘルプセンターのExtra creditsページは、月9ドルで1万クレジットのプランでは1クレジット0.0009ドル、買い足しは25%増しで1,000クレジットが1.125ドルだと例示している。なお、Makeの価格表は国によって違う。Gravityの調べ（2026-10-29公開）によれば、9ドル・16ドル・29ドルは日本を含む13か国の年払いの額で、月払いなら10.59ドル・18.82ドル・34.12ドルになる。米国の価格表はそれより高く、PricingSaaSの12月20日の記録では年払いで月12ドル・21ドル・38ドルだ。この記事の計算には、日本を含む価格表の年払いの額を使う。
 :::
 
 :::fact
-n8nの料金ページ（2026年10月6日確認・ユーロ・年払い表示）によれば、クラウド版のStarterは月20ユーロで月2,500回の実行、Proは月50ユーロで月10,000回、Businessは月667ユーロでセルフホスト専用の月40,000回、Enterpriseは個別見積もり。年払いは17%引き。見出しには「実行回数に応じた課金で、複雑さは問わない」「ステップ数は無制限」とあり、本文は「ステップ単位やユーザー単位で課金する他のツールと違い、n8nはワークフローが最初から最後まで動いたときだけ課金する」と書く。一方で、1回の実行の最長時間はStarterが5分、Proが40分、同時実行はStarterが5、Proが20または50という上限が別にある。
+n8nの料金ページ（2026年12月22日確認・ユーロ・年払い表示）によれば、クラウド版のStarterは月20ユーロで月2,500回の実行、Proは月50ユーロで月10,000回、Businessは月667ユーロでセルフホスト専用の月40,000回、Enterpriseは個別見積もり。年払いは17%引き。見出しには「実行回数に応じた課金で、複雑さは問わない」「ステップ数は無制限」とあり、本文は「ステップ単位やユーザー単位で課金する他のツールと違い、n8nはワークフローが最初から最後まで動いたときだけ課金する」と書く。一方で、1回の実行の最長時間はStarterが5分、Proが40分、同時実行はStarterが5、Proが20または50という上限が別にある。
 :::
 
 | 項目 | Make | n8n（クラウド版） |
 | --- | --- | --- |
 | 数える単位 | シナリオの各アクション＝1クレジット | ワークフローの実行1回＝1（ステップ数は数えない） |
-| 最も安い有料プラン | Core 月9ドル・1万クレジット | Starter 月20ユーロ・2,500回（年払い） |
+| 最も安い有料プラン | Core 月9ドル・1万クレジット（年払い・日本を含む価格表） | Starter 月20ユーロ・2,500回（年払い） |
 | 1単位の定価（当サイトの計算） | 0.0009ドル/クレジット（ヘルプの例示） | 0.008ユーロ/回（20÷2,500） |
 | 1回の実行の最長時間 | Free 5分、Core以上40分 | Starter 5分、Pro以上40分 |
 | 実行間隔・同時実行の上限 | Free 15分、Core以上1分 | 同時実行 Starter 5、Pro 20〜50、Enterprise 200以上 |
@@ -123,7 +126,7 @@ Makeの無料は「小さく使い続ける」ための枠で、n8nの無料は�
 ## AIの課金は、どちらもクレジット
 
 :::fact
-Makeは2025年4月14日のプレスリリースでMake AI Agentsを発表し、20万以上の企業、2,000以上のアプリ、3万以上のアクションを挙げた。[Make](/ja/articles/make)の記事で確認したとおり、ヘルプセンターはMake's AI Providerを全プランで使えるとし、OpenAIやAnthropicのアカウントなしでトークン数と操作数に応じたクレジットをMakeに払う仕組みで、有料プランでは自分のプロバイダー接続を使って操作数分だけMakeに払うこともできる。12月10日からは標準の段階モデルがGPT-6系に替わり、同じ処理に要るクレジットがSmallとMediumで1.25〜2倍、Largeで2.5〜4倍に増えた。n8nの料金ページ（2026年10月6日確認）は、AI Agentノード、MCP Server Trigger、MCPクライアント、ツール呼び出しへの人間の承認、ホスト型チャット、「APIキーなしで使えるAIモデル」（Gatewayクレジット）、ワークフローを作るAssistant（Starterで月1,600クレジット、Proで最大9,600）を機能表に並べる。
+Makeは2025年4月14日のプレスリリースでMake AI Agentsを発表し、20万以上の企業、2,000以上のアプリ、3万以上のアクションを挙げた。[Make](/ja/articles/make)の記事で確認したとおり、ヘルプセンターはMake's AI Providerを全プランで使えるとし、OpenAIやAnthropicのアカウントなしでトークン数と操作数に応じたクレジットをMakeに払う仕組みで、有料プランでは自分のプロバイダー接続を使って操作数分だけMakeに払うこともできる。12月10日からは標準の段階モデルがGPT-6系に替わり、同じ処理に要るクレジットがSmallとMediumで1.25〜2倍、Largeで2.5〜4倍に増えた。n8nの料金ページ（2026年12月22日確認）は、AI Agentノード、MCP Server Trigger、MCPクライアント、ツール呼び出しへの人間の承認、ホスト型チャット、「APIキーなしで使えるAIモデル」（Gatewayクレジット）、ワークフローを作るAssistant（Starterで月1,600クレジット、Proで最大9,600）を機能表に並べる。
 :::
 
 | 項目 | Make | n8n |
@@ -141,11 +144,11 @@ Makeは2025年4月14日のプレスリリースでMake AI Agentsを発表し、2
 ## どこで動き、誰のソースか
 
 :::fact
-Makeの公式Securityページ（2026年10月6日確認）によれば、MakeのインフラはAmazon AWS EC2のプライベートインスタンス（Amazon VPC）に置かれ、2つのゾーンに展開し、保存データはAES-256とAWS KMS、通信はTLS 1.2と1.3、SOC 2 Type IIとSOC 3の監査、ISO 27001認証の情報セキュリティプログラム、ログ保持は既定30日、Enterpriseは99.5%の稼働率が付く。[Make](/ja/articles/make)の記事で見たとおり、APIは組織のゾーン（例: eu1.make.com）ごとに分かれる。Makeのソースコードは公開されておらず、GitHubのintegromat組織にあるのは旧版のmake-mcp-server（TypeScript・MIT）などの周辺ツールだ。
+Makeの公式Securityページ（2026年12月22日確認）によれば、MakeのインフラはAmazon AWS EC2のプライベートインスタンス（Amazon VPC）に置かれ、2つのゾーンに展開し、保存データはAES-256とAWS KMS、通信はTLS 1.2と1.3、SOC 2 Type IIとSOC 3の監査、ISO 27001認証の情報セキュリティプログラム、ログ保持は既定30日、Enterpriseは99.5%の稼働率が付く。[Make](/ja/articles/make)の記事で見たとおり、APIは組織のゾーン（例: eu1.make.com）ごとに分かれる。Makeのソースコードは公開されておらず、GitHubのintegromat組織にあるのは旧版のmake-mcp-server（TypeScript・MIT）などの周辺ツールだ。
 :::
 
 :::fact
-n8nのリポジトリのLICENSE.md（2026年10月6日確認）によれば、ファイル名に.ee.を含むか、ディレクトリ名が.eeのソースはSustainable Use Licenseの対象外でn8n Enterprise Licenseが要り、それ以外はSustainable Use License 1.0で、自社の内部業務・非商用・個人利用に限って使用・改変でき、他者への提供は非商用かつ無償の場合だけ許される。公式ドキュメント「Choose n8n's database」によれば、セルフホストの既定はSQLiteでPostgreSQLにも対応し、n8n CloudはStarter・ProがSQLite、Enterprise ScalingのみPostgreSQLを使う。GitHubのSecurity Advisoriesには、2026年10月6日時点で210件の勧告が公開され、2025年が14件、2026年が196件（9月30日まで）で、critical 22件を含む。
+n8nのリポジトリのLICENSE.md（2026年12月22日確認）によれば、ファイル名に.ee.を含むか、ディレクトリ名が.eeのソースはSustainable Use Licenseの対象外でn8n Enterprise Licenseが要り、それ以外はSustainable Use License 1.0で、自社の内部業務・非商用・個人利用に限って使用・改変でき、他者への提供は非商用かつ無償の場合だけ許される。公式ドキュメント「Choose n8n's database」によれば、セルフホストの既定はSQLiteでPostgreSQLにも対応し、n8n CloudはStarter・ProがSQLite、Enterprise ScalingのみPostgreSQLを使う。GitHubのSecurity Advisoriesには、2026年10月6日時点で210件の勧告が公開され、2025年が14件、2026年が196件（9月30日まで）で、critical 22件を含む。10月27日の時点では225件に増えていた。
 :::
 
 | 項目 | Make | n8n |
@@ -153,7 +156,7 @@ n8nのリポジトリのLICENSE.md（2026年10月6日確認）によれば、フ
 | 動く場所 | Makeのクラウドのみ（AWS EC2、EU/USのゾーン） | n8n Cloud、または自分のサーバー（Docker。npmでの導入は3.0で終了） |
 | ソースコード | 非公開 | 公開（Sustainable Use License＋.eeはEnterprise License） |
 | 自分のインフラで動かす選択肢 | なし | あり（Community・Business・Enterprise） |
-| 脆弱性情報の公開 | Securityページに監査と認証の記載 | GitHub Security Advisoriesで個別に公開（2026年に196件） |
+| 脆弱性情報の公開 | Securityページに監査と認証の記載 | GitHub Security Advisoriesで個別に公開（2026年は9月末までに196件） |
 | 更新の責任 | Make | クラウドはn8n、セルフホストは利用者 |
 
 :::fact
@@ -183,7 +186,7 @@ Makeの数字は「組織」で、n8nの数字は「ビルダー」と「エン�
 ## アフィリエイトの条件
 
 :::fact
-Makeの公式アフィリエイトページ（2026年10月6日確認）によれば、報酬は紹介したすべてのユーザーに対して12カ月間35%で、対象はサブスクリプションの支払い、買い足した操作（クレジット）は対象外。クリックから登録までの猶予は30日、支払いはWise経由で、最低100ドルかつ3人の有料ユーザーの紹介が必要。有料広告は可能だが、Celonisの書面同意なしに商標「Make」を広告のタイトルにも本文にも使ってはならない。n8nの公式アフィリエイトページ（同日確認）によれば、n8n Cloudの紹介に対して12カ月間、純収入の30%で、対象はStarterとPro。支払いはPayPalで月1回、残高100ユーロ以上のとき。有料広告キャンペーンは一切禁止で、違反すればプログラムから外される。
+Makeの公式アフィリエイトページ（2026年12月22日確認）によれば、報酬は紹介したすべてのユーザーに対して12カ月間35%で、対象はサブスクリプションの支払い、買い足した操作（クレジット）は対象外。クリックから登録までの猶予は30日、支払いはWise経由で、最低100ドルかつ3人の有料ユーザーの紹介が必要。有料広告は可能だが、Celonisの書面同意なしに商標「Make」を広告のタイトルにも本文にも使ってはならない。n8nの公式アフィリエイトページ（同日確認）によれば、n8n Cloudの紹介に対して12カ月間、純収入の30%で、対象はStarterとPro。支払いはPayPalで月1回、残高100ユーロ以上のとき。有料広告キャンペーンは一切禁止で、違反すればプログラムから外される。
 :::
 
 | 項目 | Make | n8n |
