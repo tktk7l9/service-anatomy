@@ -5,7 +5,7 @@ lead: "AIコーディングツールを選ぶとき、かつての比較軸は�
 slugA: "cursor"
 slugB: "github-copilot"
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 sources:
   - label: "SpaceXSI公式: Cursor is now Grok Build（2026-11-30・Grok Buildへの改称）"
@@ -101,11 +101,19 @@ sources:
   - label: "Microsoft IR: FY26 第4四半期 決算説明会（2026-07-29）"
     url: "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4"
     accessedAt: "2026-11-02"
+  - label: "Grok Build公式ドキュメント: Models & Pricing（旧Cursorのモデル単価）"
+    url: "https://docs.grok.com/build/agents-window/models-and-pricing"
+    accessedAt: "2026-12-22"
+  - label: "GitHub Changelog: Copilot code review: Max, Adaptive, security scans, and holiday discount（2026-12-15）"
+    url: "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
+    accessedAt: "2026-12-22"
 expires:
   - date: "2026-12-31"
-    claim: "CopilotのPro・Pro+・Maxのフレックス枠は可変とされている。現在の枠と比較表を確認する"
-  - date: "2026-12-31"
     claim: "CopilotのFusionのモデル費用30%割引（12月31日までに延長）。終了後の扱いを確認する"
+  - date: "2027-01-13"
+    claim: "Copilotコードレビューの既定がBalancedであること（2027年1月14日にAdaptiveへ変わる予定）。変わったあとの記述に直す"
+  - date: "2027-01-31"
+    claim: "CopilotのPro・Pro+・Maxのフレックス枠は可変とされている。現在の枠と比較表を確認する"
 ---
 
 [Cursor](/ja/articles/cursor)と[GitHub Copilot](/ja/articles/github-copilot)は、同じ棚に並べて比べられることが多い。ただし2026年に入って、両方の料金表が別の形へ作り変えられた。Copilotは6月に、リクエスト数からトークンへ課金の単位を移した。Cursorは10月に、新規の顧客にはGrokとXと同じ購読を販売する形になった。この記事は、両社の公式ページを2026年11月2日に読み、書かれている数字と条件を並べる。当サイトは両製品を長期間使い込んだ体験を書いているのではなく、公開されている料金表とドキュメントを突き合わせている。料金はこの数か月で大きく動いているので、契約の前に必ず公式ページを確認してほしい。
@@ -148,6 +156,8 @@ Copilotは法人のプランを、クレジットの価格に含める形で据�
 | MAI-Code-1.1-Flash | 掲載なし | 0.20／0.02／1.20 |
 
 Cursorの自社枠のモデルの単価は、週次の枠を超えた場合に適用される。枠の内側では、モデルごとに異なる速度で枠を消費すると説明されている。
+
+12月に両社のドキュメントを読み直しても（Grok Buildは12月21日、Copilotは12月10日時点の写し）、Claude Opus 5.5、Fable 5.1、Grok 4.7の単価は変わらず一致していた。どちらにもClaude Fable 5.2が8／0.20／40で加わっている。
 :::
 
 :::guess
@@ -187,7 +197,7 @@ Copilotのプラン比較ページには、Anthropic、OpenAI、Microsoft、Goog
 | 費用 | プランの枠を消費 | AIクレジットに加えて、Actionsまたはサンドボックスの計測 |
 | 他社のエージェント | 掲載なし | ClaudeとCodexを公開プレビューで提供 |
 
-コードレビューは、CursorではBugbotがPremium以上のプランに含まれ、CopilotではPro以上で使える。Copilotのレビューは、既定のBalancedで1回平均約1.5ドルが目安とされ、Actionsの分数が別途かかる。
+コードレビューは、CursorではBugbotがPremium以上のプランに含まれ、CopilotではPro以上で使える。Copilotのレビューは、既定のBalancedで1回平均約1.5ドルが目安とされ、Actionsの分数が別途かかる。GitHubのChangelog（2026年12月15日）によれば、この既定は2027年1月14日に、プルリクエストごとに努力量を選ぶAdaptiveへ変わる。
 
 Cursorはさらに、自社のGitホスティングOriginをアーリーベータで提供している。リポジトリの作成、GitHubからのミラー、プルリクエストの作成・レビュー・マージができるとされる。Copilotは逆に、GitHub以外のリポジトリには対応しないと明記している。
 :::

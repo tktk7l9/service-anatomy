@@ -5,7 +5,7 @@ lead: "Choosing an AI coding tool used to come down to the editor and how smart 
 slugA: "cursor"
 slugB: "github-copilot"
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 sources:
   - label: "SpaceXSI official: Cursor is now Grok Build (2026-11-30, the renaming to Grok Build)"
@@ -101,11 +101,19 @@ sources:
   - label: "Microsoft IR: FY26 Q4 earnings conference call (2026-07-29)"
     url: "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4"
     accessedAt: "2026-11-02"
+  - label: "Grok Build docs: Models & Pricing (model prices of the former Cursor)"
+    url: "https://docs.grok.com/build/agents-window/models-and-pricing"
+    accessedAt: "2026-12-22"
+  - label: "GitHub Changelog: Copilot code review: Max, Adaptive, security scans, and holiday discount (2026-12-15)"
+    url: "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
+    accessedAt: "2026-12-22"
 expires:
   - date: "2026-12-31"
-    claim: "Copilot's Pro, Pro+ and Max flex allotments are described as variable. Check the current amounts and the comparison table"
-  - date: "2026-12-31"
     claim: "Copilot's 30% model-cost discount on Fusion (extended to December 31). Check what applies after it ends"
+  - date: "2027-01-13"
+    claim: "Balanced being the default of Copilot code review (scheduled to change to Adaptive on January 14, 2027). Rewrite once it has changed"
+  - date: "2027-01-31"
+    claim: "Copilot's Pro, Pro+ and Max flex allotments are described as variable. Check the current amounts and the comparison table"
 ---
 
 [Cursor](/en/articles/cursor) and [GitHub Copilot](/en/articles/github-copilot) are often compared on the same shelf, but in 2026 both rebuilt their price lists into new shapes. Copilot moved its billing unit from requests to tokens in June. Cursor began selling to new customers in October through the same subscription as Grok and X. This piece reads both companies' official pages on November 2, 2026 and lays out the numbers and conditions as written. We are not reporting on long-term hands-on use; we are comparing public price lists and documentation. Prices have moved a lot in recent months, so check the official pages before you subscribe.
@@ -148,6 +156,8 @@ Compare the same model and the list prices match. Here are the per-million-token
 | MAI-Code-1.1-Flash | Not listed | 0.20 / 0.02 / 1.20 |
 
 Cursor's own-pool rates apply beyond the weekly pool. Inside the pool, models are said to draw it down at different rates.
+
+When we read both sets of docs again in December (Grok Build as of December 21, Copilot in a copy as of December 10), the prices of Claude Opus 5.5, Fable 5.1 and Grok 4.7 were unchanged and still matched. Both had added Claude Fable 5.2 at 8 / 0.20 / 40.
 :::
 
 :::guess
@@ -187,7 +197,7 @@ Both have agents that run tasks in the cloud and return pull requests.
 | Cost | Draws on the plan's usage | AI credits, plus Actions or sandbox meters |
 | Other companies' agents | Not listed | Claude and Codex in public preview |
 
-For code review, Cursor's Bugbot is included from Premium, and Copilot's is available from Pro. Copilot's review is estimated at about $1.50 on average per review at the default Balanced level, with Actions minutes on top.
+For code review, Cursor's Bugbot is included from Premium, and Copilot's is available from Pro. Copilot's review is estimated at about $1.50 on average per review at the default Balanced level, with Actions minutes on top. According to GitHub's changelog (December 15, 2026), that default changes on January 14, 2027 to Adaptive, which picks the effort level for each pull request.
 
 Cursor also offers its own git forge, Origin, in early beta. It is said to let you create repositories, mirror from GitHub, and open, review and merge pull requests. Copilot, conversely, states it does not work with repositories hosted outside GitHub.
 :::
