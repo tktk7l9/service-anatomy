@@ -71,6 +71,9 @@ sources:
   - label: "Zapier: Pricing"
     url: "https://zapier.com/pricing"
     accessedAt: "2026-12-21"
+  - label: "Zapier: Pricing (text version with the price of every tier)"
+    url: "https://zapier.com/pricing.md"
+    accessedAt: "2026-12-22"
   - label: "Zapier: Task usage rates (tasks per step)"
     url: "https://zapier.com/pricing/rates"
     accessedAt: "2026-12-21"
@@ -238,7 +241,7 @@ Each stage on its own was a known kind of loose setting; joined together they be
 Revenue comes from a monthly fee set by the task tier plus pay-per-task charges above it. However many products there are, billing collapses to how many tasks were used.
 
 :::fact
-According to the official pricing page (as of 2026-10-06), Professional starts at $19.99 a month (annual) on the 750-task tier and the cost per task falls as the tier rises. The page says: "Pick any task tier, and if you reach your limit, you'll be switched to pay-as-you-go unless you turn it off or move up to a higher tier." Yearly billing saves 33%, and non-profits get 15% off any paid plan excluding pay-per-task charges. The Free plan's 100 tasks have no pay-per-task option and simply stop at the limit. Zapier MCP is included in every plan at 2 tasks per tool call (on the December 21 pricing page, free until January 5, 2027 and 1 task after that), and the SDK is free while in beta. According to the help center, the pay-per-task ceiling is 3 times the plan's task limit, after which Zaps pause until the next usage period.
+According to the official pricing page (as of 2026-10-06), Professional starts at $19.99 a month (annual) on the 750-task tier and the cost per task falls as the tier rises. According to the text version of the pricing page (checked December 22), the monthly price on annual billing is $49 for 2,000 tasks, $89 for 5,000, $129 for 10,000 and $489 for 100,000, which takes the cost per task from about 2.7 cents down to about 0.5 cents (the per-task figures are this site's calculation). The pay-per-task rate is 1.25 times the base rate on annual billing and 2.5 times on monthly billing. The page says: "Pick any task tier, and if you reach your limit, you'll be switched to pay-as-you-go unless you turn it off or move up to a higher tier." Yearly billing saves 33%, and non-profits get 15% off any paid plan excluding pay-per-task charges. The Free plan's 100 tasks have no pay-per-task option and simply stop at the limit. Zapier MCP is included in every plan at 2 tasks per tool call (on the December 21 pricing page, free until January 5, 2027 and 1 task after that), and the SDK is free while in beta. According to the help center, the pay-per-task ceiling is 3 times the plan's task limit, after which Zaps pause until the next usage period.
 :::
 
 :::fact
