@@ -96,7 +96,16 @@ sources:
     accessedAt: "2026-10-11"
   - label: "beehiiv公式: PricingのMarkdown版（購読者数ごとの料金表・プランごとの機能）"
     url: "https://www.beehiiv.com/pricing.md"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-22"
+  - label: "beehiiv公式ブログ: 料金とプラン名の改定（2026-10-01）"
+    url: "https://www.beehiiv.com/blog/beehiiv-pricing-2026"
+    accessedAt: "2026-12-22"
+  - label: "Net Influencer: beehiiv Raises Prices, Faces Pushback From Creators（2026-10-06）"
+    url: "https://www.netinfluencer.com/beehiiv-raises-prices-faces-pushback-from-creators/"
+    accessedAt: "2026-12-22"
+  - label: "usagepricing.com: beehiivの料金ページの変更の記録（2026-12-01・Webサイトビルダーとカスタムページ）"
+    url: "https://www.usagepricing.com/blueprint/activity/beehiiv-2026-12-01-free-advanced-website-builder"
+    accessedAt: "2026-12-22"
   - label: "beehiiv公式: About（創業者・社員数・2026年第2四半期の数字）"
     url: "https://www.beehiiv.com/about"
     accessedAt: "2026-10-11"
@@ -197,7 +206,7 @@ About（2026-10-11確認）によれば、beehiivは2021年に、Morning Brewの
 :::
 
 :::fact
-料金ページ（2026-10-11確認・米ドル）の初期表示は「購読者1,000人まで・年払い」で、Freeは0ドル、Liteは月49ドル、Proは月95ドル、Enterpriseは個別見積もり。同じページのMarkdown版（/pricing.md）によれば、同じ1,000人の段階の月払いはLiteが59ドル、Proが109ドルで、年払いの総額はLiteが588ドル、Proが1,140ドル。料金は購読者数の段階で上がり、Freeは2,500人まで、Liteは10万人の段階まで（年払いで月399ドル、月払いで469ドル）、Proは25万人以上の段階まで（同869ドル、999ドル）売られる。FAQは、年払いなら月払いより最大20%安いと書くが、料金表から計算すると13〜17%だ。同じFAQによれば、メールの送信数はどのプランでも無制限で、有料購読とデジタル商品の売上からbeehiivは0%しか取らず、書き手は稼いだ額から[Stripe](/ja/articles/stripe)の標準の決済手数料（1件あたり2.9%＋0.30ドル）を引いた分を受け取る。Liteで広告ネットワーク、有料購読、自動化、MCPの書き込みが、Proでbeehiivのブランド表示の削除、AIのボットの制御、Send API、最大10のパブリケーションが、EnterpriseでSSO（SAML）、専用IP、学習に使わずデータを保持しない設定、自前のAIモデルの鍵が加わる。Markdown版は、Liteで加わるAd NetworkとRecommendationsを「試用中は不可・一部の地域では不可」と注記する。2026年8月20日のプロダクト更新は上位のプランを「Max」と呼んでいたが、2026-10-11の料金ページに並ぶプランはFree・Lite・Pro・Enterpriseだった。2026年12月21日に再確認した/pricing.mdでは、価格と購読者数の段階は変わらず、Liteの機能一覧に「Community」と「beehiiv Agent (Write Access)」が新しい項目として加わっていた。比較表では、beehiivのエージェントによる書き込みはLite以上で使え、Freeでは使えない。
+料金ページ（2026-10-11確認・米ドル）の初期表示は「購読者1,000人まで・年払い」で、Freeは0ドル、Liteは月49ドル、Proは月95ドル、Enterpriseは個別見積もり。同じページのMarkdown版（/pricing.md）によれば、同じ1,000人の段階の月払いはLiteが59ドル、Proが109ドルで、年払いの総額はLiteが588ドル、Proが1,140ドル。料金は購読者数の段階で上がり、Freeは2,500人まで、Liteは10万人の段階まで（年払いで月399ドル、月払いで469ドル）、Proは25万人以上の段階まで（同869ドル、999ドル）売られる。FAQは、年払いなら月払いより最大20%安いと書くが、料金表から計算すると13〜17%だ。同じFAQによれば、メールの送信数はどのプランでも無制限で、有料購読とデジタル商品の売上からbeehiivは0%しか取らず、書き手は稼いだ額から[Stripe](/ja/articles/stripe)の標準の決済手数料（1件あたり2.9%＋0.30ドル）を引いた分を受け取る。Liteで広告ネットワーク、有料購読、自動化、MCPの書き込みが、Proでbeehiivのブランド表示の削除、AIのボットの制御、Send API、最大10のパブリケーションが、EnterpriseでSSO（SAML）、専用IP、学習に使わずデータを保持しない設定、自前のAIモデルの鍵が加わる。Markdown版は、Liteで加わるAd NetworkとRecommendationsを「試用中は不可・一部の地域では不可」と注記する。この4つの名前は、2026年10月1日の料金改定で、それまでのLaunch・Scale・Maxから変わったものだ。2026年12月21日に再確認した/pricing.mdでは、価格と購読者数の段階は変わらず、Liteの機能一覧に「Community」と「beehiiv Agent (Write Access)」が新しい項目として加わっていた。比較表では、beehiivのエージェントによる書き込みはLite以上で使え、Freeでは使えない。12月1日には、上位版のWebサイトビルダーがFreeを含む全プランに入り、Liteで作れるカスタムページは5から10に増えた。
 :::
 
 :::pull
@@ -263,6 +272,10 @@ beehiivの広告ネットワークは、2022年9月のシードの追加の発�
 
 :::fact
 2023年6月21日のシリーズAの記事は、継続課金のSaaSの売上のほかに、広告ネットワーク、Boosts、講座という3つの売上の柱があると書いた。同じ記事は、最初の12か月は顧客の獲得に1ドルも使わず、月々の伸びの約90%はお金をかけない自然な伸びだとも書く。売上は、2022年12月の約9万ドル（2023年11月16日のCEOのブログ）から、2023年6月のランレート400万ドル、2023年通年で約700万ドルの見込み、2024年11月の月約200万ドル、2025年7月のARR2,000万ドル突破を経て、2025年11月に年換算3,200万ドルになった。2026年9月24日掲載の求人は、ARR3,000万ドル超、前年比100%の成長と書く。2025年11月19日のブログによれば、利用者がbeehiivの中で稼いだ額は累計4,500万ドル超で、自分で取ってきたスポンサー契約のように、beehiivの外で決済されるがbeehiivの上で生まれた稼ぎは1億ドル超と見積もる。公式のパートナーのページ（2026-10-11確認）によれば、紹介した有料の客の売上の最大60%を1年間、毎月受け取れる紹介制度があり、最初の成約でBronze（50%）になり、累計の成約数に応じてSilver（55%）、Gold（60%）へ上がる。クッキーは60日、紹介された側は14日間の試用と最初の3か月の20%引きを受け、支払いは毎月15日にDub.coを通じて行われ、これまでにパートナーへ200万ドル超が支払われた。BingやGoogleへの検索広告（特にブランド名やドメイン名）は禁じられ、MetaやLinkedInなどの広告は認められている。
+:::
+
+:::fact
+2026年10月1日、beehiivは料金を上げ、プランの名前をLaunchからFree、ScaleからLite、MaxからProに変えた。Net Influencerの記事（2026-10-06）によれば、購読者1万人の月払いは、Liteが109ドルから139ドルへ約28%、Proが219ドルから239ドルへ約9%上がった。CEOのDenk氏のブログは、約5年で2回目の改定だとし、既存の利用者は2026年11月1日以降の最初の更新から、年払いの利用者は契約期間が終わってから新しい料金になると書く。同じNet Influencerの記事は、移ってきた書き手から、広告の案件と単価が落ち込んだところへの値上げだという不満や、約束した機能が出る前の値上げへの不満が出た一方、購読料を取る書き手にとってはSubstackよりなお割安だという声もあったと伝える。
 :::
 
 :::fact

@@ -330,6 +330,12 @@
     "image": "https://static-web.grammarly.com/1e6ajr2k4140/1kGiUxfxoLhCPH7wGcvknN/c218a7bbcdfc24301fbbfb6ae9892ec6/default_social_share.png",
     "fetchedAt": "2026-10-10"
   },
+  "granola": {
+    "url": "https://www.granola.ai",
+    "title": "Granola: The AI notepad for back-to-back meetings",
+    "fetchedAt": "2026-12-22",
+    "siteName": "Granola"
+  },
   "herdr": {
     "url": "https://herdr.dev/",
     "title": "Herdr: the runtime coding agents run on",
