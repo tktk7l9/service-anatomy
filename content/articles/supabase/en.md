@@ -6,7 +6,7 @@ lead: "Supabase's official architecture document carries an unusual declaration:
 category: dev-tool
 tags: [database, postgres, open-source, backend, baas]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://supabase.com/"
 vendor: "Supabase Inc."
@@ -65,6 +65,9 @@ sources:
   - label: "Supabase (PR Newswire): Supabase announces $150M in new funding and Turso acquisition (2026-10-02)"
     url: "https://www.prnewswire.com/news-releases/supabase-announces-150m-in-new-funding-and-turso-acquisition-302896752.html"
     accessedAt: "2026-12-21"
+  - label: "TechCrunch: Some Supabase customers are publicly exposing reams of data (2026-09-25)"
+    url: "https://techcrunch.com/2026/09/25/some-supabase-customers-are-publicly-exposing-reams-of-peoples-data-to-the-web/"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -100,6 +103,16 @@ The official architecture document specifies each component and its origin. The 
 
 :::guess
 Adopting Haskell's PostgREST and Envoy as-is looks like the consequence of one consistent rule: if the best OSS for a layer already exists, adopt it; build only where nothing exists. The in-house components — auth, realtime, pooling — are precisely the gaps that appear when Postgres is used by many users over many connections; the choice of where to fill is what's sharp. The weakness of the strategy is upstream dependency, mitigated by sponsoring the adopted projects. Multigres, announced with the Series F (a horizontal-scaling layer for Postgres, with a Vitess co-creator hired to lead it), reads as the turning point where the bundling company first steps into building at the deepest layer.
+:::
+
+## About 16,000 databases left unlocked
+
+:::fact
+According to TechCrunch (September 25, 2026), the security company UpGuard found about 16,000 databases hosted on Supabase from which personal data could be read by outsiders. The causes are put down to basic misconfigurations and missing protections on the customers' side, including flaws in code written by AI. Supabase's chief information security officer, Bil Harmer, said the company had not seen the research, that projects are secure by default, and that under a shared responsibility customers control how their projects are configured.
+:::
+
+:::guess
+In a design where apps connect straight to the database, forgetting to write row-level permissions leaves the data open to the outside. What was a learning hurdle when people wrote the code appears to have become a risk of publishing without noticing, now that more people leave the building to AI. The growth in which over 60% of new databases arrive through AI tools and this number are presumably two sides of one phenomenon.
 :::
 
 ## Business model

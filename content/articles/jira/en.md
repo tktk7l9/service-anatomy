@@ -116,6 +116,12 @@ sources:
   - label: "TechHelp Canada: Atlassian Raises Jira and Confluence Cloud Prices Oct. 13 (prices before and after)"
     url: "https://techhelp.ca/atlassian-jira-confluence-cloud-prices-oct-13/"
     accessedAt: "2026-12-22"
+  - label: "BleepingComputer: Atlassian warns of critical file access flaw in Jira, Confluence (2026-10-06)"
+    url: "https://www.bleepingcomputer.com/news/security/atlassian-warns-of-critical-file-access-flaw-in-jira-confluence/"
+    accessedAt: "2026-12-22"
+  - label: "BleepingComputer: Hackers exploit critical Atlassian flaw after public PoC release (2026-10-07)"
+    url: "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-atlassian-flaw-after-public-poc-release/"
+    accessedAt: "2026-12-22"
 ---
 
 Jira is an issue tracker where software teams file issues (tickets), move them through a workflow they define, and keep track of them on boards and backlogs. Atlassian launched it as its first product in 2002, and over 24 years it became a staple of development teams. In this site's dissection of [Linear](/en/articles/linear), Jira is also the first name that comes up as the benchmark for slowness. In 2026, Jira is going through three switches at once: ending its self-managed edition, rebuilding its platform, and pricing AI.
@@ -166,6 +172,16 @@ The post of December 15, 2025 explains that Jira Cloud is being rebuilt from "a 
 
 :::guess
 Jira's platform appears to be keeping its one-database-per-tenant PostgreSQL as the source of truth while moving only the heavy reads into dedicated services. Issue display goes to the JIS cache, search to OpenSearch and permissions to Memcached, giving each read path its own home and appearing to cut back the "fetch when asked" behavior of an era when plugins could insert processing anywhere. That the December 2025 post makes change data capture (CDC) the standard and names the Data Lake and Rovo Search as what it enables suggests the rebuild is not only about speed but also groundwork for reliably extracting organizational context from every tenant to feed AI. The one-database-per-tenant design is described as a deliberate choice for isolation and scale in the Aurora post and as a server-era assumption carried into the cloud in the rebuild post, which suggests it is both. Ending Data Center can also be read as a decision to stop maintaining the same product in two lines, self-managed and cloud, and focus development on the new read platform.
+:::
+
+## Two hours' notice for self-managed servers
+
+:::fact
+In October 2026, a critical vulnerability (CVE-2026-21589) that lets someone who is not signed in read certain files was found in the self-managed editions of Jira, Confluence and other products. According to BleepingComputer, eight products are affected: the Data Center editions of Jira Software, Jira Service Management, Confluence, Bitbucket, Bamboo and Crowd, plus Crucible and Fisheye. Atlassian had already patched the cloud versions, so cloud customers need to take no action. A follow-up on October 7 reported that attempts to exploit the flaw were observed within two hours of a research company publishing how the attack works. The fixed versions of Jira Software are 9.12.40, 10.3.26 and 11.3.12, and those who cannot patch at once are advised to restrict access from outside, among other measures.
+:::
+
+:::guess
+The same flaw left cloud customers with nothing to do and self-managed customers with hours to fix it themselves. For organizations that keep using the Data Center edition, whose end is already set, this appears to be one more factor to weigh alongside the work of migrating.
 :::
 
 ## Business model

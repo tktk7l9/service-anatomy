@@ -65,6 +65,9 @@ sources:
   - label: "AICoder: Vercel Launches $5 and $20 Token Pass Tiers Alongside $10 Pro Holiday Bundle (2026-12-19, summary of the official changelog)"
     url: "https://aicoder.com/news/news-20261219-vercel-token-pass-5-20-tiers-holiday-bundle"
     accessedAt: "2026-12-22"
+  - label: "Vercel: Vercel April 2026 security incident (closed 2026-10-16)"
+    url: "https://vercel.com/kb/bulletin/vercel-april-2026-security-incident"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -100,6 +103,16 @@ Vercel's infrastructure consists of 126 PoPs and 19 compute regions (official do
 
 :::guess
 Fluid compute reads as a response to AI workloads breaking the serverless billing model. A function awaiting an LLM response spends most of its life billed for doing nothing; an execution model that serves other requests during the wait looks like a precondition for calling yourself an AI cloud. Keeping AWS underneath while building only the layers that define the experience — CDN, execution model, build — is one more answer to the question our Canva and Netflix dissections kept raising: at what abstraction do you build, and what do you buy? Vercel's split is consistent: build everything the developer touches, rent everything they don't.
+:::
+
+## The unauthorized access of April 2026
+
+:::fact
+On April 19, 2026, Vercel disclosed unauthorized access to its internal systems. According to its official bulletin, the attacker first compromised Context.ai, a third-party AI tool used by a Vercel employee, and from there took over the employee's Google Workspace account and then their Vercel account. Moving through internal systems, the attacker decrypted environment variables that were not marked "sensitive," in other words values stored so that they can be turned back into plain text. A limited subset of customers was affected and advised to rotate credentials, and a small number of accounts found later were notified as well. Vercel confirmed that the npm packages it publishes were not tampered with. Remediation was completed on October 16, with changes to the defaults for environment variables, team-wide management and the activity log.
+:::
+
+:::guess
+That the way in was not Vercel's own product but an outside AI tool an employee had connected marks this as an incident of a period when giving AI tools access to work accounts became common. From a user's side, whether an environment variable carried the "sensitive" mark appears to have decided whether it leaked. A service that makes deployment easy is also a place that holds a great many of its customers' secrets.
 :::
 
 ## Business model

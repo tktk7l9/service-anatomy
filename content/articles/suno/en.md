@@ -6,7 +6,7 @@ lead: "Suno generates a complete song — lyrics, melody, and vocals — from a 
 category: ai-tool
 tags: [ai-music, generative-ai, licensing, copyright, creative-tools]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://suno.com/"
 vendor: "Suno, Inc."
@@ -73,6 +73,9 @@ sources:
   - label: "Music Business Worldwide: Universal and Sony fight Suno's bid to freeze second lawsuit (2026-11-17)"
     url: "https://www.musicbusinessworldwide.com/universal-and-sony-fight-sunos-bid-to-freeze-second-lawsuit-warning-its-latest-ai-models-could-escape-scrutiny-until-at-least-2028/"
     accessedAt: "2026-12-21"
+  - label: "The Register: Suno breach affected 55M user accounts (2026-07-21)"
+    url: "https://www.theregister.com/security/2026/07/21/breach-of-ai-music-platform-suno-affected-55m-user-accounts/5275514"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -108,6 +111,16 @@ Per Suno's official blog, its latest music generation models are the v6 generati
 
 :::guess
 Signing with Audible Magic as early as October 2024 looks aimed at building out identification and remediation capability for cases where generated output resembles existing tracks, laying down a partial line of defense ahead of copyright claims. At the same time, Suno's own lack of technical disclosure about the composition of its training data plausibly reflects a transparency challenge common to generative AI music as a field. The Warner Music Group partnership appears to have clarified licensing for at least that one catalog, but how relationships with other labels get resolved likely depends on how the ongoing litigation plays out.
+:::
+
+## The exposure of 55 million users' data
+
+:::fact
+In July 2026 it emerged that data on Suno's users was circulating. According to information from Have I Been Pwned, which tracks leaks, as reported by The Register (July 21, 2026), it covers more than 55 million accounts. Most of it is email addresses, with phone numbers for people who signed up that way. Tens of thousands of Stripe payment records add names, addresses, purchase amounts, and card type, expiry date and last four digits. The person who claimed responsibility also presented source code that appears to date from 2023 and 2024, saying it shows songs and lyrics collected from YouTube Music and other services being used to train the AI. Suno did not immediately respond to the outlet.
+:::
+
+:::guess
+The dispute with the music industry is about what is in the training data, which Suno has not disclosed in detail on its own. With material said to show how that data was collected coming out together with users' information, the incident appears capable of mattering not only to users but also to the ongoing lawsuits. We have found no report that Suno has confirmed the authenticity or scope of that material.
 :::
 
 ## Business model

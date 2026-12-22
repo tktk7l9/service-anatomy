@@ -6,7 +6,7 @@ lead: "Ghost's official site displays, at this very moment, its ARR ($11.1 milli
 category: media
 tags: [publishing, newsletter, open-source, nonprofit, activitypub]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://ghost.org/"
 vendor: "Ghost Foundation"
@@ -60,6 +60,9 @@ sources:
   - label: "Ghost: changelog (October–December 2026 updates)"
     url: "https://ghost.org/changelog/"
     accessedAt: "2026-12-21"
+  - label: "The Hacker News: Ghost CMS CVE-2026-26980 Exploited to Hijack 700+ Sites (2026-05, updated 06-23)"
+    url: "https://thehackernews.com/2026/05/ghost-cms-cve-2026-26980-exploited-to.html"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -99,6 +102,16 @@ The investment in ActivityPub reads as a structural answer to the independent pu
 :::
 
 Correction (September 28, 2026). The first version gave Ghost 6.0's release date as August 5, 2025, which was incorrect. The official changelog was published on August 4, 2025.
+
+## The other price of running it yourself
+
+:::fact
+In May 2026, hijackings of sites running older versions of Ghost spread. According to The Hacker News, attackers used an SQL injection vulnerability in the Content API (CVE-2026-26980, CVSS 9.4) that lets anyone read the contents of the database without signing in, including the key to the admin API. The fix had shipped in February in version 6.19.1. With stolen keys, attackers inserted malicious JavaScript into articles and showed visitors a fake verification screen meant to get them to install malware. More than 700 sites were affected, and a follow-up study in June found that only 17 of the compromised sites it examined had been updated. Because updating alone does not remove inserted code, the advice is also to clean up articles and replace credentials, including the admin API key.
+:::
+
+:::guess
+About three months passed between the fixed version and the confirmed attacks. The freedom to take the source code and run it on one's own server comes paired with the responsibility of applying updates. This appears to be one reason people who would rather not look after it pay for a contract that leaves operation to others, such as Ghost(Pro).
+:::
 
 ## Business model
 

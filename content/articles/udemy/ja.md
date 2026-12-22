@@ -6,7 +6,7 @@ lead: "Udemyのテックブログには、自社の弱点が率直に書いて�
 category: consumer-app
 tags: [online-learning, marketplace, subscription, b2b, nextjs, django]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.udemy.com/"
 # Affiliate link placeholder: the owner must join the Udemy affiliate program
@@ -134,6 +134,9 @@ sources:
   - label: "Udemyメディア（ベネッセ）: Udemyをアフィリエイトするには？"
     url: "https://udemy.benesse.co.jp/marketing/udemy-affiliate.html"
     accessedAt: "2026-09-28"
+  - label: "Have I Been Pwned: Udemy Data Breach（2026-04-26追加）"
+    url: "https://haveibeenpwned.com/Breach/Udemy"
+    accessedAt: "2026-12-22"
 ---
 
 オンライン講座のUdemyは、「誰でも講座を出せて、誰でも1本ずつ買える」市場として大きくなった。プログラミングの講座を1本だけ買って学んだことのある日本のエンジニアも多いだろう。ところが年次報告書を読むと、稼ぎ頭はとうに入れ替わっている。いまのUdemyを支えるのは、企業が社員の人数分をまとめて払う定額制と、個人向けの定額制だ。
@@ -195,6 +198,16 @@ AIアシスタントの意図判定について、公式テックブログ（202
 
 :::guess
 アプリケーション本体を載せているクラウドを明言した公式の文書は見当たらない。ただ、データ基盤の記事がS3・EMR・Redshift・SageMaker・Bedrockの利用を挙げていることから、主な基盤はAWSとみられる。Djangoのモノリスを一気に書き直さず、前段にCloudflare Workersを置いてページ単位でNext.jsのアプリへ移す方式は、決済や講師の管理画面のように重い機能をモノリスに残したまま、集客に効くページから速くしていく段階的な移行と推測される。
+:::
+
+## 受講者と講師の情報の流出
+
+:::fact
+統合の直前にあたる2026年4月、Udemyの利用者の情報が流出した。漏えいを調べるHave I Been Pwnedによれば、ShinyHuntersを名乗る集団が、支払わなければ公開すると脅したうえでデータを公開した。約140万件のメールアドレスに、氏名、住所、電話番号、勤務先と役職、そして講師への支払い方法（PayPal、小切手、銀行振込の別）が結び付いていて、受講者と講師の両方が含まれる。
+:::
+
+:::guess
+勤務先と役職が入っているのは、企業向けの契約の情報が含まれているためとみられる。講師は報酬を受け取る立場なので、支払いをかたる詐欺の標的にもなりやすい。メールアドレスが対象に入っているかは、Have I Been Pwnedで確かめられる。
 :::
 
 ## ビジネスモデル

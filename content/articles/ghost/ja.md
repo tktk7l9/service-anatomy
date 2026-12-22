@@ -6,7 +6,7 @@ lead: "Ghostの公式サイトには、いま この瞬間のARR（2026年9月28
 category: media
 tags: [publishing, newsletter, open-source, nonprofit, activitypub]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://ghost.org/"
 vendor: "Ghost Foundation"
@@ -60,6 +60,9 @@ sources:
   - label: "Ghost公式: チェンジログ（2026年10〜12月の更新）"
     url: "https://ghost.org/changelog/"
     accessedAt: "2026-12-21"
+  - label: "The Hacker News: Ghost CMS CVE-2026-26980 Exploited to Hijack 700+ Sites（2026-05、06-23更新）"
+    url: "https://thehackernews.com/2026/05/ghost-cms-cve-2026-26980-exploited-to.html"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -99,6 +102,16 @@ ActivityPubへの投資は、独立パブリッシャーの最大の弱点であ
 :::
 
 訂正（2026年9月28日）。初版ではGhost 6.0のリリース日を2025年8月5日と書いていたが、誤りだった。公式チェンジログの公開日は2025年8月4日である。
+
+## 自分で動かすことの、もう一つの代金
+
+:::fact
+2026年5月、古い版のGhostを使うサイトが乗っ取られる被害が広がった。The Hacker Newsによれば、使われたのはContent APIのSQLインジェクションの脆弱性（CVE-2026-26980、CVSS 9.4）で、認証なしにデータベースの中身を読まれ、管理用のAPIキーまで盗まれる。修正は2月の6.19.1に入っていた。攻撃者は盗んだキーで記事に不正なJavaScriptを差し込み、訪れた人に偽の認証画面を見せてマルウェアを入れさせようとした。被害は700サイトを超え、6月の追跡調査では、調べた被害サイトのうち更新済みは17にとどまった。更新だけでは差し込まれたコードは消えないため、記事の掃除と、管理用のAPIキーを含む資格情報の交換も勧められている。
+:::
+
+:::guess
+修正版が出てから攻撃が確認されるまでに、およそ3か月あった。ソースコードを受け取って自分のサーバーで動かせる自由は、更新を自分で当て続ける責任と組になっている。自分で面倒を見ない人が、Ghost(Pro)のような運営に任せる契約にお金を払う理由の一つは、ここにあるとみられる。
+:::
 
 ## ビジネスモデル
 

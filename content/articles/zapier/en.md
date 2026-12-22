@@ -6,7 +6,7 @@ lead: "Zapier's pricing page says how many tasks each step costs. An app action 
 category: saas
 tags: [automation, no-code, ai, mcp, python, django, kafka, remote-work]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 expires:
   - date: "2027-01-05"
@@ -135,6 +135,9 @@ sources:
   - label: "GitHub: zapier/zapier-platform"
     url: "https://github.com/zapier/zapier-platform"
     accessedAt: "2026-10-06"
+  - label: "Help Net Security: Zapier exploit chain shows how known anti-patterns compose into critical risk (2026-05-28)"
+    url: "https://www.helpnetsecurity.com/2026/05/28/token-security-zapier-exploit-chain/"
+    accessedAt: "2026-12-22"
 ---
 
 Zapier connects apps so that "when this happens, do that" runs by itself. It shares a market with [Make](/en/articles/make) and [n8n](/en/articles/n8n), and it is the oldest player with the most apps connected. In the fourteen years since its 2012 launch the company has not raised again, and its valuation reached $5 billion. In all that time the price list has never let go of one unit: the task.
@@ -187,6 +190,16 @@ This site's own observation (2026-10-06) found zapier.com responding with server
 
 :::guess
 Zapier's platform appears to have kept its 2012 Django monolith and decomposed the edges around it. Zap execution on RabbitMQ with Python workers, events on Kafka with Go, UI as Next.js backends for frontend, and the public site on Vercel with Contentful read as an evolution that adds queues and boundaries rather than languages. That the 2025 and 2026 engineering posts concentrate on Kafka connections and the outbox is presumably because features such as AI steps and MCP calls generate more events behind each task, so the reliability of the event platform is now the reliability of billing. Declaring an OpenAPI document and llms.txt in zapier.com's link header appears intended to let AI agents discover the API through the same front door as human visitors.
+:::
+
+## A path from a free account to the core
+
+:::fact
+In May 2026 the security company Token Security published a five-stage attack path that started from a free account and reached the point of being able to change Zapier's published packages. According to Help Net Security (May 28, 2026), temporary AWS credentials could be read from the memory of the environment that runs users' Python in "Code by Zapier." With those, the researchers could pull internal container images, and the build history of one still held a token for publishing to npm. The packages it could update included one loaded on every screen after login. The report was submitted on February 12; Zapier triaged it within four days, revoked the token and narrowed the permissions by February 16, and confirmed the fix on March 5. It reports no evidence of exploitation, says customer data, credentials and workflows were not reached, and that users need to take no action.
+:::
+
+:::guess
+Each stage on its own was a known kind of loose setting; joined together they became a serious risk. Zapier holds connections to more than 9,000 apps and also runs users' code in its own environment. The sources of its convenience, connecting anything and running code of your choice, appear to translate directly into the breadth of what it has to protect.
 :::
 
 ## Business model

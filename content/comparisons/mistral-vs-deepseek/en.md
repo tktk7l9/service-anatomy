@@ -125,6 +125,9 @@ sources:
   - label: "The Next Web: June round and $1 billion annualised run rate (2026-09-24)"
     url: "https://thenextweb.com/news/deepseek-revenue-run-rate-1bn"
     accessedAt: "2026-12-22"
+  - label: "Haynes Boone: DHS Issues DeepSeek Exclusion and Removal Order (2026-10)"
+    url: "https://www.haynesboone.com/news/alerts/dhs-issues-deepseek-exclusion-and-removal-order"
+    accessedAt: "2026-12-22"
 ---
 
 [Mistral AI](/en/articles/mistral) and [DeepSeek](/en/articles/deepseek) have two things in common. Their operating companies are outside the United States (Mistral in Paris, DeepSeek in Hangzhou). And both publish the weights of their main models for anyone to download. If a company gives the weights away, what does it sell? Put the two anatomy articles on top of each other and the answers point in opposite directions.
@@ -237,6 +240,10 @@ With either company there is also a route that does not use the official API or 
 
 :::guess
 What Mistral sells under the word "sovereignty" appears, on paper, to be the choice of inference location, SLAs and support for deployment in the customer's own environment. As the [Mistral AI](/en/articles/mistral) article notes, the company says most of its customers already run its models inside their own data centres and cloud environments. In DeepSeek's official services, as far as the documents show, there is no setting for choosing a processing region. For users who want to choose the location, the MIT-licensed weights themselves seem to be the answer. One side makes the choice of location a product; the other leaves that choice to the published weights. Which fits a given use depends on the nature of the data and on the rules of the organisation involved.
+:::
+
+:::fact
+Where processing happens has begun to decide who can buy, too. On October 20, 2026, the U.S. Department of Homeland Security made public an order removing DeepSeek from procurement and use by federal civilian agencies. According to an explanation by the law firm Haynes Boone, it also covers other companies' products developed using DeepSeek implementations, but the text leaves it unclear whether running the published weights on one's own servers is included (see the [DeepSeek](/en/articles/deepseek) article).
 :::
 
 ## Ownership and funding: disclosed in different ways
