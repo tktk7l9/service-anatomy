@@ -6,7 +6,7 @@ lead: "Online shop, cashless payments, POS register, booking system. Almost noth
 category: saas
 tags: [e-commerce, payments, pos, small-business, ruby-on-rails, mongodb, ai]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 expires:
   - date: "2027-01-31"
@@ -122,6 +122,9 @@ sources:
   - label: "STORES Help: Free plan online shop fee revision effective December 1, 2026 (Japanese)"
     url: "https://help.stores.jp/hc/ja/articles/64204873974681"
     accessedAt: "2026-12-21"
+  - label: "STORES Help Center: is STORES affected by the PHP vulnerabilities? (updated 2026-10-22, Japanese)"
+    url: "https://help.stores.jp/hc/ja/articles/63488889644953--%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3-PHP%E3%81%AE%E8%84%86%E5%BC%B1%E6%80%A7%E3%81%AB%E3%82%88%E3%82%8BSTORES%E3%81%B8%E3%81%AE%E5%BD%B1%E9%9F%BF%E3%81%AF%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8B"
+    accessedAt: "2026-12-22"
 ---
 
 STORES sells an online shop builder, cashless payments, a POS register, and a booking system under one account. They began as separate services from separate startups, gathered under a holding company in 2018, merged into one company in 2021, and only in March 2026 arrived at "one plan." The time between the merger and the unified price list is also the time it took to integrate the systems.
@@ -183,6 +186,10 @@ According to the press release of 2026-07-17, as of May 2026 about 80% of the co
 
 :::guess
 The overall shape appears to be "several monoliths built by different companies, connected through an in-house identity platform and API Gateway." The March 2026 move to one plan sits on the line that runs from the 2025 consolidation of subscriptions into Zuora and the port of the Go system to Rails, which suggests that aligning the billing machinery and the tech stack was a prerequisite for aligning the price list. The decision to move a Go foundation back to Rails reads less as a verdict on the languages than as a choice to match the company's majority stack and buy development speed. The claim that about 80% of code is AI-generated, and the conference session on code generation for a large admin screen migration, are presumably not unrelated to the volume of this porting work.
+:::
+
+:::fact
+From October 21 to 22, 2026, [BASE](/en/articles/base), [ColorMe Shop](/en/articles/colorme-shop) and [makeshop](/en/articles/makeshop) temporarily stopped their services to respond to critical PHP vulnerabilities. The STORES Help Center (updated 2026-10-22) explains that STORES does not use PHP in its systems and so is not directly affected.
 :::
 
 ## Business model

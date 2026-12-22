@@ -1,16 +1,16 @@
 ---
 title: "ColorMe Shop vs Shopify — Domestic Payments in the Core, or Left to Apps"
-description: "A comparison of ColorMe Shop and Shopify built only from their official pages as of October 1, 2026, with prices and the cost illustration re-checked on November 2. Plan names, monthly fees, initial fees, processing fees and trial terms are laid out in tables, followed by the differences in konbini payment, carrier billing and deferred payment, shipping, apps, selling abroad, Japanese-language support and qualified invoices, plus a cost illustration at 100,000 and 500,000 yen in monthly sales. Material for someone opening a first online shop in Japan to see which design matches their situation."
+description: "A comparison of ColorMe Shop and Shopify built only from their official pages (prices checked on December 22, 2026). Plan names, monthly fees, initial fees, processing fees and trial terms are laid out in tables, followed by the differences in konbini payment, carrier billing and deferred payment, shipping, apps, selling abroad, Japanese-language support, qualified invoices and the stop on October 21, plus a cost illustration at 100,000 and 500,000 yen in monthly sales. Material for someone opening a first online shop in Japan to see which design matches their situation."
 lead: "On monthly fee alone, ColorMe Shop's Regular plan (5,940 yen) and Shopify's Basic plan (4,850 yen monthly, 3,650 yen annually) sit in the same price band. What differs is which of two things went into the core and which became an add-on: what you need to sell in Japan, such as convenience-store payment and carrier shipping labels, and what you need to sell abroad, such as multiple languages and duties. This reads both companies' official pages on the same day, lines up the prices and terms, and dissects that structural difference."
 slugA: "colorme-shop"
 slugB: "shopify"
 publishedAt: "2026-10-01"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-22"
 lastVerified: "2026-10-03"
 sources:
   - label: "ColorMe Shop official: plans and pricing"
     url: "https://shop-pro.jp/plans/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: Free plan"
     url: "https://shop-pro.jp/plans/free/"
     accessedAt: "2026-11-02"
@@ -19,13 +19,13 @@ sources:
     accessedAt: "2026-10-02"
   - label: "ColorMe Shop official: notice of price revision for the Regular and Large plans (2026-09-09)"
     url: "https://shop-pro.jp/news/202611-pricing-notice"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: ColorMe Payment (supported payment methods, fees, payout cycle, eligibility)"
     url: "https://shop-pro.jp/special/colorme-payment/"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "ColorMe Shop help centre: What is the Free plan? (the Free-plan-only ColorMe Payment; updated 2026-09-30, Japanese)"
     url: "https://help.shop-pro.jp/hc/ja/articles/1500004507401"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: feature page — smartphone carrier billing"
     url: "https://shop-pro.jp/functions/carrier/"
     accessedAt: "2026-10-01"
@@ -55,7 +55,7 @@ sources:
     accessedAt: "2026-10-01"
   - label: "Shopify official (Japan): pricing"
     url: "https://www.shopify.com/jp/pricing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-22"
   - label: "Shopify Help Center: payment methods available with Shopify Payments in Japan"
     url: "https://help.shopify.com/ja/manual/payments/shopify-payments/supported-countries/japan/payment-methods"
     accessedAt: "2026-10-01"
@@ -92,13 +92,22 @@ sources:
   - label: "Shopify Help Center: free trial"
     url: "https://help.shopify.com/ja/manual/intro-to-shopify/pricing-plans/free-trial"
     accessedAt: "2026-10-01"
+  - label: "ColorMe Shop official: [Important] temporary stop of the service for a PHP security response (2026-10-21, updated October 22, Japanese)"
+    url: "https://shop-pro.jp/?amp=&amp=&id=3657&mode=info_one&type=1"
+    accessedAt: "2026-12-22"
+  - label: "GMO Pepabo: apology and notice on a possible leak of customer information through unauthorized access at YMIRLINK (2026-11-06, Japanese)"
+    url: "https://pepabo.com/news/information/202611061100"
+    accessedAt: "2026-12-22"
+  - label: "Shopify Engineering: Under Deconstruction: The State of Shopify’s Monolith"
+    url: "https://shopify.engineering/shopify-monolith"
+    accessedAt: "2026-12-22"
 ---
 
 [ColorMe Shop](/en/articles/colorme-shop) and [Shopify](/en/articles/shopify) are both services for building an online shop on your own domain. When an individual or a small business in Japan opening a first shop compares the two, the monthly fee is the first number they see. But reading the official pages side by side, something differs before the monthly fee does: where on the price list "the things you need to sell in Japan" are placed.
 
-This article is written only from what could be confirmed on both companies' official pages on October 1, 2026. This site has not signed up for or used either service, and it does not rate how they feel to use. Prices and terms change, so check the official pages before you sign up.
+This article is written only from what could be confirmed on both companies' official pages. They were first read on October 1, 2026, and the prices and payment fees were checked again on December 22. This site has not signed up for or used either service, and it does not rate how they feel to use. Prices and terms change, so check the official pages before you sign up.
 
-## The prices side by side (as of October 1, 2026)
+## The prices side by side (as of December 22, 2026)
 
 :::fact
 According to ColorMe Shop's official pricing page, there are four plans — Free, Regular, Large and Premium — and the page notes that "all prices include tax" (Japan's consumption tax). The sales commission is 0 yen on all three paid plans. Paid plans are contracted for 3, 6 or 12 months. Regular and Large have a 30-day free trial. A shop can move from the Free plan to Regular or above from the admin screen, but cannot move from Regular or above back to the Free plan.
@@ -116,7 +125,7 @@ According to the notes on the same page, using a payment service requires a sepa
 :::
 
 :::fact
-According to an official notice (2026-09-09), on November 1, 2026 the Regular plan went from 4,950 yen to 5,940 yen a month and the Large plan from 9,595 yen to 11,000 yen. The plans page (checked 2026-11-02) shows the revised fees, and the cost illustration in this article uses them.
+According to an official notice (2026-09-09), on November 1, 2026 the Regular plan went from 4,950 yen to 5,940 yen a month and the Large plan from 9,595 yen to 11,000 yen. The plans page (checked 2026-12-22) shows the revised fees, and the cost illustration in this article uses them.
 :::
 
 :::fact
@@ -233,6 +242,20 @@ According to ColorMe Shop's feature page, issuing and printing invoices, deliver
 :::
 
 Some things could not be confirmed. Whether ColorMe Shop's standard receipts and invoices satisfy the required items of a qualified invoice, such as the registration number, could not be read from the feature page. Whether Shopify's standard features can issue a qualified invoice was not stated on the official pages this site was able to check. A shop with many corporate customers, or customers who buy on expenses, would do well to ask both companies before signing up.
+
+## The stop on October 21, and who you leave security to
+
+:::fact
+According to ColorMe Shop's notice (2026-10-21, updated October 22), the whole service was stopped from 22:00 on October 21 to 8:49 on October 22 as a preventive response to critical PHP vulnerabilities (CVE-2026-109618 and CVE-2026-109619). Shop pages, checkout and the admin console could not be used, and shops did not need to do anything in particular. At the time of the notice, it had confirmed no attacks or leaks. A separate notice from GMO Pepabo (2026-11-06) says the email addresses of some owners may have leaked through unauthorized access at a contractor that sends email.
+:::
+
+:::fact
+Shopify's official engineering blog describes its core as one of the largest and oldest Ruby on Rails applications. This site could not find an official Shopify statement about the PHP vulnerabilities.
+:::
+
+:::guess
+With a core written in Ruby on Rails, Shopify appears to have had no need to stop it for the reason ColorMe Shop did. That is because the October vulnerabilities were in PHP, and it does not show which of the two is safer. Apps installed in a Shopify store run on each developer's own servers, so it cannot be said that no app written in PHP was affected. The more of Japan's payment methods a shop leaves to apps and outside services, the more parties there presumably are that could stop.
+:::
 
 ## Why they split this way
 

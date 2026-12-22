@@ -6,8 +6,8 @@ lead: "On September 9, 2026, ColorMe Shop announced a price revision. For renewa
 category: saas
 tags: [e-commerce, small-business, php, mysql, mcp]
 publishedAt: "2026-09-29"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://shop-pro.jp/"
 affiliate:
   url: "https://af.moshimo.com/af/c/click?a_id=5825557&p_id=2563&pc_id=5685&pl_id=32934"
@@ -112,6 +112,15 @@ sources:
   - label: "logmi Finance: GMO Pepabo results briefing for Q3 FY2026 (2026-11-13, Japanese)"
     url: "https://finance.logmi.jp/articles/386445"
     accessedAt: "2026-12-21"
+  - label: "ColorMe Shop official: [Important] temporary stop of the service for a PHP security response (2026-10-21, updated October 22, Japanese)"
+    url: "https://shop-pro.jp/?amp=&amp=&id=3657&mode=info_one&type=1"
+    accessedAt: "2026-12-22"
+  - label: "GMO Pepabo: apology and notice on a possible leak of customer information through unauthorized access at YMIRLINK (2026-11-06, Japanese)"
+    url: "https://pepabo.com/news/information/202611061100"
+    accessedAt: "2026-12-22"
+  - label: "ColorMe Shop official: news list (Japanese)"
+    url: "https://shop-pro.jp/news/"
+    accessedAt: "2026-12-22"
 ---
 
 ColorMe Shop is one of the veterans among Japan's online-store builders. It launched in 2005, more than 21 years ago. Its contract count has slipped from about 50K to about 47K over the past two years, and its revenue is roughly flat. Yet its profit keeps growing. In September 2026, its prices went up again. The reason it gave was not a cloud bill. It was "server hardware."
@@ -121,7 +130,7 @@ ColorMe Shop is one of the veterans among Japan's online-store builders. It laun
 ColorMe Shop is an online-store builder run by GMO Pepabo. Pick a template, add products, and you have your own store with a cart, payments and order management. Like [BASE](/en/articles/base) and [Shopify](/en/articles/shopify), it is a tool for building a store on your own domain rather than a marketplace, and it offers HTML and CSS editing, add-ons from an app store, and a public API.
 
 :::fact
-According to GMO Pepabo's earnings presentation (2026-08-13), ColorMe Shop launched in February 2005 and had 47K contracts at the end of June 2026. For the first half of FY12/2026 (January–June), its revenue was ¥1.090B (up 0.9% year over year) and its operating profit ¥447M (up 7.1%); the presentation attributes the rise in profit to "more contracts on higher-margin upper plans." In its data sheet, contracts fell from 50,388 at the end of June 2024 to 47,075 at the end of June 2026, while average revenue per customer, calculated over monthly plans only, rose from ¥5,791 to ¥7,472 over the same period. The same presentation says that on July 1 the company acquired 70% of SmartEC (now GMO SmartEC), a smartphone-focused e-commerce builder, for ¥163M, making it a subsidiary. At the briefing for the following third quarter (2026-11-13, transcribed by logmi Finance), Color Me Shop was said to have "held revenue at the prior year's level as the share of higher plans rose," with no contract count given. The same day the company announced that it will set up a holding company, GMO AI Commerce Holdings, through a sole share transfer on April 1, 2027 (GMO Pepabo delists on March 30 and the holding company lists on the TSE Standard market), and then begin talks to make GMO Makeshop a wholly owned subsidiary. The cart businesses of Color Me Shop, makeshop and GMO SmartEC together are put at ¥563.1 billion in gross merchandise value.
+According to GMO Pepabo's earnings presentation (2026-08-13), ColorMe Shop launched in February 2005 and had 47K contracts at the end of June 2026. For the first half of FY12/2026 (January–June), its revenue was ¥1.090B (up 0.9% year over year) and its operating profit ¥447M (up 7.1%); the presentation attributes the rise in profit to "more contracts on higher-margin upper plans." In its data sheet, contracts fell from 50,388 at the end of June 2024 to 47,075 at the end of June 2026, while average revenue per customer, calculated over monthly plans only, rose from ¥5,791 to ¥7,472 over the same period. The same presentation says that on July 1 the company acquired 70% of SmartEC (now GMO SmartEC), a smartphone-focused e-commerce builder, for ¥163M, making it a subsidiary. At the briefing for the following third quarter (2026-11-13, transcribed by logmi Finance), ColorMe Shop was said to have "held revenue at the prior year's level as the share of higher plans rose," with no contract count given. The same day the company announced that it will set up a holding company, GMO AI Commerce Holdings, through a sole share transfer on April 1, 2027 (GMO Pepabo delists on March 30 and the holding company lists on the TSE Standard market), and has started talks for the holding company to make GMO MakeShop a wholly owned subsidiary. The cart businesses of ColorMe Shop, makeshop and GMO SmartEC together are put at ¥563.1 billion in gross merchandise value.
 :::
 
 :::fact
@@ -161,6 +170,24 @@ According to the official tech blog (2024-01), the public API authorizes with OA
 
 :::guess
 The "procurement and operation of server hardware" that the pricing notice gives as its reason is consistent with this setup. The notice itself cites rising prices and the weakening yen as the background. If much of the application's compute sits on the company's own OpenStack, then the purchase price of physical servers and the weak yen would likely hit costs before any cloud bill does. That said, in this site's own observation the admin console's entry point resolves to AWS IP addresses, so how much sits on Nyah cannot be seen from outside. The advantage of an in-house cloud — running more cheaply than a public cloud — also comes back the other way when hardware prices rise, since the company carries that increase itself. Also, the master DB on RDS is presumably billed in dollars, and public information does not show how much of the price rise comes from which side.
+:::
+
+## Autumn 2026: one night's stop, and a leak at a contractor
+
+:::fact
+According to ColorMe Shop's notice (2026-10-21, updated October 22), the whole service was stopped from 22:00 on October 21 to 8:49 on October 22. Shop pages, checkout, and login to and use of the admin console were among the parts that stopped, and some screens came back before the work finished. The reason was a preventive measure against critical PHP vulnerabilities (CVE-2026-109618 and CVE-2026-109619) that the IPA, Japan's Information-technology Promotion Agency, had warned about the same day. At the time of the notice, the company said it had confirmed no attacks or data leaks exploiting them.
+:::
+
+:::fact
+According to GMO Pepabo's notice (2026-11-06), there was unauthorized access to "Cuenote FC," the YMIRLINK service ColorMe Shop used to send email, and shop owners' email addresses may have leaked. Those affected are the people registered as recipients of an email sent on October 17, 2026, titled "[Important] Please be sure to check the security measures for your admin console"; the notice gives no number. Passwords, credit card details and bank account details were not registered in that system and are not affected, it says.
+:::
+
+:::fact
+The same autumn also brought more protection for admin console logins. According to the news list (checked 2026-12-22), two-factor codes can be received by email since November 10, and on December 16 the service added support for authenticator apps and a feature that limits access by IP address.
+:::
+
+:::guess
+ColorMe Shop's stop lasted about 10 hours and 50 minutes (this site's calculation), finishing overnight around the time the fixed versions of PHP were released. The notice says shops did not need to do anything, and having the operator fix a shared platform in one go is an advantage of a cart where shops do not run their own servers. The storefronts, however, sit on the same platform, so when it stops, every shop stops at once. The possible email leak happened at a contractor, not in the cart itself. Still, since the addresses that may have leaked were the recipients of an email asking owners to check their security measures, fake emails imitating that wording appear to be something to watch for.
 :::
 
 ## Business model

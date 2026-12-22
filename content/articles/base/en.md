@@ -6,8 +6,8 @@ lead: "BASE's pricing page says its Standard plan is \"free until you sell.\" A 
 category: saas
 tags: [e-commerce, small-business, fintech, php, aws]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://thebase.com/"
 # Affiliate link placeholder: BASE has no classic ASP program confirmed from a primary source.
 # Its official partner program "BASE Partners" (https://partners.thebase.com/) pays sales-linked
@@ -107,6 +107,18 @@ sources:
   - label: "BASE U: BASE Partners turns four (Japanese, 2024-10)"
     url: "https://baseu.jp/information/20241009"
     accessedAt: "2026-09-28"
+  - label: "BASE official account (X): change to the start time of emergency maintenance (2026-10-21, Japanese)"
+    url: "https://x.com/BASEec/status/2112809992453853692"
+    accessedAt: "2026-12-22"
+  - label: "THREE D PLUS: BASE's response to the PHP vulnerabilities, summarizing the official completion notice (2026-10-22, updated November 20, Japanese)"
+    url: "https://threedplus.co.jp/2026/10/22/base-php-vulnerability-2026-10/"
+    accessedAt: "2026-12-22"
+  - label: "Netshop Tantosha Forum: unauthorized access to E-Store's ShopServe leaks data on 23.35 million people (2026-10-19, Japanese)"
+    url: "https://netshop.impress.co.jp/n/2026/10/19/16881"
+    accessedAt: "2026-12-22"
+  - label: "Logmi Finance: BASE FY12/2026 Q3 earnings briefing (transcript, Japanese)"
+    url: "https://finance.logmi.jp/articles/386235"
+    accessedAt: "2026-12-22"
 ---
 
 BASE lets anyone in Japan open an online store that costs nothing until something sells. A month without sales costs zero. To keep that promise and still turn a profit, BASE has designed its fees carefully — and has kept replacing PHP code written in 2012, piece by piece, without ever switching it off.
@@ -120,7 +132,7 @@ According to the business plan and growth potential material (2026-03), BASE, In
 :::
 
 :::fact
-According to the Q2 FY2026.12 earnings presentation (2026-08-05), the BASE business's Q2 (April–June) GMV (order basis) was about ¥42.3 billion, up 5.6% year over year. Its take rate (revenue divided by payment-basis GMV) rose from 6.4% to 7.0%, revenue grew 17.0%, and gross profit grew 24.4%. For the group's first half (January–June), revenue was ¥12.39 billion (up 35.5%) and operating profit was ¥1.07 billion (up 87.3%).
+According to the Q2 FY2026.12 earnings presentation (2026-08-05), the BASE business's Q2 (April–June) GMV (order basis) was about ¥42.3 billion, up 5.6% year over year. Its take rate (revenue divided by payment-basis GMV) rose from 6.4% to 7.0%, revenue grew 17.0%, and gross profit grew 24.4%. For the group's first half (January–June), revenue was ¥12.39 billion (up 35.5%) and operating profit was ¥1.07 billion (up 87.3%). According to the Q3 earnings briefing (Logmi Finance transcript), group revenue for January–September rose 34%, gross profit 48.5%, and operating profit 52%.
 :::
 
 :::pull
@@ -162,6 +174,20 @@ According to the same blog (2026-08), BASE introduced "cs_a," an AI agent runnin
 Rather than throwing out the 2012 code and rewriting it, BASE chose to run old and new side by side in production and compare the results — most likely because it cannot stop processes where money and parcels move, such as payments and shipping. Switching over code that handles transactions for so many shops in one go would make any mismatch far too costly. Verifying with production data that the new code gives the same answers as the old, as DryRun does, and then switching gradually, appears to be the slow-but-safe option. Splitting shipping by payment method before applying DryRun also reads as a way to keep any mismatch contained to a small unit.
 :::
 
+## Autumn 2026: a stop of about 16 hours, and a leak at a subsidiary
+
+:::fact
+According to a post by BASE's official account (2026-10-21), BASE began emergency maintenance at 15:50 on October 21, moving the start forward from its original plan. It described the step as preventive, taken "because a critical vulnerability was found in software we use," and said that at that point it had confirmed no unauthorized access or information leak from the issue. An article by the web agency THREE D PLUS that summarizes the official completion notice names the software as PHP and says the maintenance ended at 8:00 on October 22. That makes the stop about 16 hours long (this site's calculation).
+:::
+
+:::fact
+According to Netshop Tantosha Forum (2026-10-19), ShopServe, a service run by BASE's subsidiary E-Store, suffered unauthorized access that exploited an application vulnerability between May 21 and August 1, 2026, and personal information on about 23,356,000 people leaked across 7,858 shops. For about 2,096,900 of them, this included the cardholder name, the first six and last four digits of the card number, and the expiry date. The company says it does not hold full card numbers or security codes. BASE says no information leaked from BASE and its other services, which run in environments separate from ShopServe.
+:::
+
+:::guess
+The two events are separate. The first was a preventive step: BASE stopped itself so as not to be attacked while it waited for a fixed version. The second was an actual leak at another service that joined through an acquisition. Both, however, show the other side of BASE's design. A shop that starts with no monthly fee leaves server updates, and the decision to stop, to BASE, and appears to have had little it could do while the service was down. Replacing the 2012 PHP bit by bit was a way to avoid stopping daily sales, but when the hole was in PHP itself, new code and old code presumably had to stop together.
+:::
+
 ## Business model
 
 BASE earns mainly from fees proportional to its shops' sales. It makes money not from monthly fees, but from what sells.
@@ -190,4 +216,4 @@ According to SBI Holdings' notice of the tender offer results (2026-10-22), the 
 According to an announcement on BASE U (2024-10), BASE runs an official partner program, BASE Partners, launched in October 2020, which had more than 2,000 partners as of October 2024. Companies, organizations, and sole proprietors can join, and partners receive sales-linked incentives and perks they can pass on to shop owners.
 :::
 
-Take nothing until it sells. Then take a little from each sale, and raise the take rate by stacking payments, financing, an app, and cross-border sales on top of those transactions. The caution of swapping out 2012-era PHP while it runs in production, and the attempt to expand payments and finance with SBI, rest on the same premise: never stop a small shop's sales.
+Take nothing until it sells. Then take a little from each sale, and raise the take rate by stacking payments, financing, an app, and cross-border sales on top of those transactions. The caution of swapping out 2012-era PHP while it runs in production rests on one premise: never stop a small shop's sales. In October 2026, those sales stopped for about 16 hours. The decision to stop before an attack, not after one, can be read as a way of protecting the same premise.
