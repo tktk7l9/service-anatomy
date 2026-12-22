@@ -1,6 +1,6 @@
 import { render } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
-import { BASE_URL, GITHUB_URL } from "@/engine/site";
+import { GITHUB_URL } from "@/engine/site";
 import { getDictionary } from "@/i18n/dictionaries";
 import DisclosurePage, { generateMetadata } from "./page";
 
@@ -28,17 +28,15 @@ describe("disclosure page", () => {
     expect(container.querySelector("time")?.getAttribute("dateTime")).toMatch(/^\d{4}-\d{2}-\d{2}$/);
   });
 
-  it.each(["ja", "en"] as const)("%s: metadata points canonical and og:url at this page, not the home page", async (locale) => {
+  it.each(["ja", "en"] as const)("%s: metadata names this page and leaves the share data to the layout", async (locale) => {
     const d = (await getDictionary(locale)).disclosure;
     const metadata = await generateMetadata(params(locale));
     expect(metadata.title).toBe(d.title);
     expect(metadata.alternates?.canonical).toBe(`/${locale}/disclosure`);
-    expect(metadata.openGraph).toMatchObject({
-      url: `${BASE_URL}/${locale}/disclosure`,
-      title: d.title,
-      description: d.lead,
-    });
-    expect(metadata.twitter).toMatchObject({ title: d.title, description: d.lead });
+    expect(metadata.description).toBe(d.lead);
+    // The layout's "./" and Next's fallback fill these in; an object here would drop the image.
+    expect(metadata.openGraph).toBeUndefined();
+    expect(metadata.twitter).toBeUndefined();
   });
 
   it("returns empty metadata for an unknown locale", async () => {

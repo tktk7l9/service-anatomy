@@ -5,4 +5,7 @@
 // site.test.ts blocks reverting to the old URL and a trailing slash.
 export const SITE_NAME = "Service Anatomy";
 export const BASE_URL = "https://serviceanatomy.com";
+// The generated src/app/opengraph-image.tsx. A segment that sets its own openGraph object drops the
+// inherited image, so those segments name it.
+export const SITE_SHARE_IMAGE = { url: "/opengraph-image", width: 1200, height: 630, alt: SITE_NAME };
 export const GITHUB_URL = "https://github.com/tktk7l9/service-anatomy";
