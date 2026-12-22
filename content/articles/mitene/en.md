@@ -6,8 +6,8 @@ lead: "Your children's photos, shared only with invited family, free and unlimit
 category: consumer-app
 tags: [family, photo-sharing, rails, aws, subscription]
 publishedAt: "2026-07-16"
-updatedAt: "2026-09-28"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://mitene.us/"
 vendor: "MIXI, Inc."
 origin: "JP"
@@ -66,7 +66,7 @@ techStack:
 sources:
   - label: "MIXI news release: 30 million users worldwide (2026-05-07)"
     url: "https://mixi.co.jp/news/2026/0507/51754/"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-22"
   - label: "Speaker Deck: Operation management & observability in FamilyAlbum (Isao Shimizu, MIXI, 2024)"
     url: "https://speakerdeck.com/isaoshimizu/overview-of-operation-management-and-observability-in-familyalbum"
     accessedAt: "2026-09-28"
@@ -82,9 +82,15 @@ sources:
   - label: "FamilyAlbum official site"
     url: "https://mitene.us/"
     accessedAt: "2026-09-28"
+  - label: "FamilyAlbum official help: Premium prices (Premium One, Family, Family Pro)"
+    url: "https://help.family-album.com/hc/ja/articles/360038264494"
+    accessedAt: "2026-12-22"
+  - label: "FamilyAlbum official: Premium plan comparison (video length and resolution)"
+    url: "https://family-album.com/premium"
+    accessedAt: "2026-12-22"
   - label: "Mitene Mimamori GPS official site"
     url: "https://family-album.com/gps"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-22"
 ---
 
 No viral moments, no referral campaigns, no advertising blitz that anyone remembers. And yet, somehow, it is on the phone of nearly every Japanese household with a newborn. FamilyAlbum — "mitene" in Japan — spread in that quiet way, which makes it a rare specimen. This is an 11-year story of the company that created mixi, Japan's original social network, building its next pillar on the exact opposite of social: closed sharing.
@@ -136,9 +142,25 @@ For a service that stores heavyweight media for free without limits, storage and
 
 With the free app as the entrance, revenue builds in layers.
 
-- **FamilyAlbum Premium:** a monthly subscription unlocking longer video uploads, PC browsing, and other upper-tier features.
+- **FamilyAlbum Premium:** a monthly subscription unlocking longer video uploads, uploads from a computer, and other upper-tier features.
 - **Photo goods:** photo books, prints, new-year cards — converting the accumulated archive into physical products. The more data accumulates, the stronger the purchase motive: stock-based commerce.
 - **Adjacent hardware and services:** the Mitene Mimamori GPS (a child-tracking GPS device whose official site claims the No. 1 user base) and the house-call service Mitene Call Doctor extend the business along the "children and family" axis.
+
+:::fact
+Premium now comes in three plans. These are the prices in Japan on the official help page (read on December 22, 2026); for the same plan, paying on the web is cheaper.
+
+| Plan | Paid on the web | App Store / Google Play |
+| --- | --- | --- |
+| Premium One | Not available | ¥300/month (no annual plan) |
+| Premium Family | ¥540/month, ¥5,400/year | ¥590/month, ¥5,900/year |
+| Premium Family Pro | ¥990/month, ¥9,900/year | ¥1,090/month, ¥10,900/year |
+
+With Family and Family Pro, one member's subscription gives everyone in that album the features. One is an individual plan that gives only the subscriber a selection of them. According to the official plan page, paid plans take videos of up to 10 minutes, and the maximum resolution is 1280 x 720 on Family and 1920 x 1080 on Family Pro. In US dollars the help page lists $2.99, $5.99 and $10.99 a month.
+:::
+
+:::guess
+The lower web price appears to hand back what would go to the app stores as commission and steer families toward subscribing directly. Putting One, which a single person can pay for, at the entrance, then Family for everyone and Family Pro for those who care about quality, reads as an answer to the fact that who pays differs from household to household.
+:::
 
 :::guess
 Free unlimited storage is presumably loss-making on its own; the app itself looks like an investment in buying a monopoly position as the place where all of a family's photos live. Holding that emotional asset makes cross-selling goods, care services, and hardware feel natural rather than forced. The rising overseas share, led by North America, suggests the domestically-proven model has entered its export phase.
