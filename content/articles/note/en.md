@@ -6,7 +6,7 @@ lead: "note's front page has no ranking. The company has explained again and aga
 category: media
 tags: [creator-economy, publishing, subscription, nextjs, ruby-on-rails, llm, aws, ai]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://note.com/"
 # Affiliate link placeholder: no public affiliate or referral program for note pro or note
@@ -90,6 +90,9 @@ sources:
   - label: "GameBusiness.jp: note launches note pro MCP (beta) for drafting and analysis from ChatGPT and Claude (2026-11-26, Japanese)"
     url: "https://www.gamebusiness.jp/article/2026/11/26/28861.html"
     accessedAt: "2026-12-21"
+  - label: "Media Innovation: note passes 100 million public pieces of content (2026-12-22, in Japanese)"
+    url: "https://media-innovation.jp/article/2026/12/22/144268.html"
+    accessedAt: "2026-12-22"
 ---
 
 note is a media platform where anyone can publish articles for free or for a price. Since 2014, personal diaries, corporate PR and posts from ministries and local governments have sat side by side in the same place. Where [Shizuka na Internet](/en/articles/sizu-me) sells smallness and [Ghost](/en/articles/ghost) sells writers' independence, note has built "a big place with no rankings." And in 2026, that place is becoming somewhere AI reads.
@@ -99,7 +102,7 @@ note is a media platform where anyone can publish articles for free or for a pri
 On note, anyone can write and collect money from readers through paid articles, paid magazines, subscription magazines, memberships and tips. Companies and organizations can run an owned-media site on their own domain through the monthly note pro plan. The operator, note inc., is listed on the Growth Market of the Tokyo Stock Exchange (code 5243).
 
 :::fact
-According to note inc.'s earnings presentation for the third quarter of the fiscal year ending November 2026 (released October 6, 2026), note had 13.13 million registered members and 89.93 million public pieces of content at the end of August 2026, and gross merchandise value (GMV, tax included) of ¥21.3 billion for the fiscal year ended November 2025. MAU, counting every browser including non-members that visited at least once a month, averaged 91.23 million from December 2025 to May 2026. Citing Similarweb, the presentation puts note.com 13th among websites in Japan as of June 1, 2026. It also says note has been designated, alongside Google, Meta and LY Corporation, as a "large-scale specified telecommunications service provider" under Japan's Information Distribution Platform Act, with 13 operators designated as of August 31, 2026. During the quarter, the Ministry of Foreign Affairs, the Ministry of Economy, Trade and Industry, cities such as Kamaishi and Akashi, and all prefectural schools in Aomori began publishing on note.
+According to note inc.'s earnings presentation for the third quarter of the fiscal year ending November 2026 (released October 6, 2026), note had 13.13 million registered members and 89.93 million public pieces of content at the end of August 2026, and gross merchandise value (GMV, tax included) of ¥21.3 billion for the fiscal year ended November 2025. Public content then passed 100 million pieces in December 2026. According to Media Innovation, the first 50 million took more than ten years from the 2014 launch and the next 50 million about two; around 890,000 people posted for the first time between January and November 2026 (about 1.8 times the year before), and about 330,000 people had earned money through paid articles or tips by the end of November. MAU, counting every browser including non-members that visited at least once a month, averaged 91.23 million from December 2025 to May 2026. Citing Similarweb, the presentation puts note.com 13th among websites in Japan as of June 1, 2026. It also says note has been designated, alongside Google, Meta and LY Corporation, as a "large-scale specified telecommunications service provider" under Japan's Information Distribution Platform Act, with 13 operators designated as of August 31, 2026. During the quarter, the Ministry of Foreign Affairs, the Ministry of Economy, Trade and Industry, cities such as Kamaishi and Akashi, and all prefectural schools in Aomori began publishing on note.
 :::
 
 :::fact

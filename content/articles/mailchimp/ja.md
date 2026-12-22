@@ -1,12 +1,12 @@
 ---
 service: "Mailchimp"
-title: "120億ドルで買われ、伸びる会社から稼ぐ会社へ — 配信停止した人まで数える料金表の上で、売上12.7億ドル・利益率47.5%を出すMailchimpを解剖する"
+title: "120億ドルで買われ、5年後に37億ドルで売られる — 配信停止した人まで数える料金表で利益率47.5%を出し、Bending Spoonsへ渡るMailchimpを解剖する"
 description: "Mailchimpは2001年にアトランタで生まれ、2021年にIntuitが約120億ドルで買収したメールマーケティングの基盤だ。料金は保存した連絡先の数で決まり、配信を停止した人も数に入る。Intuitの2026年度の開示では、売上は12億7,200万ドルで前年比1%減、セグメント営業利益は6億400万ドルで利益率47.5%。2026年8月からは独立の報告セグメントになり、2027年度の売上見通しは横ばいから1%減で、値上げが解約の増加を埋めると説明されたが、11月19日にはBending Spoonsへの約36.8億ドルでの売却の合意が発表された。公式の料金データ、ヘルプ、開発者ドキュメント、Intuitの決算資料、Investor Dayの資料、応答ヘッダーの実観測から、連絡先を課金の単位にする設計、Omnivoreとドメイン認証による配信の守り方、Mandrillの名前を残すTransactional、そして『Monetize the base』へ移った経営を解剖する。"
-lead: "Mailchimpのヘルプは、月額の料金を決める連絡先の数に、配信を停止した人も含めると書く。2021年、Intuitはこの会社に約120億ドルを払い、中小企業の成長の中心に置くと語った。5年後の2026年、Intuitの投資家向け資料の見出しは『Managing Mailchimp for stable top line and improved profitability』に変わった。売上は横ばいで、利益率は47.5%。料金表、配信の仕組み、開発者向けAPI、決算の開示を公開情報だけで読み、この変化が製品のどこに表れているかを解剖する。"
+lead: "Mailchimpのヘルプは、月額の料金を決める連絡先の数に、配信を停止した人も含めると書く。2021年、Intuitはこの会社に約120億ドルを払い、中小企業の成長の中心に置くと語った。5年後の2026年、Intuitの投資家向け資料の見出しは『Managing Mailchimp for stable top line and improved profitability』に変わった。売上は横ばいで、利益率は47.5%。そして11月、Intuitはこの会社を、買値の約3割にあたる約37億ドルでイタリアのBending Spoonsへ売ると発表した。料金表、配信の仕組み、開発者向けAPI、決算の開示を公開情報だけで読み、この変化が製品のどこに表れ、次の持ち主が何を受け取るのかを解剖する。"
 category: saas
 tags: [email-marketing, marketing-automation, saas, intuit, transactional-email, deliverability]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 expires:
   - date: "2026-12-31"
@@ -205,9 +205,15 @@ sources:
   - label: "Percona: Mailchimp Scale: a MySQL Perspective（講演の要旨）"
     url: "https://www.percona.com/resource/mailchimp-scale-mysql-perspective-percona-live-open-source/"
     accessedAt: "2026-11-02"
+  - label: "EmailVendorSelection: The Mailchimp acquisition by Bending Spoons. What to Expect?（2026-12-22確認）"
+    url: "https://www.emailvendorselection.com/bending-spoons-mailchimp-acquisition/"
+    accessedAt: "2026-12-22"
+  - label: "TECHi: Intuit sells Mailchimp for $3.68B, five years after paying $12B（2026-11-20）"
+    url: "https://www.techi.com/intuit-sells-mailchimp-bending-spoons-3-68-billion-after-paying-12-billion/"
+    accessedAt: "2026-12-22"
 ---
 
-Mailchimpは、中小企業がメールで客とつながり続けるための道具だ。読者を増やして購読料や広告で稼ぐ書き手の道具である[beehiiv](/ja/articles/beehiiv)や[Ghost](/ja/articles/ghost)とは、課金の単位からして違う。Mailchimpのメーターは、保存している連絡先の数で回る。そして2026年のIntuitの開示を読むと、この会社の立ち位置は「買って伸ばす事業」から「利益を取りにいく事業」へ移っている。製品の説明より先に、この2つの事実を押さえておくと、料金表も配信の守りも読みやすくなる。
+Mailchimpは、中小企業がメールで客とつながり続けるための道具だ。読者を増やして購読料や広告で稼ぐ書き手の道具である[beehiiv](/ja/articles/beehiiv)や[Ghost](/ja/articles/ghost)とは、課金の単位からして違う。Mailchimpのメーターは、保存している連絡先の数で回る。そして2026年のIntuitの開示を読むと、この会社の立ち位置は「買って伸ばす事業」から「利益を取りにいく事業」へ移り、11月には「売る事業」になった。製品の説明より先に、この2つの事実を押さえておくと、料金表も配信の守りも読みやすくなる。
 
 ## サービス解説
 
@@ -306,6 +312,16 @@ Intuitの2026-09-17のInvestor Dayの資料と同時期のファクトシート�
 売上をARPCで割ると、2026年度の平均の顧客数はおよそ100万となり、2021年の発表の有料顧客80万より多い。公式が掲げる1,100万〜1,400万という数字の大半は、有料でない利用者や過去の利用者を含むとみられる。ARPCが動かないまま売上が横ばいなのは、新しく入る客も出ていく客も大きく変わらず、値上げの効果を解約が打ち消している状態と読める。Intuitの説明の「値上げが解約の増加を相殺する」は、これをそのまま言葉にしたものに見える。
 
 ただし、これを失敗と読むのは早い。2020年に2割伸びていた会社の売上が止まったのは事実だが、Mailchimpは6億ドル超のセグメント利益を出しており、買収の目的だったQuickBooksとの接続の価値は、このセグメントの数字だけでは測れない。買収時に語られた「顧客の獲得から入金まで」の構想は、2025年1月の新任者の発表でも繰り返された。一方で、2026年の資料の言葉は明らかに「投資」から「回収」へ寄っている。売上の12億7,200万ドルに対して買収額は120億ドルで、約9.4倍にあたる。売却額の約36.8億ドルは、買収額の約3割、2026年度の売上の約2.9倍にあたる（当サイトの計算）。経営の焦点が伸びから現金に移るなら、値上げの幅と解約の速さの競争になるとみられる。
+:::
+
+### 次の持ち主、Bending Spoons
+
+:::fact
+買い手のBending Spoonsは、EvernoteやWeTransfer、Vimeoなど、よく知られたソフトウェアを買って自社で運営するイタリアの会社だ。EmailVendorSelectionによれば、同社は2023年にEvernoteの従業員129人を削減し、料金を上げ、その後に無料プランの範囲を狭めた。2024年9月には、WeTransferの人員の75%を減らす計画が報じられた。MailchimpについてはCEOのLuca Ferrari氏が大きく投資すると述べているが、料金・人員・サポートの方針は発表されていない。契約が完了するまで、Mailchimpの料金も運営も変わらない。TECHiによれば、どちらの側も、2027年8月19日までに完了しなければ契約を終えられる（3か月の延長がありうる）。
+:::
+
+:::guess
+Bending Spoonsのこれまでの買い物と並べると、Mailchimpは条件に合う会社だ。名前が知られ、売上が伸びず、それでも毎月の支払いが続く。Intuitが2026年に始めた「基盤から稼ぐ」経営を、より徹底する相手に渡る形とみられる。利用者にとっての備えは、値上げを予想することより、連絡先を整理し、書き出して持っておくことだろう。連絡先の数で決まる料金は、持ち主が替わっても、減らせば下がる。
 :::
 
 ## ビジネスモデル

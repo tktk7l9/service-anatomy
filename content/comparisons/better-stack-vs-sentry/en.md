@@ -5,7 +5,7 @@ lead: "Better Stack's official docs say you can keep using your existing Sentry 
 slugA: "better-stack"
 slugB: "sentry"
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 sources:
   - label: "Better Stack official: pricing (free tier, Responder, regional rates for errors and session replay, telemetry bundles)"
@@ -72,7 +72,7 @@ We rearranged what each company offers from their official pages (all accessed 2
 | On-call (phone and SMS paging) | Yes (included with Responder) | Not listed on the pricing page |
 | Status pages | Yes (one on the free tier) | Not listed on the pricing page |
 | Self-hosting | Not listed on the pricing page (custom cluster deployment for logs, traces, and metrics is Enterprise) | Yes (internal use permitted under the FSL) |
-| AI-assisted fixes | AI SRE, prompts for coding agents, MCP server | Seer (root cause analysis, fix pull requests, code review), MCP server |
+| AI-assisted fixes | AI SRE, prompts for coding agents, MCP server | Seer (root cause analysis, fix pull requests; code review ended December 8, 2026), MCP server |
 :::
 
 :::pull
