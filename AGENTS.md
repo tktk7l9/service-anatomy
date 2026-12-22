@@ -13,8 +13,8 @@ tech editorial (magazine-style) design.
 
 - **CSP: static baseline in next.config.ts, per-request nonce in the Worker** (source of truth:
   `src/lib/csp.ts`; Worker side: `worker.ts` + `src/lib/csp-nonce.ts`). The static header has
-  `script-src 'self' 'unsafe-inline'`. `wrangler.jsonc` `main` is `worker.ts`, which wraps
-  `.open-next/worker.js` and, for every `text/html` response, replaces that `'unsafe-inline'` with
+  `script-src 'self' 'unsafe-inline'`. `wrangler.jsonc` `main` is `worker.ts`, which runs
+  OpenNext's routing layer (next bullet) and, for every `text/html` response, replaces that `'unsafe-inline'` with
   a fresh `'nonce-…'` and stamps the nonce on each inline `<script>` via HTMLRewriter (streaming).
   The header is replaced, never appended: exactly one CSP per response (two CSPs are both
   enforced). Hashes were not an option: Next's inline RSC payload differs on every one of the
@@ -39,6 +39,18 @@ tech editorial (magazine-style) design.
   `dangerouslySetInnerHTML` is allowed only in the files on its allowlist (JSON-LD with every `<`
   escaped, the trusted-Markdown body), each with a reason and a hostile-input test. A new sink
   goes on that list with both, or it fails CI.
+- **The production Worker has no Next server.** `worker.ts` imports only OpenNext's routing layer
+  (`.open-next/middleware/handler.mjs`: redirects, headers, cache interception), and
+  `src/lib/prerendered-worker.ts` answers what used to fall through to the Next server: the
+  prerendered 404 page, 405 for anything but GET/HEAD, 503 when a known page's cache entry cannot
+  be read. The server was 85% of the script (13.9 MB → 2.1 MB; 2.2 MB → 0.1 MB compressed, against
+  the free plan's 3 MB limit) and every new isolate had to load it before its first response.
+  So anything that needs a server at request time (a dynamic route, `dynamicParams` left on, ISR,
+  Server Actions, `next/image`) works in `next dev` / `next start` and fails in production:
+  `scripts/check-static-routes.mjs`, the last step of `npm run build`, fails the build for the
+  first four. `build.command` in `wrangler.jsonc` copies the prerendered pages into the assets
+  before every upload; without it the preview builds (plain wrangler) have no pages. After upgrading `@opennextjs/cloudflare`, check that `.open-next/worker.js` still
+  imports the same two files as `worker.ts` and that `npm run preview` serves an article and a 404.
 - **Every route is SSG** (`generateStaticParams` + `dynamicParams = false`). 861 pages are
   generated at build time. Read the Markdown in `content/` **only at build time** —
   reading it at runtime depends on how `process.cwd()` resolves in the Worker runtime.
