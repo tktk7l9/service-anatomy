@@ -93,6 +93,9 @@ sources:
   - label: "Linear blog: Post mortem on Linear security incident on March 24th, 2026"
     url: "https://linear.app/now/linear-incident-on-mar-24th-2026"
     accessedAt: "2026-12-22"
+  - label: "Linear: AI Services Addendum (effective 2026-11-13)"
+    url: "https://linear.app/legal/ai-addendum"
+    accessedAt: "2026-12-22"
 ---
 
 People open Jira or Asana with an unconscious habit of waiting a beat. Linear declared that wait the enemy. Born in 2019, this issue tracker achieved speed through architecture rather than features, and spread to more than 40,000 companies including OpenAI. If [Obsidian](/en/articles/obsidian) practiced local-first thinking for notes, Linear practiced it for team SaaS.
@@ -103,6 +106,10 @@ Linear is issue and project management for software teams — issues, cycles (sp
 
 :::fact
 Per the official blog (June 2025), Linear raised an $82 million Series C led by Accel at a $1.25 billion valuation, with 15,000+ companies using it at the time, including OpenAI, Cash App, Ramp, and Scale AI. In an official blog post on August 26, 2026, Linear announced a $99 million tender offer at a $2.5 billion valuation (letting current and former employees sell part of their equity), and stated that it has 40,000+ paying companies, has passed $100 million in ARR, and is cash-flow positive. The product philosophy is officially codified as the Linear Method, and the company openly operates as a small, fully remote team.
+:::
+
+:::fact
+Linear promises in its contract not to train AI on what you write. According to its AI services addendum, effective November 13, 2026, it will not use customer data, including prompts and outputs, to train, fine-tune or otherwise improve its own AI models, and its agreements forbid the model providers from training on it too. There is no training setting to look for, and the addendum sets no difference between plans.
 :::
 
 :::pull

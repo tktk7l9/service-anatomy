@@ -77,6 +77,9 @@ sources:
   - label: "The Hacker News: Attackers run malicious code in Gemini CLI and other builds via unmerged pull requests (2026-12-21)"
     url: "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
     accessedAt: "2026-12-22"
+  - label: "Vercel changelog: Updates to Terms of Service (AI training, 2026-03-17)"
+    url: "https://vercel.com/changelog/updates-to-terms-of-service-march-2026"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -85,6 +88,10 @@ Vercel is a hosting platform for web applications. It sells an experience where 
 
 :::fact
 Per the official Series F announcement (September 30, 2025), Vercel raised $300 million co-led by Accel and GIC at a $9.3 billion valuation, alongside a roughly $300 million tender offer for employees and early investors. Next.js downloads exceeded 500 million in the past twelve months — described as more than from 2016 through 2024 combined. Weekly downloads of the AI SDK grew from 446,000 to 3.2 million in a year, and the post notes that the frontends of Grok, Claude, and Cursor run on Next.js.
+:::
+
+:::fact
+Whether your code is used to train AI depends, by default, on the plan. According to the official changelog (March 17, 2026), on the free Hobby plan and on Pro trials a setting now starts out on that lets code, chats with Vercel's agent, build and deployment records and aggregate traffic figures be used to train AI models. It can be switched off under Data Preferences in the team settings, or project by project, but what has already been shared cannot be taken back. On paid Pro it starts out off, and Enterprise is excluded. Vercel says personal information, environment variables and API keys are anonymized and removed.
 :::
 
 :::pull

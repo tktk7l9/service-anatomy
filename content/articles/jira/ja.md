@@ -122,6 +122,9 @@ sources:
   - label: "BleepingComputer: Hackers exploit critical Atlassian flaw after public PoC release（2026-10-07）"
     url: "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-atlassian-flaw-after-public-poc-release/"
     accessedAt: "2026-12-22"
+  - label: "Atlassian公式: Data contribution FAQs（AIの改善に使うデータの範囲と初期設定）"
+    url: "https://www.atlassian.com/trust/ai/data-contribution/faqs"
+    accessedAt: "2026-12-22"
 ---
 
 Jiraは、ソフトウェア開発チームが課題（チケット）を起票し、決めたワークフローに沿って進め、ボードやバックログで見渡すための課題管理ツールだ。2002年にAtlassianの最初の製品として公開され、24年かけて開発チームの定番になった。当サイトの[Linear](/ja/articles/linear)の解剖で、速さの比較相手として最初に名前が挙がるのもJiraだ。2026年のJiraは、自社運用版の終了、基盤の作り直し、AIの値付けという3つの切り替えを同時に進めている。
@@ -136,6 +139,10 @@ Atlassianの会社紹介ページ（2026-10-07時点）によれば、同社は�
 
 :::fact
 自社のサーバーで動かすData Center版について、Atlassianは2025年9月に終了を発表した。公式の告知ページ（2026-10-07確認）によれば、新規顧客への販売は2026年3月30日に終わり、既存顧客の新規契約・追加購入は2028年3月30日まで、2029年3月28日にData Center製品とそのMarketplaceアプリは読み取り専用になる。BitbucketとBambooのData Centerは対象外で、期限後も使い続けられる。移行が間に合わない一部の顧客には、例外として延長保守を提供するとも書く。同じページは、Atlassianの顧客の99%がすでにクラウドにいるか移行の途上にあり、規制業種と大企業の顧客でも75%がそうだとしている。
+:::
+
+:::fact
+入力した内容がAIの学習に使われるかどうかは、契約しているプランで変わる。Atlassianの公式FAQによれば、2026年8月17日に施行された規約から、顧客のデータを自社のAIの改善に使う「data contribution」が始まった。チケットの題名、説明、コメントといった中身は、FreeとStandardでは初めから提供する設定、PremiumとEnterpriseでは提供しない設定で、組織の管理者はどのプランでも変更できる。一方、ストーリーポイントの数やページの複雑さといったメタデータは、Enterprise以外では提供を止められない。止めた後、中身は30日以内、メタデータは90日以内に学習用のデータから取り除き、使ったモデルは学習し直すとしている。Data Center版は対象外だ。
 :::
 
 :::pull

@@ -99,6 +99,9 @@ sources:
   - label: "MediaPost: Amazon's suit against Perplexity goes ahead in part (December 2026)"
     url: "https://www.mediapost.com/publications/article/419778/"
     accessedAt: "2026-12-22"
+  - label: "Perplexity Help Center: Data Collection at Perplexity"
+    url: "https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -111,6 +114,10 @@ According to aggregated Wikipedia reporting and MLQ.ai, the agent products arriv
 
 :::fact
 According to SiliconANGLE (2026-12-14), CEO Aravind Srinivas said in a post on December 14 that the company had closed a round at a $35 billion valuation with "substantial backing from Nvidia" (the amount was not disclosed). He added that revenue is up 4.5 times year over year, burn is down 47% and gross margin is up 19 points; that more than 50% of revenue is usage-based and 48% comes from enterprises, including 52 of the Fortune 100; and that it processed more than one quadrillion tokens this year, 74% of them used by Computer and Teammates. These are the company's own figures, and it did not give revenue in dollars.
+:::
+
+:::fact
+Whether what you search for is used to train AI differs between individuals and companies. According to the help center, "AI data retention" starts out on for Free, Pro and Max, and while it is on, queries and other data are collected for AI training. You can switch it off under Preferences in the account settings, but that covers only later data; training data already collected cannot be deleted. Enterprise queries are never used for training, and files uploaded there are kept for only seven days.
 :::
 
 :::pull

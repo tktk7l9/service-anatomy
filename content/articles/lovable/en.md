@@ -139,6 +139,9 @@ sources:
   - label: "The Next Web: Lovable projects exposed for 48 days (2026-04-21)"
     url: "https://thenextweb.com/news/lovable-vibe-coding-security-crisis-exposed"
     accessedAt: "2026-12-22"
+  - label: "Lovable docs: data opt-out for AI model training (from 2026-09-09)"
+    url: "https://docs.lovable.dev/features/business/data-opt-out"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -151,6 +154,10 @@ Per Lovable's official blog, following an additional $15 million raise led by Cr
 
 :::fact
 According to TechCrunch (2026-12-17), Lovable now lets users build native iOS and Android apps by conversation, not just web apps. The apps are built with Expo and React Native and are available on every plan. The same flow covers the app-store steps, from signing certificates, store listings and screenshots to privacy information and a test account for reviewers, and Lovable fixes issues when reviewers' feedback is pasted in. Native apps use the same credits as web apps, and until the end of the year adding a first mobile app is free, up to 20 credits, once per account.
+:::
+
+:::fact
+The rules on using what you build to train AI changed on September 9, 2026. According to the official docs, content from Free and Pro users may since then be used to train Lovable's own AI models unless they switch it off. The setting is under "AI model training" in the account preferences and costs nothing to change. Switching it off does not pull content back out of datasets or models made before then. Business and Enterprise workspaces are excluded by default, and Lovable says the data of your app's own users is not used on any plan.
 :::
 
 :::pull

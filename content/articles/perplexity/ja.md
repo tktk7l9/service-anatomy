@@ -99,6 +99,9 @@ sources:
   - label: "MediaPost: AmazonのPerplexityへの訴訟、一部が続行（2026年12月）"
     url: "https://www.mediapost.com/publications/article/419778/"
     accessedAt: "2026-12-22"
+  - label: "Perplexity公式ヘルプ: Data Collection at Perplexity"
+    url: "https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -111,6 +114,10 @@ Wikipediaの集約情報とMLQ.aiによれば、エージェントの製品は�
 
 :::fact
 SiliconANGLE（2026-12-14）によれば、CEOのSrinivas氏は12月14日の投稿で、Nvidiaの「大きな支援」を含む調達を評価額350億ドルで終えたと明かした（調達額は非公表）。あわせて、売上は前年の4.5倍、資金の流出は47%減、粗利率は19ポイント改善したとし、売上の50%超が従量課金、48%が企業向けで、Fortune 100のうち52社が顧客だと述べている。今年処理したトークンは1,000兆を超え、その74%をComputerとTeammatesが使った。いずれも同社の自己申告で、売上の金額は示していない。
+:::
+
+:::fact
+検索した内容がAIの学習に使われるかどうかは、個人と企業で扱いが違う。公式ヘルプによれば、Free、Pro、Maxでは「AI data retention」が初めからオンで、オンの間は質問などのデータがAIの学習のために集められる。アカウント設定のPreferencesでオフにできるが、効くのはその後のデータだけで、すでに集めた学習用のデータは消せない。Enterpriseの質問は学習に使わず、アップロードしたファイルの保存は7日間だけだ。
 :::
 
 :::pull

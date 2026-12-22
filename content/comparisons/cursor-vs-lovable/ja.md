@@ -65,6 +65,15 @@ sources:
   - label: "Lovable公式ブログ: 初めてのテンダーオファー（2026-12-16）"
     url: "https://lovable.dev/blog/first-tender-offer"
     accessedAt: "2026-12-22"
+  - label: "Lovable公式ドキュメント: AIの学習への利用とオプトアウト（2026-09-09から）"
+    url: "https://docs.lovable.dev/features/business/data-opt-out"
+    accessedAt: "2026-12-22"
+  - label: "Cursor公式: Data Use & Privacy Overview（2026-09-03更新）"
+    url: "https://cursor.com/data-use"
+    accessedAt: "2026-12-22"
+  - label: "Grok Build（旧Cursor）公式ヘルプ: Privacy and data"
+    url: "https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy"
+    accessedAt: "2026-12-22"
 ---
 
 [Cursor](/ja/articles/cursor)と[Lovable](/ja/articles/lovable)は、どちらも「会話やコードでAIにアプリを作らせる」という同じ市場で、驚くほど似た速度で急成長した2社だ。それでも技術構成を機械比較して重なるのは、AIモデルの提供元であるAnthropicの1つだけだ。そして、2社が「借り物の基盤の上で、どの層だけは自社で作り込むか」という選択をした先が、まったく違う。2026年8月にはその違いが資本の面にも表れ、CursorはSpaceXに買収された。11月30日には、SpaceXSIのコーディング製品とまとめられて**Grok Build**に改称されている。この記事では、改称前の話に旧名のCursorを使う。
@@ -83,6 +92,10 @@ Cursorが内製化したのは「知能」の層だ。エディタというUIは
 
 :::guess
 この選択の違いは、2社が「AIがコードを書く」という同じ現象の、異なる部分に価値の重心を置いているためだと考えられる。Cursorのユーザーはすでにコードを書ける開発者で、彼らが評価するのは編集の精度・速度そのものだから、モデル層の内製化が直接の差別化になる。Lovableのユーザーは会話だけでアプリを作りたい非エンジニアも含まれ、彼らにとっての価値は「動くものが出てくること」そのものであり、モデルの精妙さよりも生成後のアプリが安定して動くバックエンドの信頼性が体験を左右する。同じ「AI開発者ツール」というカテゴリの中でも、想定する利用者の技術レベルが、どの層を内製化するべきかを規定していると推測される。なお、Composerはオープンソースのチェックポイントの上に、Lovable CloudはSupabaseのオープンソース基盤の上にあるため、どちらの内製化も、ゼロから作るというより借りた土台を自社の製品へ仕立て直す形に近いとみられる。
+:::
+
+:::fact
+作った内容を自社のモデルの学習に使えるかどうかも、2社はよく似た形にしている。Lovableの公式ドキュメントによれば、2026年9月9日から、FreeとProの利用者の内容は、本人がオフにしない限り自社のAIモデルの学習に使われることがある。BusinessとEnterpriseは初めから対象外だ。Cursorの公式の説明では、プライバシーモードがオフのとき、コードやプロンプトがモデルの学習に使われることがあり、チームでは全員が初めからオンになっている。
 :::
 
 訂正（2026年10月2日）。これまで、2社の技術構成を機械比較すると共有技術はゼロだと書いていたが、誤りだった。Cursorの記事のtechStackに他社モデルの提供元が、Lovableの記事のtechStackに生成AIモデルの提供元が入っていなかったためで、両方を一次情報で確認して追加した結果、機械比較はAnthropicを共有技術として返す。あわせて、Lovableが使うAIモデルを推測として書いていた箇所を、Anthropic公式の導入事例にもとづく記述へ改め、ComposerとLovable Cloudがそれぞれオープンソースの土台の上にあることを加えた。

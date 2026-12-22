@@ -92,6 +92,15 @@ sources:
   - label: "TechCrunch: State AGs say they do not need new laws to rein in frontier AI (2026-12-16)"
     url: "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
     accessedAt: "2026-12-22"
+  - label: "Anthropic Privacy Center: How long do you store my data?"
+    url: "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data"
+    accessedAt: "2026-12-22"
+  - label: "Anthropic Privacy Center: How do I change my model improvement privacy settings?"
+    url: "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings"
+    accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: Claude (checked 2026-12-13)"
+    url: "https://isittrainingonme.com/app/anthropic/"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -104,6 +113,10 @@ Anthropic's official presence today is split across two domains — anthropic.co
 
 :::fact
 According to Anthropic's official announcement (November 18, 2026), Anthropic, PBC priced the initial public offering of its Class A common stock at $83.00 per share. The offering is 980,000,000 shares (956,351,354 sold by the company and 23,648,646 by selling stockholders), and the underwriters have an option to buy up to 147,000,000 more. The shares are listed on the Nasdaq Global Select Market under the symbol "ANT" and began trading on November 19, 2026. Its closing announcement on November 20 says the underwriters exercised their option in full, bringing the offering to 1,127,000,000 shares and about $93.5 billion in gross proceeds (about $91.6 billion to Anthropic, before discounts and expenses). At the same time it sold 313,253,007 unlisted Class N shares at the same $83 to seven companies for about $26.0 billion, for combined gross proceeds of about $119.5 billion. Per Fast Company, the stock opened at $111.50 on the first day and closed at $97.17, 17% above the offering price. Quartz reported that on December 18 its market value closed above $2 trillion for the first time.
+:::
+
+:::fact
+Whether your conversations are used to train AI differs between personal and business products. On Free, Pro and Max (including Claude Code used from those accounts), chats and coding sessions may be used for training while "Help Improve our AI models" under Privacy in the settings is on, and according to the help center (checked December 22, 2026) they may be kept in de-identified form for up to five years. With it off, new conversations are not used, and incognito chats are not used even when it is on. Conversations flagged for safety review are an exception. Is It Training on Me?, a site that tracks vendors' terms (checked December 13, 2026), concludes that on the consumer plans your chats are used unless you switch it off. For business products such as Claude for Work and the API, the contract says customer content is not used for training.
 :::
 
 :::pull

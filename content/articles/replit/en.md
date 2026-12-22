@@ -142,6 +142,12 @@ sources:
   - label: "Unite.AI: Replit Acquires Cline to Expand Enterprise AI Deployment Options (December 2026)"
     url: "https://unite.ai/replit-acquires-cline-to-expand-enterprise-ai-deployment-options"
     accessedAt: "2026-12-22"
+  - label: "Replit docs: Model improvement (training use and the setting)"
+    url: "https://docs.replit.com/legal-and-security-info/model-improvement"
+    accessedAt: "2026-12-22"
+  - label: "Venpo: Replit dropped its no-training promise for Pro customers (2026-09-09)"
+    url: "https://venpo.com/blog/replit-dropped-its-no-training-promise-for-pro-customers"
+    accessedAt: "2026-12-22"
 ---
 
 Before Replit became an AI company, it spent nine years as a company that made a development environment running in the browser. The asset from those nine years — a way to write, run, and publish code inside the cloud without depending on anyone's own computer — suddenly mattered once AI agents started building entire apps. Replit already owned both a place where an agent could work freely and a way to roll back when it failed.
@@ -168,6 +174,10 @@ On December 16, 2026, Replit announced that it was acquiring Cline, an open-sour
 
 :::guess
 Replit's strength had been keeping everything inside its own cloud. Buying an agent that runs in the customer's environment appears to be an answer to the enterprises that now bring in more than half of its revenue: for a company that cannot let its code leave, the better the cloud, the less it helps. How Replit, with its rewindable infrastructure, will connect with Cline, which runs on someone else's machines, has not been shown yet.
+:::
+
+:::fact
+Whether your code and prompts are used to train AI depends on the plan. According to the official docs (checked December 22, 2026), Replit uses users' prompts, instructions and generated responses to develop its models and AI features, and Pro users can exclude later content by turning off "Model Improvement" in the settings. Enterprise content is not used for training. According to Venpo, which tracks changes in vendor contracts, Pro customers used to have a contract that promised no training; in early September 2026 the Pro and Enterprise agreements were split, and the promise is gone from Pro.
 :::
 
 :::pull

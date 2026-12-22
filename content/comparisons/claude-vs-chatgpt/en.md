@@ -59,6 +59,18 @@ sources:
   - label: "Quartz: Anthropic market value closes above $2 trillion (2026-12-18)"
     url: "https://qz.com/anthropic-stock-2-trillion-market-cap-121826"
     accessedAt: "2026-12-22"
+  - label: "Anthropic Privacy Center: How do I change my model improvement privacy settings?"
+    url: "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings"
+    accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: Claude (checked 2026-12-13)"
+    url: "https://isittrainingonme.com/app/anthropic/"
+    accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: ChatGPT (checked 2026-12-20, quoting OpenAI help pages)"
+    url: "https://isittrainingonme.com/app/openai/"
+    accessedAt: "2026-12-22"
+  - label: "MemX: Temporary Chat in Claude, ChatGPT and Gemini Explained"
+    url: "https://memx.app/glossary/temporary-chat/"
+    accessedAt: "2026-12-22"
 ---
 
 [Claude](/en/articles/claude) and [ChatGPT](/en/articles/chatgpt) compete most directly of any two companies in this corpus, both in the same "conversational AI" market. But dissect them and their corporate origins and governance histories run in opposite directions, and a mechanical comparison of their techStacks finds a single overlap: Microsoft Azure, on the compute side. Read the prose side by side, though, and a closer relationship than expected emerges: one built a standard the other runs on top of.
@@ -129,6 +141,22 @@ ChatGPT is used by 1.2 billion people a week. Yet investors put the higher price
 In spring, the valuation gap was narrow enough to be explained by the timing of funding rounds alone. The figures since then favor another explanation. According to a summary of the prospectus, 79% of Anthropic's revenue is usage-based, and more than 11,900 customers pay $100,000 or more. It is a business in which paying and using are tied together. Most of ChatGPT's 1.2 billion people use it for free, and OpenAI started ads in 2026 to earn from them. Investors appear to be pricing payment per person or per company, and its growth, more than the number of users.
 
 The same figures can be read the other way, though. Anthropic has committed to about $900.9 billion in payments, which would weigh heavily if usage slowed. OpenAI has the habits of 1.2 billion people, and its ads and agents have only just begun. Today's prices do not settle which path lasts longer.
+:::
+
+## What you type is split along the same line
+
+Is it a person using the product, or a company with a contract? At both companies, that line decides whether what you type is used to train AI.
+
+:::fact
+From Anthropic's help center and two sites that quote the vendors' own documents, Is It Training on Me? (checked in December 2026) and MemX's glossary:
+
+| Item | Claude | ChatGPT |
+| --- | --- | --- |
+| Personal plans (Free, Pro, Max / Plus and others) | Used unless you switch it off | Used unless you switch it off |
+| Name of the setting | Help Improve our AI models | Improve the model for everyone |
+| Chats not used whatever the setting | Incognito chats | Temporary chats |
+| Exceptions | Conversations flagged for safety review, and what you send with the rating buttons | What you send with the rating buttons |
+| Business products | Not used for training, by contract | Not used for training by default |
 :::
 
 Two companies with opposite origins landed on the same governance shape; a mechanical comparison sees only one shared cloud even though both also stand on the same open standard; and the side with far fewer users came out ahead on valuation. Overlaying the [Claude](/en/articles/claude) and [ChatGPT](/en/articles/chatgpt) dissections reveals two companies competing head-on in the same market for conversational AI while, in places neither seems eager to advertise, sharing the same foundation underneath.

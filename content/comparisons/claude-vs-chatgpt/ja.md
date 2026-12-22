@@ -59,6 +59,18 @@ sources:
   - label: "Quartz: Anthropicの時価総額が2兆ドルを超えて引けた（2026-12-18）"
     url: "https://qz.com/anthropic-stock-2-trillion-market-cap-121826"
     accessedAt: "2026-12-22"
+  - label: "Anthropic公式ヘルプ: モデル改善の設定の変え方"
+    url: "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings"
+    accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: Claude（2026-12-13確認）"
+    url: "https://isittrainingonme.com/app/anthropic/"
+    accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: ChatGPT（2026-12-20確認、OpenAIのヘルプを引用）"
+    url: "https://isittrainingonme.com/app/openai/"
+    accessedAt: "2026-12-22"
+  - label: "MemX: Temporary Chat in Claude, ChatGPT and Gemini Explained"
+    url: "https://memx.app/glossary/temporary-chat/"
+    accessedAt: "2026-12-22"
 ---
 
 [Claude](/ja/articles/claude)と[ChatGPT](/ja/articles/chatgpt)は、同じ「対話型AI」という市場で最も直接的に競合する2社だ。だが解剖してみると、会社としての出自もガバナンスの来歴も正反対で、機械比較したtechStackの重なりは、計算基盤のMicrosoft Azureただ1件。それでも本文を読み比べると、片方が作った標準の上にもう片方が乗っているという、想像以上に近い関係が見えてくる。
@@ -129,6 +141,22 @@ ChatGPTは週間12億人が使う。それでも、投資家が高く値付け�
 春の時点では、評価額の差は増資の時期のずれだけでも説明できる幅だった。その後の数字は、別の説明を後押ししている。目論見書の要約によれば、Anthropicの売上の79%は使った量に応じた課金で、10万ドル以上を払う顧客が1万1,900を超える。払う人と使う量が結び付いた事業だ。ChatGPTは12億人の大半が無料で使い、そこから収入を得るために2026年に広告を始めた。投資家が値付けしているのは、利用者の数よりも、1人または1社あたりの支払いと、その伸びだとみられる。
 
 ただし、同じ数字は逆にも読める。Anthropicは約9,009億ドルの支払いを約束しており、使われる量が鈍れば、この約束が重くのしかかる。OpenAIには12億人の習慣があり、広告もエージェントも始まったばかりだ。どちらの勝ち筋が長く続くかを、いまの値付けが決めているわけではない。
+:::
+
+## 入力した内容の扱いも、同じ線で分かれる
+
+個人が使うか、会社が契約するか。入力した内容がAIの学習に使われるかどうかは、両社ともこの線で分かれている。
+
+:::fact
+Anthropicの公式ヘルプと、各社の規約を引いて整理しているIs It Training on Me?（2026年12月の確認）、MemXの用語集から並べる。
+
+| 項目 | Claude | ChatGPT |
+| --- | --- | --- |
+| 個人向け（Free、Pro、Max／Plusなど） | 自分でオフにしない限り使われる | 自分でオフにしない限り使われる |
+| 設定の名前 | Help Improve our AI models | Improve the model for everyone |
+| 設定に関係なく使われないチャット | シークレットチャット | 一時チャット |
+| 例外 | 安全性の審査に回った会話、評価ボタンで送った内容 | 評価ボタンで送った内容 |
+| 法人向け | 契約で学習に使わない | 初めから学習に使わない |
 :::
 
 出自の違う2社が同じガバナンス形状に着地し、機械比較で見えるのはクラウド1件だけなのに同じオープン標準の上にも立ち、利用者の数では大きな差がついているのに、値付けでは逆転している。[Claude](/ja/articles/claude)と[ChatGPT](/ja/articles/chatgpt)を重ねて解剖すると見えてくるのは、対話型AIという同じ市場で戦う2社が、競合であると同時に、気づかぬところで同じ土台を共有しているという構図だ。

@@ -122,6 +122,9 @@ sources:
   - label: "BleepingComputer: Hackers exploit critical Atlassian flaw after public PoC release (2026-10-07)"
     url: "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-atlassian-flaw-after-public-poc-release/"
     accessedAt: "2026-12-22"
+  - label: "Atlassian: Data contribution FAQs (what is used to improve its AI, and the defaults)"
+    url: "https://www.atlassian.com/trust/ai/data-contribution/faqs"
+    accessedAt: "2026-12-22"
 ---
 
 Jira is an issue tracker where software teams file issues (tickets), move them through a workflow they define, and keep track of them on boards and backlogs. Atlassian launched it as its first product in 2002, and over 24 years it became a staple of development teams. In this site's dissection of [Linear](/en/articles/linear), Jira is also the first name that comes up as the benchmark for slowness. In 2026, Jira is going through three switches at once: ending its self-managed edition, rebuilding its platform, and pricing AI.
@@ -136,6 +139,10 @@ According to Atlassian's company page (as of 2026-10-07), the company was starte
 
 :::fact
 Atlassian announced the end of its self-managed Data Center edition in September 2025. According to the official notice (checked 2026-10-07), sales to new customers ended on March 30, 2026, existing customers can buy new subscriptions and expansions until March 30, 2028, and on March 28, 2029 Data Center products and their Marketplace apps become read-only. Bitbucket and Bamboo Data Center are excluded and will continue beyond that date, and Atlassian says it will offer extended maintenance by exception to some customers who cannot migrate in time. The same page says 99% of Atlassian's customers are already in the cloud or on a path there, including 75% of regulated and enterprise customers.
+:::
+
+:::fact
+Whether what you type is used to train AI depends on your plan. According to Atlassian's official FAQ, customer terms that took effect on August 17, 2026 introduced "data contribution," under which the company uses customer data to improve its own AI. For content such as work item titles, descriptions and comments, contribution starts out on for Free and Standard and off for Premium and Enterprise, and an organization admin can change it on any plan. Metadata, such as story point counts or page complexity, can be switched off only on Enterprise. After an opt-out, Atlassian says it removes content from its datasets within 30 days and metadata within 90 days, and retrains the models that used it. Data Center products are not affected.
 :::
 
 :::pull

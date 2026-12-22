@@ -76,6 +76,9 @@ sources:
   - label: "Our-time (Japan): CapCut Pro prices and how it differs from the free version (checked 2026-11-05, in Japanese)"
     url: "https://our-time.jp/posts/capcut_pro"
     accessedAt: "2026-12-22"
+  - label: "CapCut privacy policy (United States, updated 2026-04-15)"
+    url: "https://www.capcut.com/clause/privacy-policy"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -88,6 +91,10 @@ Per aggregated Wikipedia reporting, CapCut reached 200 million monthly active us
 
 :::fact
 According to CapCut's official newsroom (October 26, 2026), CapCut has more than 700 million users across 170+ markets and 30 languages. The same announcement said a ChatGPT plugin would arrive "in the coming months": draft an idea in ChatGPT, assemble a first cut in CapCut, and refine it through conversation. The South China Morning Post (December 1, 2026) reported that the plugin went live that Monday, letting users generate clips and edit footage with conversational prompts inside ChatGPT. The editing engine's outlets now extend beyond rival social networks to a rival's AI assistant.
+:::
+
+:::fact
+Whether the videos you edit are used to train AI is also worth checking. The privacy policy that applies in the United States (updated April 15, 2026, with TikTok USDS Joint Venture LLC as the operator) says user content is used to "train, test, and improve technology, such as machine learning models and algorithms." The opt-out it describes covers the sale and sharing of data for advertising; it explains no way to opt out of training. We have not checked the terms that apply outside the United States.
 :::
 
 :::pull

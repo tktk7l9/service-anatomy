@@ -77,6 +77,9 @@ sources:
   - label: "The Hacker News: マージされていないPRがビルドで悪意のあるコードを動かす（2026-12-21）"
     url: "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
     accessedAt: "2026-12-22"
+  - label: "Vercel公式変更履歴: 利用規約の更新（AIの学習への利用、2026-03-17）"
+    url: "https://vercel.com/changelog/updates-to-terms-of-service-march-2026"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -85,6 +88,10 @@ VercelはWebアプリのホスティングプラットフォームだ。git push
 
 :::fact
 公式のSeries F発表（2025年9月30日）によれば、VercelはAccelとGICの共同リードで3億ドルを調達し、評価額は93億ドル。同時に約3億ドル規模のテンダーオファー（従業員・初期投資家向け）も実施した。Next.jsの直近12ヶ月のダウンロードは5億回を超え、「2016年から2024年の合計より多い」とされる。AI SDKの週間ダウンロードは1年で44.6万から320万に伸び、Grok・Claude・CursorのフロントエンドがNext.jsで動いていることにも言及されている。
+:::
+
+:::fact
+コードがAIの学習に使われるかどうかは、プランで初期設定が違う。公式の変更履歴（2026年3月17日）によれば、無料のHobbyとProの試用では、コードとVercelのエージェントとの会話、ビルドやデプロイの記録、集計した通信量が、AIモデルの学習に使われる設定が初めからオンになった。チーム設定のData Preferencesでオフにでき、プロジェクトごとにも選べるが、すでに共有された分は取り消せない。有料のProは初めからオフで、Enterpriseは対象外だ。個人情報、環境変数、APIキーは匿名化して取り除くとしている。
 :::
 
 :::pull

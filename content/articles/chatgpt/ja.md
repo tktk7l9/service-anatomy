@@ -113,6 +113,9 @@ sources:
   - label: "TechCrunch: 4州によるAI企業への訴訟（2026-12-16）"
     url: "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
     accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: ChatGPT（2026-12-20確認、OpenAIのヘルプを引用）"
+    url: "https://isittrainingonme.com/app/openai/"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -131,6 +134,10 @@ ChatGPTは2022年11月30日にOpenAIが公開した対話型AIだ。OpenAIは201
 
 :::fact
 増えたのは「dot」だ。公式の発表によれば、dotは常に動いているエージェントで、1体ごとにクラウド上の自分のコンピューターとブラウザを持つ。利用者の好みを覚え、許可されたアプリにつなぎ、SlackやTeamsからも話しかけられる。口座やアカウントに影響しうる操作には自動の審査が入り、パスワードの変更のような作業は利用者に残る。9月29日に月100ドル以上のProと法人向けの上位プランで始まり、12月2日に月20ドルのPlusへ広がった。12月14日の更新では、欧州経済領域・英国・スイスを含む世界で使えると書かれている。
+:::
+
+:::fact
+入力した内容がAIの学習に使われるかどうかは、個人と法人で初期設定が違う。各社の規約を調べているサイトIs It Training on Me?（2026年12月20日確認）がOpenAIのヘルプを引いて示すところでは、Free、Plus、Proでは会話の共有が初めからオンで、設定の「データ コントロール」にある「すべての人のためにモデルを改善する」をオフにすれば、その後の会話は使われない。ただし、評価ボタンで送った内容は使われることがある。Business、Enterprise、Eduは初めから学習に使わない。
 :::
 
 :::pull

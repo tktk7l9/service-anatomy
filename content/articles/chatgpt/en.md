@@ -113,6 +113,9 @@ sources:
   - label: "TechCrunch: State AGs say they do not need new laws to rein in frontier AI (2026-12-16)"
     url: "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
     accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: ChatGPT (checked 2026-12-20, quoting OpenAI help pages)"
+    url: "https://isittrainingonme.com/app/openai/"
+    accessedAt: "2026-12-22"
 ---
 
 ## About the service
@@ -131,6 +134,10 @@ First, what went away. The dedicated browser, ChatGPT Atlas, was shut down on Au
 
 :::fact
 What arrived is the "dot." According to the official announcement, a dot is an always-on agent with its own cloud computer and browser. It learns the user's preferences, connects to the apps it is allowed to use, and can be reached from Slack and Teams. Actions that could affect the user's accounts go through an automatic review, and tasks such as changing a password stay with the user. Dots started on September 29 on Pro ($100 a month and up) and the premium business plan, and reached the $20 Plus plan on December 2. A December 14 update says they are available worldwide, including the EEA, the UK and Switzerland.
+:::
+
+:::fact
+Whether what you type is used to train AI depends, by default, on whether the account is personal or corporate. According to Is It Training on Me?, a site that tracks vendors' terms (checked December 20, 2026), quoting OpenAI's help pages, sharing starts out on for Free, Plus and Pro. Turning off "Improve the model for everyone" under Data controls keeps later conversations out of training, though anything you send with the thumbs-up and thumbs-down buttons may still be used. Business, Enterprise and Edu are not used for training by default.
 :::
 
 :::pull

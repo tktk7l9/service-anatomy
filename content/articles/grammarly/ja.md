@@ -136,6 +136,9 @@ sources:
   - label: "Settlement Insight: Grammarly Lawsuit — Expert Review Case（英語）"
     url: "https://settlementinsight.com/grammarly-lawsuit"
     accessedAt: "2026-12-22"
+  - label: "Grammarly公式ヘルプ: Product Improvement and Training Control"
+    url: "https://support.grammarly.com/hc/en-us/articles/25555503115277-Product-Improvement-and-Training-Control"
+    accessedAt: "2026-12-22"
 ---
 
 Grammarlyは、ブラウザやメール、文書作成のアプリの上で、書いている英語の誤りに赤い下線を引き、言い換えや語調の調整を提案するAIの文章アシスタントだ。当サイトが解剖した[DeepL](/ja/articles/deepl)が翻訳から書き直しへ広がったのとは逆に、Grammarlyは英語の添削から始まり、いまは[ChatGPT](/ja/articles/chatgpt)のような生成AIの機能も抱える。2025年10月、運営会社は名前をGrammarlyからSuperhumanに変えた。製品としてのGrammarlyは、その新しい会社のスイートの中心に残っている。
@@ -150,6 +153,10 @@ Grammarlyは、無料のFree、個人やチーム向けのPro、大企業向け�
 
 :::fact
 料金ページ（2026-10-10確認）によれば、Freeは誤りの訂正と語調の表示に加えて月100回までAIで文章を生成でき、Proは文の丸ごとの書き換え、語調の調整、盗用とAIが書いた文章の検出を足し、AIのプロンプトは1人あたり月2,000回まで。Enterpriseは回数が無制限で、Superhuman Goを通じて提供され、独自の鍵での暗号化（BYOK）やデータの持ち出しの防止が付く。Proの表示は月12ドルで、当サイトの閲覧環境（日本）でページに埋め込まれた価格表では、年払いが144ドル、月払いが30ドル、3か月払いが60ドルだった。2025年9月10日の発表によれば、Grammarlyはこの日、初めて英語の外に広がり、スペイン語、フランス語、ポルトガル語、ドイツ語、イタリア語の5つで文法・綴りの訂正と段落の書き換えを始めた。言語のページ（2026-10-10確認）は、文章の訂正に対応する言語を、英語と前述の5言語に、トルコ語、ポーランド語、オランダ語、ベトナム語、インドネシア語、韓国語、ヒンディー語などを加えた23言語とする。日本語はこの一覧に入っておらず、有料の文中翻訳の訳先として、中国語や韓国語とともに日本語を含む19言語が並ぶ。
+:::
+
+:::fact
+直してもらった文章がAIの学習に使われるかどうかは、買い方で変わる。公式ヘルプ（2026年12月22日確認）によれば、「Data Training」は個人では初めからオンで、Freeと個人のProは自分でオフにできる。複数人のProやBusinessをサイトで買った場合もオンから始まり、変えられるのは管理者だけだ。Enterprise、営業を通した契約、教育機関のアカウントは初めからオフになっている。オフにすれば入力した内容は学習に使われないが、文章の統計のような内容以外のデータは使われることがある。
 :::
 
 :::pull

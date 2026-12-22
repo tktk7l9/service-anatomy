@@ -104,6 +104,12 @@ sources:
   - label: "Triple Frontiers: Google search antitrust case, remedies and appeals (accessed 2026-12-22)"
     url: "https://www.triplefrontiers.com/technology/google-search-antitrust-remedies/"
     accessedAt: "2026-12-22"
+  - label: "9to5Google: New Gemini setting lets you keep chat history but turn off AI training (2026-11-24)"
+    url: "https://9to5google.com/2026/11/24/gemini-history-ai-training/"
+    accessedAt: "2026-12-22"
+  - label: "Google Help: Gemini Apps Privacy Hub (version of 2026-12-14)"
+    url: "https://support.google.com/gemini/answer/13594961?hl=en"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -116,6 +122,10 @@ According to Alphabet, monthly users of the Gemini app grew from 650 million in 
 
 :::fact
 In autumn 2026 the models moved to the Gemini 4 generation, and the names changed from numbers plus "Pro" and "Flash" to chemical elements. Per Google's official blog (Japan edition), Gemini 4 Carbon, available from November 11, 2026, is its "most powerful model," while Gemini 4 Argon remains the best fit for most software engineering and knowledge work. Gemini 4 Neon, announced on November 18, sits between Carbon, for the hardest long-running tasks, and Hydrogen, for fast everyday execution. As of December 21, 2026, the official Google DeepMind model page lists these along with December's Gemini Helium and the multimodal-focused Gemini Omni, among others.
+:::
+
+:::fact
+Whether your conversations are used to train AI is now set in a different way: the controls changed in November 2026. According to 9to5Google, "Keep Activity," which had covered both saving your history and using it for training, was split within "Gemini History" into one setting for keeping history and another for using chat content to train AI. The training setting starts out on, while audio, Gemini Live videos and screen shares are used only if you opt in. According to the official Privacy Hub (version of December 14, 2026), history is deleted automatically after 18 months by default, and even with it off, chats are kept for about two months. Chats checked by human reviewers are kept for up to three years, even if you delete them.
 :::
 
 :::pull

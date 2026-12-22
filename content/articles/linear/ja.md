@@ -93,6 +93,9 @@ sources:
   - label: "Linear公式ブログ: Post mortem on Linear security incident on March 24th, 2026"
     url: "https://linear.app/now/linear-incident-on-mar-24th-2026"
     accessedAt: "2026-12-22"
+  - label: "Linear公式: AI Services Addendum（2026-11-13発効）"
+    url: "https://linear.app/legal/ai-addendum"
+    accessedAt: "2026-12-22"
 ---
 
 JiraやAsanaを開くとき、人は無意識にワンテンポ待つ癖がついている。Linearはその「待ち」を敵と定めた。2019年に生まれたこの課題管理ツールは、速さを機能ではなく建築で実現し、OpenAIを含む4万社超に浸透した。ローカルファーストの思想を[Obsidian](/ja/articles/obsidian)がノートで実践したなら、LinearはチームのSaaSで実践した例だ。
@@ -103,6 +106,10 @@ Linearはソフトウェア開発チーム向けの課題管理・プロジェ�
 
 :::fact
 公式ブログ（2025年6月）によれば、LinearはAccel主導のシリーズCで8,200万ドルを調達し、評価額は12.5億ドル。当時はOpenAI・Cash App・Ramp・Scale AIを含む15,000社超が利用するとしていた。2026年8月26日の公式ブログでは、評価額25億ドルで9,900万ドルの株式買い取り（現従業員と元従業員が持ち株の一部を売却できるテンダーオファー）を実施したと公表し、有料で利用する企業は4万社超、ARR（年間経常収益）は1億ドルを超え、キャッシュフローは黒字だとしている。プロダクト思想は「Linear Method」として公式に文書化されており、フルリモートで少人数のチーム運営を公言している。
+:::
+
+:::fact
+書いた内容は、AIの学習に使わないと契約で約束している。2026年11月13日に効力を持ったAIサービスの追加条項によれば、Linearは、プロンプトや出力を含む顧客のデータを、自社のAIモデルの学習や微調整、改善に使わない。モデルの提供元にも、契約で学習への利用を禁じている。学習についての設定項目はなく、プランによる違いも書かれていない。
 :::
 
 :::pull

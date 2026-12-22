@@ -65,6 +65,12 @@ sources:
   - label: "Linear公式ブログ: Post mortem on Linear security incident on March 24th, 2026"
     url: "https://linear.app/now/linear-incident-on-mar-24th-2026"
     accessedAt: "2026-12-22"
+  - label: "Atlassian公式: Data contribution FAQs（AIの改善に使うデータの範囲と初期設定）"
+    url: "https://www.atlassian.com/trust/ai/data-contribution/faqs"
+    accessedAt: "2026-12-22"
+  - label: "Linear公式: AI Services Addendum（2026-11-13発効）"
+    url: "https://linear.app/legal/ai-addendum"
+    accessedAt: "2026-12-22"
 ---
 
 [Jira](/ja/articles/jira)と[Linear](/ja/articles/linear)は、ソフトウェア開発チームの課題管理の道具として並べて語られることが多い。Jiraは2002年に公開され、組織ごとの手順を写し取れる自由度で広まった。Linearは手元のデータベースに先に書いてから同期する設計で、クリックした瞬間に終わっている速さを売ってきた。2本の解剖記事を重ねると、違いは機能の数ではなく、何を顧客に合わせ、何を顧客に合わせさせるかに出ている。
@@ -132,6 +138,9 @@ Rovoのライセンスのページ（2026-10-07確認）によれば、Jiraの�
 
 :::guess
 Jiraは全ユーザーに少しずつAIを配り、組織全体で使う量に応じて取る形で、AIを「全員の道具」として広げる狙いとみられる。Linearは重い処理であるコードの生成と自動実行だけを切り出し、原価に近い実費で取る形で、「席の値段にAIの原価を混ぜない」ことを選んだと読める。前者は推論の費用をクレジットの単価に吸収させ、後者は原価をそのまま顧客に見せる形と読める。
+:::
+:::fact
+入力した内容をAIの学習に使うかどうかは、2社の答えがはっきり分かれる。Atlassianは2026年8月17日施行の規約から、顧客のデータを自社のAIの改善に使い始めた。チケットの題名や説明、コメントは、FreeとStandardでは初めから提供する設定で、管理者が変更できる。メタデータの提供を止められるのはEnterpriseだけだ（公式FAQ）。Linearは2026年11月13日発効の追加条項で、プロンプトや出力を含む顧客のデータを自社のモデルの学習に使わず、モデルの提供元にも学習を禁じると約束している。
 :::
 
 ## エージェントの入口
