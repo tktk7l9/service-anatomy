@@ -1,12 +1,12 @@
 ---
 service: "Mailchimp"
-title: "Bought for $12 Billion, Moved From Growing to Earning — Dissecting Mailchimp, Which Makes $1.27 Billion at a 47.5% Margin on a Price List That Counts Even Unsubscribed Contacts"
+title: "Bought for $12 Billion, Sold Five Years Later for $3.7 Billion — Dissecting Mailchimp, Which Earns a 47.5% Margin by Counting Even Unsubscribed Contacts and Is Headed for Bending Spoons"
 description: "Mailchimp is the email marketing platform founded in Atlanta in 2001 and bought by Intuit for about $12 billion in 2021. Its price depends on how many contacts you store, and unsubscribed people count. In Intuit's fiscal 2026 disclosures, revenue was $1.272 billion, down 1%, and segment operating income was $604 million, a 47.5% margin. Since August 2026 it has been a separate reportable segment, with fiscal 2027 revenue guided flat to down 1% and higher effective prices expected to offset increased churn, and on November 19 Intuit announced an agreement to sell it to Bending Spoons for about $3.68 billion. From the official pricing data, help center, developer docs, Intuit's results and Investor Day material, and our own header observations, we dissect the contact-based meter, how Omnivore and domain authentication guard delivery, the Transactional product that still carries the Mandrill name, and a management agenda now titled 'Monetize the base'."
-lead: "Mailchimp's help center says the contact count that sets your monthly price includes people who have unsubscribed. In 2021 Intuit paid about $12 billion for this company and said it would sit at the center of small business growth. Five years later, in 2026, the heading in Intuit's investor material reads 'Managing Mailchimp for stable top line and improved profitability'. Revenue is flat and the margin is 47.5%. Using only public information, the price list, the delivery machinery, the developer APIs and the financial disclosures, we look at where that change shows up in the product."
+lead: "Mailchimp's help center says the contact count that sets your monthly price includes people who have unsubscribed. In 2021 Intuit paid about $12 billion for this company and said it would sit at the center of small business growth. Five years later, in 2026, the heading in Intuit's investor material reads 'Managing Mailchimp for stable top line and improved profitability'. Revenue is flat and the margin is 47.5%. Then in November Intuit announced that it would sell the company to Italy's Bending Spoons for about $3.7 billion, roughly 30% of what it paid. Using only public information, the price list, the delivery machinery, the developer APIs and the financial disclosures, we look at where that change shows up in the product and what the next owner will receive."
 category: saas
 tags: [email-marketing, marketing-automation, saas, intuit, transactional-email, deliverability]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 expires:
   - date: "2026-12-31"
@@ -205,9 +205,15 @@ sources:
   - label: "Percona: Mailchimp Scale: a MySQL Perspective (talk abstract)"
     url: "https://www.percona.com/resource/mailchimp-scale-mysql-perspective-percona-live-open-source/"
     accessedAt: "2026-11-02"
+  - label: "EmailVendorSelection: The Mailchimp acquisition by Bending Spoons. What to Expect? (checked 2026-12-22)"
+    url: "https://www.emailvendorselection.com/bending-spoons-mailchimp-acquisition/"
+    accessedAt: "2026-12-22"
+  - label: "TECHi: Intuit sells Mailchimp for $3.68B, five years after paying $12B (2026-11-20)"
+    url: "https://www.techi.com/intuit-sells-mailchimp-bending-spoons-3-68-billion-after-paying-12-billion/"
+    accessedAt: "2026-12-22"
 ---
 
-Mailchimp is a tool for small businesses to stay in touch with customers by email. It differs from writer-first tools such as [beehiiv](/en/articles/beehiiv) and [Ghost](/en/articles/ghost), which help you grow readers and earn from subscriptions or ads, right down to the billing unit. Mailchimp's meter runs on the number of contacts you store. And Intuit's 2026 disclosures show the business moving from something to buy and grow to something to earn from. With those two facts in hand, the price list and the delivery safeguards are easier to read.
+Mailchimp is a tool for small businesses to stay in touch with customers by email. It differs from writer-first tools such as [beehiiv](/en/articles/beehiiv) and [Ghost](/en/articles/ghost), which help you grow readers and earn from subscriptions or ads, right down to the billing unit. Mailchimp's meter runs on the number of contacts you store. And in 2026 the business moved, by Intuit's own disclosures, from something to buy and grow to something to earn from, and in November it became something to sell. With those two facts in hand, the price list and the delivery safeguards are easier to read.
 
 ## Service overview
 
@@ -306,6 +312,16 @@ The August 25, 2026 results say Intuit began managing Mailchimp as a separate op
 Dividing revenue by ARPC gives an average of roughly 1 million customers in fiscal 2026, above the 800,000 paid customers cited in 2021. Most of the 11 million to 14 million in official copy therefore appears to be unpaid or past users. Flat ARPC alongside flat revenue suggests inflow and outflow are not changing much, with price increases cancelled out by churn. Intuit's "higher effective prices offset increased churn" seems to say exactly that.
 
 It is too early to call this a failure, though. A business that grew 20% in 2020 has stopped growing, but it earns over $600 million in segment profit, and the value of connecting it to QuickBooks, the point of the deal, cannot be measured by this segment alone. The vision of covering everything from finding customers to getting paid was repeated in the January 2025 leadership announcement. Even so, the 2026 language has clearly shifted from investing to recovering. The $12 billion price is about 9.4 times the $1.272 billion in revenue. The roughly $3.68 billion sale price is about 30% of the purchase price and about 2.9 times fiscal 2026 revenue (this site's calculation). If management's focus moves from growth to cash, the question becomes a race between the size of price increases and the speed of churn.
+:::
+
+### The next owner, Bending Spoons
+
+:::fact
+The buyer, Bending Spoons, is an Italian company that acquires well-known software such as Evernote, WeTransfer and Vimeo and runs it itself. According to EmailVendorSelection, in 2023 it laid off 129 Evernote employees and raised prices, and later narrowed the free plan. In September 2024 a plan to cut 75% of WeTransfer's staff was reported. On Mailchimp, CEO Luca Ferrari has said the company will invest substantially, but nothing has been announced about prices, staffing or support. Until the deal closes, Mailchimp's prices and operation do not change. According to TECHi, either side can end the agreement if it has not closed by August 19, 2027, with a possible three-month extension.
+:::
+
+:::guess
+Set beside Bending Spoons' earlier purchases, Mailchimp fits the pattern: a name people know, revenue that no longer grows, and payments that keep coming in every month. It appears to be passing to an owner likely to take further the "monetize the base" approach Intuit began in 2026. For users, the sensible preparation is less to predict a price increase than to clean up their contacts and keep an exported copy. A price set by the number of contacts still falls when the number does, whoever owns the company.
 :::
 
 ## Business model

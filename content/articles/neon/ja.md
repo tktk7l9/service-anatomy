@@ -6,7 +6,7 @@ lead: "Neonの会社概要ページには、2つの数字が大きく書いて�
 category: dev-tool
 tags: [database, postgres, serverless, rust, ai-agent, open-source, baas, databricks]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-03"
 serviceUrl: "https://neon.com/"
 # Affiliate link placeholder: Neon has no public affiliate program (checked 2026-10-06 on
@@ -136,6 +136,9 @@ sources:
   - label: "GitHub: neondatabase/autoscaling"
     url: "https://github.com/neondatabase/autoscaling"
     accessedAt: "2026-10-06"
+  - label: "Neon公式ブログ: We're lowering egress prices（2026-12-01）"
+    url: "https://neon.com/blog/were-lowering-egress-prices"
+    accessedAt: "2026-12-22"
 ---
 
 Neonは、Postgresのストレージとコンピュートを切り離し、使っていないときはゼロまで縮み、Gitのブランチのようにデータベースを複製できるサーバーレスPostgresだ。[Supabase](/ja/articles/supabase)がPostgresの周りに認証やストレージを束ねた「バックエンド一式」なら、Neonは「Postgresそのものを作り替えた」会社だった。2025年5月にDatabricksに買収されてからは、作り替えたPostgresを「Lakebase Postgres」と呼び、その周りに認証・関数・ストレージ・AIゲートウェイを足して、Supabaseと同じ「一式」を名乗るようになった。
@@ -149,7 +152,7 @@ Databricksのプレスリリース（2025年5月14日・サンフランシスコ
 :::
 
 :::fact
-公式の料金ページ（2026-11-03時点・ページの最終更新は2026年10月31日。2026-12-21に最終更新12月14日の版を確かめたときも、プラン・単価・無料枠の上限は同じだった）によれば、プランはFree・Launch・Scaleの3つで、LaunchとScaleは「使った分だけ払う」従量課金で月額の基本料金がない。Freeは100プロジェクト、プロジェクトごとに月100CU時間のコンピュートと1GBのPostgresストレージ（ただしアカウント内の全プロジェクトの合計は20GBまで）、公開ネットワークへの転送はプロジェクトごとに月5GB、最大2CU（8GBメモリ）、10ブランチ、6時間の復元履歴、Managed Better Authが6万MAUまで、Object Storageが5GB、Functionsが月100万回の呼び出し。Launchは1CU時間0.106ドル、ストレージ1GB月0.35ドル、最大16CU（64GBメモリ）、復元履歴7日、追加ブランチは1ブランチ月1.50ドル（時間割り）、ネットワーク転送はプロジェクトごとに500GBまで無料でその先1GB 0.10ドル。Scaleは1CU時間0.222ドル、1,000プロジェクト（申請で増枠）、25ブランチ、復元履歴30日、SLA・HIPAA・プライベートネットワーク。Scaleの上限は「オートスケーリングは最大16CU、固定サイズなら最大56CU（224GBメモリ）」で、プランのドキュメントは「オートスケーリングは16CUが上限で、16CUを超える固定サイズのコンピュートはScaleだけ」と書く。料金ページの「典型的な支出」はLaunchで月15ドル（断続的な負荷・1GB）、Scaleで月701ドル（高負荷・100GB）。1CUは「約4GBのメモリと、それに見合うCPUとローカルSSD」で、計算を止めている間はCU時間を消費しない。
+公式の料金ページ（2026-11-03時点・ページの最終更新は2026年10月31日。2026-12-21に最終更新12月14日の版を確かめたときも、プランと無料枠の上限、計算とストレージの単価は同じで、転送の単価だけが下がっていた）によれば、プランはFree・Launch・Scaleの3つで、LaunchとScaleは「使った分だけ払う」従量課金で月額の基本料金がない。Freeは100プロジェクト、プロジェクトごとに月100CU時間のコンピュートと1GBのPostgresストレージ（ただしアカウント内の全プロジェクトの合計は20GBまで）、公開ネットワークへの転送はプロジェクトごとに月5GB、最大2CU（8GBメモリ）、10ブランチ、6時間の復元履歴、Managed Better Authが6万MAUまで、Object Storageが5GB、Functionsが月100万回の呼び出し。Launchは1CU時間0.106ドル、ストレージ1GB月0.35ドル、最大16CU（64GBメモリ）、復元履歴7日、追加ブランチは1ブランチ月1.50ドル（時間割り）、ネットワーク転送はプロジェクトごとに500GBまで無料でその先1GB 0.09ドル（公式ブログによれば、2026年12月1日に0.10ドルから下げた）。Scaleは1CU時間0.222ドル、1,000プロジェクト（申請で増枠）、25ブランチ、復元履歴30日、SLA・HIPAA・プライベートネットワーク。Scaleの上限は「オートスケーリングは最大16CU、固定サイズなら最大56CU（224GBメモリ）」で、プランのドキュメントは「オートスケーリングは16CUが上限で、16CUを超える固定サイズのコンピュートはScaleだけ」と書く。料金ページの「典型的な支出」はLaunchで月15ドル（断続的な負荷・1GB）、Scaleで月701ドル（高負荷・100GB）。1CUは「約4GBのメモリと、それに見合うCPUとローカルSSD」で、計算を止めている間はCU時間を消費しない。
 :::
 
 :::fact

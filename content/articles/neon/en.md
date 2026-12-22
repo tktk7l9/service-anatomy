@@ -6,7 +6,7 @@ lead: "Neon's company page shows two numbers in large type: \"15,000,000 Postgre
 category: dev-tool
 tags: [database, postgres, serverless, rust, ai-agent, open-source, baas, databricks]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-03"
 serviceUrl: "https://neon.com/"
 # Affiliate link placeholder: Neon has no public affiliate program (checked 2026-10-06 on
@@ -136,6 +136,9 @@ sources:
   - label: "GitHub: neondatabase/autoscaling"
     url: "https://github.com/neondatabase/autoscaling"
     accessedAt: "2026-10-06"
+  - label: "Neon blog: We're lowering egress prices (2026-12-01)"
+    url: "https://neon.com/blog/were-lowering-egress-prices"
+    accessedAt: "2026-12-22"
 ---
 
 Neon is a serverless Postgres that separates storage from compute, shrinks to zero when idle, and clones databases the way Git clones branches. Where [Supabase](/en/articles/supabase) bundled auth and storage around Postgres into a complete backend, Neon was the company that rebuilt Postgres itself. Since Databricks acquired it in May 2025, the rebuilt Postgres has been called "Lakebase Postgres," and auth, functions, storage and an AI gateway have been added around it, so that Neon now claims the same "complete backend" as Supabase.
@@ -149,7 +152,7 @@ According to the Databricks press release (San Francisco, May 14, 2025), Databri
 :::
 
 :::fact
-According to the official pricing page (as of 2026-11-03; the page was last updated on October 31, 2026. The version last updated on December 14, checked on 2026-12-21, shows the same plans, unit prices and Free limits), there are three plans, Free, Launch and Scale, and Launch and Scale are usage-based with no monthly base fee. Free gives 100 projects, each with 100 CU-hours of compute a month and 1 GB of Postgres storage (but no more than 20 GB in total across all projects in the account), 5 GB of public network transfer per project a month, computes up to 2 CU (8 GB RAM), 10 branches, a 6-hour restore window, Managed Better Auth up to 60,000 MAU, 5 GB of Object Storage, and 1 million Function invocations a month. Launch is $0.106 per CU-hour, $0.35 per GB-month of storage, computes up to 16 CU (64 GB RAM), a 7-day restore window, extra branches at $1.50 per branch-month (prorated hourly), and 500 GB of network transfer per project before $0.10 per GB. Scale is $0.222 per CU-hour, 1,000 projects (more on request), 25 branches, a 30-day restore window, SLAs, HIPAA and private networking. Scale's limit is "up to 16 CU autoscaling, or fixed sizes up to 56 CU (224 GB RAM)," and the plans docs state that "Autoscaling is capped at 16 CU. Scale supports fixed computes above 16 CU." The pricing page's "typical spend" is $15 a month on Launch (intermittent load, 1 GB) and $701 a month on Scale (high load, 100 GB). A CU "allocates approximately 4 GB of RAM, along with associated CPU and local SSD resources," and no CU-hours are consumed while compute is suspended.
+According to the official pricing page (as of 2026-11-03; the page was last updated on October 31, 2026. The version last updated on December 14, checked on 2026-12-21, shows the same plans, Free limits and prices for compute and storage; only the transfer price had come down), there are three plans, Free, Launch and Scale, and Launch and Scale are usage-based with no monthly base fee. Free gives 100 projects, each with 100 CU-hours of compute a month and 1 GB of Postgres storage (but no more than 20 GB in total across all projects in the account), 5 GB of public network transfer per project a month, computes up to 2 CU (8 GB RAM), 10 branches, a 6-hour restore window, Managed Better Auth up to 60,000 MAU, 5 GB of Object Storage, and 1 million Function invocations a month. Launch is $0.106 per CU-hour, $0.35 per GB-month of storage, computes up to 16 CU (64 GB RAM), a 7-day restore window, extra branches at $1.50 per branch-month (prorated hourly), and 500 GB of network transfer per project before $0.09 per GB (cut from $0.10 on December 1, 2026, according to the official blog). Scale is $0.222 per CU-hour, 1,000 projects (more on request), 25 branches, a 30-day restore window, SLAs, HIPAA and private networking. Scale's limit is "up to 16 CU autoscaling, or fixed sizes up to 56 CU (224 GB RAM)," and the plans docs state that "Autoscaling is capped at 16 CU. Scale supports fixed computes above 16 CU." The pricing page's "typical spend" is $15 a month on Launch (intermittent load, 1 GB) and $701 a month on Scale (high load, 100 GB). A CU "allocates approximately 4 GB of RAM, along with associated CPU and local SSD resources," and no CU-hours are consumed while compute is suspended.
 :::
 
 :::fact

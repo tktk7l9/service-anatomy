@@ -6,7 +6,7 @@ lead: "PostHog's handbook spells out how the company sets its prices: \"roughly 
 category: dev-tool
 tags: [product-analytics, session-replay, feature-flags, open-source, clickhouse, usage-based-pricing, ai-agent, y-combinator]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 serviceUrl: "https://posthog.com/"
 # Affiliate link placeholder: PostHog has no public affiliate or referral program (checked
@@ -160,6 +160,9 @@ sources:
   - label: "GitHub: PostHog/posthog.com"
     url: "https://github.com/PostHog/posthog.com"
     accessedAt: "2026-11-02"
+  - label: "PostHog blog: PostHog got attacked. Here's what we're doing about it (2026-12-11)"
+    url: "https://posthog.com/blog/posthog-attack-dec-2026"
+    accessedAt: "2026-12-22"
 ---
 
 PostHog started as a tool for recording and analyzing what people do in websites and apps. Today a single account gives you session replay, feature flags, A/B testing, error tracking, surveys, logs, external data sources and AI observability as well; the pricing page alone lists 14 products and 8 add-ons. Every product has a monthly free tier, and beyond it each product is billed separately by usage, at per-unit prices that fall as volume grows. There is no base fee and no charge per seat. That shape is not an accident: it follows from a policy written in the company's handbook, "match the cheapest for each individual product" and make the money back on the other products.
@@ -228,6 +231,14 @@ This architecture appears to map almost one-to-one onto the units in the price l
 In contrast with [Neon](/en/articles/neon), whose public repository has seen roughly one commit a month since the summer of 2025, PostHog's public master takes more than 7,000 commits a month. Still, open source here seems to mean "you can read the same code and try it at small scale" rather than "you can run it yourself at scale." Paid features are Cloud-only, self-hosting tops out at a few hundred thousand events, and the enterprise code sits in ee/ under a separate license. A very high degree of openness and a commercial model that is Cloud-only appear to coexist inside the same company.
 :::
 
+:::fact
+On December 11, 2026, PostHog disclosed on its official blog that it had been attacked. The attacker read the public source code, probed the application over an extended period, and between December 6 and 8 (UTC) worked inward by chaining a bug in the MCP server, a SQL injection in a deprecated internal endpoint and a flaw in input validation. Taken were 329 API keys for AI providers (250 of them Google's), which users had sent in plain text inside LLM traces, AI chats and SQL queries, and the names and email addresses of 321 customers. PostHog says there is no evidence that analytics events or recordings were taken, and that fewer than 0.5% of organizations were affected. It worked with the providers to revoke the exposed keys and asked 2,365 owners and admins of organizations that had saved keys in the AI Observability settings to replace them. It has paused work on new features for the time being to harden its systems.
+:::
+
+:::guess
+The incident appears to show the other side of two of PostHog's traits. One is that all of its code is public; the company itself acknowledges that this raises its exposure to this kind of attack. The other is that analytics, logs and AI conversations are gathered in one place. AI traces easily pick up secrets that users paste in without meaning to. The strategy that agents become more useful the more data is collected also raises, by the same amount, the burden of protecting what was collected. At the same time, publishing the timeline and the counts in detail three days after containing the attack is in character for a company that publishes its handbook.
+:::
+
 ## Business model
 
 Revenue comes from per-product usage billing, flat-fee "platform packages," and annual credit purchases. Each is designed to increase the number of products a customer uses rather than to maximize the profit on any one of them.
@@ -256,4 +267,4 @@ Pushing every product toward the lowest price seems hard for single-product comp
 The $15 pull request on the November price list is a different order of magnitude from "a tiny fraction of a cent" per event. It appears to be the first product priced not in a unit built up from cost, like an event or a recording, but in a unit of output that replaces part of an engineer's work. The data gathered by lining up analytics tools at the lowest price becomes the "context" agents work from, and the work agents produce from that context can carry a much higher unit price. The capital from the Series D and E rounds and a headcount of about 200 seem to be pointed at this second act. How outcome-based pricing at a higher unit price fits with a strategy built on free tiers and near-cost prices that earned word of mouth is, for now, a question the price list does not yet answer. When checked on December 21, 2026, Inbox had dropped per-PR pricing and was billed by recorded AI and task spend at $0.01 per credit. Moving back from a unit of output to a unit of cost suggests that, for now, the answer to that question sits on the side of the near-cost pricing PostHog has used all along.
 :::
 
-PostHog gathered more than 500,000 teams since its founding in 2020 by lining up analytics tools one by one at the lowest price, dropping per-seat charges, letting users hold the spending limit, and letting them buy without a sales team. The units in its price list are the units of its architecture, and each time engineering lowered a cost, the price came down too. In November a $15 pull request was added to the end of that price list, and by December it too had been replaced by usage credits. How much of the data it has collected PostHog can turn into work done by agents is likely to decide how the next few years are judged.
+PostHog gathered more than 500,000 teams since its founding in 2020 by lining up analytics tools one by one at the lowest price, dropping per-seat charges, letting users hold the spending limit, and letting them buy without a sales team. The units in its price list are the units of its architecture, and each time engineering lowered a cost, the price came down too. In November a $15 pull request was added to the end of that price list, and by December it too had been replaced by usage credits. How much of the data it has collected PostHog can turn into work done by agents, and, after the attack in December, whether it can show that it is able to protect that data, are likely to decide how the next few years are judged.

@@ -6,7 +6,7 @@ lead: "On beehiiv's pricing page, moving the subscriber slider makes an average 
 category: saas
 tags: [newsletter, creator-economy, saas, advertising, subscription, mcp, aws]
 publishedAt: "2026-10-11"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.beehiiv.com/"
 # Affiliate link placeholder: the beehiiv Partner Program (https://www.beehiiv.com/partners, checked
@@ -181,6 +181,9 @@ sources:
   - label: "Crunchy Data official site (Fully-Managed Cloud Postgres)"
     url: "https://www.crunchydata.com/"
     accessedAt: "2026-10-11"
+  - label: "Sulat: Substack and Beehiiv growth slows, WSJ reports (2026-11-30, summary of WSJ and Reuters reporting)"
+    url: "https://news.sulat.com/2026/11/30/substack-beehiiv-slowdown/"
+    accessedAt: "2026-12-22"
 ---
 
 beehiiv is a platform for writing and sending newsletters, growing a readership and turning it into money, all from one screen. It started with newsletters and now also covers websites, podcasts, communities and digital products; its About page (checked 2026-10-11) calls it a "newsletter-first" platform. Like [Ghost](/en/articles/ghost), dissected on this site, it takes no cut of paid subscription revenue (Ghost's pricing page likewise says there are no additional transaction fees from Ghost). What sets beehiiv apart is that, while growing on venture capital, it owns an ad network and a marketplace where newsletters buy and sell recommendations of one another. Instead of taking a cut, it has made the machinery that fattens writers' wallets the thing it sells.
@@ -262,8 +265,16 @@ The pillars of revenue are plan fees that rise with subscriber count and the mon
 The Series A post of June 21, 2023 said that in addition to recurring SaaS revenue, the company had three other meaningful revenue streams: the ad network, Boosts and courses. The same post says it did not spend a dollar on acquisition for the first 12 months and that about 90% of monthly growth remained organic, that is, unpaid. Revenue went from about $90,000 in December 2022 (the CEO's blog of November 16, 2023), through a $4 million run rate in June 2023, nearly $7 million expected for 2023, nearly $2 million a month in November 2024 and passing $20 million ARR in July 2025, to $32 million annualized in November 2025. A job posted on September 24, 2026 cites more than $30 million ARR and 100% year-over-year growth. According to the post of November 19, 2025, users have earned more than $45 million on the platform, and the company estimates more than $100 million more earned off-platform but on its rails, such as sponsorships newsletters secure themselves. According to the official partner page (checked 2026-10-11), a referral program pays up to 60% of the revenue from each referred paying customer, monthly, for a full year: the first conversion makes a partner Bronze (50%), and lifetime conversions move them up to Silver (55%) and Gold (60%). Cookies last 60 days, referred users get a 14-day trial and 20% off their first 3 months, payouts are made on the 15th of each month through Dub.co, and more than $2 million has been paid to partners so far. Search ads on Bing or Google (especially on branded terms or domain names) are prohibited, while ads on Meta, LinkedIn and other social platforms are allowed.
 :::
 
+:::fact
+In the second half of 2026, growth was reported to have slowed. The Wall Street Journal, as summarized by Sulat on November 30, 2026, reported from an investor note that beehiiv missed its revenue target for the third quarter of 2026 and that sign-ups fell more than 20%. Break-even is projected for late 2027. According to Reuters, CEO Denk had expected in January 2026 that annual revenue would nearly double to $50 million. An October article in The Media Leader put the annual run rate at more than $35 million, about a third of it from advertising, with 13,000 publications opted in to the ad network. The same reporting says revenue growth slowed at its competitor Substack as well.
+:::
+
+:::guess
+There is a gap between the $50 million expected in January and the figure of more than $35 million in October. When fewer writers are starting out, what matters is presumably less the steps on the price list than how far advertising and paid recommendations can grow among the writers already there. Taking no cut is a strong pitch while the number of writers keeps rising; once it stops, advertising alone has to carry the income that a commission would have brought.
+:::
+
 :::guess
 Since the price depends on the number of subscribers rather than a writer's revenue, the more a writer earns from paid subscriptions, the lighter beehiiv's fee becomes relative to that revenue. While flying the same 0% flag as [Ghost](/en/articles/ghost), beehiiv reads as going after what it declined to take through network fees: the ad network and paid recommendations. Paying up to 60% for a year through the referral program appears to be a design that hands sales to writers and agencies that already have audiences instead of buying paying customers with ad spend, presumably a natural choice for a company that wrote it spent nothing on acquisition in its first year. Including websites, podcasts, communities and digital products in every plan, and taking nothing from digital product sales either, appears to be groundwork for gathering a writer's work in one place, raising the effort of switching, and collecting both plan fees and network fees for longer.
 :::
 
-Started in 2021 to make Morning Brew's technology available to anyone, beehiiv has become a company with $32 million in annualized revenue by selling the fattening of writers' wallets through its ad network and paid recommendations, without taking a cut of subscriptions. It has widened its scope to websites, podcasts, communities and digital products, and through its MCP server and AI Crawl Control it is moving to hold both doors: the one through which AI uses it and the one through which AI reads it. How many writers find the average ad revenue printed next to the price list to be a real number will be the test of this design.
+Started in 2021 to make Morning Brew's technology available to anyone, beehiiv has become a company with $32 million in annualized revenue by selling the fattening of writers' wallets through its ad network and paid recommendations, without taking a cut of subscriptions. It has widened its scope to websites, podcasts, communities and digital products, and through its MCP server and AI Crawl Control it is moving to hold both doors: the one through which AI uses it and the one through which AI reads it. How many writers find the average ad revenue printed next to the price list to be a real number will be the test of this design, and with growth in new writers slowing, that test appears to be arriving early.
