@@ -6,13 +6,15 @@ lead: "makeshop's pricing page says the \"sales fee is ¥0.\" However much sales
 category: saas
 tags: [e-commerce, b2b, payments, php, go, graphql, aws, mcp]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-10-13"
 expires:
   - date: "2026-12-31"
     claim: "The Food EC Package's early sign-up price (¥5,500 a month with no setup fee for one year, for sign-ups by the end of December 2026)"
   - date: "2026-12-31"
     claim: "The Food EC Package's in-store pickup (\"scheduled for December\")"
+  - date: "2027-01-20"
+    claim: "Ipo Click's listing service and the LINE Brand Catalog integration resuming (planned for 'mid-January 2027')"
   - date: "2027-01-31"
     claim: "The Food EC Package's temperature-zone shipping settings (scheduled for January 2027)"
   - date: "2027-01-31"
@@ -114,7 +116,7 @@ sources:
     accessedAt: "2026-10-13"
   - label: "makeshop official: makeshop Payment (Japanese)"
     url: "https://www.makeshop.jp/main/function/makeshop_payment/"
-    accessedAt: "2026-10-13"
+    accessedAt: "2026-12-22"
   - label: "makeshop official: Payment methods (Japanese)"
     url: "https://www.makeshop.jp/main/function/multi_payment.html"
     accessedAt: "2026-10-13"
@@ -199,6 +201,12 @@ sources:
   - label: "GMO MakeShop news: Information leak from unauthorized access to the external service KARTE (2026-11-30)"
     url: "https://www.makeshop.co.jp/news/info/2026-11-30/"
     accessedAt: "2026-12-21"
+  - label: "makeshop official: emergency maintenance for the PHP vulnerabilities, completed (2026-10-21, updated October 23, Japanese)"
+    url: "https://www.makeshop.jp/main/support/maintenance/info_detail.html/20261021182632.html"
+    accessedAt: "2026-12-22"
+  - label: "makeshop Magazine: when MakeRepeater, the large-marketplace integration (Item Post) and web ad delivery (Ipo Click) will resume (2026-10-28, updated December 2, Japanese)"
+    url: "https://www.magazine.makeshop.jp/release20261028-2/"
+    accessedAt: "2026-12-22"
 ---
 
 makeshop is one of the veterans among Japan's e-commerce site builders. It started in earnest in November 2004 with a ¥500-a-month plan, and its annual GMV, ¥98.2 billion in 2012, grew to ¥380.4 billion in 2025. The company history says it launched a lineup that included a free monthly plan in 2005, yet every plan on the pricing page in October 2026 is a monthly-fee plan. How does a cart that takes no sales fee make money, and how is it being rebuilt?
@@ -212,7 +220,7 @@ According to the company profile (checked 2026-10-13), GMO MAKESHOP Co., Ltd. wa
 :::
 
 :::fact
-According to the pricing page, the plan pages and the makeshop Payment page (all as of 2026-10-13; the pricing page was rechecked on 2026-12-21, with the Premium and Enterprise initial fees, monthly fees and card rates unchanged; amounts include tax, while consumption tax is added separately to the taxable portion of card and PayPay fees), there are two core plans, Premium and Enterprise, with a "Food EC Package" for food businesses listed alongside. The Premium plan costs ¥13,750 a month plus an ¥11,000 setup fee and allows 10,000 products. Its sales fee is ¥0, although the pricing page's footnotes exclude sales made on outside sites through Item Post (アイテムポスト) and say the Yahoo! Shopping integration carries a sales fee. It comes with a 15-day free trial that requires no credit card details. Long-term contracts take 5% off the monthly fee for 6 months, 10% for 12 months and 15% for 24 months (¥11,688 a month for 24 months), paid in one lump sum with no refunds after payment. The Enterprise plan costs from ¥55,000 a month plus a setup fee from ¥11,000; it is described as a "hybrid" plan that adds custom development to the SaaS Premium plan, and allows 50,000 products. Some options that cost extra on Premium, such as the BtoB option and subscriptions, are free, and delivery takes as little as two weeks and about three months on average. Card payments through "makeshop Payment" cost ¥1,650 a month on Premium, with a fee of 3.19% when payments reach ¥500,000 and 3.39% below that (the pages word this condition differently; see the UX analysis); on Enterprise the monthly fee is ¥0 and the rate is 3.14%. Amazon Pay costs 3.9% and PayPay 3.45%, and through makeshop Payment both require being a corporation in Japan. Sole proprietors can contract PayPay separately through GMO Epsilon, which costs ¥2,200 (¥2,000 excluding tax). Paidy costs 3.5%, and atone's next-month deferred payment costs 3.5% when used on the Standard plan. Card payments are paid out at the end of the month following the month-end close, and "same-day sales payout," which pays out as soon as the same day, costs a 1.5% fee.
+According to the pricing page, the plan pages and the makeshop Payment page (all as of 2026-10-13; the pricing page was rechecked on 2026-12-21, with the Premium and Enterprise initial fees, monthly fees and card rates unchanged; amounts include tax, while consumption tax is added separately to the taxable portion of card and PayPay fees), there are two core plans, Premium and Enterprise, with a "Food EC Package" for food businesses listed alongside. The Premium plan costs ¥13,750 a month plus an ¥11,000 setup fee and allows 10,000 products. Its sales fee is ¥0, although the pricing page's footnotes exclude sales made on outside sites through Item Post (アイテムポスト) and say the Yahoo! Shopping integration carries a sales fee. It comes with a 15-day free trial that requires no credit card details. Long-term contracts take 5% off the monthly fee for 6 months, 10% for 12 months and 15% for 24 months (¥11,688 a month for 24 months), paid in one lump sum with no refunds after payment. The Enterprise plan costs from ¥55,000 a month plus a setup fee from ¥11,000; it is described as a "hybrid" plan that adds custom development to the SaaS Premium plan, and allows 50,000 products. Some options that cost extra on Premium, such as the BtoB option and subscriptions, are free, and delivery takes as little as two weeks and about three months on average. Card payments through "makeshop Payment" cost ¥1,650 a month on Premium, with a fee of 3.19% when payments reach ¥500,000 and 3.39% below that (the pages word this condition differently; see the UX analysis); on Enterprise the monthly fee is ¥0 and the rate is 3.14%. Amazon Pay costs 3.9% (2.9% for two years after opening, for Amazon Pay accounts opened on or after November 9, 2026; checked 2026-12-22) and PayPay 3.45%, and through makeshop Payment both require being a corporation in Japan. Sole proprietors can contract PayPay separately through GMO Epsilon, which costs ¥2,200 (¥2,000 excluding tax). Paidy costs 3.5%, and atone's next-month deferred payment costs 3.5% when used on the Standard plan. Card payments are paid out at the end of the month following the month-end close, and "same-day sales payout," which pays out as soon as the same day, costs a 1.5% fee.
 :::
 
 :::pull
@@ -245,7 +253,11 @@ According to the post of 2025-01-17, recently launched services are mostly built
 :::
 
 :::guess
-makeshop appears to be running two generations side by side. Smarty, which the Premium plan page names, is a template engine whose official site carries "PHP Template Engine" as its title, and part of the payment service was moved to Fargate as a PHP and Apache container, so the legacy platform, storefront included, is presumably written in PHP. Around it, the admin console, the checkout, batch processing and the public API appear to have been moved one at a time to newer components built with Go or GraphQL. The announced shutdown of the legacy API (later postponed), the old-versus-new payment checks and the release of the MCP server read as parts of the same move of external touchpoints over to the next generation. Letting AI agents rewrite shop data presumably requires authentication that can narrow permissions per shop with tokens rather than fixed keys, and the MCP server presumably sits on top of the next-generation API. The line it draws — turning away what appear to be training crawlers in robots.txt while opening an entrance to the admin console for the AI agents shop owners use — also looks consistent as a design that chooses whom to hand data to.
+makeshop appears to be running two generations side by side. Smarty, which the Premium plan page names, is a template engine whose official site carries "PHP Template Engine" as its title, and part of the payment service was moved to Fargate as a PHP and Apache container, so the legacy platform, storefront included, is presumably written in PHP. That all shop servers were stopped in October 2026 to respond to PHP vulnerabilities (see below) fits this reading. Around it, the admin console, the checkout, batch processing and the public API appear to have been moved one at a time to newer components built with Go or GraphQL. The announced shutdown of the legacy API (later postponed), the old-versus-new payment checks and the release of the MCP server read as parts of the same move of external touchpoints over to the next generation. Letting AI agents rewrite shop data presumably requires authentication that can narrow permissions per shop with tokens rather than fixed keys, and the MCP server presumably sits on top of the next-generation API. The line it draws — turning away what appear to be training crawlers in robots.txt while opening an entrance to the admin console for the AI agents shop owners use — also looks consistent as a design that chooses whom to hand data to.
+:::
+
+:::fact
+According to makeshop's maintenance notice (2026-10-21, updated October 23), all shop servers and mail servers were stopped from 23:00 on October 21 to 4:42 on October 22 as a preventive measure against critical PHP vulnerabilities. The start had first been planned for 1:00 on October 22 and was moved forward. During the stop, shops could not be viewed or bought from, owners could not log in to the admin console, and data could not be handled through the API. Two features, the webmail viewer (roundcube) and access statistics, were retired at that point. The company says it has confirmed no unauthorized access or leak of customer or order information from the vulnerabilities. Services around the cart took longer to return. According to a makeshop Magazine notice (updated December 2), MakeRepeater, which sends emails that encourage repeat purchases, stopped on October 22, and its admin console came back on November 26. The listing service of Ipo Click, which delivers ads, and the LINE Brand Catalog integration are planned to resume in mid-January 2027.
 :::
 
 :::fact
