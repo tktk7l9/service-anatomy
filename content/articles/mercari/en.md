@@ -76,6 +76,12 @@ sources:
   - label: "Mercari: changes to the conditions of the Full Compensation Support Program (2026-12-07, effective 2027-01-12, in Japanese)"
     url: "https://jp-news.mercari.com/info/56258"
     accessedAt: "2026-12-22"
+  - label: "Mercari: Possible leak of records kept to check how customers use its services (2026-12-18, in Japanese)"
+    url: "https://about.mercari.com/press/news/articles/20261218_incidentreport/"
+    accessedAt: "2026-12-22"
+  - label: "Mercari: Possible leak through a subcontractor of a cloud service, final counts (2026-12-11, in Japanese)"
+    url: "https://about.mercari.com/press/news/articles/20261211_incidentreport/"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -126,6 +132,20 @@ Publishing the four-year timeline and its difficulties without varnish reads as 
 :::
 
 Correction (September 28, 2026). The first version's description said the PHP monolith was replaced over "eight years," which was wrong. According to the official engineering blog, the re-architecture began in May 2018 and the old PHP server was shut down on August 4, 2022 — four years.
+
+## Two "possible leaks" in a month
+
+:::fact
+Between November and December 2026, Mercari announced two possible leaks that came by different routes. According to its December 18 announcement, part of an API for looking up records in an internal system could be reached from outside the company. An internal check found this on December 2, and outside access was blocked the same day. The system does not hold registration details, but some of the management notes written by staff contain names, addresses, dates of birth, phone numbers and the content of inquiries or transactions, and 7,216 people are covered. My Number, credit card numbers and login passwords are not included. As of the announcement, no unauthorized logins linked to this had been confirmed. Users can check whether they are affected on a self-check page that requires signing in.
+:::
+
+:::fact
+The other came from unauthorized access to Fireworks AI, a subcontractor behind [Notion](/en/articles/notion) AI, which Mercari uses internally. Some of what employees typed into Notion AI, and its answers, may have leaked. The final counts announced on December 11 are 1,482 customers (1,032 of them by customer ID only), 571 contacts at business partners, 163 job applicants, and 1,674 dispatched staff, contractors, former employees and others.
+:::
+
+:::guess
+What the two have in common is that the information sat outside the member database. However well the core is protected, personal details get copied into support records and questions put to an AI. For a company that turns transaction history into credit, extending protection to those surrounding records appears to be a condition of trust from here on.
+:::
 
 ## Business model
 

@@ -6,7 +6,7 @@ lead: "「Railsは大規模には向かない」という通説に、Shopifyは�
 category: saas
 tags: [e-commerce, ruby-on-rails, saas, google-cloud, open-source]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.shopify.com/"
 affiliate:
@@ -71,6 +71,15 @@ sources:
   - label: "Ruby on Rails Foundation: Shopifyについて"
     url: "https://rubyonrails.org/foundation/shopify"
     accessedAt: "2026-07-20"
+  - label: "Merchant Fraud Journal: Hijacked Shopify Apps Redirected Shoppers to Fake Checkouts"
+    url: "https://www.merchantfraudjournal.com/hijacked-shopify-apps-redirected-shoppers-to-fake-checkouts/"
+    accessedAt: "2026-12-22"
+  - label: "Roman Zipp: Statements from Companies involved in Shopify Checkout Hijack（各社の声明のまとめ）"
+    url: "https://romanzipp.com/blog/statements-from-companies-involved-in-shopify-checkout-hijack"
+    accessedAt: "2026-12-22"
+  - label: "ShopVision: Triple Whale Data Breach (November 2026)"
+    url: "https://www.shopvision.ai/blog/triple-whale-data-breach-november-2026-what-happened-and-what-data-was-exposed"
+    accessedAt: "2026-12-22"
 ---
 
 「Railsは大規模運用には向かない」という業界の通説に、20年以上正面から反論し続けている企業がある。ShopifyはRailsを乗り換えるのではなく、Ruby本体にまで手を入れて若返らせることで、年間3,780億ドルの流通総額を処理する規模までRailsを連れてきた。
@@ -123,6 +132,20 @@ ShopifyのUXは、マーチャント（出店者）という非エンジニア�
 :::
 
 訂正（2026年9月28日）。初版ではBFCMへの準備期間を「3月から8ヶ月」と書いていたが、誤りだった。公式ブログは準備期間を「9ヶ月」としている。
+
+## アプリの生態系が、偽の決済画面の入口になった
+
+:::fact
+2026年10月、Shopifyの店で買い物をする人が、店に入っていたアプリを通じて偽の決済画面へ送られる被害が見つかった。Merchant Fraud Journalと、発見した開発者のRoman Zipp氏がまとめた各社の声明によれば、侵害が確認されたアプリはHulk Product Options（HulkApps）、Selleasy（Logbase）、Swym Wishlist Plusの3つ。差し込まれたスクリプトが、本物に似せた画面でカードと個人の情報を集めたあと、本物のチェックアウトへ戻していた。注文は普通に完了し、スクリプトは1回の訪問で一度しか動かないため、店の側が試しても気づきにくかった。被害を受けた店の数は公表されていない。
+:::
+
+:::fact
+Shopifyは該当するアプリの掲載や機能を止めた。10月14日から22日に478本のアプリがストアから消えたという外部の集計もあるが、Shopifyはこの数を確認しておらず、理由も大半は説明していない。11月には、分析ツールのTriple Whaleが10月31日に見つけた社内システムへの不正アクセスを公表した。顧客への通知を出した店の説明では、氏名、メールアドレス、電話番号、住所、購入の総額が含まれ、カードの情報は含まれない。
+:::
+
+:::guess
+どちらもShopify本体が破られたわけではない。だが、買う人から見れば同じ店の中で起きたことだ。数千のアプリで機能を足せることが参入障壁を下げてきたのと同じ仕組みが、アプリ1本の侵害を多くの店へ広げる通り道にもなる。店を営む側にとっては、入れるアプリの数と、それぞれに渡している権限を定期的に見直すことが、現実的な守りになるとみられる。
+:::
 
 ## ビジネスモデル
 

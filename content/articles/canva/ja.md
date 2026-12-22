@@ -79,6 +79,12 @@ sources:
   - label: "TechCrunch: Canva lays off over 1,200 people amid slowing growth（2026-11-04）"
     url: "https://techcrunch.com/2026/11/04/canva-lays-off-over-1200-people-amid-slowing-growth/"
     accessedAt: "2026-12-22"
+  - label: "Cyber Daily: Canva confirms third-party data incident（2026-10-19）"
+    url: "https://www.cyberdaily.au/security/14317-exclusive-aussie-software-giant-canva-confirms-third-party-data-incident"
+    accessedAt: "2026-12-22"
+  - label: "innovaTopia: Canva、恐喝グループが「2億行」窃取を主張 9月には外部ツール経由で法人顧客の契約書類が流出（2026-10-17）"
+    url: "https://innovatopia.jp/cyber-security/cyber-security-news/118944/"
+    accessedAt: "2026-12-22"
 ---
 
 100社を超えるベンチャーキャピタルに断られた学生起業家が、外部資金への依存を最小限に抑えたまま、評価額420億ドルの企業を育て上げた。ここまでのCanvaは、財務規律の効いた逆張り成長の見本だった。2026年は、その規律がAIの原価という新しい相手に出会った年になった。
@@ -122,6 +128,16 @@ AIの作り方は、2026年に入れ替わった。Fast Company（2026-12-08）�
 
 :::guess
 Nixという(比較的niche寄りの)ビルドツールをコンテナイメージ構築に採用した判断は、GPU対応イメージの再現性・軽量性を重視した技術的なこだわりの表れとみられ、一般的なDockerfileベースの構築より学習コストは高いが、依存関係の厳密な固定によって「動いていたのに動かなくなった」という事故を減らす狙いがあると推測される。週1,000億件のイベント処理という規模は、デザイン編集という一見軽量な操作の裏で、リアルタイム協業・バージョン履歴・AI機能がすべてイベントとして流れている設計を示唆しており、Figma同様「デザインツール」の皮を被った大規模分散システムであることがうかがえる。
+:::
+
+## 感想を集める道具から、取引先の情報が漏れる
+
+:::fact
+2026年の夏、Canvaが製品への要望を集めるために使っていた外部のツールCannyが不正アクセスを受け、そこからCanvaのSalesforceにあった企業顧客の記録の一部が見られた。innovaTopiaによれば、Cannyから調査中との連絡がCanvaに届いたのは8月29日で、9月16日にはトルコの個人データ保護当局が、国内の424の組織が影響を受けたと公表した。担当者の氏名や業務用の連絡先のほか、注文書、契約書、請求書などが含まれる。10月19日のCyber Dailyの取材に、Canvaは、自社の製品とシステムは侵害されておらず、Cannyの接続を切って必要な顧客に知らせたと答えた。攻撃を名乗る集団は10月に2億行を超えるデータを得たと主張したが、規模を裏付ける証拠は示されていない。
+:::
+
+:::guess
+デザインそのものが漏れた件ではないものの、企業との契約を伸ばすほど、営業や要望管理のためにつないだ道具の数だけ、守る範囲は広がる。大企業を相手にする段階に入ったCanvaにとって、つないだ先の管理も製品の信頼の一部になったとみられる。
 :::
 
 ## ビジネスモデル
