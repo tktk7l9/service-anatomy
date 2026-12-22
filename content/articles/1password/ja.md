@@ -9,12 +9,14 @@ publishedAt: "2026-09-28"
 updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://1password.com/"
-# Affiliate link placeholder: the owner must join the 1Password affiliate program
-# (https://1password.com/affiliate, run on Commission Junction / CJ) before enabling this block.
+# Affiliate link placeholder: the owner must join the 1Password affiliate program before enabling
+# this block. On 2026-12-22 https://1password.com/affiliate showed the Partner Program instead (it
+# described a program on Commission Junction in October), and PartnerStack listed the program at
+# https://market.partnerstack.com/page/1password (25% on first-year signups).
 # Keep the url identical in ja.md and en.md (parity.ts checks it).
 # affiliate:
-#   url: "https://<1password-cj-affiliate-link>"
-#   program: "1Password Affiliate Program (CJ)"
+#   url: "https://<1password-affiliate-link>"
+#   program: "1Password Affiliate Program (PartnerStack)"
 vendor: "AgileBits Inc."
 origin: "CA"
 heroTheme: "1password"
@@ -117,7 +119,10 @@ sources:
     accessedAt: "2026-10-10"
   - label: "1Password公式: Affiliate program"
     url: "https://1password.com/affiliate"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-22"
+  - label: "PartnerStack: 1Passwordのプログラムの掲載ページ"
+    url: "https://market.partnerstack.com/page/1password"
+    accessedAt: "2026-12-22"
   - label: "1Password公式ブログ: Oktaのサポートシステム侵害と1Password（2023年）"
     url: "https://1password.com/blog/okta-incident"
     accessedAt: "2026-09-28"
@@ -135,7 +140,10 @@ sources:
     accessedAt: "2026-12-21"
   - label: "1Password公式ブログ: 2026年11月のセキュリティインシデントについて（2026-11-25、12-17更新）"
     url: "https://1password.com/blog/update-on-nov-2026-security-incident"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-22"
+  - label: "1Password公式ブログ: 2026年11月のインシデントの根本原因と対策（2026-12-17）"
+    url: "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+    accessedAt: "2026-12-22"
   - label: "BleepingComputer: Side-channel attack could leak 1Password vault data to any site（2026-12-18）"
     url: "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
     accessedAt: "2026-12-22"
@@ -195,6 +203,8 @@ aiTraining:
 
 :::fact
 公式ブログ（2026年11月25日公開、12月17日に根本原因の分析を追記）によれば、1Passwordは2026年11月19日、従業員の業務用GitHubアカウントに攻撃者が入った兆候を受けて調査を始めた。攻撃者はそのアカウントからバックエンドのサービスに不正なコードを入れ、一部の顧客の管理用データ（氏名、メールアドレス、アカウントとユーザーのID、作成日時と最終サインイン日時、公開鍵、SRPのパラメーターなど）を取得した。招待・プロビジョニング・アカウント復旧のメールに含まれるトークンも一部で漏れたが、同社はそれだけでは使えないとし、確認コードを6桁の数字から10文字の英数字に延ばした。非公開リポジトリのソースコードも複製され、CI/CDに置かれたインフラの秘密情報は入れ替えられた。同社は、金庫の中身と、それを守る鍵、アカウント復旧の鍵、アプリとブラウザー拡張は影響を受けておらず、アカウントのパスワードとSecret Keyはそもそも保存していないと説明する。影響を受けた顧客には12月1日までに個別に通知した。
+
+入口は、偽の採用面接だった。根本原因の分析によれば、11月14日、採用担当を装った相手が、開発者に個人のパソコンで「ライブのコーディング課題」を解かせ、そこに不正なコードが仕込まれていた。攻撃者は個人のパソコンからSSHで業務用のLinux端末に入り、コマンドライン版1Passwordのトークンを経てGitHubのトークンを手に入れた。11月17日にリポジトリを複製し、19日には不正なコードをリリースとして登録して自動の配備を動かし、本番のサービス1つに載せた。24分後には元に戻されたが、その間にデータベースの2つの表の一部が読み出された。対象は米国の環境（1Password.com）だけで、カナダやヨーロッパは含まれない。同社は、業務端末への外からの接続を塞ぎ、社内のLinux端末の廃止を進め、リリースの登録を承認済みの自動処理に限った。人数は公表していない。
 :::
 
 :::fact
@@ -230,7 +240,7 @@ aiTraining:
 :::
 
 :::fact
-公式のアフィリエイトページによれば、1PasswordのアフィリエイトプログラムはCommission Junction（CJ）上で運営され、紹介したサインアップ1件につき2ドルと、最初の1年分または1か月分の支払いの25%（最低2ドル）が支払われる。個人・法人（B2C・B2B）どちらの読者を持つパブリッシャーも応募でき、テクノロジー・セキュリティ・生産性に関心のある読者を持つ媒体を想定している。
+アフィリエイトの窓口は、2026年の秋から冬に移った。公式のアフィリエイトページは、10月10日の時点では、Commission Junction（CJ）で運営し、サインアップ1件につき2ドルと最初の1年分または1か月分の支払いの25%を払うと書いていたが、12月22日に見ると、販売代理店・運用代行（MSP）・技術提携の3種類を募るパートナープログラムの案内に変わっていた。同じ日、提携の仲介サービスPartnerStackには1Passwordのプログラムが載っており、報酬は初年度の契約の25%で、申し込みもそこで受け付けている。
 :::
 
 :::guess
@@ -238,7 +248,7 @@ aiTraining:
 :::
 
 :::guess
-アフィリエイトの報酬は、最初の支払い（年払いなら1年分、月払いなら1か月分）の25%だ。1年間払い続けるElevenLabsの22%やBetter Stackの25%と比べると、月払いの顧客を紹介した場合の取り分は小さい一方、「サインアップ1件2ドル」を上乗せしている。紹介の報酬を最初の支払いにだけ結びつけるのは、年払いへの誘導と、紹介直後の成約を重く見ているからとみられる。開発者向けのブログや技術系の記事は、`.env` の平文やSSH鍵の管理という具体的な悩みから1Passwordへつなげやすく、アフィリエイトとの相性が良い分野と推測される。
+アフィリエイトの報酬は、PartnerStackの掲載によれば初年度の契約の25%で、ElevenLabsの22%やBetter Stackの25%と同じく、最初の1年に区切っている。自社のページを代理店と提携先の募集に絞り、紹介の運用を外の仲介サービスに任せたのは、売上の4分の3以上を占める法人向けの販路に、自社の窓口を振り向けているからとみられる。開発者向けのブログや技術系の記事は、`.env` の平文やSSH鍵の管理という具体的な悩みから1Passwordへつなげやすく、アフィリエイトとの相性が良い分野と推測される。
 :::
 
 1Passwordが売っているのは、パスワードを覚えなくて済む便利さだけではない。「提供元のサーバーを信用しなくていい」という設計そのものだ。2つ目の鍵を利用者の手元に置き、暗号の処理をRustのコア1つに集め、平文のシークレットをリポジトリから追い出す。その積み重ねが、個人向けのアプリを、13億件の資格情報を預かる企業向けのセキュリティ事業に変えた。人間だけでなくAIエージェントも鍵を持つようになった今、「誰にも中身を見せずに鍵を配る」仕組みの価値は、まだ上がり続けている。

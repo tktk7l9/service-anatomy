@@ -9,12 +9,14 @@ publishedAt: "2026-09-28"
 updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://1password.com/"
-# Affiliate link placeholder: the owner must join the 1Password affiliate program
-# (https://1password.com/affiliate, run on Commission Junction / CJ) before enabling this block.
+# Affiliate link placeholder: the owner must join the 1Password affiliate program before enabling
+# this block. On 2026-12-22 https://1password.com/affiliate showed the Partner Program instead (it
+# described a program on Commission Junction in October), and PartnerStack listed the program at
+# https://market.partnerstack.com/page/1password (25% on first-year signups).
 # Keep the url identical in ja.md and en.md (parity.ts checks it).
 # affiliate:
-#   url: "https://<1password-cj-affiliate-link>"
-#   program: "1Password Affiliate Program (CJ)"
+#   url: "https://<1password-affiliate-link>"
+#   program: "1Password Affiliate Program (PartnerStack)"
 vendor: "AgileBits Inc."
 origin: "CA"
 heroTheme: "1password"
@@ -117,7 +119,10 @@ sources:
     accessedAt: "2026-10-10"
   - label: "1Password official: Affiliate program"
     url: "https://1password.com/affiliate"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-22"
+  - label: "PartnerStack: 1Password program listing"
+    url: "https://market.partnerstack.com/page/1password"
+    accessedAt: "2026-12-22"
   - label: "1Password official blog: Okta Support System incident and 1Password (2023)"
     url: "https://1password.com/blog/okta-incident"
     accessedAt: "2026-09-28"
@@ -135,7 +140,10 @@ sources:
     accessedAt: "2026-12-21"
   - label: "1Password blog: Update on the November 2026 security incident (2026-11-25, updated 2026-12-17)"
     url: "https://1password.com/blog/update-on-nov-2026-security-incident"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-22"
+  - label: "1Password Blog: Root cause and remediation of the November 2026 incident (2026-12-17)"
+    url: "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+    accessedAt: "2026-12-22"
   - label: "BleepingComputer: Side-channel attack could leak 1Password vault data to any site (2026-12-18)"
     url: "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
     accessedAt: "2026-12-22"
@@ -195,6 +203,8 @@ According to the official blog, on September 29, 2023, 1Password detected suspic
 
 :::fact
 According to the official blog (published November 25, 2026, with a root cause analysis added on December 17), 1Password began investigating on November 19, 2026, after signs that an attacker had accessed an employee's corporate GitHub account. From that account the attacker pushed malicious code to backend services and obtained administrative data on a subset of customers (names, email addresses, account and user IDs, creation and last sign-in times, public keys, SRP parameters and similar). Tokens in some invitation, provisioning and account recovery emails were also exposed; the company says they cannot grant access on their own and lengthened the confirmation codes from six digits to ten alphanumeric characters. Source code from private repositories was copied, and infrastructure secrets held in CI/CD were rotated. The company says vault contents, the keys protecting them, account recovery keys, and its apps and browser extensions were not affected, and that it never stores account passwords or Secret Keys. Affected customers were notified individually by December 1.
+
+The way in was a fake job interview. According to the root cause analysis, on November 14 someone posing as a recruiter had a developer complete a "live coding challenge" on a personal computer, and the challenge carried malicious code. From that computer the attacker used SSH to reach the developer's corporate Linux device and, by way of a token for 1Password's command-line tool, obtained a GitHub token. On November 17 the attacker copied repositories, and on November 19 tagged malicious code as a release, which triggered an automated deployment to one production service. It was rolled back 24 minutes later, but part of two database tables had been read by then. Only the US environment (1Password.com) was affected, not Canada or Europe. The company has blocked inbound remote access to corporate devices, is phasing out internal Linux devices, and now lets only approved automation create releases. It has not published how many people were affected.
 :::
 
 :::fact
@@ -230,7 +240,7 @@ According to the official pricing pages, Individual costs $3.99 a month and Fami
 :::
 
 :::fact
-According to the official affiliate page, 1Password's affiliate program runs on Commission Junction (CJ) and pays $2 for each completed sign-up plus 25% of the first year's or first month's payment ($2 minimum). Publishers with either consumer or business audiences may apply, and it targets outlets whose readers are interested in technology, security, or productivity.
+The way into the affiliate program moved in late 2026. On October 10 the official affiliate page described a program on Commission Junction (CJ) that paid $2 for each completed sign-up plus 25% of the first year's or first month's payment. On December 22 the same address showed the Partner Program instead, which recruits channel partners, managed service providers and technology partners. That day the partnership marketplace PartnerStack listed a 1Password program that pays 25% on first-year signups and takes applications there.
 :::
 
 :::guess
@@ -238,7 +248,7 @@ According to the official affiliate page, 1Password's affiliate program runs on 
 :::
 
 :::guess
-The affiliate payout is 25% of the first payment — a full year if billed annually, a single month if billed monthly. Compared with ElevenLabs' 22% or Better Stack's 25%, both paid across a whole year, the cut for a monthly customer is small, though 1Password adds $2 per sign-up on top. Tying the reward to the first payment alone suggests the company values steering buyers to annual billing and closing the deal right after the referral. Developer blogs and technical articles can lead naturally from concrete pains like plaintext in `.env` or SSH key handling to 1Password, which likely makes this a good fit for affiliate content.
+According to the PartnerStack listing, the affiliate payout is 25% on first-year signups, limited to the first year like ElevenLabs' 22% and Better Stack's 25%. Keeping its own page for resellers and partners while leaving referrals to an outside marketplace suggests that the company is pointing its own front door at the business channel, which brings in more than three quarters of its revenue. Developer blogs and technical articles can lead naturally from concrete pains like plaintext in `.env` or SSH key handling to 1Password, which likely makes this a good fit for affiliate content.
 :::
 
 What 1Password sells is not only the convenience of not memorizing passwords. It is the design itself: you don't have to trust the provider's servers. Keep the second key in the user's hands, gather cryptography into a single Rust core, drive plaintext secrets out of repositories — that accumulation turned a consumer app into an enterprise security business holding 1.3 billion credentials. Now that AI agents hold keys as well as people, the value of a system that hands out keys without showing anyone what is inside is still rising.

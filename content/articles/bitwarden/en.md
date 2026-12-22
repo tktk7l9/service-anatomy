@@ -68,10 +68,16 @@ techStack:
 sources:
   - label: "Bitwarden: About (company profile, leadership, user counts)"
     url: "https://bitwarden.com/about/"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-22"
+  - label: "Bitwarden Blog: My first 100 days at Bitwarden (CEO Mike Sullivan, 2026-05-18)"
+    url: "https://bitwarden.com/blog/my-first-100-days-at-bitwarden/"
+    accessedAt: "2026-12-22"
+  - label: "It's FOSS: Things Are Quietly Changing at Bitwarden, and People Are Worried (2026-05-19)"
+    url: "https://itsfoss.com/news/bitwarden-quiet-changes/"
+    accessedAt: "2026-12-22"
   - label: "Bitwarden: Pricing"
     url: "https://bitwarden.com/pricing/"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-22"
   - label: "Bitwarden: Pricing (Japanese edition)"
     url: "https://bitwarden.com/ja-jp/pricing/"
     accessedAt: "2026-10-10"
@@ -110,7 +116,7 @@ sources:
     accessedAt: "2026-10-10"
   - label: "Bitwarden: Become a Partner (MSP, reseller and technology partners)"
     url: "https://bitwarden.com/partners/become-a-partner/"
-    accessedAt: "2026-10-10"
+    accessedAt: "2026-12-22"
   - label: "Bitwarden: Newsfeed (the 2026-07-28 release on 15 million users and 80,000 businesses, the 2026-09-09 CPO appointment and more)"
     url: "https://bitwarden.com/newsfeed/"
     accessedAt: "2026-10-10"
@@ -154,7 +160,11 @@ According to the About page (as of 2026-10-10), Bitwarden was founded in 2016, i
 :::
 
 :::fact
-According to the pricing page (checked 2026-10-10, US dollars, annual billing, taxes not included), Free offers unlimited devices and unlimited passwords, passkey management, free sharing with one other user and Bitwarden Send for encrypted transmission. Premium costs $1.65 a month ($19.80 a year) and adds an integrated authenticator, file attachments, emergency access and security reports. Families covers up to six people at $3.99 a month ($47.88 a year). For businesses, Teams costs $4 per user per month and includes event logs, directory sync and automated provisioning with SCIM; Enterprise costs $6 per user per month and adds SSO, enterprise policies, the flexibility to self-host, Access Intelligence for surfacing vault risks, and a free Families plan for every user. The Japanese pricing page shows the same prices in US dollars. According to the official blog (2026-01-21), Premium and Families gained vault health alerts, password coaching, five times the attachment storage (5 GB in total) and twice as many security keys for two-step login, and subscriptions were updated "to reflect expanded security capabilities." Existing subscribers get 15 days' notice before renewal, and Premium subscribers and some older Families subscribers get a one-time 25% discount on their next annual renewal. The basic free plan stays the same.
+The leadership changed in the first half of 2026. According to It's FOSS (2026-05-19), longtime CEO Michael Crandell moved to an advisory role in February and was succeeded by Sullivan, who had led Acquia, and the CFO changed in April; the company announced neither. The phrase "Always free" also drew attention when it disappeared from the personal product page in mid-April and returned some time after May 14; the outlet reports that an employee explained on Reddit that it was an oversight by the marketing team. In an official blog post of May 18, Sullivan wrote that "Bitwarden will always have a free version" and "That commitment is permanent," that open source is the foundation of everything Bitwarden builds and will not change, and that the company will say why when it makes changes. The Free plan on the pricing page read "Always free" on December 22.
+:::
+
+:::fact
+According to the pricing page (checked 2026-12-22, US dollars, annual billing, taxes not included), Free offers unlimited devices and unlimited passwords, passkey management, free sharing with one other user and Bitwarden Send for encrypted transmission. Premium costs $1.65 a month ($19.80 a year) and adds an integrated authenticator, file attachments, emergency access and security reports. Families covers up to six people at $3.99 a month ($47.88 a year). For businesses, Teams costs $4 per user per month and includes event logs, directory sync and automated provisioning with SCIM; Enterprise costs $6 per user per month and adds SSO, enterprise policies, the flexibility to self-host, Access Intelligence for surfacing vault risks, and a free Families plan for every user. The Japanese pricing page shows the same prices in US dollars. According to the official blog (2026-01-21), Premium and Families gained vault health alerts, password coaching, five times the attachment storage (5 GB in total) and twice as many security keys for two-step login, and subscriptions were updated "to reflect expanded security capabilities." Existing subscribers get 15 days' notice before renewal, and Premium subscribers and some older Families subscribers get a one-time 25% discount on their next annual renewal. The basic free plan stays the same.
 :::
 
 :::pull
@@ -216,7 +226,7 @@ Routing agents' credential requests through a human's approval on their device a
 Revenue comes from annual fees for Premium and Families for individuals and Teams and Enterprise for businesses. The free plan and open source gather users; business seats and the MSP and reseller channels bring in the money.
 
 :::fact
-The partner page (checked 2026-10-10) recruits three kinds of partners through an application form: managed service providers that offer Bitwarden as a managed service, resellers that resell licenses, and technology partners that build integrations. The newsfeed lists a distribution agreement with Leader Cloud, an Australian distributor, on September 8, 2026. No official affiliate page could be found; this site's own observation (2026-10-10) found bitwarden.com/affiliates/ returning 404. According to the pricing page, every Enterprise user gets Families for free, and the About page's FAQ says the business model focuses on paid business and individual plans. The 2022 post on the $100 million investment promised that the basic free version, open source, self-hosting and advanced business features would remain after the investment.
+The partner page (checked 2026-12-22) recruits three kinds of partners through an application form: managed service providers that offer Bitwarden as a managed service, resellers that resell licenses, and technology partners that build integrations. The newsfeed lists a distribution agreement with Leader Cloud, an Australian distributor, on September 8, 2026. No official affiliate page could be found; this site's own observation (2026-10-10) found bitwarden.com/affiliates/ returning 404. According to the pricing page, every Enterprise user gets Families for free, and the About page's FAQ says the business model focuses on paid business and individual plans. The 2022 post on the $100 million investment promised that the basic free version, open source, self-hosting and advanced business features would remain after the investment.
 :::
 
 :::guess
