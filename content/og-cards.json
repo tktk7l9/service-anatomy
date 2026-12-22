@@ -301,6 +301,12 @@
     "siteName": "Ghostty",
     "fetchedAt": "2026-10-01"
   },
+  "github": {
+    "url": "https://github.com",
+    "title": "GitHub · Change is constant. GitHub keeps you ahead.",
+    "fetchedAt": "2026-12-22",
+    "siteName": "GitHub"
+  },
   "github-copilot": {
     "url": "https://github.com/features/copilot",
     "title": "GitHub Copilot · Your AI coding agent · GitHub",
