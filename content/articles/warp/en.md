@@ -6,8 +6,8 @@ lead: "\"A terminal shouldn't need a login.\" That has been a recurring criticis
 category: dev-tool
 tags: [ai, terminal, rust, open-source, coding-agent]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://www.warp.dev/"
 vendor: "Denver Technologies, Inc. (d/b/a Warp.dev)"
 origin: "US"
@@ -185,6 +185,12 @@ sources:
   - label: "Warp docs: 2026 changelog"
     url: "https://docs.warp.dev/changelog/2026/"
     accessedAt: "2026-12-21"
+  - label: "UsagePricing: record of the Warp Factories pricing change (2026-11-19)"
+    url: "https://www.usagepricing.com/blueprint/activity/warp-2026-11-19-factories-start-scale-plans"
+    accessedAt: "2026-12-22"
+  - label: "Warp official docs: Factories billing (Start, Scale, Enterprise)"
+    url: "https://docs.warp.dev/support-and-community/plans-and-billing/factory-billing/"
+    accessedAt: "2026-12-22"
 ---
 
 A terminal is a tool developers open every day and almost never pay for. One ships with every operating system, and capable alternatives are available as open source. Warp raised venture money to build that unpaid-for tool, which is why it has redrawn the line between what is free and what is sold several times in five years. Following that line shows where developer tools are trying to earn money in the AI era.
@@ -260,6 +266,10 @@ According to the pricing page as we observed it (2026-10-01), there are five pla
 :::
 
 :::fact
+Warp Factories in the cloud has had its own price list since November 19, 2026 (as recorded by UsagePricing). Start has no monthly fee and bills usage at $3.50 per agent hour, for up to 10 seats. Scale is $250 a month per team, includes $150 of usage, then bills $3 per agent hour, for up to 50 seats. Enterprise is custom. The earlier per-seat plans are gone from the Factories price list. Model inference and Warp-hosted compute are charged separately.
+:::
+
+:::fact
 Credits track the volume of tokens processed, not the number of exchanges. According to the docs, consumption varies with the model, the number of tool calls, task complexity and codebase size; two similar prompts can use different amounts, and there is no exact formula for predicting usage. Credits come in three buckets: AI credits for the model call, compute credits for the sandbox a cloud agent runs in, and platform credits for the platform layer — run lifecycle, integrations, dashboard and APIs — which are billed by the agent hour. Ordinary shell commands and non-AI features do not consume credits.
 :::
 
@@ -276,7 +286,7 @@ The move from request counts to usage-based credits appears to reflect a cost pr
 :::
 
 :::guess
-Warp Factories appears to be an extension of that direction. In the open-source announcement, Lloyd wrote that although Warp is a VC-funded startup, it does not have the resources to compete on price or massively subsidize usage. Asking individual developers for $20 a month puts the company on the same field as competitors that own their models. Infrastructure for running agents in the cloud, measuring their cost and output, and governing their permissions, on the other hand, is something any company needs whichever model or harness it uses, and it can be billed by working time. Factories is still in closed beta, and how this bet turns into revenue cannot be judged from the figures made public.
+Warp Factories appears to be an extension of that direction. In the open-source announcement, Lloyd wrote that although Warp is a VC-funded startup, it does not have the resources to compete on price or massively subsidize usage. Asking individual developers for $20 a month puts the company on the same field as competitors that own their models. Infrastructure for running agents in the cloud, measuring their cost and output, and governing their permissions, on the other hand, is something any company needs whichever model or harness it uses, and it can be billed by working time. The November price list puts that idea into practice: the price is attached to the hours agents work, not to seats. Factories was in closed beta when announced in August. Judging by the price list it can now be started without a contract, though we found no announcement of general availability, and how this bet turns into revenue cannot be judged from the figures made public.
 :::
 
 Warp was criticized for requiring a login and criticized for being closed source, and over several years it let go of both. What it let go of, though, was also what it no longer needed to defend. With the terminal's features free and the source code public, the starting point of billing does not move as long as the agent core and the runtime sit on the server. As developer tools shift their weight from software that runs on your machine to agents that work on the other side, open-sourcing and earning are less at odds than they used to be. Warp's five years read as a record of that turning point.
