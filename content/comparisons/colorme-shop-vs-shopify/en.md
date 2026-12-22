@@ -6,17 +6,17 @@ slugA: "colorme-shop"
 slugB: "shopify"
 publishedAt: "2026-10-01"
 updatedAt: "2026-12-22"
-lastVerified: "2026-10-03"
+lastVerified: "2026-12-22"
 sources:
   - label: "ColorMe Shop official: plans and pricing"
     url: "https://shop-pro.jp/plans/"
     accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: Free plan"
     url: "https://shop-pro.jp/plans/free/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: Premium plan"
     url: "https://shop-pro.jp/plans/premium/"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: notice of price revision for the Regular and Large plans (2026-09-09)"
     url: "https://shop-pro.jp/news/202611-pricing-notice"
     accessedAt: "2026-12-22"
@@ -28,70 +28,70 @@ sources:
     accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: feature page — smartphone carrier billing"
     url: "https://shop-pro.jp/functions/carrier/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: feature page — bulk registration of tracking numbers"
     url: "https://shop-pro.jp/functions/send-check-upload/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: feature page — data download"
     url: "https://shop-pro.jp/functions/csv/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: feature page — design templates"
     url: "https://shop-pro.jp/functions/design-tmpl-lst/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: cross-border e-commerce"
     url: "https://shop-pro.jp/features/cross-border-ec/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: template list"
     url: "https://shop-pro.jp/templates/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: support overview"
     url: "https://shop-pro.jp/supports/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: feature page — issuing and printing invoices, delivery slips and receipts"
     url: "https://shop-pro.jp/functions/print_order_n/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: feature page — the \"Invoice Kudasai for ColorMe Shop\" app"
     url: "https://shop-pro.jp/functions/app-554/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Shopify official (Japan): pricing"
     url: "https://www.shopify.com/jp/pricing"
     accessedAt: "2026-12-22"
   - label: "Shopify Help Center: payment methods available with Shopify Payments in Japan"
     url: "https://help.shopify.com/ja/manual/payments/shopify-payments/supported-countries/japan/payment-methods"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Shopify Help Center: third-party payment providers (third-party transaction fees)"
     url: "https://help.shopify.com/ja/manual/payments/third-party-providers"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Shopify Help Center: manual payment methods (bank transfer, cash on delivery, etc.)"
     url: "https://help.shopify.com/ja/manual/payments/manual-payments"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Shopify official (Japan): payment services and online payment gateways"
     url: "https://www.shopify.com/jp/payment-gateways"
     accessedAt: "2026-10-01"
   - label: "Shopify Help Center: requirements for buying shipping labels (eligible fulfillment locations)"
     url: "https://help.shopify.com/ja/manual/fulfillment/fulfilling-orders/shipping-labels/setup"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Shopify App Store: Japan Order CSV (Flagship Inc.)"
     url: "https://apps.shopify.com/japan-order-csv"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Shopify Theme Store: all themes"
     url: "https://themes.shopify.com/themes"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-22"
   - label: "Shopify Help Center: editing theme code"
     url: "https://help.shopify.com/ja/manual/online-store/themes/theme-structure/extend/edit-theme-code"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Shopify official (Japan): Shopify Markets"
     url: "https://www.shopify.com/jp/markets"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Shopify Help Center: contacting Shopify Support"
     url: "https://help.shopify.com/ja/manual/your-account/contact-shopify-support"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Shopify Help Center: taxes in Japan"
     url: "https://help.shopify.com/ja/manual/taxes/japan"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Shopify Help Center: free trial"
     url: "https://help.shopify.com/ja/manual/intro-to-shopify/pricing-plans/free-trial"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: [Important] temporary stop of the service for a PHP security response (2026-10-21, updated October 22, Japanese)"
     url: "https://shop-pro.jp/?amp=&amp=&id=3657&mode=info_one&type=1"
     accessedAt: "2026-12-22"
@@ -105,7 +105,7 @@ sources:
 
 [ColorMe Shop](/en/articles/colorme-shop) and [Shopify](/en/articles/shopify) are both services for building an online shop on your own domain. When an individual or a small business in Japan opening a first shop compares the two, the monthly fee is the first number they see. But reading the official pages side by side, something differs before the monthly fee does: where on the price list "the things you need to sell in Japan" are placed.
 
-This article is written only from what could be confirmed on both companies' official pages. They were first read on October 1, 2026, and the prices and payment fees were checked again on December 22. This site has not signed up for or used either service, and it does not rate how they feel to use. Prices and terms change, so check the official pages before you sign up.
+This article is written only from what could be confirmed on both companies' official pages. They were first read on October 1, 2026, and checked again on December 22 (only the names of the third-party payment services available on Shopify date from October 1). This site has not signed up for or used either service, and it does not rate how they feel to use. Prices and terms change, so check the official pages before you sign up.
 
 ## The prices side by side (as of December 22, 2026)
 
@@ -129,7 +129,7 @@ According to an official notice (2026-09-09), on November 1, 2026 the Regular pl
 :::
 
 :::fact
-According to Shopify's pricing page for Japan, there are four plans: Basic, Grow, Advanced and Plus. The page says the first 3 days are free and the following 3 months cost 150 yen a month; its FAQ explains that no credit card is needed for the free trial and that "most plans" cost 150 yen a month for the first 3 months after the trial. The same FAQ says there is no setup fee on any plan. No statement of whether prices include or exclude tax was found on this page.
+According to Shopify's pricing page for Japan, there are four plans: Basic, Grow, Advanced and Plus. The page says the first 3 days are free and the following 3 months cost 150 yen a month; its FAQ explains that no credit card is needed for the free trial and that "most plans" cost 150 yen a month for the first 3 months after the trial. The Help Center says the length of the free trial varies, and that stores created with AI tools or vibe coding partners currently start with a 4-month free trial. The FAQ on the pricing page says there is no setup fee on any plan. No statement of whether prices include or exclude tax was found on this page.
 :::
 
 | Shopify | Paid monthly | Paid annually (per month) | Shopify Payments domestic card rate | Third-party transaction fee |
@@ -162,7 +162,7 @@ The same page has separate tables for corporations and individuals, and the tabl
 :::
 
 :::fact
-According to Shopify's Help Center, the payment methods available with Shopify Payments in Japan are Visa, Mastercard, American Express and JCB cards (JCB for transactions in JPY only), Apple Pay, Google Pay and Shop Pay, plus local methods for European shoppers such as Bancontact and iDEAL. When this site checked, konbini payment, bank transfer, carrier billing and deferred payment were not on that list. Meanwhile, the data on Shopify's payment gateways page includes names such as KOMOJU's konbini payment, bank transfer, Pay-easy and Paidy; SB Payment Service's konbini payment, carrier billing, PayPay and Rakuten Pay; GMO Epsilon's konbini payment, smartphone carrier billing and GMO deferred payment; Paidy's deferred payment; and Amazon Pay.
+According to Shopify's Help Center, the payment methods available with Shopify Payments in Japan are Visa, Mastercard, American Express and JCB cards (JCB for transactions in JPY only), Apple Pay, Google Pay and Shop Pay, plus local methods for European shoppers such as Bancontact and iDEAL. When this site checked, konbini payment, bank transfer, carrier billing and deferred payment were not on that list. Meanwhile, when checked on October 1, 2026, the data on Shopify's payment gateways page included names such as KOMOJU's konbini payment, bank transfer, Pay-easy and Paidy; SB Payment Service's konbini payment, carrier billing, PayPay and Rakuten Pay; GMO Epsilon's konbini payment, smartphone carrier billing and GMO deferred payment; Paidy's deferred payment; and Amazon Pay.
 :::
 
 :::fact
@@ -212,7 +212,7 @@ According to ColorMe Shop's feature pages, bulk registration of tracking numbers
 ### Design
 
 :::fact
-According to ColorMe Shop's feature page, there are about 90 design templates, free and paid combined, and HTML/CSS editing is supported. The comparison table on the Free plan page also has a row for HTML/CSS editing. The paid templates in the template list were priced at 22,000 yen, 31,574 yen and 38,500 yen. Shopify's Theme Store listed 1,299 themes when checked on October 2, 2026. According to the Help Center, most theme files are written in Liquid, Shopify's templating language, and also contain HTML, CSS, JSON and JavaScript. The same page advises editing code only if you know HTML and CSS and have a basic understanding of Liquid, and warns that if your changes are incompatible with a theme update, they are removed in the updated copy.
+According to ColorMe Shop's feature page, there are about 90 design templates, free and paid combined, and HTML/CSS editing is supported. The comparison table on the Free plan page also has a row for HTML/CSS editing. The paid templates in the template list were priced at 22,000 yen, 31,574 yen and 38,500 yen. Shopify's Theme Store listed 1,415 themes, 24 of them free, when checked on December 22, 2026, up from 1,299 on October 2. According to the Help Center, most theme files are written in Liquid, Shopify's templating language, and also contain HTML, CSS, JSON and JavaScript. The same page advises editing code only if you know HTML and CSS and have a basic understanding of Liquid, and warns that if your changes are incompatible with a theme update, they are removed in the updated copy.
 :::
 
 ### Apps and extensions

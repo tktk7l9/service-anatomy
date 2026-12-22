@@ -6,17 +6,17 @@ slugA: "colorme-shop"
 slugB: "shopify"
 publishedAt: "2026-10-01"
 updatedAt: "2026-12-22"
-lastVerified: "2026-10-03"
+lastVerified: "2026-12-22"
 sources:
   - label: "カラーミーショップ公式: プラン・料金一覧"
     url: "https://shop-pro.jp/plans/"
     accessedAt: "2026-12-22"
   - label: "カラーミーショップ公式: フリープラン"
     url: "https://shop-pro.jp/plans/free/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-22"
   - label: "カラーミーショップ公式: プレミアムプラン"
     url: "https://shop-pro.jp/plans/premium/"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-22"
   - label: "カラーミーショップ公式: 【重要】レギュラー／ラージプランご利用料金の改定に関するご案内（2026-09-09）"
     url: "https://shop-pro.jp/news/202611-pricing-notice"
     accessedAt: "2026-12-22"
@@ -28,70 +28,70 @@ sources:
     accessedAt: "2026-12-22"
   - label: "カラーミーショップ公式: 機能 — スマートフォンキャリア決済"
     url: "https://shop-pro.jp/functions/carrier/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "カラーミーショップ公式: 機能 — 配送伝票番号一括登録"
     url: "https://shop-pro.jp/functions/send-check-upload/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "カラーミーショップ公式: 機能 — データダウンロード"
     url: "https://shop-pro.jp/functions/csv/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "カラーミーショップ公式: 機能 — デザインテンプレート"
     url: "https://shop-pro.jp/functions/design-tmpl-lst/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "カラーミーショップ公式: 越境EC（海外販売）"
     url: "https://shop-pro.jp/features/cross-border-ec/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "カラーミーショップ公式: テンプレート一覧"
     url: "https://shop-pro.jp/templates/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "カラーミーショップ公式: サポート一覧"
     url: "https://shop-pro.jp/supports/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "カラーミーショップ公式: 機能 — 請求書・納品書・領収書 発行・印刷"
     url: "https://shop-pro.jp/functions/print_order_n/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "カラーミーショップ公式: 機能 — インボイスくだサイ for カラーミーショップ（アプリ）"
     url: "https://shop-pro.jp/functions/app-554/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Shopify公式（日本）: 料金プラン"
     url: "https://www.shopify.com/jp/pricing"
     accessedAt: "2026-12-22"
   - label: "Shopifyヘルプセンター: 日本のShopify ペイメントで利用できる決済方法"
     url: "https://help.shopify.com/ja/manual/payments/shopify-payments/supported-countries/japan/payment-methods"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Shopifyヘルプセンター: 外部の決済サービス（外部サービスの取引手数料）"
     url: "https://help.shopify.com/ja/manual/payments/third-party-providers"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Shopifyヘルプセンター: 手動の決済方法（銀行振込・代金引換など）"
     url: "https://help.shopify.com/ja/manual/payments/manual-payments"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Shopify公式（日本）: 決済サービスとオンライン決済ゲートウェイ"
     url: "https://www.shopify.com/jp/payment-gateways"
     accessedAt: "2026-10-01"
   - label: "Shopifyヘルプセンター: 配送ラベルの購入要件（対象となるフルフィルメントロケーション）"
     url: "https://help.shopify.com/ja/manual/fulfillment/fulfilling-orders/shipping-labels/setup"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Shopify App Store: Japan Order CSV（Flagship Inc.）"
     url: "https://apps.shopify.com/japan-order-csv"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Shopifyテーマストア: すべてのテーマ"
     url: "https://themes.shopify.com/themes"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-22"
   - label: "Shopifyヘルプセンター: テーマのコードを編集する"
     url: "https://help.shopify.com/ja/manual/online-store/themes/theme-structure/extend/edit-theme-code"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Shopify公式（日本）: Shopify Markets"
     url: "https://www.shopify.com/jp/markets"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Shopifyヘルプセンター: Shopifyサポートへの問い合わせ"
     url: "https://help.shopify.com/ja/manual/your-account/contact-shopify-support"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Shopifyヘルプセンター: 日本の税金"
     url: "https://help.shopify.com/ja/manual/taxes/japan"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Shopifyヘルプセンター: 無料体験"
     url: "https://help.shopify.com/ja/manual/intro-to-shopify/pricing-plans/free-trial"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "カラーミーショップ公式: 【重要】PHPセキュリティ対応に伴うサービス一時停止のお知らせ（2026-10-21・10-22更新）"
     url: "https://shop-pro.jp/?amp=&amp=&id=3657&mode=info_one&type=1"
     accessedAt: "2026-12-22"
@@ -105,7 +105,7 @@ sources:
 
 [カラーミーショップ](/ja/articles/colorme-shop)と[Shopify](/ja/articles/shopify)は、どちらも独自ドメインのネットショップを作るためのサービスだ。初めてショップを開く個人や小さな事業者が2つを比べるとき、最初に目に入るのは月額の数字だろう。だが、公式ページを並べて読むと、月額よりも先に違うものがある。「日本で売るのに必要なもの」が、料金表のどこに入っているかだ。
 
-この記事は、両社の公式ページを読んで確認できた内容だけで書いている。はじめに読んだのは2026年10月1日で、料金と決済の手数料は12月22日に確かめ直した。当サイトは両サービスを契約して使ったわけではなく、使い心地の評価はしない。料金や条件は変わるので、申し込む前に必ず公式ページで確かめてほしい。
+この記事は、両社の公式ページを読んで確認できた内容だけで書いている。はじめに読んだのは2026年10月1日で、12月22日に確かめ直した（Shopifyで選べる外部の決済サービスの名前だけは、10月1日に確認したもの）。当サイトは両サービスを契約して使ったわけではなく、使い心地の評価はしない。料金や条件は変わるので、申し込む前に必ず公式ページで確かめてほしい。
 
 ## 料金を並べる（2026年12月22日時点）
 
@@ -129,7 +129,7 @@ sources:
 :::
 
 :::fact
-Shopifyの日本向け料金ページによれば、プランはBasic、Grow、Advanced、Plusの4つ。ページには「まずは3日間無料でお試しください。その後3か月間は、月額150円でご利用いただけます」とあり、よくある質問は、無料トライアルにクレジットカードは必要なく、トライアル終了後は「ほとんどのプラン」が最初の3か月間は月額150円になると説明している。同じよくある質問は「どのプランでもセットアップ手数料はかかりません」と書く。このページに、価格が税込か税抜かの表記は見当たらなかった。
+Shopifyの日本向け料金ページによれば、プランはBasic、Grow、Advanced、Plusの4つ。ページには「まずは3日間無料でお試しください。その後3か月間は、月額150円でご利用いただけます」とあり、よくある質問は、無料トライアルにクレジットカードは必要なく、トライアル終了後は「ほとんどのプラン」が最初の3か月間は月額150円になると説明している。ヘルプセンターは、無料体験の長さは条件によって変わり、AIツールやバイブコーディングのパートナーで作ったストアは現在4か月の無料体験から始まると書いている。料金ページのよくある質問は「どのプランでもセットアップ手数料はかかりません」と書く。このページに、価格が税込か税抜かの表記は見当たらなかった。
 :::
 
 | Shopify | 月払い | 年払い（1か月あたり） | Shopify ペイメントの国内カード料率 | 外部サービスの取引手数料 |
@@ -162,7 +162,7 @@ Shopifyの日本向け料金ページによれば、プランはBasic、Grow、A
 :::
 
 :::fact
-Shopifyのヘルプセンターによれば、日本のShopify ペイメントで使える決済方法は、Visa、Mastercard、American Express、JCB（日本円の取引のみ）のカードと、Apple Pay、Google Pay、Shop Pay、それにBancontactやiDEALなど欧州の購入者向けの現地決済だ。当サイトが確認した時点で、この一覧にコンビニ払い、銀行振込、キャリア決済、後払いは載っていなかった。一方、Shopifyの決済ゲートウェイのページのデータには、KOMOJUのコンビニ決済・銀行振込・ペイジー決済・Paidy、SBペイメントサービスのコンビニ決済・キャリア決済・PayPay・楽天ペイ、GMOイプシロンのコンビニ決済・スマートフォンキャリア決済・GMO後払い決済、ペイディのあと払い、Amazon Payなどの名前が載っている。
+Shopifyのヘルプセンターによれば、日本のShopify ペイメントで使える決済方法は、Visa、Mastercard、American Express、JCB（日本円の取引のみ）のカードと、Apple Pay、Google Pay、Shop Pay、それにBancontactやiDEALなど欧州の購入者向けの現地決済だ。当サイトが確認した時点で、この一覧にコンビニ払い、銀行振込、キャリア決済、後払いは載っていなかった。一方、Shopifyの決済ゲートウェイのページのデータには、2026年10月1日の確認時点で、KOMOJUのコンビニ決済・銀行振込・ペイジー決済・Paidy、SBペイメントサービスのコンビニ決済・キャリア決済・PayPay・楽天ペイ、GMOイプシロンのコンビニ決済・スマートフォンキャリア決済・GMO後払い決済、ペイディのあと払い、Amazon Payなどの名前が載っている。
 :::
 
 :::fact
@@ -212,7 +212,7 @@ Shopifyのヘルプセンターによれば、日本のShopify ペイメント�
 ### デザイン
 
 :::fact
-カラーミーショップの機能ページによれば、デザインテンプレートは無料・有料あわせて約90種類で、HTML/CSS編集にも対応する。フリープランのページの比較表にもHTML・CSS編集の行がある。テンプレート一覧に載っている有料テンプレートの価格は22,000円、31,574円、38,500円だった。Shopifyのテーマストアは、2026年10月2日の確認時点で1,299件のテーマを掲載していた。ヘルプセンターによれば、テーマのファイルの多くはShopifyのテンプレート言語Liquidで書かれ、HTML、CSS、JSON、JavaScriptも含む。同じページは、コードの編集はHTMLとCSSが分かりLiquidの基本を理解している場合に限るよう勧め、編集した内容がテーマの更新と両立しない場合は更新後のコピーで変更が消えると注意している。
+カラーミーショップの機能ページによれば、デザインテンプレートは無料・有料あわせて約90種類で、HTML/CSS編集にも対応する。フリープランのページの比較表にもHTML・CSS編集の行がある。テンプレート一覧に載っている有料テンプレートの価格は22,000円、31,574円、38,500円だった。Shopifyのテーマストアは、2026年12月22日の確認時点で1,415件（うち無料は24件）のテーマを掲載していた。10月2日の1,299件から増えている。ヘルプセンターによれば、テーマのファイルの多くはShopifyのテンプレート言語Liquidで書かれ、HTML、CSS、JSON、JavaScriptも含む。同じページは、コードの編集はHTMLとCSSが分かりLiquidの基本を理解している場合に限るよう勧め、編集した内容がテーマの更新と両立しない場合は更新後のコピーで変更が消えると注意している。
 :::
 
 ### アプリと拡張
