@@ -5,7 +5,7 @@ lead: "XServer Inc. sells two shared hosting services from the same head office 
 slugA: "shin-rental-server"
 slugB: "xserver"
 publishedAt: "2026-10-11"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-22"
 lastVerified: "2026-10-11"
 sources:
   - label: "Shin Rental Server official: Home page"
@@ -13,13 +13,13 @@ sources:
     accessedAt: "2026-10-11"
   - label: "Shin Rental Server official: Pricing (new-contract and renewal price tables)"
     url: "https://www.shin-server.jp/service/price.php"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "Shin Rental Server official: Features (4th-generation EPYC, all-NVMe)"
     url: "https://www.shin-server.jp/service/feature.php"
     accessedAt: "2026-10-11"
   - label: "Shin Rental Server official: Feature list (allocated vCPUs and memory, disk, free perks)"
     url: "https://www.shin-server.jp/service/functions.php"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "Shin Rental Server official: Business plans (resource guarantees)"
     url: "https://www.shin-server.jp/service/business.php"
     accessedAt: "2026-10-11"
@@ -34,16 +34,19 @@ sources:
     accessedAt: "2026-10-11"
   - label: "Shin Rental Server Support: Shin Cloud MCP Server"
     url: "https://www.shin-server.jp/support/manual/man_tool_mcp.php"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "Shin Rental Server News: Index (campaign, API and MCP announcements)"
     url: "https://www.shin-server.jp/news/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "Shin Rental Server News: Transfer of services to group company XServer Inc. (2025-09-02)"
     url: "https://www.shin-server.jp/news/detail.php?view_id=1632"
     accessedAt: "2026-10-11"
   - label: "Shin Rental Server News: Launch of the \"Shin Account API\" (2026-04-22)"
     url: "https://www.shin-server.jp/news/detail.php?view_id=2154"
     accessedAt: "2026-10-11"
+  - label: "Shin Rental Server news: HTTP/2 temporarily disabled to deal with nginx vulnerabilities (2026-11-19, Japanese)"
+    url: "https://www.shin-server.jp/news/detail.php?view_id=2634"
+    accessedAt: "2026-12-22"
   - label: "Shin Rental Server official: Up to half-price cashback campaign (2026-08-10 to 10-07, ended)"
     url: "https://www.shin-server.jp/campaign/campaign_260810.php"
     accessedAt: "2026-10-11"
@@ -64,13 +67,13 @@ sources:
     accessedAt: "2026-10-11"
   - label: "Xserver official: Pricing (campaign prices, disk, free perks)"
     url: "https://www.xserver.ne.jp/price/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "Xserver official: Feature list (free trial, automatic backups)"
     url: "https://www.xserver.ne.jp/functions/"
     accessedAt: "2026-10-11"
   - label: "Xserver official manual: Server specifications (resource guarantees)"
     url: "https://www.xserver.ne.jp/manual/man_server_spec.php"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "Xserver official: Terms of service (trial period, refunds of paid fees)"
     url: "https://www.xserver.ne.jp/rule/rule.php"
     accessedAt: "2026-10-11"
@@ -80,15 +83,27 @@ sources:
   - label: "Xserver News: Launch of \"XServer MCP Server\" and \"XServer CLI\" (2026-05-12)"
     url: "https://www.xserver.ne.jp/news_detail.php?view_id=18397"
     accessedAt: "2026-10-11"
+  - label: "Xserver news: HTTP/2 temporarily disabled to deal with nginx vulnerabilities (2026-11-19, Japanese)"
+    url: "https://www.xserver.ne.jp/news_detail.php?view_id=19977"
+    accessedAt: "2026-12-22"
+  - label: "Xserver news: XServer API supports the Claude connector (2026-11-04, Japanese)"
+    url: "https://www.xserver.ne.jp/news_detail.php?view_id=19815"
+    accessedAt: "2026-12-22"
+  - label: "Xserver news: Index (Japanese)"
+    url: "https://www.xserver.ne.jp/news.php"
+    accessedAt: "2026-12-22"
+  - label: "Xserver news: Personal data leak at the outsourced service Blastmail (2026-10-23, Japanese)"
+    url: "https://www.xserver.ne.jp/news_detail.php?view_id=19739"
+    accessedAt: "2026-12-22"
   - label: "Xserver official manual: XServer MCP Server, remote version"
     url: "https://www.xserver.ne.jp/manual/man_tool_mcp_remote.php"
     accessedAt: "2026-10-11"
   - label: "Xserver official: Affiliate program (A8.net rewards)"
     url: "https://www.xserver.ne.jp/affiliate.php"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "Xserver official: Refer-a-friend program"
     url: "https://www.xserver.ne.jp/friend.php"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
 ---
 
 [Shin Rental Server](/en/articles/shin-rental-server) and [Xserver](/en/articles/xserver) are both shared hosting services sold by XServer Inc. for WordPress blogs and small business websites. Two products of the same company sit on the same comparison shelf. Laying the two dissections on top of each other, the difference shows less in the performance of the infrastructure than in how each promises the same CPU and memory tiers, how disk and price are shifted, and who is asked to refer customers.
@@ -134,7 +149,7 @@ The same figure of 6 cores and 8 GB is written as a guarantee by Xserver and as 
 ## Price: Shin's regular price is slightly higher, and on October 11 only Xserver was discounted
 
 :::fact
-According to Shin Rental Server's pricing page (checked 2026-10-11), the monthly price on a 36-month contract is 1,078 yen for Basic, 2,002 yen for Standard and 4,004 yen for Premium, and the new-contract and renewal tables show the same amounts. According to its news index, six campaigns ran from December 26, 2025 to October 7, 2026, and from the second on, each was announced on the day the previous one ended; the page for the last one, "up to half-price cashback," said it had ended. According to Xserver's pricing page (checked the same day), the regular monthly price on a 36-month contract is 990 yen for Standard, 1,980 yen for Premium and 3,960 yen for Business, and campaign prices of 693 yen, 1,386 yen and 2,772 yen applied from 17:00 on October 5 to 17:00 on November 4, 2026. That campaign ended on November 4 as scheduled, and when checked on December 15, 2026, Xserver's pricing page showed no campaign. On 12-month contracts, the regular 1,100, 2,200 and 4,400 yen became 990, 1,980 and 3,960 yen. Both require the full contract length to be paid up front, and neither charges a setup fee.
+According to Shin Rental Server's pricing page (checked 2026-10-11), the monthly price on a 36-month contract is 1,078 yen for Basic, 2,002 yen for Standard and 4,004 yen for Premium, and the new-contract and renewal tables show the same amounts. According to its news index, six campaigns ran from December 26, 2025 to October 7, 2026, and from the second on, each was announced on the day the previous one ended; the page for the last one, "up to half-price cashback," said it had ended. According to Xserver's pricing page (checked the same day), the regular monthly price on a 36-month contract is 990 yen for Standard, 1,980 yen for Premium and 3,960 yen for Business, and campaign prices of 693 yen, 1,386 yen and 2,772 yen applied from 17:00 on October 5 to 17:00 on November 4, 2026. That campaign ended on November 4 as scheduled, and when checked on December 22, 2026, neither pricing page showed a campaign and the regular prices were unchanged. On 12-month contracts, the regular 1,100, 2,200 and 4,400 yen became 990, 1,980 and 3,960 yen. Both require the full contract length to be paid up front, and neither charges a setup fee.
 :::
 
 | 36-month contract (tax included, monthly equivalent) | Shin Rental Server | Xserver |
@@ -144,9 +159,10 @@ According to Shin Rental Server's pricing page (checked 2026-10-11), the monthly
 | Tier with 10 cores and 16 GB | Premium 4,004 yen | Business 3,960 yen (campaign: 2,772 yen) |
 | Difference in regular price | 22 to 88 yen higher | — |
 | Campaign on October 11, 2026 | none (the previous one ended October 7) | up to 30% off (until 17:00 on November 4) |
+| Campaign on December 22, 2026 | none | none |
 
 :::guess
-Lined up at regular prices, Shin looks like the same tier with more disk for 22 to 88 yen more. But Shin has kept campaigns running almost without a break for more than nine months, and October 11 happened to be a day when only one of the two was discounted. Since the presence and depth of a campaign can flip which one is cheaper in practice, the reliable way to compare appears to be checking both pricing pages on the day you sign up.
+Lined up at regular prices, Shin looks like the same tier with more disk for 22 to 88 yen more. But Shin had kept campaigns running almost without a break for more than nine months up to October 7, and October 11 happened to be a day when only one of the two was discounted. As of December 22 both are back at regular prices, and no next campaign appears in Shin's news index. Since the presence and depth of a campaign can flip which one is cheaper in practice, the reliable way to compare appears to be checking both pricing pages on the day you sign up.
 :::
 
 ## Trials and perks: the same terms, slightly different free perks
@@ -172,6 +188,16 @@ According to Xserver's official news, XServer API launched on April 16, 2026, an
 Releasing the API six days later and the MCP server and CLI on the same day appears to be possible because the two services share the same development setup. Putting the remote MCP version on the main brand first reads as choosing to open AI-driven operation to customers who do not use a terminal on Xserver, the service with more users.
 :::
 
+## Security this autumn: the same down to the hour, but only one leak notice
+
+:::fact
+On November 19, 2026, both services switched from HTTP/2 to HTTP/1.1 to deal with nginx vulnerabilities (nginx2root, CVE-2026-123007 and others). According to their notices, the switch ran from around 3:00 to around 4:15, and HTTP/2 was back on every server at around 11:00 the same day, so even the times match. Side by side, the news indexes (checked December 22) also share dates for the response to the critical PHP vulnerabilities and the preventive closure of the control panel on October 21, passkey login on November 11, the temporary limit on image conversion because of a Ghostscript vulnerability on November 23, and support for WordPress 7.2 on December 15. The official Android mail app came on November 16 at Shin and December 7 at Xserver, so Shin was first there. Two things differ. Xserver announced on November 4 that its remote MCP server supports the Claude connector, while Shin's manual, as of December 22, still describes only the version that runs on a PC. And the notice Xserver published on October 23 about a leak at Blastmail, the outside service it used to send email (including 459,679 email addresses), does not appear in Shin's index.
+:::
+
+:::guess
+That the times of switching off and on match appears to be because one team runs the servers of both services. Nothing here gives a reason to choose between the two on speed of response, and it is natural to expect them to move almost together in an outage or a vulnerability.
+:::
+
 ## Referral programs: the main brand pays more, Shin runs its own affiliate program
 
 :::fact
@@ -191,4 +217,4 @@ On reward amounts alone, a referring writer earns more per sale with Xserver. Sh
 
 The tech stack comparison shown below this page mechanically matches the techStack of the two articles. The six technologies judged to be shared are nginx, Apache 2.4, AMD EPYC, all-NVMe RAID10, MariaDB 10.11 and XPageSpeed. AMD EPYC counts as shared because the match is by name; as shown above, the generations differ, 4th and 5th. The APIs and MCP servers appear on one side only because of the different names, Shin Cloud and XServer, though their release dates, key format and list of available operations are nearly the same.
 
-The question for the buyer splits by what they want to pay for. If you want more disk at the same price tier, keep many photos or videos, or can time your sign-up to a campaign, Shin Rental Server is a candidate. If you want CPU and memory values written as a guarantee, prefer servers with the newer CPU generation, want to start cheaply in the current campaign, or are a writer choosing by referral rewards, Xserver is a candidate. What separates the same company's two brands is not the quality of the infrastructure but the design of how they sell: which numbers are promised, and which numbers go on the price tag.
+The question for the buyer splits by what they want to pay for. If you want more disk at the same price tier, keep many photos or videos, or can time your sign-up to a campaign, Shin Rental Server is a candidate. If you want CPU and memory values written as a guarantee, prefer servers with the newer CPU generation, want to operate the server from an AI without a terminal, or are a writer choosing by referral rewards, Xserver is a candidate. What separates the same company's two brands is not the quality of the infrastructure but the design of how they sell: which numbers are promised, and which numbers go on the price tag.

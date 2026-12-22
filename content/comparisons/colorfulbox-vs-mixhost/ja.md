@@ -5,7 +5,7 @@ lead: "当サイトが解剖したカラフルボックスとmixhostの技術構
 slugA: "colorfulbox"
 slugB: "mixhost"
 publishedAt: "2026-10-11"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-10-11"
 expires:
   - date: "2027-01-31"
@@ -13,37 +13,37 @@ expires:
 sources:
   - label: "カラフルボックス公式: トップページ（よくある質問・カラフルビジネスとの違い）"
     url: "https://www.colorfulbox.jp/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "カラフルボックス公式: 料金プラン（BOX1〜BOX8・契約期間ごとの料金・アダルト対応サーバー・無料お試し）"
     url: "https://www.colorfulbox.jp/price/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "カラフルボックス公式: カラフルボックスの特徴（地域別自動バックアップ・別サーバー・別IP）"
     url: "https://www.colorfulbox.jp/feature/"
     accessedAt: "2026-10-11"
   - label: "カラフルボックス公式: 仕様"
     url: "https://www.colorfulbox.jp/spec/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "カラフルボックス公式: アダルトレンタルサーバー"
     url: "https://www.colorfulbox.jp/adult/"
     accessedAt: "2026-10-11"
   - label: "カラフルボックス公式: 法人向けレンタルサーバー カラフルビジネス"
     url: "https://www.colorfulbox.jp/business/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "カラフルボックス公式: アフィリエイトプログラム（A8.net・報酬の表）"
     url: "https://www.colorfulbox.jp/partner/affiliate/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "カラフルボックス公式: 会社情報（株式会社カラフルラボの会社概要・沿革・累計ユーザー）"
     url: "https://www.colorfulbox.jp/company/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "カラフルボックス公式: 特定商取引法に基づく表記"
     url: "https://www.colorfulbox.jp/commercial/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "mixhost公式: トップページ"
     url: "https://mixhost.jp/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "mixhost公式: レンタルサーバー（料金・機能の比較・仕様）"
     url: "https://mixhost.jp/hosting/web/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "mixhost公式: アダルトレンタルサーバー"
     url: "https://mixhost.jp/hosting/adult/"
     accessedAt: "2026-10-11"
@@ -52,13 +52,13 @@ sources:
     accessedAt: "2026-10-11"
   - label: "mixhostヘルプ＆サポート: 返金保証制度について"
     url: "https://help.mixhost.jp/articles/360035781732"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "mixhost公式: アフィリエイトプログラム（A8.netとafb）"
     url: "https://mixhost.jp/affiliate-program/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "mixhost公式: お友達招待プログラム"
     url: "https://mixhost.jp/refer-a-friend/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "mixhostニュース: 更新料金価格改定のお知らせ（2025-04-01）"
     url: "https://mixhost.jp/news/1736"
     accessedAt: "2026-10-11"
@@ -71,6 +71,15 @@ sources:
   - label: "カラフルボックス お知らせ: 歳末＆新春キャンペーン（2026-12-18）"
     url: "https://www.colorfulbox.jp/info/detail/?id=240"
     accessedAt: "2026-12-21"
+  - label: "カラフルボックス お知らせ: PHPの脆弱性に対するセキュリティアップデート完了（2026-10-22）"
+    url: "https://www.colorfulbox.jp/info/detail/?id=231"
+    accessedAt: "2026-12-22"
+  - label: "mixhostニュース: PHPの重大な脆弱性への対応について（2026-10-22）"
+    url: "https://mixhost.jp/news/1974"
+    accessedAt: "2026-12-22"
+  - label: "mixhostニュース: マイページにおける二段階認証の設定必須化のお知らせ（2026-10-27）"
+    url: "https://mixhost.jp/news/1976"
+    accessedAt: "2026-12-22"
 ---
 
 [カラフルボックス](/ja/articles/colorfulbox)と[mixhost](/ja/articles/mixhost)は、WordPressのブログや小さな事業のサイトを置く国内の共用レンタルサーバーとして、並べて比べられることが多い。どちらも大阪に本社を置く会社が、海外のホスティング会社で広く使われる市販の部品を組み合わせて動かし、アダルトサイトの運営を認め、紹介をA8.netのアフィリエイトに任せる。2本の解剖記事を重ねると、2社の違いは部品の性能よりも、同じ部品の上で何を標準にし、何を有料や上位のプランに回したかに出ている。
@@ -139,7 +148,7 @@ sources:
 :::
 
 :::fact
-この比較を書いたあと、カラフルボックスのお知らせ（2026-12-18）によれば、12月18日11時から2027年1月31日23時59分まで歳末＆新春キャンペーンを出している。BOX2〜BOX8を12か月以上で新規契約すると初回の契約期間が55%OFF（36か月のBOX2は月968円が436円から）になり、契約期間が12か月なら3か月、24か月なら6か月、36か月なら9か月、追加料金なしで延びる。BOX1や更新・プラン変更は対象外。上の表は通常の初回割引の価格のまま。
+この比較を書いたあと、カラフルボックスのお知らせ（2026-12-18）によれば、12月18日11時から2027年1月31日23時59分まで歳末＆新春キャンペーンを出している。BOX2〜BOX8を12か月以上で新規契約すると初回の契約期間が55%OFF（36か月のBOX2は月968円が436円から）になり、契約期間が12か月なら3か月、24か月なら6か月、36か月なら9か月、追加料金なしで延びる。BOX1や更新・プラン変更は対象外。上の表は通常の初回割引の価格のまま。12月22日に両社の料金のページを読み直したところ、上の表の初回と更新の価格はどちらも変わっていなかった。
 :::
 
 ## バックアップ：最も安いプランにも別の地域か、ライト以外に別のデータセンターか
@@ -157,6 +166,16 @@ sources:
 
 :::guess
 どちらも「サーバーが壊れても別の場所に控えがある」という同じ守りを持つが、配る範囲が違う。カラフルボックスは、地域を分けたバックアップを看板にしているため、いちばん安いプランから外さないとみられる。mixhostはライトを「費用を抑えてWebサイトを運営したい方向けのエコプラン」と位置づけ、バックアップを外すことで初回495円という入口の値段を作ったと読める。ライトを選ぶなら、バックアップを自分で取る手間まで含めて値段を見積もる必要がある。
+:::
+
+## 脆弱性への対応：同じ朝に、どちらも利用者の作業なしで終えた
+
+:::fact
+2026年10月21日にPHPの重大な脆弱性（PHP2Shell、CVE-2026-109618とCVE-2026-109619）が公表されたとき、2社とも翌22日の午前のうちに対応を終えたと告知した。mixhostのお知らせ（2026-10-22）によれば、同日10時18分ごろに全サーバーへの修正の適用を終え、対象はPHP 5.2から8.5まで、サポートの終わった版もCloudLinuxが独自に作った修正パッケージで直した。カラフルボックスのお知らせ（同日）によれば、22日の朝までに共用サーバーと法人向け、無料、専用のサーバーのすべてで修正版への更新と保護措置を終え、7.4や8.0、8.1といった古い版にも修正を入れた。どちらも、利用者がPHPの版を変える必要はないとしている。マイページの守りでは、mixhostが11月24日から、ログイン時の二段階認証を全員に必須にした。
+:::
+
+:::guess
+古いPHPの版まで一晩で直せたのは、各社の腕前というより、上の部品表のとおり、サポートの終わったPHPを直し続けるCloudLinuxを2社とも買っているためとみられる。部品を自作しないことの弱みは差が付きにくいことだが、こうした夜には、部品の会社の修正をそのまま配れる強みになる。
 :::
 
 ## 試し方と返金：払う前に試すか、払ってから返してもらうか
