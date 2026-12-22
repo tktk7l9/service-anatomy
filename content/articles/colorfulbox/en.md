@@ -6,7 +6,7 @@ lead: "ColorfulBox's features page shows a map of Japan split into East Japan an
 category: dev-tool
 tags: [hosting, wordpress, small-business, php, litespeed, cpanel, backup]
 publishedAt: "2026-10-11"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 expires:
   - date: "2027-01-31"
@@ -151,6 +151,9 @@ sources:
   - label: "ColorfulBox news: Year-end and New Year campaign (2026-12-18)"
     url: "https://www.colorfulbox.jp/info/detail/?id=240"
     accessedAt: "2026-12-21"
+  - label: "ColorfulBox news: Security updates for the PHP vulnerabilities completed (2026-10-22, Japanese)"
+    url: "https://www.colorfulbox.jp/info/detail/?id=231"
+    accessedAt: "2026-12-22"
   - label: "ColorfulBox news: Resource limits under high load to keep servers stable (2026-11-20)"
     url: "https://www.colorfulbox.jp/info/detail/?id=237"
     accessedAt: "2026-12-21"
@@ -213,7 +216,7 @@ According to the pricing page (checked 2026-10-11), the discount on BOX2 and abo
 :::
 
 :::fact
-The regular prices on the pricing page (checked 2026-12-21) are unchanged since October. According to the news list, since October the company has run a Black Friday campaign (November 24: 55% off the first term and free WordPress migration) and a year-end and New Year campaign from 11:00 on December 18 to 23:59 on January 31, 2027. Under the latter, a new contract for BOX2 to BOX8 of 12 months or longer gets 55% off the first contract term (a 36-month BOX2 drops from 968 yen a month to from 436 yen), and the term is extended at no extra charge by 3 months for a 12-month contract, 6 months for 24 months and 9 months for 36 months (BOX1, the adult-content servers, tada server, Colorful Business, renewals and plan changes are excluded). On November 20 it announced that, for domains whose high load affects a whole server, it may cap transfer speed during peak hours such as nighttime and temporarily limit CPU, memory, disk I/O and process counts, and that sites within the guideline transfer amounts can still be targeted. On December 15 it launched an "Easy Menu" in the member page that opens the settings for domains, SSL, WordPress, mail, backups and more in one click, and it applied PHP security updates on November 20 and December 20 with no action needed from users.
+The regular prices on the pricing page (checked 2026-12-21) are unchanged since October. According to the news list, since October the company has run a Black Friday campaign (November 24: 55% off the first term and free WordPress migration) and a year-end and New Year campaign from 11:00 on December 18 to 23:59 on January 31, 2027. Under the latter, a new contract for BOX2 to BOX8 of 12 months or longer gets 55% off the first contract term (a 36-month BOX2 drops from 968 yen a month to from 436 yen), and the term is extended at no extra charge by 3 months for a 12-month contract, 6 months for 24 months and 9 months for 36 months (BOX1, the adult-content servers, tada server, Colorful Business, renewals and plan changes are excluded). On November 20 it announced that, for domains whose high load affects a whole server, it may cap transfer speed during peak hours such as nighttime and temporarily limit CPU, memory, disk I/O and process counts, and that sites within the guideline transfer amounts can still be targeted. On December 15 it launched an "Easy Menu" in the member page that opens the settings for domains, SSL, WordPress, mail, backups and more in one click, and it applied PHP security updates on November 20 and December 20 with no action needed from users. For the critical PHP vulnerabilities published on October 21 (PHP2Shell), it says it had finished updating to fixed versions and adding protections by the morning of October 22 on its shared servers, Colorful Business, tada server and dedicated servers, and that because older versions such as 7.4, 8.0 and 8.1 were also patched and protected, users do not need to change their PHP version.
 :::
 
 | Monthly price, 36-month contract (tax included) | First term | Renewal | Increase at renewal |

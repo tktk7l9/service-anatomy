@@ -5,7 +5,7 @@ lead: "Matching the tech stacks of ColorfulBox and mixhost, both dissected on th
 slugA: "colorfulbox"
 slugB: "mixhost"
 publishedAt: "2026-10-11"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-10-11"
 expires:
   - date: "2027-01-31"
@@ -13,37 +13,37 @@ expires:
 sources:
   - label: "ColorfulBox official: Home page (FAQ, difference from Colorful Business)"
     url: "https://www.colorfulbox.jp/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "ColorfulBox official: Pricing (BOX1 to BOX8, prices by contract length, adult servers, free trial)"
     url: "https://www.colorfulbox.jp/price/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "ColorfulBox official: Features (region-separated backups, separate servers and IP addresses)"
     url: "https://www.colorfulbox.jp/feature/"
     accessedAt: "2026-10-11"
   - label: "ColorfulBox official: Specifications"
     url: "https://www.colorfulbox.jp/spec/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "ColorfulBox official: Adult hosting"
     url: "https://www.colorfulbox.jp/adult/"
     accessedAt: "2026-10-11"
   - label: "ColorfulBox official: Colorful Business (hosting for companies)"
     url: "https://www.colorfulbox.jp/business/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "ColorfulBox official: Affiliate program (A8.net, reward table)"
     url: "https://www.colorfulbox.jp/partner/affiliate/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "ColorfulBox official: Company information (ColorfulLab, Inc. profile, history and cumulative users)"
     url: "https://www.colorfulbox.jp/company/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "ColorfulBox official: Notice under the Specified Commercial Transactions Act"
     url: "https://www.colorfulbox.jp/commercial/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "mixhost official: Home page"
     url: "https://mixhost.jp/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "mixhost official: Web hosting (pricing, feature comparison, specifications)"
     url: "https://mixhost.jp/hosting/web/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "mixhost official: Adult hosting"
     url: "https://mixhost.jp/hosting/adult/"
     accessedAt: "2026-10-11"
@@ -52,13 +52,13 @@ sources:
     accessedAt: "2026-10-11"
   - label: "mixhost Help & Support: About the refund guarantee"
     url: "https://help.mixhost.jp/articles/360035781732"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "mixhost official: Affiliate program (A8.net and afb)"
     url: "https://mixhost.jp/affiliate-program/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "mixhost official: Refer-a-friend program"
     url: "https://mixhost.jp/refer-a-friend/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-22"
   - label: "mixhost News: Notice of renewal price revision (2025-04-01)"
     url: "https://mixhost.jp/news/1736"
     accessedAt: "2026-10-11"
@@ -71,6 +71,15 @@ sources:
   - label: "ColorfulBox news: Year-end and New Year campaign (2026-12-18)"
     url: "https://www.colorfulbox.jp/info/detail/?id=240"
     accessedAt: "2026-12-21"
+  - label: "ColorfulBox news: Security updates for the PHP vulnerabilities completed (2026-10-22, Japanese)"
+    url: "https://www.colorfulbox.jp/info/detail/?id=231"
+    accessedAt: "2026-12-22"
+  - label: "mixhost news: Response to the critical PHP vulnerabilities (2026-10-22, Japanese)"
+    url: "https://mixhost.jp/news/1974"
+    accessedAt: "2026-12-22"
+  - label: "mixhost news: Two-factor authentication becomes mandatory for the member page (2026-10-27, Japanese)"
+    url: "https://mixhost.jp/news/1976"
+    accessedAt: "2026-12-22"
 ---
 
 [ColorfulBox](/en/articles/colorfulbox) and [mixhost](/en/articles/mixhost) are Japanese shared hosts for WordPress blogs and small business websites, and they are often compared with each other. Both are run by companies headquartered in Osaka that combine off-the-shelf parts widely used by hosting companies overseas, allow adult sites, and leave referrals to A8.net affiliate programs. Laying the two dissections on top of each other, the difference between the companies shows less in the performance of their parts than in what they made standard on top of the same parts and what they moved to paid options or higher plans.
@@ -139,7 +148,7 @@ ColorfulBox prices only its cheapest plan, BOX1, at the renewal price from the s
 :::
 
 :::fact
-After this comparison was written, according to a ColorfulBox notice (2026-12-18), it is running a year-end and New Year campaign from 11:00 on December 18 to 23:59 on January 31, 2027. A new contract for BOX2 to BOX8 of 12 months or longer gets 55% off the first contract term (a 36-month BOX2 drops from 968 yen a month to from 436 yen), and the term is extended at no extra charge by 3 months for a 12-month contract, 6 months for 24 months and 9 months for 36 months. BOX1, renewals and plan changes are excluded. The table above keeps the regular first-term discount prices.
+After this comparison was written, according to a ColorfulBox notice (2026-12-18), it is running a year-end and New Year campaign from 11:00 on December 18 to 23:59 on January 31, 2027. A new contract for BOX2 to BOX8 of 12 months or longer gets 55% off the first contract term (a 36-month BOX2 drops from 968 yen a month to from 436 yen), and the term is extended at no extra charge by 3 months for a 12-month contract, 6 months for 24 months and 9 months for 36 months. BOX1, renewals and plan changes are excluded. The table above keeps the regular first-term discount prices. Rereading both pricing pages on December 22 showed that the first-term and renewal prices in the table had not changed for either company.
 :::
 
 ## Backups: a separate region even on the cheapest plan, or a separate data center for all but Light
@@ -157,6 +166,16 @@ According to ColorfulBox's features page (checked 2026-10-11), "region-separated
 
 :::guess
 Both have the same protection, a copy elsewhere if a server breaks, but extend it to different plans. ColorfulBox appears to keep it on its cheapest plan because region-separated backup is its banner. mixhost positions Light as an "eco plan for those who want to run a website at low cost," and reads as having created the 495-yen entry price by leaving backups out. Anyone choosing Light should count the effort of making their own backups as part of the price.
+:::
+
+## Handling a vulnerability: both finished the same morning, with nothing for users to do
+
+:::fact
+When critical PHP vulnerabilities (PHP2Shell, CVE-2026-109618 and CVE-2026-109619) were published on October 21, 2026, both companies announced that they had finished their response before noon the next day. According to mixhost's notice (2026-10-22), the fix was in place on every server at around 10:18 that day; it covered PHP 5.2 through 8.5, and versions past end of support were fixed with packages CloudLinux makes itself. According to ColorfulBox's notice (same day), it had finished updating to fixed versions and adding protections on its shared, business, free and dedicated servers by the morning of the 22nd, and had patched older versions such as 7.4, 8.0 and 8.1 as well. Both say users do not need to change their PHP version. As for protecting the member page, mixhost made two-factor authentication at login mandatory for everyone from November 24.
+:::
+
+:::guess
+That even old PHP versions were fixed overnight appears to owe less to either company's own skill than to both buying CloudLinux, which keeps patching PHP versions past end of support, as the parts table above shows. The weakness of not building your own components is that it is hard to stand apart; on a night like this it appears to become a strength, because the vendor's fix can be handed straight to every customer.
 :::
 
 ## Trials and refunds: try before paying, or get money back after paying
