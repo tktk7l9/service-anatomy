@@ -10,8 +10,10 @@ import HomePage from "./[locale]/page";
 // one page, and every link on the page already points into "/ja/..." or "/en/...".
 const params = Promise.resolve({ locale: defaultLocale });
 
-export function generateMetadata(): Promise<Metadata> {
-  return localeMetadata({ params });
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await localeMetadata({ params });
+  // The layout's "./" would be "/" here; a shared link should point at the canonical page.
+  return { ...metadata, openGraph: { ...metadata.openGraph, url: `/${defaultLocale}` } };
 }
 
 export default function RootPage() {

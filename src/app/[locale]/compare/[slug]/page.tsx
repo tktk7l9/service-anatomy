@@ -14,7 +14,7 @@ import { formatDate } from "@/engine/format/date";
 import { renderMarkdown } from "@/engine/markdown/render";
 import { languageAlternates } from "@/engine/seo/alternates";
 import { buildBreadcrumbList, buildItemList } from "@/engine/seo/jsonld";
-import { BASE_URL } from "@/engine/site";
+import { BASE_URL, SITE_SHARE_IMAGE } from "@/engine/site";
 import { isLocale, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 
@@ -61,6 +61,7 @@ export async function generateMetadata({
       title: frontmatter.title,
       description: frontmatter.description,
       url: `${BASE_URL}/${locale}${path}`,
+      images: [SITE_SHARE_IMAGE],
     },
   };
 }

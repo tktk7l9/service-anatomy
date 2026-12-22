@@ -3,8 +3,9 @@ import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
+import { HtmlLang } from "@/components/html-lang";
 import { languageAlternates } from "@/engine/seo/alternates";
-import { BASE_URL } from "@/engine/site";
+import { BASE_URL, SITE_SHARE_IMAGE } from "@/engine/site";
 import { isLocale, locales, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 
@@ -39,19 +40,18 @@ export async function generateMetadata({
       languages: languageAlternates(),
       types: { "application/rss+xml": `/${locale}/rss.xml` },
     },
+    // No title or description here: every page below inherits this object, and with them set the
+    // index, tag and tech pages were all shared as the home page. Next fills in the page's own,
+    // and resolves "./" against the page's path.
     openGraph: {
       type: "website",
       locale: locale === "ja" ? "ja_JP" : "en_US",
-      url: `${BASE_URL}/${locale}`,
+      url: "./",
       siteName: dict.meta.siteName,
-      title: dict.meta.title,
-      description: dict.meta.description,
+      images: [SITE_SHARE_IMAGE],
     },
-    twitter: {
-      card: "summary_large_image",
-      title: dict.meta.title,
-      description: dict.meta.description,
-    },
+    // No images: the card falls back to openGraph's, which is the article's own on an article.
+    twitter: { card: "summary_large_image" },
     robots: { index: true, follow: true },
   };
 }
@@ -70,6 +70,7 @@ export default async function LocaleLayout({
 
   return (
     <div lang={locale}>
+      <HtmlLang locale={locale} />
       {/* Lets keyboard users jump past the header links (WCAG 2.4.1, SHIG 59). */}
       <a href="#main" className="skip-link">
         {dict.nav.skipToContent}
