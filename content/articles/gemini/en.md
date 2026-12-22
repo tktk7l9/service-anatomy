@@ -1,13 +1,13 @@
 ---
 service: "Gemini"
-title: "It Makes Its Own Chips and Owns Its Own Distribution — Why Gemini Is the One AI That Doesn't Have to Rent Anything"
-description: "Gemini, the conversational AI built by Google DeepMind. From its rebrand out of Bard, to training on Google's own TPU chips, to distribution through Search, Android, and Workspace — while rivals keep buying compute from multiple vendors, Gemini runs chip-to-distribution vertical integration in-house. A dissection from official sources."
-lead: "Both ChatGPT and Claude run on compute rented from other companies. Gemini alone trains its models on chips it designs itself (TPUs) and delivers them, at no marginal distribution cost, through Search, Android, Chrome, and Workspace — some of the largest reach on the planet. Just over two and a half years after rebranding from \"Bard\" in 2024, this is a dissection of the one company that can fight the AI race without renting anything."
+title: "Google Has Its Own Chips and Its Own Distribution, and Still Started Renting Compute — Gemini at One Billion Users"
+description: "Gemini, the conversational AI built by Google DeepMind. Training on Google's own TPU chips, distribution through Search, Android and Workspace, the models behind Apple's Siri, and the $920 million a month of compute it has rented from SpaceX since October 2026. A dissection, from official sources and earnings calls, of what owning everything from chip to distribution buys and where it runs out."
+lead: "Both ChatGPT and Claude run on compute bought from other companies. Gemini is trained on chips Google designs itself (TPUs) and carried by some of the largest reach on the planet: Search, Android, Chrome and Workspace. In October 2026 the Gemini app passed one billion monthly users. In the same month, Google began renting GPUs in another company's data centers. What ran short at a company that owns everything? This is a dissection of Gemini's design and its limits."
 category: ai-tool
 tags: [ai-assistant, llm, multimodal, tpu, google]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://gemini.google.com/"
 vendor: "Google LLC"
 origin: "US"
@@ -29,6 +29,11 @@ techStack:
     confidence: confirmed
     evidence: "Official Google blog post (2023-12-06) states Gemini 1.0 was trained on Google's own TPU v4 and v5e chips, with the next-generation TPU v5p announced at the same time"
     evidenceUrl: "https://blog.google/technology/ai/google-gemini-ai/"
+  - layer: "Compute (leased from outside)"
+    name: "NVIDIA GPU (leased from SpaceX)"
+    confidence: likely
+    evidence: "TechCrunch (2026-06-05), citing a SpaceX filing, reported that Google agreed to use about 110,000 NVIDIA GPUs and related components for $920 million a month from October 2026 through June 2029. Google describes it as bridge capacity for demand for Gemini Enterprise. Which Gemini workloads run on it has not been disclosed, so this is marked likely"
+    evidenceUrl: "https://techcrunch.com/2026/06/05/google-will-pay-spacex-920m-per-month-for-compute/"
   - layer: "Subscription infrastructure"
     name: "Google One（Google AI Plus / Pro / Ultra）"
     confidence: confirmed
@@ -57,6 +62,33 @@ sources:
   - label: "Wikipedia: Gemini (chatbot) (rebrand history from Bard, model version history, Android integration aggregated)"
     url: "https://en.wikipedia.org/wiki/Gemini_(chatbot)"
     accessedAt: "2026-09-28"
+  - label: "TechCrunch: Google will pay SpaceX $920M per month for compute (2026-06-05)"
+    url: "https://techcrunch.com/2026/06/05/google-will-pay-spacex-920m-per-month-for-compute/"
+    accessedAt: "2026-12-22"
+  - label: "Alphabet Q3 2026 earnings call transcript (Motley Fool, 2026-10-28)"
+    url: "https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/"
+    accessedAt: "2026-12-22"
+  - label: "Google official blog: Q3 2026 earnings call: Remarks from our CEO (2026-10-28)"
+    url: "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/"
+    accessedAt: "2026-12-22"
+  - label: "PPC Land: Gemini app gains 350m users in a year to pass 1bn, Alphabet says (users by quarter)"
+    url: "https://ppc.land/gemini-app-gains-350m-users-in-a-year-to-pass-1bn-alphabet-says/"
+    accessedAt: "2026-12-22"
+  - label: "Google official blog: Joint statement from Google and Apple (2026-01-12)"
+    url: "https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/"
+    accessedAt: "2026-12-22"
+  - label: "Apple Newsroom: Siri AI, a profoundly more capable and personal assistant, is here (2026-09-14)"
+    url: "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/"
+    accessedAt: "2026-12-22"
+  - label: "Quartz: Google is seeking more computing capacity from SpaceX, Musk says (2026-11-30)"
+    url: "https://qz.com/google-spacex-computing-capacity-musk-920m-deal-113026"
+    accessedAt: "2026-12-22"
+  - label: "Search Engine Land: Google prepares to bring ads to the Gemini app (2026-12-07)"
+    url: "https://searchengineland.com/google-prepares-to-bring-ads-to-the-gemini-app-503824"
+    accessedAt: "2026-12-22"
+  - label: "Business Insider Japan: price table of eight generative AI services (December 2026, Japanese)"
+    url: "https://www.businessinsider.jp/article/2612-how-much-did-major-generative-ai-service-fees/"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -64,11 +96,15 @@ sources:
 Gemini is the conversational AI developed by Google DeepMind. Its predecessor was "Bard," launched in March 2023; in February 2024, Bard and the productivity-focused "Duet AI" were unified under the Gemini brand. Google DeepMind, its developer, is the research organization formed by merging the former Google Brain and DeepMind.
 
 :::fact
-Per Google's official blog (December 6, 2023), the first Gemini 1.0 shipped in three sizes — Ultra, Pro, and Nano — trained on Google's own TPU v4 and v5e chips. The next-generation Cloud TPU v5p was announced at the same time. In autumn 2026 the models moved to the Gemini 4 generation, and the names changed from numbers plus "Pro" and "Flash" to chemical elements. Per Google's official blog (Japan edition), Gemini 4 Carbon, available from November 11, 2026, is its "most powerful model," while Gemini 4 Argon remains the best fit for most software engineering and knowledge work. Gemini 4 Neon, announced on November 18, sits between Carbon, for the hardest long-running tasks, and Hydrogen, for fast everyday execution. On the official Google DeepMind model page, we confirmed that as of December 21, 2026 these are joined by December's Gemini Helium and the multimodal-focused Gemini Omni, among others (as of September 28, 2026 it listed Gemini 3.8 Flash, Gemini 3.1 Pro, Gemini 3.1 Deep Think and more).
+According to Alphabet, monthly users of the Gemini app grew from 650 million in Q3 2025 to 950 million in Q2 2026, and passed one billion in the third-quarter results announced on October 28. CEO Sundar Pichai called it the fastest-growing product in Google's history. APIs for Google's own models process nearly 32 billion tokens per minute, more than four times the volume of a year earlier.
+:::
+
+:::fact
+In autumn 2026 the models moved to the Gemini 4 generation, and the names changed from numbers plus "Pro" and "Flash" to chemical elements. Per Google's official blog (Japan edition), Gemini 4 Carbon, available from November 11, 2026, is its "most powerful model," while Gemini 4 Argon remains the best fit for most software engineering and knowledge work. Gemini 4 Neon, announced on November 18, sits between Carbon, for the hardest long-running tasks, and Hydrogen, for fast everyday execution. As of December 21, 2026, the official Google DeepMind model page lists these along with December's Gemini Helium and the multimodal-focused Gemini Omni, among others.
 :::
 
 :::pull
-Both ChatGPT and Claude buy their compute from someone else. Gemini designs its own chips and owns its own distribution. It isn't competing on the same field.
+It owns the chips and it owns the distribution. In October 2026, Google still began paying $920 million a month to rent another company's GPUs.
 :::
 
 ::scorecard
@@ -77,33 +113,52 @@ Both ChatGPT and Claude buy their compute from someone else. Gemini designs its 
 
 Gemini's UX prioritizes penetration across the entire Google product family over polish as a standalone app.
 
-- **A brand made complicated by consolidation.** From Bard's March 2023 launch to the February 2024 unification under Gemini, the brand and feature set were reorganized in a short span — the standalone app has had less time to build coherent experience than later entrants like ChatGPT or Claude.
+- **A brand made complicated by consolidation.** From Bard's March 2023 launch to the February 2024 unification under Gemini, the brand and feature set were reorganized in a short span. In autumn 2026 the model names switched to chemical elements, which gave users one more thing to relearn.
 - **Designed to be "everywhere" rather than a single app.** It's embedded throughout Search, Workspace (Gmail/Docs/Sheets), Android, Chrome, Google Photos, and Messages — users encounter Gemini without opening a new app.
 - **Pricing is bundled with storage.** Google AI Plus/Pro/Ultra ship bundled with Google One storage capacity (400GB to 20TB+), designed less as a standalone AI subscription and more as a contract for the whole Google service bundle.
 - **Default placement on Android is a distribution advantage.** As the default assistant on flagship Android devices like Pixel and Galaxy, it doesn't require users to actively find and install an app.
+- **It is inside the iPhone too, without its name on the door.** Apple's Siri AI, which launched in September 2026, is built on Gemini models (see [Business model](#business-model)). What people see is Siri; the Gemini name stays in the background.
 
 ## Tech stack
 
 ::techstack
 
 :::fact
-Per Google's official blog, Gemini is trained on Google's own TPUs (Tensor Processing Units). The first Gemini 1.0 trained on TPU v4 and v5e, with later generations like TPU v5p following. Its developer, Google DeepMind, is the merged organization of the former Google Brain and DeepMind, and as of September 2026 publishes a purpose-segmented model lineup: Gemini 3.8 Flash (complex agentic tasks at scale), Gemini 3.1 Pro (complex tasks), Gemini 3.1 Deep Think (science/research), and Gemini Omni (multimodal).
+Per Google's official blog (December 6, 2023), the first Gemini 1.0 shipped in three sizes — Ultra, Pro, and Nano — trained on Google's own TPU (Tensor Processing Unit) v4 and v5e chips, and the next-generation Cloud TPU v5p was announced at the same time. TPUs also go to outside customers. On the Q3 2026 earnings call, Google Cloud's Thomas Kurian named partnerships to deliver TPU systems with Crux AI and Oracle, and CFO Anat Ashkenazi said some system sales had already been recorded as revenue, with more expected to come in through 2027.
+:::
+
+:::fact
+Google's own facilities have nevertheless fallen short. TechCrunch (2026-06-05), citing a SpaceX filing, reported that Google will pay SpaceX $920 million a month from October 2026 through June 2029 to use about 110,000 NVIDIA GPUs and related components. After December 31, 2026, either side can terminate with 90 days' notice. Google described the deal as a short-term agreement to secure "bridge capacity" for higher-than-expected demand for Gemini Enterprise. On the Q3 earnings call, the CFO said that "given the supply constrained environment, we started utilizing third-party compute capacity at the end of Q3," and that it is expected to weigh on margins in the near term. According to Quartz (2026-11-30), SpaceX's Elon Musk posted on X on November 28 that Google had also asked about leasing additional capacity.
 :::
 
 :::guess
-Training models on in-house-designed chips (TPUs) and delivering them at no incremental cost over distribution channels Google already owns (Search, Android, Workspace) implies a fundamentally different cost structure than rivals who must keep sourcing chips and compute from outside cloud vendors. Where ChatGPT and Claude each sign enormous contracts with multiple cloud companies to secure compute, Gemini's "rental" cost is structurally smaller to begin with. This vertical-integration advantage is hard to see in head-to-head model benchmarks, but it plausibly compounds into a long-run cost-structure gap.
+The lease shows that designing your own chips does not by itself protect you from running out of compute. Being able to design TPUs still leaves limits on the buildings, the power and the manufacturing slots to deploy them, and Google also sells the same TPUs and data centers to Google Cloud customers. Even Anthropic, which competes with Gemini through [Claude](/en/articles/claude), is a major one. Google's own apps, Search and its cloud customers appear to have ended up competing for the same capacity, with the shortfall rented from outside.
+
+That does not erase the gap with rivals. For [ChatGPT](/en/articles/chatgpt) and Claude, outside compute is the very foundation their models run on. For Google it is an addition until its own facilities catch up, and one it can end with 90 days' notice once 2026 is over. Both are "renting," but what would be left after stopping is presumably very different.
 :::
 
 ## Business model
 
-Gemini's revenue model centers less on a standalone subscription than on embedding into the whole Google ecosystem.
+Gemini's revenue centers less on a standalone subscription than on embedding into the whole Google ecosystem.
 
 :::fact
-Per the official site, individual users get a three-tier lineup of Google AI Plus, Pro, and Ultra (the official FAQ states the former Google AI Premium plan was renamed Google AI Plus). Each tier bundles Gemini usage limits with Gmail/Google Drive/Google Photos storage, and as of December 21, 2026 the official page says Plus includes Gemini Helium, Pro includes Gemini Neon, and Ultra includes Gemini Carbon. Beyond that, Google secures revenue and usage through several other channels: enterprise API access via Vertex AI, embedding into every Google Workspace product, and default-assistant placement on Android devices.
+For individuals there are the Google AI Plus, Pro, and Ultra plans, bundled with Google One storage (the official FAQ states the former Google AI Premium plan was renamed Google AI Plus). As of December 21, 2026, the official page says Plus includes Gemini Helium, Pro includes Gemini Neon, and Ultra includes Gemini Carbon. According to Business Insider Japan's December table, monthly prices in Japan are 725 yen for Plus, 2,900 yen for Pro, and 14,500 yen or 32,000 yen for the two Ultra tiers, which differ in usage limits. CFO Anat Ashkenazi described Google One as the company's fastest-growing subscription product, "driven by demand for AI plans." The number of AI plan subscribers has not been disclosed.
+:::
+
+:::fact
+Supplying models to other companies has become a bigger channel too. In a joint statement on January 12, 2026, Google and Apple announced a multi-year collaboration under which the next generation of Apple Foundation Models is based on Gemini models and Google's cloud technology. Apple launched Siri AI on September 14 as a beta in English, saying its models were "custom-built in collaboration with Google and its Gemini models" and run on the device and on Apple's servers (Private Cloud Compute). Neither company has disclosed the amount. Other channels include API access for businesses, embedding into every Google Workspace product, and placement on Android devices.
+:::
+
+:::fact
+Ads inside the Gemini app have not started. According to Search Engine Land (2026-12-07), a job listing showed that Google DeepMind is hiring an engineering director to lead ads in Gemini; Google declined to comment directly on the development. The investment is heavy: Google's outlook for capital expenditures in 2026 is $195 billion to $205 billion, and it expects a significant increase in 2027.
 :::
 
 :::guess
-Bundling Gemini's pricing with Google One storage contracts suggests a judgment that upselling AI to Google's existing, enormous user base (Gmail, Search, Android) costs less than acquiring new AI subscribers from zero. Where ChatGPT and Claude must build their user base from scratch, Gemini can roll out as an "added feature" to services already used by billions — extending the distribution network built for ads and cloud into the AI race as well. This distribution advantage plausibly functions as a structural strength that holds even if Google occasionally trails on head-to-head model performance.
+Bundling Gemini's pricing with Google One storage contracts suggests a judgment that upselling AI to Google's existing, enormous user base (Gmail, Search, Android) costs less than acquiring new AI subscribers from zero. Where ChatGPT and Claude must build their user base from scratch, Gemini can roll out as an "added feature" to services already used by billions. Growth of roughly 350 million users in a year appears to reflect that distribution power.
+
+Most of those one billion people presumably use it for free, however, and the more they use it, the more compute it costs. Whether the money comes back through paid plans, ads or supplying models to others does not yet seem settled. Supplying Siri can be read as a trade: Gemini reaches devices beyond Android, while the relationship with the user stays with Apple.
 :::
 
-Chips designed in-house, distribution through existing Search/Android/Workspace channels, and revenue bundled with storage contracts. What separates Gemini from ChatGPT and Claude most isn't model intelligence — it's a structure that lets it compete without renting anything from the outside. Despite a messy origin story as a rebrand from Bard, on the single axis of vertical integration, Gemini is playing a different game from the other two.
+Chips designed in-house, distribution through existing Search, Android and Workspace channels, and revenue bundled with storage contracts. What separates Gemini from [ChatGPT](/en/articles/chatgpt) and [Claude](/en/articles/claude) is that one company holds this many layers. Even that company ended up renting compute from outside in autumn 2026. Dissecting Gemini shows the strength of vertical integration, and what runs short first when demand overtakes it.
+
+Correction (December 22, 2026). Earlier versions called Gemini the only player that could compete "without renting anything." The SpaceX agreement reported in June 2026 made that description untrue, so the title and the body have been revised.
