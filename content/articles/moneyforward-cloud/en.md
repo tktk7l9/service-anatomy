@@ -1,13 +1,13 @@
 ---
 service: "Money Forward Cloud"
-title: "Why a Tax-Filing App Is Raising Its Annual Price by 47% — Money Forward Cloud Re-Prices the Sole Proprietor"
-description: "Money Forward Cloud is a back-office SaaS suite for Japanese sole proprietors and small businesses. Of its ¥47.67B SaaS ARR, sole proprietors account for ¥3.12B. We dissect why the Personal plan's annual price rises from ¥15,360 to ¥22,560 in December 2026, using its financial results, earnings presentation and supplemental data, the official support site and the official developer blog — and read how its Rails accounting app and remote MCP server are built."
-lead: "On September 24, 2026, Money Forward announced a price revision for sole proprietors. The Personal plan, the one that can file consumption-tax returns, goes from ¥15,360 to ¥22,560 a year for renewals from December 1 — a rise of about 47%. The number of paying sole proprietors keeps growing, now 237K. So why re-price now? We dissect it from the numbers in its earnings materials and from the inside of the accounting app."
+title: "Why a Tax-Filing App Raised Its Annual Price by 47% — Money Forward Cloud Re-Prices the Sole Proprietor"
+description: "Money Forward Cloud is a back-office SaaS suite for Japanese sole proprietors and small businesses. Sole proprietors account for less than a tenth of its ¥48.65B SaaS ARR. We dissect why the Personal plan's annual price rose from ¥15,360 to ¥22,560 in December 2026, using its financial results, earnings presentation and supplemental data, the official support site and the official developer blog — and read how it prepares for the blue-return deduction that changes from the 2027 tax year, and how its Rails accounting app and remote MCP server are built."
+lead: "On December 1, 2026, Money Forward raised its prices for sole proprietors. The Personal plan, the one that can file consumption-tax returns, went from ¥15,360 to ¥22,560 a year — a rise of about 47%. The number of paying sole proprietors keeps growing, reaching 237K at the end of May. So why re-price at this point? We dissect it from the numbers in its earnings materials and from the inside of the accounting app."
 category: saas
 tags: [accounting, small-business, fintech, ruby-on-rails, mcp]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://biz.moneyforward.com/tax_return/"
 affiliate:
   url: "https://af.moshimo.com/af/c/click?a_id=5824839&p_id=888&pc_id=1087&pl_id=11753"
@@ -62,7 +62,7 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Money Forward Cloud Tax Return: Pricing (Japanese)"
     url: "https://biz.moneyforward.com/tax_return/price/"
-    accessedAt: "2026-09-28"
+    accessedAt: "2026-12-22"
   - label: "Money Forward Cloud Support: Partial revision of the pricing structure (effective December 1, 2026 and June 1, 2027) (Japanese, 2026-09-24)"
     url: "https://biz.moneyforward.com/support/plan/news/20260924.html"
     accessedAt: "2026-09-28"
@@ -96,9 +96,21 @@ sources:
   - label: "freee: Pricing plans for sole proprietors (Japanese, for comparison)"
     url: "https://www.freee.co.jp/personal-business/accounting/pricing/"
     accessedAt: "2026-09-28"
+  - label: "National Tax Agency: how to receive the 750,000-yen blue-return deduction (August 2026, PDF, Japanese)"
+    url: "https://www.nta.go.jp/taxes/shiraberu/shinkoku/kojin_jigyo/0026007-003_02.pdf"
+    accessedAt: "2026-12-22"
+  - label: "Money Forward Cloud Tax Return support: steps for the qualified electronic books requirements (updated 2026-10-30, Japanese)"
+    url: "https://biz.moneyforward.com/support/tax-return/faq/features2/tr-eb05.html"
+    accessedAt: "2026-12-22"
+  - label: "Money Forward Cloud Tax Return support: using the journal history feature (Japanese)"
+    url: "https://biz.moneyforward.com/support/tax-return/guide/e-book/history.html"
+    accessedAt: "2026-12-22"
+  - label: "Money Forward: JIIMA certification for digital seamless software (2026-12-03, Japanese)"
+    url: "https://corp.moneyforward.com/news/release/service/20261203-mf-press-1/"
+    accessedAt: "2026-12-22"
 ---
 
-In Money Forward Cloud's earnings materials, sole proprietors always sit on a small line: ¥3.12B of a ¥47.67B SaaS ARR. Yet by headcount of paying customers, they are a block as large as the corporate one. In September 2026, the price for those sole proprietors was reset. We read what Money Forward — long known for its household-budget app — is trying to adjust through the price of its tax-filing software.
+In Money Forward Cloud's earnings materials, sole proprietors always sit on a small line: ¥3.12B of a ¥47.67B SaaS ARR at the end of May 2026, the latest breakdown available. Yet by headcount of paying customers, they are a block as large as the corporate one. In December 2026, the price for those sole proprietors was reset. We read what Money Forward — long known for its household-budget app — adjusted through the price of its tax-filing software.
 
 ## What It Is
 
@@ -109,11 +121,11 @@ According to the financial results (2026-07-13), Money Forward's revenue for the
 :::
 
 :::fact
-According to the official pricing page, there are three plans for sole proprietors, all priced excluding tax. The Personal Mini plan, which cannot file consumption-tax returns, is ¥900 a month billed annually (¥10,800 a year) or ¥1,280 a month billed monthly. The Personal plan, which supports consumption-tax returns (invoice-system ready), is ¥1,280 a month billed annually (¥15,360 a year) or ¥1,680 billed monthly. The Personal Plus plan, which adds phone support, is annual only at ¥35,760 a year. There is a one-month free trial.
+According to the official pricing page (checked December 22, 2026), there are three plans for sole proprietors, all priced excluding tax. The Personal Mini plan, which cannot file consumption-tax returns, is ¥900 a month billed annually (¥10,800 a year) or ¥1,680 a month billed monthly. The Personal plan, which supports consumption-tax returns (invoice-system ready), is ¥1,880 a month billed annually (¥22,560 a year) or ¥2,880 billed monthly. The Personal Plus plan, which adds phone support, is annual only at ¥38,160 a year. There is a one-month free trial.
 :::
 
 :::pull
-For renewals from December 1, 2026, the Personal plan — the one that files consumption-tax returns — goes from ¥15,360 to ¥22,560 a year, and from ¥1,680 to ¥2,880 a month.
+With the December 1, 2026 revision, the Personal plan — the one that files consumption-tax returns — went from ¥15,360 to ¥22,560 a year, and from ¥1,680 to ¥2,880 a month.
 :::
 
 ::scorecard
@@ -123,7 +135,8 @@ For renewals from December 1, 2026, the Personal plan — the one that files con
 Money Forward Cloud's UX for sole proprietors leans toward "collect your statements the way you would in a budgeting app, and carry them straight through to your tax return." In 2026 it added AI agents as another way in.
 
 - **One clear line between plans: consumption tax.** The pricing page states under Personal Mini that "consumption-tax filing is not available," narrowing the difference from Personal to a single point. You choose based on whether you are tax-exempt or a registered taxable business, which keeps the choice simple.
-- **The receipt-scanning surcharge goes away.** Today, AI-OCR reading costs an optional ¥20 (excluding tax) per item from the 31st item a month on the Personal plan and from the 101st on Personal Plus. From December 1, 2026, that fee is abolished on both plans and the count becomes unlimited. Pairing the price rise with the removal of a "the more you use, the more you pay" charge makes the bill easier to predict.
+- **The receipt-scanning surcharge is gone.** AI-OCR reading used to cost an optional ¥20 (excluding tax) per item from the 31st item a month on the Personal plan and from the 101st on Personal Plus. Since December 1, 2026, that fee has been abolished on both plans and the count is unlimited. Pairing the price rise with the removal of a "the more you use, the more you pay" charge makes the bill easier to predict. Personal Mini is limited to 15 items a month.
+- **Preparing for the ¥750,000 deduction starts before the first journal entry.** According to a National Tax Agency document, from the 2027 tax year (filed in 2028) the special deduction for blue returns goes up to ¥750,000, with either "qualified electronic books" or "digital seamless preservation" as an added condition. According to the support site, qualified electronic books require ticking "journal history" on the filing information screen, and it cannot be ticked once even one entry for that year has been registered. Missing it means waiting a year, so there is room to point to it more strongly at the start of the year. On the other route, digital seamless preservation, the company announced on December 3, 2026 that Cloud Tax Return had obtained certification from the industry body JIIMA.
 - **Your books are reachable from AI agents.** According to the official support site, Cloud Accounting and Tax Return users can connect to the MCP server at no extra charge by registering its URL in an AI tool and authenticating with OAuth or an API key. The company's announcement lists Claude Desktop, Claude Code, Cursor and Gemini CLI among the supported tools. The support site cautions users to turn off data collection in their AI tool so that authorization codes are not used for training.
 - **The technical help desk is narrow.** The same support page says there is, as a rule, no contact point for technical questions about the API or MCP, and that support is limited to paying certified-member firms (tax and accounting offices). Sole proprietors wiring up their own AI agents may find themselves feeling their way.
 
@@ -152,7 +165,7 @@ The supplemental data shows that the number of paying sole proprietors jumps eve
 :::
 
 :::fact
-According to the official support site's notice (2026-09-24), prices for sole proprietors change for contracts renewed on or after December 1, 2026. The Personal plan goes from ¥15,360 to ¥22,560 a year and from ¥1,680 to ¥2,880 a month. Personal Mini goes from ¥1,280 to ¥1,680 a month, while its ¥10,800 annual price stays the same. Personal Plus goes from ¥35,760 to ¥38,160 a year. Corporate plans change on June 1, 2027: Small Business from ¥5,980 to ¥6,980 a month and Business from ¥7,980 to ¥8,980 a month (all excluding tax, monthly billing; the Solo Corporation plan keeps its monthly price, with only its annual price rising from ¥29,760 to ¥35,760). The earnings presentation says that after the June 2025 price revision in the SMB segment, churn came in below expectations and the ARR impact landed at +¥2.4B, above the initial estimate. At its Q3 results briefing on October 15, 2026 (transcript on logmi Finance), the company reported SaaS ARR of ¥48.65B (up 30% year on year) and more than 500,000 paying customers across sole proprietors and corporations. It expects the price changes for sole proprietors (December 2026) and corporations (June 2027) to add at least ¥2.5B to ARR by May 2028, once they have fully rolled through, split roughly evenly between the two.
+According to the official support site's notice (2026-09-24), prices for sole proprietors changed on December 1, 2026, and existing contracts move to the new prices at their first renewal on or after that date. The Personal plan goes from ¥15,360 to ¥22,560 a year and from ¥1,680 to ¥2,880 a month. Personal Mini goes from ¥1,280 to ¥1,680 a month, while its ¥10,800 annual price stays the same. Personal Plus goes from ¥35,760 to ¥38,160 a year. Corporate plans change on June 1, 2027: Small Business from ¥5,980 to ¥6,980 a month and Business from ¥7,980 to ¥8,980 a month (all excluding tax, monthly billing; the Solo Corporation plan keeps its monthly price, with only its annual price rising from ¥29,760 to ¥35,760). The earnings presentation says that after the June 2025 price revision in the SMB segment, churn came in below expectations and the ARR impact landed at +¥2.4B, above the initial estimate. At its Q3 results briefing on October 15, 2026 (transcript on logmi Finance), the company reported SaaS ARR of ¥48.65B (up 30% year on year) and more than 500,000 paying customers across sole proprietors and corporations. It expects the price changes for sole proprietors (December 2026) and corporations (June 2027) to add at least ¥2.5B to ARR by May 2028, once they have fully rolled through, split roughly evenly between the two. The reasons it gave were responding to legal changes, new features, and development costs raised by inflation.
 :::
 
 :::guess

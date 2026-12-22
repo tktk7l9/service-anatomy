@@ -6,8 +6,8 @@ lead: "Every March, freee's paying sole-proprietor base jumps, and by June it ha
 category: saas
 tags: [accounting, small-business, fintech, ruby-on-rails, mcp]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://www.freee.co.jp/"
 # Affiliate link placeholder: the owner must join the freee affiliate program via an ASP
 # (A8.net or Moshimo Affiliate; see https://www.freee.co.jp/affiliate/) before enabling this block.
@@ -101,6 +101,12 @@ sources:
   - label: "freee official: Affiliate partner program"
     url: "https://www.freee.co.jp/affiliate/"
     accessedAt: "2026-09-28"
+  - label: "National Tax Agency: how to receive the 750,000-yen blue-return deduction (August 2026, PDF, Japanese)"
+    url: "https://www.nta.go.jp/taxes/shiraberu/shinkoku/kojin_jigyo/0026007-003_02.pdf"
+    accessedAt: "2026-12-22"
+  - label: "freee Help Center: qualified electronic books (updated 2026-11-26, Japanese)"
+    url: "https://support.freee.co.jp/hc/ja/articles/11680857183897"
+    accessedAt: "2026-12-22"
 ---
 
 freee grew up alongside Japan's tax-filing season. In 2026, the same company wrote "a SaaS chosen by AI" into the headings of its investor materials. From a tool where people keep their books on screen, to the "system of record" that AI agents write into on their behalf: the flagship of Japanese cloud accounting is trying to rewrite its own role.
@@ -130,6 +136,7 @@ freee's UX has been optimized so that someone who doesn't know bookkeeping can r
 - **Questions instead of journal entries.** The pricing page describes creating a tax return by answering yes/no questions. Keeping debits and credits out of sight and asking in everyday language lowers the anxiety of first-time filers.
 - **Automatic transaction import to cut input.** freee says it pulls transactions from more than 1,000 banks and services. The less typing, the easier it is for people who touch the app once a year to keep going.
 - **Treating AI agents as "another user."** The official MCP server, freee-mcp, offers a Remote MCP endpoint that needs no local setup; in Claude, you connect by adding it as a custom connector with a name and URL. Its README even warns users not to enter any URL other than freee's official one — a thoughtful caution against fake endpoints from a company holding accounting data.
+- **Preparation for the ¥750,000 deduction is the default.** According to a National Tax Agency document, from the 2027 tax year (filed in 2028) the special deduction for blue returns goes up to ¥750,000, with either "qualified electronic books" or "digital seamless preservation" as an added condition. A year in which you start keeping qualified electronic books partway through does not count. According to the Help Center (updated November 26, 2026), freee has turned this setting on from the start for sole proprietors since November 2026. It is a use of defaults that keeps people who do not know the rule from missing it at the start of the year.
 - **The plan boundary can be hard to read.** Whether Starter is enough, or Standard is needed for consumption tax filing, depends on tax knowledge: are you a taxable business? A flow that recommends a plan from the user's situation — say, "registered for invoices, so choose Standard" — would reduce the guesswork further.
 
 ## Tech stack

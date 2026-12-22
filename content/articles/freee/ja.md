@@ -6,8 +6,8 @@ lead: "毎年3月、freeeの個人事業主ユーザーは一気に増え、6月
 category: saas
 tags: [accounting, small-business, fintech, ruby-on-rails, mcp]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://www.freee.co.jp/"
 # Affiliate link placeholder: the owner must join the freee affiliate program via an ASP
 # (A8.net or Moshimo Affiliate; see https://www.freee.co.jp/affiliate/) before enabling this block.
@@ -101,6 +101,12 @@ sources:
   - label: "freee公式: アフィリエイトパートナー募集"
     url: "https://www.freee.co.jp/affiliate/"
     accessedAt: "2026-09-28"
+  - label: "国税庁: 75万円の青色申告特別控除を受けるためには（令和8年8月、PDF）"
+    url: "https://www.nta.go.jp/taxes/shiraberu/shinkoku/kojin_jigyo/0026007-003_02.pdf"
+    accessedAt: "2026-12-22"
+  - label: "freeeヘルプセンター: 優良電子帳簿について（2026-11-26更新）"
+    url: "https://support.freee.co.jp/hc/ja/articles/11680857183897"
+    accessedAt: "2026-12-22"
 ---
 
 freeeは、確定申告の季節とともに大きくなってきた会社だ。その会社が2026年、決算資料の見出しに「AIに選ばれるSaaS」と書いた。人が画面で帳簿をつける道具から、AIエージェントが代わりに帳簿をつける先の「記録の置き場」へ。日本のクラウド会計の代表格が、自分の役割を書き換えようとしている。
@@ -130,6 +136,7 @@ freeeのUXは「簿記を知らない人が、経理を意識せずに申告ま�
 - **仕訳ではなく質問で進める**。料金ページは「○×の質問に答えて確定申告書を作成」と説明する。借方・貸方という会計の言葉を前面に出さず、日常の言葉で答えさせる設計は、初めて申告する個人事業主の不安を減らす。
 - **明細の自動取得で入力を減らす**。1,000以上の口座・サービスから明細を自動で取り込むと公式はうたう。入力の手間が減るほど、年1回しか触らない人でも続けやすい。
 - **AIエージェントを「もう一人の利用者」として扱う**。公式MCPサーバーfreee-mcpは、ローカルでのセットアップが要らないRemote MCPを用意しており、Claudeならカスタムコネクタとして名前とURLを登録すれば接続できる。READMEには「freee公式以外のURLを入力しないように」という注意書きもあり、会計データを預かる側として偽の接続先への注意を促している点は丁寧だ。
+- **75万円控除への備えを初期設定にした**。国税庁の資料によれば、2027年分（申告は2028年）から青色申告特別控除は最大75万円になり、「優良な電子帳簿の保存」か「デジタルシームレス保存」が条件に加わる。優良な電子帳簿は、年の途中から始めた年は対象にならない。ヘルプセンター（2026年11月26日更新）によれば、freeeはこの設定を2026年11月以降、個人事業主では最初から「使用する」にした。制度を知らない人が年初に取りこぼすのを防ぐ、初期値の使い方だ。
 - **プランの境目がわかりにくい面もある**。スターターで足りるのか、消費税申告のためにスタンダードが要るのかは、課税事業者かどうかという税務の知識に依存する。「インボイス登録をしたらスタンダード」のように、事業者の状況からプランを案内する導線があればさらに迷いにくいだろう。
 
 ## 技術構成

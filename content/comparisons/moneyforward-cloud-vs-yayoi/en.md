@@ -1,22 +1,22 @@
 ---
 title: "Money Forward Cloud vs. Yayoi Compared — Tax-Return Software Priced by Features, or Priced by Support"
-description: "A comparison of two Japanese tax-return tools for sole proprietors and freelancers: Money Forward Cloud Tax Return and Yayoi (Yayoi Blue Return Online / Yayoi White Return Online). From the official pages as of October 1, 2026: plan names and prices (first year vs. year two onward), bank-feed import, e-Tax filing, smartphone apps, invoice-system and consumption-tax support, and support channels — plus why the two price lists are cut so differently."
+description: "A comparison of two Japanese tax-return tools for sole proprietors and freelancers: Money Forward Cloud Tax Return and Yayoi (Yayoi Blue Return Online / Yayoi White Return Online). From the official pages, with prices checked on December 22, 2026: plan names and prices (first year vs. year two onward), bank-feed import, e-Tax filing, smartphone apps, invoice-system and consumption-tax support, and support channels — plus why the two price lists are cut so differently."
 lead: "For the lowest plan that can file a consumption-tax return, the annual price before tax is ¥11,800 at Yayoi, with the first year free, and ¥22,560 at Money Forward, up from ¥15,360 since the December 1, 2026 revision (existing contracts move at their first renewal on or after that date). But the two companies are not putting different prices on the same thing. Money Forward splits its plans by features; Yayoi splits them by support. Which one fits depends on which side of that cut your own situation falls."
 slugA: "moneyforward-cloud"
 slugB: "yayoi"
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-21"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 expires:
   - date: "2027-03-15"
     claim: "Yayoi's first-year free campaign (free in the first year) for applications through March 15, 2027 (check the next period and conditions on the pricing page)"
 sources:
   - label: "Money Forward Cloud Tax Return: pricing (Japanese)"
     url: "https://biz.moneyforward.com/tax_return/price/"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-22"
   - label: "Money Forward Cloud support: partial revision of pricing (effective December 1, 2026 and June 1, 2027) (Japanese)"
     url: "https://biz.moneyforward.com/support/plan/news/20260924.html"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Money Forward Cloud Tax Return: product top page (Japanese)"
     url: "https://biz.moneyforward.com/tax_return/"
     accessedAt: "2026-10-01"
@@ -25,7 +25,7 @@ sources:
     accessedAt: "2026-10-02"
   - label: "Yayoi: Yayoi Blue Return Online pricing plans (Japanese)"
     url: "https://www.yayoi-kk.co.jp/shinkoku/aoiroshinkoku/price/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Yayoi: Yayoi White Return Online pricing plans (Japanese)"
     url: "https://www.yayoi-kk.co.jp/shinkoku/shiroiroshinkoku/price/"
     accessedAt: "2026-10-01"
@@ -44,16 +44,31 @@ sources:
   - label: "Yayoi: Yayoi Blue Return Online, invoicing integration (Japanese)"
     url: "https://www.yayoi-kk.co.jp/shinkoku/aoiroshinkoku/function/invoice/"
     accessedAt: "2026-10-01"
+  - label: "National Tax Agency: how to receive the 750,000-yen blue-return deduction (August 2026, PDF, Japanese)"
+    url: "https://www.nta.go.jp/taxes/shiraberu/shinkoku/kojin_jigyo/0026007-003_02.pdf"
+    accessedAt: "2026-12-22"
+  - label: "Money Forward Cloud Tax Return support: steps for the qualified electronic books requirements (updated 2026-10-30, Japanese)"
+    url: "https://biz.moneyforward.com/support/tax-return/faq/features2/tr-eb05.html"
+    accessedAt: "2026-12-22"
+  - label: "Money Forward Cloud Tax Return support: using the journal history feature (Japanese)"
+    url: "https://biz.moneyforward.com/support/tax-return/guide/e-book/history.html"
+    accessedAt: "2026-12-22"
+  - label: "Money Forward: JIIMA certification for digital seamless software (2026-12-03, Japanese)"
+    url: "https://corp.moneyforward.com/news/release/service/20261203-mf-press-1/"
+    accessedAt: "2026-12-22"
+  - label: "Yayoi official: qualified electronic books or digital seamless for the 750,000-yen deduction? (Japanese)"
+    url: "https://www.yayoi-kk.co.jp/shinkoku/aoiroshinkoku/oyakudachi/75man-docchi/"
+    accessedAt: "2026-12-22"
 ---
 
-[Money Forward Cloud](/en/articles/moneyforward-cloud) and [Yayoi](/en/articles/yayoi) are often weighed side by side when a sole proprietor or freelancer in Japan picks tax-return software. This piece checks both companies' official pages on October 1, 2026, sorts out the differences in price and function, and then reads why the two price lists are built differently. This site has not subscribed to or tested either product; everything here rests on published official information. Prices and campaigns change, so check the official pages before signing up.
+[Money Forward Cloud](/en/articles/moneyforward-cloud) and [Yayoi](/en/articles/yayoi) are often weighed side by side when a sole proprietor or freelancer in Japan picks tax-return software. This piece checks both companies' official pages (prices on December 22, 2026, the other items on October 1 unless noted), sorts out the differences in price and function, and then reads why the two price lists are built differently. This site has not subscribed to or tested either product; everything here rests on published official information. Prices and campaigns change, so check the official pages before signing up.
 
 Three Japan-specific terms appear throughout. A "blue return" (aoiro shinkoku) is a filing status for the self-employed that requires proper bookkeeping and grants a special deduction in return; a "white return" (shiroiro shinkoku) is the simpler default without it. "e-Tax" is the National Tax Agency's online filing system. The "invoice system" is the qualified-invoice regime for consumption tax (Japan's VAT); a business that registers as an invoice issuer becomes a taxable business and has to file a consumption-tax return.
 
 ## Comparing prices — first year and year two onward
 
 :::fact
-According to the Money Forward Cloud Tax Return pricing page, there are three plans for individuals, and all listed prices exclude tax. According to the company's notice, base fees for paid sole-proprietor contracts are revised on December 1, 2026; for contracts already in force on that date, the revised fees apply from the renewal that falls on or after December 1.
+According to the Money Forward Cloud Tax Return pricing page, there are three plans for individuals, and all listed prices exclude tax. According to the company's notice, base fees for paid sole-proprietor contracts were revised on December 1, 2026; for contracts already in force on that date, the revised fees apply from the renewal that falls on or after December 1.
 
 | Plan | Annual billing (before the revision) | Annual billing (from December 1, 2026) | Monthly billing (before → revised) |
 | --- | --- | --- | --- |
@@ -97,7 +112,7 @@ These are the differences that could be confirmed on the two companies' official
 | e-Tax | Electronic filing on every plan. Filing from the app requires a My Number card and a smartphone that can read it | e-Tax on every plan. After preparing the filing data, the user launches a dedicated e-Tax service and signs electronically with a smartphone app to submit. Exporting e-Tax data is also supported |
 | Smartphone app | The product page describes filing electronically "straight from the app." According to the app page, a consumption-tax return can be prepared only in the web version; one prepared there can be filed electronically from the app | The "Yayoi Shinkoku" app and the "Yayoi Receipt Capture" app handle transaction entry and receipt capture. The tax return and the blue-return financial statement are prepared on Windows or Mac and cannot be prepared in the app |
 | Consumption tax and invoice system | Preparing a consumption-tax return requires Personal or above. Not available on Personal Mini | Every plan covers the consumption-tax return, invoice-aware journal entry, and the 20% special rule |
-| Receipt scanning | Free allowance of 15 per month on Mini, 30 on Personal, 100 on Plus. Mini requires a plan upgrade from the 16th item. On Personal and Plus the excess is ¥20 each (before tax), with no limit from December 1, 2026 | No per-plan limit is stated on the pricing page |
+| Receipt scanning | Up to 15 per month on Mini, with a plan upgrade required from the 16th item. No limit on Personal and Plus since December 1, 2026 | No per-plan limit is stated on the pricing page |
 | Email and chat | Available on every plan (how to operate the product) | Basic and above. Self has web FAQ only |
 | Phone | Personal Plus only. Covers how to operate the product; journal-entry and tax questions are not accepted | Basic and above. Basic is limited to 10 calls during the support contract period |
 | Bookkeeping and filing advice | No plan with this is listed on the pricing page | Total adds journal-entry, bookkeeping, and tax-return consultation |
@@ -107,6 +122,25 @@ These are the differences that could be confirmed on the two companies' official
 Both companies say that filing a blue return through e-Tax brings the special blue-return deduction to ¥650,000. Yayoi adds that it supports the "superior electronic books" requirement, one of the conditions for the ¥750,000 deduction that takes effect from the 2027 tax year. Money Forward's pricing page also carries an FAQ saying the MCP server feature, which lets AI tools read and operate the accounting data, costs nothing extra.
 
 Some points could not be confirmed. The two companies count linked financial institutions differently and at different dates, so the numbers alone cannot be compared. Whether a particular bank or card is covered has to be checked on each company's official list. Whether Yayoi White Return Online can file a consumption-tax return could not be confirmed from the pricing page examined here.
+
+## The blue-return deduction from the 2027 tax year: a setting to check before the first entry
+
+:::fact
+According to a National Tax Agency document (August 2026), the special deduction for blue returns changes in amount and conditions from the 2027 tax year (filed in 2028). Keeping proper double-entry books and filing by e-Tax on time gives ¥650,000. Meeting either "qualified electronic books" (yuryo na denshi chobo) or "digital seamless preservation" on top of that gives ¥750,000. For returns filed on paper, the ceiling drops to ¥100,000. Qualified electronic books must meet the requirements from the first day of the year, so a year in which you start partway through does not count. Either route needs a notification to the tax office by the filing deadline. People who already receive the ¥650,000 deduction through qualified electronic books do not need to file it again.
+:::
+
+Here is what each company's official guidance says about preparing for qualified electronic books.
+
+:::fact
+- **Money Forward**. According to the support site, you tick the "journal history" feature on the filing information screen. The setting is per fiscal year, and it cannot be ticked once even one journal entry for that year has been registered. On December 3, 2026 the company also announced that Cloud Tax Return had obtained certification from the industry body JIIMA on the digital seamless side.
+- **Yayoi**. According to the official site, Yayoi Blue Return Online supports qualified electronic books from the start, with no special setting. You have to use it continuously from January 1 to December 31 and enter transactions within two months at the latest; entering a whole year in one go after New Year does not meet the requirements. You prepare the document describing your procedures yourself. The same page does not say whether digital seamless preservation is supported.
+:::
+
+:::guess
+The initial state appears to be where a difference shows. Yayoi is set toward the requirements even if you do nothing, while with Money Forward you have to tick the box yourself before the first entry of the year. Switching software partway through a year is likely to mean that the year fails the requirements for qualified electronic books. For people aiming at the ¥750,000 deduction, the time to switch appears to move even closer to the turn of the year.
+:::
+
+Whether you qualify depends on how you keep your books and on the notification. If in doubt, check with the tax office or a tax accountant.
 
 ## Who each one suits
 
@@ -129,7 +163,7 @@ According to the FAQ on Yayoi's pricing page, journal data exported from another
 :::
 
 :::guess
-Three moments appear likely to prompt a switch. The first is becoming a taxable business by registering as an invoice issuer: at Money Forward this means moving from Personal Mini to Personal, while at Yayoi the plan stays the same. The second is a Money Forward Personal renewal date falling on or after December 1, 2026: annual billing goes from ¥15,360 to ¥22,560, so some users will presumably review their terms before that date. The third is the end of Yayoi's first year: when the renewal email arrives, the user judges whether the regular annual fee is worth it. Conversely, for people who scan many receipts, Money Forward's revision removes the count limit and may be a reason to stay.
+Three moments appear likely to prompt a switch. The first is becoming a taxable business by registering as an invoice issuer: at Money Forward this means moving from Personal Mini to Personal, while at Yayoi the plan stays the same. The second is the first renewal of Money Forward Personal after the revision: annual billing goes from ¥15,360 to ¥22,560, so some users will presumably review their terms before that date. The third is the end of Yayoi's first year: when the renewal email arrives, the user judges whether the regular annual fee is worth it. Conversely, for people who scan many receipts, Money Forward's revision removes the count limit and may be a reason to stay.
 :::
 
 ## Why the price lists are cut differently
@@ -137,7 +171,7 @@ Three moments appear likely to prompt a switch. The first is becoming a taxable 
 This is the part this site is here for. The two companies sell the same thing, tax-return software, yet they place the price difference in different spots.
 
 :::fact
-Money Forward's price list separates plans by features. Consumption-tax returns, bank-balance reconciliation, revenue and expense reports, the number of stored documents (up to 1,000 on Mini), and the free receipt-scanning allowance all vary by plan, while email and chat support comes with every plan. Yayoi's list is the reverse: features are the same on every plan, and plans are split into three tiers of web FAQ, operating questions (phone, email, chat), and business consultation.
+Money Forward's price list separates plans by features. Consumption-tax returns, bank-balance reconciliation, revenue and expense reports, the number of stored documents (up to 1,000 on Mini), and the receipt-scanning limit (15 a month on Mini) all vary by plan, while email and chat support comes with every plan. Yayoi's list is the reverse: features are the same on every plan, and plans are split into three tiers of web FAQ, operating questions (phone, email, chat), and business consultation.
 :::
 
 :::guess
