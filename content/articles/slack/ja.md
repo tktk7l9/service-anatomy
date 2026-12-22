@@ -181,6 +181,15 @@ sources:
   - label: "Slack公式ブログ: 機械学習とAIを使うときのデータの保護（2025-04-07）"
     url: "https://slack.com/intl/en-gb/blog/news/how-slack-protects-your-data-when-using-machine-learning-and-ai"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "要約や回答を作る生成AI"
+      use: none
+    - name: "検索の順位などに使う従来型の機械学習"
+      use: on
+  note: "従来型の機械学習は、個人を特定できないように集計したデータを使い、メッセージの本文は見ないとしている。外すには、ワークスペースからSlackにメールで申し込む。"
+  sourceUrls:
+    - "https://slack.com/intl/en-gb/blog/news/how-slack-protects-your-data-when-using-machine-learning-and-ai"
 ---
 
 Slackは、チャンネルを単位に仕事の会話を集めるビジネスチャットだ。[Chatwork](/ja/articles/chatwork)が社外の人とすぐ話せることを入口にしたのに対し、Slackは会話を公開のチャンネルに置いて後から検索できることを価値にしてきた。その「後から読める」という性質は今、そのまま商品の境界線になっている。無料で見える過去は90日まで。AIが読める幅はプランごとに違う。外部アプリが取り出せる量は、Marketplaceを通るかどうかで桁が変わる。

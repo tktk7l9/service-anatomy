@@ -95,6 +95,23 @@ sources:
   - label: "Ofcom: update on X and illegal content, and the Grok investigation (2026-10-14)"
     url: "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ofcom-update-monitoring-xs-response-to-hate-and-terror-content-and-grok-investigation-latest"
     accessedAt: "2026-12-22"
+  - label: "X Help Center: About Grok (training use and the setting)"
+    url: "https://help.x.com/en/using-x/about-grok"
+    accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: X (checked 2026-12-13)"
+    url: "https://isittrainingonme.com/app/x/"
+    accessedAt: "2026-12-22"
+  - label: "MacRumors: X Training Grok AI On Tweets Without Notifying Users (2024-07-26)"
+    url: "https://www.macrumors.com/2024/07/26/x-grok-ai-tweets-auto-opt-in/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Public posts and chats with Grok"
+      use: on
+  note: "Turn it off in the Grok section under \"Data sharing and personalization\" in \"Privacy & Safety.\" Protected accounts keep their posts out. The privacy policy describes no way to decline training of X's own AI."
+  sourceUrls:
+    - "https://help.x.com/en/using-x/about-grok"
+    - "https://isittrainingonme.com/app/x/"
 ---
 
 For years, the standing complaint about social networks has been "show me the algorithm." Exactly one company answered that directly: X published its entire recommendation algorithm and its fact-checking scoring code on GitHub. The same company disclosed no financials after going private in 2022 — until its parent SpaceX went public in 2026 and ad revenue and paid-subscriber counts became readable in SEC filings. We dissect X — where transparency and opacity twist together — around two pivot points, the 2025 xAI merger and the 2026 move under SpaceX. It's a different answer to the same question — who owns a platform — from the opposite path taken by [Bluesky](/en/articles/bluesky).
@@ -109,6 +126,10 @@ Per Musk's own X post (March 28, 2025), xAI acquired X in an all-stock transacti
 
 :::fact
 On October 12, 2026, The X Subscription was announced, merging the X Premium, SuperGrok and Cursor subscriptions into one. According to grok.com's pricing page (checked December 22, 2026), Free is $0 a month, Plus $8, Premium $30, Super $100 and Ultra $200. According to Mado no Mori (October 13, 2026), Plus includes the verification checkmark and fewer ads, and Premium includes the benefits of the former X Premium+. X Premium, SuperGrok and Cursor are closed to new subscribers, while existing ones keep their price and features. The company plans to move them to the new plans eventually but has set no date.
+:::
+
+:::fact
+Public posts are also used to train AI. According to the help center (checked December 22, 2026), X may share public posts and the engagement with them, public Spaces, profiles and your exchanges with Grok with xAI to train and fine-tune Grok and other models. You can turn this off in the Grok section under "Data sharing and personalization" in "Privacy & Safety," and a protected account keeps its posts out. Even with it off, feedback sent with the rating buttons may be used. MacRumors reported on July 26, 2024 that the setting had been added switched on, without telling users. Is It Training on Me? (checked December 13, 2026) points out that the privacy policy also allows X's own AI training, and describes no way to decline that.
 :::
 
 :::pull

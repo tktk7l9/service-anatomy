@@ -89,6 +89,22 @@ sources:
   - label: "DeepL公式: プレスリリース一覧（2026年7〜12月、音声翻訳とTaskUsとの提携など）"
     url: "https://www.deepl.com/en/press-release"
     accessedAt: "2026-12-22"
+  - label: "DeepL公式: プライバシーポリシー（無料版と有料版の文章の扱い）"
+    url: "https://www.deepl.com/en/privacy"
+    accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: DeepL（2026-12-13確認）"
+    url: "https://isittrainingonme.com/app/deepl/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "無料版（翻訳・Write）"
+      use: always
+    - name: "DeepL Pro・API Pro・Write Pro"
+      use: none
+  note: "無料版のまま断る設定はなく、訳文に加えた修正も使われる。社外秘の文章は有料版で扱いたい。"
+  sourceUrls:
+    - "https://www.deepl.com/en/privacy"
+    - "https://isittrainingonme.com/app/deepl/"
 ---
 
 2017年、ケルンの小さな会社が公開した翻訳サービスは、広告費ではなく「Googleより自然」という口コミだけで世界に広がった。それから数年、生成AIが翻訳を「ついでに」こなすようになり、DeepLは挑戦者から防衛側に立場を変えた。当サイトで取り上げた[Nani翻訳](/ja/articles/nani-translation)のような「翻訳UXの再発明」勢とも、汎用LLMとも違う、「専業の砦」戦略を解剖する。
@@ -99,6 +115,10 @@ DeepLはニューラル機械翻訳サービスだ。Webとアプリの翻訳ツ
 
 :::fact
 会社の前身は2009年にケルンで創業した対訳検索エンジンLingueeで、その対訳データ資産を土台に2017年8月にDeepL翻訳が公開された。2023年のAWS主催イベント時点で有料ユーザー50万超・登録2万社超。2024年5月には3億ドルを調達し評価額20億ドルに到達、2024年7月の公式発表では顧客組織は10万を超えFortune 500の半数を含むとされる。2026年2月の公式プレスリリースでは、法人顧客は20万を超え、228の市場で使われているとしている。
+:::
+
+:::fact
+無料版と有料版の大きな違いは、入力した文章の扱いにある。公式のプライバシーポリシー（2026年12月22日確認）は、無料の翻訳とWriteに入れた内容を、訳文に加えた修正も含めて「ニューラルネットワークとアルゴリズムの学習と改善」のために一定期間保存すると書く。DeepL Pro、API Pro、Write Proでは、文章を翻訳に必要な間だけ持ち、サービスの改善には使わない。Is It Training on Me?（2026年12月13日確認）によれば、無料版のまま学習を断る設定はない。社外秘の文章を無料版に貼らないほうがよい理由は、ここにある。
 :::
 
 :::pull

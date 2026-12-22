@@ -102,6 +102,13 @@ sources:
   - label: "SmartHR公式: 利用規約（2026-05-26改定）"
     url: "https://smarthr.jp/terms/terms-smarthr/"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "他社のAIを使う機能"
+      use: none
+  note: "提供元の学習に使われない設定などで管理するとしている。自社での利用は、統計にするか個人が分からないように加工したうえで、サービスの開発や品質の向上に使えると規約にある。"
+  sourceUrls:
+    - "https://smarthr.jp/terms/terms-smarthr/"
 ---
 
 BtoB SaaSの教科書には「強いペインを持つ狭い業務から入れ」と書いてある。SmartHRが選んだ入口は、日本の全企業が毎年必ず苦しむ書類仕事——入社手続きと年末調整だった。労務のシェアNo.1を足場に人事データ基盤へ広がっていく国内SaaSの代表例を、当サイト初のsaasカテゴリ記事として解剖する。

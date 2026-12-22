@@ -154,6 +154,14 @@ sources:
   - label: "TechCrunch: 4州によるAI企業への訴訟（2026-12-16）"
     url: "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "チャット"
+      use: on
+  note: "プライバシーポリシーは、モデルの訓練のための個人データの利用を拒否する権利を挙げ、窓口をメールとしている。規約は、匿名化などを前提に、入出力をサービスの改善に使うことがあると定める。"
+  sourceUrls:
+    - "https://cdn.deepseek.com/policies/ja-JP/deepseek-privacy-policy.html"
+    - "https://cdn.deepseek.com/policies/ja-JP/deepseek-terms-of-use.html"
 ---
 
 ## サービス解説

@@ -30,6 +30,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${BASE_URL}/${locale}${DISCLOSURE_PATH}`,
       alternates: { languages: alternates(DISCLOSURE_PATH) },
     });
+    entries.push({
+      url: `${BASE_URL}/${locale}/ai-training`,
+      alternates: { languages: alternates("/ai-training") },
+    });
     for (const article of ALL_ARTICLES) {
       entries.push({
         url: `${BASE_URL}/${locale}/articles/${article.slug}`,

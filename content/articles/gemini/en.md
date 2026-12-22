@@ -110,6 +110,14 @@ sources:
   - label: "Google Help: Gemini Apps Privacy Hub (version of 2026-12-14)"
     url: "https://support.google.com/gemini/answer/13594961?hl=en"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Personal accounts (18 and over)"
+      use: on
+  note: "Inside \"Gemini History,\" training can be turned off separately from keeping history. Audio, Gemini Live videos and screen shares are used only if you opt in."
+  sourceUrls:
+    - "https://9to5google.com/2026/11/24/gemini-history-ai-training/"
+    - "https://support.google.com/gemini/answer/13594961?hl=en"
 ---
 
 ## Service overview

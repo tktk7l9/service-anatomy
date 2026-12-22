@@ -119,6 +119,14 @@ sources:
   - label: "freee: special terms for freee Agent Hub and the freee AI Assistant (from 2027-01-12, in Japanese)"
     url: "https://www.freee.co.jp/terms/ai/"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "freee AI Assistant"
+      use: unstated
+  note: "The terms allow inputs and outputs to be used for quality evaluation, improvement and new features, without naming model training. New terms apply from January 12, 2027."
+  sourceUrls:
+    - "https://www.freee.co.jp/terms/ai-assistant/"
+    - "https://www.freee.co.jp/terms/ai/"
 ---
 
 freee grew up alongside Japan's tax-filing season. In 2026, the same company wrote "a SaaS chosen by AI" into the headings of its investor materials. From a tool where people keep their books on screen, to the "system of record" that AI agents write into on their behalf: the flagship of Japanese cloud accounting is trying to rewrite its own role.

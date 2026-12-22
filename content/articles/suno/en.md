@@ -79,6 +79,13 @@ sources:
   - label: "Suno: Privacy Notice (updated 2026-06-23)"
     url: "https://suno.com/privacy"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Lyrics, prompts and songs"
+      use: always
+  note: "This includes recordings made for its voice features. The privacy notice describes no way to decline training alone."
+  sourceUrls:
+    - "https://suno.com/privacy"
 ---
 
 ## Service overview

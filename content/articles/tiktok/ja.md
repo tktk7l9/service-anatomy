@@ -93,6 +93,14 @@ sources:
   - label: "FourWeekMBA: TikTokのEUと英国の新規約とAIの学習"
     url: "https://fourweekmba.com/ai-tiktoks-new-eu-and-uk-terms-let-it-train-ai-on-your-posts/"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "投稿（2027年1月14日からの規約）"
+      use: always
+  note: "第三者のまとめによる内容で、規約の本文は当サイトでは直接取得できていない。米国、欧州経済領域、英国、スイス、インド以外に住む人向けの版で、文面のうえでは日本も入る。"
+  sourceUrls:
+    - "https://cut.pro/ja/blog/tiktok-terms-ai-training-2027"
+    - "https://www.pryv.ai/guides/shurut-tiktok-aljadida-14-yanayir-2027"
 ---
 
 ## サービス解説

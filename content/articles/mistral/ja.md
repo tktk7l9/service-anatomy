@@ -130,6 +130,18 @@ sources:
   - label: "PYMNTS: 年換算売上4億ドル超（Financial Timesの取材・2026-02-11）"
     url: "https://www.pymnts.com/artificial-intelligence-2/2026/mistral-pushes-eu-ai-freedom-as-revenues-top-400-million/"
     accessedAt: "2026-12-22"
+  - label: "Mistral公式ヘルプ: 入力と出力を学習に使わせない設定"
+    url: "https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Vibe（個人）"
+      use: on
+    - name: "Vibe（Enterprise）"
+      use: off
+  note: "Webは設定かAdminパネル、スマートフォンのアプリは「Data & Account Controls」でオフにできる。APIの設定は別にある。"
+  sourceUrls:
+    - "https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training"
 ---
 
 ## サービス解説
@@ -158,7 +170,7 @@ Mistral AIは、パリに本社を置くAI研究所だ。公式のAboutページ
 - **入口が多い**。料金ページはWeb、CLI、IDE拡張（VS CodeとJetBrains）、モバイル（iOS / Android）を並べている。CLIのドキュメントには、OpenAI互換APIの背後で動く任意のモデルを使えるという説明があり、自前で動かすモデルにも接続できる作りだ。
 - **利用上限は相対表現が多い**。「無料の最大6倍のメッセージ」「最大40倍の画像生成」のように、絶対数ではなく無料プラン比で書かれた項目が目立つ。FAQには「Flash answersはProで1日150回、Teamで1日200回」という具体例もあるが、契約前に上限の全体像を数字で把握するのは難しい。
 
-学習へのデータ利用については、料金表の「Model training」の行に「Opt-out」と表示されている。プライバシーポリシーは、入力と出力をモデルの学習に使うこと、利用者がアカウント設定から拒否できることを記載している。
+学習へのデータ利用については、料金表の「Model training」の行に「Opt-out」と表示されている。プライバシーポリシーは、入力と出力をモデルの学習に使うこと、利用者がアカウント設定から拒否できることを記載している。公式ヘルプ（2026年12月22日確認）によれば、個人で使うVibeは初めから対象で、設定かAdminパネルでオフにできる。スマートフォンのアプリでは「Settings」の「Data & Account Controls」にある。Enterpriseは初めから対象外だ。APIの設定はVibeとは別で、個別に止める必要がある。
 
 ## 技術構成
 

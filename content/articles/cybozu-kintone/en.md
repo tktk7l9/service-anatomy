@@ -98,6 +98,13 @@ sources:
   - label: "kintone Help: Security and privacy of AI features"
     url: "https://jp.kintone.help/k/en/ai/ai_security"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "kintone AI"
+      use: none
+  note: "The help page says input data is neither saved nor used for the purpose of training AI models."
+  sourceUrls:
+    - "https://jp.kintone.help/k/en/ai/ai_security"
 ---
 
 ## Service overview

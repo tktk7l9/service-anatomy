@@ -154,6 +154,14 @@ sources:
   - label: "TechCrunch: State AGs say they do not need new laws to rein in frontier AI (2026-12-16)"
     url: "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Chat"
+      use: on
+  note: "The privacy policy lists a right to refuse the use of personal data for model training, exercised by email. The terms allow inputs and outputs to be used to improve the service, subject to steps such as anonymization."
+  sourceUrls:
+    - "https://cdn.deepseek.com/policies/ja-JP/deepseek-privacy-policy.html"
+    - "https://cdn.deepseek.com/policies/ja-JP/deepseek-terms-of-use.html"
 ---
 
 ## What it is

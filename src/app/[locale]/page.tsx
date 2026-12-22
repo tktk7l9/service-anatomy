@@ -76,6 +76,12 @@ export default async function HomePage({
             ))}
           </ul>
         )}
+        <p className="home-topic">
+          <IntentLink href={`/${locale}/ai-training`}>
+            {dict.home.aiTrainingLink}
+            <span aria-hidden="true"> →</span>
+          </IntentLink>
+        </p>
       </section>
 
       {featured ? (

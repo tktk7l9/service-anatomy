@@ -112,6 +112,12 @@ tech editorial (magazine-style) design.
   `claim` says what to re-check, in the file's language. ja and en must list the same dates in the same order (parity checks
   it). After that day, `npm run freshness` marks the claim with ⚠ and the content tests list it as a todo item (they do not
   fail). Re-check it, then rewrite or remove the statement, and update or remove the entry.
+- AI training: when the body says whether user content is used to train AI, state it in the frontmatter of both files too,
+  as `aiTraining: { plans: [{ name, use }], note, sourceUrls }` (`src/engine/articles/ai-training.ts`). `use` is `on`
+  (included, can be turned off), `always` (included, no opt-out described), `unstated`, `off` (not included unless
+  allowed) or `none`. List the plan an individual starts on first: it decides the group on `/[locale]/ai-training`.
+  `sourceUrls` must be in `sources`. That page, the box on article and comparison pages and `/api/anatomy.json` are all
+  built from this field, so a change of terms is edited in the article only. Never guess: use `unstated`.
 - Broken links: `npm run check-links` sends real requests to serviceUrl / sources[].url / techStack[].evidenceUrl / OGP image URLs
   (content/og-cards.json) to check whether they are alive. Run it in the weekly review (about 1 minute).
   Each URL is tried with HEAD first, then once more with a browser-like GET (some servers reject HEAD or

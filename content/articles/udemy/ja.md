@@ -140,6 +140,13 @@ sources:
   - label: "Udemy公式: 講師向け生成AIプログラムFAQ（2025-10-15更新）"
     url: "https://teach.udemy.com/genai-program-faqs/"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "講師の講座"
+      use: on
+  note: "講師は、年に1度の期間に申し出ると生成AIのプログラムから外れられる。新しい講師は、最初の講座を公開する前ならいつでも外れられる。"
+  sourceUrls:
+    - "https://teach.udemy.com/genai-program-faqs/"
 ---
 
 オンライン講座のUdemyは、「誰でも講座を出せて、誰でも1本ずつ買える」市場として大きくなった。プログラミングの講座を1本だけ買って学んだことのある日本のエンジニアも多いだろう。ところが年次報告書を読むと、稼ぎ頭はとうに入れ替わっている。いまのUdemyを支えるのは、企業が社員の人数分をまとめて払う定額制と、個人向けの定額制だ。

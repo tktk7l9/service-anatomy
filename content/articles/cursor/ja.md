@@ -117,6 +117,16 @@ sources:
   - label: "Grok Build（旧Cursor）公式ヘルプ: Privacy and data"
     url: "https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "個人"
+      use: unstated
+    - name: "チーム"
+      use: off
+  note: "「プライバシーモード」がオフなら使われることがあり、オンなら使われない。チームは全員が初めからオンで、個人の初期設定は確認したページに書かれていなかった。まず設定を開いて確かめたい。"
+  sourceUrls:
+    - "https://cursor.com/data-use"
+    - "https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy"
 ---
 
 拡張機能として作れば、開発は数ヶ月早く終わったはずだ。CursorはあえてVS Codeをフォークするという回り道を選んだ。[Linear](/ja/articles/linear)と同じく「開発者ツールの速度」を追求するこの会社は、公式発表によれば2025年1月に経常収益が1億ドルを超え、同年11月には年換算売上が10億ドルを超えた。

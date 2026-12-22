@@ -79,6 +79,13 @@ sources:
   - label: "Suno公式: Privacy Notice（2026-06-23更新）"
     url: "https://suno.com/privacy"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "歌詞・プロンプト・作った曲"
+      use: always
+  note: "声の機能のために録音した音声も含む。学習だけを断る方法は、プライバシーに関する通知に書かれていない。"
+  sourceUrls:
+    - "https://suno.com/privacy"
 ---
 
 ## サービス解説

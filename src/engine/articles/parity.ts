@@ -1,4 +1,5 @@
 import { expiresParityIssues } from "@/engine/content/expires";
+import { aiTrainingParityIssues } from "./ai-training";
 import type { Article } from "./load";
 
 // Detects mismatches between ja/en frontmatter in fields that should be language-neutral.
@@ -69,6 +70,7 @@ export function localeParityIssues(article: Article): string[] {
     });
   }
   issues.push(...expiresParityIssues(ja.expires, en.expires));
+  issues.push(...aiTrainingParityIssues(ja.aiTraining, en.aiTraining));
   if (ja.affiliate?.url !== en.affiliate?.url) {
     issues.push(
       `affiliate.url differs between ja/en (ja=${ja.affiliate?.url ?? "none"} / en=${en.affiliate?.url ?? "none"})`,

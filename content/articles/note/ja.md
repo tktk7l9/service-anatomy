@@ -108,6 +108,14 @@ sources:
   - label: "note公式ヘルプ: noteのAI学習対価還元プログラムに関するよくある質問"
     url: "https://www.help-note.com/hc/ja/articles/44723422427417-note%E3%81%AEAI%E5%AD%A6%E7%BF%92%E5%AF%BE%E4%BE%A1%E9%82%84%E5%85%83%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "投稿した記事の文章（有料記事を含む）"
+      use: on
+  note: "「AI学習対価還元プログラム」への参加が初期設定で、AI事業者に学習用のデータとして提供される対象に入る。アカウント全体でも記事ごとでも外せる。"
+  sourceUrls:
+    - "https://www.help-note.com/hc/ja/articles/47621851095449--AI%E5%AD%A6%E7%BF%92%E5%AF%BE%E4%BE%A1%E9%82%84%E5%85%83%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-%E3%81%AE%E5%8F%82%E5%8A%A0%E8%A8%AD%E5%AE%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6"
+    - "https://www.help-note.com/hc/ja/articles/44723422427417-note%E3%81%AEAI%E5%AD%A6%E7%BF%92%E5%AF%BE%E4%BE%A1%E9%82%84%E5%85%83%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F"
 ---
 
 noteは、記事を投稿し、無料でも有料でも公開できるメディアプラットフォームだ。2014年に始まり、個人の日記から企業の広報、省庁や自治体の発信までが同じ場所に並ぶ。[しずかなインターネット](/ja/articles/sizu-me)が小ささを、[Ghost](/ja/articles/ghost)が書き手の独立を看板にするのに対し、noteは「ランキングのない大きな場所」を作ってきた。そして2026年、その場所はAIに読まれる場所になりつつある。

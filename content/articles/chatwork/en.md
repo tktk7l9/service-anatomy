@@ -106,6 +106,13 @@ sources:
   - label: "Chatwork: AI feature terms of use (enacted 2026-07-01, in Japanese)"
     url: "https://go.chatwork.com/ja/terms/ai/"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Chatwork AI"
+      use: none
+  note: "The terms say content sent to other companies' language models is handled under settings that keep the providers from training on it. The operator itself analyzes usage to improve the feature."
+  sourceUrls:
+    - "https://go.chatwork.com/ja/terms/ai/"
 ---
 
 Chatwork is a Japanese business chat built to move work communication from email to chat. Group chats, tasks, files and video calls share one screen, and you can talk with people outside your company. Like [Cybozu kintone](/en/articles/cybozu-kintone) and [SmartHR](/en/articles/smarthr), it has worked its way into the middle of small and medium-sized businesses' daily work, yet in 2024 its operator took the word Chatwork out of its company name. The chat is now both a product and a window for taking on work.

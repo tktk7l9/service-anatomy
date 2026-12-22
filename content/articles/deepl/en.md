@@ -89,6 +89,22 @@ sources:
   - label: "DeepL: Press releases (July to December 2026, including voice translation and the TaskUs partnership)"
     url: "https://www.deepl.com/en/press-release"
     accessedAt: "2026-12-22"
+  - label: "DeepL: Privacy Policy (how free and paid versions handle texts)"
+    url: "https://www.deepl.com/en/privacy"
+    accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: DeepL (checked 2026-12-13)"
+    url: "https://isittrainingonme.com/app/deepl/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Free (translator, Write)"
+      use: always
+    - name: "DeepL Pro, API Pro, Write Pro"
+      use: none
+  note: "There is no way to decline on the free version, and corrections you make to translations are used too. Keep confidential text to the paid versions."
+  sourceUrls:
+    - "https://www.deepl.com/en/privacy"
+    - "https://isittrainingonme.com/app/deepl/"
 ---
 
 In 2017, a small company in Cologne released a translation service that spread worldwide without an ad budget — purely on the phrase "more natural than Google." A few years later, generative AI began translating as a side effect, and DeepL's position flipped from challenger to defender. We dissect its "specialist fortress" strategy — distinct both from translation-UX reinventors like [Nani Translation](/en/articles/nani-translation) and from the general-purpose LLMs.
@@ -99,6 +115,10 @@ DeepL is a neural machine translation service. Beyond the web and app translator
 
 :::fact
 The company's predecessor is Linguee, a bilingual concordance search engine founded in Cologne in 2009; DeepL Translator launched in August 2017 on top of that parallel-text data asset. As of an AWS-hosted event in 2023, DeepL had over 500,000 paid users and 20,000+ registered companies. In May 2024 it raised $300 million at a $2 billion valuation, and its official July 2024 announcement stated its customer base exceeds 100,000 organizations, including half of the Fortune 500. Its official February 2026 press release puts the figure at over 200,000 business customers across 228 markets.
+:::
+
+:::fact
+The big difference between the free and paid versions is what happens to your text. The privacy policy (checked December 22, 2026) says that what you put into the free translator and Write, including the corrections you make, is kept for a limited time "to train and improve our neural networks and algorithms." With DeepL Pro, API Pro and Write Pro, texts are held only as long as the translation needs them and are not used to improve the service. According to Is It Training on Me? (checked December 13, 2026), there is no setting to decline training while staying on the free version. That is the reason not to paste confidential text into it.
 :::
 
 :::pull

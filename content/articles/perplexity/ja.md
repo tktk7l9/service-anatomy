@@ -102,6 +102,15 @@ sources:
   - label: "Perplexity公式ヘルプ: Data Collection at Perplexity"
     url: "https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Free・Pro・Max"
+      use: on
+    - name: "Enterprise"
+      use: none
+  note: "アカウント設定のPreferencesにある「AI data retention」でオフにできる。すでに集められた学習用のデータは消せない。"
+  sourceUrls:
+    - "https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity"
 ---
 
 ## サービス解説

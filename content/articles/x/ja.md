@@ -95,6 +95,23 @@ sources:
   - label: "Ofcom: Xの違法コンテンツへの対応とGrokの調査の続報（2026-10-14）"
     url: "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ofcom-update-monitoring-xs-response-to-hate-and-terror-content-and-grok-investigation-latest"
     accessedAt: "2026-12-22"
+  - label: "X公式ヘルプ: Grokについて（学習への利用と設定）"
+    url: "https://help.x.com/en/using-x/about-grok"
+    accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: X（2026-12-13確認）"
+    url: "https://isittrainingonme.com/app/x/"
+    accessedAt: "2026-12-22"
+  - label: "MacRumors: 投稿をGrokの学習に使う設定が初めからオンで追加（2024-07-26）"
+    url: "https://www.macrumors.com/2024/07/26/x-grok-ai-tweets-auto-opt-in/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "公開の投稿とGrokとの会話"
+      use: on
+  note: "「プライバシーと安全」の「データ共有とカスタマイズ」にあるGrokの項目でオフにできる。アカウントを非公開にすれば投稿は使われない。X自身のAIの学習を断る方法は、プライバシーポリシーに書かれていない。"
+  sourceUrls:
+    - "https://help.x.com/en/using-x/about-grok"
+    - "https://isittrainingonme.com/app/x/"
 ---
 
 「アルゴリズムを見せろ」というSNSへの長年の不満に、正面から応えた会社が1社だけある。Xは自社の推薦アルゴリズムとファクトチェックの採点コードをまるごとGitHubに公開した。その会社は2022年の非公開化から財務を開示してこなかったが、2026年に親会社のSpaceXが上場し、広告売上や有料会員数がSECの書類で読めるようになった——透明性と不透明さがねじれて同居するXを、2025年のxAI合併と2026年のSpaceX傘下入りという転換点を軸に解剖する。分散型SNSで正反対の道を選んだ[Bluesky](/ja/articles/bluesky)とは、同じ問い（プラットフォームは誰のものか）への別の回答だ。
@@ -109,6 +126,10 @@ Musk氏自身のX投稿（2025年3月28日）によれば、xAIがXを全株式�
 
 :::fact
 2026年10月12日、X Premium・SuperGrok・Cursorの契約を1つにまとめた「The X Subscription」が発表された。grok.comの価格ページ（2026年12月22日確認）によれば、Freeが月0ドル、Plusが月8ドル、Premiumが月30ドル、Superが月100ドル、Ultraが月200ドルだ。窓の杜（2026年10月13日）によれば、Plusには認証マークと広告の削減が、PremiumにはそれまでのX Premium+の特典が含まれる。X Premium・SuperGrok・Cursorの新規申し込みは終わり、既存の契約者は料金と機能をそのまま続けられる。いずれは新プランへ移す方針だが、時期は決まっていないという。
+:::
+
+:::fact
+公開した投稿は、AIの学習にも使われる。公式ヘルプ（2026年12月22日確認）によれば、Xは公開の投稿とその反応、公開のスペース、プロフィール、Grokとのやり取りを、Grokなどのモデルの学習と微調整のためにxAIと共有することがある。「プライバシーと安全」の「データ共有とカスタマイズ」にあるGrokの項目でオフにでき、アカウントを非公開にすれば投稿は使われない。オフにしても、評価ボタンで送った反応は使われることがある。MacRumors（2024年7月26日）は、この設定が利用者への知らせなしに、初めからオンで加わったと報じた。Is It Training on Me?（2026年12月13日確認）は、プライバシーポリシーがX自身のAIの学習を認めており、そちらを断る方法は書かれていないと指摘している。
 :::
 
 :::pull

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   ALL_ARTICLES,
+  aiTrainingGroups,
   allTags,
   allTech,
   articleBySlug,
@@ -39,6 +40,13 @@ describe("articles/index", () => {
         expect(article.ja.frontmatter.category).toBe(id);
       }
     }
+  });
+
+  it("aiTrainingGroups holds every article that states aiTraining exactly once", () => {
+    const grouped = aiTrainingGroups().flatMap((group) => group.articles);
+    const stated = ALL_ARTICLES.filter((article) => article.ja.frontmatter.aiTraining);
+    expect(new Set(grouped)).toEqual(new Set(stated));
+    expect(grouped).toHaveLength(stated.length);
   });
 
   it("articlesByTag returns an empty array for an unknown tag", () => {

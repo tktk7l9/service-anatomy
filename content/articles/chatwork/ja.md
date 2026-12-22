@@ -106,6 +106,13 @@ sources:
   - label: "Chatwork公式: Chatwork AI機能 利用規約（2026-07-01制定）"
     url: "https://go.chatwork.com/ja/terms/ai/"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Chatwork AI"
+      use: none
+  note: "他社の大規模言語モデルに送る内容は、提供元の学習に使われない設定で扱うと規約にある。運営会社は、機能の改善のために利用の状況を調べて分析するとしている。"
+  sourceUrls:
+    - "https://go.chatwork.com/ja/terms/ai/"
 ---
 
 Chatworkは、仕事の連絡をメールからチャットに移すための国産ビジネスチャットだ。グループチャット、タスク、ファイル、ビデオ通話を1つの画面に持ち、社外の人ともつながれる。[サイボウズのkintone](/ja/articles/cybozu-kintone)や[SmartHR](/ja/articles/smarthr)と同じく中小企業の業務の真ん中に入り込んできたが、2024年に運営会社は社名からChatworkを外した。チャットは今、商品であると同時に、業務を請け負う窓口になりつつある。

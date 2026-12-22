@@ -79,6 +79,13 @@ sources:
   - label: "CapCut公式プライバシーポリシー（米国、2026-04-15更新）"
     url: "https://www.capcut.com/clause/privacy-policy"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "編集した動画など（米国のポリシー）"
+      use: always
+  note: "米国のプライバシーポリシーが示す断り方は、広告のためのデータの販売や共有についてのもの。米国の外で適用される規約は確認していない。"
+  sourceUrls:
+    - "https://www.capcut.com/clause/privacy-policy"
 ---
 
 ## サービス解説

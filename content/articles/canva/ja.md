@@ -91,6 +91,16 @@ sources:
   - label: "Is It Training on Me?: Canva（2026-12-13確認）"
     url: "https://isittrainingonme.com/app/canva/"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "個人（Free・Pro）"
+      use: on
+    - name: "Business・チーム・Enterprise・教育版の生徒"
+      use: none
+  note: "アカウント設定のプライバシーの項目でオフにできる。"
+  sourceUrls:
+    - "https://www.canva.com/trust/privacy/"
+    - "https://isittrainingonme.com/app/canva/"
 ---
 
 100社を超えるベンチャーキャピタルに断られた学生起業家が、外部資金への依存を最小限に抑えたまま、評価額420億ドルの企業を育て上げた。ここまでのCanvaは、財務規律の効いた逆張り成長の見本だった。2026年は、その規律がAIの原価という新しい相手に出会った年になった。

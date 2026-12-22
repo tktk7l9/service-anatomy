@@ -181,6 +181,15 @@ sources:
   - label: "Slack: How Slack protects your data when using machine learning and AI (2025-04-07)"
     url: "https://slack.com/intl/en-gb/blog/news/how-slack-protects-your-data-when-using-machine-learning-and-ai"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Generative AI (summaries, answers)"
+      use: none
+    - name: "Traditional ML (search ranking and so on)"
+      use: on
+  note: "The traditional models use de-identified, aggregate data and, Slack says, do not read message content. To leave, the workspace has to email Slack."
+  sourceUrls:
+    - "https://slack.com/intl/en-gb/blog/news/how-slack-protects-your-data-when-using-machine-learning-and-ai"
 ---
 
 Slack is a business chat that gathers work conversations into channels. Where [Chatwork](/en/articles/chatwork) made it easy to reach people outside your company, Slack built its value on putting conversations in open channels and being able to search them later. That quality of being readable later has now become the product boundary itself. The past you can see for free stops at 90 days. How widely the AI can read differs by plan. How much an outside app can pull out changes by orders of magnitude depending on whether it goes through the Marketplace.

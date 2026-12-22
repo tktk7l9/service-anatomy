@@ -163,6 +163,19 @@ sources:
   - label: "Business & Human Rights Centre: Grokをめぐる訴訟をアーカンソーの連邦地裁に集約（2026-12-18）"
     url: "https://www.business-humanrights.org/en/latest-news/usa-spacexai-faces-consolidated-arkansas-lawsuits-over-grok-chatbots-alleged-sexually-explicit-deepfakes-of-children-and-adults/"
     accessedAt: "2026-12-22"
+  - label: "Gage Academy: AIベンダーのデータの扱いの台帳、Grok（2026-09-15確認）"
+    url: "https://www.gage.academy/tools/ai-vendor-data-ledger/records/AVD-2026-0016-grok-consumer-app"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Grok（ログインした個人）"
+      use: on
+    - name: "API"
+      use: off
+  note: "設定の「Data Controls」にある「Improve the model」でオフにできる。Private Chatの会話は使われない。Xの中で使うGrokには、Xの設定が適用される。"
+  sourceUrls:
+    - "https://www.gage.academy/tools/ai-vendor-data-ledger/records/AVD-2026-0016-grok-consumer-app"
+    - "https://docs.grok.com/developers/faq/security"
 ---
 
 AIの会社は、ふつうモデルを売る。賢いモデルを作り、アプリの月額料金とAPIの従量課金で回収する。xAIも同じ道を歩いてきたが、2026年に公開された上場目論見書を読むと、もう1つの売り物が見えてくる。モデルを育てるために建てたデータセンターの計算資源そのものだ。この記事は、SNSとしての[X](/ja/articles/x)ではなく、Grokを作るAIの会社を扱う。
@@ -179,6 +192,10 @@ SpaceXがSECに提出したForm S-1（2026-05-20）によれば、xAIは2023年�
 
 :::fact
 社名の表記は2回変わった。The Verge（2026-05-06）は、Anthropicとの提携の発表でこの会社が初めて「SpaceXAI」を名乗ったこと、Elon Muskが「xAIは独立した会社としては解消され、SpaceXのAI製品であるSpaceXAIになる」と述べたことを伝えた。Business Insider（2026-07-06）によれば、X上のxAIのアカウント名がSpaceXAIに変わり、新しいロゴも公開された。同記事は、SpaceXが2026年6月に上場し、750億ドルを調達、評価額は約1兆7,700億ドルだったとも伝えている。続いてFox Business（2026-10-04）は、「AI」より「Super Intelligence」のほうが技術の能力をよく表すとした米国の大統領令を受けて、MuskがSpaceXAIを「SpaceXSI」に改めると述べたと報じた。当サイトが2026-12-22に確認した範囲では、公式ドキュメントは社名を「SpaceXSI」と書き、grok.comの料金ページのフッターは「SpaceX Super Intelligence LLC」になっている。ドキュメントとAPIのドメインも、x.aiからgrok.comに移った。一方、App Storeの著作権表記（xAI Inc.）や求人ページのURLにはxAIの名前が残る。
+:::
+
+:::fact
+Grokに話した内容の扱いは、アプリとAPIで違う。各社の公式文書を記録しているGage Academyの台帳（2026年9月15日確認）によれば、ログインして使うGrokでは、会話が初めから学習に使われうる。設定の「Data Controls」にある「Improve the model」でオフにでき、Private Chatの会話は使われず30日以内に消える。APIについて公式ドキュメントは、「はっきりした許可がない限り、APIの入力と出力で学習することはない」とし、不正利用の調査のために30日間保存すると書いている。Xの中で使うGrokには、[X](/ja/articles/x)の規約と設定が適用される。
 :::
 
 :::pull

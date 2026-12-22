@@ -96,6 +96,13 @@ sources:
   - label: "Linear: AI Services Addendum (effective 2026-11-13)"
     url: "https://linear.app/legal/ai-addendum"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "All plans"
+      use: none
+  note: "It is promised in the contract, so there is no setting to look for. The contract also forbids the model providers from training on it."
+  sourceUrls:
+    - "https://linear.app/legal/ai-addendum"
 ---
 
 People open Jira or Asana with an unconscious habit of waiting a beat. Linear declared that wait the enemy. Born in 2019, this issue tracker achieved speed through architecture rather than features, and spread to more than 40,000 companies including OpenAI. If [Obsidian](/en/articles/obsidian) practiced local-first thinking for notes, Linear practiced it for team SaaS.

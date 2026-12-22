@@ -102,6 +102,13 @@ sources:
   - label: "SmartHR: Terms of use (revised 2026-05-26, in Japanese)"
     url: "https://smarthr.jp/terms/terms-smarthr/"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Features built on other companies' AI"
+      use: none
+  note: "It says it applies settings that keep providers from training on the data. The terms let SmartHR itself use the data for development and quality after turning it into statistics or removing what identifies people."
+  sourceUrls:
+    - "https://smarthr.jp/terms/terms-smarthr/"
 ---
 
 Every B2B SaaS textbook says to enter through a narrow workflow with acute pain. SmartHR chose the paperwork every Japanese company suffers through annually: employee onboarding and the year-end tax adjustment. As our first article in the SaaS category, we dissect Japan's flagship example of wedging in through labor management — where it holds the #1 share — and expanding into an HR data platform.

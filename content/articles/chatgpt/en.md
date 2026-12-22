@@ -116,6 +116,15 @@ sources:
   - label: "Is It Training on Me?: ChatGPT (checked 2026-12-20, quoting OpenAI help pages)"
     url: "https://isittrainingonme.com/app/openai/"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Free, Plus, Pro"
+      use: on
+    - name: "Business, Enterprise, Edu"
+      use: off
+  note: "Turn off \"Improve the model for everyone\" under Data controls and later conversations are not used. What you send with the rating buttons still may be."
+  sourceUrls:
+    - "https://isittrainingonme.com/app/openai/"
 ---
 
 ## About the service

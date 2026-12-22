@@ -24,6 +24,7 @@ const en: Dictionary = {
     recent: "Recent dissections",
     viewAll: "See all {count} dissections",
     empty: "Articles are in preparation.",
+    aiTrainingLink: "See which services train AI on what you put in",
   },
   article: {
     toc: "Contents",
@@ -112,6 +113,45 @@ const en: Dictionary = {
     techOnly: "only",
     readArticle: "Read the dissection",
   },
+  aiTraining: {
+    indexTitle: "Is what you put in used to train AI?",
+    count: "{count} services",
+    indexLead:
+      "For the services we have dissected, this page lists whether your text, code and posts are used to train AI, based on their terms and help pages and on third-party trackers of those terms. The answer depends on your settings and contract, and it can change without much notice. Before you enter anything sensitive, check the current wording on the service's own pages.",
+    groupingNote:
+      "Services are grouped by the plan in their first row, usually the one an individual starts on. Business plans are often treated differently.",
+    uses: {
+      on: "On by default",
+      always: "Included, no opt-out described",
+      unstated: "Not stated",
+      off: "Off by default",
+      none: "Not used",
+    },
+    groups: {
+      on: {
+        title: "On by default, and you can turn it off",
+        lead: "Your content may be used for training unless you change a setting. We note where that setting is.",
+      },
+      always: {
+        title: "Included, with no opt-out described",
+        lead: "The service says it trains on your content, and the pages we checked explain no way to decline training alone.",
+      },
+      unstated: {
+        title: "Not clearly stated",
+        lead: "From the pages we checked, we could not say whether your content is used for training or not.",
+      },
+      off: {
+        title: "Off by default, used only with permission",
+        lead: "The service says it does not train on your content unless you or an admin allow it.",
+      },
+      none: {
+        title: "Not used for training",
+        lead: "The terms or help pages say your content is not used to train AI.",
+      },
+    },
+    boxTitle: "Your content and AI training",
+    boxLink: "See how other services handle this",
+  },
   about: {
     title: "About this site",
     lead: "Service Anatomy is an unofficial analysis magazine that dissects popular services from Japan and abroad.",
@@ -182,6 +222,7 @@ const en: Dictionary = {
     trademark: "All names and trademarks belong to their respective owners.",
     github: "GitHub",
     disclosure: "Advertising & affiliates",
+    aiTraining: "Who trains AI on your content",
   },
   notFound: {
     title: "Page not found",

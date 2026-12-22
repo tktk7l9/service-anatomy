@@ -83,6 +83,15 @@ sources:
   - label: "Bloomberg Law: FigmaのAI学習をめぐる訴えは仲裁へ（2026-05-11）"
     url: "https://news.bloomberglaw.com/litigation/startup-founder-must-arbitrate-ai-training-claims-against-figma"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Starter・Professional"
+      use: on
+    - name: "Organization・Enterprise"
+      use: none
+  note: "チームの管理者が「コンテンツのトレーニング」をオフにできる。除かれるのは、その後の新しい内容と編集だけ。"
+  sourceUrls:
+    - "https://help.figma.com/hc/en-us/articles/17725942479127"
 ---
 
 ブラウザは文書やフォームを表示する場所であって、ゲームエンジンを動かす場所ではない——2015年当時の常識だった。Figmaはこの常識を覆し、C++で書いたレンダリングエンジンをWebAssemblyにコンパイルしてブラウザに埋め込み、複数人が同じキャンバスを同時に編集する体験を実現した。この技術的な賭けが、200億ドルの買収破談という経営上の危機を、自力IPOという勝利に変える土台になった。

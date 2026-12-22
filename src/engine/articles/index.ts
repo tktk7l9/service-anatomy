@@ -1,3 +1,4 @@
+import { groupByAiTraining, type AiTrainingGroup } from "./ai-training";
 import { loadArticles, type Article, type ArticleFile } from "./load";
 import { loadOgCards, type OgCard } from "./og-cards";
 import {
@@ -41,6 +42,10 @@ export function allTech(): TechIndexEntry[] {
 
 export function articlesByTech(slug: string): Article[] {
   return filterByTech(ALL_ARTICLES, slug);
+}
+
+export function aiTrainingGroups(): AiTrainingGroup[] {
+  return groupByAiTraining(ALL_ARTICLES);
 }
 
 export function ogCardFor(slug: string): OgCard | undefined {

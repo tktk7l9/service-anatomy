@@ -110,6 +110,14 @@ sources:
   - label: "Google公式ヘルプ: Gemini アプリのプライバシー ハブ（2026-12-14版）"
     url: "https://support.google.com/gemini/answer/13594961?hl=en"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "個人のアカウント（18歳以上）"
+      use: on
+  note: "「Gemini History」の中で、履歴を残す設定とは別に、学習に使う設定をオフにできる。音声やGemini Liveの動画、画面の共有は、自分で選んだときだけ使われる。"
+  sourceUrls:
+    - "https://9to5google.com/2026/11/24/gemini-history-ai-training/"
+    - "https://support.google.com/gemini/answer/13594961?hl=en"
 ---
 
 ## サービス解説

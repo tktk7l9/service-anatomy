@@ -148,6 +148,21 @@ sources:
   - label: "Venpo: Replit dropped its no-training promise for Pro customers (2026-09-09)"
     url: "https://venpo.com/blog/replit-dropped-its-no-training-promise-for-pro-customers"
     accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: how to stop Replit training on your data (checked 2026-12-13)"
+    url: "https://isittrainingonme.com/app/replit/opt-out/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Starter, Core"
+      use: always
+    - name: "Pro"
+      use: on
+    - name: "Enterprise"
+      use: none
+  note: "Pro users can turn off \"Model Improvement,\" which covers later content. Starter and Core have no switch; declining means moving up to Pro."
+  sourceUrls:
+    - "https://docs.replit.com/legal-and-security-info/model-improvement"
+    - "https://isittrainingonme.com/app/replit/opt-out/"
 ---
 
 Before Replit became an AI company, it spent nine years as a company that made a development environment running in the browser. The asset from those nine years — a way to write, run, and publish code inside the cloud without depending on anyone's own computer — suddenly mattered once AI agents started building entire apps. Replit already owned both a place where an agent could work freely and a way to roll back when it failed.
@@ -177,7 +192,7 @@ Replit's strength had been keeping everything inside its own cloud. Buying an ag
 :::
 
 :::fact
-Whether your code and prompts are used to train AI depends on the plan. According to the official docs (checked December 22, 2026), Replit uses users' prompts, instructions and generated responses to develop its models and AI features, and Pro users can exclude later content by turning off "Model Improvement" in the settings. Enterprise content is not used for training. According to Venpo, which tracks changes in vendor contracts, Pro customers used to have a contract that promised no training; in early September 2026 the Pro and Enterprise agreements were split, and the promise is gone from Pro.
+Whether your code and prompts are used to train AI depends on the plan. According to the official docs (checked December 22, 2026), Replit uses users' prompts, instructions and generated responses to develop its models and AI features, and Pro users can exclude later content by turning off "Model Improvement" in the settings. Enterprise content is not used for training. According to Is It Training on Me? (checked December 13, 2026), Starter and Core have no switch, and declining means moving up to Pro. According to Venpo, which tracks changes in vendor contracts, Pro customers used to have a contract that promised no training; in early September 2026 the Pro and Enterprise agreements were split, and the promise is gone from Pro.
 :::
 
 :::pull

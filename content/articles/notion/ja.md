@@ -99,6 +99,13 @@ sources:
   - label: "Notion公式ヘルプ: Notion AI security & privacy practices"
     url: "https://www.notion.com/help/notion-ai-security-practices"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "すべてのプラン"
+      use: off
+  note: "初期設定では、NotionもAIの提供元も顧客のデータを学習に使わない。AIの提供元に内容が残る期間は、Free・Plus・Businessが30日以内、Enterpriseは大半のモデルで残らない。"
+  sourceUrls:
+    - "https://www.notion.com/help/notion-ai-security-practices"
 ---
 
 ノート、Wiki、タスク管理、データベース。普通は別々のアプリになる機能を、Notionはたった1つの抽象——ブロック——で全部表現するという賭けに出た。この賭けはプロダクトの柔軟性として実を結んだ一方、エンジニアリングには「全ユーザーの全コンテンツが1種類の巨大なテーブルに集まる」という重い代償を課した。ローカルファイルに賭けた[Obsidian](/ja/articles/obsidian)とは正反対の道を選んだ、クラウド側の代表を解剖する。

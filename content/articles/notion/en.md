@@ -99,6 +99,13 @@ sources:
   - label: "Notion Help Center: Notion AI security & privacy practices"
     url: "https://www.notion.com/help/notion-ai-security-practices"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "All plans"
+      use: off
+  note: "By default neither Notion nor its AI providers train on customer data. Providers keep content for up to 30 days on Free, Plus and Business, and for most models not at all on Enterprise."
+  sourceUrls:
+    - "https://www.notion.com/help/notion-ai-security-practices"
 ---
 
 Notes, wikis, task boards, databases — features that normally become separate apps. Notion bet on expressing all of them with a single abstraction: the block. The bet paid off as product flexibility, but it charged engineering a heavy price — every user's every piece of content converges into one colossal table. Here we dissect the flagship of the cloud-side approach, the exact opposite of the local-file bet made by [Obsidian](/en/articles/obsidian).

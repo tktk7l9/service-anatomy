@@ -80,6 +80,17 @@ sources:
   - label: "Vercel公式変更履歴: 利用規約の更新（AIの学習への利用、2026-03-17）"
     url: "https://vercel.com/changelog/updates-to-terms-of-service-march-2026"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Hobby・Proの試用"
+      use: on
+    - name: "Pro"
+      use: off
+    - name: "Enterprise"
+      use: none
+  note: "チーム設定のData Preferencesか、プロジェクトごとの設定でオフにできる。すでに共有された分は取り消せない。"
+  sourceUrls:
+    - "https://vercel.com/changelog/updates-to-terms-of-service-march-2026"
 ---
 
 ## サービス解説

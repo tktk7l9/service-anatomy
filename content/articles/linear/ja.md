@@ -96,6 +96,13 @@ sources:
   - label: "Linear公式: AI Services Addendum（2026-11-13発効）"
     url: "https://linear.app/legal/ai-addendum"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "すべてのプラン"
+      use: none
+  note: "契約で約束しているため、利用者が触る設定はない。モデルの提供元による学習も契約で禁じている。"
+  sourceUrls:
+    - "https://linear.app/legal/ai-addendum"
 ---
 
 JiraやAsanaを開くとき、人は無意識にワンテンポ待つ癖がついている。Linearはその「待ち」を敵と定めた。2019年に生まれたこの課題管理ツールは、速さを機能ではなく建築で実現し、OpenAIを含む4万社超に浸透した。ローカルファーストの思想を[Obsidian](/ja/articles/obsidian)がノートで実践したなら、LinearはチームのSaaSで実践した例だ。

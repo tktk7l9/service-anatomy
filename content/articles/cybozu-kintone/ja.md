@@ -98,6 +98,13 @@ sources:
   - label: "kintone公式ヘルプ: AI機能のセキュリティとプライバシー"
     url: "https://jp.kintone.help/k/en/ai/ai_security"
     accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "kintone AI"
+      use: none
+  note: "入力されたデータを、モデルの学習の目的で保存したり使ったりしないと公式ヘルプに書いている。"
+  sourceUrls:
+    - "https://jp.kintone.help/k/en/ai/ai_security"
 ---
 
 ## サービス解説
