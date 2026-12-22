@@ -11,6 +11,9 @@ import { getDictionary } from "@/i18n/dictionaries";
 // force-static is required. Since Next 15, GET route handlers are dynamic by default, so
 // just removing force-dynamic leaves it as ƒ (confirmed in the build table).
 export const dynamic = "force-static";
+// Without this an unknown locale (/xx/rss.xml) is rendered on request, which the production Worker
+// cannot do (scripts/check-static-routes.mjs).
+export const dynamicParams = false;
 
 // A route handler does not inherit generateStaticParams from the [locale] layout. Without this,
 // the build table showed "○ /[locale]/rss.xml" with no /ja or /en paths: the feed was rendered on
