@@ -5,8 +5,8 @@ lead: "TikTokとCapCutは、同じ会社が作った2つのアプリだ。それ
 slugA: "tiktok"
 slugB: "capcut"
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-21"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 sources:
   - label: "ByteDance公式: 会社概要（TikTok・CapCut・TikTok Shopを含むプロダクト一覧）"
     url: "https://www.bytedance.com/en/"
@@ -26,6 +26,18 @@ sources:
   - label: "TikTok USDS Joint Venture公式サイト: 会社案内（すべてのアプリケーションがOracleの環境内で動くという説明）"
     url: "https://usdsjv.tiktok.com/about"
     accessedAt: "2026-09-28"
+  - label: "CapCut公式ニュースルーム: CapCut World LA（2026-10-26・利用者7億人超・ChatGPTプラグインの予告）"
+    url: "https://www.capcut.com/newsroom/capcut-world-la"
+    accessedAt: "2026-12-22"
+  - label: "報道 South China Morning Post: CapCutのChatGPTプラグイン公開（2026-12-01）"
+    url: "https://www.scmp.com/tech/article/3376451/bytedances-capcut-lands-chatgpt-chinese-ai-firms-press-advantage-video"
+    accessedAt: "2026-12-22"
+  - label: "South China Morning Post: 下院の中国特別委員会での質疑（2026-12-16）"
+    url: "https://www.scmp.com/news/us/article/3378230/us-lawmakers-question-tiktoks-independence-chinas-bytedance"
+    accessedAt: "2026-12-22"
+  - label: "CBS News: 合弁会社の取引をめぐる提訴（2026-03-05）"
+    url: "https://www.cbsnews.com/news/tiktok-ban-law-lawsuit-trump-administration"
+    accessedAt: "2026-12-22"
 ---
 
 [TikTok](/ja/articles/tiktok)と[CapCut](/ja/articles/capcut)は、これまでの比較解剖のようなライバル同士ではない。同じByteDanceが作った2つのアプリだ。それなのに初版の時点では、機械比較したtechStackの重なりはゼロだった。いまは米国の合弁会社とOracleのクラウドの2件が共有として出るが、2社が最も確実に共有しているはずの「親会社」の名前自体は、今も機械には見えていない。
@@ -53,7 +65,7 @@ sources:
 同じByteDance傘下でありながら、TikTokとCapCutが選んだ成長戦略は正反対だ。
 
 :::fact
-[TikTok](/ja/articles/tiktok)の記事によれば、2026年1月22日に米国事業だけを運営する新会社「TikTok USDS Joint Venture LLC」が稼働を始めた。出資比率はOracle・MGX Fund Management・Silver Lakeがそれぞれ15%、ByteDanceは19.9%に縮小しつつ、同じFor Youフィード・同じUIという製品の連続性は維持されている。一方[CapCut](/ja/articles/capcut)の記事によれば、CapCutで作った動画の書き出し先はTikTokに限定されず、Instagram ReelsやYouTube Shortsなど、どのプラットフォーム向けにも自由に使える設計になっている。
+[TikTok](/ja/articles/tiktok)の記事によれば、2026年1月22日に米国事業だけを運営する新会社「TikTok USDS Joint Venture LLC」が稼働を始めた。出資比率はOracle・MGX Fund Management・Silver Lakeがそれぞれ15%、ByteDanceは19.9%に縮小しつつ、同じFor Youフィード・同じUIという製品の連続性は維持されている。一方[CapCut](/ja/articles/capcut)の記事によれば、CapCutで作った動画の書き出し先はTikTokに限定されず、Instagram ReelsやYouTube Shortsなど、どのプラットフォーム向けにも自由に使える設計になっている。規模も一方に偏ってはいない。CapCut公式ニュースルーム（2026年10月26日）は利用者を7億人超とし、同年11月末にはChatGPTの中から動画を作れるプラグインを公開したと報じられた（South China Morning Post）。
 :::
 
 TikTokは、配信網という最も価値の高い資産を守るために、出資比率を大きく譲ってでも米国事業を存続させる道を選んだ。CapCutは逆に、自社の編集ツールが競合の配信網を太らせる可能性を許容してでも、ツールとしての普及そのものを優先している。
@@ -70,8 +82,12 @@ TikTokは、配信網という最も価値の高い資産を守るために、�
 [CapCut](/ja/articles/capcut)の記事によれば、2025年1月、米国の外国敵対者管理アプリ法（Foreign Adversary Controlled Applications Act）に基づき、CapCutはTikTokと同時に一時的なサービス停止措置を受けた。両アプリとも同月中に復旧している。[TikTok](/ja/articles/tiktok)の記事によれば、TikTokはその後2026年1月に米国事業専用の合弁会社という形で恒久的な対応を取った。TikTok公式ニュースルームの発表によれば、この合弁会社が提供する保護措置は、米国のCapCutとLemon8なども対象に含む。CapCut単独の合弁会社は作られていない。
 :::
 
+:::fact
+この枠組みで十分かどうかは、まだ決着していない。2026年12月15日の米下院の中国特別委員会では、合弁会社がアルゴリズムや広告、商取引の基盤をByteDanceに頼り続けている点を、超党派の議員が問いただした（South China Morning Post）。取引が法律を満たさないとする訴えも、同年3月に連邦控訴裁判所に起こされている（CBS News）。
+:::
+
 :::guess
-2つのアプリが同時に停止措置を受けたという事実は、ByteDanceという資本構造そのものが規制リスクの単位になっていることを示している。TikTokは配信網という守るべき資産の大きさゆえに、恒久的な組織再編という重い対応を取ったとみられる。CapCutは自前の再編をせず、TikTokのために作られた枠組みの保護措置に相乗りする形を取ったと考えられる。編集ツールという性質上、CapCutの資産価値はTikTokほど「米国内での運営継続」に依存していない——最悪の場合、他社の配信網向けに動画を作るツールとしてであれば生き残れるという、無料配布戦略が図らずも規制リスクへの耐性にもなっている可能性がある。
+2つのアプリが同時に停止措置を受けたという事実は、ByteDanceという資本構造そのものが規制リスクの単位になっていることを示している。TikTokは配信網という守るべき資産の大きさゆえに、恒久的な組織再編という重い対応を取ったとみられる。CapCutは自前の再編をせず、TikTokのために作られた枠組みの保護措置に相乗りする形を取ったと考えられる。編集ツールという性質上、CapCutの資産価値はTikTokほど「米国内での運営継続」に依存していない——最悪の場合、他社の配信網向けに動画を作るツールとしてであれば生き残れるという、無料配布戦略が図らずも規制リスクへの耐性にもなっている可能性がある。もっとも、相乗りには裏側もある。TikTokの枠組みが議会や裁判所に否定されれば、CapCutもその影響を受けるとみられる。
 :::
 
 訂正（2026年9月28日）。初版では、CapCutについて同種の対応は確認できず、TikTokほどの対応は及んでいないと書いていた。これは誤りだった。TikTok公式ニュースルームの2026年1月の発表は、合弁会社の保護措置が米国のCapCutとLemon8も対象に含むと明記している。CapCut単独の合弁会社が無いという点は変わらない。

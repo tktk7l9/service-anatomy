@@ -5,8 +5,8 @@ lead: "TikTok and CapCut are two apps made by the same company. Yet when first p
 slugA: "tiktok"
 slugB: "capcut"
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-21"
-lastVerified: "2026-09-28"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 sources:
   - label: "ByteDance official: company overview (product lineup including TikTok, CapCut, TikTok Shop)"
     url: "https://www.bytedance.com/en/"
@@ -26,6 +26,18 @@ sources:
   - label: "TikTok USDS Joint Venture official site: About (states all applications operate within Oracle's environment)"
     url: "https://usdsjv.tiktok.com/about"
     accessedAt: "2026-09-28"
+  - label: "CapCut official newsroom: CapCut World LA (2026-10-26, 700M+ users, ChatGPT plugin announced)"
+    url: "https://www.capcut.com/newsroom/capcut-world-la"
+    accessedAt: "2026-12-22"
+  - label: "South China Morning Post: CapCut's ChatGPT plugin goes live (2026-12-01)"
+    url: "https://www.scmp.com/tech/article/3376451/bytedances-capcut-lands-chatgpt-chinese-ai-firms-press-advantage-video"
+    accessedAt: "2026-12-22"
+  - label: "South China Morning Post: questioning at the House Select Committee on China (2026-12-16)"
+    url: "https://www.scmp.com/news/us/article/3378230/us-lawmakers-question-tiktoks-independence-chinas-bytedance"
+    accessedAt: "2026-12-22"
+  - label: "CBS News: lawsuit over the joint venture deal (2026-03-05)"
+    url: "https://www.cbsnews.com/news/tiktok-ban-law-lawsuit-trump-administration"
+    accessedAt: "2026-12-22"
 ---
 
 [TikTok](/en/articles/tiktok) and [CapCut](/en/articles/capcut) aren't rivals the way every previous pair in this corpus has been. They're two apps built by the same company, ByteDance. Yet when first published, a mechanical comparison of their techStacks found zero overlap. It now shows two shared items, the US joint venture and Oracle's cloud, but the name of the parent company they most obviously share still doesn't register.
@@ -53,7 +65,7 @@ Correction (September 28, 2026). The first version said a mechanical comparison 
 Despite sharing the same ByteDance parent, TikTok and CapCut chose opposite growth strategies.
 
 :::fact
-Per the [TikTok](/en/articles/tiktok) dissection, a new company dedicated to the US business, "TikTok USDS Joint Venture LLC," began operating on January 22, 2026. Ownership splits Oracle, MGX Fund Management, and Silver Lake at 15% each, with ByteDance's stake reduced to 19.9%, while product continuity — the same For You feed, the same UI — is preserved. Per the [CapCut](/en/articles/capcut) dissection, videos exported from CapCut aren't restricted to TikTok — the app is designed to be used freely for any destination platform, including Instagram Reels and YouTube Shorts.
+Per the [TikTok](/en/articles/tiktok) dissection, a new company dedicated to the US business, "TikTok USDS Joint Venture LLC," began operating on January 22, 2026. Ownership splits Oracle, MGX Fund Management, and Silver Lake at 15% each, with ByteDance's stake reduced to 19.9%, while product continuity — the same For You feed, the same UI — is preserved. Per the [CapCut](/en/articles/capcut) dissection, videos exported from CapCut aren't restricted to TikTok — the app is designed to be used freely for any destination platform, including Instagram Reels and YouTube Shorts. Nor is scale one-sided: CapCut's official newsroom (October 26, 2026) puts its users at more than 700 million, and at the end of November it was reported to have released a plugin for making videos inside ChatGPT (South China Morning Post).
 :::
 
 TikTok chose to preserve its US business, even at the cost of giving up a large share of ownership control, to protect the most valuable asset it has: its distribution network. CapCut chose the opposite — prioritizing the spread of the editing tool itself, even at the risk of strengthening a rival's own distribution network.
@@ -70,8 +82,12 @@ Strategies may run in opposite directions, but regulatory exposure is inescapabl
 Per the [CapCut](/en/articles/capcut) dissection, in January 2025 CapCut was temporarily suspended in the US alongside TikTok under the Foreign Adversary Controlled Applications Act. Both apps were restored within the same month. Per the [TikTok](/en/articles/tiktok) dissection, TikTok later took a permanent structural step — the US-dedicated joint venture, established January 2026. Per TikTok's official newsroom announcement, the safeguards this joint venture provides also cover CapCut and Lemon8 in the US. No separate joint venture was created for CapCut alone.
 :::
 
+:::fact
+Whether that framework is enough is not settled. At the US House Select Committee on China on December 15, 2026, lawmakers from both parties pressed the joint venture on its continued reliance on ByteDance for the algorithm, advertising, and commerce platform (South China Morning Post). A lawsuit arguing that the deal does not satisfy the law was filed in a federal appeals court in March (CBS News).
+:::
+
 :::guess
-That both apps were suspended at the same time shows that ByteDance's ownership structure itself functions as the unit of regulatory risk. TikTok's response — a permanent organizational restructuring — plausibly reflects the sheer size of the asset it had to protect: the distribution network. CapCut didn't restructure on its own; it appears to ride on the safeguards of a framework built for TikTok. As an editing tool, its asset value likely doesn't depend on continued US operation the way TikTok's does — in the worst case, it could survive as a tool for making videos destined for other platforms' feeds. The free-distribution strategy may, without being designed for this purpose, also function as resilience against regulatory risk.
+That both apps were suspended at the same time shows that ByteDance's ownership structure itself functions as the unit of regulatory risk. TikTok's response — a permanent organizational restructuring — plausibly reflects the sheer size of the asset it had to protect: the distribution network. CapCut didn't restructure on its own; it appears to ride on the safeguards of a framework built for TikTok. As an editing tool, its asset value likely doesn't depend on continued US operation the way TikTok's does — in the worst case, it could survive as a tool for making videos destined for other platforms' feeds. The free-distribution strategy may, without being designed for this purpose, also function as resilience against regulatory risk. Riding along has a downside, though: if Congress or the courts reject TikTok's framework, CapCut would likely be affected too.
 :::
 
 Correction (September 28, 2026). The first version said we found no comparable response for CapCut and that it hadn't faced a response on TikTok's scale. That was wrong. TikTok's official newsroom announcement from January 2026 states that the joint venture's safeguards also cover CapCut and Lemon8 in the US. It remains true that no joint venture exists for CapCut alone.
