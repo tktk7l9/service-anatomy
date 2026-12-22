@@ -1,13 +1,13 @@
 ---
 service: "Meta AI"
 title: "AIは無料、設備投資は年1,300億ドル超 — Meta AIとMuseは何で回収するのか"
-description: "Metaの公式サイト ai.meta.com が掲げる「Meta AI」と新エージェント「Muse」を解剖する。無料のアシスタント、Apache 2.0で配るMuse Glimmer、100万トークン0.07ドルからのMeta Model API、月額239円からのMeta One。売上の約98%が広告の会社が、年1,300〜1,450億ドルの設備投資をどう回収しようとしているのかを、決算資料と公式発表だけから読む。"
-lead: "Metaは対話AI「Meta AI」を無料で配り、30Bパラメータのモデル「Muse Glimmer」の重みをApache 2.0で公開している。その一方で、2026年の設備投資見通しは1,300〜1,450億ドル。2026年4〜6月期の売上608億ドルのうち、広告は593.6億ドルだ。AIそのものにはほとんど値札を付けない会社が、どこで回収するつもりなのか。2026年9月に出そろった「Muse」「Meta One」「Meta Enterprise Platform」という3つの発表と、SECへの提出書類から設計を読み解く。"
+description: "Metaの公式サイト ai.meta.com が掲げる「Meta AI」と新エージェント「Muse」を解剖する。無料のアシスタント、Apache 2.0で配るMuse Glimmer、100万トークン0.07ドルからのMeta Model API、月額239円からのMeta One。売上の約98%が広告の会社が、年1,350〜1,450億ドルの設備投資をどう回収しようとしているのかを、決算資料と公式発表だけから読む。"
+lead: "Metaは対話AI「Meta AI」を無料で配り、30Bパラメータのモデル「Muse Glimmer」の重みをApache 2.0で公開している。その一方で、2026年の設備投資見通しは1,350〜1,450億ドル。2026年7〜9月期の売上646億ドルのうち、広告は630.6億ドルだ。AIそのものにはほとんど値札を付けない会社が、どこで回収するつもりなのか。2026年9月に出そろった「Muse」「Meta One」「Meta Enterprise Platform」という3つの発表と、SECへの提出書類から設計を読み解く。"
 category: ai-tool
 tags: [ai-assistant, ai-agent, llm, open-source, advertising]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://ai.meta.com/"
 vendor: "Meta Platforms, Inc."
 origin: "US"
@@ -83,7 +83,7 @@ sources:
     accessedAt: "2026-10-01"
   - label: "Meta Model API ドキュメント: Pricing and rate limits（標準モードの単価、コントリビューターモードの終了）"
     url: "https://dev.meta.ai/docs/pricing-rate-limits"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-22"
   - label: "Meta開発者サイト: Muse Code 製品ページ（月5／15／50ドルのプラン）"
     url: "https://dev.meta.ai/products/muse-code"
     accessedAt: "2026-10-01"
@@ -93,7 +93,7 @@ sources:
   - label: "Meta Newsroom: Introducing Muse（2026-09-08・Muse Secure VM・広告システムとデータを共有しない旨）"
     url: "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
     accessedAt: "2026-10-02"
-  - label: "Meta Newsroom 日本版: Muse登場（2026-09-09・日本での提供は現時点で未定）"
+  - label: "Meta Newsroom 日本版: Muse登場（2026-09-09・発表時点では日本での提供は未定）"
     url: "https://about.fb.com/ja/news/2026/09/introducing-muse-personal-ai-agent/"
     accessedAt: "2026-10-01"
   - label: "Meta Newsroom: Muse for Small Business（2026-09-29・米国とカナダで提供）"
@@ -134,7 +134,7 @@ sources:
     accessedAt: "2026-11-03"
   - label: "Meta IR: Meta Reports Third Quarter 2026 Results（2026-10-21）"
     url: "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-22"
   - label: "ClickOrlando: Meta Q3 revenue tops estimates and Zuckerberg says Muse accounts have topped 10 million（2026-10-21）"
     url: "https://www.clickorlando.com/business/2026/10/21/meta-q3-revenue-tops-estimates-and-zuckerberg-says-muse-accounts-have-topped-10-million/"
     accessedAt: "2026-12-21"
@@ -144,6 +144,24 @@ sources:
   - label: "Hugging Face: Muse-Spark-Open-816B-A42B（2026-10-15・Muse Model License・総816B／アクティブ42B）"
     url: "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B"
     accessedAt: "2026-12-21"
+  - label: "Meta Newsroom 日本版: Museを日本で提供開始（2026-10-23・iOS／Android／muse.ai・国内サービスとの連携）"
+    url: "https://about.fb.com/ja/news/2026/10/muse-personal-ai-agent/"
+    accessedAt: "2026-12-22"
+  - label: "Meta Newsroom: MuseをEUで提供開始（2026-12-07・18歳以上・広告システムとデータを共有しない旨）"
+    url: "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+    accessedAt: "2026-12-22"
+  - label: "Meta Newsroom: Muse Charm（2026-12-03・299ドル・米国のみ）"
+    url: "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+    accessedAt: "2026-12-22"
+  - label: "PPC Land: Muse の国・地域別の提供開始日（米国・カナダ・オーストラリア・英国・EU）"
+    url: "https://ppc.land/metas-muse-reaches-the-eu-with-no-named-partners-after-15-in-the-uk/"
+    accessedAt: "2026-12-22"
+  - label: "Uravation: Museの料金プラン（公式ヘルプの記載を2026-12-08に確認した記事）"
+    url: "https://uravation.com/media/meta-muse-pricing-2026-11/"
+    accessedAt: "2026-12-22"
+  - label: "Let's Data Science: AIグラスでのMuseベータ版（2026-12-16・米国）"
+    url: "https://letsdatascience.com/news/meta-rolls-out-muse-beta-on-its-ai-glasses-dbcaa6df"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -157,7 +175,7 @@ ai.meta.com は、MetaがAIの製品・モデル・研究をまとめて見せ�
 :::
 
 :::fact
-日本での提供状況は製品ごとに違う。Meta日本版ニュースルームによれば、Meta AIは2025年11月から日本で段階的に提供が始まっている。一方、エージェントのMuseについて、日本版の発表記事は「日本での提供については現時点で未定」と明記している。本記事はMuseを実際には操作しておらず、Museに関する記述はすべて公式ページと発表文に基づく。
+日本での提供状況は製品ごとに違う。Meta日本版ニュースルームによれば、Meta AIは2025年11月から日本で段階的に提供が始まっている。エージェントのMuseは、9月の発表時点では日本での提供が未定とされていたが、2026年10月23日に日本でも提供が始まった。iOS・Androidのアプリとmuse.aiで使え、多くの基本機能は無料だ。発表文は連携先としてGmail、Googleカレンダー、Instagram、Stripe、Shopify、Trip.comなどを挙げ、国内のサービスではメルカリ、マネーフォワード ME、チケットぴあとの連携を進めているとしている。本記事はMuseを実際には操作しておらず、Museに関する記述はすべて公式ページと発表文に基づく。
 :::
 
 :::pull
@@ -174,7 +192,7 @@ ai.meta.com は、MetaがAIの製品・モデル・研究をまとめて見せ�
 - **エージェントはメッセージの形で話す**。MuseはMuseアプリ、muse.ai、またはWhatsAppの中で、人にメッセージを送るのと同じ形で指示する。Metaは「学習コストがない」ことを設計の中心に置いている。
 - **承認と監査を前面に出す**。メールの送信や購入などの前にはMuseが確認を求め、許可は「今回だけ」「常に許可」「拒否」から選べる。Museが行ったことと、これから行う予定のことは監査履歴として見られると説明されている。
 - **入口の名前とドメインは多い**。ai.meta.com（紹介）、meta.ai（アシスタント）、muse.ai（エージェント）、dev.meta.ai（開発者）、research.meta.ai（研究）と役割ごとにドメインが分かれ、llama.com は開発者サイトへ転送される。初めての人は、Meta AIとMuseのどちらが自分の用途かをまず見分ける必要がある。
-- **地域差が大きい**。Museの提供は米国とカナダにとどまり、Meta AIの新機能も「一部の市場から順次」と告知されている。日本の利用者が今日触れられるのは、Meta AIのほうだ。
+- **地域差は縮まりつつある**。Museは9月8日に米国、9月18日にカナダで始まり、10月23日に日本、11月にオーストラリアと英国、12月7日にEU（18歳以上）へ広がった。一方で、AIグラスで使えるベータ版や専用デバイスMuse Charmは米国だけで、Meta AIの新機能も「一部の市場から順次」と告知されることが多い。使える機能は国ごとに違う。
 
 :::guess
 アシスタントを既存アプリの中に置き、エージェントをWhatsAppの会話として成立させる設計は、単体アプリとしての完成度を競うより、すでにある配信面をそのまま使うことを優先した判断とみられる。決算資料によれば、Metaのアプリ群を毎日使う人は2026年6月平均で36.0億人。新しいアプリを入れてもらう必要がない、という一点が最大の武器になっていると考えられる。その代わりに、名前とドメインが増えたぶんの分かりにくさは、当面は利用者側が引き受ける構図だと推測される。
@@ -189,7 +207,7 @@ ai.meta.com は、MetaがAIの製品・モデル・研究をまとめて見せ�
 :::
 
 :::fact
-エージェントの実行環境も公表されている。Museは利用者ごとに専用の仮想マシン「Muse Secure VM」で動き、同じマシン上のSentinelエージェントが承認しない限り、Museの操作はインターネットに届かない。パスワードや支払い情報はMuseからは見えない保管領域に置かれる。決済はStripeのLinkが使い捨てのカード番号を発行する。Metaは年内に、利用者だけが鍵を持つ「Muse Confidential VM」を導入すると予告している。
+エージェントの実行環境も公表されている。Museは利用者ごとに専用の仮想マシン「Muse Secure VM」で動き、同じマシン上のSentinelエージェントが承認しない限り、Museの操作はインターネットに届かない。パスワードや支払い情報はMuseからは見えない保管領域に置かれる。決済はStripeのLinkが使い捨てのカード番号を発行する。Metaは年内に、利用者だけが鍵を持つ「Muse Confidential VM」を導入すると9月に予告したが、当サイトが2026年12月22日に確認した範囲では、提供開始の発表は見つからなかった。
 :::
 
 :::fact
@@ -209,7 +227,7 @@ ai.meta.com は、MetaがAIの製品・モデル・研究をまとめて見せ�
 :::
 
 :::fact
-続く第3四半期（7〜9月）の決算プレスリリース（2026-10-21）によれば、売上は646.0億ドル（前年同期比26%増）で、うち広告が630.6億ドル、その他の売上が11.0億ドル、Reality Labsが4.43億ドル。広告の表示回数は10%増、1件あたりの平均価格は14%増だった。設備投資は同四半期に349.1億ドルで、2026年通期の見通しは1,350〜1,450億ドルに狭められた。営業利益率は20%で、8月の州司法長官らとの和解に伴う98.9億ドルの費用を含む。2027年については、通期の売上見通しは出さず、コア事業とAIへの積極的な投資を続け、Reality Labsの損失を150億ドル前後に縮めるとしている。同日の報道によれば、ザッカーバーグ氏はアナリスト向けの説明で、8月に始まったMuseのアカウントが米国とカナダで1,000万を超え、その約25%が毎日使っていると述べ、計算コストの効率を今後1年で10倍超に高めて、収益が育てば利益を出せるようにする考えを示した。
+続く第3四半期（7〜9月）の決算プレスリリース（2026-10-21）によれば、売上は646.0億ドル（前年同期比26%増）で、うち広告が630.6億ドル、その他の売上が11.0億ドル、Reality Labsが4.43億ドル。広告の表示回数は10%増、1件あたりの平均価格は14%増だった。設備投資は同四半期に349.1億ドルで、2026年通期の見通しは1,350〜1,450億ドルに狭められた。営業利益率は20%で、8月の州司法長官らとの和解に伴う98.9億ドルの費用を含む。2027年については、通期の売上見通しは出さず、コア事業とAIへの積極的な投資を続け、Reality Labsの損失を150億ドル前後に縮めるとしている。同日の報道によれば、ザッカーバーグ氏はアナリスト向けの説明で、9月に始まったMuseのアカウントが米国とカナダで1,000万を超え、その約25%が毎日使っていると述べ、計算コストの効率を今後1年で10倍超に高めて、収益が育てば利益を出せるようにする考えを示した。
 :::
 
 :::fact
@@ -220,11 +238,11 @@ Form 10-Qは、AIへの投資目的を「製品全体で関連性の高いコン
 
 **1本目は広告そのもの**。10-Qが投資目的の最初に挙げるのは推薦と広告ツールで、これは新しい課金ではなく既存事業の効率を上げる使い道だ。四半期で593億ドルを稼ぐ事業が相手なので、数%の改善でも金額は大きい。
 
-**2本目は利用上限つきのサブスクリプション**。9月15日に発表されたMeta Oneは、公式発表によれば「アプリとMeta AIの中核体験は無料のまま」で、計算資源を多く使うAI機能の利用枠を広げる有料プランだ。日本では単体プランが月額239円から、個人向けバンドルのCoreが月額949円、Premiumが月額2,900円、事業者向けのEssentialが月額2,000円から（いずれも税込）。Metaは発表時点で1,500万件の登録とトライアルがあるとしている。Museも「ほとんどの用途は無料」で、上限に達した人向けに有料プランがあると説明されているが、価格は公開ページでは確認できなかった。
+**2本目は利用上限つきのサブスクリプション**。9月15日に発表されたMeta Oneは、公式発表によれば「アプリとMeta AIの中核体験は無料のまま」で、計算資源を多く使うAI機能の利用枠を広げる有料プランだ。日本では単体プランが月額239円から、個人向けバンドルのCoreが月額949円、Premiumが月額2,900円、事業者向けのEssentialが月額2,000円から（いずれも税込）。Metaは発表時点で1,500万件の登録とトライアルがあるとしている。Museも「ほとんどの用途は無料」で、上限に達した人向けに有料プランがある。価格は、公式ヘルプを12月8日に確認したUravationの記事によれば、Powerが月20ドル（週5億Museトークン）、Maximumが月100ドル（週30億Museトークン）で、日本語のヘルプにも円の価格は載っていない。公式ヘルプの本文は本記事の環境から読めなかったため、ここでは二次情報として示す。
 
 **3本目は開発者と企業**。Meta Model APIの標準モードは、入力・出力100万トークンあたり、Muse Wonderが4ドル・20ドル、Muse Sparkが1.25ドル・4.25ドル、軽量のMuse Ember 1.1が0.07ドル・0.35ドルだ。プロンプトと応答をMetaの将来のモデル学習に使うことを許可する代わりに入力0.10ドル・出力0.20ドルで使えた「コントリビューター」モードのMuse Sparkは、料金ページによれば2026年12月16日にModel APIとMuse Codeの従量課金から外され、いまは呼び出すと失敗する。ターミナル用のコーディングエージェントMuse Codeは月5／15／50ドルの3プランだ。9月28日には「事業の次の大きな柱」としてMeta Enterprise Platformの立ち上げが発表され、Museエージェント、Meta Business Agent、API、Muse Codeを企業向けに提供するとしている。
 
-**4本目は事業者向けエージェントとデバイス**。Meta Business Agentは発表時点で100万を超える事業者がWhatsAppとMessengerで使っているとされ、当初は無料、今後は有料サブスクリプションで提供すると告知されている。Museに自社サービスをつなぐコネクタには、Shopifyのカタログや小売各社、Shop Pay、PayPalが並ぶ。Connect 2026では、MuseをAIグラスに載せる計画と、専用デバイス「Muse Charm」が予告された。
+**4本目は事業者向けエージェントとデバイス**。Meta Business Agentは発表時点で100万を超える事業者がWhatsAppとMessengerで使っているとされ、当初は無料、今後は有料サブスクリプションで提供すると告知されている。Museに自社サービスをつなぐコネクタには、Shopifyのカタログや小売各社、Shop Pay、PayPalが並ぶ。Connect 2026で予告されたデバイスへの展開も始まった。専用デバイス「Muse Charm」は12月3日に299ドルで、AIグラスで使えるMuseのベータ版は12月16日に、どちらも米国で提供が始まっている。Muse Charmの価格には12か月分の5G通信が含まれ、その後は有料の通信プランが必要になる。
 
 :::fact
 Muse発表記事は「Museは利用者の会話やVM内のデータを、Metaの広告システムと共有しない」と明記している。muse.ai のトップページにも同じ趣旨の記述がある。Museとのやりとりをモデル学習に使わせない設定も選べると説明されている。
@@ -239,9 +257,9 @@ Muse発表記事は「Museは利用者の会話やVM内のデータを、Metaの
 :::
 
 :::guess
-現時点の数字の大きさは非対称だ。サブスクリプションとWhatsAppの有料メッセージングを含む「その他の売上」は四半期10億ドルで、伸び率は高いが、同じ四半期の設備投資310.8億ドルとは桁が違う。したがって当面の回収は、新しい課金よりも広告事業の伸びに依存する構図だと考えられる。別の見方をすれば、広告という既存の収益源があるからこそ、新しい課金が育つまでの時間を自己資金で待てる、とも読める。Meta自身も10-Qのリスク要因で、投資が長期的に成功しなければ事業と業績が損なわれうると記している。
+現時点の数字の大きさは非対称だ。サブスクリプションとWhatsAppの有料メッセージングを含む「その他の売上」は第3四半期に11.0億ドルで、前年同期の6.9億ドルから約59%伸びたが、同じ四半期の設備投資349.1億ドルとは桁が違う。したがって当面の回収は、新しい課金よりも広告事業の伸びに依存する構図だと考えられる。別の見方をすれば、広告という既存の収益源があるからこそ、新しい課金が育つまでの時間を自己資金で待てる、とも読める。Meta自身も10-Qのリスク要因で、投資が長期的に成功しなければ事業と業績が損なわれうると記している。
 :::
 
-最後に、確認できなかったことを挙げておく。Museの有料プランの価格、Meta AIとMuseそれぞれの利用者数、Meta Model APIやMuse Codeの売上、AI向けに限った設備投資額は、今回参照した公開資料では開示されていなかった。決算説明会の発言録が載るIRサイトは本記事の環境から取得できなかったため、決算に関する記述はSEC提出のプレスリリースと10-Qに限っている。
+最後に、確認できなかったことを挙げておく。Meta AIの利用者数、米国とカナダ以外のMuseの利用者数、Meta Model APIやMuse Codeの売上、AI向けに限った設備投資額は、今回参照した公開資料では開示されていなかった。決算説明会の発言録は本記事の環境から取得できなかったため、決算に関する記述はプレスリリース、10-Q、報道に基づく。
 
 配るものは増え、値札の付く場所は絞られている。アシスタントは無料、小さなモデルはApache 2.0、主力モデルは従量課金、エージェントは使いすぎた分だけ課金。そして請求書の大半は、いまも広告が払っている。ai.meta.com が見せているのは、AIを売る会社というより、AIで既存の事業を太らせながら、次の柱を育てる時間を買っている会社の姿だ。
