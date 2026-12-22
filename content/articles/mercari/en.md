@@ -82,6 +82,9 @@ sources:
   - label: "Mercari: Possible leak through a subcontractor of a cloud service, final counts (2026-12-11, in Japanese)"
     url: "https://about.mercari.com/press/news/articles/20261211_incidentreport/"
     accessedAt: "2026-12-22"
+  - label: "Mercari Guide: fees (in Japanese)"
+    url: "https://help.jp.mercari.com/guide/articles/65/"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -150,6 +153,10 @@ What the two have in common is that the information sat outside the member datab
 ## Business model
 
 Mercari's core revenue is marketplace commission, with fintech revenue — Merpay payments, Mercard credit — stacking on top.
+
+:::fact
+According to the official guide, listing is free, and 10% of the selling price is taken as a fee when an item sells. Withdrawing sales to a bank account costs ¥200 each time, plus another ¥200 for a rush transfer. Buyers pay no fee with a credit card or their Merpay balance, and between ¥100 and ¥880, depending on the amount, at convenience stores, ATMs or through carrier billing.
+:::
 
 :::fact
 For the fiscal year ending June 2025, revenue of ¥192.6 billion produced core operating profit of ¥27.5 billion, up 46% from the prior year. On the base of ¥1,120.9 billion in GMV, Mercard exceeded five million cards issued, and from June 30, 2025 installment payments opened to purchases outside Mercari. For the fiscal year ending June 2026, revenue was ¥229.3 billion and core operating profit ¥44.2 billion; the Fintech receivables balance grew 44.4% to ¥358.1 billion, and US segment profit rose to about ¥1.7 billion.

@@ -86,6 +86,15 @@ sources:
   - label: "Kabutan News (Yahoo! Finance Japan): Cybozu ordinary profit up 12% for January–September, down 3% for July–September (2026-11-12, in Japanese)"
     url: "https://finance.yahoo.co.jp/news/detail/57d1013572a0fe6f4c138e8f5a6e4b76107dc436"
     accessedAt: "2026-12-22"
+  - label: "Kintone: pricing (Japan, in Japanese)"
+    url: "https://kintone.cybozu.co.jp/price/"
+    accessedAt: "2026-12-22"
+  - label: "Cybozu: cloud service price revision and the new Kintone Wide course (2024-05-30, in Japanese)"
+    url: "https://topics.cybozu.co.jp/news/2024/05/30-18782.html"
+    accessedAt: "2026-12-22"
+  - label: "Aurant Technologies: under 10 users, Kintone bills for 10 from November 2026 (in Japanese)"
+    url: "https://aurant-technologies.com/blog/kintone-minimum-10-users/"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -132,6 +141,25 @@ Staying on-premises through the cloud era appears to come down to SaaS cost stru
 ## Business model
 
 Cybozu's revenue is subscription-based, anchored by Kintone alongside Garoon, Office, and Mailwise, with partner-led distribution and an ecosystem driving expansion.
+
+In Japan, the price depends on the number of users and the course (official pricing page, checked 2026-12-22, excluding tax).
+
+| | Light | Standard | Wide |
+|---|---|---|---|
+| Per user per month | ¥1,000 | ¥1,800 | ¥3,000 |
+| Per user per year | ¥12,000 | ¥21,600 | ¥36,000 |
+| Minimum users | 10 | 10 | 1,000 |
+| Number of apps | 200 | 1,000 | 3,000 (negotiable) |
+| API for outside integrations | Not available | 10,000 calls per app per day | 100,000 calls per app per day (negotiable) |
+| AI credits | None | 500 per user | 1,000 per user |
+
+:::fact
+The current prices date from the revision of November 1, 2024. According to the official announcement, Light went from ¥780 to ¥1,000 a month and Standard from ¥1,500 to ¥1,800, and the minimum number of users rose from 5 to 10. According to an explanation by Aurant Technologies, companies with fewer than 10 users that were already on a monthly contract could keep their old number until the end of October 2026, and from November they were switched automatically to billing for 10. A company with five Standard users would go from ¥9,000 to ¥18,000 a month.
+:::
+
+:::guess
+Kintone used to be a tool a small team could start on as a trial. With a floor of 10 people, it appears to have moved toward being a tool used by whole departments or companies. For a company with five users, this amounts to a doubling of the price. Whether it stays probably depends on how many apps it has grown there, in other words on how much work it would be to move.
+:::
 
 :::fact
 Fiscal 2025 delivered ¥37.43 billion in revenue against ¥10.1 billion in operating profit — a 27% operating margin, roughly double the prior year. Kintone's customer mix is split nearly in thirds across small, mid-size, and large companies, and the earnings briefing highlighted accelerated development for large-scale, company-wide deployments.

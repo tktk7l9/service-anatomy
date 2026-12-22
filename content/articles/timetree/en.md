@@ -129,6 +129,9 @@ sources:
   - label: "Payment Navi: TimeTree launches the points service TimeTree Rewards (in Japanese)"
     url: "https://paymentnavi.com/paymentnews/187380.html"
     accessedAt: "2026-12-22"
+  - label: "TimeTree: possible leak through unauthorized access to an outside service used at work (2026-11-12, in Japanese)"
+    url: "https://timetreeapp.com/intl/ja/newsroom/2026-11-12/announce"
+    accessedAt: "2026-12-22"
 ---
 
 Almost all data in the world is a log of the past. Search history, purchase history, watch history — every one of them records something already finished, and companies pour machine learning over the pile in a desperate attempt to infer what comes next. Yet there is exactly one place where users write down the future by hand: a calendar. TimeTree spent ten years mining that single fact.
@@ -190,6 +193,10 @@ We observed the response headers ourselves on August 6, 2026 (unchanged on re-ob
 
 :::guess
 The striking part is the decision to rebuild before anything broke. At 13TB against a 128TB ceiling — nearly ten times the headroom remaining — the company committed to a migration lasting more than a year. Calendar data is never deleted: past events are kept, and future events pile up at 36 per second. For a service whose ledger only ever grows, the capacity ceiling is effectively the ceiling on the service's lifespan. Choosing Spanner's horizontal scale reads as an investment in not ending, rather than in any new feature. Shifting the center of gravity from an AWS-centric setup to Google Cloud also placed the analytics stack — BigQuery, Looker — in the same cloud as the application database. Given that analyzing event data is the core of the business, that consolidation was likely part of the point rather than a side effect.
+:::
+
+:::fact
+On November 12, 2026, TimeTree announced that a vendor behind [Notion](/en/articles/notion) AI, which it uses internally, had been accessed without authorization, and that some of what employees typed may have leaked. It may include the names and other details of 13 people who took part in surveys or interviews, 5 business contacts, and 81 employees and others. The company says this was not unauthorized access to its app or web service, and that users' accounts, schedules and passwords are not affected.
 :::
 
 ## Business Model
