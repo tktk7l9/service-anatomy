@@ -6,7 +6,7 @@ lead: "「Spotifyモデル」という組織論を知らないアジャイル実
 category: media
 tags: [music-streaming, cloud-migration, engineering-culture, subscription, audio]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://open.spotify.com/"
 vendor: "Spotify Technology S.A."
@@ -59,6 +59,9 @@ sources:
   - label: "Spotify公式エンジニアリングブログ: 2025年4月16日の障害のインシデント報告（2025-05-09・境界でEnvoy Proxyを使用）"
     url: "https://engineering.atspotify.com/2025/05/incident-report-spotify-outage-on-april-16-2025"
     accessedAt: "2026-09-28"
+  - label: "Music Business Worldwide: Spotify cuts around 400 jobs（2026-12-09）"
+    url: "https://www.musicbusinessworldwide.com/spotify-cuts-around-400-jobs-approximately-5-of-its-global-workforce/"
+    accessedAt: "2026-12-22"
 ---
 
 「スクワッド」「トライブ」「チャプター」「ギルド」——アジャイル業界でこの4つの単語を知らない人はいないだろう。「Spotifyモデル」として世界中の企業がコピーしようとした組織論だ。だが当のSpotifyは、この型を10年以上前に手放している。伝説の裏側で今も現役なのは、もっと地味で、もっと規模の大きい仕組みだった。
@@ -104,6 +107,10 @@ Spotifyの収益は、Premium会員のサブスクリプションが9割近く�
 
 :::fact
 株主向け資料によれば、2025年通期売上171.9億ユーロのうちPremium会員収益は153.5億ユーロ（89.3%）、広告収益を含むAd-Supported事業は残り約1割にとどまる。2025年末の有料会員は2億9,000万人、MAUは7億5,100万人。2026年第2四半期は売上47.77億ユーロのうちPremiumが43.31億ユーロ（90.7%）、Ad-Supportedが4.46億ユーロで、6月末の有料会員は3億人、MAUは7億7,700万人だった。2026年10月22日の第3四半期決算発表では、売上は50億ユーロ（前年同期比16%増、為替影響を除くと14%増）、売上総利益率は33.0%、営業利益は6.72億ユーロだった。
+:::
+
+:::fact
+好調な決算の約7週間後の2026年12月9日、Spotifyは約400人（全社員の約5%）の削減を社内に知らせた。Music Business Worldwideによれば、共同CEOのAlex Norström氏とGustav Söderström氏は従業員へのメモで、経営の体制を変えて仕事の進め方を簡素にし、主要な都市に人材を集めると説明した。オランダのオフィスの閉鎖と、ドイツの開発拠点の縮小を提案していて、2027年にはさらに約250人の職に影響する可能性がある（各国の従業員代表との協議を経て決まる）。第4四半期に4,000万〜4,500万ユーロの費用を見込む。9月末の正社員は7,284人だった。
 :::
 
 :::guess

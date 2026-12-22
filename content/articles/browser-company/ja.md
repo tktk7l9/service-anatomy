@@ -1,13 +1,13 @@
 ---
 service: "The Browser Company (Arc / Dia)"
-title: "愛されたブラウザの殺し方 — 使用率5.5%という現実がArcをDiaに変えるまで"
-description: "熱狂的ファンを持つブラウザArcを自ら凍結し、AIブラウザDiaへ全振りしたThe Browser Company。CEOが公開書簡で明かした「新しさの税金」と定量データ、そして6.1億ドルでのAtlassian買収までを、創業者本人の書簡と公式発表から解剖する。"
-lead: "看板機能のSpacesを日常的に使うユーザーは5.52%、Live Foldersは4.17%、Calendar Previewは0.4%——愛されたブラウザArcの実際の使用率を、CEO自身が公開書簡で晒した。愛と定着は別物だという決算書を公開し、プロダクトを自ら凍結してAIブラウザに賭け直した会社の意思決定を解剖する。"
+title: "愛されたブラウザの殺し方 — 使用率5.5%の凍結から1年半、Arcは2026年12月22日に動かなくなった"
+description: "熱狂的ファンを持つブラウザArcを自ら凍結し、AIブラウザDiaへ全振りしたThe Browser Company。CEOが公開書簡で明かした「新しさの税金」と定量データ、6.1億ドルでのAtlassian買収、そして保守を続けるという約束から1年半後の2026年12月22日の提供終了までを、創業者本人の書簡と公式発表、報道から解剖する。"
+lead: "看板機能のSpacesを日常的に使うユーザーは5.52%、Live Foldersは4.17%、Calendar Previewは0.4%——愛されたブラウザArcの実際の使用率を、CEO自身が公開書簡で晒した。愛と定着は別物だという決算書を公開し、プロダクトを自ら凍結してAIブラウザに賭け直した会社は、1年半後の2026年12月22日、そのArcを止めた。この意思決定を解剖する。"
 category: consumer-app
 tags: [browser, ai, chromium, swift, acquisition]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://thebrowser.company/"
 vendor: "The Browser Company of New York"
 origin: "US"
@@ -17,7 +17,7 @@ techStack:
   - layer: "ブラウザエンジン"
     name: "Chromium"
     confidence: confirmed
-    evidence: "CEOの公開書簡（2025-05-26）に、Arcの保守はChromiumの定期更新とセキュリティ修正として継続すると明記。ArcもDiaもChromiumベース"
+    evidence: "CEOの公開書簡（2025-05-26）に、Arcの保守をChromiumの定期更新とセキュリティ修正として続けると明記（Arcは2026年12月22日に終了）。ArcもDiaもChromiumベース"
     evidenceUrl: "https://browsercompany.substack.com/p/letter-to-arc-members-2025"
   - layer: "内製ブラウザ開発基盤"
     name: "ADK (Arc Development Kit)"
@@ -56,14 +56,27 @@ sources:
   - label: "Dia公式: リリースノート（Windows版v1.0・最新版）"
     url: "https://www.diabrowser.com/changelog"
     accessedAt: "2026-12-21"
+  - label: "The Next Web: Arc browser shuts down today as its maker cites security in the age of AI（2026-12-22）"
+    url: "https://thenextweb.com/news/arc-browser-shut-down-browser-company-dia-data-deleted"
+    accessedAt: "2026-12-22"
+  - label: "CyberInsider: Arc browser to stop working on December 22 as team shifts to Dia（終了までの日程と移行の手順）"
+    url: "https://cyberinsider.com/arc-browser-to-stop-working-on-december-22-as-team-shifts-to-dia/"
+    accessedAt: "2026-12-22"
+  - label: "Every: Vibe Check: Dia Makes a Better Browser Than an AI Assistant（2026-12-15・Diaの新機能と料金）"
+    url: "https://every.to/vibe-check/vibe-check-dia-update"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
 
-The Browser Company of New Yorkは、ブラウザを作るスタートアップだ。2023年7月に待機リストを撤廃して一般公開したArcは、サイドバー中心のタブ管理やSpaces（作業空間の切り替え）といった大胆な再設計で熱狂的な支持者を獲得した。だが2025年5月、同社はArcの新機能開発を止め、AIブラウザDiaへ軸足を移すことを発表。同年9月にはAtlassianによる買収が発表され、10月21日に完了した。
+The Browser Company of New Yorkは、ブラウザを作るスタートアップだ。2023年7月に待機リストを撤廃して一般公開したArcは、サイドバー中心のタブ管理やSpaces（作業空間の切り替え）といった大胆な再設計で熱狂的な支持者を獲得した。だが2025年5月、同社はArcの新機能開発を止め、AIブラウザDiaへ軸足を移すことを発表。同年9月にはAtlassianによる買収が発表され、10月21日に完了した。そして2026年12月22日、ArcはmacOSとWindowsで動かなくなった。
 
 :::fact
 CEOのJosh Miller氏は公開書簡（2025年5月26日）で、Arcの機能別使用率を自ら開示した。複数のSpacesを日常的に使うデイリーアクティブユーザーは5.52%、Live Foldersは4.17%、Calendar Preview on Hoverは0.4%。同氏はこれを「新しさの税金（novelty tax）」と呼び、「ほとんどの人にとってArcは違いすぎた。学ぶことが多すぎ、見返りが少なすぎた」と総括した。一方、開発中のDiaでは「タブとのチャット」を40%、パーソナライズ機能を37%のDAUが使っているとされる。2025年9月4日、Atlassianは同社の買収を発表し、CNBCによれば買収額は約6.1億ドルの現金だった。Atlassianのプレスリリースによれば、買収は2025年10月21日に完了している。
+:::
+
+:::fact
+Arcの終わり方は、2025年の書簡が約束した保守の継続とは違う形になった。The Browser Companyは2026年10月22日に提供の終了を発表し、同じ日に新規登録を閉じた。CyberInsiderによれば、11月23日にはiOSとAndroidのArc SearchからAI機能とログイン、同期がなくなった。12月22日にはMac版とWindows版が使えなくなり、すべてのアカウントが止められた。アカウントに結びついた個人のデータは30日以内に消される。The Next Web（2026年12月22日）によれば、同社は理由を「ブラウザを安全に保つには絶え間ない専任の作業が要り、AIの時代にそれは増える一方だ」と説明し、安全のための人員をDiaに集めるとしている。Miller氏によれば、最盛期のArcの週間利用者は100万人を超えていた。
 :::
 
 :::pull
@@ -81,14 +94,14 @@ Arcの UXは業界で最も賞賛され、同時に最も定着しなかった�
 - **再設計の美しさと学習コストが正比例した**。縦型サイドバー・Spaces・URLバーの隠蔽——既存ブラウザの常識を外す設計は熱心なファンを生んだが、書簡の数字が示す通り、大多数は新しい概念を学ぶ手前で止まった。
 - **ファンの声は定着率の代理指標にならない**。SNSでの称賛やコミュニティの熱量と、5.52%という実使用率が共存していた。声の大きさで製品判断を誤る危険の、定量的な実例になっている。
 - **Diaは「学ばなくていい」側に振った**。見た目は普通のブラウザに近づけ、AIチャットという既にChatGPTで学習済みの操作系を中心に置く。新概念を教えるのではなく、既に普及した習慣に乗る設計転換だ。
-- **凍結後の誠実さも設計の一部**。Arcは新機能なしでもChromium更新とセキュリティ修正が続くと明言され、移行を強制しない。プロダクトの畳み方が丁寧であることは、次のプロダクトへの信頼の持ち越しに直結している。
+- **凍結の約束には期限がなかった**。2025年の書簡は、新機能なしでもChromiumの更新とセキュリティ修正を続けると書き、移行を強制しなかった。だが約1年半後、移行は強制になった。Diaへはパスワード、履歴、タブ、拡張機能を移せるものの、Arcで自作したBoostsやEaselsは移せない。約束に「いつまで」を書かなかったことが、残ったファンの反発を大きくしたとみられる。
 
 ## 技術構成
 
 ::techstack
 
 :::fact
-ArcとDiaはいずれもChromiumベースで、公開書簡にはArcの保守をChromium定期更新とセキュリティパッチとして続けると明記されている。ArcをOSS化しない理由も同書簡で説明されており、内製のブラウザ開発基盤ADK（Arc Development Kit)が競争優位の核でありDiaの土台でもあるためとされる。クライアントはSwiftで開発されており、Windows版のために自社でSwift/WinRT相互運用ライブラリを開発しOSS公開している（公式GitHubで実確認）。
+ArcとDiaはいずれもChromiumベースで、2025年の公開書簡はArcの保守をChromium定期更新とセキュリティパッチとして続けると書いていた（2026年12月22日に提供を終了）。ArcをOSS化しない理由も同書簡で説明されており、内製のブラウザ開発基盤ADK（Arc Development Kit)が競争優位の核でありDiaの土台でもあるためとされる。クライアントはSwiftで開発されており、Windows版のために自社でSwift/WinRT相互運用ライブラリを開発しOSS公開している（公式GitHubで実確認）。
 :::
 
 :::guess
@@ -107,8 +120,12 @@ Atlassianは公式ブログ（2025年9月4日）で買収を発表し、CEOのMi
 Diaの公式リリースノートによれば、Windows版のDiaは2026年10月6日にv1.0として公開された（「Welcome to your new home on Windows」）。その後もMac版とWindows版はほぼ毎週更新されており、2026年12月21日の確認時点で最新はMac版v1.62.0（12月15日）、Windows版v1.11.0（12月17日）。Swiftで書いたWindowsアプリの基盤（swift-winrt）を公開していた体制が、買収後に製品として形になった。
 :::
 
+:::fact
+Diaは、買収から1年余りで料金の形も見せた。Every（2026年12月15日）によれば、ブラウザとしては無料で、AIの機能は月10ドル、たくさん使う人向けは月100ドル。上限に達するとAIの機能は次の請求期間まで止まり、20ドル単位で追加のクレジットを買える。12月の更新では、ページの横にAIのチャット、メモ、定期的に動くタスク、ページを代わりに操作する「Autopilot」（早期プレビュー）を並べて置けるようになった。Miller氏は同誌に「Codexが好きなら、これはあなた向けではない」「ChatGPTをいまもGoogle検索の代わりに使っている人のためのものだ」と話している。
+:::
+
 :::guess
 6.1億ドルという価格は、消費者向けブラウザとしての事業価値というより、「ブラウザを作りきれるチーム」への人材・技術獲得の色が濃いとみられる。単独でのマネタイズ（サブスクリプションや検索契約）はChromeが無料で君臨する市場では困難であり、企業向けSaaSの入口としてブラウザを再定義できるAtlassian傘下は、Diaにとって数少ない生存経路だったと推測される。買収の成否は、Arcで証明した「作る力」と、Arcで露呈した「広める難しさ」のどちらがAtlassianの流通網で増幅されるかに懸かっている。
 :::
 
-自社製品の使用率を晒し、愛されたプロダクトを畳み、賭け直した先ごと大企業に売る——The Browser Companyの3年間は、プロダクト判断の教科書として異常に密度が高い。「新しさの税金」という言葉は、UXの野心を持つすべての作り手への警句であり、同時に、その税金を払ってでも試した者だけがDiaにたどり着けたという反語でもある。
+自社製品の使用率を晒し、愛されたプロダクトを凍結し、賭け直した先ごと大企業に売り、最後に約束していた保守も止める——一般公開から3年半のArcの歩みは、プロダクト判断の教科書として異常に密度が高い。「新しさの税金」という言葉は、UXの野心を持つすべての作り手への警句であり、同時に、その税金を払ってでも試した者だけがDiaにたどり着けたという反語でもある。Arcが残した形は、ほかのブラウザに受け継がれている。Firefoxは終了の発表の日に、サイドバーや分割表示に影響を受けたと書いた。

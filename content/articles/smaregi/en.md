@@ -6,8 +6,8 @@ lead: "Smaregi's earnings presentation reports monthly revenue per store, its AR
 category: saas
 tags: [pos, retail, restaurant, payments, fintech, saas, php, aws, ipo]
 publishedAt: "2026-10-11"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://smaregi.jp/"
 # Affiliate link placeholder: Smaregi runs an official affiliate program through the ASP "Dairin"
 # (https://smaregi.jp/partner/affiliate.php, checked 2026-10-11: register with Dairin, pass its review,
@@ -156,6 +156,12 @@ sources:
   - label: "Smaregi, Inc. IR: Q2 FY2027 online earnings briefing (transcript) (PDF)"
     url: "https://corp.smaregi.jp/ir/result/fy2027_2Q/Q2FY2027_transcription.pdf"
     accessedAt: "2026-12-21"
+  - label: "Smaregi: Unauthorized access to the system managing Smaregi EC customer information (second report, 2026-12-14, in Japanese)"
+    url: "https://ec.smaregi.jp/b2b/news/20261214-3/"
+    accessedAt: "2026-12-22"
+  - label: "Smaregi: Unauthorized access to some Smaregi EC B2B environments (2026-11-27, in Japanese)"
+    url: "https://ec.smaregi.jp/b2b/news/20261127-2/"
+    accessedAt: "2026-12-22"
 ---
 
 Smaregi is a POS register that turns iPads and iPhones into registers and gathers sales, inventory and customer records in the cloud. Where [Square](/en/articles/square), dissected on this site, built a register as a payments company, Smaregi started from register software and added payments, attendance and e-commerce later. For restaurants, retailers, clinics and event merchandise stands, it is free for a single store, and the monthly price rises as stores and features are added. Smaregi, Inc., which runs it, is listed on the Tokyo Stock Exchange's Growth market and headquartered in Osaka, and every earnings release publishes paying store counts, revenue per store, churn and transaction volume.
@@ -201,6 +207,10 @@ According to the engineering recruiting page (checked 2026-10-11), Smaregi's dev
 According to the corporate PAYGATE page, PAYGATE's history begins with "PAYGATE MAG" in April 2011, obtains the international card security standard PCI DSS in April 2014, releases "PAYGATE AIR," a PCI DSS-compliant service on Microsoft Azure, in November 2015, and launches the mobile multi-payment terminal "PAYGATE Station" in December 2018. According to the company history, RoyalGate Inc., which owned this business, became a subsidiary in December 2021, PAYGATE went on sale in May 2022, and the subsidiary was absorbed in July. According to the directors page, Tetsuya Takahashi, who joined in 2023, led the post-merger integration of the former RoyalGate as head of the payments business and achieved profitability in the second quarter of the fiscal year ended April 2024. The service guarantee page explains the design of saving sales data on the device as a hedge against server outages, and the 99.95% monthly uptime SLA.
 :::
 
+:::fact
+In November 2026, Smaregi EC, the service for online stores, suffered unauthorized access. According to the company's notices (the first on November 27, the second on December 14), a third party exploited a flaw in the authentication step that issues access tokens for its API. In the company's own system for applications and customer records, data that may have leaked between November 6 and 24 comes to at most 3,373 records on customers such as subscribers, at most 59,593 records on contracts, applications and billing, and at most 54,619 records of inquiries from July 2025 or earlier (these count data records, with overlaps, not people). Separately, in B2B environments used by five companies, information on trading partners, orders and delivery addresses may have been viewed, and in some of them data was also added or changed. The company says it holds no credit card data in the system. It finished fixing the authentication step and revoking the fraudulent tokens on November 25 and restricted where the API can be reached from. The notices we checked cover Smaregi EC and related systems and do not mention the Smaregi POS register.
+:::
+
 :::guess
 Still running a PHP and MySQL-family stack, with two PHP frameworks, Laravel and CakePHP, appears to reflect code dating from the 2011 release living alongside newer services. That the recruiting page says "more than 40% of engineers learned PHP after joining" reads as a policy of hiring people who know store operations rather than a language. Concentrating the register app on iOS while using Android for the PAYGATE payment terminal presumably balances limiting the devices that must not fail on the shop floor with closing payments inside the company's own PCI DSS-compliant payment service. nginx and Laravel on top of AWS Aurora and CloudFront is a standard configuration for a Japanese SaaS company, and the emphasis appears to lie not on differentiating through technology but on the platform side, publishing API specifications and letting other companies build apps.
 :::
@@ -241,4 +251,4 @@ According to the affiliate page (checked 2026-10-11), Smaregi recruits official 
 Layering referral partners, the agency scheme mentioned on the developer site and a distributor on top of an affiliate program that pays for brochure downloads appears to express a judgment that a product priced at around 10,000 yen per store per month cannot profitably be sold nationwide by the company's own sales force alone. For a company that grew on its own web marketing, teaming with SB C&S presumably advances the third medium-term plan's "mid-to-large-scale strategy," which widens the main target to companies with 2 to 300 stores, without adding headcount. That the earnings presentation frames the cut in the consumption tax on food as an opportunity to move from legacy to cloud registers reads as a cloud POS, whose selling point is regulatory compliance, treating changes in the law as sales opportunities. With the president saying he does not expect a boom, though, the company appears to treat it not as a one-off peak but as something that nudges an ongoing migration forward. Listing the bankruptcy of another payment processor and its effect on member stores among its own topics suggests, on the other hand, that bringing payments in-house is sold not only for the share of fees but as the assurance that a store's payments will not stop.
 :::
 
-Born in 2011 as a register on iPhone and iPod, on the idea that the essence of a register lies not in the hardware but in point-of-sale payments and the data they aggregate, Smaregi in 2026, fifteen years later, is approaching 50,000 paying stores (49,952), with ARR of about 11.6 billion yen and quarterly transactions of 932.1 billion yen. ARPU and the paying-store count leave the free register out, while transaction volume counts the money that passes through every register. By laying out how many stores pay, how much they pay and how much money passes through its registers every quarter, the company that has set out to become "the OS for stores" and targets ARR of 30 billion yen keeps showing, in numbers, what it holds beyond the register.
+Born in 2011 as a register on iPhone and iPod, on the idea that the essence of a register lies not in the hardware but in point-of-sale payments and the data they aggregate, Smaregi in 2026, fifteen years later, has passed 50,000 paying stores (51,881 at the end of October), with ARR of about 12.2 billion yen and transactions of 932.1 billion yen in May to July 2026. ARPU and the paying-store count leave the free register out, while transaction volume counts the money that passes through every register. By laying out how many stores pay, how much they pay and how much money passes through its registers every quarter, the company that has set out to become "the OS for stores" and targets ARR of 30 billion yen keeps showing, in numbers, what it holds beyond the register.

@@ -6,7 +6,7 @@ lead: "かつて「Google翻訳より自然」という口コミだけで世界�
 category: ai-tool
 tags: [translation, ai, llm, nvidia, b2b]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.deepl.com/ja/translator"
 vendor: "DeepL SE"
@@ -83,13 +83,19 @@ sources:
   - label: "DeepL会社案内（公式PDF・Linguee発の沿革・原本404のためWayback Machine 2022年アーカイブ）"
     url: "https://web.archive.org/web/20220720053339/https://static.deepl.com/files/press/companyProfile_JA.pdf"
     accessedAt: "2026-07-22"
+  - label: "Techzine: DeepL is laying off a quarter of its workforce（2026-05-07）"
+    url: "https://www.techzine.com/news/applications/141136/deepl-is-laying-off-a-quarter-of-its-workforce/"
+    accessedAt: "2026-12-22"
+  - label: "DeepL公式: プレスリリース一覧（2026年7〜12月、音声翻訳とTaskUsとの提携など）"
+    url: "https://www.deepl.com/en/press-release"
+    accessedAt: "2026-12-22"
 ---
 
 2017年、ケルンの小さな会社が公開した翻訳サービスは、広告費ではなく「Googleより自然」という口コミだけで世界に広がった。それから数年、生成AIが翻訳を「ついでに」こなすようになり、DeepLは挑戦者から防衛側に立場を変えた。当サイトで取り上げた[Nani翻訳](/ja/articles/nani-translation)のような「翻訳UXの再発明」勢とも、汎用LLMとも違う、「専業の砦」戦略を解剖する。
 
 ## サービス解説
 
-DeepLはニューラル機械翻訳サービスだ。Webとアプリの翻訳ツールに加え、法人向けのPro、開発者向けAPI、文章推敲のDeepL Writeを提供する。
+DeepLはニューラル機械翻訳サービスだ。Webとアプリの翻訳ツールに加え、法人向けのPro、開発者向けAPI、文章推敲のDeepL Write、会議や対面の会話を訳すDeepL Voiceを提供する。
 
 :::fact
 会社の前身は2009年にケルンで創業した対訳検索エンジンLingueeで、その対訳データ資産を土台に2017年8月にDeepL翻訳が公開された。2023年のAWS主催イベント時点で有料ユーザー50万超・登録2万社超。2024年5月には3億ドルを調達し評価額20億ドルに到達、2024年7月の公式発表では顧客組織は10万を超えFortune 500の半数を含むとされる。2026年2月の公式プレスリリースでは、法人顧客は20万を超え、228の市場で使われているとしている。
@@ -128,6 +134,10 @@ DeepLの収益は、無料の翻訳体験を入口に、Pro・API・法人契約
 
 :::fact
 Proプランは訳質・文字数の開放に加えて、テキストが翻訳後に削除されるといったデータ取り扱いを明示的な売りにしている。2024年5月の調達発表では、AI言語ソリューションへの世界的な需要とB2B成長への注力が資金使途として語られた。
+:::
+
+:::fact
+2026年は、人を減らしながら音声へ軸足を移した年でもある。Techzine（2026-05-07）によれば、DeepLは1,000人を超える社員のうち250人、約4分の1を削減すると発表した。創業者でCEOのJarek Kutylowskiは緊急の措置ではなく意図した組織の作り直しだとし、「こうした手を打つのにふさわしいのは、そうせざるを得なくなる前だ」と説明した。公式のプレスリリースによれば、9月に30を超える言語で音声から音声への翻訳を一般提供し、11月には話し手の声の調子を写す音声モデル「Aure」と、遅延を半分にした「Aure v2」を続けて出した。音声の利用は1年で8倍を超えたという。12月10日には、カスタマーサポートの受託大手TaskUsとの提携を発表した。
 :::
 
 :::guess

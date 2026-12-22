@@ -6,7 +6,7 @@ lead: "Its comparison page against Datadog is titled 30x cheaper than Datadog. I
 category: dev-tool
 tags: [observability, monitoring, logging, clickhouse, incident-management]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://betterstack.com/"
 # Affiliate link placeholder: the owner must sign up for the Better Stack affiliate program
@@ -114,6 +114,9 @@ sources:
   - label: "Better Stack official: Affiliate program"
     url: "https://betterstack.com/affiliates"
     accessedAt: "2026-09-28"
+  - label: "App Developer Magazine: Better Stack Cloud Follows Hetzner Dispute (2026-12-10)"
+    url: "https://appdevelopermagazine.com/better-stack-cloud-follows-hetzner-dispute/"
+    accessedAt: "2026-12-22"
 ---
 
 The monitoring market is crowded with large vendors like Datadog, New Relic, and PagerDuty. Into it, a small company born in Prague in 2021 walked in and wrote, in plain words, that it does the same thing for a thirtieth of the price. Better Stack is an unusual SaaS: it puts price itself at the center of the product.
@@ -179,6 +182,10 @@ According to the official site, Better Stack runs an affiliate program that pays
 
 :::fact
 According to the official blog (2026-12-01), Better Stack has launched Better Stack Cloud, a public cloud for production workloads. It runs on Dell servers in Tier III data centers in three regions: Portland, Philadelphia, and Prague. It offers virtual servers (shared and dedicated vCPUs, spot, NVIDIA GPUs, and Apple silicon Mac minis), managed Kubernetes with a free control plane, and managed PostgreSQL, MySQL, Valkey, ClickHouse, and Kafka. Servers start at $5.53 a month in the EU on annual billing (1 vCPU, 1 GB of RAM, 20 GB NVMe). Each account gets 5,000 GB of egress a month free, then $0.005 per GB in the US and $0.004 in the EU. A chart in the same post puts a 32-vCPU workload with 200 TB of monthly egress at about $1,449 versus about $15,255 on AWS, which the homepage sums up as "10x cheaper than AWS" (the configurations compared are chosen by Better Stack).
+:::
+
+:::fact
+According to App Developer Magazine (2026-12-10), Better Stack's co-founder explained in a December 9 post why the company built its own cloud. It moved to Germany's Hetzner in 2021 after using up its AWS credits, and now runs more than 1,000 servers there at a cost of seven figures a year. In February 2026, it says, Hetzner locked some of its servers over an alleged network scan and they stayed offline for hours. This is Better Stack's account; Hetzner had not commented publicly when the article was written. Hetzner's published guideline lists network scans from a server among the most common reasons for a lock.
 :::
 
 :::guess

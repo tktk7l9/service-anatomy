@@ -6,7 +6,7 @@ lead: "裁判所の召喚状にSignalが提出できるのは、アカウント�
 category: consumer-app
 tags: [messaging, encryption, privacy, nonprofit, open-source]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://signal.org/"
 vendor: "Signal Technology Foundation"
@@ -69,6 +69,18 @@ sources:
   - label: "Signal公式ブログ（記事一覧: 2026年のメッセージのピン留め・Automatic Key Verification ほか）"
     url: "https://signal.org/blog/"
     accessedAt: "2026-12-21"
+  - label: "TechCrunch: Signal introduces free and paid backup plans for your chats（2025-09-08）"
+    url: "https://techcrunch.com/2025/09/08/signal-introduces-free-and-paid-backup-plans-for-your-chats"
+    accessedAt: "2026-12-22"
+  - label: "CyberInsider: Signal vows to leave European market if Chat Control becomes law"
+    url: "https://cyberinsider.com/signal-vows-to-leave-european-market-if-chat-control-becomes-law/"
+    accessedAt: "2026-12-22"
+  - label: "Wikipedia: Chat Control（2026年の採決と規則2026/1881の経過）"
+    url: "https://en.wikipedia.org/wiki/Chat_Control"
+    accessedAt: "2026-12-22"
+  - label: "Patrick Breyer: Chat Control 2.0 Talks End Without Deal（2026-12-09・法案に反対する元欧州議会議員のブログ）"
+    url: "https://www.patrick-breyer.de/en/chat-control-2-0-talks-end-without-deal-eu-member-states-block-child-protection-law/"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -82,6 +94,8 @@ Signalはエンドツーエンド暗号化を既定とするメッセンジャ�
 :::pull
 「渡さない」のではない。「持っていない」。照会への回答が2つの日付になるのは方針ではなく、アーキテクチャの帰結だ。
 :::
+
+訂正（2026年12月22日）。これまでの版では、有料のプランを持たないと書いていたが、誤りだった。2025年9月に、写真や動画も残せる月1.99ドルの有料バックアップが始まっている。
 
 訂正（2026年9月28日）。初版では、ストレージ・サーバー・帯域・SMS認証・人件費の内訳を「2025年の年約5,000万ドル」の内訳として書いていたが、誤りだった。公式ブログの内訳はいずれも2023年時点の年額で、年約5,000万ドルは2025年の見込み額である（内訳の合計は5,000万ドルにならない）。あわせて、出典を示せない他社の運営規模との比較を削除した。
 
@@ -114,14 +128,28 @@ Signalの暗号プロトコルは2023年9月、鍵合意をPQXDHへ更新した�
 
 ## ビジネスモデル
 
-Signalの収益モデルは寄付だ。広告・データ販売・有料プランのいずれも持たない。
+Signalの収益の柱は寄付だ。広告もデータ販売も持たない。有料の機能は、2025年9月に始めたバックアップの追加容量だけだ。
 
 :::fact
 公式ブログ（2023年11月）は運営コストの内訳を公開し、2025年に年約5,000万ドルを要すると見積もる。2023年時点の内訳では、SMS認証費用が年約600万ドルと、ストレージ（130万ドル）や帯域（280万ドル）を大きく上回る。運営は約50人のフルタイムスタッフで、人件費は年約1,900万ドルとされる（いずれも2023年時点）。
 :::
 
+:::fact
+2025年9月、Signalは初めての有料の機能を出した。TechCrunchによれば、端末で作った64文字の鍵で暗号化してから預けるバックアップで、無料では文章（100MBまで）と直近45日分の写真や動画を、月1.99ドルを払うと100GBまでの写真や動画をすべて残せる。Signalは、有料にしたのは保存の費用をまかなうためだと説明している。
+:::
+
 :::guess
 コスト全文を公開するという異例の行動自体が、寄付モデルの営業活動とみられる。監視型広告を拒否する以上、支払う理由を作れるのは透明性だけであり、「あなたのデータで稼がない代わりに、台所事情をすべて見せる」という交換を提示している。ただし年5,000万ドルを寄付で恒常的に賄えるかは未知数で、利用者数に比例して帯域・認証コストが増える構造は、成長がそのまま財務リスクになるという非営利特有の緊張を抱えていると推測される。
+:::
+
+## 法律が「持つこと」を求めたとき
+
+:::fact
+EUでは、児童の性的虐待の画像を見つけるためにメッセージの走査を求める、通称「Chat Control」の議論が続いている。CyberInsiderによれば、Signalは、暗号化された会話を走査させる法律ができれば欧州の市場から離れると表明している。2026年の経過をまとめたWikipediaによれば、事業者が自主的に走査することを認める時限の規則は4月3日にいったん切れ、7月に新しい規則（2026/1881）として復活して、2028年4月3日まで続く。恒久的な法律の交渉は、反対派の元欧州議会議員Patrick Breyer氏のブログによれば、2026年12月8日の夜に合意のないまま終わり、2027年に再開される可能性がある。
+:::
+
+:::guess
+Signalにとって、この議論は料金や機能の問題ではなく、製品が成り立つかどうかの問題だとみられる。「持っていないから渡せない」という説明は、持つことを法律で義務づけられた瞬間に使えなくなる。市場から離れるという宣言は脅しというより、設計を変えないことを先に決めた組織に残る、唯一の答え方だと読める。
 :::
 
 X vs Blueskyの比較解剖で見た「見る透明性」と「出る透明性」に続けるなら、Signalの答えは第三の透明性——「そもそも見るものが存在しない」だ。照会への回答が2つの日付に縮むまでデータを削り、コストは全公開し、暗号は量子時代に先回りする。持たないことを徹底する設計は、信頼をアーキテクチャで証明するという、もっとも硬い形の約束である。

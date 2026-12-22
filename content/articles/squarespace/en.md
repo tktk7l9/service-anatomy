@@ -6,7 +6,7 @@ lead: "Squarespace's 2026 Super Bowl ad was the story of actor Emma Stone strugg
 category: saas
 tags: [website-builder, no-code, e-commerce, small-business, ai, google-cloud, payments, domains]
 publishedAt: "2026-10-07"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.squarespace.com/"
 # Affiliate link placeholder: Squarespace runs an official affiliate program on Impact
@@ -122,6 +122,9 @@ sources:
   - label: "Squarespace Engineering: Did Your AI Harness Change Actually Help? Cases From Squarespace (2026-11-25)"
     url: "https://engineering.squarespace.com/blog/2026/did-your-ai-harness-change-actually-help-cases-from-squarespace"
     accessedAt: "2026-12-21"
+  - label: "Investing.com via Yahoo Finance: Squarespace layoffs fall mostly on product and engineering (2026-11-02)"
+    url: "https://finance.yahoo.com/technology/articles/exclusive-squarespace-layoffs-fall-mostly-184122592.html"
+    accessedAt: "2026-12-22"
 ---
 
 Squarespace is a website builder that lets people publish a portfolio or a store's website by picking a template and adjusting it with drag and drop. It handles bookings, an online store, invoices and email marketing from the same dashboard, and serves small businesses such as photographers, designers, schools and salons. It is one of the standard choices alongside [Wix](/en/articles/wix), dissected on this site, but while Wix bought six-month-old Base44 and stepped into app generation, Squarespace has been moving to lock in design, domains and the flow of money that follows.
@@ -168,6 +171,10 @@ A March 21, 2024 post on the same blog says Alexandria, the service behind the a
 
 :::fact
 According to the Squarespace engineering blog (November 25, 2026), the company uses Claude Code as its coding agent (with the Opus 5.5 and Sonnet 5.5 models) and tested whether changes to its setup, such as a code-review skill and a read-only allow list, actually helped by running the agent about 1,200 times over roughly a week on tasks with known answers. The code-review skill did not catch significantly more bugs and raised style comments four to five times, while the read-only allow list cut approval prompts per run from 2.5 to 1.4 and lowered median cost by 10%.
+:::
+
+:::fact
+Shortly before that, in early November 2026, Squarespace cut its staff. According to Investing.com, about 300 of roughly 1,800 employees (about 19%) were let go, mostly in product and engineering. The company said it would not characterize the restructuring as linked to plans to increase investment in AI infrastructure, and offered departing employees at least 16 weeks of base pay and healthcare through May 2027.
 :::
 
 :::guess

@@ -5,7 +5,7 @@ lead: "当サイトのLinearの解剖記事は「JiraやAsanaを開くとき、�
 slugA: "jira"
 slugB: "linear"
 publishedAt: "2026-10-07"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-10-07"
 sources:
   - label: "Atlassian: Jira pricing"
@@ -53,6 +53,12 @@ sources:
   - label: "Atlassian: Q1 FY2027 決算発表（Business Wire 配信、2026-11-05）"
     url: "https://www.morningstar.com/news/business-wire/20261105890344/atlassian-announces-first-quarter-fiscal-year-2027-results"
     accessedAt: "2026-12-21"
+  - label: "Atlassian: Usage-based pricing（従量課金の対象と開始日、2026-12-21確認）"
+    url: "https://www.atlassian.com/licensing/usage-based-pricing"
+    accessedAt: "2026-12-22"
+  - label: "TechHelp Canada: Atlassian Raises Jira and Confluence Cloud Prices Oct. 13（改定前後の単価）"
+    url: "https://techhelp.ca/atlassian-jira-confluence-cloud-prices-oct-13/"
+    accessedAt: "2026-12-22"
 ---
 
 [Jira](/ja/articles/jira)と[Linear](/ja/articles/linear)は、ソフトウェア開発チームの課題管理の道具として並べて語られることが多い。Jiraは2002年に公開され、組織ごとの手順を写し取れる自由度で広まった。Linearは手元のデータベースに先に書いてから同期する設計で、クリックした瞬間に終わっている速さを売ってきた。2本の解剖記事を重ねると、違いは機能の数ではなく、何を顧客に合わせ、何を顧客に合わせさせるかに出ている。
@@ -88,14 +94,14 @@ Jiraは顧客の手順に合わせて育ち、Linearは顧客を自分の型に�
 どちらもユーザー1人あたりの月額で売るが、無料プランの線の引き方と、人数による値段の変わり方が違う。
 
 :::fact
-Jiraの料金ページ（2026-10-07確認）によれば、Freeは10ユーザーまで、ストレージ2GB、自動化は月150ステップ。ページに埋め込まれた価格表では、月払いのStandardは1〜100ユーザーの部分が1ユーザー月9.05ドル（円建ては1,240円）、Premiumは同18.30ドル（2,500円）で、人数が増えるほど段階的に安くなり、年払いなら最大17%安い。Enterpriseは年払いのみで営業経由。Linearの料金ページ（同日確認）によれば、Freeはメンバー無制限・2チーム・課題250件まで、Basicは年払いで1ユーザー月10ドル（5チーム・課題無制限）、Businessは同16ドル（チーム無制限、非公開のチームとゲスト、Triage IntelligenceやLoopsなど）、Enterpriseは個別見積もりで年払いのみ。
+Jiraの料金ページ（2026-10-07確認）によれば、Freeは10ユーザーまで、ストレージ2GB、自動化は月150ステップ。ページに埋め込まれた価格表では、月払いのStandardは1〜100ユーザーの部分が1ユーザー月9.05ドル（円建ては1,240円）、Premiumは同18.30ドル（2,500円）で（10月13日の改定で9.70ドルと19.60ドルになった）、人数が増えるほど段階的に安くなり、年払いなら最大17%安い。Enterpriseは年払いのみで営業経由。Linearの料金ページ（同日確認）によれば、Freeはメンバー無制限・2チーム・課題250件まで、Basicは年払いで1ユーザー月10ドル（5チーム・課題無制限）、Businessは同16ドル（チーム無制限、非公開のチームとゲスト、Triage IntelligenceやLoopsなど）、Enterpriseは個別見積もりで年払いのみ。
 :::
 
 | 項目 | Jira | Linear |
 | --- | --- | --- |
 | 無料プランの上限 | 10ユーザー、ストレージ2GB | メンバー無制限、2チーム、課題250件 |
-| 入門の有料プラン | Standard 月9.05ドル／人（月払い・1〜100人の部分） | Basic 月10ドル／人（年払い） |
-| 上位の有料プラン | Premium 月18.30ドル／人（同） | Business 月16ドル／人（年払い） |
+| 入門の有料プラン | Standard 月9.70ドル／人（月払い・1〜100人の部分） | Basic 月10ドル／人（年払い） |
+| 上位の有料プラン | Premium 月19.60ドル／人（同） | Business 月16ドル／人（年払い） |
 | 人数による変化 | 段階的に1人あたりが下がる | 料金ページには段階の記載なし |
 | 最上位 | Enterprise（年払い・営業経由、最大150サイト） | Enterprise（年払い・個別見積もり） |
 
@@ -116,7 +122,7 @@ Rovoのライセンスのページ（2026-10-07確認）によれば、Jiraの�
 | 席に含まれるAI | 有料プランにRovo（月25〜150クレジット／人） | Coding sessionsとLoops以外のAI機能 |
 | 使用量の単位 | Rovoクレジット（基本の操作は1回10） | 米ドル建ての前払い残高 |
 | 超過・追加の払い方 | 1クレジット0.01ドルの従量（または前払いパック） | トークンは提供元の価格で上乗せなし、サンドボックス20分0.25ドル |
-| 使わない組織 | 席のクレジットの範囲で追加の支払いなし | 残高を入れなければ課金なし |
+| 使わない組織 | 席のクレジットの範囲で追加の支払いなし（超えると12月3日から自動で請求。管理者が止められる） | 残高を入れなければ課金なし |
 
 :::guess
 Jiraは全ユーザーに少しずつAIを配り、組織全体で使う量に応じて取る形で、AIを「全員の道具」として広げる狙いとみられる。Linearは重い処理であるコードの生成と自動実行だけを切り出し、原価に近い実費で取る形で、「席の値段にAIの原価を混ぜない」ことを選んだと読める。前者は推論の費用をクレジットの単価に吸収させ、後者は原価をそのまま顧客に見せる形と読める。

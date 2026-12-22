@@ -6,7 +6,7 @@ lead: "Datadogとの比較ページのタイトルは「Datadogより30倍安い
 category: dev-tool
 tags: [observability, monitoring, logging, clickhouse, incident-management]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://betterstack.com/"
 # Affiliate link placeholder: the owner must sign up for the Better Stack affiliate program
@@ -114,6 +114,9 @@ sources:
   - label: "Better Stack公式: Affiliate program"
     url: "https://betterstack.com/affiliates"
     accessedAt: "2026-09-28"
+  - label: "App Developer Magazine: Better Stack Cloud Follows Hetzner Dispute（2026-12-10）"
+    url: "https://appdevelopermagazine.com/better-stack-cloud-follows-hetzner-dispute/"
+    accessedAt: "2026-12-22"
 ---
 
 監視ツールの市場には、DatadogやNew Relic、PagerDutyといった大手がひしめく。そこへ、プラハで2021年に生まれた小さな会社が「同じことを30分の1の値段で」と正面から書いて乗り込んだ。Better Stackは、価格そのものを製品の中心に置いた珍しいSaaSだ。
@@ -179,6 +182,10 @@ Better Stackの収益は、オンコール担当（Responder）単位の席課�
 
 :::fact
 公式ブログ（2026-12-01）によれば、Better Stackは本番用のパブリッククラウド「Better Stack Cloud」を始めた。Tier IIIのデータセンターに置いたDellのサーバーで動き、リージョンはポートランド・フィラデルフィア・プラハの3つ。仮想サーバー（共有・専有vCPU、スポット、NVIDIAのGPU、Apple siliconのMac mini）、コントロールプレーン無料のマネージドKubernetes、PostgreSQL・MySQL・Valkey・ClickHouse・Kafkaのマネージドデータベースをそろえ、サーバーはEUの年払いで月5.53ドル（1vCPU・メモリ1GB・NVMe 20GB）から。外向き通信はアカウントあたり月5,000GBまで無料で、超過分は1GBあたり米国0.005ドル・EU 0.004ドル。同じ記事のグラフは、32vCPU・月200TBの外向き通信の構成でAWSの約15,255ドルに対して約1,449ドルとし、トップページはこれを「AWSより10倍安い」とまとめている（比べる構成はBetter Stack側が選んだもの）。
+:::
+
+:::fact
+App Developer Magazineの記事（2026-12-10）によれば、Better Stackの共同創業者は12月9日の投稿で、自社のクラウドを作った経緯を明かした。同社は2021年にAWSの無料枠を使い切ってからドイツのHetznerへ移り、いまは1,000台を超えるサーバーに年間7桁ドルを払っている。2026年2月には、ネットワークのスキャンを理由に一部のサーバーをHetznerに止められ、何時間も復旧できなかったという。これはBetter Stack側の説明で、記事の時点でHetznerは公にコメントしていない。Hetznerの公開ガイドラインは、サーバーからのネットワークスキャンを、止める理由の代表例に挙げている。
 :::
 
 :::guess

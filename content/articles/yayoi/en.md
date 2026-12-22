@@ -6,7 +6,7 @@ lead: "More than half of the sole proprietors who file their taxes with cloud so
 category: saas
 tags: [accounting, small-business, fintech, azure, mcp]
 publishedAt: "2026-09-29"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 expires:
   - date: "2027-03-15"
@@ -120,6 +120,12 @@ sources:
   - label: "Money Forward Cloud Support: Partial revision of pricing (Japanese, 2026-09-24, for comparison)"
     url: "https://biz.moneyforward.com/support/plan/news/20260924.html"
     accessedAt: "2026-09-29"
+  - label: "BCN+R: Yayoi Kaikei Next adds AI business analysis and links to external AI tools (2026-12-02, in Japanese)"
+    url: "https://www.bcnretail.com/news/detail/20261202_682250.html"
+    accessedAt: "2026-12-22"
+  - label: "ITmedia Business Online: Yayoi, the cautious one, moves to link with general-purpose AI tools (2026-11-13, in Japanese)"
+    url: "https://www.itmedia.co.jp/business/articles/2611/13/news031.html"
+    accessedAt: "2026-12-22"
 ---
 
 Japan's three-way race in cloud accounting is often told as a story about two companies, freee and Money Forward. Both are listed, and their earnings materials put out numbers every quarter. But on the screens of sole proprietors, first place has always belonged to someone else: Yayoi, founded in 1978 and maker of the "Yayoi Series" of packaged software. Its company information lists the KKR group as its shareholder; it is not listed. We read how that company keeps half the market, from its public price list, an industry survey, and the HTTP headers its app sends back.
@@ -164,8 +170,12 @@ According to the official developer blog (2021-12), a "new service" under develo
 When we observed it on 2026-09-29, shinkoku.yayoi-kk.co.jp — which uses the same service_id=shinkoku as the Yayoi Blue Return Online login link — answered an unauthenticated request with a 302 to the login page on myaccount.yayoi-kk.co.jp, returning x-aspnet-version: 4.0.30319 and an Azure Application Gateway session-affinity cookie. Both hosts returned Azure App Service's cookie (ARRAffinity), and kaikei.yayoi-kk.co.jp returned the same x-aspnet-version. Both were CNAMEs to Akamai in DNS. The FAQ on the pricing page also says Yayoi has adopted Microsoft Azure. Misoca launched Misoca MCP on September 15, 2026, but within what we checked on the official site and in press releases, we found no announcement of an MCP server or generally available API for Yayoi Blue Return Online.
 :::
 
+:::fact
+The next door to open is Yayoi Kaikei Next, the accounting service for companies. According to BCN+R (2026-12-02) and ITmedia Business Online (2026-11-13), on October 1 Yayoi launched an AI business analysis feature that projects the next six months from accounting data and diagnoses 17 indicators, and from December onward it plans to connect the service over MCP to external AI tools such as ChatGPT, Claude and Cursor. AI will be able to register journal entries as well as read data, but Yayoi does not intend to let it register business partners. There is no extra charge on Yayoi's side; users bring their own AI tool subscription. As of December 22, 2026, we had found no announcement that the connection had started.
+:::
+
 :::guess
-The observed headers suggest the online version for sole proprietors is written in ASP.NET on .NET Framework and runs on Azure App Service. The new services the developer blog describes (Next.js and NestJS GraphQL) and Misoca (containers on AWS), by contrast, are a different generation. It is presumed that inside Yayoi, existing cloud products built with technology close to its Windows packaged software run alongside newer cloud products such as Yayoi Next. That the door to AI agents opened first not in the filing app but in Misoca — acquired, and running in containers on AWS — can be read as a sign of that generational gap. The rise in the company-wide average PR count to about 1.65x, across roughly 412 people, suggests more hands for rebuilding existing products, but public information does not tell when that will reach the filing app.
+The observed headers suggest the online version for sole proprietors is written in ASP.NET on .NET Framework and runs on Azure App Service. The new services the developer blog describes (Next.js and NestJS GraphQL) and Misoca (containers on AWS), by contrast, are a different generation. It is presumed that inside Yayoi, existing cloud products built with technology close to its Windows packaged software run alongside newer cloud products such as Yayoi Next. That the door to AI agents opened first not in the filing app but in Misoca — acquired, and running in containers on AWS — and that the next in line is the newer Yayoi Kaikei Next for companies can be read as a sign of that generational gap. The rise in the company-wide average PR count to about 1.65x, across roughly 412 people, suggests more hands for rebuilding existing products, but public information does not tell when that will reach the filing app.
 :::
 
 ## Business Model
