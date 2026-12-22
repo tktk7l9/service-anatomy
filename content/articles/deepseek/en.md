@@ -145,6 +145,12 @@ sources:
   - label: "The Next Web: annualised revenue run rate said to reach $1 billion (2026-09-24)"
     url: "https://thenextweb.com/news/deepseek-revenue-run-rate-1bn"
     accessedAt: "2026-12-22"
+  - label: "Haynes Boone: DHS Issues DeepSeek Exclusion and Removal Order (2026-10)"
+    url: "https://www.haynesboone.com/news/alerts/dhs-issues-deepseek-exclusion-and-removal-order"
+    accessedAt: "2026-12-22"
+  - label: "Fortune: The U.S. federal agency ban on DeepSeek and the response from China (2026-10-20)"
+    url: "https://fortune.com/2026/10/20/china-deepseek-us-ban-ai-national-security/"
+    accessedAt: "2026-12-22"
 ---
 
 ## What it is
@@ -205,6 +211,16 @@ As far as we could observe, delivery spans several clouds. www.deepseek.com retu
 
 :::guess
 The fact that the architectural changes cluster around KV cache compression looks like a design matched to the cost structure of agent workloads. Agents resend long contexts many times, so most of the input is "the same prefix as last time". If the cost of keeping that prefix falls to a quarter or an eighth, it is presumably easier to stay viable while lowering the cache-hit price. We could not confirm from the official docs what compute is used to train and serve the models (GPU type and scale, data centre location). Response headers reveal only the delivery network in front; they do not indicate where the inference servers are.
+:::
+
+## Shut out of the U.S. federal government
+
+:::fact
+On October 20, 2026, an order by the U.S. Department of Homeland Security (DHS) removing DeepSeek's products and services from federal civilian agencies was published in the Federal Register. According to an explanation by the law firm Haynes Boone, the order is dated July 24 and rests on a law on supply chain security (FASCSA). Civilian agencies may not procure DeepSeek's products and must remove those in use. It extends to other companies' products and services developed using DeepSeek implementations, and contractors working for the government have to check and report. National security systems fall outside the order. The reasons given include servers in China, where the government has broad access to information, the possibility that what users enter is sent to China, and critical flaws found in the iOS app. According to Fortune, a spokesperson for China's foreign ministry said China opposes overstretching the concept of national security; DeepSeek did not immediately respond to the magazine.
+:::
+
+:::guess
+The same explanation points out that the order does not define "DeepSeek implementation," so it is unclear whether it covers running the published weights on one's own servers, or models tuned from them. DeepSeek's way of spreading, publishing weights for wide use, had the strength that use can be separated from servers in China. If the order is read as reaching the weights, companies that do business with the government would presumably avoid them no matter where they run.
 :::
 
 ## Business model

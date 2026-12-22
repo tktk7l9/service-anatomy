@@ -6,7 +6,7 @@ lead: "Sunoは、プロンプト1つで歌詞・メロディ・ボーカルま�
 category: ai-tool
 tags: [ai-music, generative-ai, licensing, copyright, creative-tools]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://suno.com/"
 vendor: "Suno, Inc."
@@ -73,6 +73,9 @@ sources:
   - label: "Music Business Worldwide: UniversalとSonyによる2件目の訴訟と、Sunoの停止申し立て（2026-11-17）"
     url: "https://www.musicbusinessworldwide.com/universal-and-sony-fight-sunos-bid-to-freeze-second-lawsuit-warning-its-latest-ai-models-could-escape-scrutiny-until-at-least-2028/"
     accessedAt: "2026-12-21"
+  - label: "The Register: Suno breach affected 55M user accounts（2026-07-21）"
+    url: "https://www.theregister.com/security/2026/07/21/breach-of-ai-music-platform-suno-affected-55m-user-accounts/5275514"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -108,6 +111,16 @@ Suno公式ブログによれば、最新の音楽生成モデルはv6世代（20
 
 :::guess
 Audible Magicとの提携を2024年10月という比較的早い段階で結んでいるのは、生成物が既存楽曲と類似した場合の識別・対処体制を先んじて整えることで、著作権侵害の指摘に対する一定の防御線を敷く狙いがあったとみられる。一方で、学習データそのものの構成についてSuno自身が技術的な開示をしていない点は、AI音楽生成という分野全体に共通する透明性の課題を反映していると考えられる。Warner Music Groupとの提携によって少なくとも同社のカタログについては許諾関係が明確になったとみられるが、他のレーベルとの関係がどう整理されるかは、今後の訴訟の展開次第だと推測される。
+:::
+
+## 5,500万件の利用者情報の流出
+
+:::fact
+2026年7月、Sunoの利用者のデータが出回っていることが分かった。The Register（2026年7月21日）が伝えた、漏えいを調べるHave I Been Pwnedの情報によれば、5,500万件を超えるアカウントの分が含まれる。大半はメールアドレスで、電話番号で登録した人はその番号、ほかに決済に使うStripeの記録が数万件あり、氏名、住所、購入額、カードの種類と有効期限、番号の下4桁が載っていた。名乗り出た人物は、2023年から2024年ごろのものとみられるソースコードも示し、YouTube Musicなどから集めた曲と歌詞をAIの学習に使っていたことを示すものだと主張している。Sunoは同メディアの問い合わせにすぐには答えていない。
+:::
+
+:::guess
+音楽業界との争点は学習データの中身で、Sunoはそれを自分からは細かく開示していない。利用者の情報の流出と同時に、学習データの集め方を示すとされる資料まで外へ出たことで、この件は、利用者への影響にとどまらず、続いている訴訟の材料にもなりうるとみられる。ただし、資料の真偽と範囲をSunoが認めたという報道は確認できていない。
 :::
 
 ## ビジネスモデル

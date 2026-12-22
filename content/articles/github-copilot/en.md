@@ -184,6 +184,9 @@ sources:
   - label: "GitHub Changelog: Copilot code review: Max, Adaptive, security scans, and holiday discount (2026-12-15)"
     url: "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
     accessedAt: "2026-12-22"
+  - label: "The GitHub Blog: Investigating unauthorized access to GitHub's internal repositories (2026-05-20, updated 05-26)"
+    url: "https://blog.github.com/security/investigating-unauthorized-access-to-githubs-internal-repositories/"
+    accessedAt: "2026-12-22"
 expires:
   - date: "2026-12-31"
     claim: "The 30% model-cost discount on Copilot Fusion for paid plans (extended from November 30 to December 31, checked 2026-12-15). Check what applies after it ends"
@@ -284,6 +287,16 @@ The load has become an infrastructure story too. On the earnings call, CEO Nadel
 
 :::guess
 What stands out in Copilot's stack is arguably not the models but the layer placed between them. GitHub lines up several vendors' models in the same credit wallet, routes among them with Fusion, and switches only at cache boundaries. That is a quality measure and, it seems, a cost measure. If a light first-party model drafts in a Cascade and the expensive model is called only when needed, more work fits into the same credits even as users pay less per task. Copilot appears to be betting less on owning one superior model than on owning the wiring that can absorb whichever model arrives next. The design has a weakness, though: Fusion's decisions are hard to see. A response lists the models used, but checking why a task cost what it did will not be easy for users.
+:::
+
+## The unauthorized access at GitHub, which runs Copilot
+
+:::fact
+GitHub, which runs Copilot, detected on May 18, 2026 that an employee's device had been compromised. According to its official blog, the way in was a VS Code extension published by a third party that carried malicious code. GitHub's internal repositories were exfiltrated, and the company says the attacker's claim of about 3,800 repositories is broadly consistent with its findings so far. It has no evidence of impact on customer information stored outside its internal repositories, such as customers' own repositories and organizations. Some internal repositories do contain customer information, such as excerpts of support interactions, and GitHub said it would notify customers if it finds an impact. It rotated critical secrets first and asked administrators of GitHub Enterprise Server to replace the keys that verify the signatures of updates.
+:::
+
+:::guess
+The official blog does not mention any effect on Copilot itself. Still, it appears significant that GitHub's own developers were targeted through an editor extension, the same kind of channel through which Copilot reaches its users. Extensions run where they can read both the code being written and the credentials on the machine, so deciding which ones may be installed matters for those who build them and those who use them alike.
 :::
 
 ## Business model

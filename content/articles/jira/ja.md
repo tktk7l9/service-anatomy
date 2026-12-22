@@ -116,6 +116,12 @@ sources:
   - label: "TechHelp Canada: Atlassian Raises Jira and Confluence Cloud Prices Oct. 13（改定前後の単価）"
     url: "https://techhelp.ca/atlassian-jira-confluence-cloud-prices-oct-13/"
     accessedAt: "2026-12-22"
+  - label: "BleepingComputer: Atlassian warns of critical file access flaw in Jira, Confluence（2026-10-06）"
+    url: "https://www.bleepingcomputer.com/news/security/atlassian-warns-of-critical-file-access-flaw-in-jira-confluence/"
+    accessedAt: "2026-12-22"
+  - label: "BleepingComputer: Hackers exploit critical Atlassian flaw after public PoC release（2026-10-07）"
+    url: "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-atlassian-flaw-after-public-poc-release/"
+    accessedAt: "2026-12-22"
 ---
 
 Jiraは、ソフトウェア開発チームが課題（チケット）を起票し、決めたワークフローに沿って進め、ボードやバックログで見渡すための課題管理ツールだ。2002年にAtlassianの最初の製品として公開され、24年かけて開発チームの定番になった。当サイトの[Linear](/ja/articles/linear)の解剖で、速さの比較相手として最初に名前が挙がるのもJiraだ。2026年のJiraは、自社運用版の終了、基盤の作り直し、AIの値付けという3つの切り替えを同時に進めている。
@@ -166,6 +172,16 @@ Atlassianのエンジニアリングブログ（2025-12-15）によれば、Jira
 
 :::guess
 Jiraの基盤は、1テナント1データベースのPostgreSQLを正本として残したまま、重い読み出しだけを専用のサービスに移していく形とみられる。課題の表示はJISのキャッシュ、検索はOpenSearch、権限はMemcachedと、読み出しの経路ごとに専用の置き場を作り、プラグインが自由に処理を差し込めた時代の「頼まれてから集めに行く」動きを減らす方向とみられる。2025年12月の記事が変更データキャプチャ（CDC）を標準にしたと書き、その先にデータレイクやRovo Searchを挙げていることからは、この作り直しが速度のためだけでなく、AIに渡す組織の文脈を全テナントから安定して取り出すための下ごしらえでもあると推測される。1テナント1データベースは、Aurora移行の記事では分離と拡張のための選択として、作り直しの記事ではサーバー時代から持ち込んだ前提として語られており、両方の面を持つ設計とみられる。Data Centerの終了は、同じ製品を自社運用とクラウドの2系統で保守する負担から抜け、新しい読み出しの基盤に開発を集中させる判断とも読める。
+:::
+
+## 自社運用版に届いた、2時間の猶予
+
+:::fact
+2026年10月、JiraやConfluenceなどの自社運用版に、ログインしていない相手から特定のファイルを読まれる重大な脆弱性（CVE-2026-21589）が見つかった。BleepingComputerによれば、対象はJira Software、Jira Service Management、Confluence、Bitbucket、Bamboo、CrowdのData Center版と、CrucibleとFisheyeの8製品で、クラウド版はAtlassianの側で修正が済んでいて、利用者の作業は要らない。10月7日の続報では、調査会社が攻撃の手順を公開してから2時間以内に、実際に悪用を試す通信が観測された。Jira Softwareの修正版は9.12.40、10.3.26、11.3.12で、すぐに当てられない場合は外部からの接続の制限などが勧められている。
+:::
+
+:::guess
+同じ欠陥でも、クラウドの利用者は何もせずに済み、自社運用の利用者は数時間のうちに自分で直すことを迫られた。終了の決まったData Center版を使い続ける組織にとって、移行の手間と並ぶもう一つの判断材料になるとみられる。
 :::
 
 ## ビジネスモデル

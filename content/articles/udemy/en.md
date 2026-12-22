@@ -6,7 +6,7 @@ lead: "Udemy's tech blog is candid about its own weak spot: most of its traffic 
 category: consumer-app
 tags: [online-learning, marketplace, subscription, b2b, nextjs, django]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.udemy.com/"
 # Affiliate link placeholder: the owner must join the Udemy affiliate program
@@ -134,6 +134,9 @@ sources:
   - label: "Udemy Media (Benesse): How to become a Udemy affiliate (Japanese)"
     url: "https://udemy.benesse.co.jp/marketing/udemy-affiliate.html"
     accessedAt: "2026-09-28"
+  - label: "Have I Been Pwned: Udemy Data Breach (added 2026-04-26)"
+    url: "https://haveibeenpwned.com/Breach/Udemy"
+    accessedAt: "2026-12-22"
 ---
 
 Udemy grew into a marketplace where anyone could publish a course and anyone could buy one at a time. Plenty of engineers in Japan have bought a single programming course there. Read the annual report, though, and the main breadwinner has long since changed. What holds Udemy up today is subscriptions: companies paying for every employee seat, and individuals paying a flat fee.
@@ -195,6 +198,16 @@ The choice of Japanese as the first language for generative-AI localization appe
 
 :::guess
 No official document found names the cloud hosting the core application. But since the data-platform post lists S3, EMR, Redshift, SageMaker, and Bedrock, the main infrastructure appears to be AWS. Rather than rewriting the Django monolith in one go, putting Cloudflare Workers in front and moving pages one at a time to Next.js apps looks like an incremental migration — keeping heavy features such as checkout and instructor tools in the monolith while speeding up the pages that drive acquisition first.
+:::
+
+## The leak of learners' and instructors' information
+
+:::fact
+In April 2026, just before the combination with Coursera closed, information on Udemy's users leaked. According to Have I Been Pwned, which tracks leaks, a group calling itself ShinyHunters threatened to publish the data unless it was paid, and then published it. About 1.4 million email addresses are linked to names, postal addresses, phone numbers, employers and job titles, and the way instructors are paid (PayPal, cheque or bank transfer). Both learners and instructors are included.
+:::
+
+:::guess
+Employers and job titles appear to be there because the data includes information from business contracts. Instructors, who receive payouts, are also likely targets for fraud posing as payment notices. Anyone can check on Have I Been Pwned whether their email address is included.
 :::
 
 ## Business Model

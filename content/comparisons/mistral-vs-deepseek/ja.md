@@ -125,6 +125,9 @@ sources:
   - label: "The Next Web: 6月の調達と年換算売上10億ドルとの報道（2026-09-24）"
     url: "https://thenextweb.com/news/deepseek-revenue-run-rate-1bn"
     accessedAt: "2026-12-22"
+  - label: "Haynes Boone: DHS Issues DeepSeek Exclusion and Removal Order（2026-10）"
+    url: "https://www.haynesboone.com/news/alerts/dhs-issues-deepseek-exclusion-and-removal-order"
+    accessedAt: "2026-12-22"
 ---
 
 [Mistral AI](/ja/articles/mistral)と[DeepSeek](/ja/articles/deepseek)には共通点が2つある。運営法人が米国の外にあること（Mistralはパリ、DeepSeekは杭州）。そして、主力モデルの重みを誰でもダウンロードできる形で公開していることだ。重みを配ってしまう会社は、何を売るのか。2本の解剖記事を重ねると、答えが逆を向いている。
@@ -237,6 +240,10 @@ DeepSeekの文書について補足する。日本の個人情報保護委員会
 
 :::guess
 Mistralが「主権」と呼んで売っているものは、文書の上では、推論の場所を選べること、SLA、そして自社環境への導入支援だとみられる。[Mistral AI](/ja/articles/mistral)の記事で見たとおり、同社は顧客の大半がすでに自社のデータセンターやクラウドでモデルを動かしていると述べている。DeepSeekの公式サービスには、文書を読む限り、処理の地域を選ぶ項目は見当たらない。置き場所を選びたい利用者に対しては、MITライセンスの重みそのものが答えになっていると考えられる。片方は場所の選択を商品にし、もう片方は場所の選択を重みの公開に委ねている、という違いだと推測される。どちらが自分の用途に合うかは、扱うデータの性質と、所属する組織の規程によって変わる。
+:::
+
+:::fact
+どこで処理されるかは、買える相手も左右し始めた。2026年10月20日、米国の国土安全保障省は、連邦政府の民間機関の調達と利用からDeepSeekを除く命令を公表した。法律事務所Haynes Booneの解説によれば、DeepSeekの実装を使って作られた他社の製品も対象になるが、公開された重みを自社で動かす場合が含まれるかは命令の文面でははっきりしない（詳しくは[DeepSeek](/ja/articles/deepseek)の記事）。
 :::
 
 ## 資本と資金調達は、公表の仕方が違う

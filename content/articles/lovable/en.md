@@ -6,7 +6,7 @@ lead: "Someone using an app built with Lovable doesn't necessarily ever visit Lo
 category: dev-tool
 tags: [ai, app-builder, vibe-coding, supabase, developer-tools]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 expires:
   - date: "2026-12-31"
@@ -133,6 +133,12 @@ sources:
   - label: "TechCrunch: Lovable now lets you vibe code native iOS and Android apps (2026-12-17)"
     url: "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
     accessedAt: "2026-12-21"
+  - label: "Lovable blog: Our response to the April 2026 incident (2026-04-22)"
+    url: "https://lovable.dev/blog/our-response-to-the-april-2026-incident"
+    accessedAt: "2026-12-22"
+  - label: "The Next Web: Lovable projects exposed for 48 days (2026-04-21)"
+    url: "https://thenextweb.com/news/lovable-vibe-coding-security-crisis-exposed"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -175,6 +181,20 @@ Per aggregated Wikipedia reporting, in March 2025 a vulnerability was reported i
 
 :::guess
 Adding an in-house built-in backend (Lovable Cloud & AI) on top of the Supabase integration looks like the same kind of staged strategy we saw with [Cursor](/en/articles/cursor) first shipping on a fine-tuned third-party model (its 2024 setup) and adding its own models later: launch on borrowed infrastructure first, then bring the important layer in-house later. Because the built-in backend itself sits on Supabase's open-source foundation, though, this in-housing looks less like rebuilding the foundation and more like rewrapping a borrowed one as Lovable's own product. Starting to use models it post-trained itself, and moving even its own site onto its own hosting platform, suggest the in-housing is spreading from the backend toward the model and delivery layers. The access-control gap reported in March 2025, and the public-project visibility issue the company reported in April 2026, plausibly symbolize a gap between the speed of generating a full app from conversation alone and the specialized-knowledge domain of security configuration — the faster app generation gets, the heavier the product's responsibility to default new apps toward the safe side becomes. The company's account that it made all new projects private by default in November 2025 reads as a move in that direction. Starting distribution inside ChatGPT and Claude looks like a pragmatic choice for a developer tool with no distribution network of its own: reach the enormous existing user base of established AI assistants directly, rather than depending on driving traffic to its own site.
+:::
+
+## Seventy-six days when public projects could be read from the inside
+
+:::fact
+According to Lovable's official blog of April 22, 2026, the chat history and source code of projects set to public could be read by anyone with the link from February 3 to April 20, 2026. The company had closed that path once in March 2025, but a backend change in February brought it back. Private projects and Lovable Cloud were not affected. From February 22, reports arriving through HackerOne, its channel for vulnerability reports, were closed on the basis of outdated internal documentation saying that chats of public projects were visible by design, and never reached the internal team. When a researcher raised the issue in public on April 20, a fix shipped within two hours. The Next Web reports that database credentials written directly into source code could be read as well.
+:::
+
+:::fact
+In the same post Lovable acknowledged that its first response was dismissive and missed the mark, and apologized. Past public projects were made private as a rule, and "remixing," where others copy a project, now works only if the owner allows it. The people who review reports are being trained on the current permission model, and product changes that alter who can see users' data will automatically update the documentation used to judge reports.
+:::
+
+:::guess
+In a tool where AI does the building, the chat history doubles as the design document. It records in order what someone set out to build, which keys were used and where they got stuck, so it appears to gather information as sensitive as the code, or more so. Does "public" mean showing the app, or showing the process of making it as well? Two meanings living in one setting presumably created the gap between what users assumed and what actually happened.
 :::
 
 ## Business model

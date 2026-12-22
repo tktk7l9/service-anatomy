@@ -6,7 +6,7 @@ lead: "Zapierの料金ページには、ステップごとに「何タスクか�
 category: saas
 tags: [automation, no-code, ai, mcp, python, django, kafka, remote-work]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 expires:
   - date: "2027-01-05"
@@ -135,6 +135,9 @@ sources:
   - label: "GitHub: zapier/zapier-platform"
     url: "https://github.com/zapier/zapier-platform"
     accessedAt: "2026-10-06"
+  - label: "Help Net Security: Zapier exploit chain shows how known anti-patterns compose into critical risk（2026-05-28）"
+    url: "https://www.helpnetsecurity.com/2026/05/28/token-security-zapier-exploit-chain/"
+    accessedAt: "2026-12-22"
 ---
 
 Zapierは、アプリとアプリをつないで「これが起きたら、あれをする」を自動化するサービスだ。[Make](/ja/articles/make)や[n8n](/ja/articles/n8n)と同じ市場で、最も古く、最も多くのアプリをつないでいる。2012年の公開から14年、会社は増資せず、評価額は50億ドルになった。その間に料金表は一度も「タスク」という単位を手放していない。
@@ -187,6 +190,16 @@ Zapierの体験は「数える単位をひとつにする」ことに向けら�
 
 :::guess
 Zapierの基盤は、2012年のDjangoのモノリスを捨てずに、周りを分解してきた形とみられる。Zapの実行はRabbitMQとPythonのワーカー、イベントはKafkaとGo、画面はNext.jsのBFF、公開サイトはVercelとContentfulという分担は、言語を増やすよりも「キューと境界を増やす」方向の進化と読める。2025〜2026年のエンジニアリング記事がKafkaの接続数とアウトボックスに集中しているのは、AIステップやMCPの呼び出しのように1タスクの裏で起きるイベントが増え、イベント基盤の信頼性が課金の信頼性に直結しているからだと推測される。zapier.com が link ヘッダでOpenAPI定義とllms.txtを宣言しているのは、人間の訪問者と同じ入口でAIエージェントにも自社のAPIを見つけさせる意図とみられる。
+:::
+
+## 無料アカウントから本体へ届く道が見つかった
+
+:::fact
+2026年5月、セキュリティ会社Token Securityが、無料のアカウントから始めてZapierの公開パッケージを書き換えられるところまで届く、5段階の攻撃の道筋を公表した。Help Net Security（2026年5月28日）によれば、利用者のPythonを動かす「Code by Zapier」の実行環境のメモリから、AWSの一時的な資格情報を読み出せた。それで社内のコンテナのイメージを取り出すと、1つの作成履歴に、npmへ公開するためのトークンが残っていた。このトークンで更新できるパッケージには、ログイン後の画面で必ず読み込まれるものが含まれていた。報告は2月12日で、Zapierは4日以内に受け付け、2月16日までにトークンを無効にして権限を絞り、3月5日に修正の完了を確認した。悪用された証拠はなく、顧客のデータや資格情報、ワークフローには届いていないとし、利用者の対応は要らないとしている。
+:::
+
+:::guess
+どの段も、単独では知られた設定の甘さで、つながったことで大きな危険になった。Zapierは、9,000を超えるアプリの接続を預かり、利用者のコードも自社の環境で動かす。便利さの源である「何でもつながる」と「好きなコードを書ける」が、そのまま守る範囲の広さになっているとみられる。
 :::
 
 ## ビジネスモデル

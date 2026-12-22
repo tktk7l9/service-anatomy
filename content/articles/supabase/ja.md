@@ -6,7 +6,7 @@ lead: "Supabaseの公式アーキテクチャ文書には、異例の宣言が�
 category: dev-tool
 tags: [database, postgres, open-source, backend, baas]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://supabase.com/"
 vendor: "Supabase Inc."
@@ -65,6 +65,9 @@ sources:
   - label: "Supabase（PR Newswire）: 1億5,000万ドルの追加調達とTursoの買収（2026-10-02）"
     url: "https://www.prnewswire.com/news-releases/supabase-announces-150m-in-new-funding-and-turso-acquisition-302896752.html"
     accessedAt: "2026-12-21"
+  - label: "TechCrunch: Some Supabase customers are publicly exposing reams of data（2026-09-25）"
+    url: "https://techcrunch.com/2026/09/25/some-supabase-customers-are-publicly-exposing-reams-of-peoples-data-to-the-web/"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -100,6 +103,16 @@ SupabaseのUXは「バックエンドという工程の消去」に向けられ�
 
 :::guess
 HaskellのPostgRESTやEnvoyをそのまま使う判断は、一貫した基準——「そのレイヤーで最良のOSSが既にあるなら採用し、無ければ作る」——の帰結とみられる。自作部分（認証・リアルタイム・プーラー）はいずれも「Postgresを複数人・大規模接続で使う」ときの隙間であり、埋める場所の選び方が的確だ。この戦略の弱点はアップストリーム依存だが、採用したOSSに開発支援を行うことでリスクを緩和している。Series Fで発表されたMultigres（Postgresの水平スケール層・Vitess共同開発者を招聘）は、「束ねる会社」が初めて最深部の自作に踏み出す転換点と推測される。
+:::
+
+## 鍵のかけ忘れ、約1万6,000件
+
+:::fact
+2026年9月25日のTechCrunchによれば、セキュリティ会社のUpGuardが、個人の情報が外から読める状態になっているSupabase上のデータベースを約1万6,000件見つけた。原因は利用者の側の基本的な設定の誤りや守りの不足で、AIが書いたコードの不備も関わるとされる。Supabaseの最高情報セキュリティ責任者のBil Harmer氏は、この調査をまだ見ていないとしたうえで、プロジェクトは初めから安全な設定になっていて、設定をどうするかは利用者が決めるという責任の分担だと説明した。
+:::
+
+:::guess
+データベースにアプリから直接つなぐ設計では、行ごとの権限を書き忘れると、そのまま外へ開いてしまう。人が書いていたころは学習の難しさだった部分が、AIに任せて作る人が増えたことで、気づかれないまま公開される危険に変わったとみられる。新規データベースの6割超がAIツール経由だという伸びと、この数字は、同じ現象の表と裏だと推測される。
 :::
 
 ## ビジネスモデル

@@ -184,6 +184,9 @@ sources:
   - label: "GitHub Changelog: Copilot code review: Max, Adaptive, security scans, and holiday discount（2026-12-15）"
     url: "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
     accessedAt: "2026-12-22"
+  - label: "GitHub公式ブログ: GitHubの社内リポジトリへの不正アクセスの調査（2026-05-20公開、05-26更新）"
+    url: "https://blog.github.com/security/investigating-unauthorized-access-to-githubs-internal-repositories/"
+    accessedAt: "2026-12-22"
 expires:
   - date: "2026-12-31"
     claim: "有料プランのCopilot Fusionのモデル費用30%割引（11月30日までから12月31日までに延長、2026-12-15確認）。終了後の扱いを確認する"
@@ -284,6 +287,16 @@ GitHubのChangelogは、Fusion MaxがArtificial AnalysisのCoding Agent Indexで
 
 :::guess
 Copilotの技術構成で目を引くのは、モデルそのものより、モデルの間に置いた層だと考えられる。GitHubは複数社のモデルを同じクレジットの財布に並べ、Fusionで振り分け、キャッシュの境界でしか切り替えないように作っている。これは品質の工夫であると同時に、原価の工夫でもあるとみられる。軽量な自社モデルがCascadeの下書きを担い、必要なときだけ高いモデルへ回せば、利用者の支払いが減っても、同じクレジットで回る作業が増える。Copilotが優れたモデルを1つ持つことより、どのモデルが来ても受け止められる配線を持つことに賭けていると読める。ただしこの設計は、Fusionの判断が見えにくいという弱点も持つ。応答の下に使ったモデルが出るとはいえ、なぜその費用になったのかを利用者が検証するのは容易ではないだろう。
+:::
+
+## 運営するGitHubへの不正アクセス
+
+:::fact
+Copilotを運営するGitHubは、2026年5月18日、従業員の端末が侵害されたことを検知した。公式ブログによれば、入口は第三者が公開した、悪意のあるコードを仕込んだVS Codeの拡張機能だった。GitHubの社内のリポジトリが持ち出され、攻撃者が主張する約3,800件という数は、調査で分かっている範囲とおおむね合うとしている。顧客のリポジトリや組織など、社内のリポジトリの外にある顧客の情報に影響した証拠はない。ただし社内のリポジトリの一部には、サポートのやり取りの抜粋のような顧客の情報が含まれ、影響が見つかれば知らせるとした。GitHubは重要な鍵を優先して交換し、GitHub Enterprise Serverの管理者には、更新の署名を確かめる鍵の入れ替えを求めた。
+:::
+
+:::guess
+公式ブログは、Copilotそのものへの影響には触れていない。それでも、エディタの拡張機能という、Copilotが利用者に届く道と同じ種類の入口から、GitHub自身の開発者が狙われたことには意味があるとみられる。拡張機能は書いているコードも端末の資格情報も読める場所で動くので、どの拡張機能を入れるかを会社で決めておく必要は、作る側にも使う側にもある。
 :::
 
 ## ビジネスモデル
