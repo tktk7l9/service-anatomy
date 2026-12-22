@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { IntentLink } from "@/components/intent-link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/json-ld";
+import { ListFilter } from "@/components/list-filter";
 import {
   ALL_COMPARISONS,
   comparisonHasAdvertising,
@@ -70,7 +71,13 @@ export default async function CompareIndexPage({
         </p>
         <p>{dict.compare.indexLead}</p>
       </header>
-      <ul className="compare-list">
+      <ListFilter
+        listId="compare-index"
+        label={dict.filter.comparisons}
+        countTemplate={dict.filter.count}
+        emptyMessage={dict.filter.empty}
+      />
+      <ul id="compare-index" className="compare-list">
         {ALL_COMPARISONS.map((comparison) => {
           const { frontmatter } = comparison[locale];
           return (

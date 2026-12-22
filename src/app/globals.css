@@ -558,6 +558,36 @@ main:focus {
   color: var(--ink-soft);
 }
 
+/* Filter box above the article, tech and comparison lists */
+.list-filter {
+  max-width: 30rem;
+  margin-top: 1.4rem;
+}
+
+.list-filter label {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+}
+
+.list-filter input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.5rem 0.8rem;
+  border: 1px solid var(--ink-faint);
+  background: var(--paper-raised);
+  color: var(--ink);
+  font: inherit;
+}
+
+.list-filter-status {
+  min-height: 1.6em;
+  margin: 0.4rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+}
+
 /* Full article index (/[locale]/articles): a compact text list, light however many articles exist */
 .article-index {
   list-style: none;

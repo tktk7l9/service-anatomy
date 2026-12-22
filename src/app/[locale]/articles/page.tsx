@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { IntentLink } from "@/components/intent-link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/json-ld";
+import { ListFilter } from "@/components/list-filter";
 import { ALL_ARTICLES } from "@/engine/articles";
 import { hasAffiliate } from "@/engine/articles/disclosure";
 import { formatDate } from "@/engine/format/date";
@@ -69,7 +70,13 @@ export default async function ArticlesIndexPage({
         </p>
         <p className="listing-lead">{dict.listing.allLead}</p>
       </header>
-      <ol className="article-index">
+      <ListFilter
+        listId="article-index"
+        label={dict.filter.articles}
+        countTemplate={dict.filter.count}
+        emptyMessage={dict.filter.empty}
+      />
+      <ol id="article-index" className="article-index">
         {ALL_ARTICLES.map((article) => {
           const { frontmatter } = article[locale];
           return (

@@ -10,9 +10,17 @@ export type TechIndexRow = readonly [slug: string, name: string, count: number];
  * The tech index: over 1,100 links. A client component only for its size: the RSC payload carries
  * these short rows instead of the element tree of every <li> (it was more than half of the page).
  */
-export function TechIndexList({ rows, locale }: { rows: readonly TechIndexRow[]; locale: Locale }) {
+export function TechIndexList({
+  id,
+  rows,
+  locale,
+}: {
+  id: string;
+  rows: readonly TechIndexRow[];
+  locale: Locale;
+}) {
   return (
-    <ul className="tag-list tech-index">
+    <ul id={id} className="tag-list tech-index">
       {rows.map(([slug, name, count]) => (
         <li key={slug}>
           <IntentLink href={`/${locale}/tech/${slug}`}>
