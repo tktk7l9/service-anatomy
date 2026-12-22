@@ -6,13 +6,17 @@ lead: "DeepSeek's API price list shows six prices for a single model: cache hit 
 category: ai-tool
 tags: [ai-assistant, llm, api, open-weights, coding-agent]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://www.deepseek.com/"
 vendor: "Hangzhou DeepSeek Artificial Intelligence Co., Ltd."
 origin: "CN"
 heroTheme: "deepseek"
-scores: { product: 4.0, ux: 3.5, tech: 4.5, business: 3.0 }
+scores: { product: 4.0, ux: 3.5, tech: 4.5, business: 3.5 }
+revisions:
+  - date: "2026-10-01"
+    scores: { product: 4.0, ux: 3.5, tech: 4.5, business: 3.0 }
+    note: "Scores at the time of the first anatomy, when no revenue or profit figures had been reported and the listing plan was still at an early stage."
 techStack:
   - layer: "Foundation model (current)"
     name: "DeepSeek-V4.1-Flash (552B MoE, Causal Encoder-Decoder, image input)"
@@ -65,7 +69,7 @@ sources:
     accessedAt: "2026-10-02"
   - label: "DeepSeek API Docs: Models & Pricing (models, context length, prices, peak/off-peak)"
     url: "https://api-docs.deepseek.com/quick_start/pricing"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-22"
   - label: "DeepSeek API Docs: Change Log (entries up to 2026-09-10)"
     url: "https://api-docs.deepseek.com/updates"
     accessedAt: "2026-10-01"
@@ -119,10 +123,28 @@ sources:
     accessedAt: "2026-10-01"
   - label: "Anthropic official docs: Pricing (reference point for the price comparison)"
     url: "https://platform.claude.com/docs/en/about-claude/pricing"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "DeepSeek news: DeepSeek-V4.1-Flash-1214 (2026-12-14)"
     url: "https://api-docs.deepseek.com/news/news261214/"
     accessedAt: "2026-12-21"
+  - label: "DeepSeek official: summary of its AI systemic risk management policy (December 2026, PDF in Chinese)"
+    url: "https://fe-static.deepseek.com/chat/transparency/a683d4a380e91fbd5582f08ac33b1afc314e51b3d335c5bdf1827cf536498e18.pdf"
+    accessedAt: "2026-12-22"
+  - label: "Mistral official docs: Pricing (rates for DeepSeek V4.1 Flash 1017)"
+    url: "https://docs.mistral.ai/inference/pricing"
+    accessedAt: "2026-12-22"
+  - label: "The Edge Malaysia (Bloomberg): DeepSeek raises about $15 billion (2026-10-22)"
+    url: "https://theedgemalaysia.com/node/822797"
+    accessedAt: "2026-12-22"
+  - label: "SCMP (Reuters): DeepSeek said to target a $250 billion valuation in a Shanghai IPO (2026-12-10)"
+    url: "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo"
+    accessedAt: "2026-12-22"
+  - label: "The Standard: revenue, loss and margins for January-July 2026, citing The Information (2026-08-26)"
+    url: "https://www.thestandard.com.hk/finance/article/341002/DeepSeeks-first-seven-month-revenue-surged-tenfold-to-475-million-yuan-report-says"
+    accessedAt: "2026-12-22"
+  - label: "The Next Web: annualised revenue run rate said to reach $1 billion (2026-09-24)"
+    url: "https://thenextweb.com/news/deepseek-revenue-run-rate-1bn"
+    accessedAt: "2026-12-22"
 ---
 
 ## What it is
@@ -134,7 +156,7 @@ The footer of the Chinese-language site names the operator as 杭州深度求索
 :::
 
 :::fact
-On founding and ownership, we could not find a page on DeepSeek's own site that describes its investors or funding (as of 2026-10-01). According to Wikipedia's aggregated account, the Chinese hedge fund High-Flyer announced an AGI research lab on 14 April 2023, and that lab was spun off as an independent company on 17 July 2023. High-Flyer is described as its principal investor, and co-founder Liang Wenfeng serves as CEO. The same source says DeepSeek raised US$7 billion in a Series A round in May 2026 at a post-money valuation of US$52 billion, and that Bloomberg and the Financial Times reported in July 2026 that it had begun preparing for an IPO. All of this is secondary information; we have not confirmed an official announcement.
+On founding and ownership, we could not find a page on DeepSeek's own site that describes its investors or funding. Everything below is secondary information, mostly press reports; we have not found an official announcement by the company. According to Wikipedia's aggregated account, the Chinese hedge fund High-Flyer announced an AGI research lab on 14 April 2023, and that lab was spun off as an independent company on 17 July 2023. Co-founder Liang Wenfeng serves as CEO. Its first outside round closed in June 2026 at about 50 billion yuan (roughly $7 billion) (The Next Web, 2026-09-24). On 22 October, Bloomberg reported that a second round had raised about 100 billion yuan (roughly $15 billion), with CATL and Tencent among the biggest investors. According to Reuters (2026-12-10), that round valued DeepSeek at more than 600 billion yuan (about $90 billion), and the company now aims for a listing on Shanghai's STAR Market at a valuation of around $250 billion, with filings by early February 2027.
 :::
 
 :::pull
@@ -198,23 +220,35 @@ The history of price changes is also on the record. According to the Change Log,
 :::
 
 :::fact
-As a reference point for the price level, we cite Anthropic's official price list (checked 2026-10-01): Claude Haiku 4.5 is listed at $1 per million input tokens and $5 per million output tokens, and Claude Opus 5.5 at $4 and $20. This is a comparison of list prices only; it does not imply that the models are equivalent in capability or purpose.
+As a reference point for the price level, we cite Anthropic's official price list (checked 2026-12-22). Claude Opus 5.6 is listed at $4 per million input tokens and $20 per million output tokens. Claude Haiku 5.5 is listed at $0.10 and $0.50 for prompts up to 100,000 tokens, and $0.50 and $2.50 above that. For short prompts that miss the cache, then, Haiku 5.5's list price is below deepseek-flash's off-peak price ($0.15 and $0.60). This is a comparison of list prices only; it does not imply that the models are equivalent in capability or purpose.
 :::
 
 :::fact
 Where data is stored and which law governs are written into the policy and the terms. The privacy policy states that DeepSeek stores the information it collects on secure servers located in the People's Republic of China. Sections 9.1 and 9.2 of the Terms of Use and sections 10.1 and 10.2 of the Open Platform terms set the governing law as "the laws of the People's Republic of China in the mainland", and provide that disputes not settled by negotiation may be brought before a court with jurisdiction over the registered office of Hangzhou DeepSeek Artificial Intelligence Co., Ltd. On 3 February 2025 (updated 5 March 2025), Japan's Personal Information Protection Commission published an information notice on what the company's privacy policy says, in two points: data including personal information obtained through the service is stored on servers located in the People's Republic of China, and the laws of the People's Republic of China apply to that data.
 :::
 
-:::guess
-Publishing weights under MIT means other clouds and users' own infrastructure can run the same model. That the company's own API can still charge is presumably because the thing on sale is operational efficiency rather than the model. For deepseek-flash, a cache-hit input token ($0.006 per million) costs one-fiftieth of a cache miss ($0.30), and off-peak halves it again (for deepseek-v4-pro the ratio is one-thirtieth: $0.044 against $1.32). That price appears to be possible because DeepSeek controls both a mechanism that keeps the KV cache on disk and time-of-day pricing that shifts work into demand troughs, on its own equipment. A third party holding the weights would presumably need comparable cache infrastructure and utilisation to match the same unit price.
+:::fact
+With the weights public, other companies sell the same model. France's [Mistral AI](/en/articles/mistral) carries DeepSeek V4.1 Flash 1017 in its own API as a third-party model (checked 2026-12-22, public preview). It charges $0.30 for input, $0.007 for cached input and $1.20 for output, nearly the same as DeepSeek's own peak price.
+:::
+
+:::fact
+The conditions for continuing to publish weights are now in writing too. In December 2026 DeepSeek published a summary of its AI systemic risk management policy (a PDF in Chinese). It sorts models into three levels for each risk area. L1 models fall below the strongest open-weight reference model, and their weights can be released. L2 models match or exceed that reference but fall short of the frontier; releasing them requires an analysis against red lines, mitigations and internal approval. L3 models match the frontier, and their weights can be released only if the analysis documents a margin between the remaining risk and the red line. The risks covered include cyberattacks and chemical and biological threats. The document does not say which level any existing model falls into.
 :::
 
 :::guess
-Whether the API alone is profitable at these prices cannot be judged from public information. Revenue, profit and inference cost are not disclosed. Wikipedia notes that the company has said it focuses on research and has no immediate plans for commercialisation. The official announcement includes a line inviting enquiries about "a large-scale deployment with 2,000 GPUs + a storage cluster", which may indicate that it is exploring deployment support on customers' own infrastructure as a revenue path beyond the API. If the reported funding round and IPO preparation are accurate, the company could be read as moving from a stage where research is paid for by its backer to one where it explains revenue prospects to outside investors. These are inferences from secondary information, and other readings are possible.
+Publishing weights under MIT means other clouds and users' own infrastructure can run the same model. That the company's own API can still charge is presumably because the thing on sale is operational efficiency rather than the model. For deepseek-flash, a cache-hit input token ($0.006 per million) costs one-fiftieth of a cache miss ($0.30), and off-peak halves it again (for deepseek-v4-pro the ratio is one-thirtieth: $0.044 against $1.32). That price appears to be possible because DeepSeek controls both a mechanism that keeps the KV cache on disk and time-of-day pricing that shifts work into demand troughs, on its own equipment. Mistral's price shows that a third party can match the peak rate. What it does not match is the half price in demand troughs. The advantage of the official API therefore appears to lie less in the weights than in being able to create cheap hours by shaping utilisation.
+:::
+
+:::fact
+The company has not published results, but reported figures have appeared. According to The Standard (2026-08-26), citing The Information, revenue for January to July 2026 was about 475 million yuan, roughly a tenfold increase. The net loss for the same period was about 715 million yuan, after a net loss of 935 million yuan for the whole of 2025. Gross margin was put at 44.6% overall and 82.9% for the API. The Next Web (2026-09-24), citing a later report by The Information, said the annualised revenue run rate had reached $1 billion, up from under $500 million a few months earlier. DeepSeek has not commented.
+:::
+
+:::guess
+If the reported figures are right, the API appears to make money on each call, and the losses come mainly from spending on research and compute. The company has not published these numbers itself, though, so nothing firm can be said. The official announcement includes a line inviting enquiries about "a large-scale deployment with 2,000 GPUs + a storage cluster", which may indicate that it is exploring deployment support on customers' own infrastructure as a revenue path beyond the API. If the reported listing plan goes ahead, the company will move from a stage where its founder's side paid for research to one where it explains revenue prospects to outside investors. That a policy of releasing frontier weights only under conditions appeared at the same time looks like part of that change. These are inferences from secondary information, and other readings are possible.
 :::
 
 :::guess
 For those considering it, the question is likely to be less about price than about where data lives. With the official chat app and API, the policy says data is stored on servers in China and Chinese law applies. Running the MIT-licensed weights on one's own infrastructure or a third-party cloud would presumably fall outside that clause. Having two routes to the same model, a cheap official API and open weights whose location you choose, appears to be a design that lets users pick by use case. Which to choose depends on the nature of the data and each organisation's own rules.
 :::
 
-Give the weights away under MIT, price the API finely by cache and time of day, and make chat free. What the dissection of DeepSeek shows is a design that puts a price not on the scarcity of a model but on the operational efficiency of keeping long contexts cheaply and reusing them. Its profitability and the details of its ownership are not public. What public information does confirm is the correspondence: the price list was rewritten twice within one month, and the official announcement and model card explain the price cut by the compression of the KV cache.
+Give the weights away under MIT, price the API finely by cache and time of day, and make chat free. What the dissection of DeepSeek shows is a design that puts a price not on the scarcity of a model but on the operational efficiency of keeping long contexts cheaply and reusing them. The price list was rewritten twice between August and September 2026, and the official announcement and model card explain the price cut by the compression of the KV cache. The open question is how long this design can assume that weights are given away unconditionally. Releases of frontier models now come with conditions, and a listing is reported to be on the way. Profitability and ownership will probably appear in an official document for the first time when that application is filed.
