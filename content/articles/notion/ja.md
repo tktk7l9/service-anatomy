@@ -99,6 +99,15 @@ sources:
   - label: "Notion公式ヘルプ: Notion AI security & privacy practices"
     url: "https://www.notion.com/help/notion-ai-security-practices"
     accessedAt: "2026-12-22"
+  - label: "Notion公式: 料金ページ"
+    url: "https://www.notion.com/pricing"
+    accessedAt: "2026-12-22"
+  - label: "Matthias Frank: Notion無料プランのブロック上限と全プランのファイル容量上限（2026年12月）"
+    url: "https://matthiasfrank.de/en/notion-updates/notion-free-plan-block-limit-for-one-person-workspaces-and-a-file-storage-limit-on-every-plan/"
+    accessedAt: "2026-12-22"
+  - label: "Fast Company: Notion’s AI pivot is alienating the users who made it popular（2026-12-07）"
+    url: "https://fastcompany.com/91654035/notions-ai-pivot-is-alienating-the-users-who-made-it-popular"
+    accessedAt: "2026-12-22"
 aiTraining:
   plans:
     - name: "すべてのプラン"
@@ -173,6 +182,10 @@ Notionの収益はフリーミアムSaaSの教科書に、ボトムアップ導�
 
 :::fact
 【**定点観測 2026-07-17**】Notion公式ブログ（2026年1月）によれば、GIC（新規）・Sequoia Capital・Index Ventures（既存）が参加する約2億7,000万ドルの従業員株式売却（tender offer）を評価額110億ドルで実施した。評価額の更新は2021年10月のシリーズC（2億7,500万ドル調達・評価額100億ドル）以来で、CNBC（2025年9月）はこれを最後に外部資金調達をしていないと報じている。同ブログは「ARRの50%超がAI対応顧客からのもので、その比率は過去1年で2倍以上になった」と明かしている。Forbes（2025年12月）は年間経常収益（ARR）が2025年末までに6億ドルを超えたと報じた。初回解剖時（2024年4月Forbes報道の評価額100億ドル）にはなかった、AI収益比率という定量的な裏付けが加わったため、ビジネス軸のスコアを4.5→5.0に更新する。
+:::
+
+:::fact
+個人が無料で使える範囲は、2026年11月に狭くなった。Notionの更新を追うMatthias Frankのまとめによれば、11月23日以降に1人で作った無料のワークスペースは、作れるブロックが合計5,000個までになった。消しても個数は戻らず、上限に達すると3日の猶予の後、今ある内容の閲覧や編集はできても、新しいブロックは足せない。それより前に作ったワークスペースと有料プランには、個数の上限がない。ファイルの合計容量も全プランで決められ、公式の料金ページ（2026年12月22日確認）では無料が512MB、Plusが256GBから、Businessが512GBから。Fast Company（2026年12月7日）は、古い無料のワークスペースを無制限のまま保つとは、Notionが約束していないと伝えている。
 :::
 
 訂正（2026年10月19日）。初版では直前の評価額100億ドルを2022年のものとしていたが、CNBC（2025年9月）とForbes（2025年12月）はいずれも2021年10月のシリーズCの評価額としており、本文を改めた。
