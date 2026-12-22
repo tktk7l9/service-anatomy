@@ -32,6 +32,9 @@ sources:
   - label: "Elastic Security Labs: Phantom in the vault (2026-04-14)"
     url: "https://www.elastic.co/security-labs/phantom-in-the-vault"
     accessedAt: "2026-12-22"
+  - label: "Matthias Frank: Notion Free plan block limit for one-person workspaces and a file storage limit on every plan (December 2026)"
+    url: "https://matthiasfrank.de/en/notion-updates/notion-free-plan-block-limit-for-one-person-workspaces-and-a-file-storage-limit-on-every-plan/"
+    accessedAt: "2026-12-22"
 ---
 
 [Notion](/en/articles/notion) and [Obsidian](/en/articles/obsidian) both deal in notes. Same category — productivity — and both articles carry the note-taking tag. Yet cross-referencing both articles' techStack mechanically turns up exactly one shared technology: Cloudflare. And it isn't anything that powers a note — it was observed at the layer that serves both companies' websites. Two products handling the same thing pass each other almost completely in their technology.
@@ -71,6 +74,8 @@ The incident on the holding side happened at a vendor one step beyond the compan
 Notion is a textbook SaaS expanding from freemium into the enterprise, and in January 2026 it officially announced an employee share sale at an $11 billion valuation. It walks the classic road: buy growth with VC capital, build enterprise contracts on the data you hold.
 
 Obsidian gives the core app away and sells exactly two things — Sync and Publish, both remedies for the inconveniences of being local. No outside investors. No published user counts or ARR.
+
+Notion's free plan gained limits in November 2026: a workspace created by one person on or after November 23 gets 5,000 blocks and 512 MB of files in total. Obsidian's app keeps notes on the user's own device, so there is no storage for the company to ration in the first place. The side that stores your data keeps paying for the storage, so it has to draw a line around what is free.
 
 :::guess
 This contrast reads as a difference in how each company designs switching costs. Because Notion holds the data, leaving means migration work — which underpins enterprise pricing and contract retention. Obsidian's data is just Markdown files; abandon the app tomorrow and you lose nothing. Its stated philosophy of "file over app" doubles as a declaration that it deliberately forfeits switching costs. A business that sells trust instead of lock-in sits uneasily with promises of growth to investors — the zero-investor funding policy looks like both a principle and a necessity of this business model.

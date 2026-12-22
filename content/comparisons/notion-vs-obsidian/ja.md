@@ -32,6 +32,9 @@ sources:
   - label: "Elastic Security Labs: Phantom in the vault（2026-04-14）"
     url: "https://www.elastic.co/security-labs/phantom-in-the-vault"
     accessedAt: "2026-12-22"
+  - label: "Matthias Frank: Notion無料プランのブロック上限と全プランのファイル容量上限（2026年12月）"
+    url: "https://matthiasfrank.de/en/notion-updates/notion-free-plan-block-limit-for-one-person-workspaces-and-a-file-storage-limit-on-every-plan/"
+    accessedAt: "2026-12-22"
 ---
 
 [Notion](/ja/articles/notion)と[Obsidian](/ja/articles/obsidian)は、どちらも「ノート」を扱う。カテゴリは同じ生産性ツールで、タグにはどちらもnote-takingが付いている。だが両記事のtechStackを機械的に突き合わせると、重なった技術は1つだけだった——Cloudflare。それもノートを支える技術ではなく、両社の公式サイトを配信する層で観測されたものだ。同じものを扱う2つのプロダクトが、技術の中身ではほぼ完全にすれ違っている。
@@ -71,6 +74,8 @@ Notionのセキュリティ勧告（2026年11月12日更新）によれば、Not
 Notionはフリーミアムからエンタープライズへ広がる典型的なSaaSで、2026年1月には評価額110億ドルでの従業員株式売却を公式発表した。VC資本で成長を買い、預かったデータを軸に企業契約を積み上げる王道を歩いている。
 
 Obsidianは本体を無料で配り、SyncとPublishという「ローカルであることの不便の解消」だけを売る。外部投資家はいない。ユーザー数もARRも公表していない。
+
+Notionの無料プランには、2026年11月23日以降に1人で作ったワークスペースから、ブロック合計5,000個、ファイル合計512MBの上限が付いた。Obsidianの本体は、ノートを利用者の端末に置くので、会社が容量に線を引く場面がそもそもない。預かる側は置き場所の費用を払い続けるので、無料の範囲に線を引く必要がある。
 
 :::guess
 この対比は、スイッチングコストの設計の違いとして読めるとみられる。Notionはデータを預かる構造上、離脱には移行作業が伴い、それが企業向けの単価と契約の継続性を支えている。ObsidianのデータはただのMarkdownファイルであり、明日アプリを捨てても何も失われない——公式が掲げる「file over app」は、スイッチングコストを意図的に放棄する宣言でもある。縛れない代わりに信頼を売る商売は、投資家への成長の約束と両立しにくい。投資家ゼロという資金方針は理念であると同時に、このビジネスモデルの必然だったとみられる。

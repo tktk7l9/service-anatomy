@@ -99,6 +99,15 @@ sources:
   - label: "Notion Help Center: Notion AI security & privacy practices"
     url: "https://www.notion.com/help/notion-ai-security-practices"
     accessedAt: "2026-12-22"
+  - label: "Notion: pricing page"
+    url: "https://www.notion.com/pricing"
+    accessedAt: "2026-12-22"
+  - label: "Matthias Frank: Notion Free plan block limit for one-person workspaces and a file storage limit on every plan (December 2026)"
+    url: "https://matthiasfrank.de/en/notion-updates/notion-free-plan-block-limit-for-one-person-workspaces-and-a-file-storage-limit-on-every-plan/"
+    accessedAt: "2026-12-22"
+  - label: "Fast Company: Notion’s AI pivot is alienating the users who made it popular (2026-12-07)"
+    url: "https://fastcompany.com/91654035/notions-ai-pivot-is-alienating-the-users-who-made-it-popular"
+    accessedAt: "2026-12-22"
 aiTraining:
   plans:
     - name: "All plans"
@@ -173,6 +182,10 @@ Individuals get a free plan; paid tiers step up through Plus, Business, and Ente
 
 :::fact
 【**Re-observed 2026-07-17**】Per Notion's official blog (January 2026), the company completed an employee tender offer of roughly $270 million — with GIC joining as a new investor alongside returning backers Sequoia Capital and Index Ventures — at an $11 billion valuation. It is the first new valuation since the October 2021 Series C ($275 million raised at $10 billion), which CNBC (September 2025) reports as the company's most recent outside fundraising. The same post states that "more than 50% of our ARR came from AI-enabled customers, and that percentage more than doubled over the last year." Forbes (December 2025) reported annual recurring revenue crossed $600 million by the end of 2025. Initial publication cited only Forbes' April 2024 valuation figure of $10B; this quantitative confirmation of AI-driven revenue share is new, so we raise the business axis from 4.5 to 5.0.
+:::
+
+:::fact
+What an individual can do for free shrank in November 2026. According to a write-up by Matthias Frank, who tracks Notion's updates, a free workspace created by one person on or after November 23 can hold 5,000 blocks in total. Deleting blocks does not give them back, and after the limit and a three-day grace period, existing content can still be read and edited but no new blocks can be added. Workspaces created earlier and paid plans have no block limit. Total file storage is now set for every plan too: per the official pricing page (checked December 22, 2026), 512 MB on Free, from 256 GB on Plus, and from 512 GB on Business. Fast Company (December 7, 2026) reported that Notion has not promised to keep older free workspaces unlimited indefinitely.
 :::
 
 Correction (October 19, 2026). The first version dated the preceding $10 billion valuation to 2022. CNBC (September 2025) and Forbes (December 2025) both attribute it to the October 2021 Series C, and the text has been revised accordingly.

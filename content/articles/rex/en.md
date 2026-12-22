@@ -148,7 +148,7 @@ The part that draws the screen is open. The conventions with programs are open. 
 We have not installed or tried Rex. What follows is an analysis of the design described in the official documents, not an assessment of how it feels or how fast it is.
 
 - **"Which one is waiting" is the axis of the list**. According to the product page, sessions are sorted into working, waiting on you, and done. The list is organized by whether a person is needed, not by tab order.
-- **A distant machine is treated like the local one**. You connect to a remote server over SSH or Tailscale, and the page describes a shared clipboard, file transfer by drag and drop, and port forwarding.
+- **A distant machine is treated like the local one**. You connect to a remote server over SSH or [Tailscale](/en/articles/tailscale), and the page describes a shared clipboard, file transfer by drag and drop, and port forwarding.
 - **No account to create**. Neither the client nor the server needs an account, and the server sits on your own machine. Your work is not entrusted to the company's servers.
 - **There is an iPhone and iPad app**. The October test started on the Mac, but the iOS app became available together with the general release in December. It connects to the same server and opens the same sessions.
 
