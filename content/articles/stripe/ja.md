@@ -6,7 +6,7 @@ lead: "Stripeの製品を画面で見たことがある人は少ない。開発�
 category: saas
 tags: [payments, fintech, api, ruby, developer-experience, merchant-of-record, sales-tax, ai-agent]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-03"
 serviceUrl: "https://stripe.com/"
 expires:
@@ -166,6 +166,12 @@ sources:
   - label: "Stripe ニュースルーム: Stripe and Anthropic help entrepreneurs run their business inside Claude Duet（2026-10-21）"
     url: "https://stripe.com/newsroom/news/anthropic-and-stripe"
     accessedAt: "2026-12-21"
+  - label: "Stripe公式ニュースルーム: 日本市場参入10周年の発表（2026-09-30）"
+    url: "https://stripe.com/jp/newsroom/news/stripe-marks-10-years-in-japan-with-new-products-to-accelerate-the-growth-of-digital-businesses"
+    accessedAt: "2026-12-22"
+  - label: "Stripeドキュメント: Terminalの対応国と決済手段"
+    url: "https://docs.stripe.com/terminal/payments/collect-card-payment/supported-card-brands"
+    accessedAt: "2026-12-22"
 ---
 
 Stripeはオンライン決済のインフラを提供する。2010年にアイルランド出身のPatrick・John Collison兄弟が米国で創業し、「インターネットのGDPを増やす」をミッションに掲げる。エンドユーザーがStripeの画面を見ることはほとんどない。ECサイトやSaaSの決済ボタンの裏側で、APIとして動くのがこの会社の製品だ。その製品の範囲が、2026年に大きく広がった。決済の部品を売る会社が、税とチャージバックと購入者の問い合わせを丸ごと引き受ける「売り手」にもなり、従量課金の計測、AIモデルへの振り分け、中小企業向けの融資まで買い足している。
@@ -237,6 +243,10 @@ Stripeの収益は決済手数料を中核に、課金管理（Billing）、請�
 
 :::fact
 当サイトは2026年11月3日に、日本・英国・カナダ向けの公式の料金ページを読んだ。米国向けの料金ページ（stripe.com/us/pricing）は、当サイトの所在地からは /ja-us/pricing、/pricing を経て日本向けのページへ転送されて読めなかったため、米国の料率は載せていない。標準の料金で、オンラインのカード決済は、日本が成功した決済ごとに3.6%（通貨換算が必要なら2%を加算）、英国は標準的な英国カードが1.5% + 20p、プレミアムな英国カードが2.8% + 20p、欧州経済領域のカードが2.5% + 20p、その他の海外カードが3.15% + 20p（通貨換算が必要ならそれぞれ2%を加算）、カナダは国内カードが2.9% + CA$0.30で、手入力のカードは0.5%、海外カードは0.8%、通貨換算は2%をそれぞれ加算する。日本の料金ページには、コンビニ決済3.6%（最低120円）、PayPay 3.98%（デジタルコンテンツ事業は9.48%）、銀行振込1.5%、不審請求の申し立て1件1,500円も載る。共通する部品は、Billingの従量制がBilling取引額の0.7%、Invoicing Starterが支払い済み請求書1件につき0.4%、Revenue Recognitionが取引額の0.25%だ。日本の料金ページは、従量課金のMetronomeを独立した行として載せ、スタートアップ向けのプランを取り込みイベント1,000件あたり0.04ドルと請求額の0.8%としている。
+:::
+
+:::fact
+日本向けの品ぞろえは2026年の秋に広がった。9月30日の「Stripe Tour Tokyo 2026」の発表によれば、日本でStripeを使う事業者は15万社を超え、2025年には4万5,000社が新しく導入した。同じ発表で、d払い・au PAY・楽天ペイ・メルペイ・AEON Payへの先行対応（まずオンライン決済から）、Androidスマートフォンでのタッチ決済、据え置き型の端末Stripe Reader T600、カードのネットワーク費用とStripeの手数料を分けて示す「コストプラス」の料金体系が加わった。事業資金を前払いするStripe Capitalは、三井住友カードと組んで2027年初旬に日本で始める予定だ。対面決済のTerminalは、12月22日に確認したドキュメントでは日本が通常の対応国に入り、プレビューの表示が消えている。店頭で競う[Squareとの比較](/ja/compare/square-vs-stripe)は別の記事にまとめた。
 :::
 
 :::fact

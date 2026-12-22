@@ -1,13 +1,13 @@
 ---
 service: "Square"
 title: "Thirteen Years After the White Card Reader — Square Entered Japan With Sumitomo Mitsui Card, and Now Bundles POS, Funding and AI Into One Account Behind 2.5% In-Person Fees and Next-Business-Day Payouts"
-description: "In May 2013 Square landed in Japan with Sumitomo Mitsui Card as its domestic acquirer, bringing card acceptance to sole proprietors with a stamp-sized reader and a 3.25% fee. Thirteen years on, in-person fees start at 2.5% under conditions, payouts arrive the next business day for SMBC and Mizuho accounts, the hardware line runs from a ¥4,980 reader to a ¥99,980 register, and the account now includes funding of up to ¥30 million against future sales, instant transfers at 1.5%, and a free conversational AI. Parent Block, Inc.'s Square segment posted $8.45 billion in revenue and $3.94 billion in gross profit on $250 billion of payment volume in 2025. We dissect how Square is built and how it earns, from its official fee schedule and press releases, SEC filings, and our own observations."
+description: "In May 2013 Square landed in Japan with Sumitomo Mitsui Card as its domestic acquirer, bringing card acceptance to sole proprietors with a stamp-sized reader and a 3.25% fee. Thirteen years on, in-person fees start at 2.5% under conditions, payouts arrive the next business day for SMBC and Mizuho accounts, the hardware line runs from a ¥4,980 reader to a ¥99,980 register, and the account now includes funding of up to ¥30 million against future sales, instant transfers at 1.95%, and a free conversational AI. Parent Block, Inc.'s Square segment posted $8.45 billion in revenue and $3.94 billion in gross profit on $250 billion of payment volume in 2025. We dissect how Square is built and how it earns, from its official fee schedule and press releases, SEC filings, and our own observations."
 lead: "A small white card reader born in the United States in 2009 turned a smartphone into a card terminal. The first country that company chose outside North America was Japan, where it launched on May 23, 2013 in partnership with Sumitomo Mitsui Card. In the thirteen years since, Square has changed from a card-reader company into a platform for businesses that offers point of sale, online stores, invoices, appointments, funding and an AI assistant under one account. It opens the door at ¥0 a month, takes a fee on every payment, and uses that payment data to decide who gets a loan. We dissect how a cashless platform for small shops is built and how it makes money."
 category: saas
 tags: [payments, fintech, pos, small-business, hardware, aws]
 publishedAt: "2026-09-30"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://squareup.com/jp/ja"
 affiliate:
   url: "https://af.moshimo.com/af/c/click?a_id=5828004&p_id=1151&pc_id=1733&pl_id=17641"
@@ -56,7 +56,7 @@ sources:
     accessedAt: "2026-09-30"
   - label: "Square: Hardware line-up (prices)"
     url: "https://squareup.com/jp/ja/hardware"
-    accessedAt: "2026-09-30"
+    accessedAt: "2026-12-22"
   - label: "Square: Square launches in Japan (2013-05-23)"
     url: "https://squareup.com/jp/ja/press/jp-square-arrives-in-japan"
     accessedAt: "2026-09-30"
@@ -105,6 +105,9 @@ sources:
   - label: "Pulse 2.0: Block's Q3 2026 gross profit (2026-11-06)"
     url: "https://pulse2.com/block-reports-3-24-billion-in-third-quarter-2026-gross-profit-up-22-as-cash-app-reaches-60-million-active-users/"
     accessedAt: "2026-12-21"
+  - label: "Square Help Center: instant transfer (1.95% fee, limits)"
+    url: "https://squareup.com/help/jp/ja/article/8590"
+    accessedAt: "2026-12-22"
 ---
 
 For a long time, accepting cards meant a merchant-account review, a fixed terminal and a monthly fee, all bundled together. Square replaced that with a free app, a small reader that plugs into a phone, and a fee paid only when a payment happens. Thirteen years after arriving in Japan, the reader is no longer free, the hardware line has grown to six devices, the fees have come down, and lending and AI now sit behind the payments. What is free and what pays the bills is spelled out plainly in the fee schedule and the parent company's filings.
@@ -122,7 +125,7 @@ According to the official pricing page (viewed 2026-09-30), there are no setup o
 :::
 
 :::fact
-According to the official hardware page (viewed 2026-09-30), the line-up consists of six devices, tax included: Square Reader (2nd generation) at ¥4,980, Square Stand at ¥29,980, Square Kiosk at ¥29,980, Square Terminal at ¥39,980, Square Handheld at ¥44,980 and Square Register (2nd generation) at ¥99,980. All but the reader can be paid in 12 or 24 monthly installments. According to the press release of March 31, 2026, the second-generation Register processes up to 40% faster thanks to a higher-performance processor and expanded memory, carries an IP54 dust and splash rating, and in 2025 62% of US food and beverage sellers with more than $500,000 in annual volume were using Square Register.
+According to the official hardware page (viewed 2026-09-30), the line-up consists of six devices, tax included: Square Reader (2nd generation) at ¥4,980, Square Stand at ¥29,980, Square Kiosk at ¥29,980, Square Terminal at ¥39,980, Square Handheld at ¥44,980 and Square Register (2nd generation) at ¥99,980. All but the reader can be paid in 12 or 24 monthly installments. When checked on December 22, the dedicated Kiosk device was gone from the list, and the page instead introduced the "Square Kiosk Lite" app, which takes self-service orders on a Square Stand. According to the press release of March 31, 2026, the second-generation Register processes up to 40% faster thanks to a higher-performance processor and expanded memory, carries an IP54 dust and splash rating, and in 2025 62% of US food and beverage sellers with more than $500,000 in annual volume were using Square Register.
 :::
 
 :::pull
@@ -136,7 +139,7 @@ The entry point is ¥0 a month and a ¥4,980 reader. From there, Square takes 2.
 Square's UX is built around two ideas: you can take payments the day you sign up, and the work that follows a payment lives on the same screen. The way the pricing page is written reflects that design.
 
 - **Show fees by payment scenario**. Four scenes, in-person, online, invoice and browser, each with a single rate and no column for a monthly fee. "Pay nothing when you do not use it" is communicated by the shape of the table itself.
-- **Sell payout speed as a feature**. The condition for next-business-day payouts is written as bank names, Sumitomo Mitsui Banking Corporation or Mizuho Bank, with everything else clearly marked as weekly on Fridays. The Instant Transfer service launched on December 16, 2025 moves money to the bank in minutes for 1.5% of the amount. A restaurant in Wakayama quoted in the press release said it had always wanted to convert sales to cash before its large payments around the 10th of each month; a cash-flow pain point became a paid feature.
+- **Sell payout speed as a feature**. The condition for next-business-day payouts is written as bank names, Sumitomo Mitsui Banking Corporation or Mizuho Bank, with everything else clearly marked as weekly on Fridays. The Instant Transfer service launched on December 16, 2025 moves money to the bank in minutes for a fee: 1.5% of the amount at launch, and 1.95% when checked on December 22, 2026. A restaurant in Wakayama quoted in the press release said it had always wanted to convert sales to cash before its large payments around the 10th of each month; a cash-flow pain point became a paid feature.
 - **Let sellers climb a hardware ladder**. Start with the ¥4,980 reader; add Terminal if you need receipt printing, Handheld if you take orders at the table, Stand if you already own an iPad. Six rungs matched to the size and type of the shop, with installment plans published officially.
 - **Put AI on the same screen at no extra charge**. Square AI, launched in Japan on March 10, 2026, is free for every Square seller and answers natural-language questions about sales and performance from the Square Dashboard app or web. A Square survey of 500 Japanese business owners cited in the release found that only 19.2% of small businesses use AI regularly and that owners spend an average of 3.66 hours a week analyzing business data.
 
