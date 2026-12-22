@@ -6,7 +6,7 @@ lead: "AIで700人分の顧客対応をこなせると胸を張った1年後、�
 category: saas
 tags: [fintech, bnpl, ai, customer-service, ipo]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.klarna.com/"
 vendor: "Klarna Group plc"
@@ -46,6 +46,9 @@ sources:
   - label: "Forbes: Klarna Reverses AI Push, Says Customers Prefer Human Support（2025-05・CEOのBloomberg発言引用）"
     url: "https://www.forbes.com/sites/quickerbettertech/2025/05/18/business-tech-news-klarna-reverses-on-ai-says-customers-like-talking-to-people/"
     accessedAt: "2026-07-20"
+  - label: "Quartz: Sweden designates Klarna a systemically important bank（2026-12-18）"
+    url: "https://qz.com/sweden-klarna-systemically-important-bank-regulation-121826"
+    accessedAt: "2026-12-22"
 ---
 
 AIで従業員700人分の仕事をこなせる——そう胸を張った1年余り後、同じCEOが「行き過ぎた、品質が落ちた」と認めて人間のオペレーターを呼び戻した。多くの企業がAI導入の成功事例ばかりを喧伝する中、Klarnaは失敗も含めて実測データを世界に晒し続けている稀有な会社だ。
@@ -97,6 +100,10 @@ Klarnaの収益は、加盟店からの決済手数料と消費者向け金融�
 
 :::fact
 その後の公式IR（2026年8月18日）によれば、2026年第2四半期（3か月）の売上は10億4,200万ドル（前年同期比27%増）、調整後営業利益は9,100万ドル（同214%増）、IFRSの純利益は900万ドル（前年同期は5,300万ドルの赤字）だった。2026年上半期の調整後営業利益は1億5,900万ドルで、2025年通期の6,500万ドルをすでに上回った。一方、同社は2026年第3四半期の調整後営業利益の見通しを500万〜1,500万ドルとし、第3四半期を「投資の四半期」と位置づけている。実際の2026年第3四半期（2026年11月17日発表）は、GMVが361億ドル（前年同期比10%増、米国は24%増）、売上が10億900万ドル（同12%増）、調整後営業利益は2,100万ドルで見通しを上回った一方、IFRSでは6,500万ドルの純損失（前年同期から3,000万ドル改善）だった。アクティブ消費者は1億2,200万人（7%増）、加盟店は135万（59%増）、貸倒引当金の繰入はGMV比0.56%（前年同期は0.72%）。2026年通期の調整後営業利益の見通しは2億8,000万〜3億ドルで据え置かれた。
+:::
+
+:::fact
+2026年12月には、銀行としての重みも増した。Quartz（2026-12-18）によれば、スウェーデン国債庁は、Klarna Bankを、破綻すれば金融システム全体に影響しうる「システム上重要な銀行」に指定した。今回加わったのは3行で、合わせて11行になる。破綻に備えて積む自己資本と適格負債の最低水準はリスク加重で21.04%と定められ、2029年12月31日から適用される。Klarnaは、指定はスウェーデンでの預金が増えたためで、利用者にとって変わることはないと説明している。
 :::
 
 :::guess

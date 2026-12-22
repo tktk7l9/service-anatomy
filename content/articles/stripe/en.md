@@ -172,6 +172,9 @@ sources:
   - label: "Stripe docs: Terminal countries and payment methods"
     url: "https://docs.stripe.com/terminal/payments/collect-card-payment/supported-card-brands"
     accessedAt: "2026-12-22"
+  - label: "Yahoo Finance (Investing.com): Stripe could reach $200 billion valuation in share sale, WSJ reports (2026-11-24)"
+    url: "https://sg.finance.yahoo.com/news/stripe-could-reach-200-billion-150706370.html"
+    accessedAt: "2026-12-22"
 ---
 
 Stripe provides the infrastructure for online payments. Brothers Patrick and John Collison, from Ireland, founded it in the US in 2010 with the mission to "increase the GDP of the internet." End users almost never see a Stripe screen; its product is an API running behind the payment buttons of online stores and SaaS apps. In 2026 the scope of that product widened sharply. The company that sells payment parts also became a "seller" that takes on tax, chargebacks and buyer questions, and it has been buying in usage metering, AI model routing and small-business lending.
@@ -179,7 +182,7 @@ Stripe provides the infrastructure for online payments. Brothers Patrick and Joh
 ## Service Overview
 
 :::fact
-According to the official newsroom's announcement of the 2025 annual letter (February 24, 2026), businesses on Stripe processed $1.9 trillion in total volume in 2025, up 34% year over year and equivalent to roughly 1.6% of global GDP. In the letter, the two cofounders wrote that Stripe's financial services power more than 5 million businesses directly or via platforms, including all of the top AI companies, 90% of the Dow Jones Industrial Average and 80% of the Nasdaq 100, and that 25% of all new Delaware corporations are created with Stripe Atlas. Stripe shipped more than 350 product updates in 2025 and "remained robustly profitable." The same day it announced a tender offer at a $159 billion (€135 billion) valuation to provide liquidity to current and former employees. Most of the funds come from investors including Thrive Capital, Coatue and a16z, and Stripe also uses a portion of its own capital to repurchase shares.
+According to the official newsroom's announcement of the 2025 annual letter (February 24, 2026), businesses on Stripe processed $1.9 trillion in total volume in 2025, up 34% year over year and equivalent to roughly 1.6% of global GDP. In the letter, the two cofounders wrote that Stripe's financial services power more than 5 million businesses directly or via platforms, including all of the top AI companies, 90% of the Dow Jones Industrial Average and 80% of the Nasdaq 100, and that 25% of all new Delaware corporations are created with Stripe Atlas. Stripe shipped more than 350 product updates in 2025 and "remained robustly profitable." The same day it announced a tender offer at a $159 billion (€135 billion) valuation to provide liquidity to current and former employees. Most of the funds come from investors including Thrive Capital, Coatue and a16z, and Stripe also uses a portion of its own capital to repurchase shares. On November 24, 2026, The Wall Street Journal reported that Stripe was discussing its next tender offer at a valuation above $200 billion, about 26% higher than in February. The talks are ongoing, terms could change, and a deal would likely close in early 2027.
 :::
 
 :::fact

@@ -6,7 +6,7 @@ lead: "拡張機能として作れば早かったはずのAIコードエディ�
 category: dev-tool
 tags: [ai, code-editor, vscode, developer-tools, funding]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://cursor.com/"
 vendor: "Anysphere, Inc.（2026年8月にSpaceXが買収。11月にGrok Buildへ改称）"
@@ -27,7 +27,7 @@ techStack:
   - layer: "推論インフラ（2024年時点）"
     name: "Fireworks AI"
     confidence: confirmed
-    evidence: "Fireworks AI公式ブログ（2024-06-23）に、CursorのFast Applyモデルを同社の投機的デコードAPIで配信していると明記。2024年6月時点の情報で、現在の利用状況は公式情報では確認できない"
+    evidence: "Fireworks AI公式ブログ（2024-06-23）に、CursorのFast Applyモデルを同社の投機的デコードAPIで配信していると明記。2024年6月時点の情報。Unite.AI（2026-11-13）によれば、Fireworks AIへの不正アクセスを受けて、Cursorは推論の通信をすべて同社から移した"
     evidenceUrl: "https://fireworks.ai/blog/cursor"
   - layer: "自社コーディングモデル"
     name: "Composer 2.5"
@@ -108,6 +108,9 @@ sources:
   - label: "Fireworks AI公式ブログ: Fast Apply（投機的デコードの技術詳細・2024-06）"
     url: "https://fireworks.ai/blog/cursor"
     accessedAt: "2026-10-02"
+  - label: "Unite.AI: Cursor Traces Breach to Access Key Exposed by Fireworks AI（2026-11-13）"
+    url: "https://www.unite.ai/cursor-traces-breach-to-access-key-exposed-by-fireworks-ai/"
+    accessedAt: "2026-12-22"
 ---
 
 拡張機能として作れば、開発は数ヶ月早く終わったはずだ。CursorはあえてVS Codeをフォークするという回り道を選んだ。[Linear](/ja/articles/linear)と同じく「開発者ツールの速度」を追求するこの会社は、公式発表によれば2025年1月に経常収益が1億ドルを超え、同年11月には年換算売上が10億ドルを超えた。
@@ -145,6 +148,20 @@ Fireworks AIの公式ブログ（2024年6月）によれば、Cursorのコード
 
 :::guess
 ファインチューニングした外部モデル（Fast Apply）、自社モデル（Composer）、そして親会社のGPUで鍛えるGrokという順番から、Cursorは「まず外部モデルの微調整で市場投入し、収益が確立してから自社モデルに資源を投じ、最後に計算資源そのものを確保する」という段階的な内製化を進めてきたとみられる。これはNani翻訳が複数のLLM APIをルーティングで使い分ける戦略とも、DeepLが最初から自社LLMに全振りする戦略とも異なる、第三の道だ。VS Codeフォークという選択も含め、Cursorの技術選定は「土台は借りて、差別化点だけ自作する」という効率重視の思想で貫かれていると推測される。ただし買収後は、借りていた土台の一部（計算資源とフロンティアモデル）がグループ内のものに置き換わりつつあるとも読める。
+:::
+
+## 2026年10月の不正アクセス
+
+:::fact
+Unite.AI（2026-11-13）がCursorの事故報告として伝えたところでは、2026年10月、推論の委託先だったFireworks AIへの不正アクセスで、Cursorが渡していたアクセスキーが第三者の手に渡った。そのキーで、Fireworks AIとの共有用の保管場所から、主に2025年のコーディングエージェントの記録が写し取られた。対象は、プライバシーモードを使っていない利用者の0.05%未満で、APIの認証情報が見られたのは顧客の0.01%未満だという。記録に残っていた認証情報を足がかりに、一部の社内ツールと、本番では使っていない古いソースコードの保管場所にも入られた。
+:::
+
+:::fact
+同じ報告によれば、10月29日には、Cursor用の拡張機能の配信キャッシュに、不正に作られた「Claude Code」の拡張機能が置かれた。約11時間のあいだに、多くて5,000人が受け取った可能性がある。Anthropicが公開したものではなく、Open VSXには広がっていない。Cursorは10月30日に利用者への通知を始め、推論の通信をすべてFireworks AIから移し、社内の認証情報を入れ替えた。顧客のコードの保管場所や本番のシステム、アプリの公式の更新には影響がないとしている。
+:::
+
+:::guess
+エディタの奥までAIを組み込む設計は、コードとやり取りの記録が、エディタの外の複数の会社を通ることも意味する。プライバシーモードを使っていたかどうかで影響が分かれたとされる点は、初期設定のまま使う人にとって、その1つの設定がエディタの機能と同じくらい重いことを示しているとみられる。
 :::
 
 ## ビジネスモデル

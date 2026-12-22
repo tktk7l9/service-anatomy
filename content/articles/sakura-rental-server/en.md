@@ -117,6 +117,12 @@ sources:
   - label: "Sakura support: new sign-ups for Sakura Rental Server and Managed Server suspended (2026-10-16, reopened October 22, Japanese)"
     url: "https://help.sakura.ad.jp/notification/n-2696/"
     accessedAt: "2026-12-22"
+  - label: "ASCII.jp: A string of outages at Sakura Rental Server, with emergency maintenance running long (2026-12-16, in Japanese)"
+    url: "https://ascii.jp/elem/000/004/461/4461605/"
+    accessedAt: "2026-12-22"
+  - label: "Sakura Internet support site: Sakura Rental Server outage (2026-12-21, in Japanese)"
+    url: "https://support.sakura.ad.jp/mainte/mainteentry.php?id=40351"
+    accessedAt: "2026-12-22"
 ---
 
 Sakura Rental Server is shared hosting: many customers split one server. It holds anything from a WordPress blog to a company website and email, starting at a few hundred yen a month. It is one of Japan's standard choices alongside [Xserver](/en/articles/xserver), [ConoHa WING](/en/articles/conoha-wing) and [Lolipop](/en/articles/lolipop), all dissected on this site. While those three opened entry points for AI agents one after another in 2026, Sakura Rental Server added, in February, a feature that blocks access from AI crawlers and assistants. Then in August, it disclosed unauthorized access to its own servers.
@@ -173,6 +179,10 @@ The same report says no clear evidence of data being taken outside has been foun
 
 :::guess
 The third report counts within the scope even the 368 accounts whose link could not be confirmed and the traces dating from July 2025, which suggests the disclosure was built so as not to understate the impact. At the same time, keeping the initial passwords issued at signup unhashed in the sales management system is a fact the company disclosed itself, and storage meant to simplify the signup process appears to have been in a form that could widen the impact of an intrusion. Rebuilding every server could also give customers a refreshed environment, but the intrusion route has not been disclosed, and nothing about the cause can be judged from outside.
+:::
+
+:::fact
+In December, connection outages followed one after another. According to ASCII.jp (2026-12-16), some servers became unreachable from 6:44 a.m. on December 16, and 11 servers were listed as affected as of 3:15 p.m. Emergency maintenance planned for 1 a.m. to 8 a.m. the same day also ran over because file system checks took time on some servers, and more emergency work with reboots was scheduled for December 17 and 18. According to the official support site, servers under seven host names were unreachable again for 14 minutes early on December 21. The notices we checked say nothing about any link to the unauthorized access in August.
 :::
 
 :::fact

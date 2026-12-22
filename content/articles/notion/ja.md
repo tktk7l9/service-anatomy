@@ -1,12 +1,12 @@
 ---
 service: "Notion"
 title: "「すべてはブロック」という賭け — Notionを1億人に届けた一枚岩のデータモデル"
-description: "ドキュメントもデータベースもWikiも、すべてを「ブロック」1種類で表すNotion。2,000億ブロックを支えるPostgresシャーディング、S3+Hudi+Kafkaのデータレイク、フリーミアムからFortune 500へ広がるビジネスまでを公式エンジニアリングブログから解剖する。"
+description: "ドキュメントもデータベースもWikiも、すべてを「ブロック」1種類で表すNotion。2,000億ブロックを支えるPostgresシャーディング、S3+Hudi+Kafkaのデータレイク、フリーミアムからFortune 500へ広がるビジネス、2026年11月に公表した委託先経由のAIチャットの流出までを公式エンジニアリングブログから解剖する。"
 lead: "ページも、箇条書きも、データベースの行も、Notionの中ではすべて同じ「ブロック」だ。プロダクトの柔軟性とエンジニアリングの複雑さを同時に生むこの設計判断が、どうやって1億ユーザー・2,000億ブロックまでスケールしたのか。公式エンジニアリングブログの一次情報で解剖する。"
 category: productivity
 tags: [note-taking, collaboration, block-editor, postgres, saas]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.notion.com/"
 vendor: "Notion Labs"
@@ -87,6 +87,15 @@ sources:
   - label: "Notionヘルプ: Standard, Select & Notion credits: eligible features"
     url: "https://www.notion.com/help/standard-select-and-notion-credits-eligible-features"
     accessedAt: "2026-12-21"
+  - label: "Notion公式: Fireworks AI incident（セキュリティ勧告、2026-11-12更新）"
+    url: "https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor"
+    accessedAt: "2026-12-22"
+  - label: "BleepingComputer: Notion says Fireworks breach exposed customer AI chat transcripts（2026-11-11）"
+    url: "https://www.bleepingcomputer.com/news/security/notion-says-fireworks-breach-exposed-customer-ai-chat-transcripts/"
+    accessedAt: "2026-12-22"
+  - label: "サイバーセキュリティ.com: Notion委託先への不正アクセスでAIチャットが流出し国内上場約20社に波及（2026年12月）"
+    url: "https://cybersecurity-jp.com/news/120741"
+    accessedAt: "2026-12-22"
 ---
 
 ノート、Wiki、タスク管理、データベース。普通は別々のアプリになる機能を、Notionはたった1つの抽象——ブロック——で全部表現するという賭けに出た。この賭けはプロダクトの柔軟性として実を結んだ一方、エンジニアリングには「全ユーザーの全コンテンツが1種類の巨大なテーブルに集まる」という重い代償を課した。ローカルファイルに賭けた[Obsidian](/ja/articles/obsidian)とは正反対の道を選んだ、クラウド側の代表を解剖する。
@@ -124,6 +133,20 @@ Notionの体験は「白紙の万能さ」と「白紙の途方もなさ」の�
 
 :::guess
 マーケティングサイト（notion.com）はNext.js+Vercel+Cloudflareで配信されていることがヘッダーから観測できるが、アプリ本体（notion.so）はCloudflare越しで内部構成のヘッダーを出しておらず、公式ブログもアプリケーション層の言語やフレームワークには踏み込んでいない。ブロックモデルという単一の抽象は、AI機能にとっても好都合とみられる——構造が均質なため、検索・要約・エージェントの操作対象として扱いやすく、Notion AIの展開速度はこのデータモデルの配当と推測される。
+:::
+
+## 2026年11月に公表したAIチャットの流出
+
+:::fact
+Notionのセキュリティ勧告（2026年11月12日更新）によれば、Notion AIの一部のモデルを動かしていた外部の事業者Fireworks AIが不正アクセスを受け、そこにあったNotion AIのチャットの記録が第三者に取得された。対象は、管理者が利用状況を見るための「Insights」機能で使っていた記録で、影響を受けたのは全ワークスペースの1%未満。大半は、書いた人もワークスペースも分からない形だったという。Notionのシステム自体への侵入ではなく、ほかの機能への影響もないとしている。11月2日にFireworks AIから連絡を受け、翌日に接続を切り、4日までに預けていたデータを消した。最終的な対象が分かったのは8日で、9日に対象の利用者へ連絡した。その後、Insightsを止め、記録の中に見つかったNotionのAPIキーを無効にし、他社のキーは発行元へ知らせた。
+:::
+
+:::fact
+BleepingComputer（2026-11-11）によれば、Fireworks AIはNotionのデータを保存しない契約（ゼロデータ保持）を結んでいたと、Notionは説明している。サイバーセキュリティ.comが日本経済新聞の報道として伝えたところでは、12月10日までに、漏えいやその可能性を発表した日本の上場企業は約20社にのぼる。キリンホールディングス、セイコーエプソン、メルカリなどが公表し、キリンの場合は従業員や採用の応募者など計260名の氏名や連絡先が含まれていた。
+:::
+
+:::guess
+ブロックという1つの形に社内の知識を集め、それをAIに読ませる強みは、AIに話しかけた内容がどこに残るかという弱みと表裏だとみられる。流出したのはページの本体ではなく、管理者向けの分析機能のために外部の事業者へ残っていた会話だった。利用者から見れば、契約書の「保存しない」という一文より、どの機能が何をどこへ送るかの方が、守りの強さを決めると推測される。
 :::
 
 ## ビジネスモデル

@@ -6,7 +6,7 @@ lead: "Few chores are as universally hated as Japan's year-end tax adjustment. S
 category: saas
 tags: [hr, saas, rails, react, b2b]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://smarthr.jp/"
 vendor: "SmartHR"
@@ -84,6 +84,15 @@ sources:
   - label: "SmartHR (PR TIMES): smartphone app passes 3 million installs (2026-12-16, Japanese)"
     url: "https://prtimes.com/main/html/rd/p/000000480.000015987.html"
     accessedAt: "2026-12-21"
+  - label: "Toyo Keizai Online: SmartHR to hold off on the Tokyo listing it had aimed for this year (Bloomberg report, July 2026, in Japanese)"
+    url: "https://toyokeizai.net/articles/-/950800"
+    accessedAt: "2026-12-22"
+  - label: "SmartHR: Apology for mistakenly sharing a management sheet containing personal information of business contacts (2026-12-21, in Japanese)"
+    url: "https://smarthr.co.jp/news/info/20261221/"
+    accessedAt: "2026-12-22"
+  - label: "SmartHR: Notice on the unauthorized access to a vendor of the AI features of Notion (second report, 2026-12-14, in Japanese)"
+    url: "https://smarthr.co.jp/news/info/20261214/"
+    accessedAt: "2026-12-22"
 ---
 
 Every B2B SaaS textbook says to enter through a narrow workflow with acute pain. SmartHR chose the paperwork every Japanese company suffers through annually: employee onboarding and the year-end tax adjustment. As our first article in the SaaS category, we dissect Japan's flagship example of wedging in through labor management — where it holds the #1 share — and expanding into an HR data platform.
@@ -131,8 +140,12 @@ SmartHR charges a monthly subscription scaled by employee count. Its real value,
 From the labor-management wedge, SmartHR has expanded into talent management (evaluations, staffing, skills), then HR analytics, learning management (LMS), and applicant tracking (ATS), alongside the SmartHR Plus app store for integrations. The Series E announcement explicitly named accelerating multi-product expansion as the use of funds. On December 17, 2026, SmartHR announced "Talent Management AI," a paid add-on AI agent that uses stored employee and organizational data to help, through chat, with goal setting, evaluations and drafting development plans, and with finding candidates for placement and promotion. What employees and fields it can see follows the existing permission settings, and the company says customer data is not used to train the AI. A day earlier it said its employee-facing smartphone app had passed 3 million installs (accounts that have logged in from the app) in October 2026.
 :::
 
+:::fact
+According to a Bloomberg report carried by Toyo Keizai Online (July 2026), SmartHR held off on the Tokyo Stock Exchange listing it had aimed for in 2026 because it and investors did not agree on the market value. In December it published two notices about personal information. One, a second report on December 14, concerns unauthorized access to a vendor behind the AI features of Notion, which the company uses internally. The other, on December 21, says that through a mistake in a work procedure, a management sheet with the names, companies and email addresses of 1,137 business contacts became visible to one person at a business partner. SmartHR says it removed the access at once and confirmed from logs that the data had not been exported. Neither notice describes the employee data that customer companies entrust to it as affected.
+:::
+
 :::guess
-Labor management churns rarely (statutory procedures recur every year) but has a visible price ceiling. SmartHR's growth story appears to be the compound model: accurate employee data accumulated through labor workflows feeds adjacent products, compounding revenue per customer. Choosing a large late-stage round over an IPO suggests an intent to prove multi-product price expansion before listing. The entire Japanese SaaS industry watches this company's numbers as the test of the domestic valuation ceiling.
+Labor management churns rarely (statutory procedures recur every year) but has a visible price ceiling. SmartHR's growth story appears to be the compound model: accurate employee data accumulated through labor workflows feeds adjacent products, compounding revenue per customer. Choosing a large late-stage round in 2024 suggests an intent to prove multi-product price expansion before listing. The listing itself has since been put off for want of an agreed price. The entire Japanese SaaS industry watches this company's numbers as the test of the domestic valuation ceiling.
 :::
 
 Start from the most universal pain in Japanese working life — tedious paperwork — and end up as the custodian of the most politically sensitive asset in any company: HR data. SmartHR's trajectory is Japan's most polished example of a humble entrance concealing a large ambition.

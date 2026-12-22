@@ -6,7 +6,7 @@ lead: "An AI code editor could have shipped faster as a plugin. Cursor chose the
 category: dev-tool
 tags: [ai, code-editor, vscode, developer-tools, funding]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://cursor.com/"
 vendor: "Anysphere, Inc. (acquired by SpaceX in August 2026; renamed Grok Build in November)"
@@ -27,7 +27,7 @@ techStack:
   - layer: "Inference infrastructure (as of 2024)"
     name: "Fireworks AI"
     confidence: confirmed
-    evidence: "Fireworks AI's official blog (2024-06-23) states it serves Cursor's Fast Apply model through its speculative decoding API. This is as of June 2024; official sources do not confirm current usage"
+    evidence: "Fireworks AI's official blog (2024-06-23) states it serves Cursor's Fast Apply model through its speculative decoding API. This is as of June 2024. According to Unite.AI (2026-11-13), Cursor moved all inference traffic off Fireworks AI after the breach there"
     evidenceUrl: "https://fireworks.ai/blog/cursor"
   - layer: "In-house coding model"
     name: "Composer 2.5"
@@ -108,6 +108,9 @@ sources:
   - label: "Fireworks AI official blog: Fast Apply (speculative decoding technical detail, 2024-06)"
     url: "https://fireworks.ai/blog/cursor"
     accessedAt: "2026-10-02"
+  - label: "Unite.AI: Cursor Traces Breach to Access Key Exposed by Fireworks AI (2026-11-13)"
+    url: "https://www.unite.ai/cursor-traces-breach-to-access-key-exposed-by-fireworks-ai/"
+    accessedAt: "2026-12-22"
 ---
 
 Building it as a plugin would have shipped months faster. Cursor chose the detour of forking VS Code instead. Like [Linear](/en/articles/linear), the company competes on "developer tool speed"; per its official announcements, recurring revenue passed $100 million in January 2025 and annualized revenue passed $1 billion in November of the same year.
@@ -145,6 +148,20 @@ Per Fireworks AI's official blog (June 2024), Cursor's code-editing feature "Fas
 
 :::guess
 The sequence — a fine-tuned external model (Fast Apply), then an in-house model (Composer), then Grok trained on the parent's GPUs — suggests Cursor has pursued staged in-housing: ship first on a fine-tuned external model, pour resources into its own models once revenue is established, and finally secure the compute itself. This is a third path distinct from both Nani Translation's strategy of routing across multiple LLM APIs and DeepL's strategy of going all-in on a proprietary LLM from day one. Alongside the choice to fork VS Code, Cursor's technology choices read as efficiency-driven: borrow the foundation, build only the differentiator yourself. After the acquisition, though, part of that borrowed foundation — compute and frontier models — appears to be shifting to in-group resources.
+:::
+
+## The October 2026 breach
+
+:::fact
+According to Unite.AI (2026-11-13), summarizing Cursor's incident report, unauthorized access in October 2026 to Fireworks AI, a vendor that handled inference, put an access key issued by Cursor into an attacker's hands. The key was used to copy coding-agent records, mostly from 2025, out of storage used to share data with Fireworks AI. Fewer than 0.05% of users not using Privacy Mode were affected, and fewer than 0.01% of customers had API credentials exposed. Credentials left in those records then opened the way into some internal tools and into archived source repositories not used in production.
+:::
+
+:::fact
+According to the same report, on October 29 a tampered build of the Claude Code extension was placed in the cache that serves extensions to Cursor. At most 5,000 people may have received it over about 11 hours. Anthropic did not publish it, and it did not spread to Open VSX. Cursor began notifying users on October 30, moved all inference traffic off Fireworks AI and replaced its internal credentials. It says customers' code repositories, production systems and official app updates were not affected.
+:::
+
+:::guess
+Building AI deep into the editor also means that code and the record of the exchange pass through several companies outside it. That the impact reportedly split along whether Privacy Mode was on suggests that, for people who keep the defaults, that one setting matters as much as any feature of the editor.
 :::
 
 ## Business model

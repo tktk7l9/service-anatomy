@@ -6,7 +6,7 @@ lead: "中古品ECの最大の弱点は、写真とテキストだけでは「�
 category: consumer-app
 tags: [live-shopping, marketplace, collectibles, e-commerce, creator-economy]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.whatnot.com/"
 vendor: "Whatnot Inc."
@@ -43,6 +43,9 @@ sources:
   - label: "Whatnot公式ブログ: Black Friday Weekend Live（2026-11-17・手数料0%などの施策）"
     url: "https://blog.teamwhatnot.com/unitedstates/blackfridayweekendlive"
     accessedAt: "2026-12-21"
+  - label: "Baseball America: Whatnotのカード開封配信をめぐる仲裁の申し立て（2026-03-16・The Athleticの報道を紹介）"
+    url: "https://www.baseballamerica.com/stories/lawsuit-accuses-breaking-platform-whatnot-of-being-unregulated-online-casino-for-sports-cards-report/"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -90,6 +93,10 @@ Wikipediaの集約情報によれば、Whatnotの収益は出品者向けの手�
 
 :::guess
 評価額がシリーズEからシリーズFへわずか数ヶ月で倍増以上になり、シリーズGでさらに2倍近くになった背景には、流通総額の急拡大に加え、ライブコマースという市場カテゴリ自体への投資家の期待が上乗せされているとみられる。コレクタブル領域での約6割という圧倒的シェアは、同じフォーマットを他カテゴリに展開する際の実験コストを吸収できるだけの収益基盤になっていると考えられ、食品カテゴリへの進出は、単一カテゴリへの依存を減らしつつ、ライブコマースという体験形式そのものを主力事業として確立しようとする動きと推測される。
+:::
+
+:::fact
+配信の盛り上がりを支える「ブレイク」（箱やパックの中身を参加者で分け合うカードの開封配信）には、法律上の争いもある。Baseball America（2026-03-16）がThe Athleticの報道として伝えたところでは、約30人の利用者がカリフォルニア州で15件の仲裁を申し立て、ルーレットやサイコロで当たるカードやチームを決めるランダム形式のブレイクは州法が禁じるくじに当たると主張している。求めているのは、返金や利用額の上限、警告の表示など。Whatnotは主張に根拠はないとし、「Whatnotでは賭博を認めておらず、この方針を厳しく適用している」と説明した。当サイトは、判断が出たという発表を確認していない。
 :::
 
 写真とテキストでは伝えきれなかった信頼を、ライブ配信という「その場で見せる」形式で解いた。Whatnotの解剖から見えるのは、コレクタブルという最も信頼構築が難しいカテゴリで磨いた体験設計を、食品という別の信頼問題を持つ領域へ転用し、フォーマットそのものの汎用性を試している成長途上の姿だ。
