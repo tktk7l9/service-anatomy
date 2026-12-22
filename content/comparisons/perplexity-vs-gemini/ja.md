@@ -5,7 +5,7 @@ lead: "PerplexityはGoogle検索の存在意義そのものに挑む「答えエ
 slugA: "perplexity"
 slugB: "gemini"
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 sources:
   - label: "Perplexity公式APIドキュメント: Pricing（Agent APIがGoogle等のモデルを各モデルの公表料金で提供）"
@@ -26,6 +26,15 @@ sources:
   - label: "TechCrunch: Perplexity raises at $35B valuation with participation from Nvidia（2026-12-14）"
     url: "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
     accessedAt: "2026-12-21"
+  - label: "SiliconANGLE: Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation（2026-12-14）"
+    url: "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/"
+    accessedAt: "2026-12-22"
+  - label: "TechCrunch: Google will pay SpaceX $920M per month for compute（2026-06-05）"
+    url: "https://techcrunch.com/2026/06/05/google-will-pay-spacex-920m-per-month-for-compute/"
+    accessedAt: "2026-12-22"
+  - label: "Google公式ブログ: Q3 2026 earnings call: Remarks from our CEO（2026-10-28）"
+    url: "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/"
+    accessedAt: "2026-12-22"
 ---
 
 [Perplexity](/ja/articles/perplexity)は、リンク一覧ではなく引用付きの回答を返す「答えエンジン」として、Google検索という巨人の存在意義そのものに挑んでいる。それなのに、Perplexity自身のAPIドキュメントを読むと、ルーティング先の1つとして挑んでいる相手——Google——の名前が並ぶ。
@@ -43,7 +52,7 @@ Perplexityのユーザーは、Google検索を経由せずに情報へたどり�
 :::
 
 :::guess
-この構図は、Perplexityにとって「どのAIモデルを使うか」と「どう情報を届けるか」が別々の勝負であることを示していると考えられる。モデルの性能そのものでは、自社開発のSonarに加えて他社の最良のモデルを取り込む方が製品として強く、そこにGoogleを含めない理由はない。一方で「情報の届け方」——引用付きの回答、広告のない検索体験——という体験の層こそが、Perplexityが実際にGoogleと戦っている場所だ。技術的には協力し、体験の層で対立するという二重構造が、AI企業同士の競合が単純な敵対関係では説明できないことを示している。
+この構図は、Perplexityにとって「どのAIモデルを使うか」と「どう情報を届けるか」が別々の勝負であることを示していると考えられる。モデルの性能そのものでは、自社開発のSonarに加えて他社の最良のモデルを取り込む方が製品として強く、そこにGoogleを含めない理由はない。一方で「情報の届け方」——引用付きの回答、2025年末までに広告をやめた画面——という体験の層こそが、Perplexityが実際にGoogleと戦っている場所だ。技術的には協力し、体験の層で対立するという二重構造が、AI企業同士の競合が単純な敵対関係では説明できないことを示している。
 :::
 
 ## 配信網をゼロから作る側と、すでに持つ側
@@ -51,11 +60,21 @@ Perplexityのユーザーは、Google検索を経由せずに情報へたどり�
 情報を届ける「場所」をめぐる戦いでは、両社の立ち位置は非対称だ。
 
 :::fact
-[Perplexity](/ja/articles/perplexity)の記事によれば、Chromiumベースの自社ブラウザCometは2025年7月にサブスクリプション限定でリリースされ、同年10月に無料開放された。[Gemini](/ja/articles/gemini)の記事によれば、Geminiは既にGoogle Search・Workspace（Gmail/Docs/Sheets）・Android・Chrome・Google Photos・Messagesという既存のGoogle製品群に組み込まれ、PixelやGalaxyでは標準アシスタントとして採用されている。
+[Perplexity](/ja/articles/perplexity)の記事によれば、Chromiumベースの自社ブラウザCometは2025年7月にサブスクリプション限定でリリースされ、同年10月に無料開放された。[Gemini](/ja/articles/gemini)の記事によれば、Geminiは既にGoogle Search・Workspace（Gmail/Docs/Sheets）・Android・Chrome・Google Photos・Messagesという既存のGoogle製品群に組み込まれ、PixelやGalaxyでは標準アシスタントとして採用されている。Geminiアプリの月間利用者は、2026年第3四半期に10億人を超えた。
 :::
 
 :::guess
 Perplexityがブラウザという入り口をゼロから作らなければならないのは、検索エンジンでもOSでもデバイスでも配信網を持たない独立系企業だからだと考えられる。Cometは、Googleがすでに持っている「ユーザーが最初に開く画面」という資産を、後発が獲得するための唯一の現実的な手段とみられる。対してGeminiは、[Geminiの記事](/ja/articles/gemini)で見た「チップも配信網も自社所有」という構造の一部として、新しいアプリを作る必要すらなく既存製品への機能追加だけで数十億人に届く。Perplexityが評価額212億ドル(2026年初頭)、2026年12月には350億ドル（CEOのLinkedIn投稿を伝えたTechCrunchの報道。調達額は非公表）という独立企業としての資金調達を積み重ねてこの差を埋めようとしているのに対し、GeminiはAlphabetという親会社の既存の配信網と資本を前提にできる——同じAI競争の中で、必要な投資の性質がまったく異なっている。
+:::
+
+## 2026年に、二つの前提が動いた
+
+:::fact
+[Perplexity](/ja/articles/perplexity)の記事によれば、CEOは2026年12月、今年処理したトークンの74%を、作業を代行するエージェント（ComputerとTeammates）が使ったと述べた。売上の50%超は従量課金、48%は企業向けだという。[Gemini](/ja/articles/gemini)の記事によれば、Googleは2026年10月から、月9億2,000万ドルでSpaceXのデータセンターのGPUを借りている。
+:::
+
+:::guess
+初めの対立の軸は「検索」と「配信網」だった。1年のあいだに、Perplexityの主戦場は検索から企業の作業へ移り、Googleの側では、自前で足りていたはずの計算資源が足りなくなった。Perplexityは配信網を正面から奪いにいくより、企業の仕事の中に場所を取るほうへ力を移し、Googleは配信網で集めた10億人の利用を、どの計算資源でまかなうかを問われているとみられる。検索の席を奪い合う関係は、両社の競争の一部にすぎなくなってきたと考えられる。
 :::
 
 Perplexityは、壊しにいく相手のモデルを自社製品の一部として使いながら、その相手が既に持っている配信網だけは自力で作らなければならない。機械比較で重なるのは、Perplexityがルーティング先として扱うGeminiモデルの1件だけで、チップ・配信網・課金基盤といった残りの層は重ならない。両社が同じ市場で、モデル・配信網という異なるレイヤーに異なる立ち位置で臨んでいるからだ。PerplexityとGeminiの解剖から見えるのは、AI企業同士の競合が、技術的な協力と体験層での対立を同時に抱えながら進む、単純な敵対関係には収まらない構図である。

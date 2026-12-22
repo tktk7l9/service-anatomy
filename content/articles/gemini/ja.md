@@ -1,13 +1,13 @@
 ---
 service: "Gemini"
-title: "チップも作る、配信網も持っている — Geminiが唯一「何も借りずに」戦える理由"
-description: "Google DeepMindが開発する対話AI Gemini。前身Bardからのブランド統合、自社設計チップTPUでのモデル学習、Search・Android・Workspaceという既存の配信網——競合が計算資源を複数社から調達し続けるなか、チップから配信まで自社で完結させる垂直統合の構造を公式情報から解剖する。"
-lead: "ChatGPTもClaudeも、モデルを動かす計算資源を他社から買っている。Geminiだけが、自社設計のチップ（TPU）でモデルを学習し、Search・Android・Chrome・Workspaceという世界最大級の配信網に無償で乗せて何十億人に届けている。2024年に「Bard」から改称してから2年半あまりで、唯一「何も借りずに」AI競争を戦えるプレイヤーになった会社の設計を解剖する。"
+title: "自前のチップと配信網を持つGoogleも、計算資源を借り始めた — 月間10億人に届いたGeminiの強みと、その足りないもの"
+description: "Google DeepMindが開発する対話AI Gemini。自社設計のチップTPUでの学習、Search・Android・Workspaceという既存の配信網、AppleのSiriへのモデルの提供、そして2026年10月に始まったSpaceXからの月9億2,000万ドルの計算資源の借り入れまで。チップから配信までを自社で持つ会社の強みと限界を、公式情報と決算説明会の発言から解剖する。"
+lead: "ChatGPTもClaudeも、モデルを動かす計算資源を他社から買っている。Geminiは、自社設計のチップ（TPU）で学習し、Search・Android・Chrome・Workspaceという世界最大級の配信網に載せて届けられる。2026年10月、Geminiアプリの月間利用者は10億人を超えた。ところが同じ月、Googleは他社のデータセンターからGPUを借り始めている。すべてを自前で持つ会社にも足りなくなったものは何か。Geminiの設計と、その限界を解剖する。"
 category: ai-tool
 tags: [ai-assistant, llm, multimodal, tpu, google]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://gemini.google.com/"
 vendor: "Google LLC"
 origin: "US"
@@ -29,6 +29,11 @@ techStack:
     confidence: confirmed
     evidence: "Google公式ブログ（2023-12-06）に、Gemini 1.0を自社設計チップTPU v4・v5eで学習したと明記。同時に次世代のTPU v5pも発表された"
     evidenceUrl: "https://blog.google/technology/ai/google-gemini-ai/"
+  - layer: "計算基盤（外部からの借り入れ）"
+    name: "NVIDIA GPU (leased from SpaceX)"
+    confidence: likely
+    evidence: "TechCrunch（2026-06-05）がSpaceXの提出書類をもとに、Googleが約11万基のNVIDIAのGPUなどを2026年10月から2029年6月まで月9億2,000万ドルで使う契約を結んだと報道。Googleは「Gemini Enterprise」の需要に向けたつなぎの容量だと説明している。Geminiのどの処理に使うかは公表されていないためlikely扱い"
+    evidenceUrl: "https://techcrunch.com/2026/06/05/google-will-pay-spacex-920m-per-month-for-compute/"
   - layer: "サブスクリプション基盤"
     name: "Google One（Google AI Plus / Pro / Ultra）"
     confidence: confirmed
@@ -57,6 +62,33 @@ sources:
   - label: "Wikipedia: Gemini (chatbot)（Bardからの改称史・モデルバージョン史・Android統合の集約）"
     url: "https://en.wikipedia.org/wiki/Gemini_(chatbot)"
     accessedAt: "2026-09-28"
+  - label: "TechCrunch: Google will pay SpaceX $920M per month for compute（2026-06-05）"
+    url: "https://techcrunch.com/2026/06/05/google-will-pay-spacex-920m-per-month-for-compute/"
+    accessedAt: "2026-12-22"
+  - label: "Alphabet 2026年第3四半期 決算説明会の書き起こし（Motley Fool、2026-10-28）"
+    url: "https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/"
+    accessedAt: "2026-12-22"
+  - label: "Google公式ブログ: Q3 2026 earnings call: Remarks from our CEO（2026-10-28）"
+    url: "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/"
+    accessedAt: "2026-12-22"
+  - label: "PPC Land: Gemini app gains 350m users in a year to pass 1bn, Alphabet says（四半期ごとの利用者数の推移）"
+    url: "https://ppc.land/gemini-app-gains-350m-users-in-a-year-to-pass-1bn-alphabet-says/"
+    accessedAt: "2026-12-22"
+  - label: "Google公式ブログ: Joint statement from Google and Apple（2026-01-12）"
+    url: "https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/"
+    accessedAt: "2026-12-22"
+  - label: "Apple Newsroom: Siri AI, a profoundly more capable and personal assistant, is here（2026-09-14）"
+    url: "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/"
+    accessedAt: "2026-12-22"
+  - label: "Quartz: Google is seeking more computing capacity from SpaceX, Musk says（2026-11-30）"
+    url: "https://qz.com/google-spacex-computing-capacity-musk-920m-deal-113026"
+    accessedAt: "2026-12-22"
+  - label: "Search Engine Land: Google prepares to bring ads to the Gemini app（2026-12-07）"
+    url: "https://searchengineland.com/google-prepares-to-bring-ads-to-the-gemini-app-503824"
+    accessedAt: "2026-12-22"
+  - label: "Business Insider Japan: 生成AI主要8サービス料金早見表（2026年12月版）"
+    url: "https://www.businessinsider.jp/article/2612-how-much-did-major-generative-ai-service-fees/"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -64,11 +96,15 @@ sources:
 Geminiは、Google DeepMindが開発する対話型AIだ。前身は2023年3月公開の「Bard」で、2024年2月にBardと生産性ツール向けAI「Duet AI」がGeminiブランドへ統合された。開発元のGoogle DeepMindは、旧Google BrainとDeepMindが統合してできた研究組織で、モデルの研究開発を担う。
 
 :::fact
-Google公式ブログ（2023年12月6日）によれば、初代Gemini 1.0はUltra・Pro・Nanoの3サイズで構成され、自社設計チップのTPU v4・v5eで学習されたと明記されている。同時に次世代のCloud TPU v5pも発表された。モデルの世代は2026年秋にGemini 4へ移り、名前も数字と「Pro・Flash」から元素名に変わった。Google公式ブログ（日本版）によれば、2026年11月11日に提供が始まったGemini 4 Carbonは「最も強力なモデル」で、大半のソフトウェア開発やナレッジワークには引き続きGemini 4 Argonが最適とされる。11月18日に発表されたGemini 4 Neonは、最難関の長期タスクを担うCarbonと日常的な高速実行を担うHydrogenの中間に位置づけられている。Google DeepMind公式のモデルページでは、2026年12月21日時点で、これらに加えて12月発表のGemini Heliumや、マルチモーダル特化のGemini Omniなどが並ぶことを確認した（2026年9月28日時点ではGemini 3.8 Flash・Gemini 3.1 Pro・Gemini 3.1 Deep Thinkなどだった）。
+Alphabetの発表によれば、Geminiアプリの月間利用者は2025年第3四半期の6億5,000万人から、2026年第2四半期に9億5,000万人、10月28日に発表した第3四半期には10億人を超えた。CEOのSundar Pichai氏は、Googleの歴史で最も速く伸びている製品だと述べている。自社モデルのAPIが処理する量は1分あたり320億トークン近くで、1年前の4倍を超える。
+:::
+
+:::fact
+モデルの世代は2026年秋にGemini 4へ移り、名前も数字と「Pro・Flash」から元素名に変わった。Google公式ブログ（日本版）によれば、2026年11月11日に提供が始まったGemini 4 Carbonは「最も強力なモデル」で、大半のソフトウェア開発やナレッジワークには引き続きGemini 4 Argonが最適とされる。11月18日に発表されたGemini 4 Neonは、最難関の長期タスクを担うCarbonと日常的な高速実行を担うHydrogenの中間に位置づけられている。Google DeepMind公式のモデルページでは、2026年12月21日時点で、これらに加えて12月発表のGemini Heliumや、マルチモーダル特化のGemini Omniなどが並ぶ。
 :::
 
 :::pull
-ChatGPTもClaudeも、計算資源は他社から買っている。Geminiだけが、チップも自社設計、配信網も自社所有。競争の土俵そのものが違う。
+チップも配信網も自社で持っている。それでも2026年10月、Googleは月9億2,000万ドルを払って、他社のGPUを借り始めた。
 :::
 
 ::scorecard
@@ -77,33 +113,52 @@ ChatGPTもClaudeも、計算資源は他社から買っている。Geminiだけ�
 
 GeminiのUXは、単体アプリとしての磨き込みより、Google製品群全体への浸透を優先する設計になっている。
 
-- **Bard・Duet AIからの統合でブランドが複雑化した経緯**。2023年3月のBard公開から2024年2月のGemini統合まで、短期間でブランドと機能が再編されており、単体アプリとしての体験の一貫性は、後発のChatGPT/Claudeに比べて積み上げの時間が短い。
+- **Bard・Duet AIからの統合でブランドが複雑化した経緯**。2023年3月のBard公開から2024年2月のGemini統合まで、短期間でブランドと機能が再編された。2026年秋にはモデルの名前も元素名に変わり、利用者が覚え直すものがもう一つ増えた。
 - **単体アプリではなく「どこにでもいる」設計**。Search・Workspace（Gmail/Docs/Sheets）・Android・Chrome・Google Photos・Messagesと、既存のGoogle製品の隅々に組み込まれており、ユーザーは新しいアプリを開かなくてもGeminiに触れる。
 - **料金プランはストレージと一体化**。Google AI Plus/Pro/UltraはGoogle Oneのストレージ容量（400GB〜20TB以上）とセットで提供され、AI機能単体でなく「Googleサービス全体の契約」として設計されている。
 - **Android標準搭載という配信上の優位**。PixelやGalaxyといった主要Androidデバイスで標準アシスタントとして採用されており、ユーザーが能動的にアプリを探してインストールする必要がない。
+- **iPhoneの中にも、名前を出さずに入る**。2026年9月に始まったAppleのSiri AIは、Geminiのモデルをもとに作られている（詳しくは[ビジネスモデル](#ビジネスモデル)の節）。使う人から見えるのはSiriで、Geminiの名前は前に出ない。
 
 ## 技術構成
 
 ::techstack
 
 :::fact
-Google公式ブログによれば、Geminiは自社設計のTPU（Tensor Processing Unit）で学習されている。初代Gemini 1.0はTPU v4・v5eで学習され、以降のTPU v5pなど後継世代も投入されている。開発元のGoogle DeepMindは、旧Google BrainとDeepMindの統合組織で、2026年9月時点ではGemini 3.8 Flash（大規模なエージェントタスク向け）・Gemini 3.1 Pro（複雑タスク向け）・Gemini 3.1 Deep Think（科学・研究向け）・Gemini Omni（マルチモーダル）など、用途別に細分化されたモデル群を公開している。
+Google公式ブログ（2023年12月6日）によれば、初代Gemini 1.0はUltra・Pro・Nanoの3サイズで、自社設計チップのTPU（Tensor Processing Unit）v4・v5eで学習された。同時に次世代のCloud TPU v5pも発表されている。TPUは社外にも出ている。2026年第3四半期の決算説明会では、Google CloudのThomas Kurian氏がCrux AIとOracleへTPUのシステムを納める提携を挙げ、CFOのAnat Ashkenazi氏は、システムの販売の一部をすでに売上に計上し、多くは2027年にかけて計上する見込みだと説明した。
+:::
+
+:::fact
+一方で、自前の設備だけでは足りなくなっている。TechCrunch（2026-06-05）がSpaceXの提出書類をもとに伝えたところでは、Googleは約11万基のNVIDIAのGPUなどを使うために、2026年10月から2029年6月まで月9億2,000万ドルをSpaceXに支払う。2026年12月31日より後は、どちらの側からも90日前の通知で解約できる。Googleはこの契約を、想定を上回る「Gemini Enterprise」の需要に向けて「つなぎの容量」を確保する短期の合意だと説明した。第3四半期の決算説明会でも、CFOが「供給に制約がある環境のため、第3四半期の終わりから第三者の計算資源を使い始めた」と述べ、当面は利益率を押し下げるとの見通しを示している。Quartz（2026-11-30）によれば、SpaceXのElon Musk氏は11月28日、Googleから追加の容量についても相談を受けたとXに投稿した。
 :::
 
 :::guess
-自社設計チップ（TPU）でモデルを学習し、自社が既に持つ配信網（Search・Android・Workspace）に無償で乗せられる構造は、外部のクラウドベンダーからチップと計算力を調達し続けなければならない競合とは根本的に異なるコスト構造を持つと考えられる。ChatGPT・Claudeがそれぞれ複数のクラウド企業と巨額契約を結んで計算資源を確保しているのに対し、Geminiは「借りる」コストがそもそも構造的に小さい。この垂直統合の強みは、モデル単体の性能競争では見えにくいが、長期的な原価構造の差として効いてくる可能性があると推測される。
+この借り入れは、「チップを自社で設計していれば計算資源に困らない」という見方が成り立たないことを示している。TPUを設計できても、それを置く建物と電力と製造の枠には限りがあり、しかも同じTPUとデータセンターを、Google Cloudの顧客にも売っている。Anthropicのように、[Claude](/ja/articles/claude)でGeminiと競う会社まで大口の顧客だ。自社のアプリ、検索、クラウドの顧客のあいだで容量を取り合った結果、足りない分を外から借りる形になったとみられる。
+
+それでも、競合との差が消えたわけではない。[ChatGPT](/ja/articles/chatgpt)やClaudeにとって、外部の計算資源はモデルを動かす土台そのものだ。Googleにとっては、自前の設備が追いつくまでの上乗せで、2026年末を過ぎれば90日前の通知でやめられる。同じ「借りる」でも、やめたときに残るものが違うと考えられる。
 :::
 
 ## ビジネスモデル
 
-Geminiの収益モデルは、単体のサブスクリプションというより、Google全体のエコシステムへの組み込みが中心だ。
+Geminiの収益は、単体のサブスクリプションというより、Google全体のエコシステムへの組み込みが中心だ。
 
 :::fact
-公式サイトによれば、個人向けにはGoogle AI Plus・Pro・Ultraの3段階プランが提供されている（旧称のGoogle AI プレミアム プランは、Google AI Plusに名称が変わったと公式FAQに記載されている）。各プランはGmail・Google Drive・Google PhotosのストレージとGeminiの利用上限がセットになっており、2026年12月21日時点の公式ページでは、PlusにGemini Helium、ProにGemini Neon、UltraにGemini Carbonが含まれると記載されている。加えて、Vertex AI経由での企業向けAPI提供、Google Workspace各製品への組み込み、Android端末での標準アシスタント採用など、単体課金以外の複数の経路で収益・利用機会を確保している。
+個人向けには、Google Oneのストレージと一体になったGoogle AI Plus・Pro・Ultraのプランがある（旧称のGoogle AI プレミアム プランは、Google AI Plusに名称が変わったと公式FAQに記載されている）。2026年12月21日時点の公式ページでは、PlusにGemini Helium、ProにGemini Neon、UltraにGemini Carbonが含まれる。Business Insider Japanの12月の一覧によれば、日本での月額はPlusが725円、Proが2,900円、Ultraは利用上限の違う2種類で1万4,500円と3万2,000円だ。CFOのAshkenazi氏は、Google Oneを「AIのプランへの需要に支えられ、最も速く伸びているサブスクリプション」と説明した。ただし、AIのプランの契約者数は公表していない。
+:::
+
+:::fact
+モデルを他社に供給する経路も太くなった。GoogleとAppleは2026年1月12日の共同声明で、複数年の提携を発表し、次の世代のApple Foundation ModelsをGeminiのモデルとクラウドの技術をもとに作るとした。Appleは9月14日にSiri AIを英語のベータ版として始め、モデルは「GoogleとそのGeminiモデルとの協力で特別に作った」もので、端末の上と、Appleのサーバー（Private Cloud Compute）で動くと説明している。金額は両社とも公表していない。このほか、企業向けのAPIの提供、Google Workspace各製品への組み込み、Android端末での採用がある。
+:::
+
+:::fact
+Geminiアプリの中の広告は、まだ始まっていない。Search Engine Land（2026-12-07）によれば、Google DeepMindがGeminiの広告の開発を率いる技術責任者を募集していることが、求人票から分かった。Googleは開発について直接のコメントを断っている。設備投資は重い。2026年通年の見通しは1,950億〜2,050億ドルで、2027年はさらに大きく増えるとしている。
 :::
 
 :::guess
-GeminiがGoogle Oneのストレージ契約と一体化した料金設計を取っているのは、AI機能単体で新規契約者を獲得するより、既存の巨大なGoogleユーザー基盤（Gmail・検索・Android）に対してアップセルする方が獲得コストが低いという判断によるものと考えられる。ChatGPT・Claudeが新規ユーザーをゼロから獲得しなければならないのに対し、Geminiはすでに数十億人が使っているサービス群への「追加機能」として展開できる——広告やクラウドで築いた配信網を、AI競争でも横展開する構図だ。この配信面の優位こそが、Googleがモデル単体の性能競争に多少後れを取っても揺るがない構造的な強みになっていると推測される。
+GeminiがGoogle Oneのストレージ契約と一体化した料金設計を取っているのは、AI機能単体で新規契約者を獲得するより、既存の巨大なGoogleユーザー基盤（Gmail・検索・Android）に対してアップセルする方が獲得コストが低いという判断によるものと考えられる。ChatGPT・Claudeが新規ユーザーをゼロから獲得しなければならないのに対し、Geminiはすでに数十億人が使っているサービス群への「追加機能」として展開できる。1年で3億5,000万人ほど増えた利用者数は、この配信の力を映しているとみられる。
+
+ただし、10億人の多くは無料で使っていると推測され、使われるほど計算資源の費用がかさむ。有料プランへの誘導、広告、他社へのモデルの供給のどれで回収するのかは、まだ決まりきっていないようだ。Siriへの供給は、Android以外の端末にも届く代わりに、利用者との接点はAppleに残る取引と読める。
 :::
 
-チップは自社設計、配信網は既存のSearch・Android・Workspace、収益はストレージ契約との一体化。GeminiがChatGPT・Claudeと最も違うのは、モデルの賢さではなく、外部に何も借りずに競争できる構造そのものだ。Bardからの改称という混乱した出自を持ちながら、垂直統合という一点で、Geminiは他の2社と異なる土俵に立っている。
+チップは自社設計、配信網は既存のSearch・Android・Workspace、収益はストレージ契約との一体化。Geminiが[ChatGPT](/ja/articles/chatgpt)や[Claude](/ja/articles/claude)と違うのは、これだけの層を1社で持っている点だ。その会社でさえ、2026年の秋には計算資源を外から借りることになった。Geminiの解剖から見えるのは、垂直統合の強さと、需要がそれを追い越したときに何が最初に足りなくなるかである。
+
+訂正（2026年12月22日）。以前の版は、Geminiを「何も借りずに戦える唯一のプレイヤー」と書いていた。2026年6月に報じられたSpaceXとの契約で、この説明は事実と合わなくなっていたため、題名と本文を改めた。

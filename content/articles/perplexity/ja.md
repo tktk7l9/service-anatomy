@@ -1,13 +1,13 @@
 ---
 service: "Perplexity"
-title: "モデルの利ざやでは稼がない、検索インフラの従量課金で稼ぐ — Perplexityの収益設計と出版社訴訟"
-description: "引用付きの回答を返すAI検索エンジンPerplexity。OpenAI・Anthropic・Google等のモデルを各モデルの公表料金のままルーティングし、収益は検索API・ツール呼び出しの従量課金に寄せる設計を取る。一方でBBC・New York Times・讀賣新聞・朝日新聞・日本経済新聞など複数の報道機関から著作権をめぐる訴えを受けている。公式情報からPerplexityの構造を解剖する。"
-lead: "Perplexityは、回答に使うサードパーティのAIモデルを「各モデルの公表料金」で課金すると公式ドキュメントに明記している。モデル自体の利ざやでは稼がず、検索APIやツール呼び出しの従量課金で収益を立てる設計だ。だがその回答の元になっているのは報道機関のコンテンツで、BBC・New York Times・讀賣新聞・朝日新聞・日本経済新聞が相次いで著作権侵害を主張している。答えを売るが、答えの元は作らない会社の構造を解剖する。"
+title: "検索の会社から、仕事を引き受ける会社へ — 広告を捨て、売上の半分を従量課金に変えたPerplexityと、決着のつかない訴訟"
+description: "引用付きの回答を返すAI検索から始まったPerplexity。2026年は作業を代行するエージェント（Computer、Teammates）が使用量の74%を占め、売上の50%超が従量課金、48%が企業向けになったと同社は説明する。他社のモデルを組み合わせる設計、広告をやめた理由、New York TimesやCNN、Amazonとの訴訟の現在地までを解剖する。"
+lead: "出典を付けて答える検索として知られるPerplexityは、2026年の1年で中身を大きく変えた。広告をやめ、検索の代わりに作業を引き受けるエージェントを次々に出し、CEOによれば売上は前年の4.5倍、評価額は350億ドルになった。基盤モデルも報道の記事も、自分では作っていない。その材料の持ち主である報道機関やAmazonとの訴訟は、まだ一つも決着していない。組み合わせ方だけで伸びてきた会社の構造を解剖する。"
 category: ai-tool
 tags: [ai-search, answer-engine, llm-routing, api, publisher-licensing]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://www.perplexity.ai/"
 vendor: "Perplexity AI, Inc."
 origin: "US"
@@ -27,7 +27,7 @@ techStack:
   - layer: "ルーティング先モデル（Google製）"
     name: "Gemini (4 Argon / 3.8 Flash, etc.)"
     confidence: confirmed
-    evidence: "Perplexity公式APIドキュメントのAgent APIモデル一覧（2026年10月下旬の版、2026-12-21に確認）に、google/gemini-4-argon・google/gemini-3.6-flash・3.7-flash・3.8-flashの4種が単価つきで掲載されている（2026-09-28の確認時はgemini-3.1-pro-previewを含む8種）"
+    evidence: "Perplexity公式APIドキュメントのAgent APIモデル一覧（2026-12-22確認）に、google/gemini-4-argon・4-carbon・4-hydrogen・4-neon・gemini-helium・gemini-3.8-flash・3.7-flash・3.6-flashの8種が単価つきで掲載されている（2026-09-28の確認時はgemini-3.1-pro-previewを含む8種）"
     evidenceUrl: "https://docs.perplexity.ai/docs/agent-api/models"
   - layer: "クラウド基盤"
     name: "AWS (Amazon Bedrock / Amazon SageMaker)"
@@ -72,29 +72,58 @@ sources:
   - label: "Anthropic公式ドキュメント: Pricing（Claudeの各モデルの100万トークンあたりの単価）"
     url: "https://platform.claude.com/docs/en/about-claude/pricing"
     accessedAt: "2026-12-21"
+  - label: "SiliconANGLE: Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation（2026-12-14）"
+    url: "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/"
+    accessedAt: "2026-12-22"
+  - label: "MLQ.ai: Perplexity's Teammates Put Always-On AI Agents Behind a $200 Monthly Paywall（2026年11月）"
+    url: "https://mlq.ai/news/perplexitys-teammates-put-always-on-ai-agents-behind-a-200-monthly-paywall/"
+    accessedAt: "2026-12-22"
+  - label: "GIGAZINE: Perplexity drops ads（Financial Timesの報道の紹介、2026-02-19）"
+    url: "https://gigazine.net/gsc_news/en/20260219-perplexity-drops-ads-hurt-trust-ai"
+    accessedAt: "2026-12-22"
+  - label: "Business Insider Japan: 生成AI主要8サービス料金早見表（2026年12月版）"
+    url: "https://www.businessinsider.jp/article/2612-how-much-did-major-generative-ai-service-fees/"
+    accessedAt: "2026-12-22"
+  - label: "Jones Day: Ninth Circuit Vacates CFAA Injunction Against Perplexity's Comet AI Agent（2026年9月）"
+    url: "https://www.jonesday.com/en/insights/2026/09/ninth-circuit-vacates-cfaa-injunction-against-perplexitys-comet-ai-agent"
+    accessedAt: "2026-12-22"
+  - label: "Malwarebytes: Comet users say their private searches went to Perplexity anyway（2026-12-02）"
+    url: "https://www.malwarebytes.com/blog/privacy/2026/12/comet-users-say-their-private-searches-went-to-perplexity-anyway"
+    accessedAt: "2026-12-22"
+  - label: "NPR: CNN sues AI company Perplexity, alleging it violates copyright protections（2026-05-28）"
+    url: "https://www.npr.org/2026/05/28/g-s1-124680/cnn-sues-ai-company-perplexity-alleging-it-violates-copyright-protections"
+    accessedAt: "2026-12-22"
+  - label: "Perplexity AI Magazine: Perplexity's Legal Battles in 2026（訴訟の一覧と経過の集約。Perplexityとは別の媒体）"
+    url: "https://perplexityaimagazine.com/perplexity-hub/perplexity-lawsuits-explained-2026/"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
 
-Perplexityは2022年8月、Aravind Srinivas氏ら4人が設立したAI検索エンジンだ。同年12月7日に検索サービスを公開した。従来の検索エンジンのようにリンク一覧を返すのではなく、出典を明示した要約回答をその場で生成する「answer engine（回答エンジン）」として位置づけられている。
+Perplexityは2022年8月、Aravind Srinivas氏ら4人が設立したAI検索エンジンだ。同年12月7日に検索サービスを公開した。従来の検索エンジンのようにリンク一覧を返すのではなく、出典を明示した要約回答をその場で生成する「answer engine（回答エンジン）」として広まった。2026年は、質問に答える検索から、利用者の代わりに作業を進めるエージェントへ、事業の中心を移した年になった。
 
 :::fact
-Wikipediaの集約情報によれば、資金調達は2023年4月のシリーズA（2,600万ドル）から始まり、2024年4月には評価額10億ドルを突破、2025年6月に140億ドル、同年9月に200億ドルへと急拡大し、2026年初頭には212.1億ドル（シリーズE-6）に達したとされる。TechCrunchによれば、2026年12月14日にはCEOのSrinivas氏がLinkedInで、Nvidiaの出資を含む新たな調達を評価額350億ドルで実施したと明かした（調達額は非公表）。同氏は売上の48%が企業向けだとしている。主要投資家にはJeff Bezos氏・Nvidia・Databricks等が名を連ねる。Perplexity公式APIドキュメントによれば、検索特化の自社モデル「Sonar」に加え、OpenAI・Anthropic・Google・xAI・Z.AI・Moonshot AI・NVIDIAのサードパーティモデルを、Agent API経由で各モデルの公表料金による透明なトークン課金で提供すると明記されている（2026年12月21日再確認。当サイトの初版では「マークアップなし」という表現で紹介していた）。
+Wikipediaの集約情報とMLQ.aiによれば、エージェントの製品は次の順に増えた。複数のモデルと下位のエージェントを使って多段階の作業をこなす「Computer」が2026年2月、それを利用者の端末で動かす「Personal Computer」が4月、役割を与えてSlack・GitHub・Gmailなどにつなぎ、継続する仕事を任せる「Teammates」が11月5日だ。Teammatesは、個人向けの最上位のMax（月200ドル、年払いなら月あたり167ドル）の契約者へのリサーチプレビューとして始まった。
+:::
+
+:::fact
+SiliconANGLE（2026-12-14）によれば、CEOのSrinivas氏は12月14日の投稿で、Nvidiaの「大きな支援」を含む調達を評価額350億ドルで終えたと明かした（調達額は非公表）。あわせて、売上は前年の4.5倍、資金の流出は47%減、粗利率は19ポイント改善したとし、売上の50%超が従量課金、48%が企業向けで、Fortune 100のうち52社が顧客だと述べている。今年処理したトークンは1,000兆を超え、その74%をComputerとTeammatesが使った。いずれも同社の自己申告で、売上の金額は示していない。
 :::
 
 :::pull
-モデルの利用料には利ざやを乗せない。その代わり、検索インフラの従量課金で稼ぐ。Perplexityは「賢さ」ではなく「調べる速さ」を売っている。
+今年使われたトークンの74%は、検索ではなく作業の代行に使われた。Perplexityは、答えを返す会社から、仕事を引き受ける会社へ動いている。
 :::
 
 ::scorecard
 
 ## UX分析
 
-PerplexityのUXは、検索結果ではなく「出典付きの答え」を主役に置く設計だ。
+PerplexityのUXは、検索結果ではなく「出典付きの答え」を主役に置く設計から始まった。
 
 - **回答と出典が同じ画面に同居**。質問に対する要約回答と、その根拠となった情報源のリンクが常に併記され、ユーザーは回答を鵜呑みにせず出典を確認できる。
-- **モデル選択をユーザーに開放**。Perplexity Proでは、回答生成に使うモデル（自社Sonarか、GPT・Claude・Gemini等のサードパーティモデルか）をユーザー自身が選べる設計になっている。
-- **ブラウザへの拡張で検索の外側まで統合**。2025年7月にリリースされたChromiumベースのCometブラウザは、ページ要約・画像解析・メール作成支援など、単一の検索窓を超えてブラウジング全体にAIを統合する狙いを持つ。
+- **モデル選択をユーザーに開放**。Perplexity Proでは、回答生成に使うモデル（自社Sonarか、GPT・Claude・Gemini等のサードパーティモデルか）をユーザー自身が選べる。2026年11月24日の更新では、最上位のモデル（GPT-6.2 AstraやClaude Fable 5.2など）はMaxだけで選べる形になった。
+- **広告のない画面**。2024年11月に「sponsored」と表示した広告を試し始めたが、2025年の終わりまでに段階的にやめた。GIGAZINE（2026-02-19）が伝えたFinancial Timesの報道によれば、幹部は、広告があると利用者は「あらゆることを疑い始める」と語っている。
+- **ブラウザへの拡張で検索の外側まで統合**。2025年7月にリリースされたChromiumベースのCometブラウザは、2025年10月に無料になった。ページ要約やメールの作成を助けるほか、利用者の代わりに画面を操作して買い物まで進める。
 - **無料枠の間口は広いが、出典の質は情報源次第**。登録不要で使える無料枠を用意する一方、回答の質は元になる検索結果・報道機関のコンテンツの質にそのまま依存する構造であり、UXの土台を自社では作っていない。
 
 ## 技術構成
@@ -102,27 +131,39 @@ PerplexityのUXは、検索結果ではなく「出典付きの答え」を主�
 ::techstack
 
 :::fact
-自社開発の検索特化モデル「Sonar」ファミリーは、2026年9月28日の確認時点では、軽量な事実検索向けのSonar、複雑なクエリに対応するSonar Pro、思考の連鎖（Chain of Thought）による推論特化のSonar Reasoning Pro、網羅的な調査を行うSonar Deep Researchの4段階で、公式ドキュメントにはSonar Chat CompletionsはAgent APIへ移り、Sonarのサポートは2026年9月27日までとする告知があった。2026年10月下旬の版（12月21日に確認）では、モデル一覧はAgent APIのものに一本化され、自社モデルとしてはperplexity/sonar（100万トークンあたり入力0.25ドル・出力2.50ドル）が他社モデルと並んで掲載されている。Agent APIでは、OpenAI・Anthropic・Google・xAI・Z.AI・Moonshot AI・NVIDIAのサードパーティモデルを各モデルの公表料金で使えると明記されている。当サイトが2026年9月28日に照合したところ、掲載されているGemini 3.1 ProとGemini 3.8 Flashの単価は、Google公式のGemini API料金表と同額だった。10月下旬の版では、Geminiは4 Argon（2026年11月30日までの導入価格）と3.6/3.7/3.8 Flashの4種に入れ替わっている。課金体系は、Search APIが1,000リクエストあたり5.00ドルのトークン非依存課金、ツール呼び出しはWeb検索（web_search）が1回0.0025ドル、URL取得（fetch_url）が1回0.0005ドル、人物検索と金融検索が1回0.005ドル、画像検索（image_search）が1回0.0025ドル、コード実行環境（sandbox）が1セッション0.03ドルとされる。計算基盤については、AWS公式の導入事例に、PerplexityをAWS上に構築し、Amazon Bedrock経由でClaudeを提供していると記載されている。Wikipediaの集約情報（報道ベース）によれば、2026年1月にはMicrosoftと3年間・7億5,000万ドルの契約を結んでAzureも使い、主たるクラウドは引き続きAWSとされる。
+Agent APIの公式ドキュメントのモデル一覧には、自社モデルのperplexity/sonar（100万トークンあたり入力0.25ドル・出力2.50ドル）が、OpenAI・Anthropic・Google・xAI・Z.AI・Moonshot AI・NVIDIAなど他社のモデルと並ぶ。2026年9月28日の時点では、Sonarは用途別の4段階（Sonar・Sonar Pro・Sonar Reasoning Pro・Sonar Deep Research）に分かれていたが、10月下旬の版では一つにまとまった。2026年12月22日に確認した一覧では、GoogleのモデルはGemini 4 Argon・Carbon・Hydrogen・Neon、Gemini Helium、Gemini 3.8・3.7・3.6 Flashの8種だった。
+
+他社のモデルの料金はモデルごとに公表され、「提供元の定価と異なる場合がある」と注記がある。2026年12月21日に、一覧にあるAnthropicのモデルのうち4つ（Claude Fable 5.2・Opus 5.5・Sonnet 5.5・Haiku 5.5）の単価をAnthropicの公式の料金ページと突き合わせると、すべて一致した（例: Opus 5.5は入力4ドル・出力20ドル）。ほかの提供元のモデルは確かめていない。
 :::
 
 :::fact
-Agent APIのモデル一覧のページ（2026-12-21閲覧）は、料金はモデルごとに公表され「提供元の定価と異なる場合がある」と注記している。そこで同日に、一覧にあるAnthropicの4モデル（Claude Fable 5.2・Opus 5.5・Sonnet 5.5・Haiku 5.5）の単価をAnthropicの公式の料金ページと突き合わせると、入力・出力・キャッシュの読み取りと書き込みの100万トークンあたりの単価はすべて一致した（例: Opus 5.5は入力4ドル・出力20ドル）。照合したのはこの4モデルだけで、ほかの提供元のモデルは確かめていない。
+モデルのほかに、道具の利用にも値段がつく。Search APIは1,000リクエストあたり5.00ドルで、トークンの量に左右されない。ツールの呼び出しは、Web検索（web_search）が1回0.0025ドル、URL取得（fetch_url）が1回0.0005ドル、人物検索と金融検索が1回0.005ドル、画像検索（image_search）が1回0.0025ドル、コード実行環境（sandbox）が1セッション0.03ドルだ。計算基盤については、AWS公式の導入事例に、PerplexityをAWS上に構築し、Amazon Bedrock経由でClaudeを提供していると記載されている。Wikipediaの集約情報（報道ベース）によれば、2026年1月にはMicrosoftと3年間・7億5,000万ドルの契約を結んでAzureも使い、主たるクラウドは引き続きAWSとされる。
 :::
 
 :::guess
-サードパーティモデルの利用料に利ざやを乗せず、検索インフラ側の従量課金（Search API・ツール呼び出し）で収益化する設計は、モデル性能そのものでの差別化競争から距離を置き、「情報を集めて整形するインフラ」としての立ち位置を明確にする狙いがあると考えられる。自社Sonarモデルを持ちつつサードパーティモデルへのルーティングも維持しているのは、Cursorがまず外部モデルのファインチューニングで立ち上げ（2024年時点）、後から自社モデルを加えながら他社モデルの提供も続けているのと似た、段階的な内製化戦略の一形態とみられる。ただし、答えの生成に使う情報の大部分は報道機関等の第三者コンテンツに依存しており、この依存構造こそが後述の著作権紛争の火種になっていると推測される。
+基盤モデルを自分で一から作らず、他社の最良のモデルを作業ごとに選んで組み合わせる。検索だけの時代には「どのモデルでも選べる」という品ぞろえに見えたこの設計が、エージェントの時代には製品の芯になったと考えられる。多段階の作業では、難しい判断だけを高いモデルに任せ、残りを安いモデルに回せば原価を下げられる。粗利率の改善には、この振り分けが効いているとみられる。反面、いちばん難しい部分を競合でもある他社のモデルに頼る限り、その値上げや提供条件の変更は、そのまま自社の原価に響く。
 :::
 
 ## ビジネスモデル
 
-Perplexityの収益は、個人向けサブスクリプション（Perplexity Pro）と、開発者向けAPI従量課金の二本柱だ。
+Perplexityの収益は、個人向けのサブスクリプション（Pro・Max）、企業向けの契約、開発者向けのAPIでできている。Proは月20ドル、Maxは月200ドルで、Maxにはエージェントを動かすためのクレジットが付く。
 
 :::fact
-Wikipediaの集約情報によれば、Perplexityは2024年7月、広告収益を報道機関等のパートナーと分配する取り組みを発表した。これは、著作権をめぐる懸念への対応として位置づけられている。同資料によれば、2024年6月にForbesが出典表示の不十分さを批判し、同年10月にNew York Timesが無断利用に対する停止要求を送付、2025年6月から8月にかけてBBC・讀賣新聞・朝日新聞・日本経済新聞が相次いで著作権侵害を主張したとされる。同年8月には、Cloudflareの調査により、robots.txtの指示を回避する未申告のクローラーが指摘されたと報告されている。
+Financial Timesの報道（2026年2月、GIGAZINE経由）では、年間の売上は約2億ドルで、ほとんどがサブスクリプションからだった。12月のSrinivas氏の説明では、売上の50%超が従量課金に変わっている。2024年7月に始めた、広告の収益を報道機関と分け合う取り組みは、分け合う元の広告そのものがなくなった。
+:::
+
+:::fact
+訴えは2025年の秋から増えた。報道機関では、Wall Street Journalを発行するDow JonesとNew York Post（2024年10月）、讀賣新聞、日本経済新聞と朝日新聞（いずれも2025年8月、東京地裁）に続き、2025年12月にNew York TimesとChicago Tribune、2026年5月28日にCNNが、記事の無断利用を理由に提訴した。Encyclopaedia BritannicaとMerriam-Websterも訴えている。CNNの提訴に対し、Perplexityの広報責任者はNPRに「事実を著作権で守ることはできない」と答えた。いずれも、最終的な判決は出ていない。
+:::
+
+:::fact
+Cometをめぐる争いは、AIエージェント全体の先例になりつつある。Amazonは2025年11月、Cometが利用者に代わってAmazonで買い物をするのは不正アクセスにあたるとして提訴し、2026年3月に連邦地裁が差し止めの仮処分を認めた。だが第9巡回区控訴裁判所は8月4日、これを取り消した。Jones Dayの解説によれば、裁判所は、現時点の記録ではAmazonのコンピューターに「アクセス」しているのは利用者であって、Perplexityではないと判断した。判断は今の記録に限ったもので、訴訟は続いている。別に、Cometの利用者2人は、閲覧履歴の共有を切ってもURLが同社に送られていたとして、サンフランシスコの連邦裁判所に集団訴訟を求める訴えを起こした（Malwarebytes、2026-12-02）。
 :::
 
 :::guess
-モデルの利ざやを取らない代わりに検索インフラの従量課金で稼ぐ設計は、報道機関のコンテンツという「原材料」を無償で使い続けられることを前提にした収益構造だとみられる。2024年7月の収益分配プログラムは、この前提が崩れつつあることへの対応と考えられるが、複数の報道機関から著作権侵害の主張が続いている以上、収益分配の範囲や条件次第では、Perplexityの原価構造そのものが見直しを迫られる可能性があると推測される。評価額が2024年の10億ドルから2026年12月の350億ドルへと急拡大している裏で、この著作権紛争がどう決着するかは、Perplexityの持続可能性を左右する未解決の変数として残っている。
+事業の移り方には、裁判から距離を取る効果もあるとみられる。報道機関の記事を要約して返す検索は、売上が伸びるほど「元の記事を読まれなくする」という主張を受けやすい。社内のファイルやSlackを扱うエージェントなら、材料の多くは顧客自身のものだ。企業向けが売上の半分近くまで来たことは、著作権の争いで仮に不利な結果が出ても、事業の全部は失わないという意味を持つ。
+
+ただし、代わりに別の問いを抱えた。人に代わって画面を操作し、常に動き続けるソフトウェアは、相手のサイトの同意と、利用者のデータの扱いを、検索よりずっと強く問われる。Amazonとの訴訟と利用者による訴訟は、その最初の例だと考えられる。
 :::
 
-モデルの利ざやでは稼がず、検索インフラの従量課金で稼ぐ。答えを売るが、答えの元になるコンテンツは自社では作らない。Perplexityの解剖から見えるのは、情報の「集め方・整形の仕方」に賭けた設計と、その裏側で報道機関との関係という未解決の摩擦を抱えたまま急成長している構図だ。
+答えの出典を示すことで信頼を得た会社が、広告を捨て、売上の半分を従量課金に変え、作業を引き受ける側に回った。Perplexityの解剖から見えるのは、基盤モデルも報道のコンテンツも自分では作らずに、組み合わせ方だけで評価額350億ドルまで来た設計と、その材料の持ち主たちとの決着がまだ一つもついていないという現在地だ。
