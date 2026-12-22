@@ -6,7 +6,7 @@ lead: "A solo developer's tech-article platform was acquired by a company just f
 category: media
 tags: [tech-blog, markdown, nextjs, google-cloud, indie-dev]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://zenn.dev/"
 vendor: "Classmethod"
@@ -91,6 +91,9 @@ sources:
   - label: "What's New in Zenn (announcements, Japanese)"
     url: "https://info.zenn.dev/"
     accessedAt: "2026-12-21"
+  - label: "Zenn: our policy on writing content with AI (2026-03-10, in Japanese)"
+    url: "https://info.zenn.dev/2026-03-10-ai-contents-guideline"
+    accessedAt: "2026-12-22"
 ---
 
 For years, [Qiita](/en/articles/qiita) was practically the only answer to where Japanese engineers publish technical articles. In September 2020, a solo-built service appeared — and within a few years created a new default: "just write it on Zenn." This is the origin story and still the biggest product of catnose, the developer we covered in [Nani Translation](/en/articles/nani-translation) and [Shizuka na Internet](/en/articles/sizu-me).
@@ -120,6 +123,9 @@ Zenn's strength comes from going all-in on the writer's experience, not the read
 
 :::fact
 According to the official announcements page (checked December 21, 2026), Zenn kept adding features for both writers and readers after October 2026. It added an "Overview" tab to profiles on October 7, user blocking on October 14, an "Ask the Author" question box for Publications on October 16, the Zenn Public API with scrap posting and image upload from Zenn CLI on October 20, embedding diagrams drawn in HTML and CSS into articles (beta) on November 11, and a redesigned Following page called "Timeline" on November 30. On December 9 it introduced a system that detects automated posting and asks for confirmation that a person is operating the account before an article or book suspected of being posted automatically is published. On December 8 it announced revisions to its terms of use and privacy policy. No announcement in this period mentions a change to prices or fees.
+:::
+:::fact
+An official notice of March 10, 2026 set out how Zenn treats articles written with AI. It does not ban using AI to write, but asks that "people take the lead in sharing information," which it describes as checking the accuracy before publishing and putting your own experience and thinking into the text. Machine-generated text and repeated posts of the same content can count as spam under the terms, with measures up to freezing the account. Articles and books have posting limits per period, and the limits differ by user. For people who want to keep a running log of AI output, it points to "Scraps," where the limit is far looser.
 :::
 
 ## Tech stack

@@ -102,6 +102,12 @@ sources:
   - label: "note inc.: impact of unauthorized access to the outside service Studio and the logistics contractor OPENLOGI (2026-11-27)"
     url: "https://note.jp/n/n41f0c251cf1e"
     accessedAt: "2026-12-22"
+  - label: "note Help: participation settings of the AI training compensation program (in Japanese)"
+    url: "https://www.help-note.com/hc/ja/articles/47621851095449--AI%E5%AD%A6%E7%BF%92%E5%AF%BE%E4%BE%A1%E9%82%84%E5%85%83%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-%E3%81%AE%E5%8F%82%E5%8A%A0%E8%A8%AD%E5%AE%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6"
+    accessedAt: "2026-12-22"
+  - label: "note Help: FAQ on the AI training compensation program (in Japanese)"
+    url: "https://www.help-note.com/hc/ja/articles/44723422427417-note%E3%81%AEAI%E5%AD%A6%E7%BF%92%E5%AF%BE%E4%BE%A1%E9%82%84%E5%85%83%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F"
+    accessedAt: "2026-12-22"
 ---
 
 note is a media platform where anyone can publish articles for free or for a price. Since 2014, personal diaries, corporate PR and posts from ministries and local governments have sat side by side in the same place. Where [Shizuka na Internet](/en/articles/sizu-me) sells smallness and [Ghost](/en/articles/ghost) sells writers' independence, note has built "a big place with no rankings." And in 2026, that place is becoming somewhere AI reads.
@@ -116,6 +122,10 @@ According to note inc.'s earnings presentation for the third quarter of the fisc
 
 :::fact
 The same presentation says the top 1,000 creators averaged ¥15.15 million in annual sales for the fiscal year ended November 2025, and that by value, 91.4% of purchases came from readers who bought in two or more months of the year and 70.5% from those who bought in six or more. On February 12, 2026, note rebuilt its recommendation system from the ground up using an LLM. In an interview (2026-02-13), CEO Sadaaki Kato said note holds about 70 million works (as of the end of November 2025) and receives more than 2 million posts a month, and explained that "note deliberately has no rankings."
+:::
+
+:::fact
+By default, what you post is among the material offered to AI companies as training data. According to note's help pages, participation is the default in its "AI training compensation program," which began on August 1, 2025, and it covers every text tied to your account. That includes the text of paid articles and membership benefits, but not images, audio or video. People who had already switched on "indicate refusal of generative AI training" start out not participating. You can change it for the whole account or per article, and the per-article setting wins. The help pages say the amount to be paid has not been decided.
 :::
 
 :::pull

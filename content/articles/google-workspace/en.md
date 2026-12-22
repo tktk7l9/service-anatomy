@@ -189,6 +189,9 @@ sources:
   - label: "Google Workspace Updates: Bringing the Gemini agent and new admin controls to Google Workspace Business plans (2026-12-16)"
     url: "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
     accessedAt: "2026-12-22"
+  - label: "Google Workspace Help: Generative AI in Google Workspace Privacy Hub (updated 2026-12-10)"
+    url: "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub"
+    accessedAt: "2026-12-22"
 ---
 
 Google Workspace is Google LLC's bundle of apps for work. It packs Gmail on your own domain, Calendar, Drive, Meet, Docs, Sheets and Slides, together with Gemini's assistant, Gemini Notebook, Vids for video and Studio for automation, into one contract sold per user per month. This site has dissected the AI side built into Workspace in [Gemini](/en/articles/gemini), and another tool for working documents in [Notion](/en/articles/notion). Workspace takes Gmail and Drive, which Google also offers to the general public for free, adds a custom domain, administration, storage and AI usage limits, and puts a price on each seat. Getting a custom domain was covered in this site's dissections of [Onamae.com](/en/articles/onamae) and [Muumuu Domain](/en/articles/muumuu-domain). This article dissects, from public information alone, how the price list is built, the AI folded into the seat, the doors opened to referrers and resellers, and the revenue placed inside Google Cloud's numbers.
@@ -203,6 +206,10 @@ According to the FAQ on the home page (checked 2026-10-13), Google renamed the s
 
 :::fact
 According to the pricing page (checked 2026-10-13, per user per month, before tax), the Annual Plan's regular price is 800 yen for Business Starter, 1,600 yen for Business Standard and 2,500 yen for Business Plus, while Enterprise requires contacting sales. The Admin Help gives the Japanese yen prices of the Flexible Plan as 950, 1,900 and 3,000 yen a month and the Annual Plan as 800, 1,600 and 2,500 yen, noting that none of them include the 10% consumption tax. The pricing page sets the storage pool shared within an organization at 30 GB per user for Starter, 2 TB for Standard and 5 TB for Plus and Enterprise Plus, caps Meet at 100, 150, 500 and 1,000 participants, and sets the maximum meeting length at 24 hours for every edition. Gemini in Starter covers Gemini in Gmail and Vids, "基本的なアクセス" (basic access) to the Gemini app and a few other features, and its cell for "各種 Workspace アプリ内の Gemini" (Gemini in Workspace apps) reads "制限あり" (limited). Standard and above include Gemini in Docs, Sheets, Slides, Drive, Meet and Chat, Google's most capable AI model for complex tasks, and "より広いアクセス" (broader access) to Gemini Notebook. Recording and noise cancellation, booking pages, and eSignatures for Docs and PDFs start with Standard; Vault and advanced endpoint management start with Plus; and data loss prevention (DLP), context-aware access, Enterprise Data Regions and S/MIME encryption are listed in the Enterprise column. 2-Step Verification and the Advanced Protection Program come with every edition. The home and pricing pages say every plan has a 14-day free trial, that Starter, Standard and Plus serve up to 300 users, and that Enterprise has neither a maximum nor a minimum number of users.
+:::
+
+:::fact
+Under a company contract, what you type is handled differently from the personal [Gemini](/en/articles/gemini). The official Privacy Hub (updated December 10, 2026) says that "Workspace does not use customer data for training models without customer's prior permission or instruction," and that chats and uploaded files in the Gemini app are not checked by human reviewers without permission. Admins choose how long the Gemini app keeps history, from 3, 18 or 36 months, with 18 as the default.
 :::
 
 :::pull
