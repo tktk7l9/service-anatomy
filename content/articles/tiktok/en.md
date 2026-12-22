@@ -8,6 +8,9 @@ tags: [short-video, social-media, algorithm, e-commerce, bytedance]
 publishedAt: "2026-07-23"
 updatedAt: "2026-12-22"
 lastVerified: "2026-12-22"
+expires:
+  - date: "2027-01-13"
+    claim: "The new terms of service from January 14, 2027 (use of posts for AI training) are written as upcoming; after they take effect, check the wording for Japan and whether an opt-out exists, and rewrite"
 serviceUrl: "https://www.tiktok.com/"
 vendor: "TikTok Ltd."
 origin: "CN"
@@ -81,6 +84,15 @@ sources:
   - label: "RecordingLaw: Texas judge enjoins TikTok 13+ age rating; appeal stays the order (2026-12)"
     url: "https://www.recordinglaw.com/news/texas-tiktok-age-rating-injunction/"
     accessedAt: "2026-12-22"
+  - label: "CUT PRO: TikTok's new terms and AI training (2026-12-20)"
+    url: "https://cut.pro/ja/blog/tiktok-terms-ai-training-2027"
+    accessedAt: "2026-12-22"
+  - label: "Pryv: TikTok's new terms from January 14, 2027 (in Arabic)"
+    url: "https://www.pryv.ai/guides/shurut-tiktok-aljadida-14-yanayir-2027"
+    accessedAt: "2026-12-22"
+  - label: "FourWeekMBA: TikTok's New EU and UK Terms Let It Train AI on Your Posts"
+    url: "https://fourweekmba.com/ai-tiktoks-new-eu-and-uk-terms-let-it-train-ai-on-your-posts/"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -89,6 +101,10 @@ TikTok is the short-video app China's ByteDance launched on September 20, 2016. 
 
 :::fact
 On September 14, 2025, a framework agreement for the US business was announced, and on January 22, 2026, a new company, "TikTok USDS Joint Venture LLC," began operating as the entity dedicated to the US business. Per aggregated Wikipedia reporting, ownership stakes are split with Oracle, MGX Fund Management, and Silver Lake each holding 15%, ByteDance reduced to 19.9%, and the remaining 35.1% split between Michael Dell's investment entity and Vastmere Strategic Investments. The entity's own official site states it covers four areas: data protection, algorithm security, trust and safety, and software assurance. Per TikTok's official newsroom announcement, US user data and the recommendation algorithm are protected in Oracle's US cloud environment, and the safeguards also cover CapCut and Lemon8 in the US. The same announcement puts the US user base at more than 200 million people and 7.5 million businesses. Worldwide, the app is reported to have reached 2 billion downloads by April 2020 and 1 billion users by September 2021 (per Wikipedia). Sensor Tower estimates that global monthly users passed 2 billion in Q1 2026 (Jing Daily, April 29, 2026).
+:::
+
+:::fact
+The terms will also spell out that the videos you post can be used to train AI. According to CUT PRO (December 20, 2026) and Pryv, TikTok published new terms of service on December 15, 2026 that take effect on January 14, 2027. The clause that licenses the use of your posts (4.8) now includes training, testing and improving its AI products, machine learning models and algorithms. This version covers people living outside the United States, the European Economic Area, the UK, Switzerland and India, which on its wording includes Japan. Neither the terms nor the privacy policy names a setting for declining training alone. According to FourWeekMBA, similar words enter the terms for Europe and the UK on the same day. We could not fetch the text of TikTok's terms directly.
 :::
 
 :::pull

@@ -103,6 +103,9 @@ sources:
   - label: "kubell Storage: possible leak of user information at Secure SAMBA (2026-11-20, updated 12-02, in Japanese)"
     url: "https://www.kubell-storage.com/news/2026/11/samba.html"
     accessedAt: "2026-12-22"
+  - label: "Chatwork: AI feature terms of use (enacted 2026-07-01, in Japanese)"
+    url: "https://go.chatwork.com/ja/terms/ai/"
+    accessedAt: "2026-12-22"
 ---
 
 Chatwork is a Japanese business chat built to move work communication from email to chat. Group chats, tasks, files and video calls share one screen, and you can talk with people outside your company. Like [Cybozu kintone](/en/articles/cybozu-kintone) and [SmartHR](/en/articles/smarthr), it has worked its way into the middle of small and medium-sized businesses' daily work, yet in 2024 its operator took the word Chatwork out of its company name. The chat is now both a product and a window for taking on work.
@@ -117,6 +120,10 @@ According to kubell's company introduction (as of 2026-10-06), the company was f
 
 :::fact
 According to the earnings presentation for the second quarter of the fiscal year ending December 2026 (released August 14, 2026), at the end of June 2026 kubell group services were used by 1.004 million companies (up 7.3% year on year), Chatwork had 8.231 million registered IDs (up 6.2%) and 849,000 paying IDs (up 3.3%), and average revenue per paying ID (ARPU) was ¥734.5 (up 1.8%). The paying-ID churn rate rose to 1.17%, which the company attributes to phishing scams. Company-wide ARR (annual recurring revenue) was ¥10.23 billion (up 17.3%), of which the SaaS domain was ¥7.92 billion (up 6.4%) and the BPaaS domain ¥2.31 billion (up 80.9%). According to the earnings release for the following third quarter (published November 13, 2026), revenue for January to September was ¥8.07 billion (up 16.2% year on year) and operating profit ¥826 million (up 201.2%); at the end of September there were 854,000 paid IDs and ARPU was ¥747.1, up 5,000 IDs and ¥12.6 from the end of June.
+:::
+
+:::fact
+What happens to content passed to the AI is set by the "Chatwork AI feature terms," enacted on July 1, 2026. The feature is built on other companies' large language models, and the terms say content is sent under settings that keep the providers from using it to train their models. The operator itself, meanwhile, says it surveys and analyzes usage to improve the feature.
 :::
 
 :::pull

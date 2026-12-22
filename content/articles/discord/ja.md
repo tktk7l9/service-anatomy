@@ -96,6 +96,12 @@ sources:
   - label: "LegalHelp: Discordをめぐる各州の訴訟のまとめ（2026-12-22閲覧）"
     url: "https://legalhelp.us/discord-lawsuit-state-ag-suits-texas-order-and-mdl/"
     accessedAt: "2026-12-22"
+  - label: "PPC Land: Discordの12月15日の規約と広告IDの収集（2026）"
+    url: "https://ppc.land/discords-december-15-policy-names-ad-ids-it-collects-on-sponsored-content/"
+    accessedAt: "2026-12-22"
+  - label: "Pryv: DiscordはデータをAIに使うか"
+    url: "https://www.pryv.ai/guides/does-discord-use-your-data-for-ai"
+    accessedAt: "2026-12-22"
 ---
 
 2015年、ゲーム中に使える軽い音声チャットとして生まれたDiscordは、いつの間にか勉強会・OSS・推し活・AIコミュニティまで、あらゆる「常設の溜まり場」の既定値になった。その裏側は、流行の技術を次々と試す実験場ではない。「困るまで替えない、困ったら躊躇なく替える」という現実主義の見本市だ。
@@ -137,6 +143,9 @@ BleepingComputer（2026年10月28日）によれば、Discordはメンバー1,00
 
 :::guess
 身分証に慎重にならざるを得ない理由は、Discord自身の過去にある。2025年10月、サポートを委託していた会社が侵入され、年齢確認のために送られた身分証の写しなどが流出した（約7万人分とされる）。その後、手作業で身分証を確かめる方法はやめている。「誰が、どんな立場でその部屋にいるか」を運営が知らなくても成り立ってきたのがDiscordの気楽さだった。公開サーバーの会話を検索できるようにし、同時に年齢を推定する2026年の変更は、閉じた溜まり場を、外から見え、中の人の属性も問われる場所へ少しずつ近づけているとみられる。
+:::
+:::fact
+規約とプライバシーポリシーは、2026年12月15日に新しくなった。PPC Landによれば、利用者のデータを、年齢層の推定や通知の並べ替えなどの機械学習モデルの開発に使うことがあると書かれたが、「AI」や「生成」という言葉は出てこず、大規模言語モデルの学習に使うかどうかは述べていない。スポンサー付きの内容に反応したときの広告IDの収集も書き加えられた。Pryvによれば、機能の改善のための利用は、ユーザー設定の「データ・プライバシー」にある「Use Data to Improve Discord」でオフにできるが、安全のための利用は止まらない。
 :::
 
 ## 技術構成

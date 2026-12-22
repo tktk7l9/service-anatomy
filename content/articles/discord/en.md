@@ -96,6 +96,12 @@ sources:
   - label: "LegalHelp: State attorney general suits against Discord (accessed 2026-12-22)"
     url: "https://legalhelp.us/discord-lawsuit-state-ag-suits-texas-order-and-mdl/"
     accessedAt: "2026-12-22"
+  - label: "PPC Land: Discord's December 15 policy names ad IDs it collects on sponsored content (2026)"
+    url: "https://ppc.land/discords-december-15-policy-names-ad-ids-it-collects-on-sponsored-content/"
+    accessedAt: "2026-12-22"
+  - label: "Pryv: Does Discord Use Your Data for AI?"
+    url: "https://www.pryv.ai/guides/does-discord-use-your-data-for-ai"
+    accessedAt: "2026-12-22"
 ---
 
 Born in 2015 as lightweight voice chat for gaming sessions, Discord somehow became the default "standing hangout" for everything — study groups, OSS projects, fandoms, AI communities. Under the hood it is not a playground for fashionable tech. It is a showcase of pragmatism: don't replace it until it hurts; when it hurts, replace it without hesitation.
@@ -141,6 +147,9 @@ State attorneys general have also kept suing over child safety: New Jersey first
 
 :::guess
 Discord's own past is a reason for its caution with IDs. In October 2025, a company handling its customer support was breached, exposing among other things copies of IDs submitted for age checks (reportedly for about 70,000 people). It has since stopped manual reviews of ID documents. Part of Discord's ease was that a room worked without the operator needing to know who was in it, or in what capacity. The changes of 2026, making conversations on public servers searchable while estimating everyone's age, appear to be moving a closed hangout step by step toward a place that can be seen from outside and that asks about the people inside.
+:::
+:::fact
+The terms and privacy policy were renewed on December 15, 2026. According to PPC Land, they now say Discord may use data to develop machine learning models, including ones that estimate age group and rank notifications, but the words "AI" and "generative" never appear, and nothing is said about training large language models. The collection of advertising IDs when you engage with sponsored content was added too. According to Pryv, use for improving features can be turned off with "Use Data to Improve Discord" under Data & Privacy in the user settings, though use for safety cannot.
 :::
 
 ## Tech stack

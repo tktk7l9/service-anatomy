@@ -5,7 +5,7 @@ lead: "A company bringing in a work chat in Japan often ends up asking the same 
 slugA: "chatwork"
 slugB: "slack"
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 expires:
   - date: "2027-01-31"
@@ -69,6 +69,12 @@ sources:
   - label: "Slack Developer Docs: Slack MCP server overview"
     url: "https://docs.slack.dev/ai/slack-mcp-server/"
     accessedAt: "2026-11-02"
+  - label: "Chatwork: AI feature terms of use (enacted 2026-07-01, in Japanese)"
+    url: "https://go.chatwork.com/ja/terms/ai/"
+    accessedAt: "2026-12-22"
+  - label: "Slack: How Slack protects your data when using machine learning and AI (2025-04-07)"
+    url: "https://slack.com/intl/en-gb/blog/news/how-slack-protects-your-data-when-using-machine-learning-and-ai"
+    accessedAt: "2026-12-22"
 ---
 
 [Chatwork](/en/articles/chatwork) and [Slack](/en/articles/slack) are both usually filed as services that move work communication into chat. Put their price lists side by side, though, and what changes when you pay is designed differently. This piece reads the official Japan pages on November 2, 2026 and lines up the numbers and conditions as written. This site has not subscribed to both and compared them in use; it is checking published price lists and documentation against each other. Prices and terms change, so always check the official pages before signing up.
@@ -152,6 +158,10 @@ Chatwork's pricing page lists "AI features such as summaries and document creati
 
 :::fact
 According to Slack's Help Center, Pro has two features, conversation and thread summaries and huddle notes; Business+ adds search, recaps, translation, file summaries and workflow automation; and Enterprise+ adds enterprise search. Slackbot, the personal AI agent, allows 15 messages per person per week on Business+, is available on Free and Pro only during a trial or preview, and has no weekly or lifetime limit on Enterprise+. Extra use can be bought through Salesforce Flex Credits.
+:::
+
+:::fact
+Both say that conversations passed to the AI are not used for training. Chatwork's "AI feature terms" (enacted July 1, 2026) say it uses other companies' LLMs under settings that keep the content from being used for training. Slack's official blog says it does not train generative AI models on customer data or share that data with the LLM providers. At Slack, though, the traditional machine learning behind things like search ranking is trained on de-identified, aggregate data, and opting out of that takes an email.
 :::
 
 :::guess

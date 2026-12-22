@@ -114,6 +114,9 @@ sources:
   - label: "Money Forward: possible leak through a vendor of Notion (2026-11-19, in Japanese)"
     url: "https://corp.moneyforward.com/news/info/corp/20261119-mf-press-2/"
     accessedAt: "2026-12-22"
+  - label: "Money Forward Cloud: AI Service Special Terms (revised 2026-07-31, in Japanese)"
+    url: "https://biz.moneyforward.com/ai-agreement/"
+    accessedAt: "2026-12-22"
 ---
 
 In Money Forward Cloud's earnings materials, sole proprietors always sit on a small line: ¥3.12B of a ¥47.67B SaaS ARR at the end of May 2026, the latest breakdown available. Yet by headcount of paying customers, they are a block as large as the corporate one. In December 2026, the price for those sole proprietors was reset. We read what Money Forward — long known for its household-budget app — adjusted through the price of its tax-filing software.
@@ -128,6 +131,10 @@ According to the financial results (2026-07-13), Money Forward's revenue for the
 
 :::fact
 According to the official pricing page (checked December 22, 2026), there are three plans for sole proprietors, all priced excluding tax. The Personal Mini plan, which cannot file consumption-tax returns, is ¥900 a month billed annually (¥10,800 a year) or ¥1,680 a month billed monthly. The Personal plan, which supports consumption-tax returns (invoice-system ready), is ¥1,880 a month billed annually (¥22,560 a year) or ¥2,880 billed monthly. The Personal Plus plan, which adds phone support, is annual only at ¥38,160 a year. There is a one-month free trial.
+:::
+
+:::fact
+A separate set of terms governs the bookkeeping data you give its AI features. Article 7 of the "Money Forward Cloud AI Service Special Terms" (revised July 31, 2026) says data entered into an AI service may be used to train the company's own AI models, including to create new ones. You can stop it only where that AI service has a function for opting out of training, by following the company's procedure. It is worth checking, feature by feature, whether such a function exists before you start.
 :::
 
 :::pull

@@ -5,7 +5,7 @@ lead: "社内のチャットを入れようとする会社が最後に迷うの�
 slugA: "chatwork"
 slugB: "slack"
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 expires:
   - date: "2027-01-31"
@@ -69,6 +69,12 @@ sources:
   - label: "Slack Developer Docs: Slack MCP server overview"
     url: "https://docs.slack.dev/ai/slack-mcp-server/"
     accessedAt: "2026-11-02"
+  - label: "Chatwork公式: Chatwork AI機能 利用規約（2026-07-01制定）"
+    url: "https://go.chatwork.com/ja/terms/ai/"
+    accessedAt: "2026-12-22"
+  - label: "Slack公式ブログ: 機械学習とAIを使うときのデータの保護（2025-04-07）"
+    url: "https://slack.com/intl/en-gb/blog/news/how-slack-protects-your-data-when-using-machine-learning-and-ai"
+    accessedAt: "2026-12-22"
 ---
 
 [Chatwork](/ja/articles/chatwork)と[Slack](/ja/articles/slack)は、どちらも「仕事の連絡をチャットに移すサービス」として並べられる。ただし料金表を横に置くと、有料にすると何が変わるかの設計が違う。この記事は、日本向けの公式ページを2026年11月2日に読み、書かれている数字と条件をそのまま並べる。当サイトは両サービスを契約して使い比べた体験を書いているのではなく、公開されている料金表とドキュメントを突き合わせている。料金や条件は改定されるので、申し込む前に必ず公式ページを確認してほしい。
@@ -152,6 +158,10 @@ Chatworkの料金ページは「要約/資料作成などのAI機能」をスタ
 
 :::fact
 Slackのヘルプセンターによれば、プロは会話とスレッドの要約、ハドルミーティング議事録の2つ、ビジネスプラスは検索、まとめ、翻訳、ファイルの要約、ワークフローの自動化を加え、Enterprise+はエンタープライズ検索を加える。パーソナルAIエージェントのSlackbotは、ビジネスプラスで1人週15通まで、フリーとプロはトライアルかプレビューの間だけ、Enterprise+は週や無期限の回数制限がない。超過分はSalesforceのFlex Creditsで購入できる。
+:::
+
+:::fact
+AIに渡した会話を学習に使わない、という点は両社とも書いている。Chatworkの「AI機能 利用規約」（2026年7月1日制定）は、組み込んだ他社のLLMを、送った内容が学習に使われない設定で利用するとする。Slackは公式ブログで、生成AIのモデルを顧客のデータで学習させず、LLMの提供元にも渡さないとする。ただしSlackでは、検索の順位付けなどに使う従来型の機械学習が、個人を特定できない集計データで学習し、外すにはメールでの申し込みが要る。
 :::
 
 :::guess

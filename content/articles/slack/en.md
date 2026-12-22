@@ -178,6 +178,9 @@ sources:
   - label: "CPI: Slack challenges Microsoft's defense in UK antitrust lawsuit (2026-12-20)"
     url: "https://www.pymnts.com/cpi-posts/slack-challenges-microsofts-defense-in-uk-antitrust-lawsuit/"
     accessedAt: "2026-12-22"
+  - label: "Slack: How Slack protects your data when using machine learning and AI (2025-04-07)"
+    url: "https://slack.com/intl/en-gb/blog/news/how-slack-protects-your-data-when-using-machine-learning-and-ai"
+    accessedAt: "2026-12-22"
 ---
 
 Slack is a business chat that gathers work conversations into channels. Where [Chatwork](/en/articles/chatwork) made it easy to reach people outside your company, Slack built its value on putting conversations in open channels and being able to search them later. That quality of being readable later has now become the product boundary itself. The past you can see for free stops at 90 days. How widely the AI can read differs by plan. How much an outside app can pull out changes by orders of magnitude depending on whether it goes through the Marketplace.
@@ -207,6 +210,10 @@ The official pricing page (accessed 2026-11-02) shows the prices below. Accordin
 | Enterprise+ | Not shown | ¥5,760 | Unlimited | Enterprise-grade AI features |
 
 Monthly Pro and Business+ also show (still on 2026-12-15) a limited-time offer of 50% off for three months when bought online within seven days of creating a team (annual billing and Enterprise+ are excluded). Enterprise+ is bought through sales.
+:::
+
+:::fact
+Whether your conversations train AI depends on which kind of AI you mean. According to Slack's official blog (version of April 7, 2025), it does not train the generative AI that writes summaries and answers on customer data, and does not share that data with the LLM providers. The traditional machine learning behind search ranking and recommendations is trained on de-identified, aggregate data and, Slack says, does not read message content. Workspaces are included in that by default, and one that wants out has to email Slack.
 :::
 
 :::pull
