@@ -5,7 +5,7 @@ lead: "Cross-referencing both articles' techStack mechanically yields two shared
 slugA: "figma"
 slugB: "canva"
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 sources:
   - label: "Figma official blog: How Figma's multiplayer technology works (why not OT/CRDT — a custom protocol in Rust)"
@@ -35,6 +35,15 @@ sources:
   - label: "The Next Web: Canva's backers cut $7.1bn from its valuation (2026-08-14 — press report citing the AFR)"
     url: "https://thenextweb.com/news/canva-valuation-cut-ai-costs-blackbird-airtree"
     accessedAt: "2026-09-28"
+  - label: "Canva newsroom: Meet Cora: your imagination has a new assistant (2026-12-08)"
+    url: "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+    accessedAt: "2026-12-22"
+  - label: "Fast Company: Canva is relaunching its AI ambitions with a new agent named Cora (2026-12-08)"
+    url: "https://www.fastcompany.com/91652729/canva-ai-ambitions-new-agent-cora"
+    accessedAt: "2026-12-22"
+  - label: "TechCrunch: Canva lays off over 1,200 people amid slowing growth (2026-11-04)"
+    url: "https://techcrunch.com/2026/11/04/canva-lays-off-over-1200-people-amid-slowing-growth/"
+    accessedAt: "2026-12-22"
 ---
 
 [Figma](/en/articles/figma) and [Canva](/en/articles/canva) are both called design tools. Yet cross-referencing both articles' techStack mechanically turns up only two shared technologies. AWS and Amazon S3 — neither one a product feature, both the foundation underneath. The two companies stand on the same cloud, and nothing they put on top of it overlaps.
@@ -63,10 +72,12 @@ This fork appears to come down to who each company serves. For Figma, whose user
 
 Figma's capital story is a concentrated bet. It grew on VC funding; Adobe's agreed $20 billion acquisition collapsed under regulatory resistance; Figma collected a $1 billion termination fee and reached its own listing on July 31, 2025.
 
-Canva's capital story is closer to self-sufficiency. As the [Canva](/en/articles/canva) article covered, founder Melanie Perkins was turned down by more than 100 VCs and learned to reach profitability without outside money — Canva stayed profitable for eight consecutive years on its way to a $42 billion valuation. Right after, in August 2025, what it chose was not an IPO but an employee share sale, staying private. In August 2026, its backers Blackbird and Airtree were reported to have cut their estimate of Canva's valuation to $34.9 billion (The Next Web, August 14, 2026; not an official announcement by Canva).
+Canva's capital story is closer to self-sufficiency. As the [Canva](/en/articles/canva) article covered, founder Melanie Perkins was turned down by more than 100 VCs and learned to reach profitability without outside money — Canva stayed profitable for eight consecutive years on its way to a $42 billion valuation. Right after, in August 2025, what it chose was not an IPO but an employee share sale, staying private. In August 2026, its backers Blackbird and Airtree were reported to have cut their estimate of Canva's valuation to $34.9 billion (The Next Web, August 14, 2026; not an official announcement by Canva). In November Canva carried out a restructuring affecting 1,271 people, 22% of its workforce, and in December it released Cora, an AI built partly on its own models.
 
 :::guess
 How the money comes in appears to mirror how the technology was built. Figma concentrated outside capital into the high fixed cost of a custom engine, raising its performance ceiling. Canva, holding itself to the constraint of profitability, widened its feature range with off-the-shelf parts. August 2025 — in the same month, Figma chose to enter the public market, and Canva chose to hand employees liquidity while staying private. Each choice appears to sit on the straight-line extension of each company's architecture.
+
+In 2026, though, the weak point of assembling from off-the-shelf parts showed as well. With AI built on models bought from outside, the cost of supply grows with every use. Building its own models into the December release can be read as a correction by Canva: make just the most expensive part yourself.
 :::
 
 Figma and Canva chose opposite ways of building — in technology and in capital — under the same label of "design tool." That the shared technologies came down to just two pieces of foundation — AWS and Amazon S3 — meant not "two different industries" but "two different buildings on the same land." Building what off-the-shelf can't do versus assembling what off-the-shelf does best — the takeaway from this matchup isn't which is right, but that a choice dictated by who you serve runs consistently from the rendering engine all the way to how you go public.
