@@ -1,16 +1,16 @@
 ---
-title: "freee vs Money Forward Cloud Tax Return — Sole-Proprietor Pricing and Where the Plans Split, Including the December 2026 Price Revision"
-description: "A comparison of freee Accounting (sole-proprietor plans) and Money Forward Cloud Tax Return (Kakutei Shinkoku), built from their official pages: prices, plans, what the free trials cover, the bookkeeping model, e-filing, and support. Money Forward revised its sole-proprietor prices on December 1, 2026, which brings the annual price of the consumption-tax-capable plans close together. We sort out which fits whom by situation, and read the reason behind the pricing from the companies' financial materials."
-lead: "When a sole proprietor in Japan picks accounting software, the monthly price is the first thing they look at. Put the official pages side by side, though, and what matters more is where the plans split. freee steps its plans up by the depth of support and outsourcing; Money Forward steps them up by whether you can file a consumption tax return. And Money Forward revises its prices on December 1, 2026. Before the tax-filing season, here are both companies' official facts on the same yardstick."
+title: "freee vs Money Forward Cloud Tax Return: after the December price rise leveled the annual cost, choose by where the plans split and by the 2027 deduction"
+description: "A comparison of freee Accounting (sole-proprietor plans) and Money Forward Cloud Tax Return (Kakutei Shinkoku), built from their official pages: prices, plans, what the free trials cover, the bookkeeping model, e-filing, and support. Money Forward revised its sole-proprietor prices on December 1, 2026, which left the annual prices of the consumption-tax-capable plans nearly level. We also check how each prepares for the blue-return deduction (up to ¥750,000) that changes from the 2027 tax year. We sort out which fits whom by situation, and read the reason behind the pricing from the companies' financial materials."
+lead: "When a sole proprietor in Japan picks accounting software, the monthly price is the first thing they look at. Put the official pages side by side, though, and what matters more is where the plans split. freee steps its plans up by the depth of support and outsourcing; Money Forward steps them up by whether you can file a consumption tax return. Money Forward's price rise on December 1, 2026 has all but removed the annual gap for people who file consumption tax. Before the tax-filing season, here are both companies' official facts on the same yardstick."
 slugA: "freee"
 slugB: "moneyforward-cloud"
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-21"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 sources:
   - label: "freee official: pricing plans for sole proprietors (Japanese)"
     url: "https://www.freee.co.jp/personal-business/accounting/pricing/"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "freee official: freee Accounting for individuals and side businesses (FAQ, free trial, e-filing, smartphone app; Japanese)"
     url: "https://www.freee.co.jp/personal-business/accounting/"
     accessedAt: "2026-10-01"
@@ -28,10 +28,10 @@ sources:
     accessedAt: "2026-10-01"
   - label: "Money Forward Cloud Tax Return: pricing (Japanese)"
     url: "https://biz.moneyforward.com/tax_return/price/"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-22"
   - label: "Money Forward Cloud Support: partial revision of the pricing structure (effective December 1, 2026 and June 1, 2027; Japanese)"
     url: "https://biz.moneyforward.com/support/plan/news/20260924.html"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-22"
   - label: "Money Forward Cloud Support: about the one-month free trial (Japanese)"
     url: "https://biz.moneyforward.com/support/plan/guide/p008.html"
     accessedAt: "2026-10-01"
@@ -53,9 +53,30 @@ sources:
   - label: "Money Forward, Inc.: FY2026/11 Q2 supplemental financial data (Excel, 2026-07-13)"
     url: "https://contents.xj-storage.jp/objects/AS71106/2033affd/a26c/4837/9c1d/d0bf4aecf12d/Supplemental_Financial_Data__FY26_Q2.xlsx"
     accessedAt: "2026-10-01"
+  - label: "National Tax Agency: how to receive the 750,000-yen blue-return deduction (August 2026, PDF, Japanese)"
+    url: "https://www.nta.go.jp/taxes/shiraberu/shinkoku/kojin_jigyo/0026007-003_02.pdf"
+    accessedAt: "2026-12-22"
+  - label: "freee Help Center: qualified electronic books (updated 2026-11-26, Japanese)"
+    url: "https://support.freee.co.jp/hc/ja/articles/11680857183897"
+    accessedAt: "2026-12-22"
+  - label: "Money Forward Cloud Tax Return support: steps for the qualified electronic books requirements (updated 2026-10-30, Japanese)"
+    url: "https://biz.moneyforward.com/support/tax-return/faq/features2/tr-eb05.html"
+    accessedAt: "2026-12-22"
+  - label: "Money Forward Cloud Tax Return support: using the journal history feature (Japanese)"
+    url: "https://biz.moneyforward.com/support/tax-return/guide/e-book/history.html"
+    accessedAt: "2026-12-22"
+  - label: "Money Forward: JIIMA certification for digital seamless software (2026-12-03, Japanese)"
+    url: "https://corp.moneyforward.com/news/release/service/20261203-mf-press-1/"
+    accessedAt: "2026-12-22"
+  - label: "Logmi Finance: freee results briefing for Q1 FY2027/6 (Japanese)"
+    url: "https://finance.logmi.jp/articles/386227"
+    accessedAt: "2026-12-22"
+  - label: "Logmi Finance: Money Forward results briefing for Q3 FY2026/11 (Japanese)"
+    url: "https://finance.logmi.jp/articles/385932"
+    accessedAt: "2026-12-22"
 ---
 
-[freee](/en/articles/freee) and [Money Forward Cloud](/en/articles/moneyforward-cloud) are two products that Japanese sole proprietors often weigh against each other when they want to do their annual income tax return (kakutei shinkoku, filed every February to March) in the cloud. This comparison is written for someone who has not signed up yet: it lays out what each company's official pages say, item by item. Every number was checked on the official pages on October 1, 2026; none of it is a hands-on impression. Prices and features change, so check the official pages again before you sign up.
+[freee](/en/articles/freee) and [Money Forward Cloud](/en/articles/moneyforward-cloud) are two products that Japanese sole proprietors often weigh against each other when they want to do their annual income tax return (kakutei shinkoku, filed every February to March) in the cloud. This comparison is written for someone who has not signed up yet: it lays out what each company's official pages say, item by item. Prices were checked on the official pages on December 22, 2026, and the other items on October 1 unless noted; none of it is a hands-on impression. Prices and features change, so check the official pages again before you sign up.
 
 ## Prices and plans — both sides list prices excluding tax
 
@@ -72,42 +93,42 @@ freee Accounting (sole-proprietor plans, tax excluded)
 | Premium | ¥39,800/year (annual only) | None | Included | Phone support, tax-audit support |
 | Nyuryoku Omakase (data entry outsourced) | ¥49,800/year (annual only) | None | Included | Everything in Premium plus outsourced data entry and journalizing |
 
-Money Forward Cloud Tax Return (tax excluded, prices as of October 1, 2026)
+Money Forward Cloud Tax Return (tax excluded, after the December 1, 2026 revision)
 
 | Plan | Annual billing | Monthly billing | Consumption tax return | Support |
 | --- | --- | --- | --- | --- |
-| Personal Mini | ¥900/month (¥10,800/year) | ¥1,280/month | Not available | Email and chat (how to operate) |
-| Personal | ¥1,280/month (¥15,360/year) | ¥1,680/month | Included | Email and chat (how to operate) |
-| Personal Plus | ¥35,760/year (annual only) | None | Included | Phone support (how to operate) |
+| Personal Mini | ¥900/month (¥10,800/year) | ¥1,680/month | Not available | Email and chat (how to operate) |
+| Personal | ¥1,880/month (¥22,560/year) | ¥2,880/month | Included | Email and chat (how to operate) |
+| Personal Plus | ¥38,160/year (annual only) | None | Included | Phone support (how to operate) |
 
-When we checked the pricing page again on December 21, 2026, it showed the revised prices (Personal Mini ¥1,680 monthly, Personal ¥22,560 a year or ¥2,880 monthly, Personal Plus ¥38,160 a year). The next section sets out the revision.
+The next section sets out what changed with the revision.
 
 :::fact
-freee's data-entry plan includes 60 items a month in the base price; from the 61st item, a usage fee of ¥70 per item (tax excluded) applies. Plans bought inside the smartphone app have a separate price list: the Help Center lists, tax included, Starter at ¥1,960 monthly or ¥12,800 annually, Standard at ¥3,280 monthly or ¥26,800 annually, and Premium at ¥44,800 annually. Money Forward also has an app-contracted "Personal Mini App Plan," listed tax included at ¥1,500 per month.
+freee's data-entry plan includes 60 items a month in the base price; from the 61st item, a usage fee of ¥70 per item (tax excluded) applies. Plans bought inside the smartphone app have a separate price list: the Help Center lists, tax included, Starter at ¥1,960 monthly or ¥12,800 annually, Standard at ¥3,280 monthly or ¥26,800 annually, and Premium at ¥44,800 annually. Money Forward also has an app-contracted "Personal Mini App Plan," whose monthly price, tax included, went from ¥1,500 to ¥1,880 with the December 1 revision.
 :::
 
 Note the different bases: web prices are shown excluding tax, in-app prices including tax. The same plan name shows a different number depending on where you sign up.
 
-## On December 1, 2026, Money Forward's prices change
+## On December 1, 2026, Money Forward's prices changed
 
-For anyone who starts preparing their return at year-end, this is the point with the biggest impact.
+This is the biggest change since we first wrote this comparison in October.
 
 :::fact
-According to the notice on Money Forward Cloud's support site, the base prices for sole proprietors are revised on December 1, 2026 (prices exclude tax; only the Personal Mini App Plan is tax included).
+According to the notice on Money Forward Cloud's support site, the base prices for sole proprietors were revised on December 1, 2026 (prices exclude tax; only the Personal Mini App Plan is tax included).
 
 - Personal Mini: monthly ¥1,280 → ¥1,680. The annual price of ¥10,800 does not change
 - Personal: monthly ¥1,680 → ¥2,880; annual ¥15,360 → ¥22,560
 - Personal Plus: annual ¥35,760 → ¥38,160
 - Personal Mini App Plan: monthly ¥1,500 → ¥1,880 (tax included)
 
-For existing contracts, the new prices apply from the contract that renews on or after December 1, 2026. As an example, the notice explains that an annual Personal plan contracted on November 15, 2026 moves to the new price at its renewal on November 15, 2027. At the same time, the option fee for the "enter from AI-OCR" feature that reads receipts and similar documents (¥20 per item from the 31st item a month on Personal and from the 101st on Personal Plus) is abolished for Personal and Personal Plus for usage from December 1, 2026, removing the item limit.
+For existing contracts, the new prices apply from the contract that renews on or after December 1, 2026. As an example, the notice explains that an annual Personal plan contracted on November 15, 2026 moves to the new price at its renewal on November 15, 2027. At the same time, the option fee for the "enter from AI-OCR" feature that reads receipts and similar documents (¥20 per item from the 31st item a month on Personal and from the 101st on Personal Plus) was abolished for Personal and Personal Plus for usage from December 1, 2026, removing the item limit. The same notice says that prices for corporations will be revised on June 1, 2027.
 :::
 
 :::pull
-For the plans that can file a consumption tax return, the annual price is ¥23,760 on freee Standard and ¥22,560 on Money Forward Personal after the revision. Both exclude tax; the gap is ¥1,200.
+For the plans that can file a consumption tax return, the annual price is ¥23,760 on freee Standard and ¥22,560 on Money Forward Personal. Both exclude tax; the gap is ¥1,200.
 :::
 
-Before the revision, the annual prices of the consumption-tax-capable plans were ¥8,400 apart (¥23,760 versus ¥15,360). After it, they are nearly level for anyone who files consumption tax. For those who do not need a consumption tax return, the annual entry points are ¥11,760 for freee Starter and ¥10,800 for Money Forward Personal Mini (unchanged by the revision), so that relationship stays the same.
+Before the revision, the annual prices of the consumption-tax-capable plans were ¥8,400 apart (¥23,760 versus ¥15,360). Now they are nearly level for anyone who files consumption tax. For those who do not need a consumption tax return, the annual entry points are ¥11,760 for freee Starter and ¥10,800 for Money Forward Personal Mini (unchanged by the revision), so that relationship stays the same.
 
 ## What the free period covers, and what remains afterwards
 
@@ -175,6 +196,25 @@ On Money Forward, email and chat support come with every plan, and phone support
 
 On operation from AI tools, as covered in [the freee dissection](/en/articles/freee), freee also publishes an official MCP server. That point is common to both.
 
+## The blue-return deduction from the 2027 tax year: a setting to check before the first entry
+
+:::fact
+According to a National Tax Agency document (August 2026), the special deduction for blue returns changes in amount and conditions from the 2027 tax year (filed in 2028). Keeping proper double-entry books and filing by e-Tax on time gives ¥650,000. Meeting either "qualified electronic books" (yuryo na denshi chobo) or "digital seamless preservation" on top of that gives ¥750,000. For returns filed on paper, the ceiling drops to ¥100,000. Qualified electronic books must meet the requirements from the first day of the year, so a year in which you start partway through does not count. Either route needs a notification to the tax office by the filing deadline. People who already receive the ¥650,000 deduction through qualified electronic books do not need to file it again.
+:::
+
+Here is what each company's official guidance says about preparing for qualified electronic books.
+
+:::fact
+- **freee**. According to the Help Center, qualified electronic books are available to individuals on Starter, Standard, and Premium, and you choose "use" in the detailed settings of the business. It has to be set at the start of the period, and history from before it was turned on cannot be recovered. Since November 2026, the setting has been on by default for sole proprietors.
+- **Money Forward**. According to the support site, you tick the "journal history" feature on the filing information screen. The setting is per fiscal year, and it cannot be ticked once even one journal entry for that year has been registered. On December 3, 2026 the company also announced that Cloud Tax Return had obtained certification from the industry body JIIMA on the digital seamless side.
+:::
+
+:::guess
+Now that the prices are nearly level, this initial state appears to be where a difference shows. freee is set toward the requirements even if you do nothing, while with Money Forward you have to tick the box yourself before the first entry of the year. Switching software partway through a year is likely to mean that the year fails the requirements for qualified electronic books. For people aiming at the ¥750,000 deduction, the time to switch appears to move even closer to the turn of the year.
+:::
+
+Whether you qualify depends on how you keep your books and on the notification. If in doubt, check with the tax office or a tax accountant.
+
 ## Which fits whom — sorted by situation
 
 This is not a ranking. It lines up, situation by situation, what can be read from the official pages.
@@ -183,7 +223,7 @@ This is not a ranking. It lines up, situation by situation, what can be read fro
 - Filing consumption tax: freee Standard and Money Forward Personal are the relevant plans. After the December 1, 2026 revision the annual prices are nearly level, so the choice comes down to everything other than price.
 - Not used to bookkeeping: freee's "transaction" form, which does not make you think in debits and credits, may fit.
 - Used to journal entries, or working with a tax accountant in journal entries: Money Forward, with journal book entry and transfer slip entry, may fit. If you have a tax accountant, asking which software they support is the quickest route.
-- Want to ask by phone: phone support comes with freee Premium (¥39,800 a year) and Money Forward Personal Plus (¥35,760 a year, ¥38,160 after the revision). The scope differs: Money Forward states that its phone support covers how to operate the product.
+- Want to ask by phone: phone support comes with freee Premium (¥39,800 a year) and Money Forward Personal Plus (¥38,160 a year). The scope differs: Money Forward states that its phone support covers how to operate the product.
 - Want to hand off the data entry itself: among the pricing pages checked for this piece, only freee's data-entry plan lists outsourced entry and journalizing as a plan for sole proprietors.
 - Want invoicing, expenses and payroll under the same contract: Money Forward says 12 services are included in the base price.
 - Already using Money Forward ME for household budgeting: according to the service page, linking with Money Forward ME lets entries be made from the household-budget data.
@@ -213,10 +253,14 @@ There is a way to move journal data in either direction. Switching mid-year, how
 According to freee K.K.'s FY2026/6 results presentation, paying sole-proprietor users numbered 448,155 at the end of March 2026 and 419,957 at the end of June. Annual ARPU per sole-proprietor user was ¥20,995, and the material says product improvements and pricing optimization raised the share of annual contracts to about 70%. According to Money Forward's FY2026/11 Q2 supplemental data, paying sole-proprietor customers numbered 237,328 at the end of May 2026, and sole-proprietor ARPA was ¥13,165.
 :::
 
+:::fact
+In later results, freee's paying sole-proprietor users numbered 419,260 at the end of September 2026 (up 10.8% year on year), with ARPU up 2.7%. In its October results briefing, Money Forward said it expects the two price revisions, for sole proprietors and for corporations, to add more than ¥2.5 billion in ARR by May 2028, when the effect has fully run through, split roughly evenly between the two groups. The reasons it gave were responding to legal changes, new features, and development costs raised by inflation.
+:::
+
 :::guess
 The two companies' metrics are not defined identically and cannot be compared directly, but there appears to have been a gap in annual revenue per sole proprietor. freee's pricing page puts a large difference on annual billing ("about 45% off" and "about 33% off"), which presumably is a design that uses annual contracts to smooth out the seasonality of cancellations in spring, once filing is over. Its plan steps also stack labor-intensive elements on top: support priority, phone, tax-audit support, outsourced data entry.
 
 Money Forward has split its plans on a single point — whether consumption tax can be filed — and included 12 services in the base price. The December 2026 revision brings the annual price for those who file consumption tax close to freee Standard, removes the per-item reading fee, and leaves annual billing for tax-exempt businesses untouched. It reads as an adjustment that keeps the low entry point while raising revenue per taxable business.
 :::
 
-As a result, for a sole proprietor who files consumption tax, the annual prices of the two will barely differ. What remains is on the usage side: whether you think of bookkeeping as transactions or as journal entries, how much you would pay for phone support or outsourcing, and where you want your non-accounting work to live. After lining up the price tables, the thing to look at is less the difference in yen than which design sits closer to how you work.
+As a result, for a sole proprietor who files consumption tax, the annual prices of the two now barely differ. What remains is on the usage side: whether you think of bookkeeping as transactions or as journal entries, how much you would pay for phone support or outsourcing, and where you want your non-accounting work to live. After lining up the price tables, the thing to look at is less the difference in yen than which design sits closer to how you work.

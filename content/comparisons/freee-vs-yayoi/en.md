@@ -1,19 +1,19 @@
 ---
 title: "freee vs Yayoi (Yayoi Blue Return Online) Compared — One Prices by Features, the Other Prices by Support"
-description: "A comparison of the two tax-return tools Japanese sole proprietors reach for first: freee Accounting and Yayoi (Yayoi Blue Return Online / Yayoi White Return Online). Plan names and prices confirmed on the official pricing pages on 2026-10-01, first-year vs. second-year cost, monthly billing, bookkeeping model, bank feed import, e-Tax, smartphone apps, invoice-system and consumption-tax filing, support channels, and tax-accountant links, sorted by situation. It also reads the structure behind the gap: a cloud-born company versus one that came from boxed desktop software."
+description: "A comparison of the two tax-return tools Japanese sole proprietors reach for first: freee Accounting and Yayoi (Yayoi Blue Return Online / Yayoi White Return Online). Plan names and prices confirmed on the official pricing pages on 2026-12-22, first-year vs. second-year cost, monthly billing, bookkeeping model, bank feed import, e-Tax, smartphone apps, invoice-system and consumption-tax filing, support channels, and tax-accountant links, sorted by situation. It also reads the structure behind the gap: a cloud-born company versus one that came from boxed desktop software."
 lead: "freee splits its plans by whether you can file consumption tax. Yayoi gives every plan the same features and splits them by whether you can ask a person by phone or chat. Both are cloud tax-return software for sole proprietors, yet the price lists are cut along different lines. For a first-time filer deciding which one to sign up for, this piece lines up the prices and conditions stated on the official pages and looks at where the difference comes from."
 slugA: "freee"
 slugB: "yayoi"
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-21"
-lastVerified: "2026-10-02"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 expires:
   - date: "2027-03-15"
     claim: "Yayoi's first-year free campaign (free in the first year) for applications through March 15, 2027 (check the next period and conditions on the pricing page)"
 sources:
   - label: "freee official: pricing plans for sole proprietors"
     url: "https://www.freee.co.jp/personal-business/accounting/pricing/"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-22"
   - label: "freee official: freee Accounting features (sole proprietors)"
     url: "https://www.freee.co.jp/personal-business/accounting/func/"
     accessedAt: "2026-10-01"
@@ -40,7 +40,7 @@ sources:
     accessedAt: "2026-10-01"
   - label: "Yayoi Co., Ltd.: Yayoi Blue Return Online pricing plans"
     url: "https://www.yayoi-kk.co.jp/shinkoku/aoiroshinkoku/price/"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-22"
   - label: "Yayoi Co., Ltd.: Yayoi White Return Online pricing plans"
     url: "https://www.yayoi-kk.co.jp/shinkoku/shiroiroshinkoku/price/"
     accessedAt: "2026-10-01"
@@ -77,13 +77,22 @@ sources:
   - label: "MM Research Institute: cloud accounting usage among sole proprietors at 38.4%, nearing 40% (2026)"
     url: "https://www.m2ri.jp/release/detail.html?id=711"
     accessedAt: "2026-10-01"
+  - label: "National Tax Agency: how to receive the 750,000-yen blue-return deduction (August 2026, PDF, Japanese)"
+    url: "https://www.nta.go.jp/taxes/shiraberu/shinkoku/kojin_jigyo/0026007-003_02.pdf"
+    accessedAt: "2026-12-22"
+  - label: "freee Help Center: qualified electronic books (updated 2026-11-26, Japanese)"
+    url: "https://support.freee.co.jp/hc/ja/articles/11680857183897"
+    accessedAt: "2026-12-22"
+  - label: "Yayoi official: qualified electronic books or digital seamless for the 750,000-yen deduction? (Japanese)"
+    url: "https://www.yayoi-kk.co.jp/shinkoku/aoiroshinkoku/oyakudachi/75man-docchi/"
+    accessedAt: "2026-12-22"
 ---
 
 [freee](/en/articles/freee) and [Yayoi (Yayoi Blue Return Online)](/en/articles/yayoi) are the two names that come up first when a Japanese sole proprietor files a tax return in the cloud. Both import bank and card statements, build the return, and submit it through e-Tax, the National Tax Agency's online filing system. Their feature lists look alike. What differs is how they price, and each company's history shows in that.
 
 Some background for readers outside Japan. Sole proprietors and freelancers file an income tax return every year between mid-February and mid-March. A "blue return" (aoiro shinkoku) is the filing status that requires proper bookkeeping and in exchange gives a special deduction; a "white return" (shiroiro shinkoku) is the simpler status without it. The "invoice system" is the qualified-invoice regime for consumption tax (Japan's VAT) that started in October 2023.
 
-This comparison uses only what the official sites state. Every price and condition was confirmed on the official pages on October 1, 2026; campaigns and prices can change, so check each company's pricing page before signing up. This is an arrangement of public information, not the result of this site using both products side by side.
+This comparison uses only what the official sites state. Prices and conditions were confirmed on the official pages on December 22, 2026, and the other items on October 1 unless noted; campaigns and prices can change, so check each company's pricing page before signing up. This is an arrangement of public information, not the result of this site using both products side by side.
 
 :::fact
 According to a web survey by MM Research Institute, run on March 23–26, 2026 among 15,845 sole proprietors who filed a return for 2025, Yayoi had 54.0% of sole proprietors using cloud accounting software, freee 25.1%, and Money Forward 15.7%. Accounting software users were 40.9% of all respondents, and 51.0% of those users were on software installed on a PC.
@@ -181,6 +190,25 @@ Yayoi's official site presents its partner program for tax accountants and accou
 :::
 
 If you already have a tax accountant, ask which software they can receive data from before you choose. Changing later changes the work on the accountant's side as well.
+
+## The blue-return deduction from the 2027 tax year: a setting to check before the first entry
+
+:::fact
+According to a National Tax Agency document (August 2026), the special deduction for blue returns changes in amount and conditions from the 2027 tax year (filed in 2028). Keeping proper double-entry books and filing by e-Tax on time gives ¥650,000. Meeting either "qualified electronic books" (yuryo na denshi chobo) or "digital seamless preservation" on top of that gives ¥750,000. For returns filed on paper, the ceiling drops to ¥100,000. Qualified electronic books must meet the requirements from the first day of the year, so a year in which you start partway through does not count. Either route needs a notification to the tax office by the filing deadline. People who already receive the ¥650,000 deduction through qualified electronic books do not need to file it again.
+:::
+
+Here is what each company's official guidance says about preparing for qualified electronic books.
+
+:::fact
+- **freee**. According to the Help Center, qualified electronic books are available to individuals on Starter, Standard, and Premium, and you choose "use" in the detailed settings of the business. It has to be set at the start of the period, and history from before it was turned on cannot be recovered. Since November 2026, the setting has been on by default for sole proprietors.
+- **Yayoi**. According to the official site, Yayoi Blue Return Online supports qualified electronic books from the start, with no special setting. You have to use it continuously from January 1 to December 31 and enter transactions within two months at the latest; entering a whole year in one go after New Year does not meet the requirements. You prepare the document describing your procedures yourself. The same page does not say whether digital seamless preservation is supported.
+:::
+
+:::guess
+Both appear to have settled on a form in which a sole proprietor leans toward the requirements without setting anything. What remains is a condition on use: whether you enter transactions steadily each month or a whole year at once decides whether the ¥750,000 deduction is within reach. Switching software partway through a year is likely to mean that the year fails the requirements for qualified electronic books. For people aiming at the ¥750,000 deduction, the time to switch appears to move even closer to the turn of the year.
+:::
+
+Whether you qualify depends on how you keep your books and on the notification. If in doubt, check with the tax office or a tax accountant.
 
 ## Which fits whom
 
