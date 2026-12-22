@@ -6,7 +6,7 @@ lead: "n8nの料金ページには「実行回数に応じた課金で、複雑�
 category: saas
 tags: [automation, no-code, ai, open-source, mcp, self-hosted, ai-agent, typescript]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://n8n.io/"
 # Affiliate link placeholder: n8n runs its own public affiliate program
@@ -117,6 +117,9 @@ sources:
   - label: "AlternativeTo: n8n v3 has been released as the new stable release（2026-12-03）"
     url: "https://alternativeto.net/news/2026/12/n8n-v3-has-been-released-as-the-workflow-automation-platform-s-new-stable-release/"
     accessedAt: "2026-12-21"
+  - label: "n8n Community: Security update — 10 December 2026"
+    url: "https://community.n8n.io/t/security-update-10-december-2026/335101"
+    accessedAt: "2026-12-22"
 ---
 
 n8nは、ノードをつないで業務の自動化やAIエージェントを作るワークフローツールだ。[Make](/ja/articles/make)や[Zapier](/ja/articles/zapier)と同じ市場にいるが、ソースコードを公開し、自分のサーバーで無料で動かせる点が違う。その「無料で動く」部分がGitHubのスター20万件と170万人の月間アクティブビルダーを集め、「動かしてあげる」部分と「大企業向けの機能」が売上になっている。
@@ -170,7 +173,7 @@ GitHubのn8n-io/n8n（2026-10-06時点）は、スター206,731、フォーク61
 :::
 
 :::fact
-GitHubのSecurity Advisories（2026-10-06時点でAPIから取得）によれば、n8n-io/n8nが公開した勧告は210件で、公開日は2025年が14件、2026年が196件（9月30日まで）、深刻度は critical 22件・high 95件・medium 91件・low 2件だった。1日に18件が公開された日（2026年6月10日と9月2日）もある。そのうちGHSA-v4pr-fm98-w9pg（CVE-2026-21858、2026-01-07公開、CVSS 10.0）は、特定のフォームベースのワークフローを通じて認証なしのリモート攻撃者がサーバー上のファイルにアクセスできる脆弱性で、1.65.0以上1.121.0未満が影響を受け、1.121.0で修正された。公式の回避策はなく、アップグレードまで公開Webhookとフォームのエンドポイントを制限することが一時的な緩和策とされた。
+GitHubのSecurity Advisories（2026-10-06時点でAPIから取得）によれば、n8n-io/n8nが公開した勧告は210件で、公開日は2025年が14件、2026年が196件（9月30日まで）、深刻度は critical 22件・high 95件・medium 91件・low 2件だった。1日に18件が公開された日（2026年6月10日と9月2日）もある。そのうちGHSA-v4pr-fm98-w9pg（CVE-2026-21858、2026-01-07公開、CVSS 10.0）は、特定のフォームベースのワークフローを通じて認証なしのリモート攻撃者がサーバー上のファイルにアクセスできる脆弱性で、1.65.0以上1.121.0未満が影響を受け、1.121.0で修正された。公式の回避策はなく、アップグレードまで公開Webhookとフォームのエンドポイントを制限することが一時的な緩和策とされた。勧告の公開はその後も続き、公式コミュニティによれば、12月10日には8件（high 2件、medium 6件）がまとめて出て、バージョン3.5.6、2.50.9、1.123.106などで修正された。クラウド版は自動で更新され、自分で動かしている場合は更新が要る。
 :::
 
 :::guess

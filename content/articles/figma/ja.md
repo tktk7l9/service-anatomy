@@ -6,7 +6,7 @@ lead: "ブラウザはゲームエンジンを動かす場所ではない、と�
 category: productivity
 tags: [design-tool, webassembly, collaboration, rust, ipo]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.figma.com/"
 vendor: "Figma, Inc."
@@ -68,6 +68,15 @@ sources:
   - label: "The Register: Figma files for IPO in wake of abandoned Adobe acquisition（2025-04）"
     url: "https://www.theregister.com/2025/04/16/adobe_figma_ipo/"
     accessedAt: "2026-07-20"
+  - label: "BigGo Finance: Figmaの2026年第3四半期の決算説明会の要約（2026-11-04、英語）"
+    url: "https://finance.biggo.com/news/US_FIG_2026-11-04"
+    accessedAt: "2026-12-22"
+  - label: "Figmaヘルプセンター: AI credits on the Education plan"
+    url: "https://help.figma.com/hc/en-us/articles/37611757713431-AI-credits-on-the-Education-plan"
+    accessedAt: "2026-12-22"
+  - label: "Figma Forum: Why did my Figma Education AI credits drop from 3,000 to 500 in December?（2026-12）"
+    url: "https://forum.figma.com/report-a-problem-6/why-did-my-figma-education-ai-credits-drop-from-3-000-to-500-in-december-60613"
+    accessedAt: "2026-12-22"
 ---
 
 ブラウザは文書やフォームを表示する場所であって、ゲームエンジンを動かす場所ではない——2015年当時の常識だった。Figmaはこの常識を覆し、C++で書いたレンダリングエンジンをWebAssemblyにコンパイルしてブラウザに埋め込み、複数人が同じキャンバスを同時に編集する体験を実現した。この技術的な賭けが、200億ドルの買収破談という経営上の危機を、自力IPOという勝利に変える土台になった。
@@ -113,6 +122,10 @@ Figmaの収益はシート課金のSaaSだが、その経営史はM&A劇その�
 
 :::fact
 2022年9月、Adobeは約200億ドル（現金・株式ほぼ半々）でFigma買収を発表したが、欧州・英国当局の承認見通しが立たず2023年12月に破談。Adobeは契約に基づき10億ドルの解除手数料をFigmaに支払った。Figmaはその後、2025年7月31日に1株33ドルでニューヨーク証券取引所に上場した。上場後の2026年第3四半期（2026年11月4日発表）の売上は3億9,140万ドルで前年同期比43%増。GAAPの営業損益は1億1,920万ドルの赤字（営業利益率マイナス30%）、非GAAPの営業利益は4,700万ドル（同12%）だった。ネット・ダラー・リテンションは131%、年間経常収益（ARR）10万ドル超の顧客は1,717社。2026年通期の売上見通しは14億9,700万〜14億9,900万ドル（約42%増）に引き上げられた。
+:::
+
+:::fact
+席の料金の上に、AIの利用量という二つ目の軸が乗り始めた。ヘルプセンターによれば、Professionalプランには1か月あたり、フルシートに3,000、ほかのシートに500のAIクレジットが付く。BigGo Financeがまとめた第3四半期の決算説明会によれば、年1万ドルを超える顧客でクレジットを週ごとに使う人は、7月の初めから10月末までに50%近く増えた。10月6日に正式版になったFigma Agentの前後で、エージェントのクレジット消費は2.5倍になり、外部のAIツールからデザインを読み書きするMCPサーバーは、週およそ100万の利用があって消費全体の5%を占める。非GAAPの粗利益率は85%から82%へ下がり、会社は、正式版の前に推論の費用を自社で負担した結果だと説明した。12月には、教育プランのクレジットが3,000から500に減ったという利用者の投稿がフォーラムに出て、サポートは、教育プランの枠は地域によって違うことがあると答えている。
 :::
 
 訂正（2026年11月3日）。初版では上場日を2025年8月1日と書いていたが、誤りだった。Figmaの発表によれば取引の開始は7月31日で、8月1日は払い込みの完了の予定日だった。

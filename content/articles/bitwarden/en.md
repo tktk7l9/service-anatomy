@@ -6,7 +6,7 @@ lead: "When Bitwarden took $100 million of investment in 2022, its official blog
 category: saas
 tags: [password-manager, security, open-source, end-to-end-encryption, azure, rust, ai-agent]
 publishedAt: "2026-10-10"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://bitwarden.com/"
 # Affiliate link placeholder: no public affiliate program was found (https://bitwarden.com/affiliates/
@@ -138,6 +138,9 @@ sources:
   - label: "Bitwarden blog (post list)"
     url: "https://bitwarden.com/blog/"
     accessedAt: "2026-12-21"
+  - label: "BleepingComputer: Bitwarden CLI npm package compromised to steal developer credentials (2026-04-23)"
+    url: "https://www.bleepingcomputer.com/news/security/bitwarden-cli-npm-package-compromised-to-steal-developer-credentials/"
+    accessedAt: "2026-12-22"
 ---
 
 Bitwarden is a password manager that encrypts and stores passwords, passkeys, card numbers and more, and syncs them between browser extensions, desktop and mobile apps. It plays in the same market as [1Password](/en/articles/1password), dissected on this site, but from the opposite corner: its free plan syncs unlimited items across unlimited devices, all of its source code is published on GitHub, and it can run on your own server. It also has a Japanese website and pricing page. In 2026 the company repriced its paid plans and released an open-source mechanism for handing credentials to AI agents.
@@ -188,6 +191,14 @@ According to the official blog (December 7, 2026), vault items are encrypted on 
 
 :::guess
 A server written in C# and SQL Server and a cloud on Microsoft Azure appear to be a choice to keep the stack in one family and simplify operations. That the white paper describes encryption at rest such as TDE suggests a second layer of protection, encrypting on Azure's side a vault that is already encrypted on the device, so the premise that a stolen server cannot be read is backed by operations as well as design. Moving the SDK to Rust presumably lets the web, desktop and mobile clients reuse one implementation of the cryptography, in the same direction as 1Password writing its shared core in Rust. Defaulting to AGPL/GPL and confining proprietary code to a separate directory reads as an open-core line: keep the transparency that allows audits, and charge only for enterprise features. That the founder answered the 2024 issue and split the repository within a week suggests the company itself sees the credibility of open source as the foundation of the business.
+:::
+
+:::fact
+The distribution path has been a target too. According to BleepingComputer (April 23, 2026), for about an hour and a half on April 22, 2026, from 5:57 to 7:30 p.m. Eastern Time, version 2026.4.0 of the command-line package "@bitwarden/cli" on npm carried malicious code. It was linked to the supply chain attack on Checkmarx of the same period. On machines that installed it, the code collected npm and GitHub tokens, SSH keys and credentials for AWS, Azure and Google Cloud, encrypted them, and placed them in public GitHub repositories under the victim's account. Bitwarden said it found no evidence that users' vault data was accessed or at risk, and that only people who installed that version were affected. They are advised to treat every credential on the machine as exposed and replace it.
+:::
+
+:::guess
+The vault's encryption is designed so that a stolen server does not reveal its contents. What this incident appears to show is that the path delivering the programs that handle the keys needs protecting as well. The command-line version is often used by developers and in automated environments, where credentials stored outside the vault also gather.
 :::
 
 ## Handing keys to AI agents

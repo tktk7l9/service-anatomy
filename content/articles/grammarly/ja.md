@@ -6,7 +6,7 @@ lead: "Grammarlyの赤い下線は、利用者がボタンを押さなくても�
 category: ai-tool
 tags: [ai, ai-assistant, llm, writing, aws, kubernetes]
 publishedAt: "2026-10-10"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.grammarly.com/"
 # Affiliate link placeholder: Grammarly runs its own affiliate program
@@ -130,6 +130,12 @@ sources:
   - label: "Superhuman公式ブログ: Superhuman Acquires Hoop（2026-12-01）"
     url: "https://blog.superhuman.com/superhuman-acquires-hoop/"
     accessedAt: "2026-12-21"
+  - label: "Nieman Lab: Grammarlyの「Expert Review」をめぐる集団訴訟（2026-03-12、英語）"
+    url: "https://www.niemanlab.org/2026/03/journalist-julia-angwin-files-class-action-lawsuit-over-grammarlys-ai-sloppelgangers/"
+    accessedAt: "2026-12-22"
+  - label: "Settlement Insight: Grammarly Lawsuit — Expert Review Case（英語）"
+    url: "https://settlementinsight.com/grammarly-lawsuit"
+    accessedAt: "2026-12-22"
 ---
 
 Grammarlyは、ブラウザやメール、文書作成のアプリの上で、書いている英語の誤りに赤い下線を引き、言い換えや語調の調整を提案するAIの文章アシスタントだ。当サイトが解剖した[DeepL](/ja/articles/deepl)が翻訳から書き直しへ広がったのとは逆に、Grammarlyは英語の添削から始まり、いまは[ChatGPT](/ja/articles/chatgpt)のような生成AIの機能も抱える。2025年10月、運営会社は名前をGrammarlyからSuperhumanに変えた。製品としてのGrammarlyは、その新しい会社のスイートの中心に残っている。
@@ -192,11 +198,16 @@ Grammarlyは2024年12月17日、ドキュメントのCodaを買収し、Codaの�
 | 2025年7月 | メールのアプリSuperhumanの買収を発表 |
 | 2025年9月 | 英語以外の5言語に対応 |
 | 2025年10月 | 社名をSuperhumanに変更、Superhuman Goを発表 |
+| 2026年3月 | Expert Reviewを停止、名前の使用をめぐる集団訴訟 |
 | 2026年6〜9月 | GPTZeroの買収（合意・完了）、Superhuman Docs、Fathomの買収 |
 | 2026年12月 | タスク管理のHoopの買収 |
 
 :::fact
 Superhumanの公式ブログ（2026年12月1日）によれば、同社はAIのタスク管理アプリHoopを買収した。Hoopは、Atlassianが2017年に買ったTrelloのチームの出身者が2022年に始めたサービスで、Hoopのチームは今後、メールやSlack、会議の記録から自動で更新されるタスクの一覧「Superhuman Tasks」を作る。タスクはSuperhuman Mail、Fathomの会議メモ、Superhuman Docsのコメントにも現れ、Superhuman Goに片付けを頼めるようにするとしている。買収の条件は公表されておらず、Superhuman Tasksは早期利用の順番待ちを受け付けている段階だ。同じ記事は、Superhumanの利用者を4,000万人としている。
+:::
+
+:::fact
+止めた機能もある。Nieman Lab（2026年3月12日）によれば、「Expert Review」は、記者や学者、作家の名前を挙げて、その人の助言のような形でAIが文章への意見を出す機能だった。名前を使われた記者の一人であるJulia Angwin氏は、本人の同意がなかったとして、2026年3月11日にニューヨークの連邦地裁に集団訴訟を起こした。Superhumanは機能を止め、CEOのShishir Mehrotra氏は「的を外した」と述べたうえで、停止は提訴の前に決めたもので、利用はごくわずかだったと説明し、請求には理由がないとして争う姿勢を示した。Settlement Insightによれば、訴訟は6月から調停のために中断し、和解や裁判所の判断は公表されていない。
 :::
 
 :::guess
