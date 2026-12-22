@@ -6,7 +6,7 @@ lead: "1Passwordのセキュリティ白書には、悪意のあるデータベ�
 category: saas
 tags: [password-manager, security, developer-tools, rust, end-to-end-encryption]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://1password.com/"
 # Affiliate link placeholder: the owner must join the 1Password affiliate program
@@ -136,6 +136,9 @@ sources:
   - label: "1Password公式ブログ: 2026年11月のセキュリティインシデントについて（2026-11-25、12-17更新）"
     url: "https://1password.com/blog/update-on-nov-2026-security-incident"
     accessedAt: "2026-12-21"
+  - label: "BleepingComputer: Side-channel attack could leak 1Password vault data to any site（2026-12-18）"
+    url: "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
+    accessedAt: "2026-12-22"
 ---
 
 パスワード管理アプリは、全部の鍵を1か所に集める道具だ。便利さと引き換えに、その1か所が破られたら終わる。1Passwordはこの弱点に、「提供元のサーバーが丸ごと盗まれても、金庫は開かない」という設計で答えてきた。そして同じ設計を、開発者のAPIキーや社員の端末、AIエージェントの資格情報を守る商売にまで広げている。
@@ -178,6 +181,10 @@ sources:
 
 :::fact
 公式ブログ（2026年11月25日公開、12月17日に根本原因の分析を追記）によれば、1Passwordは2026年11月19日、従業員の業務用GitHubアカウントに攻撃者が入った兆候を受けて調査を始めた。攻撃者はそのアカウントからバックエンドのサービスに不正なコードを入れ、一部の顧客の管理用データ（氏名、メールアドレス、アカウントとユーザーのID、作成日時と最終サインイン日時、公開鍵、SRPのパラメーターなど）を取得した。招待・プロビジョニング・アカウント復旧のメールに含まれるトークンも一部で漏れたが、同社はそれだけでは使えないとし、確認コードを6桁の数字から10文字の英数字に延ばした。非公開リポジトリのソースコードも複製され、CI/CDに置かれたインフラの秘密情報は入れ替えられた。同社は、金庫の中身と、それを守る鍵、アカウント復旧の鍵、アプリとブラウザー拡張は影響を受けておらず、アカウントのパスワードとSecret Keyはそもそも保存していないと説明する。影響を受けた顧客には12月1日までに個別に通知した。
+:::
+
+:::fact
+2026年12月には、ブラウザー拡張の自動入力についても弱点が公表された。BleepingComputer（2026年12月18日）によれば、セキュリティ企業Terraの研究者が10月に報告したもので、悪意のあるページは、自動入力の候補の一覧を直接は読めないが、入力に応じて一覧の高さが変わる様子を手がかりに、氏名、メールアドレス、保存したカード番号の最初と最後の4桁を1文字ずつ推測できた。金庫のロックを解除した状態でそのページを開いていることが条件で、パスワードが漏れるとは報告されていない。カード番号は12月初めの8.12.48.25、氏名は12月15日の8.12.50.20で直った。メールアドレスは初期設定のままでは推測されうるとされ、同じ版で加わった、候補にメールアドレスとユーザー名を出さない設定で防げる。同誌が自分で試した環境では再現せず、悪用された例は報じられていない。
 :::
 
 ## 技術構成

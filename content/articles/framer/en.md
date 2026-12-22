@@ -6,7 +6,7 @@ lead: "At SXSW in 2026, Framer co-founder Jorn van Dijk looked back on a hard st
 category: saas
 tags: [website-builder, no-code, design-tool, react, ai, aws]
 publishedAt: "2026-09-29"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.framer.com/"
 # Affiliate link placeholder: the owner must join the Framer Creator Program
@@ -121,6 +121,9 @@ sources:
   - label: "Framer: External agents (Framer MCP)"
     url: "https://www.framer.com/agents/external"
     accessedAt: "2026-12-21"
+  - label: "PricingSaaS Pulse: changes to Framer's pricing page (2026-12-21)"
+    url: "https://pricingsaas.com/companies/framer/diffs/2026W52"
+    accessedAt: "2026-12-22"
 ---
 
 Most design tools finish their job at the handoff. Screen mockups get rebuilt by engineers, and clickable prototypes never become production code. For years Framer was a tool for the stage before that handoff. When its growth stalled, it rebuilt itself into a tool that skips the handoff and publishes directly. Elements laid out on the canvas become a production site running on React. What sets Framer apart is that it takes on that conversion out of the designer's sight, and folds hosting and AI into the same product.
@@ -147,8 +150,8 @@ From a tool for handing work off to a tool for putting it out into the world. Fr
 
 Framer's UX concentrates on one thing: removing every step between design and publishing while keeping the feel of a design tool.
 
-- **Publish for free**. According to the pricing page, even the free plan can publish a site on a Framer domain and comes with 500 AI credits. Bandwidth is capped at 1GB, and custom domains start with paid plans. You can get as far as sharing a live URL without paying.
-- **Price by the size of the site**. With yearly billing shown, Basic is $10 a month for 30 pages and 50GB of bandwidth, and Pro is $30 a month for 150 pages and 100GB, with a staging environment and branch previews. Pro lets you choose monthly AI credits in tiers from 3,000 to 100,000. Extra designers cost $20 a month each, content-only editors $10, and viewers are free. Localization costs $20 a month per locale, and Convert, the A/B testing add-on, costs $50 per 500,000 events.
+- **Publish for free**. According to the pricing page, even the free plan can publish a site on a Framer domain and comes with 500 AI credits. Bandwidth is capped at 5GB (raised from 1GB in November 2026), and custom domains start with paid plans. You can get as far as sharing a live URL without paying.
+- **Price by the size of the site**. With yearly billing shown, Basic is $10 a month for 30 pages and 50GB of bandwidth, and Pro is $30 a month for 150 pages and 100GB, with a staging environment and branch previews. Pro lets you choose monthly AI credits in tiers from 3,000 to 100,000. Each additional editor costs $20 a month, and viewers are free. The $10 seat for people who only edit text disappeared from the pricing page in November 2026. Extra bandwidth went from $50 per 100GB to $4 per 10GB in December, so it can now be bought in smaller amounts. Localization costs $20 a month per locale, and Convert, the A/B testing add-on, costs $50 per 500,000 events.
 - **Remove the wait to publish**. According to the official engineering blog, Framer used to pre-generate every page on each publish, and optimization could take up to a minute on large sites. Since October 2025 it optimizes each page on its first visit and caches it, cutting that wait to a second or less.
 - **Let AI do the work, but keep it editable on the canvas**. The AI design agent rewrites canvas elements directly rather than code. According to the official blog, the agent works while receiving layout positions and checks for accessibility, contrast and typography, and every change stays editable on the canvas.
 - **Start from a template**. In the official marketplace, community creators offer templates, plugins, components and vector sets, and creators keep 100% of the revenue from paid templates.

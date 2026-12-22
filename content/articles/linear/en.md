@@ -6,7 +6,7 @@ lead: "Issue trackers are slow and heavy — Linear was built as a rebellion aga
 category: dev-tool
 tags: [project-management, local-first, sync-engine, graphql, saas]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://linear.app/"
 vendor: "Linear"
@@ -87,6 +87,9 @@ sources:
   - label: "Linear Changelog"
     url: "https://linear.app/changelog"
     accessedAt: "2026-12-21"
+  - label: "PricingSaaS Pulse: changes to Linear's pricing page (2026-12-21)"
+    url: "https://pricingsaas.com/companies/linear/diffs/2026W52"
+    accessedAt: "2026-12-22"
 ---
 
 People open Jira or Asana with an unconscious habit of waiting a beat. Linear declared that wait the enemy. Born in 2019, this issue tracker achieved speed through architecture rather than features, and spread to more than 40,000 companies including OpenAI. If [Obsidian](/en/articles/obsidian) practiced local-first thinking for notes, Linear practiced it for team SaaS.
@@ -139,7 +142,7 @@ Our observation shows Google's load balancer (via: 1.1 google) behind Cloudflare
 Linear's revenue is seat-based SaaS with a free tier — standard product-led growth.
 
 :::fact
-A free plan exists, with paid tiers stepping up by team size and features. The official pricing page (checked October 7, 2026) lists four tiers: Free (unlimited members, 2 teams, up to 250 issues), Basic ($10 per user per month, billed yearly), Business ($16), and Enterprise (custom). Coding sessions, which have the agent write code, and Loops, which run recurring work, draw on separate "AI credits." According to the official documentation, AI credits are a prepaid, workspace-level balance: coding sessions pay for model tokens at provider-published rates with no markup plus $0.25 per 20-minute block of sandbox runtime, and a typical Loop run costs $0.07–$0.20. Workspaces that never add funds cannot use these features and are never charged for them. The August 2026 official post also states that agents are installed across 95% of paid workspaces, that the share of work agents create grew from 3% a year earlier to 50%, and that net revenue retention reached 177%. The Series C announcement emphasized investment in AI-era product development (such as agents processing issues), and the customer list is dense with fast-growing AI companies.
+A free plan exists, with paid tiers stepping up by team size and features. The official pricing page (checked October 7, 2026) lists four tiers: Free (unlimited members, 2 teams, up to 250 issues), Basic ($10 per user per month, billed yearly), Business ($16), and Enterprise (custom). Coding sessions, which have the agent write code, and Loops, which run recurring work, draw on separate "AI credits." According to the official documentation, AI credits are a prepaid, workspace-level balance: coding sessions pay for model tokens at provider-published rates with no markup plus $0.25 per 20-minute block of sandbox runtime, and a typical Loop run costs $0.07–$0.20. Workspaces that never add funds cannot use these features and are never charged for them. According to PricingSaaS, which tracks changes to the pricing page, "Coding sessions" was renamed "Cloud coding agent" in November and "Loops" became "Automations" in December, and on December 20 the Review Agent, which checks pull requests, was listed as available on the Free plan too, on a usage basis. The prices of Basic and Business have not changed. The August 2026 official post also states that agents are installed across 95% of paid workspaces, that the share of work agents create grew from 3% a year earlier to 50%, and that net revenue retention reached 177%. The Series C announcement emphasized investment in AI-era product development (such as agents processing issues), and the customer list is dense with fast-growing AI companies.
 :::
 
 :::guess
