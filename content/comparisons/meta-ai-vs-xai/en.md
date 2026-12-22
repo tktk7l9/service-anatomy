@@ -17,9 +17,9 @@ sources:
   - label: "SEC: Space Exploration Technologies Corp. Form S-1 (filed 2026-05-20 — AI segment results, COLOSSUS, the Anthropic agreement, paying subscribers; as verified in this site's xAI article on 2026-10-01)"
     url: "https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm"
     accessedAt: "2026-10-01"
-  - label: "Meta Model API docs: Pricing and rate limits (Standard and Contributor tier prices)"
+  - label: "Meta Model API docs: Pricing and rate limits (Standard-mode prices, end of the Contributor mode)"
     url: "https://dev.meta.ai/docs/pricing-rate-limits"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-21"
   - label: "SpaceXAI docs: Models (context length and API price per model)"
     url: "https://docs.grok.com/developers/models"
     accessedAt: "2026-10-02"
@@ -88,6 +88,12 @@ sources:
     accessedAt: "2026-10-02"
   - label: "Meta IR: Meta Reports Third Quarter 2026 Results (2026-10-21)"
     url: "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
+    accessedAt: "2026-12-21"
+  - label: "Meta AI Research Blog: Introducing Muse Wonder (2026-10-12)"
+    url: "https://research.meta.ai/blog/muse-wonder"
+    accessedAt: "2026-12-21"
+  - label: "Hugging Face: Muse-Spark-Open-816B-A42B (2026-10-15, Muse Model License)"
+    url: "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B"
     accessedAt: "2026-12-21"
 ---
 
@@ -162,24 +168,25 @@ The page description of the Meta AI assistant page (checked October 2, 2026) cal
 For Grok, the official FAQ says that after the weekly usage pool of a paid plan is used up, chat and voice remain available within free-tier limits. The App Store (US) listing for Grok (checked October 2, 2026) shows in-app purchases of SuperGrok Lite $10.00, SuperGrok $30.00, SuperGrok Plus $100.00 and SuperGrok Heavy $300.00; the Japanese App Store shows, in the same order, ¥1,500, ¥5,000, ¥15,000 and ¥50,000 (the listings do not state a billing period). X's in-app purchases are X Premium Basic $4.00, X Premium $11.00 and X Premium Plus $50.00 per month in the US, and ¥450, ¥1,270 and ¥8,000 per month in Japan. App Store prices may differ from web prices, and this site has not been able to confirm web prices on grok.com.
 :::
 
-Next, the developer API. Both companies publish US dollar prices per 1 million tokens in their official docs (checked October 2, 2026).
+Next, the developer API. Both companies publish US dollar prices per 1 million tokens in their official docs (Meta checked December 21, 2026; SpaceXAI checked October 2).
 
 | Model (condition) | Input | Cached input | Output |
 | --- | --- | --- | --- |
-| Meta: Muse Spark 1.1–1.3 (Standard tier) | $1.25 | $0.15 | $4.25 |
-| Meta: Muse Spark 1.2 and 1.3 (Contributor tier) | $0.10 | $0.002 | $0.20 |
+| Meta: Muse Wonder (Standard mode) | $4.00 | $0.20 | $20.00 |
+| Meta: Muse Spark 1.1–1.3 (Standard mode) | $1.25 | $0.15 | $4.25 |
+| Meta: Muse Ember 1.1 (Standard mode) | $0.07 | $0.002 | $0.35 |
 | SpaceXAI: grok-4.7 (prompt under 200k tokens) | $2.00 | $0.50 | $6.00 |
 | SpaceXAI: grok-4.7 (prompt of 200k tokens or more) | $4.00 | $1.00 | $12.00 |
 | SpaceXAI: grok-4.3 (prompt under 200k tokens) | $1.25 | $0.20 | $2.50 |
 
 :::fact
-The differing conditions are written on the price lists. Meta's Contributor tier is a discount in exchange for permission to use prompts and completions to train future Meta models; the Standard tier states they are not used for training. SpaceXAI's Security FAQ says API requests and responses are stored for 30 days and are not used for training without explicit permission. For grok-4.7, once a prompt reaches 200k tokens, all tokens in that request are billed at the higher rate. Context length is 500k tokens for grok-4.7 and 1M tokens for grok-4.3; for Muse Spark, the official blog states 1 million tokens. SpaceXAI also lists rates for priority processing (2x) and for an endpoint that processes in the United States (1.1x).
+The differing conditions are written on the price lists. Meta had a "Contributor" mode that offered Muse Spark 1.2 and 1.3 at $0.10 input and $0.20 output in exchange for permission to use prompts and completions to train future Meta models; according to the pricing page it was removed from the Model API and Muse Code pay-as-you-go on December 16, 2026. SpaceXAI's Security FAQ says API requests and responses are stored for 30 days and are not used for training without explicit permission. For grok-4.7, once a prompt reaches 200k tokens, all tokens in that request are billed at the higher rate. Context length is 500k tokens for grok-4.7 and 1M tokens for grok-4.3; for Muse Spark, the official blog states 1 million tokens. SpaceXAI also lists rates for priority processing (2x) and for an endpoint that processes in the United States (1.1x).
 :::
 
 This table simply lines up published unit prices. Model performance, and the number of tokens the same job needs, are not in it, so it cannot tell you which is cheaper for a given task. Both companies publish benchmark results as their own announcements; this site has not confirmed third-party reproduction and leaves them out of this comparison.
 
 :::guess
-The shape of each price list seems to reflect each company's situation. Meta's Contributor tier is one 12.5th of the Standard input price (this site's calculation, 1.25 ÷ 0.10), and what is given in return is data usable for training. That looks like a design that puts developer adoption and training data ahead of API revenue. SpaceXAI's price list attaches multipliers to conditions such as long context, priority processing and processing region, which presumably brings the price closer to the amount of compute used. For a company that also rents compute to outsiders, reflecting the cost of compute in the price can be read as a natural way of thinking.
+The shape of each price list seems to reflect each company's situation. Meta's Contributor mode, offered until December 16, was one 12.5th of the Standard input price (this site's calculation, 1.25 ÷ 0.10), and what was given in return was data usable for training. That looks like it was a design that put developer adoption and training data ahead of API revenue. The December price list, which drops it and puts the higher-end Muse Wonder and the lightweight Muse Ember in Standard mode, can be read as a shift toward selling the API on unit price, though Meta has not said why. SpaceXAI's price list attaches multipliers to conditions such as long context, priority processing and processing region, which presumably brings the price closer to the amount of compute used. For a company that also rents compute to outsiders, reflecting the cost of compute in the price can be read as a natural way of thinking.
 :::
 
 ## What each releases — weights and licences
@@ -187,7 +194,7 @@ The shape of each price list seems to reflect each company's situation. Meta's C
 On releasing model weights, neither company is at "everything" or "nothing."
 
 :::fact
-Meta has released the weights of the 30B-parameter Muse Glimmer under the Apache 2.0 licence (official blog, August 10, 2026; the Hugging Face listing also shows apache-2.0). For the earlier Llama models, the developer site lists a licence and use policy per generation for Llama 4, the Llama 3 series and Llama 2; they are distributed under their own licences rather than Apache 2.0. The flagship Muse Spark is offered through the API, and its weights are not released.
+Meta has released the weights of the 30B-parameter Muse Glimmer under the Apache 2.0 licence (official blog, August 10, 2026; the Hugging Face listing also shows apache-2.0). For the earlier Llama models, the developer site lists a licence and use policy per generation for Llama 4, the Llama 3 series and Llama 2; they are distributed under their own licences rather than Apache 2.0. Muse Spark's weights followed on October 15, 2026, as Muse Spark Open (816 billion parameters in total, 42 billion active per token) on Hugging Face, under Meta's own Muse Model License rather than Apache 2.0. The higher-end Muse Wonder, announced on October 12, is offered through the API and other products, and its weights are not released.
 :::
 
 :::fact
@@ -195,7 +202,7 @@ xAI has released the code and weights of Grok-1 under the Apache 2.0 licence (xa
 :::
 
 :::guess
-Side by side, both companies appear to have settled on a similar shape: the newest flagship goes out through the API, and something else is handed out as weights. What differs is the choice of what to hand out. Meta distributes a small current model distilled from its flagship, under one of the most permissive kinds of licence. What xAI distributes are models from earlier generations: Grok-1 under Apache 2.0 and Grok 2 under a conditional licence. Which policy counts as more open presumably depends on the yardstick — permissiveness of the licence, recency of the model, or size.
+Side by side, both companies appear to have settled on a similar shape: the newest flagship goes out through the API, and something else is handed out as weights. What differs is the choice of what to hand out. Meta distributes a small current model distilled from its flagship under one of the most permissive kinds of licence, and right after the higher-end Muse Wonder arrived it also began handing out the weights of its previous flagship, Muse Spark, under its own licence. What xAI distributes are models from earlier generations: Grok-1 under Apache 2.0 and Grok 2 under a conditional licence. Which policy counts as more open presumably depends on the yardstick — permissiveness of the licence, recency of the model, or size.
 :::
 
 ## Where you can use it — inside existing apps, and in Japan

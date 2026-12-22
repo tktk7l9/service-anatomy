@@ -1,7 +1,7 @@
 ---
 service: "Meta AI"
 title: "AIは無料、設備投資は年1,300億ドル超 — Meta AIとMuseは何で回収するのか"
-description: "Metaの公式サイト ai.meta.com が掲げる「Meta AI」と新エージェント「Muse」を解剖する。無料のアシスタント、Apache 2.0で配るMuse Glimmer、100万トークン0.10ドルからのMeta Model API、月額239円からのMeta One。売上の約98%が広告の会社が、年1,300〜1,450億ドルの設備投資をどう回収しようとしているのかを、決算資料と公式発表だけから読む。"
+description: "Metaの公式サイト ai.meta.com が掲げる「Meta AI」と新エージェント「Muse」を解剖する。無料のアシスタント、Apache 2.0で配るMuse Glimmer、100万トークン0.07ドルからのMeta Model API、月額239円からのMeta One。売上の約98%が広告の会社が、年1,300〜1,450億ドルの設備投資をどう回収しようとしているのかを、決算資料と公式発表だけから読む。"
 lead: "Metaは対話AI「Meta AI」を無料で配り、30Bパラメータのモデル「Muse Glimmer」の重みをApache 2.0で公開している。その一方で、2026年の設備投資見通しは1,300〜1,450億ドル。2026年4〜6月期の売上608億ドルのうち、広告は593.6億ドルだ。AIそのものにはほとんど値札を付けない会社が、どこで回収するつもりなのか。2026年9月に出そろった「Muse」「Meta One」「Meta Enterprise Platform」という3つの発表と、SECへの提出書類から設計を読み解く。"
 category: ai-tool
 tags: [ai-assistant, ai-agent, llm, open-source, advertising]
@@ -14,10 +14,10 @@ origin: "US"
 heroTheme: "meta-ai"
 scores: { product: 4.0, ux: 3.5, tech: 4.5, business: 4.0 }
 techStack:
-  - layer: "モデル基盤（API提供・重みは非公開）"
-    name: "Muse Spark (1.1 / 1.2 / 1.3)"
+  - layer: "モデル基盤（API提供）"
+    name: "Muse Wonder / Muse Spark (1.1 / 1.2 / 1.3) / Muse Ember"
     confidence: confirmed
-    evidence: "Meta Model APIの料金ページに muse-spark-1.3 / 1.2 / 1.1 が標準ティアのモデルとして掲載されている。開発元はMeta Superintelligence Labs。公式ドキュメントは100万トークンのコンテキストウィンドウを明記"
+    evidence: "Meta Model APIの料金ページに muse-wonder-1.0、muse-spark-1.3 / 1.2 / 1.1、muse-ember-1.1 / 1.0 が標準モードのモデルとして掲載されている（2026-12-21確認）。開発元はMeta Superintelligence Labs。公式ドキュメントは100万トークンのコンテキストウィンドウを明記"
     evidenceUrl: "https://dev.meta.ai/docs/pricing-rate-limits"
   - layer: "オープンウェイトモデル"
     name: "Muse Glimmer (30B, Apache 2.0)"
@@ -81,9 +81,9 @@ sources:
   - label: "Meta AI Research Blog: Introducing Muse Glimmer（2026-08-10・30B・Apache 2.0）"
     url: "https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model"
     accessedAt: "2026-10-01"
-  - label: "Meta Model API ドキュメント: Pricing and rate limits（標準ティア・コントリビューターティアの単価）"
+  - label: "Meta Model API ドキュメント: Pricing and rate limits（標準モードの単価、コントリビューターモードの終了）"
     url: "https://dev.meta.ai/docs/pricing-rate-limits"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-21"
   - label: "Meta開発者サイト: Muse Code 製品ページ（月5／15／50ドルのプラン）"
     url: "https://dev.meta.ai/products/muse-code"
     accessedAt: "2026-10-01"
@@ -138,6 +138,12 @@ sources:
   - label: "ClickOrlando: Meta Q3 revenue tops estimates and Zuckerberg says Muse accounts have topped 10 million（2026-10-21）"
     url: "https://www.clickorlando.com/business/2026/10/21/meta-q3-revenue-tops-estimates-and-zuckerberg-says-muse-accounts-have-topped-10-million/"
     accessedAt: "2026-12-21"
+  - label: "Meta AI Research Blog: Introducing Muse Wonder（2026-10-12・Meta Model API と Muse Code で提供）"
+    url: "https://research.meta.ai/blog/muse-wonder"
+    accessedAt: "2026-12-21"
+  - label: "Hugging Face: Muse-Spark-Open-816B-A42B（2026-10-15・Muse Model License・総816B／アクティブ42B）"
+    url: "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B"
+    accessedAt: "2026-12-21"
 ---
 
 ## サービス解説
@@ -147,7 +153,7 @@ ai.meta.com は、MetaがAIの製品・モデル・研究をまとめて見せ�
 1年前まで、Metaの生成AIといえばLlamaだった。いまサイトの中心にあるのは「Muse」という名前で、これはモデルの系列名であり、同時にエージェント製品の名前でもある。
 
 :::fact
-公式ブログによれば、Muse Sparkは2026年4月8日に発表された、Meta Superintelligence Labs（MSL）による最初のMuse系モデルだ。Metaはこれを「AIへの取り組みを土台から作り直した最初の成果」と位置づけ、以前のモデルLlama 4 Maverickと同じ性能に、1桁以上少ない学習の計算量で到達できると説明している（小さなモデル群に当てはめたスケーリング則にもとづく同社自身の比較）。7月9日にはMuse Spark 1.1と同時にMeta Model APIの公開プレビューが始まり、8月10日には30Bパラメータの「Muse Glimmer」がApache 2.0で公開された。開発者サイトには現在、Muse Spark 1.3が最新版として掲載されている。エージェント製品のMuseは9月8日に発表され、発表記事は米国での提供開始を伝えた。9月29日のMeta Newsroomの記事は、Museを「米国とカナダで利用できる」と記している。
+公式ブログによれば、Muse Sparkは2026年4月8日に発表された、Meta Superintelligence Labs（MSL）による最初のMuse系モデルだ。Metaはこれを「AIへの取り組みを土台から作り直した最初の成果」と位置づけ、以前のモデルLlama 4 Maverickと同じ性能に、1桁以上少ない学習の計算量で到達できると説明している（小さなモデル群に当てはめたスケーリング則にもとづく同社自身の比較）。7月9日にはMuse Spark 1.1と同時にMeta Model APIの公開プレビューが始まり、8月10日には30Bパラメータの「Muse Glimmer」がApache 2.0で公開された。10月12日には上位モデルの「Muse Wonder」が発表され、Meta Model APIとMuse Codeで提供が始まった。10月15日にはMuse Sparkの重みを公開した「Muse Spark Open」（総8,160億パラメータ、1トークンあたり420億）がHugging Faceに公開されている。ライセンスはApache 2.0ではなく、独自のMuse Model Licenseだ。エージェント製品のMuseは9月8日に発表され、発表記事は米国での提供開始を伝えた。9月29日のMeta Newsroomの記事は、Museを「米国とカナダで利用できる」と記している。
 :::
 
 :::fact
@@ -179,7 +185,7 @@ ai.meta.com は、MetaがAIの製品・モデル・研究をまとめて見せ�
 ::techstack
 
 :::fact
-モデルの公開の仕方は2通りに分かれている。主力のMuse SparkはMeta Model API経由で提供され、公式ドキュメントはMuse Glimmerについて「別の道を取る。重みをダウンロードして自分のハードウェアで動かす」と書き分けている。GlimmerはApache 2.0、従来のLlamaは世代ごとの独自ライセンスと利用ポリシーで配布されている。CEO書簡（2025年7月30日）は、超知能の利益は広く共有すべきだとしつつ「何をオープンソースにするかは慎重に選ぶ必要がある」と述べている。Muse Sparkの日本語発表文は「将来的にはオープンソース化も視野に入れる」としている。
+モデルの公開の仕方は2通りに分かれている。主力のMuse SparkはMeta Model API経由で提供され、公式ドキュメントはMuse Glimmerについて「別の道を取る。重みをダウンロードして自分のハードウェアで動かす」と書き分けている。GlimmerはApache 2.0、従来のLlamaは世代ごとの独自ライセンスと利用ポリシーで配布されている。CEO書簡（2025年7月30日）は、超知能の利益は広く共有すべきだとしつつ「何をオープンソースにするかは慎重に選ぶ必要がある」と述べている。Muse Sparkの日本語発表文は「将来的にはオープンソース化も視野に入れる」としている。2026年10月15日には、Muse Sparkの重みが「Muse Spark Open」としてHugging Faceで公開された。ライセンスはApache 2.0ではなく、独自のMuse Model Licenseだ。
 :::
 
 :::fact
@@ -191,7 +197,7 @@ ai.meta.com は、MetaがAIの製品・モデル・研究をまとめて見せ�
 :::
 
 :::guess
-主力モデルを閉じたAPIで出し、小さいモデルを最も緩いライセンスで配るという組み合わせは、Llama時代の「すべてを重みで配る」方針からの調整とみられる。手元で動く小型モデルを標準にしてもらうことで開発者の層を広げ、計算資源を大量に使う最上位モデルはAPIと自社製品で回収する、という役割分担と考えられる。ただしMeta自身は、どのモデルを今後公開するかの基準を具体的には示していないため、この線引きが固定されたものかどうかは外からは分からない。
+主力モデルを閉じたAPIで出し、小さいモデルを最も緩いライセンスで配るという組み合わせは、Llama時代の「すべてを重みで配る」方針からの調整とみられる。手元で動く小型モデルを標準にしてもらうことで開発者の層を広げ、計算資源を大量に使う最上位モデルはAPIと自社製品で回収する、という役割分担と考えられる。10月に上位のMuse Wonderを出した直後にMuse Sparkの重みを公開したことは、「最新の主力はAPIで出し、一つ前の主力を重みで配る」という線引きとも読める。ただしMeta自身は、どのモデルを今後公開するかの基準を具体的には示していないため、この線引きが固定されたものかどうかは外からは分からない。
 :::
 
 ## ビジネスモデル
@@ -216,7 +222,7 @@ Form 10-Qは、AIへの投資目的を「製品全体で関連性の高いコン
 
 **2本目は利用上限つきのサブスクリプション**。9月15日に発表されたMeta Oneは、公式発表によれば「アプリとMeta AIの中核体験は無料のまま」で、計算資源を多く使うAI機能の利用枠を広げる有料プランだ。日本では単体プランが月額239円から、個人向けバンドルのCoreが月額949円、Premiumが月額2,900円、事業者向けのEssentialが月額2,000円から（いずれも税込）。Metaは発表時点で1,500万件の登録とトライアルがあるとしている。Museも「ほとんどの用途は無料」で、上限に達した人向けに有料プランがあると説明されているが、価格は公開ページでは確認できなかった。
 
-**3本目は開発者と企業**。Meta Model APIの標準ティアは、Muse Sparkが入力100万トークンあたり1.25ドル、出力4.25ドル。これとは別に、プロンプトと応答をMetaの将来のモデル学習に使うことを許可する「コントリビューター」ティアがあり、入力0.10ドル、出力0.20ドルになる。ターミナル用のコーディングエージェントMuse Codeは月5／15／50ドルの3プランだ。9月28日には「事業の次の大きな柱」としてMeta Enterprise Platformの立ち上げが発表され、Museエージェント、Meta Business Agent、API、Muse Codeを企業向けに提供するとしている。
+**3本目は開発者と企業**。Meta Model APIの標準モードは、入力・出力100万トークンあたり、Muse Wonderが4ドル・20ドル、Muse Sparkが1.25ドル・4.25ドル、軽量のMuse Ember 1.1が0.07ドル・0.35ドルだ。プロンプトと応答をMetaの将来のモデル学習に使うことを許可する代わりに入力0.10ドル・出力0.20ドルで使えた「コントリビューター」モードのMuse Sparkは、料金ページによれば2026年12月16日にModel APIとMuse Codeの従量課金から外され、いまは呼び出すと失敗する。ターミナル用のコーディングエージェントMuse Codeは月5／15／50ドルの3プランだ。9月28日には「事業の次の大きな柱」としてMeta Enterprise Platformの立ち上げが発表され、Museエージェント、Meta Business Agent、API、Muse Codeを企業向けに提供するとしている。
 
 **4本目は事業者向けエージェントとデバイス**。Meta Business Agentは発表時点で100万を超える事業者がWhatsAppとMessengerで使っているとされ、当初は無料、今後は有料サブスクリプションで提供すると告知されている。Museに自社サービスをつなぐコネクタには、Shopifyのカタログや小売各社、Shop Pay、PayPalが並ぶ。Connect 2026では、MuseをAIグラスに載せる計画と、専用デバイス「Muse Charm」が予告された。
 
@@ -229,7 +235,7 @@ Muse発表記事は「Museは利用者の会話やVM内のデータを、Metaの
 :::
 
 :::guess
-モデルを配る理由についても、公式サイトに手がかりがある。Open Source AIのページは、自社のAIが世界標準のひとつになれば「競合の閉じたエコシステムに閉じ込められない」ことがMeta自身の利益になると説明している。Metaはクラウドを外販して稼ぐ会社ではないため、モデルの重みを公開しても失う売上が小さい、という前提があると考えられる。コントリビューターティアの価格差も同じ発想で読める。標準の10分の1以下の単価と引き換えに、学習に使えるデータを受け取る交換とみられる。
+モデルを配る理由についても、公式サイトに手がかりがある。Open Source AIのページは、自社のAIが世界標準のひとつになれば「競合の閉じたエコシステムに閉じ込められない」ことがMeta自身の利益になると説明している。Metaはクラウドを外販して稼ぐ会社ではないため、モデルの重みを公開しても失う売上が小さい、という前提があると考えられる。12月16日まであったコントリビューターモードの価格差も同じ発想で読める。標準の10分の1以下の単価と引き換えに、学習に使えるデータを受け取る交換だったとみられる。それを外した理由は公表されていない。
 :::
 
 :::guess

@@ -1,7 +1,7 @@
 ---
 service: "Meta AI"
 title: "The AI Is Free, the Capex Is $130 Billion-Plus — How Meta AI and Muse Are Meant to Pay for Themselves"
-description: "A dissection of Meta AI and the new Muse agent as presented on Meta's official site, ai.meta.com. A free assistant, Muse Glimmer released under Apache 2.0, a Meta Model API that starts at $0.10 per million tokens, and Meta One from $2.99 a month. How a company that earns about 98% of its revenue from ads plans to recover $130-145 billion of annual capital expenditure — read only from its filings and official announcements."
+description: "A dissection of Meta AI and the new Muse agent as presented on Meta's official site, ai.meta.com. A free assistant, Muse Glimmer released under Apache 2.0, a Meta Model API that starts at $0.07 per million tokens, and Meta One from $2.99 a month. How a company that earns about 98% of its revenue from ads plans to recover $130-145 billion of annual capital expenditure — read only from its filings and official announcements."
 lead: "Meta gives away its conversational assistant, Meta AI, and has published the weights of its 30B-parameter Muse Glimmer model under Apache 2.0. At the same time, its 2026 capital expenditure outlook is $130-145 billion. Of the $60.8 billion in revenue for April-June 2026, $59.36 billion was advertising. Where does a company that puts almost no price tag on the AI itself intend to earn it back? This piece reads the design from three announcements that landed in September 2026 — Muse, Meta One, and Meta Enterprise Platform — and from the company's SEC filings."
 category: ai-tool
 tags: [ai-assistant, ai-agent, llm, open-source, advertising]
@@ -14,10 +14,10 @@ origin: "US"
 heroTheme: "meta-ai"
 scores: { product: 4.0, ux: 3.5, tech: 4.5, business: 4.0 }
 techStack:
-  - layer: "Foundation models (served by API, weights not published)"
-    name: "Muse Spark (1.1 / 1.2 / 1.3)"
+  - layer: "Foundation models (served by API)"
+    name: "Muse Wonder / Muse Spark (1.1 / 1.2 / 1.3) / Muse Ember"
     confidence: confirmed
-    evidence: "The Meta Model API pricing page lists muse-spark-1.3 / 1.2 / 1.1 as the standard-tier models. Developed by Meta Superintelligence Labs. The official documentation states a 1M-token context window"
+    evidence: "The Meta Model API pricing page lists muse-wonder-1.0, muse-spark-1.3 / 1.2 / 1.1 and muse-ember-1.1 / 1.0 as standard-mode models (checked 2026-12-21). Developed by Meta Superintelligence Labs. The official documentation states a 1M-token context window"
     evidenceUrl: "https://dev.meta.ai/docs/pricing-rate-limits"
   - layer: "Open-weight model"
     name: "Muse Glimmer (30B, Apache 2.0)"
@@ -81,9 +81,9 @@ sources:
   - label: "Meta AI Research Blog: Introducing Muse Glimmer (2026-08-10 — 30B, Apache 2.0)"
     url: "https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model"
     accessedAt: "2026-10-01"
-  - label: "Meta Model API docs: Pricing and rate limits (standard and contributor tier prices)"
+  - label: "Meta Model API docs: Pricing and rate limits (standard-mode prices, end of the contributor mode)"
     url: "https://dev.meta.ai/docs/pricing-rate-limits"
-    accessedAt: "2026-10-01"
+    accessedAt: "2026-12-21"
   - label: "Meta developer site: Muse Code product page ($5 / $15 / $50 monthly plans)"
     url: "https://dev.meta.ai/products/muse-code"
     accessedAt: "2026-10-01"
@@ -138,6 +138,12 @@ sources:
   - label: "ClickOrlando: Meta Q3 revenue tops estimates and Zuckerberg says Muse accounts have topped 10 million (2026-10-21)"
     url: "https://www.clickorlando.com/business/2026/10/21/meta-q3-revenue-tops-estimates-and-zuckerberg-says-muse-accounts-have-topped-10-million/"
     accessedAt: "2026-12-21"
+  - label: "Meta AI Research Blog: Introducing Muse Wonder (2026-10-12, available through the Meta Model API and Muse Code)"
+    url: "https://research.meta.ai/blog/muse-wonder"
+    accessedAt: "2026-12-21"
+  - label: "Hugging Face: Muse-Spark-Open-816B-A42B (2026-10-15, Muse Model License, 816B total / 42B active)"
+    url: "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B"
+    accessedAt: "2026-12-21"
 ---
 
 ## Service overview
@@ -147,7 +153,7 @@ ai.meta.com is the official site where Meta presents its AI products, models and
 A year ago, Meta's generative AI meant Llama. The name at the center of the site today is "Muse" — both a model family and the name of the agent product.
 
 :::fact
-According to the official blog, Muse Spark was announced on April 8, 2026 as the first model in the Muse family from Meta Superintelligence Labs (MSL). Meta describes it as the first product of a ground-up overhaul of its AI efforts, and says it can reach the same capabilities as its previous model, Llama 4 Maverick, with over an order of magnitude less training compute (Meta's own comparison, based on a scaling law fitted to a series of small models). On July 9, Muse Spark 1.1 arrived together with the public preview of the Meta Model API, and on August 10 the 30B-parameter Muse Glimmer was released under Apache 2.0. The developer site currently lists Muse Spark 1.3 as the latest version. The Muse agent product was announced on September 8, and the announcement said it was rolling out in the US. A Meta Newsroom post of September 29 describes Muse as "available in the US and Canada."
+According to the official blog, Muse Spark was announced on April 8, 2026 as the first model in the Muse family from Meta Superintelligence Labs (MSL). Meta describes it as the first product of a ground-up overhaul of its AI efforts, and says it can reach the same capabilities as its previous model, Llama 4 Maverick, with over an order of magnitude less training compute (Meta's own comparison, based on a scaling law fitted to a series of small models). On July 9, Muse Spark 1.1 arrived together with the public preview of the Meta Model API, and on August 10 the 30B-parameter Muse Glimmer was released under Apache 2.0. On October 12 Meta announced a higher-end model, Muse Wonder, available through the Meta Model API and Muse Code, and on October 15 it published Muse Spark Open, the open weights of Muse Spark (816 billion parameters in total, 42 billion active per token), on Hugging Face. Its license is not Apache 2.0 but Meta's own Muse Model License. The Muse agent product was announced on September 8, and the announcement said it was rolling out in the US. A Meta Newsroom post of September 29 describes Muse as "available in the US and Canada."
 :::
 
 :::fact
@@ -179,7 +185,7 @@ Placing the assistant inside existing apps and making the agent work as a WhatsA
 ::techstack
 
 :::fact
-Models are released in two different ways. The flagship Muse Spark is served through the Meta Model API, while the official documentation says Muse Glimmer "takes a different path: you download the open weights and run it on your own hardware." Glimmer is under Apache 2.0; the earlier Llama models are distributed under per-generation licenses and use policies. The CEO letter (July 30, 2025) says the benefits of superintelligence should be shared broadly, while adding that Meta will need to be "careful about what we choose to open source." The Japanese announcement of Muse Spark says open-sourcing is being considered for the future.
+Models are released in two different ways. The flagship Muse Spark is served through the Meta Model API, while the official documentation says Muse Glimmer "takes a different path: you download the open weights and run it on your own hardware." Glimmer is under Apache 2.0; the earlier Llama models are distributed under per-generation licenses and use policies. The CEO letter (July 30, 2025) says the benefits of superintelligence should be shared broadly, while adding that Meta will need to be "careful about what we choose to open source." The Japanese announcement of Muse Spark says open-sourcing is being considered for the future. On October 15, 2026, Muse Spark's weights were published on Hugging Face as Muse Spark Open, under Meta's own Muse Model License rather than Apache 2.0.
 :::
 
 :::fact
@@ -191,7 +197,7 @@ On compute, the official post places Meta's own MTIA chips "at the center" of it
 :::
 
 :::guess
-Shipping the flagship as a closed API while releasing a small model under the most permissive license appears to be an adjustment from the Llama-era approach of distributing everything as weights. The division of roles is presumably this: widen the developer base by making a small local model the default, and recover the cost of the compute-heavy top model through the API and Meta's own products. Meta has not published concrete criteria for which models it will release in the future, so it is not possible to tell from outside whether this line is fixed.
+Shipping the flagship as a closed API while releasing a small model under the most permissive license appears to be an adjustment from the Llama-era approach of distributing everything as weights. The division of roles is presumably this: widen the developer base by making a small local model the default, and recover the cost of the compute-heavy top model through the API and Meta's own products. Publishing Muse Spark's weights right after the higher-end Muse Wonder arrived in October can also be read as a line of the form "the newest flagship goes out through the API, and the previous flagship is handed out as weights." Meta has not published concrete criteria for which models it will release in the future, so it is not possible to tell from outside whether this line is fixed.
 :::
 
 ## Business model
@@ -216,7 +222,7 @@ Laid side by side, the official materials point to four routes for earning the i
 
 **The second is subscriptions built around usage limits.** Meta One, announced on September 15, keeps "the core experience across our apps and Meta AI" free, per the announcement, and sells expanded usage of the most compute-intensive AI features. In the US, single product plans start at $2.99 a month, the Core bundle is $7.99 and Premium is $19.99, with creator and business bundles from $14.99. In Japan the equivalents are from 239 yen, 949 yen, 2,900 yen and from 2,000 yen a month (tax included). Meta reports 15 million subscriptions and trials to date. Muse is likewise "free for most of what people need," with paid plans for those who hit the limit — but no price could be confirmed on the public pages.
 
-**The third is developers and enterprises.** On the Meta Model API standard tier, Muse Spark costs $1.25 per million input tokens and $4.25 per million output tokens. Separately there is a "contributor" tier, which grants Meta permission to use prompts and completions to train future models, at $0.10 for input and $0.20 for output. Muse Code, the coding agent for the terminal, comes in three plans at $5, $15 and $50 a month. On September 28, Meta announced Meta Enterprise Platform as "the next major pillar of our business," bringing the Muse agent, Meta Business Agent, the API and Muse Code to businesses.
+**The third is developers and enterprises.** On the Meta Model API standard mode, per million input and output tokens, Muse Wonder costs $4 and $20, Muse Spark $1.25 and $4.25, and the lightweight Muse Ember 1.1 $0.07 and $0.35. The "contributor" mode of Muse Spark, which cost $0.10 for input and $0.20 for output in return for letting Meta use prompts and completions to train future models, was removed from the Model API and Muse Code pay-as-you-go on December 16, 2026, according to the pricing page, and requests to it now fail. Muse Code, the coding agent for the terminal, comes in three plans at $5, $15 and $50 a month. On September 28, Meta announced Meta Enterprise Platform as "the next major pillar of our business," bringing the Muse agent, Meta Business Agent, the API and Muse Code to businesses.
 
 **The fourth is agents for businesses, and devices.** Meta says more than one million businesses were already using a Meta Business Agent on WhatsApp and Messenger at announcement; getting started is free, and access will move to paid subscription offerings. The connectors that plug third-party services into Muse include the Shopify catalogue, a list of retailers, Shop Pay and PayPal. At Connect 2026, Meta previewed bringing Muse to its AI glasses and a dedicated device called Muse Charm.
 
@@ -229,7 +235,7 @@ That sentence seems important for reading the revenue design. Meta is an adverti
 :::
 
 :::guess
-The official site also offers a clue as to why the models are given away. The Open Source AI page explains that if Meta's AI becomes one of the global standards, Meta itself benefits by not being "locked into a competitor's proprietary ecosystem." The underlying premise is presumably that Meta does not earn its living by selling cloud capacity, so publishing model weights costs it little revenue. The contributor tier's price gap can be read the same way: it appears to be an exchange of data usable for training in return for a unit price less than a tenth of the standard one.
+The official site also offers a clue as to why the models are given away. The Open Source AI page explains that if Meta's AI becomes one of the global standards, Meta itself benefits by not being "locked into a competitor's proprietary ecosystem." The underlying premise is presumably that Meta does not earn its living by selling cloud capacity, so publishing model weights costs it little revenue. The price gap of the contributor mode, offered until December 16, can be read the same way: it appears to have been an exchange of data usable for training in return for a unit price less than a tenth of the standard one. Meta has not said why it was removed.
 :::
 
 :::guess
