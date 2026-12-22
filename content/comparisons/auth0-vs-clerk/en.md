@@ -5,7 +5,7 @@ lead: "When you decide to hand authentication to an outside service, Auth0 and C
 slugA: "auth0"
 slugB: "clerk"
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-02"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 expires:
   - date: "2026-12-31"
@@ -13,7 +13,7 @@ expires:
 sources:
   - label: "Auth0: Pricing (plans, comparison table, FAQ)"
     url: "https://auth0.com/pricing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-22"
   - label: "Auth0: Pricing, Japanese page (US dollar reference prices)"
     url: "https://auth0.com/jp/pricing"
     accessedAt: "2026-11-02"
@@ -40,7 +40,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Clerk: Pricing (plans, usage rates, FAQ)"
     url: "https://clerk.com/pricing"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-22"
   - label: "Clerk Changelog: New plans, more value (pricing change, 2026-02-05)"
     url: "https://clerk.com/changelog/2026-02-05-new-plans-more-value"
     accessedAt: "2026-11-02"
@@ -62,9 +62,21 @@ sources:
   - label: "Clerk Blog: Clerk for the AI era (2026-03-03)"
     url: "https://clerk.com/blog/2026-03-03-clerk-for-the-ai-era"
     accessedAt: "2026-11-02"
+  - label: "Clerk Changelog (November and December 2026)"
+    url: "https://clerk.com/changelog.md"
+    accessedAt: "2026-12-22"
+  - label: "OSV: Middleware-based route protection bypass in Clerk SDKs (CVE-2026-41248, 2026-04-16)"
+    url: "https://osv.dev/GHSA-vqx2-fgx2-5wq9"
+    accessedAt: "2026-12-22"
+  - label: "OSV: Authorization bypass in Clerk SDKs when combining organization, billing or reverification checks (CVE-2026-42349, 2026-04-30)"
+    url: "https://osv.dev/vulnerability/GHSA-w24r-5266-9c3c"
+    accessedAt: "2026-12-22"
+  - label: "Okta security advisory: Improper proxy cache lookup in the Auth0 Next.js SDK (CVE-2026-40155, 2026-04-17)"
+    url: "https://trust.okta.com/security-advisories/improper-proxy-cache-lookup-auth0-next-js-sdk-cve-2026-40155"
+    accessedAt: "2026-12-22"
 ---
 
-[Auth0](/en/articles/auth0) and [Clerk](/en/articles/clerk) are usually filed together as services that take authentication and user management off your hands. Put their pricing pages side by side, though, and they differ from the first line. Auth0's pricing page opens with a slider asking "How many monthly active users?" and a B2C/B2B toggle. Clerk's opens by defining a unit of its own, the Monthly Retained User. This article lines up the numbers and conditions exactly as both companies' official pages state them on November 2, 2026. We have not run either service in production; we are cross-checking the published pricing and documentation. Prices change, so always check the official pages before you sign up.
+[Auth0](/en/articles/auth0) and [Clerk](/en/articles/clerk) are usually filed together as services that take authentication and user management off your hands. Put their pricing pages side by side, though, and they differ from the first line. Auth0's pricing page opens with a slider asking "How many monthly active users?" and a B2C/B2B toggle. Clerk's opens by defining a unit of its own, the Monthly Retained User. This article lines up the numbers and conditions exactly as both companies' official pages state them on November 2, 2026. On December 22 we reread both pricing pages and confirmed that the prices and free allowances in the table below had not changed. We have not run either service in production; we are cross-checking the published pricing and documentation. Prices change, so always check the official pages before you sign up.
 
 ## How each one counts users
 
@@ -154,6 +166,10 @@ Clerk's security overview says regional data residency is "not offered": data is
 The two also publish outages differently. Clerk posts detailed postmortems on its blog. Its March 10, 2026 report says a failed live migration of its database, Google Cloud SQL, took the service down for about 26 minutes, that Clerk shifted most of its engineers to reliability work, and that it is considering changing database providers or running Postgres itself. Auth0's pricing page points to its status and uptime pages for current and past availability. We did not review individual Auth0 incident records for this article.
 :::
 
+:::fact
+Even with authentication outsourced, keeping the SDK in your app up to date remains your job. In April 2026, vulnerabilities were published in both companies' SDKs. At Clerk: CVE-2026-41248 (CVSS 9.1), which bypassed route protection that relied only on Next.js, Nuxt or Astro middleware, and CVE-2026-42349 (8.1), in which authorization checks that combine conditions could pass wrongly. At Auth0: CVE-2026-40155 (5.4), in which versions 4.12.0 through 4.17.0 of the Next.js SDK could look up the wrong token when DPoP was used together with a certain proxy feature. All have fixed releases, and the advisory for Clerk's CVE-2026-41248 gives, as a workaround, checking `auth()` inside route handlers and Server Actions as well as in middleware.
+:::
+
 :::guess
 For companies outside the US, where the data lives may be as decisive as price. Auth0 lets you place a tenant in Japan, Europe, the UK, Canada or Australia; Clerk is hosted in the US with no choice. Depending on how internal rules or customer contracts treat cross-border transfers of personal data, that single line may settle the shortlist. Clerk's postmortems, on the other hand, can be read as concrete material on what went wrong and how it is being fixed. How to weigh each approach is for the adopting team to judge against its own availability requirements.
 :::
@@ -175,7 +191,7 @@ What follows is our reading of the official pages above. It is not a ranking; it
 - If you need, or want, user data stored in Japan, the EU, the UK, Canada or Australia, Auth0's localities are the option. Clerk states plainly that it does not offer data residency.
 - If you want SSO across several apps or third-party apps, or want to manage the login screen centrally and separately from app releases, Auth0's Universal Login design likely fits more naturally.
 - For B2B SaaS with a few to a dozen or so business customers that wants to know SSO costs in advance, Clerk's published per-connection prices are easier to estimate. Auth0 lets you try enterprise connections and SCIM even on Free, but keeping them on a paid plan means choosing a B2B plan.
-- If you want users to keep signing in against your existing user database, Auth0's "Custom Database Connections" on Professional and up cover that. Clerk publishes procedures for bulk import and for a "trickle migration" that runs alongside your old system.
+- If you want users to keep signing in against your existing user database, Auth0's "Custom Database Connections" on Professional and up cover that. Clerk publishes procedures for bulk import and for a "trickle migration" that runs alongside your old system, and since December 3, 2026 a command (`clerk migrate`) imports users from Auth0 and others.
 - For consumer apps with large numbers of free users, work out the per-user cost beyond the free tier with either provider first. Clerk's own pricing FAQ says Supabase Auth or Firebase Auth may be cheaper for low-ARPU apps.
 :::
 
