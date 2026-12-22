@@ -6,7 +6,7 @@ lead: "The SaaS domain that includes Chatwork now accounts for only 76% of kubel
 category: saas
 tags: [business-chat, small-business, b2b, bpaas, scala, php, kubernetes, ai]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://go.chatwork.com/ja/"
 # Affiliate link placeholder: the official site shows only a reseller program (distributors and
@@ -94,6 +94,12 @@ sources:
   - label: "kubell Inc.: Q3 FY2026 earnings release (2026-11-13, Japanese)"
     url: "https://www2.jpx.co.jp/disc/44480/140120261113579368.pdf"
     accessedAt: "2026-12-21"
+  - label: "Chatwork official account (X): notice of emergency maintenance (2026-10-21, Japanese)"
+    url: "https://x.com/chatwork_ja/status/2112882310073004392"
+    accessedAt: "2026-12-22"
+  - label: "Chatwork official account (X): emergency maintenance completed (2026-10-22, Japanese)"
+    url: "https://x.com/chatwork_ja/status/2112931039748477350"
+    accessedAt: "2026-12-22"
 ---
 
 Chatwork is a Japanese business chat built to move work communication from email to chat. Group chats, tasks, files and video calls share one screen, and you can talk with people outside your company. Like [Cybozu kintone](/en/articles/cybozu-kintone) and [SmartHR](/en/articles/smarthr), it has worked its way into the middle of small and medium-sized businesses' daily work, yet in 2024 its operator took the word Chatwork out of its company name. The chat is now both a product and a window for taking on work.
@@ -136,6 +142,10 @@ According to kubell's engineering blog, kubell Creator's Note, Chatwork's core w
 
 :::fact
 According to a post of June 29, 2026, Chatwork is in the middle of moving step by step "from a long-accumulated monolith to domain-specific microservices," and the Facade API at the entrance is a GraphQL server written in Go. Because the deploy pipelines, authentication, monitoring, SLOs and on-call rotations that microservices need are not yet in place, logic for domains to be extracted later is kept in a microservices/ directory inside the Facade API, with go-arch-lint mechanically enforcing the direction of dependencies. This site's own observation (2026-10-06) found the marketing site go.chatwork.com returning nginx and varnish with Fastly's x-served-by and x-timer headers, and the app host www.chatwork.com returning nginx and CloudFront and redirecting to /login.php.
+:::
+
+:::fact
+That PHP is still in place also showed in October 2026. According to posts by Chatwork's official account, it carried out emergency maintenance from about 23:00 on October 21 to about 0:15 on October 22 as a preventive measure against critical PHP vulnerabilities, and Chatwork could not be used during that time.
 :::
 
 :::guess

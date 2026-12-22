@@ -6,13 +6,15 @@ lead: "Muumuu Domain's price list has a checkbox labeled \"サービス維持調
 category: dev-tool
 tags: [domains, hosting, small-business, api, mcp, security, subscription]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-22"
 lastVerified: "2026-10-13"
 expires:
   - date: "2026-12-31"
     claim: "The 25% first-year Google Workspace discount (the page's headline says \"実質半年間50%OFF\" until \"12月31日まで\" (December 31))"
   - date: "2026-12-31"
     claim: "December's 26.50% service maintenance adjustment fee and the prices that include it (a .com renewal at 2,185 yen, etc.)"
+  - date: "2027-01-18"
+    claim: "The price revision for renewing and transferring .xyz and others (from 0:00 on January 19, 2027) described as upcoming, and Muumuu Server's closed sign-ups"
 serviceUrl: "https://muumuu-domain.com/"
 # Affiliate link placeholder: Muumuu Domain publishes a per-result reward table on its official page
 # (https://muumuu-domain.com/affiliate, checked 2026-10-13): new Muumuu Server contract (3 months or
@@ -106,7 +108,7 @@ sources:
     accessedAt: "2026-10-13"
   - label: "Muumuu Domain official: Muumuu Server (heteml infrastructure, minimum term)"
     url: "https://muumuu-domain.com/hosting/muumuu-servers"
-    accessedAt: "2026-10-13"
+    accessedAt: "2026-12-22"
   - label: "Muumuu Domain official: Google Workspace (25% off the first year, Google Cloud certified partner)"
     url: "https://muumuu-domain.com/lp/google-workspace"
     accessedAt: "2026-11-02"
@@ -179,9 +181,21 @@ sources:
   - label: "Onamae.com news: Service maintenance adjustment fee at 27.00% from 12:00 on August 3 (2026-07-24)"
     url: "https://www.onamae.com/news/article/11486"
     accessedAt: "2026-10-13"
+  - label: "Muumuu Domain news: [partly resumed] [important] temporary suspension of new sign-ups (2026-10-24, updated November 5, Japanese)"
+    url: "https://muumuu-domain.com/information/news/5944"
+    accessedAt: "2026-12-22"
+  - label: "Muumuu Domain news: price revision for renewing and transferring some domains (2026-12-18, Japanese)"
+    url: "https://muumuu-domain.com/information/news/6003"
+    accessedAt: "2026-12-22"
+  - label: "Muumuu Domain news: response to the PHP security release announced for December 17, 2026 (updated 2026-12-18, Japanese)"
+    url: "https://muumuu-domain.com/information/news/6004"
+    accessedAt: "2026-12-22"
+  - label: "logmi Finance: GMO Pepabo results briefing for Q3 FY2026 (2026-11-13, Japanese)"
+    url: "https://finance.logmi.jp/articles/386445"
+    accessedAt: "2026-12-22"
 ---
 
-Muumuu Domain is a domain registration service run by GMO Pepabo, Inc. According to GMO Pepabo's company introduction materials, the same company also runs [Lolipop!](/en/articles/lolipop) and [ColorMe Shop](/en/articles/colorme-shop), both dissected on this site. The home page claims 5.6 million cumulative registrations and more than 620 kinds of domains, and lays out paths from a new domain to email, servers, site building and Google Workspace. In the price list, a year-one registration price, a renewal price that is higher than the year-one price for 124 of 521 domains (this site's count of the price list data), and a service maintenance adjustment fee (サービス維持調整費) reviewed every one to three months (it changed monthly from August to October 2026) stack on top of one another. Those registration and renewal fees drop to zero when an eligible domain is signed up together with an eligible option.
+Muumuu Domain is a domain registration service run by GMO Pepabo, Inc. According to GMO Pepabo's company introduction materials, the same company also runs [Lolipop!](/en/articles/lolipop) and [ColorMe Shop](/en/articles/colorme-shop), both dissected on this site. The home page claims 5.6 million cumulative registrations and more than 620 kinds of domains, and lays out paths from a new domain to email, servers, site building and Google Workspace. In the price list, a year-one registration price, a renewal price that is higher than the year-one price for 124 of 521 domains (this site's count of the price list data), and a service maintenance adjustment fee (サービス維持調整費) reviewed every one to three months (it changed monthly from August to October 2026) stack on top of one another. Those registration and renewal fees drop to zero when an eligible domain is signed up together with an eligible option. As of December 22, 2026, however, one of those options, Muumuu Server, is closed to new sign-ups.
 
 ## Service overview
 
@@ -228,6 +242,20 @@ The API v2 documentation (checked 2026-10-13) is written in OpenAPI 3.1.0 and pu
 The three kinds of responses, PHP for /?mode=, Ruby for /information/ and /checkout/, and Nuxt for /_nuxt/, read as traces of replacing the PHP site that dates back to 2004 page by page, with the Rails smartphone site and cart and then Nuxt pages, rather than rebuilding it all at once. The muu-origin-app header appears to indicate the application that Istio's entry point routes each path to. Judging from the cookie name _www-smartphone_session, the Rails smartphone application described in the 2017 post appears to now handle news, login and OAuth authorization. Having the login screen send only the first five characters of the password hash to an outside service reads as a way to check whether a password has already leaked without handing over the password itself. State data makes up most of the home page HTML, presumably because prices and feature flags sit in a store shared by every page. API v2 and the MCP server separate quotes from purchases, expire the purchase token after 10 minutes and (apart from the direct-purchase endpoint, which requires prior application) have customers confirm payment themselves in a browser. This reads as a design that uses the system itself to keep AI agents from charging customers by mistake or beyond what they intended.
 :::
 
+## Autumn 2026: sign-ups that stopped, and a server that is still closed
+
+:::fact
+According to Muumuu Domain's notice (updated 2026-11-05), new sign-ups were stopped service by service from 14:09 on October 24, 2026. On November 5 it resumed new user registration (from 10:30), and new registrations of some domain types, new registrations through the API and new Google Workspace sign-ups (all from 14:00). New sign-ups for Muumuu Mail and Muumuu Server, and the "easy sign-up" for Lolipop! and Heteml from Muumuu Domain, stayed closed, with the restart to be announced once decided. The Muumuu Server page (checked 2026-12-22) also says "現在、セキュリティ強化のメンテナンスのため新規受付を停止しています" (new sign-ups are currently suspended for security maintenance).
+:::
+
+:::fact
+According to GMO Pepabo's results briefing for Q3 FY2026 (2026-11-13, transcript by logmi Finance), the company's systems run in an environment independent of the unauthorized access to "[Onamae.com](/en/articles/onamae) Desktop Cloud" at GMO Internet in the same group, and at that point it had confirmed no leak of its users' information. On November 27, however, a leak of user information was announced at [Lolipop!](/en/articles/lolipop), run by the same company. For the PHP vulnerabilities published on December 17, it finished its response by December 18 without stopping the service.
+:::
+
+:::guess
+For people who only want a domain, sign-ups were largely back on November 5. What remains affected is the road where a renewal fee drops to 0 yen by contracting a server together. One of the conditions for the domains-free-forever perk described below is contracting Muumuu Server at the same time, so while its new sign-ups are closed, the only combination open to someone signing up now appears to be Google Workspace. For a company that has raised earnings per domain by stacking options, having one of the entrances closed is presumably no small matter.
+:::
+
 ## What a domain costs on its own, and the conditions for keeping it free
 
 :::fact
@@ -245,6 +273,10 @@ In this site's own observation (2026-10-13), the data embedded in the price list
 | .online | 125 yen | 5,962 yen | 7,541 yen | 5,962 yen | Not in the list |
 
 Year-one, renewal and transfer prices are the price list's default view (tax included, without the fee), and the renewal with the fee is the value in the data embedded in the page (year-one, renewal and transfer checked 2026-11-02; the renewal with the fee checked 2026-12-15, when the base renewal prices were the same as on November 2). The rightmost column follows the list of eligible domains on the "ドメインずっと無料" (domains free forever) page. The perk requires signing up together with Muumuu Server or Google Workspace (Standard plan or higher), a one-year term paid by credit card, and other conditions.
+
+:::fact
+According to Muumuu Domain's notice (2026-12-18), renewal and transfer prices for some domains will be revised from 0:00 on January 19, 2027. .xyz goes from 2,013 yen to 2,510 yen for both renewal and transfer, renewing .studio from 5,500 yen to 6,578 yen, and renewing .salon from 6,798 yen to 7,678 yen.
+:::
 
 :::guess
 Holding the year-one price in the campaign_price fields while showing no end date appears to be a design that uses a cheap first year as a permanent entrance and recovers the cost through renewals from year two onward. A .online costs 125 yen in year one but 5,962 yen to renew, or 7,541 yen with the fee. For eligible domains, the domains-free-forever perk shows that this kind of gap can be wiped out entirely with a bundled contract, and it reads as a way to replace a standalone domain renewal fee with a server's or Google Workspace's monthly fee and keep the contract tied in. Among domains that are cheap in year one, .space (53 yen), .site (97 yen), .online (125 yen) and others are not eligible, and eligibility is limited to some, such as .click, .tokyo and .shop (by this site's count, 10 of the 40 domains under 500 yen in year one). This presumably reflects a choice about which domains to give away. From August to October 2026 the fee rate moved in lockstep with Onamae.com's. Taken together with the terms of use naming Onamae.com as a registrar, this appears to pass the rate set by the upstream provider, and in turn exchange rate movements, straight through to customers' prices. The switching times differ, though: Muumuu Domain switched at 0:00 on the first each time, while Onamae.com switched at 12:00 on the first in September and October and at 12:00 on the third in August, and the two companies' rates diverge in between.
