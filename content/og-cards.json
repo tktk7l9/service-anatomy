@@ -880,6 +880,12 @@
     "siteName": "Surfshark",
     "fetchedAt": "2026-10-13"
   },
+  "tailscale": {
+    "url": "https://tailscale.com",
+    "title": "Tailscale | Secure Connectivity for AI, IoT & Multi-Cloud",
+    "fetchedAt": "2026-12-22",
+    "siteName": "Tailscale"
+  },
   "techacademy": {
     "url": "https://techacademy.jp/",
     "title": "TechAcademy [テックアカデミー]",
