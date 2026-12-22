@@ -5,11 +5,13 @@ lead: "Set out to rent a VPS with 2 GB of memory and ConoHa VPS's price list sho
 slugA: "conoha-vps"
 slugB: "sakura-vps"
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 expires:
   - date: "2027-01-31"
-    claim: "Sakura VPS's notice about tight stock in the Ishikari region (no completion notice as of December 15, 2026)"
+    claim: "The stop on new orders for standard-capacity Linux plans in Osaka (Sakura) and on new ConoHa VPS sign-ups (no reopening date for either)"
+  - date: "2027-03-31"
+    claim: "The stop on scale-up at Sakura VPS (completion expected around February to March 2027)"
 sources:
   - label: "ConoHa VPS official: Pricing and specifications (hourly billing, Matome-Toku)"
     url: "https://vps.conoha.jp/pricing/"
@@ -29,6 +31,18 @@ sources:
   - label: "VPS News: Low stock in the Sakura VPS Ishikari region (2026-10-02, addendum 10-15)"
     url: "https://vps.sakura.ad.jp/contents/info/ik01-stock-2026-1002/"
     accessedAt: "2026-12-15"
+  - label: "Sakura VPS: response to the Linux kernel vulnerability CVE-2026-99999 (2026-10-16, updated November 27, Japanese)"
+    url: "https://vps.sakura.ad.jp/contents/info/202610-pendingapply/"
+    accessedAt: "2026-12-22"
+  - label: "ConoHa news: new sign-ups resume (2026-11-13, Japanese)"
+    url: "https://www.conoha.jp/news/?ap=2015055009"
+    accessedAt: "2026-12-22"
+  - label: "ConoHa news: new sign-ups stopped for emergency maintenance (2026-11-14, Japanese)"
+    url: "https://www.conoha.jp/news/?ap=2015055013"
+    accessedAt: "2026-12-22"
+  - label: "ConoHa news: new orders by existing customers suspended (2026-12-09, Japanese)"
+    url: "https://www.conoha.jp/news/?btn_id=news--news_service-news&ap=2015055082"
+    accessedAt: "2026-12-22"
 ---
 
 [ConoHa VPS](/en/articles/conoha-vps) and [Sakura VPS](/en/articles/sakura-vps) both rent out virtual servers with root access in Japan. Laying the two anatomy articles side by side, the differences show less in the server parts than in what the price is measured by, whether you choose a location, and how the promise for downtime is written.
@@ -57,14 +71,24 @@ Comparing the same 2 GB and 100 GB combination on a 12-month term, ConoHa's 980 
 ConoHa appears to fit its price tag to the length of use, taking short stays on hourly billing and discounting by term for longer ones. Sakura can be read as keeping to two billing cycles and making location the axis of the price tag instead. This comparison uses the November 2, 2026 tables, though, and since ConoHa sometimes lowers first-contract prices during campaigns, the gap presumably changes with the day you compare.
 :::
 
-## Location and stock: Sakura's regions and a stock notice
+## Location and sign-ups: Sakura stopped and came back region by region, ConoHa is still closed
 
 :::fact
-Sakura VPS's pricing and specifications page shows Tokyo above Ishikari for the same plan. Billed monthly, 2 GB costs 1,738 yen in Ishikari, 1,848 yen in Osaka and 1,958 yen in Tokyo. An October 2, 2026 notice says stock of the 4 GB, 8 GB, 16 GB and 32 GB Linux plans in the Ishikari region is tight and that new orders or plan changes may not be possible depending on the situation. An addendum at the top dated October 15 says the 32 GB shortage was resolved; replenishment is still described as "within this month," and when checked on November 2 and December 15, 2026 no notice announcing its completion could be found. The notice says the Tokyo and Osaka regions can be ordered.
+Sakura VPS's pricing and specifications page shows Tokyo above Ishikari for the same plan. Billed monthly, 2 GB costs 1,738 yen in Ishikari, 1,848 yen in Osaka and 1,958 yen in Tokyo. An October 2, 2026 notice says stock of the 4 GB, 8 GB, 16 GB and 32 GB Linux plans in the Ishikari region is tight and that new orders or plan changes may not be possible depending on the situation. An addendum at the top dated October 15 says the 32 GB shortage was resolved.
 :::
 
+:::fact
+The next day, October 16, 2026, Sakura VPS stopped new orders in every region to deal with a Linux kernel vulnerability that could let a guest virtual machine break out to the host (CVE-2026-99999, known as PwnEscape). Ishikari reopened on October 23 and Tokyo on November 10; in Osaka, only Linux plans with the large-storage option and Windows plans reopened, on October 30. Standard-capacity Linux plans in Osaka have no reopening date, and scale-up to a larger plan is expected to stay suspended until around February to March 2027.
+:::
+
+:::fact
+ConoHa VPS stopped new sign-ups on October 24, 2026, citing emergency maintenance, reopened on November 13, and stopped them again the next day. Since December 9, existing customers cannot create new servers either, including from images, backups, or the API. The end date is "undecided."
+:::
+
+As of December 22, 2026, Sakura VPS is the only one of the two you can newly rent.
+
 :::guess
-With Sakura, choosing the cheapest region and finding stock there appear to be separate questions. Anyone planning around the Ishikari price would likely want to check stock on the day of ordering and see whether the budget also works at Tokyo or Osaka prices.
+With Sakura, choosing the cheapest region and finding stock there appear to be separate questions. Anyone planning around the Ishikari price would likely want to check stock on the day of ordering and see whether the budget also works at Tokyo prices. Until scale-up returns, the size you pick first also has to be chosen on the assumption that you cannot change it later.
 :::
 
 ## The promise for downtime: what the SLAs cover and how they compensate
@@ -89,4 +113,4 @@ ConoHa's compensation is a set percentage per band, while Sakura's is worded in 
 According to Sakura VPS's sign-up flow page, paying by credit card gives every plan a two-week free trial (up to two servers at once), which turns into a full registration automatically when it ends, and the minimum term is three months. ConoHa VPS's pricing page notes that Matome-Toku cannot be cancelled mid-term or paid in monthly installments, and that servers are deleted at the end of the term if the contract is not renewed.
 :::
 
-The questions for the buyer come down to how long, where, and how much memory. For someone who wants to try a server for a few days or weeks, or rent 1 GB or 2 GB cheaply for a long time, ConoHa VPS, with hourly billing and long prepaid terms, is a candidate. For someone who wants to start with a two-week free trial, choose among Ishikari, Osaka and Tokyo, or get a larger disk at 4 GB, Sakura VPS is a candidate. Either way, it is worth checking the price list and any stock notices on the day of signing up.
+If you are renting now, Sakura VPS is the only one open. Once ConoHa VPS reopens, the questions for the buyer come down to how long, where, and how much memory. For someone who wants to try a server for a few days or weeks, or rent 1 GB or 2 GB cheaply for a long time, ConoHa VPS, with hourly billing and long prepaid terms, is a candidate. For someone who wants to start with a two-week free trial, choose among Ishikari, Osaka and Tokyo, or get a larger disk at 4 GB, Sakura VPS is a candidate. Either way, it is worth checking the price list and any notices about sign-ups on the day you order.

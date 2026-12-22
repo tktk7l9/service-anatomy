@@ -6,7 +6,7 @@ lead: "Sakura Rental Server's price list shows four shared plans starting with L
 category: dev-tool
 tags: [hosting, wordpress, small-business, php, security, data-center, nvidia, ai]
 publishedAt: "2026-10-07"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://rs.sakura.ad.jp/"
 # Affiliate link placeholder: Sakura Internet runs an official affiliate program on A8.net
@@ -114,6 +114,9 @@ sources:
   - label: "logmi Finance: Sakura Internet results briefing for the second quarter of the fiscal year ending March 2027 (2026-10-28, Japanese)"
     url: "https://finance.logmi.jp/articles/385899"
     accessedAt: "2026-12-21"
+  - label: "Sakura support: new sign-ups for Sakura Rental Server and Managed Server suspended (2026-10-16, reopened October 22, Japanese)"
+    url: "https://help.sakura.ad.jp/notification/n-2696/"
+    accessedAt: "2026-12-22"
 ---
 
 Sakura Rental Server is shared hosting: many customers split one server. It holds anything from a WordPress blog to a company website and email, starting at a few hundred yen a month. It is one of Japan's standard choices alongside [Xserver](/en/articles/xserver), [ConoHa WING](/en/articles/conoha-wing) and [Lolipop](/en/articles/lolipop), all dissected on this site. While those three opened entry points for AI agents one after another in 2026, Sakura Rental Server added, in February, a feature that blocks access from AI crawlers and assistants. Then in August, it disclosed unauthorized access to its own servers.
@@ -170,6 +173,10 @@ The same report says no clear evidence of data being taken outside has been foun
 
 :::guess
 The third report counts within the scope even the 368 accounts whose link could not be confirmed and the traces dating from July 2025, which suggests the disclosure was built so as not to understate the impact. At the same time, keeping the initial passwords issued at signup unhashed in the sales management system is a fact the company disclosed itself, and storage meant to simplify the signup process appears to have been in a form that could widen the impact of an intrusion. Rebuilding every server could also give customers a refreshed environment, but the intrusion route has not been disclosed, and nothing about the cause can be judged from outside.
+:::
+
+:::fact
+In autumn, new sign-ups stopped for a different reason. According to Sakura's support site, on October 16, 2026 it stopped new orders for Sakura Rental Server, the mail-only plans, and Managed Server to investigate and deal with the impact of a Linux kernel vulnerability (CVE-2026-99999, known as PwnEscape), and reopened at 10:30 on October 22. It says existing plans ran as usual.
 :::
 
 ## Business model
