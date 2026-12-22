@@ -1,13 +1,13 @@
 ---
 service: "Claude"
 title: "The Lab Guards Safety, the Product Chases Speed — Anthropic's Split-Brand Sprint Through Five Years"
-description: "Founded in 2021 as an AI safety research lab, Anthropic grew into a company valued at $965 billion within five years. It split its web presence into anthropic.com (research and safety) and claude.com (product), open-sourced its own protocol MCP, and sources compute from Amazon, Google, and Microsoft simultaneously. A dissection of Claude and Anthropic from public information."
-lead: "Anthropic's official presence is now split across two domains: anthropic.com, which talks about research and safety, and claude.com, which sells the product. The company, started in 2021 by seven researchers who left OpenAI to build \"safer AI,\" reached a $965 billion valuation in May 2026 and listed on Nasdaq that November. This is a dissection of how a safety mission and the growth speed that carried it to an IPO coexist inside one company."
+description: "Founded in 2021 as an AI safety research lab, Anthropic grew within five years into a listed company worth $2 trillion. It split its web presence into anthropic.com (research and safety) and claude.com (product), open-sourced its own protocol MCP, and sources compute from Amazon, Google, and Microsoft simultaneously. A dissection of Claude and Anthropic from public information."
+lead: "Anthropic's official presence is now split across two domains: anthropic.com, which talks about research and safety, and claude.com, which sells the product. The company, started in 2021 by seven researchers who left OpenAI to build \"safer AI,\" listed on Nasdaq in November 2026, and its market value passed $2 trillion on December 18. This is a dissection of how a safety mission and the growth speed that carried it to an IPO coexist inside one company."
 category: ai-tool
 tags: [ai-assistant, llm, api, developer-tools, mcp]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://claude.com/"
 vendor: "Anthropic, PBC"
 origin: "US"
@@ -74,6 +74,18 @@ sources:
   - label: "Anthropic official: closing of the IPO (2026-11-20, option exercise, proceeds, concurrent private placement)"
     url: "https://www.anthropic.com/news/ipo-close"
     accessedAt: "2026-12-21"
+  - label: "Anthropic IPO prospectus (filed with the SEC, 424B4, 2026-11-19)"
+    url: "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+    accessedAt: "2026-12-22"
+  - label: "The AI Insider: summary of business performance in the filing (2026-11-26, secondary)"
+    url: "https://theaiinsider.tech/2026/11/26/anthropics-s-1-dissected-part-3-business-performance-so-far/"
+    accessedAt: "2026-12-22"
+  - label: "Kadoa: compilation of the Anthropic IPO filings (headcount, compute counterparties; secondary)"
+    url: "https://www.kadoa.com/companies/ipos/anthropic"
+    accessedAt: "2026-12-22"
+  - label: "Quartz: market value closes above $2 trillion (2026-12-18)"
+    url: "https://qz.com/anthropic-stock-2-trillion-market-cap-121826"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -81,15 +93,15 @@ sources:
 Anthropic was founded on January 26, 2021, by seven researchers who had left OpenAI, including siblings Dario Amodei and Daniela Amodei. The mission was AI safety research paired with a conversational AI product built on that research: Claude. The company chose the Public Benefit Corporation (PBC) legal structure, and its official site states its charter purpose as "the responsible development and maintenance of advanced AI for the long-term benefit of humanity."
 
 :::fact
-Anthropic's official presence today is split across two domains — anthropic.com for research and safety messaging, and claude.com for the product (verified directly at the time of writing). On scale: headcount is reported at roughly 2,500 as of 2026. Funding began with a $124 million seed round in May 2021, followed by Amazon's investment starting in 2023 (a cumulative $8 billion after an additional round in November 2024) and Google's (roughly $3 billion combined) in 2023, culminating in a $65 billion round in May 2026 that brought the valuation to $965 billion, per aggregated reporting (Wikipedia). The company reportedly filed confidentially for an IPO the same June, targeting a fall debut.
+Anthropic's official presence today is split across two domains — anthropic.com for research and safety messaging, and claude.com for the product (verified directly at the time of writing). On scale: headcount was about 5,300 on September 30, 2026 (IPO filings as compiled by Kadoa), up from about 940 at the end of 2024. Funding began with a $124 million seed round in May 2021, followed by Amazon's investment starting in 2023 (a cumulative $8 billion after an additional round in November 2024) and Google's (roughly $3 billion combined) in 2023, culminating in a $65 billion round in May 2026 that brought the valuation to $965 billion, per aggregated reporting (Wikipedia). The company reportedly filed confidentially for an IPO the same June, targeting a fall debut.
 :::
 
 :::fact
-According to Anthropic's official announcement (November 18, 2026), Anthropic, PBC priced the initial public offering of its Class A common stock at $83.00 per share. The offering is 980,000,000 shares (956,351,354 sold by the company and 23,648,646 by selling stockholders), and the underwriters have an option to buy up to 147,000,000 more. The shares are listed on the Nasdaq Global Select Market under the symbol "ANT" and began trading on November 19, 2026. Its closing announcement on November 20 says the underwriters exercised their option in full, bringing the offering to 1,127,000,000 shares and about $93.5 billion in gross proceeds (about $91.6 billion to Anthropic, before discounts and expenses). At the same time it sold 313,253,007 unlisted Class N shares at the same $83 to seven companies for about $26.0 billion, for combined gross proceeds of about $119.5 billion. Per Fast Company, the stock opened at $111.50 on the first day and closed at $97.17, 17% above the offering price.
+According to Anthropic's official announcement (November 18, 2026), Anthropic, PBC priced the initial public offering of its Class A common stock at $83.00 per share. The offering is 980,000,000 shares (956,351,354 sold by the company and 23,648,646 by selling stockholders), and the underwriters have an option to buy up to 147,000,000 more. The shares are listed on the Nasdaq Global Select Market under the symbol "ANT" and began trading on November 19, 2026. Its closing announcement on November 20 says the underwriters exercised their option in full, bringing the offering to 1,127,000,000 shares and about $93.5 billion in gross proceeds (about $91.6 billion to Anthropic, before discounts and expenses). At the same time it sold 313,253,007 unlisted Class N shares at the same $83 to seven companies for about $26.0 billion, for combined gross proceeds of about $119.5 billion. Per Fast Company, the stock opened at $111.50 on the first day and closed at $97.17, 17% above the offering price. Quartz reported that on December 18 its market value closed above $2 trillion for the first time.
 :::
 
 :::pull
-A company born as "an AI safety lab" became, in five years, a $965 billion company and then a listed one. Safety and growth speed were supposed to be two objectives in tension — here they sit side by side.
+A company born as "an AI safety lab" went public in under six years and passed $2 trillion in market value. Safety and growth speed were supposed to be two objectives in tension — here they sit side by side.
 :::
 
 ::scorecard
@@ -117,14 +129,32 @@ Spreading compute across three major clouds (AWS, Google Cloud, Microsoft Azure)
 
 ## Business model
 
-Anthropic's revenue rests on two pillars: individual/team subscriptions and usage-based API billing for developers.
+Anthropic's revenue rests on two pillars: individual/team subscriptions and usage-based billing. With the listing, the split between them and the makeup of the losses can be read in official documents.
 
 :::fact
 Per the official pricing page, Claude's individual plans run Free (no cost), Pro ($17–$20/month), Max ($100/month, 5x Pro's usage), Ultra ($200/month, 10x Pro's usage), Team (per seat: $20–$25/month for a standard seat, $100–$125/month for a premium seat), and Enterprise ($20 per seat per month billed annually plus API usage, from 20 seats, or a custom contract), as checked on December 21, 2026. API usage is billed separately, scaling with model and task. On the funding side, the company moved from a $124 million seed in 2021 through investment and partnership deals with Amazon (a cumulative $8 billion), Google (roughly $3 billion combined), and Microsoft (a roughly $30 billion Azure compute deal in November 2025) to a reported $965 billion valuation in May 2026, followed by a confidential IPO filing that June and a listing at $83 a share that November.
 :::
 
+:::fact
+According to the IPO prospectus (November 19, 2026), revenue was $386 million in 2024, $4,585 million in 2025, and $33,242 million in the first nine months of 2026. The latest quarter, July to September, brought in about $17.0 billion, more than 12 times the same quarter a year earlier. The operating loss was $8,060 million in 2025 and shrank to $1,260 million in the first nine months of 2026. The net loss for those nine months is large, at $104,039 million, but according to a summary by The AI Insider, $94,324 million of it is an accounting charge from the rising value of convertible notes and similar instruments, not cash spent.
+:::
+
+:::fact
+According to the same summary, 79% of revenue in the first nine months of 2026 ($26.3 billion) was usage-based and 21% ($6.9 billion) came from subscriptions. Cloud marketplaces such as AWS accounted for 44% of sales. More than 11,900 customers paid $100,000 or more over the previous 12 months. The top five made up about 25% of revenue, and no single customer exceeded 10%. As far as this site read, the prospectus does not present a count of consumer Claude users as a growth metric.
+:::
+
+:::fact
+Committed future payments come to about $900.9 billion according to the prospectus, nearly all for compute. About $451.6 billion is expected before the end of 2030, and about $70.7 billion within 12 months of the end of September 2026. In Kadoa's compilation, the counterparties include Broadcom (about $161.2 billion), Google ($121.3 billion or more), SpaceXAI (up to $120.5 billion), Amazon ($110.0 billion or more) and Microsoft ($47.2 billion or more).
+:::
+
+:::fact
+The voting structure is now public too. According to the prospectus, the Class A shares that ordinary investors can buy carry one vote each. A single Class F share, held by the co-founders' company, carries 50.1% of the votes on matters put to stockholders generally. The "Class T directors," who make up a majority of the board, are elected through one Class T share held by the Long-Term Benefit Trust. The trust is designed to have five trustees with no financial interest in the company.
+:::
+
 :::guess
-The subscription-plus-API structure pairs predictable individual subscription revenue with usage-based enterprise revenue that scales with adoption, and the investment in developer surfaces like Claude Code and MCP looks aimed at fattening the latter. That the company went public while still operating as a Public Benefit Corporation with a Long-Term Benefit Trust in its governance suggests it is carrying an unresolved structural tension into public markets: if short-term shareholder interest ever collides with the chartered mission of "responsible AI development," which one wins is a question the structure raises but cannot yet answer. That will only be testable after the company is actually public.
+That nearly 80% of revenue is usage-based appears to show which pillar the investment in Claude Code and MCP has fattened. The other side of that is that costs grow with usage as well. In The AI Insider's summary, compute took 57% of revenue in the first nine months. Revenue grew 13-fold in a year without a lasting operating profit, presumably because the company secures compute ahead of the growth. The $900 billion in commitments is also a bet of the company's future on demand continuing.
+
+By keeping its Public Benefit Corporation status and the trust after listing, Anthropic leaves ordinary shareholders outvoted by the founders on votes, and by the trust on the choice of directors. When short-term profit collides with the chartered mission of "responsible AI development," pressure from the share price alone is unlikely to change course. Whether that works as a shield for safety or as a wall that outside oversight struggles to reach can only be judged from decisions still to come.
 :::
 
 A company that began as a safety research lab has, in five years, taken investment and compute from three of the largest cloud companies, pushed its own protocol into an industry standard, and gone public. What this dissection of Anthropic reveals is a consistently distributed design philosophy: to grow as fast as possible while carrying a safety constraint, split the company's public face in two, spread compute across multiple partners, and seek technical leadership through standardization rather than lock-in.
