@@ -1,22 +1,22 @@
 ---
 title: "Jira vs Linear — An Issue Tracker That Grew for 24 Years on the Freedom to Mirror Any Process, and One That Sells Speed by Imposing a Method; Both Have Started Layering AI Usage on Top of Seat Prices"
-description: "A comparison of two choices for issue tracking, Jira and Linear, based on their official pricing pages, documentation, earnings materials, shareholder letter, official blogs and GitHub as of October 7, 2026. Jira launched in 2002; Atlassian's revenue for the fiscal year ended June 2026 was $6.572 billion with more than 350,000 customers, and its self-managed Data Center edition becomes read-only in March 2029. Linear has more than 40,000 paying companies, passed $100 million in ARR, and in August 2026 bought back employee shares at a $2.5 billion valuation. Jira's free plan covers up to 10 users, while Linear's covers unlimited members and up to 250 issues. For AI, Jira gives paid users 25 to 150 Rovo credits a month and charges $0.01 per credit beyond that, while Linear charges actual costs from a prepaid balance only for features that write code or run recurring jobs. The article lines up scale, pricing, AI billing, entry points for agents, self-managed options and how data is stored under the same headings."
+description: "A comparison of two choices for issue tracking, Jira and Linear, based on their official pricing pages, documentation, earnings materials, shareholder letter, official blogs and GitHub as of December 22, 2026. Jira launched in 2002; Atlassian's revenue for the fiscal year ended June 2026 was $6.572 billion with more than 350,000 customers, and its self-managed Data Center edition becomes read-only in March 2029. Linear has more than 40,000 paying companies, passed $100 million in ARR, and in August 2026 bought back employee shares at a $2.5 billion valuation. Jira's free plan covers up to 10 users, while Linear's covers unlimited members and up to 250 issues. For AI, Jira gives paid users 25 to 150 Rovo credits a month and charges $0.01 per credit beyond that, while Linear charges actual costs from a prepaid balance only for features that write code or run recurring jobs. The article lines up scale, pricing, AI billing, entry points for agents, self-managed options and how data is stored under the same headings."
 lead: "This site's dissection of Linear opens with the line that people open Jira or Asana with an unconscious habit of waiting a beat. Linear was born as a tool that does not make you wait, and Jira is the name that comes up on the side that did. In 2026 the two face the same problem: how to hold on to prices set by the number of users as agents, rather than people, increasingly file the issues. Reading both companies' official information on the same day, this article dissects the differences in scale, pricing, AI billing and how they store data."
 slugA: "jira"
 slugB: "linear"
 publishedAt: "2026-10-07"
 updatedAt: "2026-12-22"
-lastVerified: "2026-10-07"
+lastVerified: "2026-12-22"
 sources:
   - label: "Atlassian: Jira pricing"
     url: "https://www.atlassian.com/software/jira/pricing"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-22"
   - label: "Atlassian: Rovo Plans and Trial (Rovo credits)"
     url: "https://www.atlassian.com/licensing/rovo"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-22"
   - label: "Atlassian: Data Center End of Life"
     url: "https://www.atlassian.com/licensing/data-center-end-of-life"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-22"
   - label: "Atlassian: Fourth Quarter and Fiscal Year 2026 Results (2026-08-06)"
     url: "https://s206.q4cdn.com/270053503/files/doc_financials/2026/q4/TEAM-Q4-2026-Earnings-Release.pdf"
     accessedAt: "2026-10-07"
@@ -37,10 +37,10 @@ sources:
     accessedAt: "2026-10-07"
   - label: "Linear: Pricing"
     url: "https://linear.app/pricing"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-22"
   - label: "Linear Docs: AI Credits"
     url: "https://linear.app/docs/ai-credits"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-22"
   - label: "Linear official blog: Sharing Linear's growth with the people building it (2026-08-26)"
     url: "https://linear.app/now/sharing-growth-with-the-people-building-linear"
     accessedAt: "2026-10-07"
@@ -75,7 +75,7 @@ sources:
 
 [Jira](/en/articles/jira) and [Linear](/en/articles/linear) are often mentioned side by side as tools for software teams to track issues. Jira launched in 2002 and spread on the flexibility to mirror any organization's process. Linear writes to a local database first and syncs afterwards, and has sold the speed of an action that is finished the moment you click. Putting the two dissections side by side, the difference lies not in the number of features but in what each adapts to the customer and what each asks the customer to adapt to.
 
-This article is based on the two companies' official pricing pages, documentation, earnings materials, official blogs and GitHub, re-read on October 7, 2026. Only the section on the incidents of 2026 was added later, on December 22, and also uses press coverage. This site has not loaded the same project into both and timed them, so it does not judge which feels faster.
+This article is based on the two companies' official pricing pages, documentation, earnings materials, official blogs and GitHub, read on October 7, 2026; prices, AI billing and the Data Center dates were checked again on December 22. The section on the incidents of 2026 was added the same day and also uses press coverage. This site has not loaded the same project into both and timed them, so it does not judge which feels faster.
 
 ## Scale: a company with $6.57 billion in revenue and one past $100 million in ARR
 
@@ -126,14 +126,14 @@ Jira appears to assume being rolled out company-wide to organizations of thousan
 In 2026 both moved away from recovering AI costs through seat prices alone. What they charge for, though, differs.
 
 :::fact
-According to the Rovo licensing page (checked 2026-10-07), paid Jira plans include 25 (Standard), 70 (Premium) or 150 (Enterprise) Rovo credits per user per month, shared in an organization-wide pool. A basic AI interaction costs 10 credits, and usage beyond the allowance can be paid for at $0.01 per credit. If extra usage is off, only new AI actions pause until the next month, while no-cost features such as Rovo Search keep working. According to Linear's AI credits documentation (checked the same day), only Coding sessions, which have the agent write code, and Loops, which run recurring work, draw on AI credits; other AI features are included in the plan. AI credits are a prepaid, workspace-level balance: coding sessions pay for model tokens at provider-published rates with no markup, plus $0.25 per 20-minute block of sandbox runtime, and a typical Loop run costs $0.07–$0.20. If a workspace never adds funds, it cannot use these features and is never charged for them. The two features have since been renamed Cloud coding agent and Automations, and on the pricing page seen on December 22, 2026, the Review agent, which checks changes, and BYOK, which lets a team bring its own model API key, are also listed as usage-based.
+According to the Rovo licensing page (checked 2026-12-22), paid Jira plans include 25 (Standard), 70 (Premium) or 150 (Enterprise) Rovo credits per user per month, shared in an organization-wide pool. A basic AI interaction costs 10 credits, and usage beyond the allowance can be paid for at $0.01 per credit. If extra usage is off, only new AI actions pause until the next month, while no-cost features such as Rovo Search keep working. According to Linear's AI credits documentation (checked the same day), only the Cloud coding agent (formerly Coding sessions), Automations, which run recurring work (formerly Loops), and the Review agent, which checks changes, draw on AI credits; other AI features are included in the plan. AI credits are a prepaid, workspace-level balance: the Cloud coding agent pays for model tokens at provider-published rates with no markup, plus $0.03125 to $0.25 per 5 minutes of sandbox runtime across four sizes. In October it was $0.25 per 20 minutes. A typical Automations run costs $0.07–$0.20, and each published review costs $0.98 for a standard one or $2.60 for the default deep one. A team can bring its own model API key (BYOK), but sandbox runtime still draws on the balance. If a workspace never adds funds, it cannot use these features and is never charged for them.
 :::
 
 | Item | Jira (Rovo) | Linear |
 | --- | --- | --- |
-| AI included with seats | Rovo on paid plans (25–150 credits per user per month) | All AI features except Coding sessions and Loops |
+| AI included with seats | Rovo on paid plans (25–150 credits per user per month) | All AI features except the Cloud coding agent, Automations and the Review agent |
 | Unit of usage | Rovo credits (10 per basic interaction) | Prepaid balance in US dollars |
-| Paying for more | $0.01 per credit pay-as-you-go (or prepaid packs) | Tokens at provider rates with no markup; sandbox $0.25 per 20 minutes |
+| Paying for more | $0.01 per credit pay-as-you-go (or prepaid packs) | Tokens at provider rates with no markup; sandbox $0.03125–$0.25 per 5 minutes, $0.98–$2.60 per review |
 | Organizations that do not use it | Nothing extra within the seat allowance (beyond it, billed automatically since December 3 unless an administrator turns it off) | No charge unless the balance is funded |
 
 :::guess
@@ -156,7 +156,7 @@ Both companies appear to assume an era in which agents create and work through i
 ## Self-managed: one ending it, one that does not offer it
 
 :::fact
-According to Atlassian's official notice (checked 2026-10-07), Jira Data Center stopped selling to new customers on March 30, 2026, existing customers can buy new subscriptions and expansions until March 30, 2028, and it becomes read-only on March 28, 2029, with extended maintenance offered by exception. The same page says 99% of Atlassian's customers are in the cloud or on a path there. Linear's pricing page (checked the same day) lists no option to run Linear on your own servers.
+According to Atlassian's official notice (checked 2026-12-22), Jira Data Center stopped selling to new customers on March 30, 2026, existing customers can buy new subscriptions and expansions until March 30, 2028, and it becomes read-only on March 28, 2029, with extended maintenance offered by exception. The same page says 99% of Atlassian's customers are in the cloud or on a path there. Linear's pricing page (checked the same day) lists no option to run Linear on your own servers.
 :::
 
 ## Incidents in 2026: Jira's Data Center edition, Linear's sync

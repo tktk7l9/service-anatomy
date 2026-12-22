@@ -1,12 +1,12 @@
 ---
 title: "Wix vs Squarespace — 無料で始めさせ、AIでアプリまで作らせる上場企業と、無料プランを持たず、ドメインとお金の流れで囲う非上場企業"
-description: "ノーコードのサイトビルダーの定番、WixとSquarespaceを、2026年10月7日時点の公式の料金ページ、ヘルプセンター、決算資料、ニュースルーム、エンジニアリングブログ、Google Cloudの導入事例だけで比較する。Wixはナスダック上場で、2026年4〜6月期の売上は5億6,310万ドル（前年同期比+15%）、登録ユーザーは約3億1,700万人、AIでアプリを作るBase44のARRは5月に1億5,000万ドルに達した。Squarespaceは2024年10月に投資会社Permiraが約72億ドルで買収して非上場になり、社員は1,760人超。無料プランはWixにあってSquarespaceにはなく、Squarespaceは14日間の無料トライアルから始まる。AIでは、Wixが自社のモデルとアプリ生成に投資し、Squarespaceは月ごとのAIクレジットで回すAI検索の可視化などを売る。規模、値段の付け方、AI、お金の流れとドメイン、紹介の仕組み、技術構成を同じ項目で並べる。"
+description: "ノーコードのサイトビルダーの定番、WixとSquarespaceを、2026年12月22日時点の公式の料金ページ、ヘルプセンター、決算資料、ニュースルーム、エンジニアリングブログ、Google Cloudの導入事例と、値上げと人員削減の報道をもとに比較する。Wixはナスダック上場で、2026年4〜6月期の売上は5億6,310万ドル（前年同期比+15%）、登録ユーザーは約3億1,700万人、AIでアプリを作るBase44のARRは5月に1億5,000万ドルに達した。Squarespaceは2024年10月に投資会社Permiraが約72億ドルで買収して非上場になり、社員は1,760人超。無料プランはWixにあってSquarespaceにはなく、Squarespaceは14日間の無料トライアルから始まる。AIでは、Wixが自社のモデルとアプリ生成に投資し、Squarespaceは月ごとのAIクレジットで回すAI検索の可視化などを売る。規模、値段の付け方、AI、お金の流れとドメイン、紹介の仕組み、技術構成を同じ項目で並べる。"
 lead: "当サイトのWixの記事は「ノーコードの老舗が、バイブコーディングを買った」話で、Squarespaceの記事は「サイトを作る前に、ドメインを取れ」という話だった。ドラッグ&ドロップのサイトビルダーとして並べて語られることの多い2社は、2026年、AIの時代の稼ぎ方でまったく違う方向に進んでいる。両社の公式情報を同じ日に読み、規模、値段、AI、お金の流れ、技術の違いを解剖する。"
 slugA: "wix"
 slugB: "squarespace"
 publishedAt: "2026-10-07"
-updatedAt: "2026-12-21"
-lastVerified: "2026-10-07"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 sources:
   - label: "Wix: Wix Reports Second Quarter 2026 Results（2026-08-04）"
     url: "https://4f4a3186-9467-4c09-aa74-51fe1affec20.usrfiles.com/ugd/4f4a31_8c5aa627b16e4a029c0878698fee9ef6.pdf"
@@ -19,10 +19,10 @@ sources:
     accessedAt: "2026-10-07"
   - label: "Wix: Plans & Pricing"
     url: "https://www.wix.com/plans"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-22"
   - label: "Wix: Site Reliability（マルチクラウドとCDN）"
     url: "https://www.wix.com/site-reliability"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-22"
   - label: "Wix公式プレスルーム: Wix Harmonyの発表（2026-01-21）"
     url: "https://www.wix.com/press-room/home/post/wix-launches-wix-harmony-the-ai-website-builder-that-merges-human-and-artificial-intelligence-rein"
     accessedAt: "2026-10-07"
@@ -31,19 +31,28 @@ sources:
     accessedAt: "2026-10-07"
   - label: "Squarespace: Pricing（日本からの表示は円建て）"
     url: "https://www.squarespace.com/pricing"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-22"
+  - label: "PetaPixel: Squarespace Is Increasing Prices By Up to 26%（2026-07-17）"
+    url: "https://petapixel.com/2026/07/17/squarespace-is-increasing-prices-by-up-to-26/"
+    accessedAt: "2026-12-22"
+  - label: "DIY Photography: Squarespace Now Says Its Price Increase Was “An Error”（2026-07-24）"
+    url: "https://www.diyphotography.net/squarespace-now-says-its-price-increase-was-an-error/"
+    accessedAt: "2026-12-22"
+  - label: "TechCrunch: Web host Squarespace lays off 19% of its employees（2026-11-02）"
+    url: "https://techcrunch.com/2026/11/02/web-host-squarespace-lays-off-19-of-its-employees/"
+    accessedAt: "2026-12-22"
   - label: "Squarespace Help Center: Selling on the Basic, Core, Plus, and Advanced plans"
     url: "https://support.squarespace.com/hc/en-us/articles/29215717722637-Selling-on-the-Basic-Core-Plus-and-Advanced-plans"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-22"
   - label: "Squarespace Help Center: Use AI credits for Squarespace AI tools"
     url: "https://support.squarespace.com/hc/en-us/articles/46668956855053-Use-AI-credits-for-Squarespace-AI-tools"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-22"
   - label: "Squarespace Help Center: Countries, currencies, and payment methods available on Squarespace Payments"
     url: "https://support.squarespace.com/hc/en-us/articles/33482360045069-Countries-currencies-and-payment-methods-available-on-Squarespace-Payments"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-22"
   - label: "Squarespace Help Center: Squarespace Affiliate Program vs. Squarespace Circle referral payments"
     url: "https://support.squarespace.com/hc/en-us/articles/4424080134413-Squarespace-Affiliate-Program-vs-Squarespace-Circle-referral-payments"
-    accessedAt: "2026-10-07"
+    accessedAt: "2026-12-22"
   - label: "Squarespace: About Us"
     url: "https://www.squarespace.com/about/company"
     accessedAt: "2026-10-07"
@@ -78,18 +87,18 @@ sources:
 
 [Wix](/ja/articles/wix)と[Squarespace](/ja/articles/squarespace)は、テンプレートを選んでドラッグ&ドロップで直すだけでサイトを公開できるサイトビルダーとして、並べて比べられることが多い。Wixは2006年に創業してテルアビブに本社を置き、予約や決済までを積み上げた「何でもできる」作りで、Squarespaceは2003年に大学の寮で生まれ、デザインの出来で選ばれてきた。2本の解剖記事を重ねると、2026年の2社の違いは機能の数ではなく、AIの時代にどこで稼ぐかに出ている。
 
-この記事は、両社の公式の料金ページ、ヘルプセンター、決算資料、ニュースルーム、エンジニアリングブログ、Google Cloudの導入事例を2026年10月7日に読み直してまとめた。当サイトは両方で同じサイトを作って使いやすさや表示の速さを測ってはおらず、デザインの好みや体感の優劣は扱わない。
+この記事は、両社の公式の料金ページ、ヘルプセンター、決算資料、ニュースルーム、エンジニアリングブログ、Google Cloudの導入事例を2026年10月7日に読んで書き、料金、手数料、AIクレジット、紹介の条件は12月22日に確かめ直した。当サイトは両方で同じサイトを作って使いやすさや表示の速さを測ってはおらず、デザインの好みや体感の優劣は扱わない。
 
 ## 規模：決算を出す会社と、出さなくなった会社
 
 Wixはナスダック上場で、四半期ごとに決算を出す。Squarespaceは2024年に非上場になり、業績の数字を公開の決算資料から追えなくなった。
 
 :::fact
-Wixの2026年8月4日の決算発表によれば、2026年4〜6月期の売上は5億6,310万ドル（前年同期比+15%）、期末のARRは19億6,300万ドル（同+15%）で、株主向けの資料によれば登録ユーザーは約3億1,700万人、従業員は6月上旬の組織の再編を経て4,371人だった。投資会社Permiraの発表（2024-10-17）によれば、Squarespaceは同社のファンドが総額約72億ドルの全額現金で買収を終え、ニューヨーク証券取引所の上場を外れた。Squarespaceの会社紹介ページは社員を1,760人超、開設以来作られたWebサイトを数百万とし、Google Cloudの導入事例は、200を超える国と地域の数百万の顧客に使われていると書く。
+Wixの2026年8月4日の決算発表によれば、2026年4〜6月期の売上は5億6,310万ドル（前年同期比+15%）、期末のARRは19億6,300万ドル（同+15%）で、株主向けの資料によれば登録ユーザーは約3億1,700万人、従業員は6月上旬の組織の再編を経て4,371人だった。投資会社Permiraの発表（2024-10-17）によれば、Squarespaceは同社のファンドが総額約72億ドルの全額現金で買収を終え、ニューヨーク証券取引所の上場を外れた。Squarespaceの会社紹介ページは（10月7日の確認時点で）社員を1,760人超、開設以来作られたWebサイトを数百万とし、Google Cloudの導入事例は、200を超える国と地域の数百万の顧客に使われていると書く。
 :::
 
 :::fact
-次の四半期について、2026年11月10日の第3四半期決算の発表（公式プレスルーム）によれば、2026年7〜9月期の売上は5億7,000万ドル（前年同期比+13%）、ブッキングは5億7,300万ドル（同+11%）で、Base44のARRは2億5,000万ドル近くに達した。同じ発表で、共同創業者で社長のNir Zohar氏が、創業者のAvishai Abrahami氏と並ぶ共同CEOに就いた。Self Employed（同日）によれば、期末の従業員は4,121人だった。
+次の四半期について、2026年11月10日の第3四半期決算の発表（公式プレスルーム）によれば、2026年7〜9月期の売上は5億7,000万ドル（前年同期比+13%）、ブッキングは5億7,300万ドル（同+11%）で、Base44のARRは2億5,000万ドル近くに達した。同じ発表で、共同創業者で社長のNir Zohar氏が、創業者のAvishai Abrahami氏と並ぶ共同CEOに就いた。Self Employed（同日）によれば、期末の従業員は4,121人だった。Squarespaceも11月2日に、世界の従業員の約19%にあたる約300人を減らすと明らかにした（TechCrunch）。
 :::
 
 | 項目 | Wix | Squarespace |
@@ -98,7 +107,7 @@ Wixの2026年8月4日の決算発表によれば、2026年4〜6月期の売上�
 | 資本 | ナスダック上場（WIX） | 2024年10月にPermiraが約72億ドルで買収、非上場 |
 | 公表している規模 | 2026年4〜6月期の売上5億6,310万ドル、ARR19億6,300万ドル | 業績の開示なし、開設以来数百万のサイト |
 | 利用者 | 登録ユーザー約3億1,700万人 | 200超の国と地域の数百万の顧客 |
-| 社員 | 4,371人（2026年6月末） | 1,760人超 |
+| 社員 | 4,371人（2026年6月末）、4,121人（同9月末） | 1,760人超（2026年11月に約300人の削減を発表） |
 
 :::pull
 Wixは無料で入口を広げ、AIでアプリまで作らせる。Squarespaceは無料の入口を持たず、ドメインとお金の流れで客を深く囲う。
@@ -109,7 +118,7 @@ Wixは無料で入口を広げ、AIでアプリまで作らせる。Squarespace�
 どちらも有料プランは4段階だが、入口の作り方が違う。
 
 :::fact
-Wixの料金ページ（2026-10-07確認）は、無料でサイトを作り、準備ができたらプランを選べると書き、クレジットカードの要らない無料プランと、Light・Core・Business・Business Eliteの4つの有料プランを並べる。価格と通貨は地域で変わり、表示は年払いの価格で、すべてのプランに14日間の返金保証が付く。当サイトの閲覧環境では、表示価格が年払いの初回の期間に限るオファーと注記されていたため、この記事ではWixの金額を並べない。Squarespaceの料金ページ（同日確認・日本からの表示）は、ベーシックが年払いで月額換算1,180円、コアが2,080円、アドバンスが3,040円で、無料プランはなく、すべてのサイトがクレジットカードなしの14日間の無料トライアルから始まる。ヘルプセンターによれば、Squarespaceの現行のプランはベーシック・コア・プラス・アドバンスの4つで、オンラインストアの取引手数料はベーシックだけ2%、デジタル商品の取引手数料はベーシック7%からアドバンス0%まで、上のプランほど下がる。
+Wixの料金ページ（2026-12-22確認）は、無料でサイトを作り、準備ができたらプランを選べると書き、クレジットカードの要らない無料プランと、Light・Core・Business・Business Eliteの4つの有料プランを並べる。価格と通貨は地域で変わり、表示は年払いの価格で、すべてのプランに14日間の返金保証が付く。当サイトの閲覧環境では、表示価格が年払いの初回の期間に限るオファーと注記されていたため、この記事ではWixの金額を並べない。Squarespaceの料金ページ（2026-10-07確認・日本からの表示）は、ベーシックが年払いで月額換算1,180円、コアが2,080円、アドバンスが3,040円で、無料プランはなく、すべてのサイトがクレジットカードなしの14日間の無料トライアルから始まる。ヘルプセンターによれば、Squarespaceの現行のプランはベーシック・コア・プラス・アドバンスの4つで、オンラインストアの取引手数料はベーシックだけ2%、デジタル商品の取引手数料はベーシック7%からアドバンス0%まで、上のプランほど下がる。
 :::
 
 | 項目 | Wix | Squarespace |
@@ -119,6 +128,10 @@ Wixの料金ページ（2026-10-07確認）は、無料でサイトを作り、�
 | 有料プラン | Light・Core・Business・Business Elite | ベーシック・コア・プラス・アドバンス |
 | 価格の決まり方 | 地域で価格と通貨が変わる、年払いの価格を表示 | 請求先の国ごと（日本からは円建て） |
 | 売上にかかる手数料 | 料金ページに取引手数料の記載なし | ベーシックのストア2%、デジタル商品7〜0% |
+
+:::fact
+Squarespaceは2026年7月に値上げをしている。PetaPixel（2026-07-17）によれば、米国の年払いの月額は、ベーシックが16ドルから19ドル、コアが23ドルから29ドル、プラスが39ドルから49ドルになり、アドバンスは99ドルのままだった。12月22日に見た米国の料金ページも、この値上げ後の額を示す。既存の契約者にもメールで案内が届いたが、DIY Photography（2026-07-24）によれば、その一部について同社は「一部のプランの価格を誤って適用した」と訂正し、低い額を送り直した。
+:::
 
 :::guess
 Wixは無料プランで登録ユーザーの数を広げ、その中から有料に変わる人を増やす形で、3億を超える登録ユーザーという規模はこの入口の広さとみられる。Squarespaceは無料の入口を持たず、14日間で払うかどうかを決めてもらう形で、最初から事業に使う人に絞っているとみられる。前者は「まず作ってもらう」値付け、後者は「払う人だけを相手にする」値付けと読める。
