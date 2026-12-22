@@ -1,3 +1,9 @@
+"use client";
+
+// A client component only for its size: the RSC payload then carries { theme, label } instead of
+// repeating the whole SVG that is already in the HTML (about 2 KB per card on the listing pages).
+// It has no state or effects, and the SVG is still rendered into the HTML at build time.
+//
 // Deterministic "anatomical specimen plate"-style SVG art generated from a heroTheme key.
 // No external images (zero copyright risk, keeps CSP `img-src 'self' data:`, light LCP).
 // Colors reference CSS variables, so it follows light/dark automatically.
@@ -83,8 +89,8 @@ export function HeroArt({
 
   // Every line of a group shares its stroke, so each group is one <path> of M/L segments
   // instead of many <line> elements, with coordinates rounded to whole viewBox units.
-  // The listing pages inline one of these per article, and the RSC payload repeats it,
-  // so the markup size goes straight into the HTML size (Lighthouse FCP/LCP on mobile).
+  // The listing pages inline one of these per article, so the markup size goes straight into
+  // the HTML size (Lighthouse FCP/LCP on mobile).
   const grid = segments([
     ...gridLines.map((x): Segment => [x, 0, x, VIEW_H]),
     [0, baseline, VIEW_W, baseline],

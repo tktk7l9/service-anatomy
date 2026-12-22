@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/json-ld";
+import { TechIndexList } from "@/components/tech-index-list";
 import { allTech } from "@/engine/articles";
 import { languageAlternates } from "@/engine/seo/alternates";
 import { buildBreadcrumbList, buildItemList } from "@/engine/seo/jsonld";
@@ -38,11 +38,12 @@ export default async function TechIndexPage({
   const dict = await getDictionary(locale);
   const tech = allTech();
 
+  // Only tech that several articles share: most of the 1,100+ entries lead to a single article,
+  // and listing them all made this JSON 128 KB of the HTML. The list below links every entry.
   const itemList = buildItemList(
-    tech.map((entry) => ({
-      name: entry.name,
-      url: `${BASE_URL}/${locale}/tech/${entry.slug}`,
-    })),
+    tech
+      .filter((entry) => entry.count > 1)
+      .map((entry) => ({ url: `${BASE_URL}/${locale}/tech/${entry.slug}` })),
   );
   const breadcrumbs = buildBreadcrumbList([
     { name: dict.nav.home, url: `${BASE_URL}/${locale}` },
@@ -58,16 +59,10 @@ export default async function TechIndexPage({
         <h1>{dict.tech.indexTitle}</h1>
         <p className="count">{dict.tech.indexLead}</p>
       </header>
-      <ul className="tag-list tech-index">
-        {tech.map((entry) => (
-          <li key={entry.slug}>
-            <Link href={`/${locale}/tech/${entry.slug}`}>
-              {entry.name}
-              <span className="tech-count">{entry.count}</span>
-            </Link>
-          </li>
-        ))}
-      </ul>
+      <TechIndexList
+        locale={locale}
+        rows={tech.map(({ slug, name, count }) => [slug, name, count] as const)}
+      />
     </>
   );
 }

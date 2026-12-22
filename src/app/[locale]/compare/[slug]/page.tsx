@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { IntentLink } from "@/components/intent-link";
 import { notFound } from "next/navigation";
 import { AffiliateNotice } from "@/components/affiliate-notice";
 import { ComparisonAffiliates } from "@/components/comparison-affiliates";
@@ -92,8 +92,8 @@ export default async function ComparePage({
   ]);
 
   const itemList = buildItemList([
-    { name: articleA[locale].frontmatter.title, url: `${BASE_URL}/${locale}/articles/${articleA.slug}` },
-    { name: articleB[locale].frontmatter.title, url: `${BASE_URL}/${locale}/articles/${articleB.slug}` },
+    { url: `${BASE_URL}/${locale}/articles/${articleA.slug}` },
+    { url: `${BASE_URL}/${locale}/articles/${articleB.slug}` },
   ]);
   const breadcrumbs = buildBreadcrumbList([
     { name: dict.nav.home, url: `${BASE_URL}/${locale}` },
@@ -108,7 +108,7 @@ export default async function ComparePage({
 
       <header className="article-header">
         <p className="kicker">
-          <Link href={`/${locale}/compare`}>{dict.compare.indexTitle}</Link>
+          <IntentLink href={`/${locale}/compare`}>{dict.compare.indexTitle}</IntentLink>
           <time dateTime={frontmatter.publishedAt}>{formatDate(frontmatter.publishedAt, locale)}</time>
         </p>
         <h1>{frontmatter.title}</h1>
@@ -119,14 +119,14 @@ export default async function ComparePage({
             <time dateTime={frontmatter.lastVerified}>{formatDate(frontmatter.lastVerified, locale)}</time>
           </span>
           <span>
-            <Link href={`/${locale}/articles/${articleA.slug}`}>
+            <IntentLink href={`/${locale}/articles/${articleA.slug}`}>
               {serviceA} — {dict.compare.readArticle} ↗
-            </Link>
+            </IntentLink>
           </span>
           <span>
-            <Link href={`/${locale}/articles/${articleB.slug}`}>
+            <IntentLink href={`/${locale}/articles/${articleB.slug}`}>
               {serviceB} — {dict.compare.readArticle} ↗
-            </Link>
+            </IntentLink>
           </span>
         </div>
         {affiliates.length > 0 && <AffiliateNotice locale={locale} dict={dict} />}

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { IntentLink } from "@/components/intent-link";
 import { notFound } from "next/navigation";
 import { DISCLOSURE_PATH } from "@/engine/articles/disclosure";
 import { languageAlternates } from "@/engine/seo/alternates";
@@ -53,7 +53,7 @@ export default async function AboutPage({
       <h2>{dict.about.disclaimerTitle}</h2>
       <p>{dict.about.disclaimerBody}</p>
       <p>
-        <Link href={`/${rawLocale}${DISCLOSURE_PATH}`}>{dict.about.disclosureLink}</Link>
+        <IntentLink href={`/${rawLocale}${DISCLOSURE_PATH}`}>{dict.about.disclosureLink}</IntentLink>
       </p>
     </div>
   );

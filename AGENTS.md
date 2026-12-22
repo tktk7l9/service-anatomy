@@ -135,12 +135,21 @@ tech editorial (magazine-style) design.
   Since 2026-10-06 the beacon is appended after hydration (`src/components/analytics.tsx`)
   instead of a `<script src>` in the HTML, which keeps it out of the first paint and out of
   the markup Observatory's SRI test reads. Do not move it back into the layout.
-- **Performance (Lighthouse mobile).** The listing pages inline one `HeroArt` SVG per article and
-  the RSC payload repeats it, so its markup size is the page's HTML size (on 2026-10-06 `/ja` was
+- **Performance (Lighthouse mobile).** The listing pages inline one `HeroArt` SVG per article, so
+  its markup size goes straight into the page's HTML size (on 2026-10-06 `/ja` was
   1.1MB raw; rounding coordinates and merging lines into paths cut it to 0.68MB and perf 87→95).
   Keep the art compact (components.test.tsx checks it). `public/_headers` gives `/_next/static/*`
   an immutable cache: Workers Assets serve those files before the Worker, so next.config headers
   never reach them.
+  **Internal links use `IntentLink`** (`src/components/intent-link.tsx`), never `next/link` (ESLint
+  rejects it): it prefetches on hover, touch or focus. Prefetching every link on screen sent 224
+  requests from a scrolled `/ja/articles` and 344 from `/ja/tech`, each one running the Worker.
+  **The RSC payload repeats whatever server components render**, so keep it small: `HeroArt` and
+  `TechIndexList` are client components only so that the payload carries their short props instead
+  of their markup, client components get the few labels they need and never the whole `dict`, and
+  `buildItemList` entries carry only position and url (what Google asks of a summary page).
+  Inter Tight is self-hosted (`src/app/fonts/`, latin plus macron vowels, weights 400-700; built by
+  acro-finder's `scripts/build-fonts.py`). A character outside it falls back to the system font.
   `/` renders the default-locale home itself (`src/app/page.tsx`, canonical `/ja`) instead of
   redirecting: the redirect cost ~0.8s of simulated time and kept `/` (the URL the portal measures)
   below 90. Do not turn it back into `redirect()`.

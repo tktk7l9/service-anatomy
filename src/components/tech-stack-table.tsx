@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { IntentLink } from "./intent-link";
 import type { ReactNode } from "react";
 import type { TechStackEntry } from "@/engine/articles/schema";
 import { techRefs } from "@/engine/articles/tech";
@@ -23,9 +23,9 @@ function linkifyTechName(name: string, locale: Locale): ReactNode[] {
       nodes.push(rest.slice(0, at));
     }
     nodes.push(
-      <Link key={key++} href={`/${locale}/tech/${ref.slug}`}>
+      <IntentLink key={key++} href={`/${locale}/tech/${ref.slug}`}>
         {ref.name}
-      </Link>,
+      </IntentLink>,
     );
     rest = rest.slice(at + ref.name.length);
   }

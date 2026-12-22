@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { IntentLink } from "./intent-link";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { LocaleSwitcher } from "./locale-switcher";
@@ -24,19 +24,19 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   return (
     <header className="site-header">
       <div className="container">
-        <Link href={`/${locale}`} className="brand">
+        <IntentLink href={`/${locale}`} className="brand">
           <BrandMark />
           <span>{dict.meta.siteName}</span>
-        </Link>
+        </IntentLink>
         <nav className="site-nav" aria-label="Site">
-          <Link href={`/${locale}/articles`}>{dict.nav.home}</Link>
-          <Link href={`/${locale}/tech`}>{dict.nav.tech}</Link>
-          <Link href={`/${locale}/compare`}>{dict.nav.compare}</Link>
-          <Link href={`/${locale}/about`}>{dict.nav.about}</Link>
+          <IntentLink href={`/${locale}/articles`}>{dict.nav.home}</IntentLink>
+          <IntentLink href={`/${locale}/tech`}>{dict.nav.tech}</IntentLink>
+          <IntentLink href={`/${locale}/compare`}>{dict.nav.compare}</IntentLink>
+          <IntentLink href={`/${locale}/about`}>{dict.nav.about}</IntentLink>
           <a href={`/${locale}/rss.xml`}>{dict.nav.rss}</a>
           <LocaleSwitcher locale={locale} label={dict.nav.switchLocale} />
         </nav>
-        <MobileNav locale={locale} dict={dict} />
+        <MobileNav locale={locale} labels={dict.nav} />
       </div>
     </header>
   );
