@@ -1,6 +1,6 @@
 ---
 title: "Jira vs Linear — An Issue Tracker That Grew for 24 Years on the Freedom to Mirror Any Process, and One That Sells Speed by Imposing a Method; Both Have Started Layering AI Usage on Top of Seat Prices"
-description: "A comparison of two choices for issue tracking, Jira and Linear, using only their official pricing pages, documentation, earnings materials, shareholder letter, official blogs and GitHub as of October 7, 2026. Jira launched in 2002; Atlassian's revenue for the fiscal year ended June 2026 was $6.572 billion with more than 350,000 customers, and its self-managed Data Center edition becomes read-only in March 2029. Linear has more than 40,000 paying companies, passed $100 million in ARR, and in August 2026 bought back employee shares at a $2.5 billion valuation. Jira's free plan covers up to 10 users, while Linear's covers unlimited members and up to 250 issues. For AI, Jira gives paid users 25 to 150 Rovo credits a month and charges $0.01 per credit beyond that, while Linear charges actual costs from a prepaid balance only for features that write code or run recurring jobs. The article lines up scale, pricing, AI billing, entry points for agents, self-managed options and how data is stored under the same headings."
+description: "A comparison of two choices for issue tracking, Jira and Linear, based on their official pricing pages, documentation, earnings materials, shareholder letter, official blogs and GitHub as of October 7, 2026. Jira launched in 2002; Atlassian's revenue for the fiscal year ended June 2026 was $6.572 billion with more than 350,000 customers, and its self-managed Data Center edition becomes read-only in March 2029. Linear has more than 40,000 paying companies, passed $100 million in ARR, and in August 2026 bought back employee shares at a $2.5 billion valuation. Jira's free plan covers up to 10 users, while Linear's covers unlimited members and up to 250 issues. For AI, Jira gives paid users 25 to 150 Rovo credits a month and charges $0.01 per credit beyond that, while Linear charges actual costs from a prepaid balance only for features that write code or run recurring jobs. The article lines up scale, pricing, AI billing, entry points for agents, self-managed options and how data is stored under the same headings."
 lead: "This site's dissection of Linear opens with the line that people open Jira or Asana with an unconscious habit of waiting a beat. Linear was born as a tool that does not make you wait, and Jira is the name that comes up on the side that did. In 2026 the two face the same problem: how to hold on to prices set by the number of users as agents, rather than people, increasingly file the issues. Reading both companies' official information on the same day, this article dissects the differences in scale, pricing, AI billing and how they store data."
 slugA: "jira"
 slugB: "linear"
@@ -59,11 +59,17 @@ sources:
   - label: "TechHelp Canada: Atlassian Raises Jira and Confluence Cloud Prices Oct. 13 (prices before and after)"
     url: "https://techhelp.ca/atlassian-jira-confluence-cloud-prices-oct-13/"
     accessedAt: "2026-12-22"
+  - label: "BleepingComputer: Atlassian warns of critical file access flaw in Jira, Confluence (2026-10-06)"
+    url: "https://www.bleepingcomputer.com/news/security/atlassian-warns-of-critical-file-access-flaw-in-jira-confluence/"
+    accessedAt: "2026-12-22"
+  - label: "Linear blog: Post mortem on Linear security incident on March 24th, 2026"
+    url: "https://linear.app/now/linear-incident-on-mar-24th-2026"
+    accessedAt: "2026-12-22"
 ---
 
 [Jira](/en/articles/jira) and [Linear](/en/articles/linear) are often mentioned side by side as tools for software teams to track issues. Jira launched in 2002 and spread on the flexibility to mirror any organization's process. Linear writes to a local database first and syncs afterwards, and has sold the speed of an action that is finished the moment you click. Putting the two dissections side by side, the difference lies not in the number of features but in what each adapts to the customer and what each asks the customer to adapt to.
 
-This article is based on the two companies' official pricing pages, documentation, earnings materials, official blogs and GitHub, re-read on October 7, 2026. This site has not loaded the same project into both and timed them, so it does not judge which feels faster.
+This article is based on the two companies' official pricing pages, documentation, earnings materials, official blogs and GitHub, re-read on October 7, 2026. Only the section on the incidents of 2026 was added later, on December 22, and also uses press coverage. This site has not loaded the same project into both and timed them, so it does not judge which feels faster.
 
 ## Scale: a company with $6.57 billion in revenue and one past $100 million in ARR
 
@@ -142,6 +148,16 @@ Both companies appear to assume an era in which agents create and work through i
 
 :::fact
 According to Atlassian's official notice (checked 2026-10-07), Jira Data Center stopped selling to new customers on March 30, 2026, existing customers can buy new subscriptions and expansions until March 30, 2028, and it becomes read-only on March 28, 2029, with extended maintenance offered by exception. The same page says 99% of Atlassian's customers are in the cloud or on a path there. Linear's pricing page (checked the same day) lists no option to run Linear on your own servers.
+:::
+
+## Incidents in 2026: Jira's Data Center edition, Linear's sync
+
+:::fact
+In October 2026, a critical vulnerability (CVE-2026-21589) that lets someone who is not signed in read certain files was found in Atlassian's self-managed products, including the Data Center edition of Jira. According to BleepingComputer, Atlassian had already patched the cloud versions, so cloud customers need to take no action. At Linear, according to its official post-mortem, a bug in a change meant to improve speed left issues and comments from private teams open for about an hour on March 24, 2026 to members and guests of the same workspace who did not belong to those teams. Nothing left a workspace, and no evidence of abuse was found.
+:::
+
+:::guess
+With Jira, what to prepare is how fast one can update an edition one runs oneself; those already in the cloud had nothing to do this time. With Linear everyone is on the same cloud, so there is little for users to prepare beyond not relying on private-team settings alone for information that must not be seen.
 :::
 
 ## The tech overlap: PostgreSQL and React

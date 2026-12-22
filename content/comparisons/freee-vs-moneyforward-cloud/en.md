@@ -74,6 +74,15 @@ sources:
   - label: "Logmi Finance: Money Forward results briefing for Q3 FY2026/11 (Japanese)"
     url: "https://finance.logmi.jp/articles/385932"
     accessedAt: "2026-12-22"
+  - label: "freee: possible leak of freee Mastercard customer information through the email delivery service used by the card issuer Life Card (2026-10-29, in Japanese)"
+    url: "https://corp.freee.co.jp/news/20261029freee_announcement.html"
+    accessedAt: "2026-12-22"
+  - label: "Money Forward: leak of personal information through unauthorized access to the outside service KARTE (2026-11-20, updated 11-30, in Japanese)"
+    url: "https://corp.moneyforward.com/news/info/corp/20261120-mf-press-1/"
+    accessedAt: "2026-12-22"
+  - label: "Money Forward: possible leak through a vendor of Notion (2026-11-19, in Japanese)"
+    url: "https://corp.moneyforward.com/news/info/corp/20261119-mf-press-2/"
+    accessedAt: "2026-12-22"
 ---
 
 [freee](/en/articles/freee) and [Money Forward Cloud](/en/articles/moneyforward-cloud) are two products that Japanese sole proprietors often weigh against each other when they want to do their annual income tax return (kakutei shinkoku, filed every February to March) in the cloud. This comparison is written for someone who has not signed up yet: it lays out what each company's official pages say, item by item. Prices were checked on the official pages on December 22, 2026, and the other items on October 1 unless noted; none of it is a hands-on impression. Prices and features change, so check the official pages again before you sign up.
@@ -195,6 +204,14 @@ On Money Forward, email and chat support come with every plan, and phone support
 :::
 
 On operation from AI tools, as covered in [the freee dissection](/en/articles/freee), freee also publishes an official MCP server. That point is common to both.
+
+### The leaks announced in autumn 2026 — both outside the core services
+
+:::fact
+On October 29, 2026, freee announced that some information on users of its affiliated card, the freee Mastercard, may have leaked through unauthorized access to the email delivery service used by the card's issuer, Life Card. No leak from systems or services run by freee has been confirmed. Money Forward announced leaks or possible leaks through unauthorized access to a vendor behind Notion AI, which it uses internally, on November 19, and to KARTE, a tool for interacting with visitors on websites, on November 20. Both announcements say there was no unauthorized access to the services themselves, such as Money Forward Cloud, and that passwords, credit cards and bank account details are not included.
+:::
+
+For either service, these are not announcements that the accounting data itself leaked. When an email claiming to come from one of the companies arrives after such news, it is safer to open the official site directly than to follow its link.
 
 ## The blue-return deduction from the 2027 tax year: a setting to check before the first entry
 

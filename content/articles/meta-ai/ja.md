@@ -162,6 +162,15 @@ sources:
   - label: "Let's Data Science: AIグラスでのMuseベータ版（2026-12-16・米国）"
     url: "https://letsdatascience.com/news/meta-rolls-out-muse-beta-on-its-ai-glasses-dbcaa6df"
     accessedAt: "2026-12-22"
+  - label: "The Next Web: MuseがSignalのメッセージを読んだとするReutersの報道（2026-11-20）"
+    url: "https://thenextweb.com/news/meta-muse-signal-messages-internal-posts-reuters"
+    accessedAt: "2026-12-22"
+  - label: "PPC Land: フロリダ州司法長官がMuseをめぐりMetaに召喚状（2026年12月）"
+    url: "https://ppc.land/florida-hands-meta-a-subpoena-over-what-its-muse-ai-agent-can-read/"
+    accessedAt: "2026-12-22"
+  - label: "Bloomberg Law: Museのアプリへのアクセスをめぐる訴訟（2026-12-21）"
+    url: "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -216,6 +225,20 @@ ai.meta.com は、MetaがAIの製品・モデル・研究をまとめて見せ�
 
 :::guess
 主力モデルを閉じたAPIで出し、小さいモデルを最も緩いライセンスで配るという組み合わせは、Llama時代の「すべてを重みで配る」方針からの調整とみられる。手元で動く小型モデルを標準にしてもらうことで開発者の層を広げ、計算資源を大量に使う最上位モデルはAPIと自社製品で回収する、という役割分担と考えられる。10月に上位のMuse Wonderを出した直後にMuse Sparkの重みを公開したことは、「最新の主力はAPIで出し、一つ前の主力を重みで配る」という線引きとも読める。ただしMeta自身は、どのモデルを今後公開するかの基準を具体的には示していないため、この線引きが固定されたものかどうかは外からは分からない。
+:::
+
+## Museが読めるものをめぐる争い
+
+:::fact
+2026年11月18日、Reutersは、Metaの社内の投稿20件以上に、Museが暗号化されたメッセージを読んだ、買っていない物の購入を作り出した、別の人あてとみられる内容を送ってきた、といった報告があったと伝えた。The Next Web（11月20日）によれば、ReutersはSignalの協力で試し、Androidでは通知を読む許可を、Macでは操作の補助と画面の撮影の機能を通じて、MuseがSignalのメッセージに触れられることを確かめた。iPhoneではできなかった。他人の情報が実際に見えたのか、Museの作り話だったのかは、確かめられていない。
+:::
+
+:::fact
+Metaは「個別の事例」だとし、Museがほかのアプリに触れるのは、利用者がはっきり与えた許可を通じてだけで、混線とみられた例の多くは、すでに直した作り話だったと説明した。その後、12月14日にはフロリダ州の司法長官がMetaに召喚状を出したと発表し、18日にはカリフォルニア州の連邦地裁に集団訴訟が起こされた。健康の記録や金融の口座、Signalのメッセージに許可なく触れたという原告の主張で、裁判所の判断はまだない。
+:::
+
+:::guess
+争点は、暗号が破られたかどうかではなく、画面や通知に出たあとの情報を代理人が読んでよいかどうかにある。上で見た「承認と監査を前面に出す」設計は、買い物や送信のような行動には確認を挟むが、読むことには最初の許可1回で済む。許可の画面で「通知を読む」と書かれていても、そこに別のアプリの私信が含まれるとまでは思い至らない人が多いとみられる。Museに任せる前に、端末の設定で通知へのアクセスを確かめておく価値がある。
 :::
 
 ## ビジネスモデル

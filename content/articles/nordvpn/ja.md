@@ -6,7 +6,7 @@ lead: "NordVPNの更新料金は、製品サイトではなく、アカウント
 category: consumer-app
 tags: [vpn, privacy, security, subscription]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-11-02"
 expires:
   - date: "2026-12-31"
@@ -229,6 +229,12 @@ sources:
   - label: "ESET Ireland: NordVPN reveals breach at datacenter provider（2019-10-23、報道。NordVPNの公式の発表はnordvpn.com上にあり取得できなかった）"
     url: "https://blog.eset.ie/2019/10/23/nordvpn-reveals-breach-at-datacenter-provider/"
     accessedAt: "2026-11-02"
+  - label: "TechRadar: 自動更新をめぐるNordVPNへの新たな訴訟（2026-04-28）"
+    url: "https://www.techradar.com/vpn/vpn-services/nordvpn-hit-with-yet-another-lawsuit-over-difficult-to-cancel-auto-renewal-subscriptions"
+    accessedAt: "2026-12-22"
+  - label: "Settlement Insight: NordVPNへの訴訟の一覧と経過（2026年12月）"
+    url: "https://settlementinsight.com/nordvpn-lawsuit"
+    accessedAt: "2026-12-22"
 ---
 
 NordVPNは、通信を暗号化して接続元のIPアドレスを隠すVPNを核に、悪質なサイトやマルウェアの遮断、データ漏洩の監視などを足したサブスクリプションだ。運営のNord Securityは2012年にリトアニアで始まり、同じ系列にパスワード管理のNordPass、暗号化ストレージのNordLocker、法人向けのNordLayer、eSIMのSailyを持つ。この解剖には1つ、はじめに書いておくべき制約がある。2026年11月2日、当サイトのリクエストは、robots.txtを除いて、`nordvpn.com`のページではCloudflareのチャレンジ（`cf-mitigated: challenge`）で拒否された。当サイトはブラウザを装うなどの回避をしておらず、料金ページ、機能紹介、公式ブログ、アフィリエイトのページを読んでいない。そのため初回の割引価格とプランごとの機能の比較表はこの記事にはない。以下は、取得を許されたNord Accountの法務ページ、ヘルプセンター、Nord Securityのサイト、GitHub、日本のApp Storeから組み立てている。
@@ -308,6 +314,16 @@ NordVPNの技術の見せ方は、独自の新プロトコルで差をつける�
 
 :::guess
 この構成は、最初の1〜2年を割り引き、その後は1年ごとの定価で受け取る、長期前払いのVPNに多い形とみられる。App Storeの12か月の11,800円と、ウェブのBasicの更新額21,960円を見比べると、同じ1年でも購入の経路や時期で差があることがうかがえる。ただし前者が初回のものか、税の扱いがどうかはページに書かれておらず、同じ条件の比較ではない。更新額をアカウント側の法務ページに集めたのは、国ごとの通貨の額を1つの表で管理できる作りとも、購入の画面とは別に法的な説明の場所を用意した作りとも読める。[Surfshark](/ja/articles/surfshark)が閲覧者の位置に応じてスクリプトで描く表を別ページに置くのと比べると、NordVPNの表は国を問わず同じ内容を読める点で確かめやすい。
+:::
+
+### アメリカで争われる自動更新
+
+:::fact
+この更新の仕組みは、アメリカで訴訟になっている。TechRadar（2026-04-28）によれば、2026年4月10日にバージニア州で起こされた集団訴訟は、自動更新の条件と解約の方法が申し込みのときに分かりやすく示されていないとし、1億ドル以上の賠償を求める。更新日の14日前に請求することも争点に挙げる。同様の訴えは2024年から2025年に少なくとも4件あった。Nord側は、条件は購入の時点ではっきり示していて、長期プランの更新の30日前に知らせを送っており、消費者保護の法律に沿っていると説明している。Settlement Insightの集計によれば、ニューヨークの訴訟では4月14日の調停で和解の大枠に合意したと裁判所に報告されたが、2026年12月の時点で条件は公表されていない。
+:::
+
+:::guess
+裁判所が違法と判断したわけではない。ただ、更新料金の表が別のページにあり、しかも初回より高いという、上で見た構成は、争点になりやすい形だとみられる。申し込んだ日に自動更新を切っておくか、更新日の1か月前を予定表に入れておけば、行き違いは避けられる。
 :::
 
 ## ビジネスモデル

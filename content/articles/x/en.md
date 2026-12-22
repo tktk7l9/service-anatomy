@@ -89,6 +89,12 @@ sources:
   - label: "Mado no Mori (in Japanese): The X Subscription announced (2026-10-13; plans, prices and existing subscribers)"
     url: "https://forest.watch.impress.co.jp/docs/news/2147453.html"
     accessedAt: "2026-12-22"
+  - label: "Tech Policy Press: the EU decision behind the €120 million fine on X (2026)"
+    url: "https://www.techpolicy.press/eu-decision-behind-120m-fine-on-musks-x-released-by-us-lawmakers/"
+    accessedAt: "2026-12-22"
+  - label: "Ofcom: update on X and illegal content, and the Grok investigation (2026-10-14)"
+    url: "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ofcom-update-monitoring-xs-response-to-hate-and-terror-content-and-grok-investigation-latest"
+    accessedAt: "2026-12-22"
 ---
 
 For years, the standing complaint about social networks has been "show me the algorithm." Exactly one company answered that directly: X published its entire recommendation algorithm and its fact-checking scoring code on GitHub. The same company disclosed no financials after going private in 2022 — until its parent SpaceX went public in 2026 and ad revenue and paid-subscriber counts became readable in SEC filings. We dissect X — where transparency and opacity twist together — around two pivot points, the 2025 xAI merger and the 2026 move under SpaceX. It's a different answer to the same question — who owns a platform — from the opposite path taken by [Bluesky](/en/articles/bluesky).
@@ -130,6 +136,16 @@ Manhattan (an in-house multi-tenant distributed database) was documented in deta
 
 :::guess
 Our observation found Cloudflare and Envoy headers, suggesting the edge layer has moved partly toward cloud/standardized infrastructure from Twitter's original self-hosted stack. That "The Algorithm" went quiet in September 2025 and a new repository appeared under xAI's organization four months later likely reflects the recommendation system itself being rebuilt on xAI's technical foundation. Community Notes has been maintained throughout, suggesting moderation transparency has been kept across the changes in corporate structure.
+:::
+
+## Regulation from Europe and the UK
+
+:::fact
+In December 2025, the European Commission fined X €120 million under the Digital Services Act. According to Tech Policy Press, there were three grounds: the presentation of the blue checkmark misleads users, researchers are not given enough access to data, and the repository of ads is inadequate. On January 26, 2026, an investigation also began into image generation by Grok inside X (see the [xAI article](/en/articles/xai)). According to an update by the UK's Ofcom (October 14), X committed in May to reviewing reported terror and hate posts suspected of being illegal within an average of 24 hours, and its first quarterly report kept to that. Ofcom says it still has concerns about how effectively such posts are taken down.
+:::
+
+:::guess
+It matters that the paid checkmark was among the grounds for the first fine. The decision to turn a mark of identity into something for sale added a source of income, and in exchange appears to have handed regulators the question of what the mark guarantees.
 :::
 
 ## Business model

@@ -151,6 +151,18 @@ sources:
   - label: "Bloomberg Law: SpaceX Completes $60 Billion Acquisition of AI Startup Cursor（2026-08-14）"
     url: "https://news.bloomberglaw.com/mergers-and-acquisitions/spacex-completes-its-60-billion-cursor-acquisition"
     accessedAt: "2026-10-01"
+  - label: "欧州委員会: GrokとXの推薦システムをデジタルサービス法で調査（2026-01-26）"
+    url: "https://digital-strategy.ec.europa.eu/en/news/commission-investigates-grok-and-xs-recommender-systems-under-digital-services-act"
+    accessedAt: "2026-12-22"
+  - label: "Ofcom: XとGrokの調査の続報（2026-10-14）"
+    url: "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ofcom-update-monitoring-xs-response-to-hate-and-terror-content-and-grok-investigation-latest"
+    accessedAt: "2026-12-22"
+  - label: "ニューメキシコ州司法省: xAIなどへの提訴（2026-12-01）"
+    url: "https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/"
+    accessedAt: "2026-12-22"
+  - label: "Business & Human Rights Centre: Grokをめぐる訴訟をアーカンソーの連邦地裁に集約（2026-12-18）"
+    url: "https://www.business-humanrights.org/en/latest-news/usa-spacexai-faces-consolidated-arkansas-lawsuits-over-grok-chatbots-alleged-sexually-explicit-deepfakes-of-children-and-adults/"
+    accessedAt: "2026-12-22"
 ---
 
 AIの会社は、ふつうモデルを売る。賢いモデルを作り、アプリの月額料金とAPIの従量課金で回収する。xAIも同じ道を歩いてきたが、2026年に公開された上場目論見書を読むと、もう1つの売り物が見えてくる。モデルを育てるために建てたデータセンターの計算資源そのものだ。この記事は、SNSとしての[X](/ja/articles/x)ではなく、Grokを作るAIの会社を扱う。
@@ -218,6 +230,20 @@ grok.comの料金ページ（2026-12-22確認）は、The X Subscriptionとし�
 
 :::guess
 求人の書き方からは、バックエンドをRustに寄せ、学習の基盤にJAXを使い、政府向けにはKubernetesでベアメタルとクラウドをまたぐ構成が読み取れる。ただし求人は「求める経験」を書いたものであり、全社の構成を示す資料ではない。確かなのは、APIの求人が「バックエンドの大半はRust」と明言している点だけだ。APIがOpenAIのSDKからそのまま呼べる形になっているのは、後発として乗り換えの手間を最小にするための選択とみられる。ドキュメントのすべてのページに.mdを付けるとMarkdownで読めること、llms.txtやMCPサーバーを公開していることも、人間の開発者より先にコーディングエージェントに読ませることを意識した設計だと推測される。
+:::
+
+## 画像生成をめぐる調査と訴訟
+
+:::fact
+Grokの画像生成は、2026年の初めから各国の当局の調査を受けている。実在の人の、同意のない性的な画像を作れる状態だったことが理由だ。欧州委員会は1月26日、XがEUでGrokの機能を入れる前にリスクを評価し抑えたかを、デジタルサービス法に基づいて調べ始めた。英国のOfcomは10月14日の続報で、1月に始めたXの調査を、違法な内容への対応に絞って続けているとした。同じ続報によれば、会社の側は、実在の人の露出の多い服装の画像を作ったり見たりできないようにし、英国では単体のGrokでも性的な画像を制限した。どちらも、違反かどうかの結論は出ていない。
+:::
+
+:::fact
+アメリカでは裁判になっている。ニューメキシコ州の司法省は2026年12月1日、xAIとElon Musk氏を州の裁判所に訴え、州の不公正取引防止法の違反などを主張した。また、Business & Human Rights Centreによれば、被害を訴える人たちの12件の訴訟が、12月14日にアーカンソー州西部の連邦地裁に集められた。対策が足りなかったという主張で、さらに8件が加わる可能性がある。裁判所の判断はまだ出ていない。
+:::
+
+:::guess
+GrokがXの中にあることは、広がる速さの源であると同時に、責任の範囲を広げる要素にもなっているとみられる。Ofcomは、X上のGrokは調べられても、単体のGrokでの画像の作成は、法律の及ぶ範囲の隙間のために調べられなかったとしている。画像生成を事業の柱の1つに置く限り、どこで何を作れなくするかという線引きは、モデルの性能と同じくらい製品の形を決めると考えられる。
 :::
 
 ## ビジネスモデル

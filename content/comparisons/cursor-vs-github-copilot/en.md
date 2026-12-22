@@ -1,6 +1,6 @@
 ---
 title: "Cursor vs. GitHub Copilot — When the Same Model Costs the Same, What Do You Choose On? Pricing, Agents and Data Compared from the Official Pages"
-description: "A comparison of Cursor and GitHub Copilot based only on official pages read on November 2, 2026. Cursor moved to the weekly pool of The X Subscription; Copilot moved to monthly credits and usage billing. Claude Opus 5.5 lists at $4 input and $20 output on both. The differences lie in whether other companies' models count toward the plan, whether the cloud agent works outside GitHub, whether data trains models by default, and who the parent company is."
+description: "A comparison of Cursor and GitHub Copilot based on official pages read on November 2, 2026. Cursor moved to the weekly pool of The X Subscription; Copilot moved to monthly credits and usage billing. Claude Opus 5.5 lists at $4 input and $20 output on both. The differences lie in whether other companies' models count toward the plan, whether the cloud agent works outside GitHub, whether data trains models by default, and who the parent company is."
 lead: "Choosing an AI coding tool used to come down to the editor and how smart the model was. Put the official price lists side by side in November 2026 and the picture has changed. Cursor, now under SpaceX, is sold in the same subscription as Grok and X; Copilot, under Microsoft, has moved to token billing. Claude Opus 5.5 costs the same on both. If the same model can be bought at the same price, where does the difference remain? We sort it out across four points: plan allowances, agents, data and parent company."
 slugA: "cursor"
 slugB: "github-copilot"
@@ -106,6 +106,12 @@ sources:
     accessedAt: "2026-12-22"
   - label: "GitHub Changelog: Copilot code review: Max, Adaptive, security scans, and holiday discount (2026-12-15)"
     url: "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
+    accessedAt: "2026-12-22"
+  - label: "Unite.AI: Cursor Traces Breach to Access Key Exposed by Fireworks AI (2026-11-13)"
+    url: "https://www.unite.ai/cursor-traces-breach-to-access-key-exposed-by-fireworks-ai/"
+    accessedAt: "2026-12-22"
+  - label: "The GitHub Blog: Investigating unauthorized access to GitHub's internal repositories (2026-05-20, updated 05-26)"
+    url: "https://blog.github.com/security/investigating-unauthorized-access-to-githubs-internal-repositories/"
     accessedAt: "2026-12-22"
 expires:
   - date: "2026-12-31"
@@ -223,6 +229,16 @@ Cursor's help does not state the default of Privacy Mode for individuals. It als
 
 :::guess
 Both products clearly promise no training for businesses and ask individuals to check a setting. Anyone handling work code on a personal account would be safest confirming Privacy Mode on Cursor, or the training setting on Copilot, right at sign-up. Moving to The X Subscription presumably also brings the Grok products into what you need to check.
+:::
+
+### Unauthorized access at both companies in 2026
+
+:::fact
+According to Unite.AI (2026-11-13), summarizing Cursor's incident report, unauthorized access in October 2026 to Fireworks AI, a vendor that handled inference, led to the copying of coding-agent records, mostly from 2025. Fewer than 0.05% of users not using Privacy Mode were affected. GitHub detected on May 18, 2026 that an employee's device had been compromised through a VS Code extension carrying malicious code. According to its official blog, internal repositories were exfiltrated, but there is no evidence of impact on customer information stored outside them, such as customers' own repositories.
+:::
+
+:::guess
+In Cursor's case, the line in the table above saying data may be stored when Privacy Mode is off appears to have decided who was affected. In GitHub's case, an editor extension was the way in. Whichever one chooses, the training setting and the extensions to install seem worth deciding for oneself.
 :::
 
 ## Which fits which kind of developer

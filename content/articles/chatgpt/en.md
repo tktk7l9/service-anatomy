@@ -101,6 +101,18 @@ sources:
   - label: "24/7 Wall St. (on Yahoo Finance): listing timeline, cash burn, Microsoft stake (2026-12-17)"
     url: "https://finance.yahoo.com/markets/stocks/articles/openai-could-ipo-filing-public-123239219.html"
     accessedAt: "2026-12-22"
+  - label: "PPC Land: publishers on ChatGPT and copyright (December 2026)"
+    url: "https://ppc.land/nyt-and-ziff-davis-say-chatgpt-copied-their-work-48-000-times/"
+    accessedAt: "2026-12-22"
+  - label: "The Desk: Newsweek files a proposed class action against OpenAI (December 2026)"
+    url: "https://thedesk.net/2026/12/newsweek-files-proposed-class-action-lawsuit-openai-chatgpt/"
+    accessedAt: "2026-12-22"
+  - label: "TechCrunch: OpenAI moves to dismiss lawsuits over a school shooting (2026-12-07)"
+    url: "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+    accessedAt: "2026-12-22"
+  - label: "TechCrunch: State AGs say they do not need new laws to rein in frontier AI (2026-12-16)"
+    url: "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+    accessedAt: "2026-12-22"
 ---
 
 ## About the service
@@ -158,6 +170,20 @@ The top model, GPT-6.3 Astra, was released on December 11. According to MacRumor
 
 :::guess
 The top and bottom prices are 80 times apart. The 1.2 billion mostly free users get Luna, the cheapest model, while stronger models go only to those who pay. That gap is probably what makes uncapped free text chat possible. Spreading compute across Microsoft, Oracle, Nvidia, AMD and CoreWeave appears to be a way to avoid being tied to one supplier. Choosing a rival's standard for extensions also reads as a decision to gather developers quickly instead of locking them in.
+:::
+
+## Three kinds of lawsuits at the end of 2026
+
+:::fact
+The first is copyright. Lawsuits by publishers including The New York Times and Ziff Davis are being heard together in the federal court for the Southern District of New York. According to PPC Land, the publishers asked the court on November 25 to rule before trial that ChatGPT infringed their copyrights when it retrieved articles to answer questions. OpenAI argues, among other things, that this is fair use. In December, Newsweek filed a proposed class action in the same court.
+:::
+
+:::fact
+The second is responsibility when a conversation shows signs of danger. According to TechCrunch (2026-12-07), victims of a school shooting in Canada in February 2026 and families of victims are suing, saying OpenAI should have alerted the police beforehand. OpenAI has asked the court to dismiss the suits, arguing that it had no legal duty to report and cannot be held responsible for what users do. The third is how AI is developed. On December 16, four states, Rhode Island, Kentucky, New Mexico and New Hampshire, jointly sued American and Chinese AI companies including OpenAI, Anthropic, Google and Meta, asking among other things that the development and release of high-risk AI stop until it has been independently verified as safe. None of these cases has been decided.
+:::
+
+:::guess
+The three question different places: what went in (articles), what was exchanged (conversations) and how it is made (development). For a company heading for the stock market, which new duties emerge appears to weigh more than any single award of damages. If a duty to watch conversations and report were recognized, it would reach the design itself: how much of the conversations of 1.2 billion weekly users is looked at.
 :::
 
 ## Business model

@@ -1,6 +1,6 @@
 ---
 title: "Cursor と GitHub Copilot の比較 — 同じモデルが同じ値段になった時代に、何で選ぶか。料金・エージェント・データの扱いを公式ページで並べる"
-description: "CursorとGitHub Copilotを、2026年11月2日に読んだ公式ページだけを根拠に比較する。CursorはX Subscriptionの週次の枠に移り、Copilotは月次のクレジットによる従量課金へ移った。Claude Opus 5.5の単価はどちらも入力4ドル・出力20ドルで同じ。違いは、他社モデルがプランの枠に入るか、クラウドエージェントがGitHubの外で動くか、既定でデータが学習に使われるか、そして親会社がどこかに表れる。"
+description: "CursorとGitHub Copilotを、2026年11月2日に読んだ公式ページを根拠に比較する。CursorはX Subscriptionの週次の枠に移り、Copilotは月次のクレジットによる従量課金へ移った。Claude Opus 5.5の単価はどちらも入力4ドル・出力20ドルで同じ。違いは、他社モデルがプランの枠に入るか、クラウドエージェントがGitHubの外で動くか、既定でデータが学習に使われるか、そして親会社がどこかに表れる。"
 lead: "AIコーディングツールを選ぶとき、かつての比較軸はエディタの体験とモデルの賢さだった。2026年11月の公式の料金表を横に置くと、景色は変わっている。CursorはSpaceX傘下でGrokやXと同じ購読に入り、CopilotはMicrosoft傘下でトークン課金へ移った。Claude Opus 5.5の単価は両者で一致する。同じモデルが同じ値段で買えるなら、差はどこに残るのか。プランの枠、エージェント、データ、親会社の4点から整理する。"
 slugA: "cursor"
 slugB: "github-copilot"
@@ -106,6 +106,12 @@ sources:
     accessedAt: "2026-12-22"
   - label: "GitHub Changelog: Copilot code review: Max, Adaptive, security scans, and holiday discount（2026-12-15）"
     url: "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
+    accessedAt: "2026-12-22"
+  - label: "Unite.AI: Cursor Traces Breach to Access Key Exposed by Fireworks AI（2026-11-13）"
+    url: "https://www.unite.ai/cursor-traces-breach-to-access-key-exposed-by-fireworks-ai/"
+    accessedAt: "2026-12-22"
+  - label: "GitHub公式ブログ: GitHubの社内リポジトリへの不正アクセスの調査（2026-05-20公開、05-26更新）"
+    url: "https://blog.github.com/security/investigating-unauthorized-access-to-githubs-internal-repositories/"
     accessedAt: "2026-12-22"
 expires:
   - date: "2026-12-31"
@@ -223,6 +229,16 @@ Cursorのヘルプは個人向けPrivacy Modeの既定を明記していない�
 
 :::guess
 どちらの製品も、法人向けには「学習しない」を明確に打ち出し、個人向けには設定の確認を求める形に揃っている。個人のアカウントで業務のコードを扱う人は、CursorならPrivacy Mode、Copilotなら学習の設定を、契約の最初に確認するのが安全だと考えられる。X Subscriptionに移ると、Grok側の製品との関係も確認の範囲に入ると推測される。
+:::
+
+### 2026年に両社で起きた不正アクセス
+
+:::fact
+Unite.AI（2026-11-13）がCursorの事故報告として伝えたところでは、2026年10月、推論の委託先だったFireworks AIへの不正アクセスから、主に2025年のコーディングエージェントの記録が写し取られた。対象は、プライバシーモードを使っていない利用者の0.05%未満だという。GitHubは2026年5月18日、悪意のあるコードを仕込んだVS Codeの拡張機能によって従業員の端末が侵害されたことを検知した。公式ブログによれば、社内のリポジトリが持ち出されたが、顧客のリポジトリなど、社内のリポジトリの外にある顧客の情報に影響した証拠はない。
+:::
+
+:::guess
+Cursorの件は、上の表の「Privacy Modeがオフなら保存する場合がある」という1行が、実際の被害の有無を分けたとみられる。GitHubの件は、エディタの拡張機能が入口になった。どちらを選んでも、学習の設定と、入れる拡張機能の2つは自分で決めておく価値があると考えられる。
 :::
 
 ## どんな開発者にどちらが合いやすいか

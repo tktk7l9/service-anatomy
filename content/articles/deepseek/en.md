@@ -151,6 +151,9 @@ sources:
   - label: "Fortune: The U.S. federal agency ban on DeepSeek and the response from China (2026-10-20)"
     url: "https://fortune.com/2026/10/20/china-deepseek-us-ban-ai-national-security/"
     accessedAt: "2026-12-22"
+  - label: "TechCrunch: State AGs say they do not need new laws to rein in frontier AI (2026-12-16)"
+    url: "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+    accessedAt: "2026-12-22"
 ---
 
 ## What it is
@@ -221,6 +224,10 @@ On October 20, 2026, an order by the U.S. Department of Homeland Security (DHS) 
 
 :::guess
 The same explanation points out that the order does not define "DeepSeek implementation," so it is unclear whether it covers running the published weights on one's own servers, or models tuned from them. DeepSeek's way of spreading, publishing weights for wide use, had the strength that use can be separated from servers in China. If the order is read as reaching the weights, companies that do business with the government would presumably avoid them no matter where they run.
+:::
+
+:::fact
+On December 16, 2026, DeepSeek also became one of the defendants in a lawsuit filed jointly by four states, Rhode Island, Kentucky, New Mexico and New Hampshire. According to TechCrunch, American companies such as OpenAI and Anthropic stand alongside Chinese ones including Alibaba, Moonshot AI and Z.ai, and the states ask among other things that the development and release of high-risk AI stop until its safety has been independently verified. No court has ruled on it.
 :::
 
 ## Business model

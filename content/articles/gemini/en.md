@@ -89,6 +89,18 @@ sources:
   - label: "Business Insider Japan: price table of eight generative AI services (December 2026, Japanese)"
     url: "https://www.businessinsider.jp/article/2612-how-much-did-major-generative-ai-service-fees/"
     accessedAt: "2026-12-22"
+  - label: "FTC: case record, Google Gemini (December 2026)"
+    url: "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini"
+    accessedAt: "2026-12-22"
+  - label: "Hunton: the proposed FTC settlement with Google over Gemini (2026-12-18)"
+    url: "https://www.hunton.com/privacy-and-cybersecurity-law-blog/ftc-announces-record-childrens-privacy-settlement-over-googles-gemini-ai-chatbot"
+    accessedAt: "2026-12-22"
+  - label: "PPC Land: Gemini student data suit filed days after the FTC settlement (December 2026)"
+    url: "https://ppc.land/google-faces-gemini-student-data-suit-days-after-1bn-ftc-penalty/"
+    accessedAt: "2026-12-22"
+  - label: "CyberInsider: the flaw that exposed Gemini chat titles (December 2026)"
+    url: "https://cyberinsider.com/google-gemini-flaw-exposed-users-private-chat-titles-in-real-time/"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -135,6 +147,20 @@ Google's own facilities have nevertheless fallen short. TechCrunch (2026-06-05),
 The lease shows that designing your own chips does not by itself protect you from running out of compute. Being able to design TPUs still leaves limits on the buildings, the power and the manufacturing slots to deploy them, and Google also sells the same TPUs and data centers to Google Cloud customers. Even Anthropic, which competes with Gemini through [Claude](/en/articles/claude), is a major one. Google's own apps, Search and its cloud customers appear to have ended up competing for the same capacity, with the shortfall rented from outside.
 
 That does not erase the gap with rivals. For [ChatGPT](/en/articles/chatgpt) and Claude, outside compute is the very foundation their models run on. For Google it is an addition until its own facilities catch up, and one it can end with 90 days' notice once 2026 is over. Both are "renting," but what would be left after stopping is presumably very different.
+:::
+
+## Two problems that surfaced in December 2026
+
+:::fact
+On December 16, 2026, the U.S. Federal Trade Commission (FTC) announced a proposed settlement in which Google would pay a $1 billion civil penalty. According to the FTC's case record, it concerns allegations that Google turned on Gemini and AI features in Search by default for children's accounts without clearly notifying parents or getting their consent, and the FTC calls the amount a record. According to Hunton's summary, the proposal would, for five years, bar Google from enabling Gemini on newly created child accounts without consent from a parent or school, and require a version of Search without Gemini chat features for children. A court has yet to approve it, and according to PPC Land, Google did not admit the allegations. A separate lawsuit over students' data was filed the same week.
+:::
+
+:::fact
+On December 19, a flaw that had let outsiders see the titles of Gemini chats was also made public. According to CyberInsider, security researcher Paul Koeck reported it to Google on September 7. In the system that pushes updates to the screen, removing the filter that selects a user delivered the titles and timestamps of other people's chats, even without signing in. The text of the chats was not included, and it is not known how many people were affected. Google marked it fixed on November 19 and paid a reward of $31,337.
+:::
+
+:::guess
+Both problems appear to sit on the underside of the design of being everywhere. Coming already built into Search and school accounts is a strength, since nobody has to go looking for an app, but it also means arriving where people have not decided to use it. That the proposed settlement asks for consent before enabling and for a search without the feature reads as undoing exactly that one point: being on from the start.
 :::
 
 ## Business model

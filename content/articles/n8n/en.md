@@ -120,6 +120,9 @@ sources:
   - label: "n8n Community: Security update — 10 December 2026"
     url: "https://community.n8n.io/t/security-update-10-december-2026/335101"
     accessedAt: "2026-12-22"
+  - label: "n8n Community: update on the security incident affecting the n8n Academy (December 2026)"
+    url: "https://community.n8n.io/t/update-security-incident-affecting-the-n8n-academy/337282"
+    accessedAt: "2026-12-22"
 ---
 
 n8n is a workflow tool for building business automations and AI agents by connecting nodes. It plays in the same market as [Make](/en/articles/make) and [Zapier](/en/articles/zapier), but differs in publishing its source code and letting you run it free on your own server. The "runs free" part gathered 200,000 GitHub stars and 1.7 million monthly active builders; the "we run it for you" part and the "features for large companies" part are the revenue.
@@ -178,6 +181,16 @@ According to GitHub's Security Advisories (retrieved through the API on 2026-10-
 
 :::guess
 The core of the stack appears to be a single TypeScript repository in which the editor (Vue), the execution engine (Express + TypeORM), and the node library (including LangChain) grow together. Pushing the Code node out to task runners and making secure the default in 2.0 appears to correspond to how many of the vulnerabilities published from late 2025 into 2026 cluster around expression evaluation, sandbox escapes, and prototype pollution through node parameters. The surge in the number of advisories in 2026 can be read either as more vulnerabilities or as more attention from researchers combined with a disclosure process that matured. Because a product that can be self-hosted for free is not fixed by a patch release unless users update, both publishing advisories and "secure by default" appear to be responses to the same structural fact. The statement that Starter and Pro run on SQLite suggests a single-tenant arrangement with one instance per customer.
+:::
+
+## A leak at the learning site, outside the product
+
+:::fact
+According to a notice on the official community, n8n took its learning site, the n8n Academy, offline on December 11, 2026 to investigate. The platform is run by an outside provider, and a misconfigured storage setting had let a third party in since October 25. On November 28, usernames, email addresses, basic account details and, for some accounts, hashed passwords were copied, and on December 10 and 11 scam emails were sent from the Academy's email account. n8n replaced keys and passwords, rebuilt the platform, reopened it on December 16 and reported the incident to the data protection authority. The notice gives no number of people affected. It says the Academy is a separate platform that does not hold users' workflows or credentials.
+:::
+
+:::guess
+At a company that has opened up its product's defenses by publishing 196 advisories, the leak came not from the product but from the settings of a learning site left to an outside provider. Even though the passwords were hashed, anyone who used the same one for n8n itself or elsewhere is probably safer changing it.
 :::
 
 ## Business model

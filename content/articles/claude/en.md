@@ -86,6 +86,12 @@ sources:
   - label: "Quartz: market value closes above $2 trillion (2026-12-18)"
     url: "https://qz.com/anthropic-stock-2-trillion-market-cap-121826"
     accessedAt: "2026-12-22"
+  - label: "The Authors Guild: court grants final approval of the Anthropic copyright settlement (July 2026)"
+    url: "https://authorsguild.org/news/court-grants-final-approval-anthropic-copyright-settlement/"
+    accessedAt: "2026-12-22"
+  - label: "TechCrunch: State AGs say they do not need new laws to rein in frontier AI (2026-12-16)"
+    url: "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -125,6 +131,20 @@ Anthropic spreads its compute sourcing across three companies — Amazon, Google
 
 :::guess
 Spreading compute across three major clouds (AWS, Google Cloud, Microsoft Azure) looks like a hedge against the pricing power and supply risk that comes with depending on a single vendor. Where a major rival is reported to be deeply tied to one specific cloud provider, Anthropic appears to separate capital investment from compute supply and draw both from multiple partners at once — diversifying capital and compute independently. Open-sourcing MCP reads as an extension of the same instinct: rather than keeping the protocol that connects agents and tools proprietary, Anthropic released it as an industry standard, positioning Claude not merely as a player operating on top of the standard but as the party that authored it.
+:::
+
+## Lawsuits over the books used for training, and over how AI is developed
+
+:::fact
+In a class action brought by authors, the federal court for the Northern District of California gave final approval on July 20, 2026 to a settlement under which Anthropic pays $1.5 billion. According to the Authors Guild, a writers' organization, payments come to about $3,000 per work, and the settlement covers only the acquisition and copying of works through August 25, 2025. Anthropic must destroy the files it obtained from pirate libraries. Claims over Claude's output are not part of the settlement.
+:::
+
+:::fact
+On December 16, 2026, four states, Rhode Island, Kentucky, New Mexico and New Hampshire, jointly sued American and Chinese AI companies including Anthropic, OpenAI, Google and Meta. Among other things they ask that the development and release of high-risk AI stop until its safety has been independently verified. According to TechCrunch, a spokesperson for Anthropic said the company agrees that strong oversight and independent evaluation should be required by law, but disagrees with the claims in the lawsuit. No court has ruled on it.
+:::
+
+:::guess
+The $1.5 billion equals a little under 5% of the $33.2 billion in revenue for January to September of the same year (this site's calculation). Even if the sum is affordable, the record remains that a company built on "safety" had used files from pirate libraries. What the four states ask is also whether checks for safety can be left to a company's promises, so efforts to verify from outside what stands behind the sign appear set to continue.
 :::
 
 ## Business model

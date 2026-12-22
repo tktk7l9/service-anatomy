@@ -89,6 +89,12 @@ sources:
   - label: "窓の杜: 「The X Subscription」の発表（2026-10-13・プラン・価格・既存契約者の扱い）"
     url: "https://forest.watch.impress.co.jp/docs/news/2147453.html"
     accessedAt: "2026-12-22"
+  - label: "Tech Policy Press: Xへの1億2,000万ユーロの制裁金の決定文（2026年）"
+    url: "https://www.techpolicy.press/eu-decision-behind-120m-fine-on-musks-x-released-by-us-lawmakers/"
+    accessedAt: "2026-12-22"
+  - label: "Ofcom: Xの違法コンテンツへの対応とGrokの調査の続報（2026-10-14）"
+    url: "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ofcom-update-monitoring-xs-response-to-hate-and-terror-content-and-grok-investigation-latest"
+    accessedAt: "2026-12-22"
 ---
 
 「アルゴリズムを見せろ」というSNSへの長年の不満に、正面から応えた会社が1社だけある。Xは自社の推薦アルゴリズムとファクトチェックの採点コードをまるごとGitHubに公開した。その会社は2022年の非公開化から財務を開示してこなかったが、2026年に親会社のSpaceXが上場し、広告売上や有料会員数がSECの書類で読めるようになった——透明性と不透明さがねじれて同居するXを、2025年のxAI合併と2026年のSpaceX傘下入りという転換点を軸に解剖する。分散型SNSで正反対の道を選んだ[Bluesky](/ja/articles/bluesky)とは、同じ問い（プラットフォームは誰のものか）への別の回答だ。
@@ -130,6 +136,16 @@ Manhattan（自社製の多テナント分散データベース）は旧Twitter�
 
 :::guess
 当サイトの観測ではCloudflareとEnvoyのヘッダーが確認でき、エッジ層は旧来のTwitter自社インフラから一部クラウド化・標準化が進んでいるとみられる。旧「The Algorithm」の更新が2025年9月で止まり、4か月後にxAI側の組織で新リポジトリが立ち上がった経緯は、推薦システムそのものがxAIの技術基盤へ載せ替えられたことを反映していると推測される。Community Notesは一貫して更新されており、モデレーションの透明性は経営体制が変わっても維持されているとみられる。
+:::
+
+## 欧州と英国からの規制
+
+:::fact
+2025年12月、欧州委員会はデジタルサービス法に基づき、Xに1億2,000万ユーロの制裁金を科した。Tech Policy Pressによれば、青い認証マークの見せ方が利用者を誤解させること、研究者へのデータの提供が足りないこと、広告の一覧が不十分なことの3点が理由になった。2026年1月26日には、Xの中で使えるGrokの画像生成についても調査が始まった（詳しくは[xAIの記事](/ja/articles/xai)）。英国のOfcomの続報（10月14日）によれば、Xは5月、違法の疑いがあると通報されたテロやヘイトの投稿を平均24時間以内に確かめると約束し、最初の四半期の報告では守られていた。一方でOfcomは、削除がどれだけ効いているかには懸念が残るとしている。
+:::
+
+:::guess
+有料の認証マークが、最初の制裁の理由に入ったことの意味は小さくない。身元の印だったものを売り物に変えた判断は、収入の柱を1つ増やした代わりに、「印が何を保証するのか」という問いを規制当局に渡したとみられる。
 :::
 
 ## ビジネスモデル
