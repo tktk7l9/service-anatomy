@@ -6,8 +6,8 @@ lead: "Publish your entire recommendation algorithm on GitHub — no other socia
 category: media
 tags: [social-media, ai, open-source, moderation, x-corp]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-21"
-lastVerified: "2026-12-21"
+updatedAt: "2026-12-22"
+lastVerified: "2026-12-22"
 serviceUrl: "https://x.com/"
 vendor: "X Corp. (Space Exploration Technologies Corp.)"
 origin: "US"
@@ -37,7 +37,7 @@ techStack:
   - layer: "AI integration"
     name: "Grok (xAI)"
     confidence: confirmed
-    evidence: "SpaceX's Form S-1 (2026-05-20) describes native integration of Grok's models into X and says the Basic, Premium and Premium+ tiers include priority Grok interactions. SpaceXAI's developer documentation (docs.grok.com) shows Grok 4.7 as the latest model (2026-10-02)"
+    evidence: "SpaceX's Form S-1 (2026-05-20) describes native integration of Grok's models into X and says the Basic, Premium and Premium+ tiers include priority Grok interactions. The developer documentation of SpaceXSI (formerly xAI, docs.grok.com) shows Grok 4.7 as the latest text model (2026-12-22)"
     evidenceUrl: "https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm"
   - layer: "Edge / CDN"
     name: "Cloudflare + Envoy"
@@ -74,15 +74,21 @@ sources:
   - label: "App Store (Japan): X in-app purchases (Premium Basic ¥450 / Premium ¥1,270 / Premium Plus ¥8,000)"
     url: "https://apps.apple.com/jp/app/x/id333903271"
     accessedAt: "2026-10-02"
-  - label: "SpaceXAI developer documentation (docs.grok.com): Grok models and pricing"
+  - label: "SpaceXSI developer documentation (docs.grok.com): Grok models and pricing"
     url: "https://docs.grok.com/developers/models"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-22"
   - label: "WebProNews: Premium+ raised to $40/month following Grok 3 launch (2025-02)"
     url: "https://www.webpronews.com/x-raises-premium-subscription-to-40-per-month-on-the-strength-of-grok-3/"
     accessedAt: "2026-10-02"
   - label: "Stock Titan: SpaceX Q3 2026 earnings (summary of results reported 2026-10-20)"
     url: "https://www.stocktitan.net/articles/spacex-q3-2026-earnings-ai-revenue-passes-starlink"
     accessedAt: "2026-12-21"
+  - label: "Grok: Pricing (plans and prices of The X Subscription)"
+    url: "https://grok.com/pricing"
+    accessedAt: "2026-12-22"
+  - label: "Mado no Mori (in Japanese): The X Subscription announced (2026-10-13; plans, prices and existing subscribers)"
+    url: "https://forest.watch.impress.co.jp/docs/news/2147453.html"
+    accessedAt: "2026-12-22"
 ---
 
 For years, the standing complaint about social networks has been "show me the algorithm." Exactly one company answered that directly: X published its entire recommendation algorithm and its fact-checking scoring code on GitHub. The same company disclosed no financials after going private in 2022 — until its parent SpaceX went public in 2026 and ad revenue and paid-subscriber counts became readable in SEC filings. We dissect X — where transparency and opacity twist together — around two pivot points, the 2025 xAI merger and the 2026 move under SpaceX. It's a different answer to the same question — who owns a platform — from the opposite path taken by [Bluesky](/en/articles/bluesky).
@@ -92,7 +98,11 @@ For years, the standing complaint about social networks has been "show me the al
 X is the microblogging social network formerly known as Twitter, renamed in 2023. Elon Musk took it private in October 2022, merged it with his AI company xAI in March 2025, and in February 2026 it became a wholly owned SpaceX subsidiary along with xAI.
 
 :::fact
-Per Musk's own X post (March 28, 2025), xAI acquired X in an all-stock transaction valuing xAI at $80 billion and X at $33 billion (a $45 billion enterprise value less $12 billion in debt). SpaceX's Form S-1 (filed May 20, 2026) states that SpaceX acquired X.AI Holdings Corp. effective February 2, 2026, and describes X Corp. as an indirect subsidiary. SpaceX completed its initial public offering in June 2026 and listed on Nasdaq as "SPCX" (Form 10-Q). According to the S-1, Grok and X combined had approximately 550 million monthly active users as of March 31, 2026, and X Premium and Premium+ had approximately 4.4 million paid subscribers. As of October 2, 2026, the App Store lists in-app purchases of $4/month for Premium Basic, $11/month for Premium and $50/month for Premium Plus in the US, and ¥450, ¥1,270 and ¥8,000 in Japan. Premium+ was reported at the time to have risen to $40/month after the February 2025 launch of Grok 3.
+Per Musk's own X post (March 28, 2025), xAI acquired X in an all-stock transaction valuing xAI at $80 billion and X at $33 billion (a $45 billion enterprise value less $12 billion in debt). SpaceX's Form S-1 (filed May 20, 2026) states that SpaceX acquired X.AI Holdings Corp. effective February 2, 2026, and describes X Corp. as an indirect subsidiary. SpaceX completed its initial public offering in June 2026 and listed on Nasdaq as "SPCX" (Form 10-Q). According to the S-1, Grok and X combined had approximately 550 million monthly active users as of March 31, 2026, and X Premium and Premium+ had approximately 4.4 million paid subscribers. As of October 2, 2026, the App Store listed in-app purchases of $4/month for Premium Basic, $11/month for Premium and $50/month for Premium Plus in the US, and ¥450, ¥1,270 and ¥8,000 in Japan. Ten days later a new set of plans replaced that price list.
+:::
+
+:::fact
+On October 12, 2026, The X Subscription was announced, merging the X Premium, SuperGrok and Cursor subscriptions into one. According to grok.com's pricing page (checked December 22, 2026), Free is $0 a month, Plus $8, Premium $30, Super $100 and Ultra $200. According to Mado no Mori (October 13, 2026), Plus includes the verification checkmark and fewer ads, and Premium includes the benefits of the former X Premium+. X Premium, SuperGrok and Cursor are closed to new subscribers, while existing ones keep their price and features. The company plans to move them to the new plans eventually but has set no date.
 :::
 
 :::pull
@@ -107,7 +117,7 @@ X's UX has two faces: a laboratory for transparency, and a product whose pricing
 
 - **Community Notes is a best-in-class implementation.** Displaying a note only when users from different perspectives agree demonstrates a third path between centralized fact-checking and a free-for-all — and because the scoring algorithm itself is public, it's independently verifiable.
 - **The open-sourced recommendation algorithm has moved to a new repository.** "The Algorithm," published in March 2023, gathered over 70,000 stars and then went quiet in September 2025. In January 2026 the "X For You Feed Algorithm" appeared under xAI's organization, and in August 2026 it added scoring weights and visibility-filtering code. Its README has a "What's not in this repo?" section, so the publisher itself states where the disclosure ends.
-- **Features are split across three paid tiers.** SpaceX's prospectus says the Basic, Premium and Premium+ tiers offer expanded features, ad-reduced experiences and priority Grok interactions. The gap between free and paid is itself designed as the revenue funnel.
+- **X's paid plan has become Grok's paid plan.** At the time of the prospectus, the Basic, Premium and Premium+ tiers offered expanded features, ad-reduced experiences and priority Grok interactions. Since October the checkmark and fewer ads sit on the same price list as the AI usage allowance. For people who barely use the AI, an entry point like the $4 Basic tier is gone, and the cheapest paid plan is $8 a month.
 - **Grok integration spreads from outside the timeline in.** The company says it intends to embed Grok further into discovery, analysis of posts, user support and personalization, and reports that approximately 117 million monthly users used Grok's AI features as of March 31, 2026. The line between a social feed and an AI assistant keeps blurring.
 
 ## Tech stack
@@ -115,7 +125,7 @@ X's UX has two faces: a laboratory for transparency, and a product whose pricing
 ::techstack
 
 :::fact
-Manhattan (an in-house multi-tenant distributed database) was documented in detail on the official engineering blog in the Twitter era (2014), and Finagle (the service-to-service RPC layer) is maintained in an official repository updated as recently as August 2026. The recommendation algorithm was published to GitHub as "The Algorithm" in March 2023, and since January 2026 publication has continued in a separate repository, "x-algorithm" (mostly Rust, Apache-2.0). According to its README, posts are ranked with a transformer model. Community Notes' scoring code is also maintained on an official repository (updates to both confirmed on October 1, 2026). Premium+ has gone from $40/month in February 2025 (as reported at the time) to $50/month on the App Store as of October 2, 2026.
+Manhattan (an in-house multi-tenant distributed database) was documented in detail on the official engineering blog in the Twitter era (2014), and Finagle (the service-to-service RPC layer) is maintained in an official repository updated as recently as August 2026. The recommendation algorithm was published to GitHub as "The Algorithm" in March 2023, and since January 2026 publication has continued in a separate repository, "x-algorithm" (mostly Rust, Apache-2.0). According to its README, posts are ranked with a transformer model. Community Notes' scoring code is also maintained on an official repository (updates to both confirmed on October 1, 2026). Premium+ went from $40/month in February 2025 (as reported at the time) to $50/month on the App Store as of October 2, 2026, and its benefits have since been folded into the new $30 Premium plan.
 :::
 
 :::guess
@@ -124,14 +134,14 @@ Our observation found Cloudflare and Envoy headers, suggesting the edge layer ha
 
 ## Business model
 
-X's revenue is being restructured around three pillars: advertising, subscriptions, and the bundle with Grok. In SpaceX's financial statements, all three sit inside the "AI" segment.
+X's revenue is being restructured around three pillars: advertising, subscriptions, and the bundle with Grok. In SpaceX's financial statements, all three sit inside the "AI" segment (called "Super Intelligence" since the third quarter of 2026).
 
 :::fact
 According to SpaceX's Form S-1, X Corp. entered into a $6.705 billion term loan, a $500 million revolving facility and two $3 billion bridge facilities in 2022, for roughly $13.2 billion of acquisition-era borrowing capacity. The Form 10-Q for the quarter ended June 2026 states that X's term loans were repaid with a SpaceX bridge loan. Advertising revenue was $2.323 billion in 2023, $1.728 billion in 2024 and $1.844 billion in 2025, and $367 million in the April–June 2026 quarter (versus $426 million a year earlier); the company attributes the decline to its transition to a new advertising platform. For the third quarter (July–September), reported on October 20, 2026, advertising revenue in the Super Intelligence segment was $538 million, about 47% more than the previous quarter (per a results summary by Stock Titan); the segment as a whole had revenue of $7.56 billion and operating income of $431 million. X and Grok subscription revenue grew by $365 million in 2025 from the prior year. X's standalone profit and loss is not reported separately.
 :::
 
 :::guess
-Advertising revenue has not returned to its 2023 level, and subscriptions and Grok appear to be filling the gap. The prospectus describes X as a "foundational distribution and data engine for the AI ecosystem," which suggests X's role is shifting from an advertising business in its own right toward a channel for acquiring Grok users and a source of training data. With X's standalone results undisclosed, there are limited means for outsiders to verify how that shift has changed X's own economics.
+Advertising revenue has not returned to its 2023 level, and subscriptions and Grok appear to be filling the gap. The prospectus describes X as a "foundational distribution and data engine for the AI ecosystem," which suggests X's role is shifting from an advertising business in its own right toward a channel for acquiring Grok users and a source of training data. Putting the checkmark on an AI price list, as the October plan merger did, can be read as a move in the same direction. With X's standalone results undisclosed, there are limited means for outsiders to verify how that shift has changed X's own economics.
 :::
 
 Transparency and opacity. X still offers a rare window into its platform's algorithm. Finances that were once invisible have become partly visible through its parent's listing — but as one line inside a giant that bundles space, connectivity and AI. How much X earns and spends as a social network still can't be fully read from outside.
