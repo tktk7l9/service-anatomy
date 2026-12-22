@@ -108,6 +108,20 @@ sources:
   - label: "Mississippi Free Press: Bluesky is back for Mississippi adults (2025-12-10)"
     url: "https://www.mississippifreepress.org/bluesky-is-back-for-mississippi-adults-but-larger-social-giants-still-havent-implemented-required-age-checks/"
     accessedAt: "2026-12-22"
+  - label: "Bluesky on Bluesky: we do not use your content to train generative AI (2024-11-15)"
+    url: "https://bsky.app/profile/bsky.app/post/3layuzbto2c2x"
+    accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: Bluesky (checked 2026-09-10)"
+    url: "https://isittrainingonme.com/app/bluesky/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Posts (for generative AI)"
+      use: none
+  note: "This is a promise made from the official account; the privacy policy does not mention it. It does not bind third parties who collect public posts."
+  sourceUrls:
+    - "https://bsky.app/profile/bsky.app/post/3layuzbto2c2x"
+    - "https://isittrainingonme.com/app/bluesky/"
 ---
 
 As Twitter turned into X, the world was reminded of an unspoken default: a social network belongs to its operator, and users are tenants. Bluesky is the technical rebuttal. It implements the separation of accounts, data, and follow graphs from the operator, not as an ideal but as protocol specification. In 2026 that specification spread beyond the company while the app itself lost momentum.
@@ -127,6 +141,10 @@ Registrations stood at 47,948,492 on December 1, 2026 and passed 48.1 million on
 :::
 
 April 2026 also brought outages from a large DDoS attack. As of April 20 the official blog said the app had been largely stable since the evening of April 16 and that there was no evidence of unauthorized access to private user data.
+
+:::fact
+Bluesky promised early on not to train AI on posts. In a post from its official account on November 15, 2024, it wrote that it does not use people's content to train generative AI and has "no intention of doing so." According to Is It Training on Me? (checked September 10, 2026), the privacy policy says nothing about training. And because the network is open, the promise does not bind third parties who collect public posts from outside.
+:::
 
 :::pull
 Bluesky's product is not "an X alternative app." It is a specification that makes the operator of a social network replaceable — the app is merely the demonstration.

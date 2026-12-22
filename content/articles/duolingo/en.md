@@ -112,6 +112,18 @@ sources:
   - label: "Yahoo Finance: Duolingo sued by its own investors over AI (2026-12-06)"
     url: "https://finance.yahoo.com/markets/stocks/articles/duolingo-sued-own-investors-over-001613535.html"
     accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: Duolingo (checked 2026-12-13)"
+    url: "https://isittrainingonme.com/app/duolingo/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Audio"
+      use: on
+    - name: "Text typed in features such as Video Call"
+      use: always
+  note: "Audio sharing for product improvement can be turned off in the app settings. No setting was found for text. Child users' audio is excluded. Based on a third-party summary; we could not fetch the policy directly."
+  sourceUrls:
+    - "https://isittrainingonme.com/app/duolingo/"
 ---
 
 There are countless language apps, but only Duolingo gets people to the point where *not* opening the app feels wrong. Winning on the design of continuation rather than the quality of teaching materials — that product philosophy has drawn both praise and criticism while bringing more than 60 million people back every single day.
@@ -122,6 +134,10 @@ Duolingo is a language-learning app that is free to start. Lessons are chopped i
 
 :::fact
 Per the official investor-relations release (Q3 2025), daily active users surpassed 50 million, with DAUs up 36% and revenue up 41% year over year. The latest Q3 2026 shareholder letter (November 3, 2026) reports 64.9 million DAUs (up 29% year over year), 153.1 million MAUs (up 13%), and 13.1 million paid subscribers (up 14%). The offering had three tiers: free (with ads), Super Duolingo (ad-free and more), and the top tier Duolingo Max, announced in March 2023 with GPT-4-powered conversation features such as Roleplay. Sales of Max to new users ended in November 2026.
+:::
+
+:::fact
+What you say and write while practising may also train Duolingo's AI. The privacy policy, as quoted by Is It Training on Me? (checked December 13, 2026), says Duolingo may create recordings and transcripts of the text and audio you submit and use them to improve its products, including training its own AI models. You can turn off sharing audio in the app settings, but the site found no setting that covers text typed in features such as Video Call. Child users' speech is not shared for product improvement. We could not fetch the text of the policy directly.
 :::
 
 :::pull

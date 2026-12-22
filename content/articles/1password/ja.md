@@ -139,6 +139,16 @@ sources:
   - label: "BleepingComputer: Side-channel attack could leak 1Password vault data to any site（2026-12-18）"
     url: "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
     accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: 1Password（2026-12-13確認）"
+    url: "https://isittrainingonme.com/app/1password/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "保管庫の中身"
+      use: none
+  note: "会社には復号できない。連絡先や利用の記録、診断のデータは「新しい技術の開発と学習」に使うことがあると、プライバシーポリシーにある。"
+  sourceUrls:
+    - "https://isittrainingonme.com/app/1password/"
 ---
 
 パスワード管理アプリは、全部の鍵を1か所に集める道具だ。便利さと引き換えに、その1か所が破られたら終わる。1Passwordはこの弱点に、「提供元のサーバーが丸ごと盗まれても、金庫は開かない」という設計で答えてきた。そして同じ設計を、開発者のAPIキーや社員の端末、AIエージェントの資格情報を守る商売にまで広げている。
@@ -157,6 +167,10 @@ sources:
 
 :::fact
 2026年10月22日の公式プレスリリースによれば、ARRは5億ドルを超えた。2026会計年度の第3四半期のARRの伸びは前年同期比で約90%、法人顧客は20万社超で、ARRの75%超を法人が占め、Forbes AI 50の85%が使う。グロスの継続率は90%超、フリーキャッシュフローの利益率は2桁としている。開発者とAI向けのセキュリティ機能は法人アカウントの16%で使われ、人ではないID（機械の利用者）の月間アクティブ数は前年同期比で500%増えた。企業向けの金庫が守る資格情報と秘密情報は16億件超。
+:::
+
+:::fact
+保管庫の中身は、会社が読めない以上、AIの学習に使われることもない。Is It Training on Me?（2026年12月13日確認）が引くプライバシーポリシーは、復号にはアカウントのパスワードとSecret Keyが必要で、1Password自身には解読できないと書く。一方、連絡先や利用の記録、診断のデータは、「新しい技術の開発と学習」に使うことがあるとしている。
 :::
 
 :::pull

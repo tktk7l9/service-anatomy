@@ -194,6 +194,18 @@ sources:
   - label: "AgentBeam: Warp Breach — Agent Traces Exposed（BleepingComputerの報道の整理、2026-10-27）"
     url: "https://agentbeam.com/blog/warp-vendor-breach-agent-traces-telemetry-claimed-vs-verified"
     accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: Warp（2026-12-13確認）"
+    url: "https://isittrainingonme.com/app/warp/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "個人向けのプラン"
+      use: on
+    - name: "Business・Enterprise"
+      use: off
+  note: "設定のPrivacyで「Help improve Warp」をオフにすると止められる。"
+  sourceUrls:
+    - "https://isittrainingonme.com/app/warp/"
 ---
 
 ターミナルは、開発者が毎日開くのに、お金を払う習慣がほとんどない道具だ。OSに最初から入っているし、高機能なものもオープンソースで手に入る。Warpは、その「払われない道具」を作るためにベンチャー資金を集めた会社で、だからこそ、何を無料にして何を売るのかを5年のあいだに何度も引き直してきた。その線の動きを追うと、AIの時代に開発者向けの道具がどこで稼ごうとしているのかが見えてくる。
@@ -208,6 +220,10 @@ Wikipediaによれば、Warpは2020年6月にザック・ロイドが創業し�
 
 :::fact
 名乗り方は段階的に変わってきた。2022年の公開時は「21世紀のターミナル」。2025年6月のWarp 2.0で「エージェント型開発環境（Agentic Development Environment）」を名乗り、コード・エージェント・ターミナル・Driveの4つを1つのアプリにまとめた。2026年2月にはクラウドでエージェントを走らせ管理する「Oz」を発表し、同年8月18日には、課題の振り分け・仕様づくり・実装・レビュー・検証をクラウドのエージェントに回す「Warp Factories」をクローズドベータとして発表した。利用者数について、2026年2月のプレスリリースは「70万人を超える開発者」、同年4月の公式ブログは「100万人近いアクティブな開発者」、当サイトが確認したターミナルの製品ページは「80万人超」と書いており、ページによって数字が異なる。
+:::
+
+:::fact
+AIとのやり取りは、初期設定のままだとWarpのモデルの学習にも使われうる。Is It Training on Me?（2026年12月13日確認）が引くプライバシーポリシーは、AI機能を支えるモデルの学習や微調整、性能の改善を、集める目的に挙げている。止めるには、設定のPrivacyで「Help improve Warp」をオフにする。同サイトに対するWarpの回答によれば、BusinessとEnterpriseでは初めから集めない。
 :::
 
 :::pull

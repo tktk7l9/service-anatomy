@@ -189,6 +189,9 @@ sources:
   - label: "GMO Internet: unauthorized access and restart status of Onamae.com Rental Server and ConoHa WING (2026-12-20, Japanese)"
     url: "https://internet.gmo/info/news/6"
     accessedAt: "2026-12-22"
+  - label: "ConoHa WING notice: response to the PHP vulnerabilities (final report, 2026-10-22, in Japanese)"
+    url: "https://www.conoha.jp/wing/news/?ap=2015054909"
+    accessedAt: "2026-12-22"
 ---
 
 When someone in Japan compares rental servers before starting a blog, ConoHa WING comes up next to [Xserver](/en/articles/xserver). It is run by GMO Internet, Inc., a company listed on the Tokyo Stock Exchange Prime market that also runs a domain registrar business and ConoHa VPS. Launched in 2018 under a "fastest in Japan" banner, the service still keeps hourly billing, a rarity among shared servers, while putting the discounted price of its 36-month prepaid "WING Pack" front and center (Basic was ¥659 a month during a campaign as of November 2, 2026, and ¥968 with no campaign running as of December 15). And in 2026 it opened a door for AI agents — through FTPS rather than an API. For now, though, you cannot sign up: when we checked on December 22, 2026, the official site was not accepting new applications.
@@ -263,13 +266,16 @@ Within GMO Internet, the shape of the AI-agent entrance differs by product. Cono
 According to ConoHa's news posts, the company stopped accepting new sign-ups on October 24, 2026, citing emergency maintenance. When it reopened at 16:00 on November 13, it explained that it had carried out security checks and preventive measures on each service following unauthorized access to "お名前.com デスクトップクラウド" (Onamae.com Desktop Cloud), run by the same company. The next day, at 16:55 on November 14, it again stopped new sign-ups for ConoHa WING, ConoHa VPS, for GAME, AI Canvas, Pencil and others, again for emergency maintenance. The end date was given as "undecided," and when we checked on December 22, 2026, the official site still said that new applications were suspended.
 :::
 
-
 :::fact
 According to ConoHa's news posts (checked 2026-12-15), around 19:50 on December 12, 2026 the company detected unauthorized third-party access to another rental server service it manages, and to prevent further damage and determine the scope it stopped every ConoHa WING server from around 13:20 on December 13. Sending and receiving mail resumed at 19:00 that day except for some customers (all of it was back at around 19:00 on December 14), but website display, SSH and FTP, webmail, phpMyAdmin and the control panel stayed down. A December 15 post says that from that evening service would resume in stages after restoring the latest backups taken before the detection onto newly built server environments and confirming they are safe, and asks customers to check their sites after the restart and re-apply changes if needed. It says no traces of unauthorized access to the mail servers and no leak of personal information it holds have been confirmed, while the route and cause of the intrusion, and whether and how far third parties accessed data on ConoHa WING's servers, are still under investigation. On the same December 15, the same company's Onamae.com reported unauthorized access to some web servers of "お名前.com レンタルサーバー" (Onamae.com Rental Server), all of its web servers stopped from the same time, and a restart by the same procedure. According to the final report on December 20, web display resumed in stages from about 8:00 on December 17, and every service was back by about 15:30 on December 20. The report says traces of unauthorized access were confirmed and that the affected environments were rebuilt rather than reused. A December 16 post says that data stored on some customers' servers may have been viewed. The restoration used the latest backup taken before 6:00 on December 12, so later updates may be missing. Details of the response are withheld for security reasons, and the periodic reports that began on December 13 end with this notice.
 :::
 
 :::guess
 Stopping every server although the intrusion was first detected on another service, and then confirming traces in ConoHa WING's environments in the final report, suggests that ConoHa WING shares parts of its operations or platform with the company's other rental servers. The "fastest in Japan" speed is built on the same company's platform, so outages and intrusions can also spread across service names.
+:::
+
+:::fact
+October also brought critical flaws in PHP (CVE-2026-109618 and CVE-2026-109619, nicknamed PHP2Shell). According to ConoHa WING's final notice of October 22, 2026, it held emergency maintenance the day after the flaws were published and by 8:45 p.m. had patched every version it offers, from PHP 5.6 to 8.5. It brought in only the fix without changing versions, so the number shown in places such as WordPress's Site Health can differ from the developers' fixed release. It says customers do not need to change their PHP version.
 :::
 
 ## Business model

@@ -194,6 +194,18 @@ sources:
   - label: "AgentBeam: Warp Breach — Agent Traces Exposed (a review of the BleepingComputer report, 2026-10-27)"
     url: "https://agentbeam.com/blog/warp-vendor-breach-agent-traces-telemetry-claimed-vs-verified"
     accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: Warp (checked 2026-12-13)"
+    url: "https://isittrainingonme.com/app/warp/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Individual plans"
+      use: on
+    - name: "Business, Enterprise"
+      use: off
+  note: "Turn off \"Help improve Warp\" under Privacy in the settings."
+  sourceUrls:
+    - "https://isittrainingonme.com/app/warp/"
 ---
 
 A terminal is a tool developers open every day and almost never pay for. One ships with every operating system, and capable alternatives are available as open source. Warp raised venture money to build that unpaid-for tool, which is why it has redrawn the line between what is free and what is sold several times in five years. Following that line shows where developer tools are trying to earn money in the AI era.
@@ -208,6 +220,10 @@ According to Wikipedia, Warp was founded in June 2020 by Zach Lloyd. Warp's pres
 
 :::fact
 The way the product describes itself has shifted in stages. At the 2022 launch it was "the terminal for the 21st century." With Warp 2.0 in June 2025 it became an "Agentic Development Environment" that put Code, Agents, Terminal and Drive into one app. In February 2026 the company announced Oz, a platform for running and managing agents in the cloud, and on August 18, 2026 it announced Warp Factories in closed beta, which hands triage, spec writing, implementation, review and verification to cloud agents. On user numbers, the February 2026 press release says "over 700,000 developers," the April 2026 blog post says "nearly a million active developers," and the terminal product page as we observed it says "800k+ devs" — the figure differs by page.
+:::
+
+:::fact
+By default, your exchanges with the AI may also be used to train Warp's models. The privacy policy, as quoted by Is It Training on Me? (checked December 13, 2026), lists "training, fine-tuning and improving the performance of models that support our AI features" among the purposes of collection. To stop it, turn off "Help improve Warp" under Privacy in the settings. In its reply to that site, Warp said collection is off by default on Business and Enterprise plans.
 :::
 
 :::pull

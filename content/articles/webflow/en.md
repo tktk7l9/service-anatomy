@@ -114,6 +114,16 @@ sources:
   - label: "webhosting.today: Wix and Webflow Layoffs Signal AI Shift (2026-06-01)"
     url: "https://webhosting.today/2026/06/01/wix-cut-1000-jobs-webflow-cut-140-the-website-builder-market-is-splitting/"
     accessedAt: "2026-12-22"
+  - label: "Webflow: Webflow AI: Our approach (customer data and training)"
+    url: "https://webflow.com/ai/our-approach"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "All plans"
+      use: none
+  note: "Model providers are barred by contract from training on it too. The AI switch in the workspace settings only turns the AI features on or off."
+  sourceUrls:
+    - "https://webflow.com/ai/our-approach"
 ---
 
 Open the Webflow editor and the panels speak CSS: flexbox, grid, margin, padding. You don't write code, but you don't get to escape how CSS thinks, either. While many site builders aim for "build a site without knowing the web," Webflow went the other way: "build a site without hand-writing code, if you already know the web." Now that company is buying an animation library to give it away, and running apps on Cloudflare.
@@ -136,6 +146,10 @@ The shift came with job cuts. According to webhosting.today (2026-06-01), CEO Li
 
 :::fact
 The official acquisition post says more than 100,000 Webflow sites were already using GSAP through custom code. In an official update on April 30, 2025, Webflow made all of GSAP free for everyone, Webflow customer or not, including the formerly paid Club plugins, and expanded the standard license to cover commercial use. It also rewrote the popular SplitText plugin, cutting its file size by 50%.
+:::
+
+:::fact
+Webflow also states that it does not train AI on the sites you build. Its page on its approach to AI (as of December 19, 2026) says that "Webflow doesn't use customer data to train generative AI models," and that its agreements forbid model providers such as OpenAI and Anthropic from doing so. The AI switch in the workspace settings turns the AI features themselves on or off; it is not a training setting.
 :::
 
 :::pull

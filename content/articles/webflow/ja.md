@@ -114,6 +114,16 @@ sources:
   - label: "webhosting.today: Wix and Webflow Layoffs Signal AI Shift（2026-06-01）"
     url: "https://webhosting.today/2026/06/01/wix-cut-1000-jobs-webflow-cut-140-the-website-builder-market-is-splitting/"
     accessedAt: "2026-12-22"
+  - label: "Webflow公式: Webflow AI: Our approach（顧客データと学習）"
+    url: "https://webflow.com/ai/our-approach"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "すべてのプラン"
+      use: none
+  note: "モデルの提供元による学習も契約で禁じている。ワークスペースのAIの切り替えは、AI機能を使うかどうかの設定。"
+  sourceUrls:
+    - "https://webflow.com/ai/our-approach"
 ---
 
 Webflowの編集画面を開くと、パネルに並ぶのはflexbox、grid、margin、paddingといったCSSの言葉だ。コードは書かないが、CSSの考え方からは逃がしてくれない。多くのサイトビルダーが「Webを知らなくても作れる」方向を目指すなかで、Webflowは「Webを知っている人が、手でコードを書かずに作れる」方向に進んだ。その会社がいま、アニメーションライブラリを買って無料にし、Cloudflareの上でアプリまで動かし始めている。
@@ -136,6 +146,10 @@ Webflowは、デザイナーやマーケターがビジュアル操作でWebサ�
 
 :::fact
 買収時の公式ブログによれば、Webflowのサイトのうち10万件超が、すでに独自コードでGSAPを読み込んでいた。2025年4月30日の公式アップデートで、Webflowは以前は有料だったClubプラグインを含むGSAPの全機能を、Webflowの顧客かどうかに関係なく無料にし、標準ライセンスを商用利用まで広げた。あわせて人気プラグインSplitTextを作り直し、ファイルサイズを50%削ったとしている。
+:::
+
+:::fact
+作ったサイトの内容を、AIの学習に使わないことも明言している。公式の「AIへの取り組み」のページ（2026年12月19日時点）は、「顧客のデータを生成AIモデルの学習に使わない」とし、OpenAIやAnthropicといったモデルの提供元にも、契約で学習を禁じていると書く。ワークスペースにあるAIの切り替えは、AI機能そのものを使うかどうかの設定で、学習の設定ではない。
 :::
 
 :::pull

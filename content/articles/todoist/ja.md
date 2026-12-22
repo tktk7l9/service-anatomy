@@ -160,6 +160,16 @@ sources:
   - label: "Todoist公式ヘルプ: Security incident in November 2026（2026-12-21更新）"
     url: "https://www.todoist.com/help/todoist/get-started/security-incident-in-november-2026-cG0EIACNU"
     accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: Todoist（2026-12-13確認）"
+    url: "https://isittrainingonme.com/app/todoist/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "すべてのプラン"
+      use: none
+  note: "プライバシーポリシーの約束は、2026年10月26日の改定ですべてのモデルに広がった。"
+  sourceUrls:
+    - "https://isittrainingonme.com/app/todoist/"
 ---
 
 ToDoアプリは、ソフトウェアの中でいちばん作りやすく、いちばん乗り換えやすい道具のひとつだ。紙のメモでも、スマートフォンに最初から入っているリマインダーでも代わりがきく。Todoistはその市場で、入力の速さと、どの端末でも同じリストが即座にそろう同期を磨き続け、外部の資本に頼らずに5,000万人超の利用者を集めた。
@@ -174,6 +184,10 @@ Wikipediaによれば、Todoistは2007年、アミール・サリヘフェンデ
 
 :::fact
 Wikipediaによれば、登録利用者は2012年に35万人、2015年に500万人、2024年には3,000万人を超えた。2026年1月21日のDoistのプレスリリースは、Todoistを「世界で5,000万人超に使われている」と紹介している。機能の歩みでは、2012年にHTML5のWeb版とネイティブのモバイルアプリを出し、2015年には繰り返しの予定を自然な文章で解釈できるようにし、2020年にチームで使うワークスペースとかんばん形式のボードを加えた。
+:::
+
+:::fact
+タスクの内容は、AIの学習に使われない。Is It Training on Me?（2026年12月13日確認）によれば、Todoistのプライバシーポリシーは、利用者から集めた情報をAIや機械学習のモデルの学習に使わないとしている。2026年10月26日の改定で、それまで汎用のモデルに限っていた約束が、すべてのモデルに広がった。設定を変える必要はない。
 :::
 
 :::pull

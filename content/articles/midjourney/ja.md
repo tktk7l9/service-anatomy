@@ -82,6 +82,20 @@ sources:
   - label: "Datapacts: Disney, Universal and Warner Bros. v. Midjourney（訴訟の経過の集約、2026-11-16時点）"
     url: "https://datapacts.com/cases/disney-midjourney/"
     accessedAt: "2026-12-22"
+  - label: "Midjourney公式: AB2013 Documentation（学習データの出どころ、2026-01-20更新）"
+    url: "https://docs.midjourney.com/hc/en-us/articles/42829949256205-AB2013-Documentation"
+    accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: Midjourney（2026-12-13確認）"
+    url: "https://isittrainingonme.com/app/midjourney/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "プロンプトなど、利用者が入れた内容"
+      use: always
+  note: "断る設定はない。欧州経済領域、英国、スイスの人には、個人データの処理に反対する権利がある。ステルスモードは学習とは関係しない。"
+  sourceUrls:
+    - "https://docs.midjourney.com/hc/en-us/articles/42829949256205-AB2013-Documentation"
+    - "https://isittrainingonme.com/app/midjourney/"
 ---
 
 普通のスタートアップは、まずアプリを作る。Midjourneyはそれを省略した。[Discord](/ja/articles/discord)のサーバーを1つ借り、`/imagine`というコマンド1つを製品にして、外部資金を一度も受けずに黒字化した。いまは自社のサイトが主な入口になり、2026年には全身を撮る超音波のスキャナーまで発表している。借り物の場所から始めた会社が、黒字で得た自由を何に使ったのかを見ていく。
@@ -96,6 +110,10 @@ Forbes（2022年9月）のインタビューでHolz氏は「我々のDiscordは2
 
 :::fact
 2026年6月17日、Midjourneyはサンフランシスコで「Midjourney Medical」という部門と、最初のハードウェア製品になる全身の超音波スキャナーを発表した。The Next Web（2026-06-18）によれば、浅い水槽に立った人を台がゆっくり沈め、輪の形に並べたセンサーが約60秒で全身を撮る。Butterfly Networkの超音波チップの技術を2025年11月にライセンスして作った。診断に使うための米国FDAの承認は得ておらず、いまできるのは体の組成の地図を作ることまでだ。2027年の終わりごろに、スキャナーを9〜10台置く温浴施設をサンフランシスコに開く計画だという。MRIを上回るというHolz氏の説明は、第三者が確かめたものではない。
+:::
+
+:::fact
+入力したプロンプトは、Midjourneyのモデルの学習にも使われる。カリフォルニア州の法律（AB 2013）に基づく公式の文書（2026年1月20日更新）は、学習データの出どころの1つに「サービスの利用を通じて利用者が提供するデータ」を挙げ、2022年から集め続けているとしている。Is It Training on Me?（2026年12月13日確認）によれば、学習を断る設定はない。プライバシーポリシーは、欧州経済領域、英国、スイスの人に、個人データの処理に反対する権利を認めている。ステルスモードで変わるのは画像を誰が見られるかで、学習に使われるかどうかではない。
 :::
 
 :::pull

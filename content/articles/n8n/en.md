@@ -123,6 +123,16 @@ sources:
   - label: "n8n Community: update on the security incident affecting the n8n Academy (December 2026)"
     url: "https://community.n8n.io/t/update-security-incident-affecting-the-n8n-academy/337282"
     accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: n8n (checked 2026-10-19)"
+    url: "https://isittrainingonme.com/app/n8n/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Workflow data, AI Assistant"
+      use: none
+  note: "On n8n Cloud the AI Assistant is on by default, and using it sends data to outside AI services, which n8n says do not train on it."
+  sourceUrls:
+    - "https://isittrainingonme.com/app/n8n/"
 ---
 
 n8n is a workflow tool for building business automations and AI agents by connecting nodes. It plays in the same market as [Make](/en/articles/make) and [Zapier](/en/articles/zapier), but differs in publishing its source code and letting you run it free on your own server. The "runs free" part gathered 200,000 GitHub stars and 1.7 million monthly active builders; the "we run it for you" part and the "features for large companies" part are the revenue.
@@ -137,6 +147,10 @@ According to the official pricing page (as of 2026-10-06, billed annually), the 
 
 :::fact
 According to the official blog post of 2025-10-09, n8n raised a $180 million Series C led by Accel, with Meritech, Redpoint, Evantic, Visionaries Club, NVentures (NVIDIA), and T.Capital, plus existing investors Felicis, Sequoia, Highland Europe, and HV Capital, at a $2.5 billion valuation, bringing total funding to $240 million. The post cites 6x user growth and 10x revenue growth in 2025 and 162,000 GitHub stars, and says "n8n becomes the default platform to build with AI. And more importantly, to deploy AI." According to the post of 2026-05-12, SAP invested in n8n at a valuation of $5.2 billion, more than double the valuation of less than a year earlier. The post cites 1.7 million monthly active builders and more than 1,400 enterprise customers, and says n8n is being embedded natively inside SAP's Joule Studio.
+:::
+
+:::fact
+n8n's position is that the data running through your workflows is not used for training. According to Is It Training on Me? (checked October 19, 2026), its privacy policy says personal data handled by the website and services is not used to train AI, and the docs say that what you pass to the AI Assistant is not used to train the providers' models either. On n8n Cloud, though, the AI Assistant is on by default, and using it sends data to outside AI services.
 :::
 
 :::pull

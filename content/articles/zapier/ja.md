@@ -141,6 +141,18 @@ sources:
   - label: "Zapier Status: npmパッケージのセキュリティ事故（2025-11-24）"
     url: "https://status.zapier.com/incidents/01KAV9DDHMYT7R6MFHSB8C09E3"
     accessedAt: "2026-12-22"
+  - label: "Zapier公式: AI Automation Platformの情報（学習への利用とオプトアウト、2026-07-02）"
+    url: "https://zapier.com/legal/automation-platform-information"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "Enterprise以外"
+      use: on
+    - name: "Enterprise"
+      use: off
+  note: "公式ページから開くフォームで、いつでも外れられる。モデルの提供元による学習は契約で禁じている。"
+  sourceUrls:
+    - "https://zapier.com/legal/automation-platform-information"
 ---
 
 Zapierは、アプリとアプリをつないで「これが起きたら、あれをする」を自動化するサービスだ。[Make](/ja/articles/make)や[n8n](/ja/articles/n8n)と同じ市場で、最も古く、最も多くのアプリをつないでいる。2012年の公開から14年、会社は増資せず、評価額は50億ドルになった。その間に料金表は一度も「タスク」という単位を手放していない。
@@ -155,6 +167,10 @@ Zapierは、アプリとアプリをつないで「これが起きたら、あ�
 
 :::fact
 公式の料金ページ（2026-10-06時点・年払い表示）によれば、Freeは月0ドルで月100タスク、2ステップのZap、Zap・Tables・Formsは無制限。Professionalは月19.99ドルから（750タスクの帯）で、複数ステップのZap、プレミアムアプリ無制限、Webhook、メールとライブチャットのサポート（ライブチャットは2,000タスクの帯から）。Teamは月69ドルからで、25ユーザー、Zapとフォルダの共有、アプリ接続の共有、SAML SSO、優先サポート。Enterpriseは個別見積もりで、ユーザー無制限、管理権限、年間タスク上限、Observability、テクニカルアカウントマネージャーが付く。有料のタスクの帯は750から200万まで17段階あり、年払いは「33%お得」と表示される。ポーリング間隔はFreeが15分、Professionalが2分、TeamとEnterpriseが1分。Code by Zapierの実行時間はFreeが1秒、ProfessionalとTeamが30秒、Enterpriseが2分。新規登録でProfessionalの14日間トライアルが始まり、クレジットカードは要らない。
+:::
+
+:::fact
+つないだアプリのデータがAIの学習に使われるかどうかは、プランで初期設定が違う。公式の説明（2026年7月2日付）によれば、Enterpriseは、内容をモデルの学習と改善に使われる対象から自動で外れる。それ以外のプランは、専用のフォームからいつでも外れられる。モデルを提供する外部の会社は、契約で学習への利用を禁じられている。自分で用意したOpenAIなどのキーを使う場合は、その会社との契約が適用される。
 :::
 
 :::pull

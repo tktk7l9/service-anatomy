@@ -171,6 +171,20 @@ sources:
   - label: "Bloomberg Law: Museのアプリへのアクセスをめぐる訴訟（2026-12-21）"
     url: "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app"
     accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: Meta AI（2026-12-20確認）"
+    url: "https://isittrainingonme.com/app/metaai/"
+    accessedAt: "2026-12-22"
+  - label: "DeleteMe: MetaのAIの学習を断る方法（2026-11-06更新）"
+    url: "https://joindeleteme.com/ai-privacy-settings/how-to-opt-out-of-meta-ai-training/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "公開の投稿とMeta AIとの会話"
+      use: on
+  note: "アプリに切り替えはなく、Metaのプライバシーのページから異議申し立てのフォームを送る。EUと英国では正式な権利、米国では1件ずつの審査で、効くのはその後に始まる学習だけ。"
+  sourceUrls:
+    - "https://isittrainingonme.com/app/metaai/"
+    - "https://joindeleteme.com/ai-privacy-settings/how-to-opt-out-of-meta-ai-training/"
 ---
 
 ## サービス解説
@@ -185,6 +199,10 @@ ai.meta.com は、MetaがAIの製品・モデル・研究をまとめて見せ�
 
 :::fact
 日本での提供状況は製品ごとに違う。Meta日本版ニュースルームによれば、Meta AIは2025年11月から日本で段階的に提供が始まっている。エージェントのMuseは、9月の発表時点では日本での提供が未定とされていたが、2026年10月23日に日本でも提供が始まった。iOS・Androidのアプリとmuse.aiで使え、多くの基本機能は無料だ。発表文は連携先としてGmail、Googleカレンダー、Instagram、Stripe、Shopify、Trip.comなどを挙げ、国内のサービスではメルカリ、マネーフォワード ME、チケットぴあとの連携を進めているとしている。本記事はMuseを実際には操作しておらず、Museに関する記述はすべて公式ページと発表文に基づく。
+:::
+
+:::fact
+公開した投稿と、Meta AIに話した内容は、Metaのモデルの学習に使われる。Is It Training on Me?（2026年12月20日確認）によれば、友人や家族との非公開のメッセージは、誰かがAIに共有しない限り使われない。止めるための切り替えはアプリになく、Metaのプライバシーのページから異議申し立てのフォームを送る必要がある。申し立てが効くのは、その後に始まる学習だけだ。DeleteMe（2026年11月6日更新）は、EUと英国では正式な権利だが、米国では1件ずつ審査され、認められるとは限らないとしている。
 :::
 
 :::pull

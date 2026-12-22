@@ -160,6 +160,16 @@ sources:
   - label: "Todoist Help: Security incident in November 2026 (updated 2026-12-21)"
     url: "https://www.todoist.com/help/todoist/get-started/security-incident-in-november-2026-cG0EIACNU"
     accessedAt: "2026-12-22"
+  - label: "Is It Training on Me?: Todoist (checked 2026-12-13)"
+    url: "https://isittrainingonme.com/app/todoist/"
+    accessedAt: "2026-12-22"
+aiTraining:
+  plans:
+    - name: "All plans"
+      use: none
+  note: "A revision on October 26, 2026 widened the promise in the privacy policy to all models."
+  sourceUrls:
+    - "https://isittrainingonme.com/app/todoist/"
 ---
 
 A to-do app is one of the easiest pieces of software to build and one of the easiest to leave. A paper note or the reminders app that ships with every phone will do in a pinch. In that market Todoist has kept sharpening two things — how fast you can get a task in, and how instantly the same list appears on every device — and gathered more than 50 million users without leaning on outside capital.
@@ -174,6 +184,10 @@ According to Wikipedia, Todoist was created in 2007 by Amir Salihefendic as a ho
 
 :::fact
 According to Wikipedia, registered users numbered 350,000 in 2012, 5 million in 2015, and more than 30 million in 2024. Doist's press release of January 21, 2026 describes Todoist as "used by over 50 million people worldwide." Along the way it shipped an HTML5 web version and native mobile apps in 2012, natural-language parsing for recurring dates in 2015, and team workspaces and kanban boards in 2020.
+:::
+
+:::fact
+Your tasks are not used to train AI. According to Is It Training on Me? (checked December 13, 2026), Todoist's privacy policy says the information it collects from you is not used to train AI or machine learning models. A revision on October 26, 2026 widened that promise, which had covered only generalized models, to all of them. There is nothing to switch off.
 :::
 
 :::pull
