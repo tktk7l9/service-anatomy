@@ -5,7 +5,7 @@ lead: "両記事のtechStackを機械照合すると、共有される技術はA
 slugA: "figma"
 slugB: "canva"
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 sources:
   - label: "Figma公式ブログ: How Figma's multiplayer technology works（OT/CRDT不採用・Rust自作プロトコル）"
@@ -35,6 +35,15 @@ sources:
   - label: "The Next Web: Canva's backers cut $7.1bn from its valuation（2026-08-14・報道・AFRを引用）"
     url: "https://thenextweb.com/news/canva-valuation-cut-ai-costs-blackbird-airtree"
     accessedAt: "2026-09-28"
+  - label: "Canva公式ニュースルーム: Meet Cora: your imagination has a new assistant（2026-12-08）"
+    url: "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+    accessedAt: "2026-12-22"
+  - label: "Fast Company: Canva is relaunching its AI ambitions with a new agent named Cora（2026-12-08）"
+    url: "https://www.fastcompany.com/91652729/canva-ai-ambitions-new-agent-cora"
+    accessedAt: "2026-12-22"
+  - label: "TechCrunch: Canva lays off over 1,200 people amid slowing growth（2026-11-04）"
+    url: "https://techcrunch.com/2026/11/04/canva-lays-off-over-1200-people-amid-slowing-growth/"
+    accessedAt: "2026-12-22"
 ---
 
 [Figma](/ja/articles/figma)と[Canva](/ja/articles/canva)は、どちらも「デザインツール」と呼ばれる。だが両記事のtechStackを機械的に突き合わせると、共有される技術は2つしかない。AWSとAmazon S3——どちらも製品の機能ではなく、その下にある土台だ。2社は同じクラウドの上に立ち、その上に載せたものはひとつも重ならない。
@@ -63,10 +72,12 @@ Canvaの技術は「幅」に向かって水平に広がっている。コンテ
 
 Figmaの資本の物語は一点突破だ。VC資本で成長し、Adobeによる200億ドルでの買収合意は規制当局の抵抗で破談。10億ドルの解約金を受け取り、2025年7月31日に自力で上場へ漕ぎ着けた。
 
-Canvaの資本の物語は自給自足に近い。[Canva](/ja/articles/canva)の記事で見た通り、創業者Melanie Perkins氏は100社を超えるVCに断られた経験から外部資金に頼らずに黒字化する術を学び、8年連続の黒字を維持したまま評価額420億ドルに到達。その直後の2025年8月に選んだのはIPOではなく、私企業のままの従業員株式売却だった。なお2026年8月には、出資者のBlackbirdとAirtreeがCanvaの評価額の見積もりを349億ドルへ引き下げたと報じられている（The Next Web、2026年8月14日。Canva自身の公式発表ではない）。
+Canvaの資本の物語は自給自足に近い。[Canva](/ja/articles/canva)の記事で見た通り、創業者Melanie Perkins氏は100社を超えるVCに断られた経験から外部資金に頼らずに黒字化する術を学び、8年連続の黒字を維持したまま評価額420億ドルに到達。その直後の2025年8月に選んだのはIPOではなく、私企業のままの従業員株式売却だった。なお2026年8月には、出資者のBlackbirdとAirtreeがCanvaの評価額の見積もりを349億ドルへ引き下げたと報じられている（The Next Web、2026年8月14日。Canva自身の公式発表ではない）。11月にはCanvaが全社の22%、1,271人に影響する再編を行い、12月に自社のモデルを組み込んだAI「Cora」を出した。
 
 :::guess
 資金の入り方は、技術の建て方と同じ形をしているとみられる。外部資本を集中的に取り込み、自作エンジンという高い固定費に投資して性能の天井を上げたFigma。黒字という制約を守りながら、市販の部品で機能の幅を広げたCanva。2025年8月——同じ月に、Figmaは公開市場へ出ることを、Canvaは私企業に留まったまま従業員に流動性を渡すことを選んだ。どちらの選択も、それぞれの建て方の延長線上にあるとみられる。
+
+ただし2026年は、部品棚から組む側の弱点も見えた。外から買ったモデルで作ったAIは、使われるほど仕入れの費用が膨らむ。Canvaが12月に自社のモデルを組み込んだのは、部品のうちいちばん高いものだけは自分で作る、という修正だと考えられる。
 :::
 
 FigmaとCanvaは、デザインツールという同じ言葉の下で、技術も資本も正反対の建て方を選んだ。共有技術がAWSとAmazon S3という土台の2つだけだったという計測結果は、「別の産業」ではなく「同じ土地の上の別の建築」を意味していた。既製品を拒む自作と、既製品を活かす組み立て——どちらが正しいかではなく、対象ユーザーの違いが決めた建て方が、レンダリングエンジンから上場の形まで一貫していること。それがこの対決の収穫だ。

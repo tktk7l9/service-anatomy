@@ -6,7 +6,7 @@ lead: "What began as lightweight voice chat for gaming had, by 2022, quietly bec
 category: consumer-app
 tags: [chat, community, elixir, rust, realtime]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://discord.com/"
 vendor: "Discord"
@@ -75,6 +75,15 @@ sources:
   - label: "BleepingComputer: Discord to let search engines index public server messages (2026-10-28)"
     url: "https://www.bleepingcomputer.com/news/security/discord-to-let-search-engines-index-public-server-messages/"
     accessedAt: "2026-12-21"
+  - label: "Discord blog: Getting Global Age Assurance Right: What We Got Wrong and What's Changing (2026-02-24)"
+    url: "https://discord.com/blog/getting-global-age-assurance-right-what-we-got-wrong-and-whats-changing"
+    accessedAt: "2026-12-22"
+  - label: "The Next Web: Discord rolls out global age checks that sort most users automatically (2026-09-27)"
+    url: "https://thenextweb.com/news/discord-global-age-checks-teen-default"
+    accessedAt: "2026-12-22"
+  - label: "shattered.io: Discord Age Verification (summary of the October 2025 vendor breach and the December 2026 terms, 2026-12-18)"
+    url: "https://shattered.io/discord-age-verification-ico-13-of-14-providers-dec-15-privacy-policy-dec-18/"
+    accessedAt: "2026-12-22"
 ---
 
 Born in 2015 as lightweight voice chat for gaming sessions, Discord somehow became the default "standing hangout" for everything — study groups, OSS projects, fandoms, AI communities. Under the hood it is not a playground for fashionable tech. It is a showcase of pragmatism: don't replace it until it hurts; when it hurts, replace it without hesitation.
@@ -103,7 +112,15 @@ Discord's UX stays faithful to its metaphor: a standing place.
 - **The weakness is newcomer cognitive load.** Every server has its own structure, rules, and culture, and the notification model is intricate. "Home once you settle in, a maze until you do" — that structural unfriendliness keeps capping growth.
 
 :::fact
-According to BleepingComputer (October 28, 2026), Discord announced that its Discoverable Servers, public communities with at least 1,000 members (about 63,000 servers), will get a public Server Web Page readable on the web without an account or invite, and that their conversations will be indexed by search engines. Automatic summaries of conversations from November 16 onward appear on the pages first; eligible messages themselves start appearing and being indexed gradually from mid-December. Private servers and DMs are excluded. Admins can exclude channels and users can exclude their future messages, and users under 18 are excluded automatically. In the EU, the UK, Canada, Brazil, Australia and South Korea, sharing is off by default (opt-in).
+According to BleepingComputer (October 28, 2026), Discord announced that its Discoverable Servers, public communities with at least 1,000 members (about 63,000 servers), will get a public Server Web Page readable on the web without an account or invite, and that their conversations will be indexed by search engines. Automatic summaries of conversations from November 16 onward appear on the pages first; eligible messages themselves start appearing and being indexed gradually from mid-December. Private servers and DMs are excluded. Admins can exclude channels and users can exclude their future messages, and users under 18 are excluded automatically. In the EU, the UK, Canada, Brazil, Australia and South Korea, sharing is off by default (opt-in). New terms of service and a privacy policy covering this took effect on December 15.
+:::
+
+:::fact
+Age checks also reached every user in 2026. In February, Discord announced that it would launch "teen-by-default" worldwide in March, putting everyone on settings for teens until their age is confirmed, then moved it to the second half of the year after a backlash. In an official blog post (2026-02-24), co-founder and CTO Stanislav Vishnevskiy acknowledged that many people came away believing everyone would have to submit a face scan or ID because the company had not explained it well enough. The global rollout began on September 22. According to The Next Web (2026-09-27), signals such as account age, servers joined and activity sort more than 90% of users into adult, teen or unconfirmed without their submitting anything, and Discord says it does not read message content. The rest choose from a credit card check, age information from app stores, a video selfie processed on the device, an ID scan and other methods. Until confirmed as adults, users cannot enter age-restricted channels, and sensitive images are blurred.
+:::
+
+:::guess
+Discord's own past is a reason for its caution with IDs. In October 2025, a company handling its customer support was breached, exposing among other things copies of IDs submitted for age checks (reportedly for about 70,000 people). It has since stopped manual reviews of ID documents. Part of Discord's ease was that a room worked without the operator needing to know who was in it, or in what capacity. The changes of 2026, making conversations on public servers searchable while estimating everyone's age, appear to be moving a closed hangout step by step toward a place that can be seen from outside and that asks about the people inside.
 :::
 
 ## Tech stack

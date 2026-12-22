@@ -1,12 +1,12 @@
 ---
 service: "Duolingo"
-title: "The Owl That Weaponized Guilt — How Duolingo Brings 50 Million People Back Every Day"
-description: "Duolingo rules language learning. We dissect its loss-aversion gamification (streaks, leagues, the owl), the freemium + subscription business model, the AWS stack of hundreds of Python microservices plus DynamoDB, and the GPT-4-powered Duolingo Max."
-lead: "Ignore the green owl's notification and you feel strangely guilty. Duolingo is probably the most heavily engineered product on Earth when it comes to making people continue — not just start — learning a language. We dissect the gamification machinery that brings 50 million DAUs back daily, and the hundreds of AWS microservices underneath it."
+title: "The Owl That Weaponized Guilt — How Duolingo Brings 64.9 Million People Back Every Day, and Why It Could Move AI Conversation Down a Tier"
+description: "Duolingo rules language learning. We dissect its loss-aversion gamification (streaks, leagues, the owl), the freemium + subscription business model, the AWS stack of hundreds of Python microservices plus DynamoDB, and the November 2026 decision to move AI conversation from the top-tier Max plan down to the standard paid plan."
+lead: "Ignore the green owl's notification and you feel strangely guilty. Duolingo is probably the most heavily engineered product on Earth when it comes to making people continue — not just start — learning a language. We dissect the gamification machinery that brings 64.9 million people back daily (Q3 2026), and the hundreds of AWS microservices underneath it."
 category: consumer-app
 tags: [language-learning, gamification, aws, python, subscription]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.duolingo.com/"
 vendor: "Duolingo, Inc."
@@ -68,9 +68,9 @@ techStack:
     evidence: "OpsLevel's own published material (2023-01) says Duolingo imported 315 services; not a Duolingo primary source, hence likely"
     evidenceUrl: "https://www.opslevel.com/resources/build-your-catalog-with-service-detection"
   - layer: "Conversational AI"
-    name: "OpenAI GPT-4 (Duolingo Max)"
+    name: "OpenAI GPT-4 (at the launch of Duolingo Max); open-weight models (Video Call, 2026)"
     confidence: confirmed
-    evidence: "The official Duolingo Max announcement (2023-03) explicitly states it takes advantage of OpenAI's GPT-4 (still stated as of our 2026-09-28 check)"
+    evidence: "The official Duolingo Max announcement (2023-03) explicitly states it takes advantage of OpenAI's GPT-4 . For Video Call, the CEO said on the Q3 2026 earnings call (2026-11-03) that the cost came down mainly by moving to open-source or open-weight models (the models were not named)"
     evidenceUrl: "https://blog.duolingo.com/duolingo-max/"
 sources:
   - label: "Duolingo IR: surpasses 50 million DAUs, DAU +36% / revenue +41% (Q3 2025 release)"
@@ -103,16 +103,22 @@ sources:
   - label: "OpsLevel: build your catalog with Service Detection (Duolingo imported 315 services, 2023-01)"
     url: "https://www.opslevel.com/resources/build-your-catalog-with-service-detection"
     accessedAt: "2026-09-28"
+  - label: "Duolingo Q3 2026 earnings call transcript (StockAnalysis, 2026-11-03)"
+    url: "https://stockanalysis.com/stocks/duol/transcripts/725415-q3-2026/"
+    accessedAt: "2026-12-22"
+  - label: "DuoGuides: Duolingo Max Discontinued: What Happens Next In 2026 (where Max subscribers and features go)"
+    url: "https://duoguides.com/duolingo-max-discontinued-what-happens-subscription/"
+    accessedAt: "2026-12-22"
 ---
 
-There are countless language apps, but only Duolingo gets people to the point where *not* opening the app feels wrong. Winning on the design of continuation rather than the quality of teaching materials — that product philosophy has drawn both praise and criticism while bringing 50 million people back every single day.
+There are countless language apps, but only Duolingo gets people to the point where *not* opening the app feels wrong. Winning on the design of continuation rather than the quality of teaching materials — that product philosophy has drawn both praise and criticism while bringing more than 60 million people back every single day.
 
 ## What the service is
 
 Duolingo is a language-learning app that is free to start. Lessons are chopped into minutes-long units, and you progress like a game — stacking XP, streaks, and league rankings.
 
 :::fact
-Per the official investor-relations release (Q3 2025), daily active users surpassed 50 million, with DAUs up 36% and revenue up 41% year over year. The latest Q3 2026 shareholder letter (November 3, 2026) reports 64.9 million DAUs (up 29% year over year), 153.1 million MAUs (up 13%), and 13.1 million paid subscribers (up 14%). The offering has three tiers: free (with ads), Super Duolingo (ad-free and more), and the top tier Duolingo Max — announced in March 2023 with GPT-4-powered Video Call and Roleplay features, available in 188 countries and regions.
+Per the official investor-relations release (Q3 2025), daily active users surpassed 50 million, with DAUs up 36% and revenue up 41% year over year. The latest Q3 2026 shareholder letter (November 3, 2026) reports 64.9 million DAUs (up 29% year over year), 153.1 million MAUs (up 13%), and 13.1 million paid subscribers (up 14%). The offering had three tiers: free (with ads), Super Duolingo (ad-free and more), and the top tier Duolingo Max, announced in March 2023 with GPT-4-powered conversation features such as Roleplay. Sales of Max to new users ended in November 2026.
 :::
 
 :::pull
@@ -149,11 +155,17 @@ Correction (September 28, 2026). The first version of this article attributed th
 Duolingo's revenue is a two-stage design: free users fuel ads and virality; serious learners get lifted into subscriptions.
 
 :::fact
-The free tier carries ads; Super Duolingo sells comfort (no ads, and more); Duolingo Max sells an expansion of the learning experience itself — GPT-4-powered Video Call and Roleplay. Per the Q3 2026 shareholder letter, revenue was $309.0 million (up 14% year over year), of which subscription revenue was $270.0 million (up 18%) and advertising revenue $20.8 million (down 1%). Full-year 2026 guidance is $1,221 million in revenue (up 18%) and $1,296 million in bookings (up 12%). As a public company (NASDAQ: DUOL), Duolingo discloses its numbers quarterly.
+The free tier carries ads; Super Duolingo sells comfort (no ads, and more) and Video Call, conversation with an AI character. Per the Q3 2026 shareholder letter, revenue was $309.0 million (up 14% year over year), of which subscription revenue was $270.0 million (up 18%) and advertising revenue $20.8 million (down 1%). Full-year 2026 guidance is $1,221 million in revenue (up 18%) and $1,296 million in bookings (up 12%). As a public company (NASDAQ: DUOL), Duolingo discloses its numbers quarterly.
+:::
+
+:::fact
+AI conversation used to be the headline feature of Max, the top tier. On the earnings call (November 3, 2026), CEO Luis von Ahn said the company had decided to sunset Max, and CFO Gillian Munson said it had "essentially stopped selling Max to new users." Video Call moves to Super and is to reach all paid users by the end of 2026, about ten times as many people as under Max. Cost is the background: the AI cost, about $0.30 per call at launch, is now "well under $0.01," mainly from moving to open-source or open-weight models. Individual Max subscribers move to a Super Family plan at a similar price. The Max Family plan stays for now, and its future is to be decided in 2027.
 :::
 
 :::guess
-Given that subscriptions make up most of revenue, ads appear to be an auxiliary line that monetizes the sheer scale of free users. Max means more than a higher price point — by putting a generative-AI "conversation partner" in the top tier, Duolingo is reaching for spend that used to go to classrooms and online tutoring. At the same time, GPT-4 inference presumably costs far more than legacy features, so Max's margin structure will likely keep shifting with pricing changes and model swaps.
+Putting AI features in the top tier is a form many apps have chosen. Each use costs money, so it is safer to offer it only to people paying a high price. Duolingo appears to have been able to give up that form a little over three and a half years after announcing it because the cost fell to less than a thirtieth, and there was no longer a reason to fence it off. To go after spending that used to go to classrooms and online tutoring, a conversation partner that comes with every paid plan is stronger than one reserved for a few high-paying members.
+
+There is tension in the numbers, though. Daily users grew 29% while revenue grew 14%, far below the 41% of a year earlier. This can be read as the result of putting a better free experience and more users first and monetization second. Adding Video Call to Super is presumably a way to lift those added users into paying by adding value rather than raising prices. Ads remain an auxiliary line that monetizes the scale of free users, and they shrank slightly in the third quarter.
 :::
 
-"An education app more addictive than games" is a criticism Duolingo probably takes as a compliment. Since the greatest enemy of learning is quitting, the technology of continuation is as fundamental a competitive edge as the quality of the material — and proving that thesis at 50-million-DAU scale is this product's real invention.
+"An education app more addictive than games" is a criticism Duolingo probably takes as a compliment. Since the greatest enemy of learning is quitting, the technology of continuation is as fundamental a competitive edge as the quality of the material — and proving that thesis at a scale of more than 60 million people a day is this product's real invention.

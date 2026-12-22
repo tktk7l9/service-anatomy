@@ -6,7 +6,7 @@ lead: "ゲーム中の音声チャットから始まった溜まり場は、2022
 category: consumer-app
 tags: [chat, community, elixir, rust, realtime]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://discord.com/"
 vendor: "Discord"
@@ -75,6 +75,15 @@ sources:
   - label: "BleepingComputer: Discord to let search engines index public server messages（2026-10-28）"
     url: "https://www.bleepingcomputer.com/news/security/discord-to-let-search-engines-index-public-server-messages/"
     accessedAt: "2026-12-21"
+  - label: "Discord公式ブログ: Getting Global Age Assurance Right: What We Got Wrong and What's Changing（2026-02-24）"
+    url: "https://discord.com/blog/getting-global-age-assurance-right-what-we-got-wrong-and-whats-changing"
+    accessedAt: "2026-12-22"
+  - label: "The Next Web: Discord rolls out global age checks that sort most users automatically（2026-09-27）"
+    url: "https://thenextweb.com/news/discord-global-age-checks-teen-default"
+    accessedAt: "2026-12-22"
+  - label: "shattered.io: Discord Age Verification（2025年10月の委託先からの流出と2026年12月の規約の改定の整理、2026-12-18）"
+    url: "https://shattered.io/discord-age-verification-ico-13-of-14-providers-dec-15-privacy-policy-dec-18/"
+    accessedAt: "2026-12-22"
 ---
 
 2015年、ゲーム中に使える軽い音声チャットとして生まれたDiscordは、いつの間にか勉強会・OSS・推し活・AIコミュニティまで、あらゆる「常設の溜まり場」の既定値になった。その裏側は、流行の技術を次々と試す実験場ではない。「困るまで替えない、困ったら躊躇なく替える」という現実主義の見本市だ。
@@ -103,7 +112,15 @@ DiscordのUXは「常設の場所」という比喩に忠実に作られてい�
 - **弱点は新規参加者の認知負荷**。サーバーごとに構造・ルール・文化が違い、通知設計も複雑だ。「住めば都、入るまで迷宮」という構造的な入りにくさは、成長の上限を規定し続けている。
 
 :::fact
-BleepingComputer（2026年10月28日）によれば、Discordはメンバー1,000人以上の公開コミュニティ「Discoverable Servers」（約6万3,000サーバー）について、アカウントや招待なしにWebで読める「Server Web Page」を設け、会話を検索エンジンにインデックスさせる方針を発表した。11月16日以降の会話から自動要約をページに載せ、12月中旬から対象メッセージ自体の掲載・インデックスを段階的に始める。非公開サーバーとDMは対象外で、管理者はチャンネル単位で、利用者は自分の今後のメッセージについて除外でき、18歳未満は自動的に除外される。EU・英国・カナダ・ブラジル・オーストラリア・韓国では既定で無効（オプトイン）とされる。
+BleepingComputer（2026年10月28日）によれば、Discordはメンバー1,000人以上の公開コミュニティ「Discoverable Servers」（約6万3,000サーバー）について、アカウントや招待なしにWebで読める「Server Web Page」を設け、会話を検索エンジンにインデックスさせる方針を発表した。11月16日以降の会話から自動要約をページに載せ、12月中旬から対象メッセージ自体の掲載・インデックスを段階的に始める。非公開サーバーとDMは対象外で、管理者はチャンネル単位で、利用者は自分の今後のメッセージについて除外でき、18歳未満は自動的に除外される。EU・英国・カナダ・ブラジル・オーストラリア・韓国では既定で無効（オプトイン）とされる。これを含む新しい利用規約とプライバシーポリシーは、12月15日に発効した。
+:::
+
+:::fact
+年齢の確認も、2026年に全利用者へ広がった。Discordは2月、確認が済むまで全員を10代向けの設定にする「teen-by-default」を3月に世界で始めると発表したが、反発を受けて年の後半に延ばした。共同創業者でCTOのStanislav Vishnevskiy氏は公式ブログ（2026-02-24）で、顔の撮影や身分証が全員に必要だと多くの人に受け取られたのは説明が足りなかったからだと認めている。世界展開は9月22日に始まった。The Next Web（2026-09-27）によれば、アカウントの古さや参加しているサーバー、活動の様子から、90%超の利用者は何も出さずに「大人」「10代」「未確認」に振り分けられ、メッセージの中身は読まないという。残りの人は、クレジットカード、アプリストアの年齢の情報、端末の中で処理する自撮りの動画、身分証の読み取りなどから選ぶ。大人と確認されないうちは、年齢制限のあるチャンネルに入れず、刺激の強い画像はぼかされる。
+:::
+
+:::guess
+身分証に慎重にならざるを得ない理由は、Discord自身の過去にある。2025年10月、サポートを委託していた会社が侵入され、年齢確認のために送られた身分証の写しなどが流出した（約7万人分とされる）。その後、手作業で身分証を確かめる方法はやめている。「誰が、どんな立場でその部屋にいるか」を運営が知らなくても成り立ってきたのがDiscordの気楽さだった。公開サーバーの会話を検索できるようにし、同時に年齢を推定する2026年の変更は、閉じた溜まり場を、外から見え、中の人の属性も問われる場所へ少しずつ近づけているとみられる。
 :::
 
 ## 技術構成
