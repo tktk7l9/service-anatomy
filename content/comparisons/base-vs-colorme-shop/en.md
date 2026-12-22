@@ -6,7 +6,7 @@ slugA: "base"
 slugB: "colorme-shop"
 publishedAt: "2026-10-03"
 updatedAt: "2026-12-22"
-lastVerified: "2026-10-03"
+lastVerified: "2026-12-22"
 expires:
   - date: "2026-12-31"
     claim: "ColorMe Shop's switching campaign (waived Premium initial fee and points worth 50% of the fees)"
@@ -16,28 +16,28 @@ sources:
     accessedAt: "2026-12-22"
   - label: "BASE official: design (templates, FAQ)"
     url: "https://thebase.com/shopdesign/"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASE Help: what is the Standard plan"
     url: "https://help.thebase.in/hc/ja/articles/5701758066585"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASE Help: what is the Growth plan"
     url: "https://help.thebase.in/hc/ja/articles/5701824979353"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASE Help: the monthly sales level at which the Growth plan pays off"
     url: "https://help.thebase.in/hc/ja/articles/23993656281881"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASE Help: what is \"BASE Easy Payment\" (BASE Kantan Kessai)"
     url: "https://help.thebase.in/hc/ja/articles/115000085562"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASE Help: which payment methods can be used"
     url: "https://help.thebase.in/hc/ja/articles/115000163622"
     accessedAt: "2026-12-22"
   - label: "BASE Help: applying for BASE Easy Payment"
     url: "https://help.thebase.in/hc/ja/articles/206340862"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASE Help: what is the corporate-use application"
     url: "https://help.thebase.in/hc/ja/articles/360000374122"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASE Help: fees on orders and payments (fees paid by buyers)"
     url: "https://help.thebase.in/hc/ja/articles/900005384543"
     accessedAt: "2026-12-22"
@@ -46,28 +46,28 @@ sources:
     accessedAt: "2026-12-22"
   - label: "BASE Help: when requested payouts are transferred"
     url: "https://help.thebase.in/hc/ja/articles/206341242"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASE Help: using Express Payout (Oisogi Furikomi)"
     url: "https://help.thebase.in/hc/ja/articles/900000857866"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASE Help: using Fastest Payout (Saisoku Furikomi)"
     url: "https://help.thebase.in/hc/ja/articles/45597900284825"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASE Help: limits on the number and amount of payout requests"
     url: "https://help.thebase.in/hc/ja/articles/206418201"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASE Help: the deadline for payout requests"
     url: "https://help.thebase.in/hc/ja/articles/206442161"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASE Help: is there phone support"
     url: "https://help.thebase.in/hc/ja/articles/206340242"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASE Help: can HTML be edited"
     url: "https://help.thebase.in/hc/ja/articles/206418301"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASE Help: support for the qualified invoice system"
     url: "https://help.thebase.in/hc/ja/articles/22411590097049"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASE official website (top page)"
     url: "https://thebase.com/"
     accessedAt: "2026-12-22"
@@ -76,10 +76,10 @@ sources:
     accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: Free plan"
     url: "https://shop-pro.jp/plans/free/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: Premium plan"
     url: "https://shop-pro.jp/plans/premium/"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: notice of price revision for the Regular and Large plans (2026-09-09)"
     url: "https://shop-pro.jp/news/202611-pricing-notice/"
     accessedAt: "2026-12-22"
@@ -94,22 +94,22 @@ sources:
     accessedAt: "2026-12-22"
   - label: "ColorMe Shop Help Center: can bank transfer, Japan Post transfer and cash on delivery be used on the Free plan"
     url: "https://help.shop-pro.jp/hc/ja/articles/5642546463251"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "ColorMe Shop Help Center: the payment methods that can be used in the shop"
     url: "https://help.shop-pro.jp/hc/ja/articles/115004813448"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: feature page — design templates"
     url: "https://shop-pro.jp/functions/design-tmpl-lst/"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: support overview"
     url: "https://shop-pro.jp/supports/"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: feature page — issuing and printing invoices, delivery slips and receipts"
     url: "https://shop-pro.jp/functions/print_order_n/"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "ColorMe Shop official: feature page — the \"Invoice Kudasai for ColorMe Shop\" app"
     url: "https://shop-pro.jp/functions/app-554/"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASE official account (X): change to the start time of emergency maintenance (2026-10-21, Japanese)"
     url: "https://x.com/BASEec/status/2112809992453853692"
     accessedAt: "2026-12-22"
@@ -129,7 +129,7 @@ sources:
 
 [BASE](/en/articles/base) and [ColorMe Shop](/en/articles/colorme-shop) are both online-shop builders run by Japanese companies, and both have a plan that costs 0 yen a month. When an individual or a small business opening a first shop compares the two, the word "free" alone does not show the difference. Reading the official pages side by side, what differs is the path the money from a sale takes: where it passes through, when it reaches the shop, and what is deducted on the way.
 
-This article was written from both companies' official pages and help pages read on October 3, 2026, and its prices, fees and campaigns were checked again on December 22. Only the section on the autumn stops and leaks also draws on press coverage and other sites besides official notices. This site has not signed up for or used either service, and it does not rate how they feel to use. Prices and terms change, so check the official pages before you sign up.
+This article was written from both companies' official pages and help pages read on October 3, 2026, and all of them were checked again on December 22. Only the section on the autumn stops and leaks also draws on press coverage and other sites besides official notices. This site has not signed up for or used either service, and it does not rate how they feel to use. Prices and terms change, so check the official pages before you sign up.
 
 ## The prices side by side (as of December 22, 2026)
 
@@ -198,7 +198,7 @@ On BASE, the rate a shop pays basically does not change as it adds payment metho
 Konbini payment means the shopper pays in cash at a convenience store; carrier billing adds the charge to the shopper's mobile phone bill; deferred payment (atobarai) lets the shopper pay from an invoice after the goods arrive.
 
 :::fact
-According to BASE's Help, the only payment methods on BASE are the eight that make up "BASE Easy Payment" (credit card, PAY ID Atobarai, konbini (Pay-easy), bank transfer, carrier billing, Amazon Pay, PayPal and PayPay), and every shop must use BASE Easy Payment. It states that cash on delivery, direct transfer to the shop's own bank account and cash in hand cannot be used. Once a shop applies, the methods it ticks can in principle be used right away. For individuals, JCB and American Express cards become available 2 to 3 business days after applying. Corporations need a "corporate-use application," and the review takes about 6 business days for a new shop. On the buyer's side, konbini payment carries a 360 yen fee (tax included), bank transfer a 360 yen fee (tax included) plus the bank's own transfer fee, carrier billing a 300 yen fee (tax included), and convenience-store payment of PAY ID Atobarai a 350 yen fee (tax included); cards, Amazon Pay, PayPal and PayPay are listed as having no buyer fee.
+According to BASE's Help, the only payment methods on BASE are the eight that make up "BASE Easy Payment" (credit card, PAY ID Atobarai, konbini (Pay-easy), bank transfer, carrier billing, Amazon Pay, PayPal and PayPay), and every shop must use BASE Easy Payment. It states that cash on delivery, direct transfer to the shop's own bank account and cash in hand cannot be used. Once a shop applies, the methods it ticks can in principle be used right away. Cards take longer: for a newly opened shop, Visa and Mastercard normally take 1 business day (2 to 3 for some shops), and JCB and American Express become available 2 to 3 business days after applying. Corporations need a "corporate-use application," and the review takes about 6 business days for a new shop. On the buyer's side, konbini payment carries a 360 yen fee (tax included), bank transfer a 360 yen fee (tax included) plus the bank's own transfer fee, carrier billing a 300 yen fee (tax included), and convenience-store payment of PAY ID Atobarai a 350 yen fee (tax included); cards, Amazon Pay, PayPal and PayPay are listed as having no buyer fee.
 :::
 
 :::fact
@@ -338,7 +338,7 @@ No ranking here. From the facts confirmed above, this sorts out which situations
 The situations that appear to match BASE's design are these:
 
 - You do not know whether the shop will sell and want months with no sales to cost 0 yen. Standard has no initial fee and no monthly fee; the costs are the fees when something sells and the transfer fee when you withdraw. In the illustration above, Standard has the smallest cost in the table at 100,000 yen in monthly sales.
-- You are starting as an individual and want to offer non-card payment methods together. BASE Easy Payment can in principle be used right after applying, and individuals can use carrier billing too. Note that buyers pay a fee for konbini payment and bank transfer.
+- You are starting as an individual and want to offer non-card payment methods together. BASE Easy Payment can in principle be used right after applying (card payments on a new shop normally take 1 to 3 business days), and individuals can use carrier billing too. Note that buyers pay a fee for konbini payment and bank transfer.
 - You want to decide when to withdraw sales money yourself. For a fee, transfers as soon as the next business day or the same day are available (with conditions on which shops can use them).
 - You want to switch plans month by month as sales rise and fall.
 

@@ -6,7 +6,7 @@ slugA: "base"
 slugB: "colorme-shop"
 publishedAt: "2026-10-03"
 updatedAt: "2026-12-22"
-lastVerified: "2026-10-03"
+lastVerified: "2026-12-22"
 expires:
   - date: "2026-12-31"
     claim: "カラーミーショップの乗り換えキャンペーン（プレミアムプランの初期費用無料と利用料金の50%分のポイントバック）"
@@ -16,28 +16,28 @@ sources:
     accessedAt: "2026-12-22"
   - label: "BASE公式: デザイン（テンプレート・よくある質問）"
     url: "https://thebase.com/shopdesign/"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASEヘルプ: スタンダードプランとはなんですか"
     url: "https://help.thebase.in/hc/ja/articles/5701758066585"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASEヘルプ: グロースプランとはなんですか"
     url: "https://help.thebase.in/hc/ja/articles/5701824979353"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASEヘルプ: グロースプランを利用することで、お得に利用できる月商の目安はいくらですか"
     url: "https://help.thebase.in/hc/ja/articles/23993656281881"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASEヘルプ: 「BASEかんたん決済」とはなんですか"
     url: "https://help.thebase.in/hc/ja/articles/115000085562"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASEヘルプ: 利用できる決済（支払い）方法を教えてください"
     url: "https://help.thebase.in/hc/ja/articles/115000163622"
     accessedAt: "2026-12-22"
   - label: "BASEヘルプ: 「BASEかんたん決済」の利用申請について教えてください"
     url: "https://help.thebase.in/hc/ja/articles/206340862"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASEヘルプ: 法人利用申請とはなんですか"
     url: "https://help.thebase.in/hc/ja/articles/360000374122"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASEヘルプ: 注文や決済に、手数料はかかりますか（購入者側の手数料）"
     url: "https://help.thebase.in/hc/ja/articles/900005384543"
     accessedAt: "2026-12-22"
@@ -46,28 +46,28 @@ sources:
     accessedAt: "2026-12-22"
   - label: "BASEヘルプ: 振込申請した代金は、いつ振り込まれますか"
     url: "https://help.thebase.in/hc/ja/articles/206341242"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASEヘルプ: お急ぎ振込を利用することはできますか"
     url: "https://help.thebase.in/hc/ja/articles/900000857866"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASEヘルプ: 「最速振込」を利用することはできますか"
     url: "https://help.thebase.in/hc/ja/articles/45597900284825"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASEヘルプ: 振込申請に回数や金額の制限はありますか"
     url: "https://help.thebase.in/hc/ja/articles/206418201"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASEヘルプ: 振込申請をおこなうのに期限はありますか"
     url: "https://help.thebase.in/hc/ja/articles/206442161"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASEヘルプ: 電話でのサポートはありますか"
     url: "https://help.thebase.in/hc/ja/articles/206340242"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASEヘルプ: HTMLを編集することはできますか"
     url: "https://help.thebase.in/hc/ja/articles/206418301"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASEヘルプ: インボイス制度への対応について、教えてください"
     url: "https://help.thebase.in/hc/ja/articles/22411590097049"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASE公式サイト（トップページ）"
     url: "https://thebase.com/"
     accessedAt: "2026-12-22"
@@ -76,10 +76,10 @@ sources:
     accessedAt: "2026-12-22"
   - label: "カラーミーショップ公式: フリープラン"
     url: "https://shop-pro.jp/plans/free/"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-22"
   - label: "カラーミーショップ公式: プレミアムプラン"
     url: "https://shop-pro.jp/plans/premium/"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "カラーミーショップ公式: 【重要】レギュラー／ラージプランご利用料金の改定に関するご案内（2026-09-09）"
     url: "https://shop-pro.jp/news/202611-pricing-notice/"
     accessedAt: "2026-12-22"
@@ -94,22 +94,22 @@ sources:
     accessedAt: "2026-12-22"
   - label: "カラーミーショップ ヘルプセンター: フリープランで銀行振込、ゆうちょ振替、商品代引は利用できますか"
     url: "https://help.shop-pro.jp/hc/ja/articles/5642546463251"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "カラーミーショップ ヘルプセンター: ショップ上で使える決済方法の種類を教えてください"
     url: "https://help.shop-pro.jp/hc/ja/articles/115004813448"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "カラーミーショップ公式: 機能 — デザインテンプレート"
     url: "https://shop-pro.jp/functions/design-tmpl-lst/"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "カラーミーショップ公式: サポート一覧"
     url: "https://shop-pro.jp/supports/"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "カラーミーショップ公式: 機能 — 請求書・納品書・領収書 発行・印刷"
     url: "https://shop-pro.jp/functions/print_order_n/"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "カラーミーショップ公式: 機能 — インボイスくだサイ for カラーミーショップ（アプリ）"
     url: "https://shop-pro.jp/functions/app-554/"
-    accessedAt: "2026-10-03"
+    accessedAt: "2026-12-22"
   - label: "BASE公式アカウント（X）: 緊急メンテナンスの開始時刻変更のお知らせ（2026-10-21）"
     url: "https://x.com/BASEec/status/2112809992453853692"
     accessedAt: "2026-12-22"
@@ -129,7 +129,7 @@ sources:
 
 [BASE](/ja/articles/base)と[カラーミーショップ](/ja/articles/colorme-shop)は、どちらも国内の会社が運営するネットショップ作成サービスで、どちらにも月額0円のプランがある。初めてショップを開く個人や小さな事業者が2つを比べるとき、「無料」という言葉だけでは違いが見えない。公式ページを並べて読むと、違うのは、売れたお金がどこを通り、いつ、何を引かれて手元に届くかだ。
 
-この記事は、2026年10月3日に両社の公式ページとヘルプページを読んで書き、12月22日に料金、手数料、キャンペーンを確かめ直した。秋の停止と情報流出の節だけは、公式のお知らせのほかに報道なども使っている。当サイトは両サービスを契約して使ったわけではなく、使い心地の評価はしない。料金や条件は変わるので、申し込む前に必ず公式ページで確かめてほしい。
+この記事は、2026年10月3日に両社の公式ページとヘルプページを読んで書き、12月22日にすべて確かめ直した。秋の停止と情報流出の節だけは、公式のお知らせのほかに報道なども使っている。当サイトは両サービスを契約して使ったわけではなく、使い心地の評価はしない。料金や条件は変わるので、申し込む前に必ず公式ページで確かめてほしい。
 
 ## 料金を並べる（2026年12月22日時点）
 
@@ -196,7 +196,7 @@ BASEでは、使う支払い方法が増えても、ショップが払う率は�
 | 楽天ペイ | 一覧にない | 一覧にない | 使える（月額2,200円 + 4%） |
 
 :::fact
-BASEのヘルプによれば、BASEで使える支払い方法は「BASEかんたん決済」の8種類（クレジットカード、PAY ID あと払い、コンビニ（Pay-easy）、銀行振込、キャリア決済、Amazon Pay、PayPal、PayPay）だけで、すべてのショップでBASEかんたん決済の利用が必須だ。代引き、ショップ自身の銀行口座への直接の振り込み、現金手渡しは使えないと明記されている。利用申請をすれば、チェックを入れた決済方法は原則すぐに使える。個人の場合、クレジットカードのJCBとアメリカン・エキスプレスは申請から2〜3営業日後に使えるようになる。法人の場合は「法人利用申請」が必要で、審査には新規開設時でおよそ6営業日ほどかかる。購入者側には、コンビニ払いで360円（税込）、銀行振込で360円（税込）と金融機関の振込手数料、キャリア決済で300円（税込）、PAY ID あと払いのコンビニ支払いで350円（税込）の手数料がかかり、カード、Amazon Pay、PayPal、PayPayは手数料なしとされている。
+BASEのヘルプによれば、BASEで使える支払い方法は「BASEかんたん決済」の8種類（クレジットカード、PAY ID あと払い、コンビニ（Pay-easy）、銀行振込、キャリア決済、Amazon Pay、PayPal、PayPay）だけで、すべてのショップでBASEかんたん決済の利用が必須だ。代引き、ショップ自身の銀行口座への直接の振り込み、現金手渡しは使えないと明記されている。利用申請をすれば、チェックを入れた決済方法は原則すぐに使える。ただしクレジットカードは時間がかかり、新しく開いたショップでは、VisaとMastercardが使えるまで通常1営業日（ショップによっては2〜3営業日）、JCBとアメリカン・エキスプレスは申請から2〜3営業日後とされている。法人の場合は「法人利用申請」が必要で、審査には新規開設時でおよそ6営業日ほどかかる。購入者側には、コンビニ払いで360円（税込）、銀行振込で360円（税込）と金融機関の振込手数料、キャリア決済で300円（税込）、PAY ID あと払いのコンビニ支払いで350円（税込）の手数料がかかり、カード、Amazon Pay、PayPal、PayPayは手数料なしとされている。
 :::
 
 :::fact
@@ -334,7 +334,7 @@ BASEは売れた分から引き、申請に応じて振り込む。カラーミ�
 BASEの設計に合いやすいとみられるのは、次のような場合だ。
 
 - 売れるかどうか分からず、売れない月の費用を0円にしたい。スタンダードは初期費用も月額も0円で、費用は売れたときの手数料と、引き出すときの振込手数料だ。上の例示では、月商10万円のときスタンダードの費用が表の中でいちばん小さい。
-- 個人で始めて、カード以外の支払い方法もまとめて使いたい。BASEかんたん決済は申請すれば原則すぐに使え、個人でもキャリア決済を使える。ただし、コンビニ払いや銀行振込では購入者側に手数料がかかる。
+- 個人で始めて、カード以外の支払い方法もまとめて使いたい。BASEかんたん決済は申請すれば原則すぐに使え（新しいショップのカード決済は通常1〜3営業日後）、個人でもキャリア決済を使える。ただし、コンビニ払いや銀行振込では購入者側に手数料がかかる。
 - 売上金を引き出す時期を自分で決めたい。手数料を払えば最短翌営業日や当日の振込も選べる（使えるショップには条件がある）。
 - 売上の増減に合わせてプランを月単位で切り替えたい。
 
