@@ -96,6 +96,9 @@ sources:
   - label: "SmartHR: Notice on a leak through unauthorized access to the CX platform KARTE (2026-11-26, in Japanese)"
     url: "https://smarthr.co.jp/news/info/20261126/"
     accessedAt: "2026-12-22"
+  - label: "SmartHR: pricing plans (in Japanese)"
+    url: "https://smarthr.jp/pricing/"
+    accessedAt: "2026-12-22"
 ---
 
 Every B2B SaaS textbook says to enter through a narrow workflow with acute pain. SmartHR chose the paperwork every Japanese company suffers through annually: employee onboarding and the year-end tax adjustment. As our first article in the SaaS category, we dissect Japan's flagship example of wedging in through labor management — where it holds the #1 share — and expanding into an HR data platform.
@@ -138,6 +141,10 @@ The publicly described runtime architecture dates from 2022, and whether it is u
 ## Business model
 
 SmartHR charges a monthly subscription scaled by employee count. Its real value, though, lies less in the pricing model than in where the data sits.
+
+:::fact
+The official pricing page (checked December 22, 2026) shows no prices. Quotes are given after hearing about the company's size and needs. The plans listed are HR Strategy, which covers everything from labor paperwork to evaluation and placement; Essential, centered on labor paperwork; and Talent Management, centered on evaluation and placement; plus a labor-only plan for companies with 50 or fewer employees and a free "¥0 plan" that can register up to 30 people. There is also a 15-day free trial.
+:::
 
 :::fact
 From the labor-management wedge, SmartHR has expanded into talent management (evaluations, staffing, skills), then HR analytics, learning management (LMS), and applicant tracking (ATS), alongside the SmartHR Plus app store for integrations. The Series E announcement explicitly named accelerating multi-product expansion as the use of funds. On December 17, 2026, SmartHR announced "Talent Management AI," a paid add-on AI agent that uses stored employee and organizational data to help, through chat, with goal setting, evaluations and drafting development plans, and with finding candidates for placement and promotion. What employees and fields it can see follows the existing permission settings, and the company says customer data is not used to train the AI. A day earlier it said its employee-facing smartphone app had passed 3 million installs (accounts that have logged in from the app) in October 2026.

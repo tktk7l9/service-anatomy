@@ -126,6 +126,9 @@ sources:
   - label: "ITmedia Business Online: Yayoi, the cautious one, moves to link with general-purpose AI tools (2026-11-13, in Japanese)"
     url: "https://www.itmedia.co.jp/business/articles/2611/13/news031.html"
     accessedAt: "2026-12-22"
+  - label: "NOVAIST: records of Notion AI conversations at Yayoi may have leaked (2026-11, in Japanese)"
+    url: "https://novaist.jp/articles/yayoi-notion-ai-data-leak/"
+    accessedAt: "2026-12-22"
 ---
 
 Japan's three-way race in cloud accounting is often told as a story about two companies, freee and Money Forward. Both are listed, and their earnings materials put out numbers every quarter. But on the screens of sole proprietors, first place has always belonged to someone else: Yayoi, founded in 1978 and maker of the "Yayoi Series" of packaged software. Its company information lists the KKR group as its shareholder; it is not listed. We read how that company keeps half the market, from its public price list, an industry survey, and the HTTP headers its app sends back.
@@ -176,6 +179,10 @@ The next door to open is Yayoi Kaikei Next, the accounting service for companies
 
 :::guess
 The observed headers suggest the online version for sole proprietors is written in ASP.NET on .NET Framework and runs on Azure App Service. The new services the developer blog describes (Next.js and NestJS GraphQL) and Misoca (containers on AWS), by contrast, are a different generation. It is presumed that inside Yayoi, existing cloud products built with technology close to its Windows packaged software run alongside newer cloud products such as Yayoi Next. That the door to AI agents opened first not in the filing app but in Misoca — acquired, and running in containers on AWS — and that the next in line is the newer Yayoi Kaikei Next for companies can be read as a sign of that generational gap. The rise in the company-wide average PR count to about 1.65x, across roughly 412 people, suggests more hands for rebuilding existing products, but public information does not tell when that will reach the filing app.
+:::
+
+:::fact
+On November 12, 2026, Yayoi announced that a vendor behind [Notion](/en/articles/notion) AI, which it uses internally, had been accessed without authorization, and that some of what staff typed and the AI's answers may have leaked. According to NOVAIST, it covers part of the records from October 5 to 24 and may include information on business contacts and staff. The number was under investigation at the time of the announcement. The company says its internal Notion is separate from the production environment that handles customer data, and that its services for customers are not affected.
 :::
 
 ## Business Model

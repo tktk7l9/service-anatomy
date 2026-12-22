@@ -84,6 +84,9 @@ sources:
   - label: "shattered.io: Discord Age Verification (summary of the October 2025 vendor breach and the December 2026 terms, 2026-12-18)"
     url: "https://shattered.io/discord-age-verification-ico-13-of-14-providers-dec-15-privacy-policy-dec-18/"
     accessedAt: "2026-12-22"
+  - label: "Discord: Nitro"
+    url: "https://discord.com/nitro"
+    accessedAt: "2026-12-22"
 ---
 
 Born in 2015 as lightweight voice chat for gaming sessions, Discord somehow became the default "standing hangout" for everything — study groups, OSS projects, fandoms, AI communities. Under the hood it is not a playground for fashionable tech. It is a showcase of pragmatism: don't replace it until it hurts; when it hurts, replace it without hesitation.
@@ -91,6 +94,10 @@ Born in 2015 as lightweight voice chat for gaming sessions, Discord somehow beca
 ## What the service is
 
 Discord is text, voice, and video communication organized into servers (communities). Gaming was the starting point, but today it serves as general-purpose standing community infrastructure.
+
+:::fact
+According to the official Nitro page (checked December 22, 2026, US display), Nitro Basic costs $2.99 a month and Nitro $9.99. Basic includes custom emoji usable on any server and uploads of up to 50 MB. Nitro adds uploads of up to 1 GB, HD video streaming and the Starter Edition of Xbox Game Pass, among other things.
+:::
 
 :::fact
 Per the official engineering blog, stored messages reached the trillions by early 2022, and as of an August 2022 post the database fleet was handling roughly 2 million requests per second. Industry statistics put MAU above 200 million (Business of Apps estimates; the Wikipedia aggregate also gives 200 million as of 2025). Revenue rests on the two-tier Nitro and Nitro Basic subscriptions, server boosts, and more recently sponsor-driven programs like Quests — for years Discord did not adopt an ad model that sells user data.

@@ -6,7 +6,7 @@ lead: "LIFULL HOME'S makes money from listing and inquiry fees: real-estate agen
 category: consumer-app
 tags: [real-estate, portal, machine-learning, kubernetes, php]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.homes.co.jp/"
 # Affiliate link placeholder: the owner must join a LIFULL HOME'S affiliate program via an ASP
@@ -114,6 +114,12 @@ sources:
   - label: "LIFULL Creators Blog: Untangling the behavior-log sending of LIFULL HOME'S Rental, and the ROI of engineering (Japanese, 2026-04)"
     url: "https://www.lifull.blog/entry/2026/04/10/100211"
     accessedAt: "2026-09-28"
+  - label: "LIFULL: unauthorized access to the LINE integration service it uses (2026-11-13, updated 11-16, in Japanese)"
+    url: "https://lifull.com/news/51097/"
+    accessedAt: "2026-12-22"
+  - label: "LIFULL: leak through unauthorized access to an internal work management tool (2026-11-19, in Japanese)"
+    url: "https://lifull.com/news/51226/"
+    accessedAt: "2026-12-22"
 ---
 
 A real-estate portal lives on inquiries. Agents who post properties and homebuilders who hand out catalogs pay because inquiries arrive. Yet this portal deletes, with its own hands, the properties that are supposed to draw them. Since 2025, LIFULL HOME'S has used AI to find "bait listings" — properties no longer on offer — and delist them automatically, and in 2026 it wired itself directly into property managers' business systems. What is it protecting, at the cost of short-term inquiries?
@@ -160,6 +166,20 @@ The core of the application, however, was long a single monolith. A March 2021 p
 
 :::guess
 In the ielove CLOUD announcement, the person in charge writes that LIFULL will keep "combining data links, AI detection and human checks." The fight against bait listings likely takes these three stages because the portal does not hold the ground truth. Whether a unit is still available is known to the property manager's business system; what reaches the portal is only the ad an agent submitted. LIFULL links managers one by one, fills the gaps with AI inference, and has people confirm the rest. The ielove CLOUD link reads as a move to widen that first stage by business system rather than company by company. Given how the team split the detail page out of the monolith and patiently peeled off even its log dependencies, it is plausible that a foundation able to take in external data daily and reflect it in listings has only come together in the last few years.
+:::
+
+## Two leaks in a week
+
+:::fact
+In November 2026, LIFULL announced two leaks in succession. According to the November 13 announcement (updated on the 16th), COMSBI, the outside integration service behind the LINE official account of LIFULL HOME'S, was accessed without authorization. LINE display names and similar data of up to 2,479 people who had added the account leaked, along with names, email addresses and postal addresses given for campaign prizes in some cases. According to the November 19 announcement, someone broke into an internal work management tool on November 14 and took information on 101 members of the public, 3,597 business contacts and 2,165 current and former employees. Neither lists credit card details.
+:::
+
+:::fact
+The November 19 announcement says that no unauthorized access to LIFULL HOME'S or its other services has been confirmed, and that the information on the 101 members of the public did not come from their use of HOME'S. The network setting that let the intruder in has been fixed.
+:::
+
+:::guess
+People looking for a home may tell a portal about their family, budget and moving date. Even when the search itself is not broken into, the outline of a life remains in the tools used for follow-up messages and internal management. For a portal that sells peace of mind, reducing the number of those surrounding tools appears to be a task alongside the accuracy of its listings.
 :::
 
 ## Business Model

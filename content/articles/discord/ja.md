@@ -84,6 +84,9 @@ sources:
   - label: "shattered.io: Discord Age Verification（2025年10月の委託先からの流出と2026年12月の規約の改定の整理、2026-12-18）"
     url: "https://shattered.io/discord-age-verification-ico-13-of-14-providers-dec-15-privacy-policy-dec-18/"
     accessedAt: "2026-12-22"
+  - label: "Discord公式: Nitro"
+    url: "https://discord.com/nitro"
+    accessedAt: "2026-12-22"
 ---
 
 2015年、ゲーム中に使える軽い音声チャットとして生まれたDiscordは、いつの間にか勉強会・OSS・推し活・AIコミュニティまで、あらゆる「常設の溜まり場」の既定値になった。その裏側は、流行の技術を次々と試す実験場ではない。「困るまで替えない、困ったら躊躇なく替える」という現実主義の見本市だ。
@@ -140,6 +143,10 @@ BleepingComputer（2026年10月28日）によれば、Discordはメンバー1,00
 ## ビジネスモデル
 
 Discordの収益設計は、SNSの標準である広告モデルからの意図的な逸脱として読むのが正しい。
+
+:::fact
+公式のNitroのページ（2026年12月22日確認、米国向けの表示）によれば、Nitro Basicは月2.99ドル、Nitroは月9.99ドルだ。Basicでは、どのサーバーでも使えるカスタム絵文字と50MBまでのファイルの送信、Nitroではそれに加えて1GBまでの送信、高画質の動画配信、Xbox Game PassのStarter Editionなどが付く。
+:::
 
 :::fact
 柱はNitro（上位）とNitro Basic（廉価）のサブスクリプションで、アップロード上限やカスタム絵文字などの快適さを売る。コミュニティ側にはサーバーブーストという「場への課金」があり、近年はゲーム連動のQuestsなどスポンサー型の収益も導入された。Wikipedia集約によれば、2026年1月にゴールドマン・サックスとJPモルガンを引受人として非公開でIPOを申請したと報じられている（報道）。当サイトが確認した範囲では、2026年12月21日時点で上場や公開の登録届出書（S-1）の提出を伝える報道は見当たらない。
