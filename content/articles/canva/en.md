@@ -79,6 +79,12 @@ sources:
   - label: "TechCrunch: Canva lays off over 1,200 people amid slowing growth (2026-11-04)"
     url: "https://techcrunch.com/2026/11/04/canva-lays-off-over-1200-people-amid-slowing-growth/"
     accessedAt: "2026-12-22"
+  - label: "Cyber Daily: Canva confirms third-party data incident (2026-10-19)"
+    url: "https://www.cyberdaily.au/security/14317-exclusive-aussie-software-giant-canva-confirms-third-party-data-incident"
+    accessedAt: "2026-12-22"
+  - label: "innovaTopia: extortion group claims 200 million rows from Canva; contract documents leaked via an outside tool in September (2026-10-17, in Japanese)"
+    url: "https://innovatopia.jp/cyber-security/cyber-security-news/118944/"
+    accessedAt: "2026-12-22"
 ---
 
 A student founder rejected by more than 100 venture capitalists grew a company to a $42 billion valuation while keeping outside-capital dependence to a minimum. Up to that point, Canva was a model of contrarian, financially disciplined growth. In 2026 that discipline met a new opponent: the cost of AI.
@@ -122,6 +128,16 @@ How the AI is built changed in 2026. According to Fast Company (2026-12-08), "Ca
 
 :::guess
 Choosing Nix — a relatively niche build tool — for container image construction looks like a deliberate technical commitment to reproducibility and lean image size for GPU-enabled builds; it carries a steeper learning curve than a typical Dockerfile-based build, but likely reduces "it used to work" incidents by pinning dependencies precisely. Processing 100 billion events a week suggests that behind the seemingly lightweight act of editing a design, real-time collaboration, version history, and AI features all flow through as events — much like Figma, a large-scale distributed system wearing the skin of a "design tool."
+:::
+
+## Customer records leaking through a feedback tool
+
+:::fact
+In the summer of 2026, Canny, an outside tool Canva used to collect product feedback, was accessed without authorization, and this gave access to some enterprise customer records in Canva's Salesforce account. According to innovaTopia, Canny told Canva on August 29 that it was investigating, and on September 16 Türkiye's data protection authority announced that 424 organizations in the country were affected. The records include staff names and business contact details as well as order forms, contracts and invoices. Canva told Cyber Daily (October 19) that its own platform and systems were not compromised, and that it removed Canny's access and informed customers where required. In October the group claiming the attack said it had taken more than 200 million rows, but no evidence has been shown to support that scale.
+:::
+
+:::guess
+No designs leaked here, but the more business contracts a company signs, the more tools it connects for sales and feedback, and the wider the area to protect. Now that Canva sells to large companies, managing what it connects to appears to have become part of how far the product is trusted.
 :::
 
 ## Business model

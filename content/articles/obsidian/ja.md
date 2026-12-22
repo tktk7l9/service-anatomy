@@ -6,7 +6,7 @@ lead: "ノートアプリの主流がクラウドへ向かった10年に、Obsid
 category: productivity
 tags: [markdown, local-first, electron, plugins, note-taking]
 publishedAt: "2026-07-16"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://obsidian.md/"
 vendor: "Obsidian"
@@ -57,6 +57,12 @@ sources:
   - label: "Obsidian Changelog（Electron/CodeMirror更新の一次記録）"
     url: "https://obsidian.md/changelog"
     accessedAt: "2026-12-21"
+  - label: "Elastic Security Labs: Phantom in the vault（2026-04-14）"
+    url: "https://www.elastic.co/security-labs/phantom-in-the-vault"
+    accessedAt: "2026-12-22"
+  - label: "Obsidian公式ヘルプ: Plugin security"
+    url: "https://obsidian.md/help/plugin-security"
+    accessedAt: "2026-12-22"
 ---
 
 NotionやEvernoteが「クラウドにすべてを預ける」方向へ進んだ10年間、その逆——「すべてを手元のファイルに残す」——を選んで世界的プロダクトになったのがObsidianだ。VCの資金を一円も入れず、10人に満たないチーム（と1匹のオフィス猫）で運営されるこのノートアプリを解剖する。
@@ -96,6 +102,16 @@ ObsidianのUXは、一般的な「使いやすさ」の物差しでは測れな�
 
 :::guess
 データ形式が「ただのMarkdownファイル」であることは、技術選定というより事業戦略とみられる。ユーザーのスイッチングコストを意図的にゼロへ近づける（いつでも他のツールで開ける）ことで、ロックインの代わりに信頼で引き留める構造だ。プラグインAPIをJavaScriptで開放したことも、少人数の開発リソースという制約を、数千のコミュニティ開発者で補う leverage として機能していると推測される。
+:::
+
+## 自由に組み替えられる道具が、入口に使われるとき
+
+:::fact
+2026年4月14日、Elastic Security Labsは、Obsidianのプラグインを悪用して遠隔操作のマルウェア「PhantomPulse」を送り込む手口を公表した。金融や暗号資産の関係者を狙ったもので、投資会社を装ってLinkedInで近づき、Telegramのグループに誘い、共有の保管庫（Vault）にログインさせる。相手がコミュニティプラグインの同期を自分で有効にすると、正規のプラグイン「Shell Commands」に仕込まれた命令が、保管庫を開いたときに動く。Elasticによれば、Obsidianの欠陥を突いたものではなく、本来の機能を悪用している。保管庫の同期だけでプラグインが勝手に入ることはなく、観測した1件の侵入は途中で止められた。公式ヘルプによれば、Obsidianは初期状態でコミュニティプラグインを動かさない制限モードになっていて、有効にしたプラグインはパソコンのファイルを読み、ネットワークに接続し、別のプログラムを入れることまでできる。
+:::
+
+:::guess
+プラグインがコマンドまで動かせる自由は、Obsidianを自分専用の道具にする力であり、同じ強さで悪用にも働く。他人から渡された保管庫では有効にしない、という一線が実用上の守りになるだろう。
 :::
 
 ## ビジネスモデル

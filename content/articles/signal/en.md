@@ -81,6 +81,12 @@ sources:
   - label: "Patrick Breyer: Chat Control 2.0 Talks End Without Deal (2026-12-09, blog of a former MEP opposed to the bill)"
     url: "https://www.patrick-breyer.de/en/chat-control-2-0-talks-end-without-deal-eu-member-states-block-child-protection-law/"
     accessedAt: "2026-12-22"
+  - label: "The Hacker News: FBI Warns Russian Intelligence Hackers Target Signal Backup Recovery Keys (2026-06-26)"
+    url: "https://thehackernews.com/2026/06/fbi-warns-russian-intelligence-hackers.html"
+    accessedAt: "2026-12-22"
+  - label: "BleepingComputer: Signal adds security warnings for social engineering, phishing attacks (2026-05-12)"
+    url: "https://www.bleepingcomputer.com/news/security/signal-adds-security-warnings-for-social-engineering-phishing-attacks/"
+    accessedAt: "2026-12-22"
 ---
 
 ## Service overview
@@ -124,6 +130,20 @@ In September 2023, Signal upgraded its key agreement to PQXDH, layering post-qua
 
 :::guess
 Being among the first major messengers to move to post-quantum cryptography suggests Signal's true product is not the app but trust in the protocol. Since credibility with the cryptographic community is the source of both donations and adoption, falling behind on a cryptographic generation change would be a business risk in itself. Consolidating the core in Rust likewise reads as a choice dictated by this organization's particular risk structure: a single memory-safety flaw could destroy the trust everything rests on.
+:::
+
+## The encryption holds; people are deceived
+
+:::fact
+Warnings about hijacked Signal accounts kept coming in 2026. According to The Hacker News, the FBI and CISA said in March that phishing by attackers tied to Russian intelligence had already compromised thousands of accounts worldwide, and on June 26 they described a change in method. Someone posing as Signal support walks the target through turning on backups and pasting the recovery key into a chat. With that key, an attacker can read past messages and may take over the account. Neither Signal's encryption nor its app has been broken. Anyone who has shared a key is advised to generate a new one in Settings and to check Linked Devices for anything they do not recognize.
+:::
+
+:::fact
+Signal responded on the screen as well. According to BleepingComputer, in May it added a "Name not verified" label for people who message directly, a label showing that there are no groups in common, and a confirmation before accepting a message from someone new. The app says on the spot that Signal will never ask for a registration code, PIN or recovery key.
+:::
+
+:::guess
+The recovery key came with the backups introduced in 2025. The convenience of getting conversations back after losing a phone is the other side of the fact that anyone holding the key can get them back. The more consistently the operator holds nothing, the more the last line of defense gathers in the key in the user's hands, and attacks appear to be heading there.
 :::
 
 ## Business model

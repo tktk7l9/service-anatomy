@@ -6,7 +6,7 @@ lead: "'Rails doesn't scale' has been conventional wisdom for years. Shopify has
 category: saas
 tags: [e-commerce, ruby-on-rails, saas, google-cloud, open-source]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.shopify.com/"
 affiliate:
@@ -71,6 +71,15 @@ sources:
   - label: "Ruby on Rails Foundation: on Shopify"
     url: "https://rubyonrails.org/foundation/shopify"
     accessedAt: "2026-07-20"
+  - label: "Merchant Fraud Journal: Hijacked Shopify Apps Redirected Shoppers to Fake Checkouts"
+    url: "https://www.merchantfraudjournal.com/hijacked-shopify-apps-redirected-shoppers-to-fake-checkouts/"
+    accessedAt: "2026-12-22"
+  - label: "Roman Zipp: Statements from Companies involved in Shopify Checkout Hijack (collected vendor statements)"
+    url: "https://romanzipp.com/blog/statements-from-companies-involved-in-shopify-checkout-hijack"
+    accessedAt: "2026-12-22"
+  - label: "ShopVision: Triple Whale Data Breach (November 2026)"
+    url: "https://www.shopvision.ai/blog/triple-whale-data-breach-november-2026-what-happened-and-what-data-was-exposed"
+    accessedAt: "2026-12-22"
 ---
 
 "Rails doesn't scale" has been industry conventional wisdom for over two decades — and one company has spent that entire time disproving it head-on. Rather than migrating off Rails, Shopify reached into Ruby itself to rejuvenate it, carrying the framework all the way to a scale that now processes $378 billion a year in merchandise volume.
@@ -123,6 +132,20 @@ Not switching frameworks reads as a rational call to preserve two decades of acc
 :::
 
 Correction (September 28, 2026). The first version said preparation for BFCM took "eight months" starting in March, which was incorrect. The official blog describes the preparation period as "nine months."
+
+## When the app ecosystem became the door to a fake checkout
+
+:::fact
+In October 2026, shoppers at Shopify stores were found to be sent to a fake payment page through apps installed in those stores. According to Merchant Fraud Journal and the vendor statements collected by Roman Zipp, the developer who discovered it, three apps are confirmed to have been compromised: Hulk Product Options (HulkApps), Selleasy (Logbase) and Swym Wishlist Plus. Injected scripts collected card and personal details on a lookalike page and then returned shoppers to the real checkout. Orders completed normally, and the script ran only once per visit, so merchants testing their own store could easily miss it. The number of stores affected has not been published.
+:::
+
+:::fact
+Shopify took down the listings or features of the apps concerned. One outside count says 478 apps disappeared from the store between October 14 and 22, but Shopify has not confirmed that number or explained most of the removals. In November, the analytics tool Triple Whale announced unauthorized access to internal systems that it had detected on October 31. According to a store that notified its customers, the data includes names, email addresses, phone numbers, postal addresses and total spending, and does not include card details.
+:::
+
+:::guess
+In neither case was Shopify itself broken into. To a shopper, though, it all happened inside the same store. The mechanism that lowered the barrier to entry, adding features from thousands of apps, is also a path that spreads the compromise of one app to many stores. For merchants, regularly reviewing how many apps are installed and what access each one has appears to be the realistic defense.
+:::
 
 ## Business model
 

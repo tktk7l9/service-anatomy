@@ -81,6 +81,12 @@ sources:
   - label: "Patrick Breyer: Chat Control 2.0 Talks End Without Deal（2026-12-09・法案に反対する元欧州議会議員のブログ）"
     url: "https://www.patrick-breyer.de/en/chat-control-2-0-talks-end-without-deal-eu-member-states-block-child-protection-law/"
     accessedAt: "2026-12-22"
+  - label: "The Hacker News: FBI Warns Russian Intelligence Hackers Target Signal Backup Recovery Keys（2026-06-26）"
+    url: "https://thehackernews.com/2026/06/fbi-warns-russian-intelligence-hackers.html"
+    accessedAt: "2026-12-22"
+  - label: "BleepingComputer: Signal adds security warnings for social engineering, phishing attacks（2026-05-12）"
+    url: "https://www.bleepingcomputer.com/news/security/signal-adds-security-warnings-for-social-engineering-phishing-attacks/"
+    accessedAt: "2026-12-22"
 ---
 
 ## サービス解説
@@ -124,6 +130,20 @@ Signalの暗号プロトコルは2023年9月、鍵合意をPQXDHへ更新した�
 
 :::guess
 主要メッセンジャーの中で最初期に耐量子暗号へ移行した動きは、Signalの本当の製品が「アプリ」ではなく「プロトコルへの信頼」であることの表れとみられる。暗号学界からの信頼が寄付と採用（他社製品への波及を含む）の源泉である以上、暗号の世代交代で後手に回ることは事業リスクそのものになる。コアをRustに寄せた設計も、メモリ安全性の欠陥が一発で信頼を毀損するという、この組織特有のリスク構造から導かれた選択と推測される。
+:::
+
+## 暗号は破られず、人がだまされる
+
+:::fact
+2026年は、Signalのアカウントを乗っ取る手口への警告が続いた。The Hacker Newsによれば、FBIとCISAは3月、ロシアの情報機関とつながる攻撃者のフィッシングで、世界で数千のアカウントがすでに侵害されたと注意を促し、6月26日には手口の変化を伝えた。Signalのサポートを名乗る相手が、バックアップを有効にさせ、復元用の鍵をチャットに貼らせる。鍵が渡ると、過去のメッセージを読まれ、アカウントも奪われうる。Signalの暗号やアプリが破られたわけではない。もし渡してしまったら、設定で新しい鍵を作り直し、「リンク済みデバイス」に見覚えのない端末がないかを確かめるよう勧めている。
+:::
+
+:::fact
+Signalも画面の側で手を打った。BleepingComputerによれば、5月に、直接連絡してきた相手への「名前は未確認」という表示、共通のグループがないことの表示、新しい相手からの連絡を受ける前の確認などを加えた。Signalが登録コードやPIN、復元用の鍵を尋ねることはない、とその場で伝える。
+:::
+
+:::guess
+復元用の鍵は、2025年に始まったバックアップとともに生まれた。端末をなくしても会話を取り戻せる便利さは、その鍵を持つ人なら誰でも取り戻せることと表裏の関係にある。運営が中身を持たない設計を貫くほど、最後の守りは利用者の手元の鍵に集まり、攻撃もそこへ向かうとみられる。
 :::
 
 ## ビジネスモデル

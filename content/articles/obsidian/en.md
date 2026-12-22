@@ -6,7 +6,7 @@ lead: "In a decade when note-taking apps rushed to the cloud, Obsidian bet the o
 category: productivity
 tags: [markdown, local-first, electron, plugins, note-taking]
 publishedAt: "2026-07-16"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 lastVerified: "2026-12-21"
 serviceUrl: "https://obsidian.md/"
 vendor: "Obsidian"
@@ -57,6 +57,12 @@ sources:
   - label: "Obsidian Changelog (primary record of Electron/CodeMirror updates)"
     url: "https://obsidian.md/changelog"
     accessedAt: "2026-12-21"
+  - label: "Elastic Security Labs: Phantom in the vault (2026-04-14)"
+    url: "https://www.elastic.co/security-labs/phantom-in-the-vault"
+    accessedAt: "2026-12-22"
+  - label: "Obsidian Help: Plugin security"
+    url: "https://obsidian.md/help/plugin-security"
+    accessedAt: "2026-12-22"
 ---
 
 While Notion and Evernote spent a decade moving everything into the cloud, Obsidian chose the opposite — keep everything in files on your own machine — and became a global product for it. This is a dissection of a note-taking app run by fewer than ten people (plus one office cat) with zero venture capital.
@@ -96,6 +102,16 @@ The desktop app is built on Electron and the editor on CodeMirror — both verif
 
 :::guess
 Storing data as plain Markdown files reads less like a technical choice than a business strategy: deliberately driving switching costs toward zero (any other tool can open your notes at any time) and retaining users through trust instead of lock-in. Opening the plugin API in JavaScript likewise functions as leverage — thousands of community developers compensating for a small development team.
+:::
+
+## When a tool you can reshape becomes the way in
+
+:::fact
+On April 14, 2026, Elastic Security Labs described a method that abuses Obsidian plugins to deliver remote-control malware it calls PhantomPulse. The targets were people in finance and cryptocurrency. The attackers posed as an investment firm, made contact on LinkedIn, moved the conversation to a Telegram group and had the target log in to a shared vault. If the target then turned on syncing of community plugins, commands planted in the legitimate Shell Commands plugin ran when the vault was opened. According to Elastic, the attack does not exploit a flaw in Obsidian but abuses features as intended. Syncing a vault cannot by itself install a plugin, and the one intrusion Elastic observed was stopped partway. According to the official help, Obsidian starts in Restricted Mode, which does not run community plugins, and a plugin that has been turned on can read files on the computer, connect to the internet and even install other programs.
+:::
+
+:::guess
+Plugins that can go as far as running commands are what makes Obsidian a tool of one's own, and the same power serves abuse just as well. In practice, not turning them on in a vault handed over by someone else is probably the line that protects.
 :::
 
 ## Business Model
