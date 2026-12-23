@@ -1049,6 +1049,12 @@
     "siteName": "会計ソフトは弥生株式会社",
     "fetchedAt": "2026-09-29"
   },
+  "youtube": {
+    "url": "https://www.youtube.com/",
+    "title": "YouTube",
+    "image": "https://www.youtube.com/img/desktop/yt_1200.png",
+    "fetchedAt": "2026-12-23"
+  },
   "zapier": {
     "url": "https://zapier.com/",
     "title": "Zapier: Automate AI Workflows, Agents, and Apps",

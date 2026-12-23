@@ -1091,6 +1091,11 @@ main:focus {
   gap: 1em;
 }
 
+/* Browsers indent dd by 40px, which pushed the value past the card's padding. */
+.score-row dd {
+  margin: 0;
+}
+
 .score-axis {
   font-size: 0.8rem;
   color: var(--ink-soft);
