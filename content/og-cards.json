@@ -645,6 +645,12 @@
     "description": "毎日の歩数で、あなただけのデジタル植物が育つ。AIが生成するユニークなアートを、歩いて咲かせよう。",
     "fetchedAt": "2026-08-06"
   },
+  "pixiv": {
+    "url": "https://www.pixiv.net/",
+    "title": "pixiv",
+    "fetchedAt": "2026-12-23",
+    "siteName": "pixiv"
+  },
   "planetscale": {
     "url": "https://planetscale.com/",
     "title": "PlanetScale - the world’s fastest and most scalable cloud hosting for Vitess, Neki, and Postgres",
