@@ -1495,51 +1495,60 @@ main:focus {
 
 /* ---------- comparison (head-to-head format) ---------- */
 
-.compare-header,
-.compare-score-row {
-  display: grid;
-  grid-template-columns: 6em minmax(0, 1fr) minmax(0, 1fr);
-  align-items: center;
-  gap: 1em;
+.compare-scores {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
 }
 
-.compare-header {
-  margin: 0 0 0.6rem;
-  font-weight: 700;
+.compare-scores tr > :first-child {
+  width: 5.5rem;
+  padding-left: 0;
+}
+
+.compare-scores th,
+.compare-scores td {
+  padding: 0.45rem 0 0.45rem 1rem;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.compare-scores thead th {
   font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  vertical-align: bottom;
 }
 
-.compare-score-rows {
-  margin: 0;
-  display: grid;
-  gap: 0.75rem;
-}
-
-.compare-score-row dt {
+.compare-scores th[scope="row"] {
   font-size: 0.8rem;
+  font-weight: 400;
   color: var(--ink-soft);
 }
 
-.compare-score-cell {
-  margin: 0;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 2.6em;
-  align-items: center;
-  gap: 0.7em;
+.compare-scores .score-value {
+  display: block;
+  text-align: left;
+  line-height: 1.5;
 }
 
-.compare-overall {
-  margin: 1.2rem 0 0;
-  padding-top: 1rem;
+.compare-scores tbody tr:last-child > * {
+  padding-bottom: 1.1rem;
+}
+
+.compare-scores tfoot tr > * {
   border-top: 1px solid var(--rule);
-  display: grid;
-  grid-template-columns: 6em minmax(0, 1fr) minmax(0, 1fr);
-  gap: 1em;
-  text-align: center;
+  padding-top: 0.8rem;
+  padding-bottom: 0;
 }
 
-.compare-overall > span:first-child {
-  grid-column: 2;
+.compare-scores .score-overall-value {
+  font-family: var(--display);
+  font-size: 1.9rem;
+  font-weight: 500;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
 }
 
 .compare-tech-groups {
