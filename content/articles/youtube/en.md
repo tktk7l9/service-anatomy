@@ -95,6 +95,9 @@ sources:
   - label: "Insurance Journal: Google and Meta denied new trial in youth addiction case (2026-06-11)"
     url: "https://amp.insurancejournal.com/news/national/2026/06/11/873311.htm"
     accessedAt: "2026-12-23"
+  - label: "Ministry of Internal Affairs and Communications: FY2025 survey of media use (published 2026-06-26, PDF, in Japanese)"
+    url: "https://www.soumu.go.jp/main_content/001079136.pdf"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "People who upload videos"
@@ -106,6 +109,8 @@ aiTraining:
 ---
 
 YouTube lets anyone post a video and anyone watch for free. In Japan, over 80 million people use it each month, more than 95% of adults who are online.
+
+Age still makes a difference, though. In a December 2025 survey of 1,800 people aged 13 to 79 by Japan's Ministry of Internal Affairs and Communications, 81.5% used YouTube. The share is above 90% from the teens to the 40s, 72.6% in the 60s, and 48.5%, about half, in the 70s.
 
 This article uses public information to look at what it costs to remove the ads, on what terms people who post are paid, and what changes in February 2027.
 

@@ -118,6 +118,9 @@ sources:
   - label: "ByteByteGo: Instagramの基盤の広げ方"
     url: "https://blog.bytebytego.com/p/how-instagram-scaled-its-infrastructure"
     accessedAt: "2026-12-23"
+  - label: "総務省: 令和7年度 情報通信メディアの利用時間と情報行動に関する調査報告書（2026-06-26公表、PDF）"
+    url: "https://www.soumu.go.jp/main_content/001079136.pdf"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "公開の投稿とコメント"
@@ -141,6 +144,8 @@ Instagramは、写真と動画を見せ合うサービスだ。2010年に、撮�
 
 :::fact
 日本の利用者について、Metaの公式サイトで確認できた数字は、2019年3月の3,300万が最後だった。Wikipediaに載っている推計では、2025年1月に約5,750万人で、国別では6番目に多い。
+
+2025年12月に総務省が13〜79歳の1,800人に聞いた調査では、54.8%がInstagramを使っていた。20代が82.6%で最も高く、30代は76.6%、40代は67.1%、70代でも15.8%が使っている。前の年より増え、女性のほうが多い。
 :::
 
 :::pull

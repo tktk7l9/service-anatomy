@@ -114,6 +114,9 @@ sources:
   - label: "TikTok Newsroom: TikTok Ad-Free in the UK (2026-05-11)"
     url: "https://newsroom.tiktok.com/introducing-tiktok-ad-free-more-choices-for-how-you-experience-ads?lang=en-GB"
     accessedAt: "2026-12-23"
+  - label: "Ministry of Internal Affairs and Communications: FY2025 survey of media use (published 2026-06-26, PDF, in Japanese)"
+    url: "https://www.soumu.go.jp/main_content/001079136.pdf"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Posts (terms from January 14, 2027)"
@@ -175,6 +178,8 @@ On December 15, 2026, the US House Select Committee on China questioned Will Far
 
 :::fact
 TikTok announced in November 2025 that it had more than 42 million monthly users in Japan, about one in three people. The figure combines the main app and the lighter TikTok Lite without counting anyone twice. It says more than 2.26 million people there are active as creators (TikTok Newsroom).
+
+In a December 2025 survey of 1,800 people aged 13 to 79 by Japan's Ministry of Internal Affairs and Communications, 36.7% used TikTok, up from the year before. Teenagers were highest at 67.9%, followed by people in their 20s at 61.5%, and 42.6% of people in their 40s used it too.
 :::
 
 For viewers it is still a free app. A paid plan without ads exists in the UK, at £3.99 a month for people aged 18 and over. We found no sign of it in Japan.

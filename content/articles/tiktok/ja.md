@@ -114,6 +114,9 @@ sources:
   - label: "TikTok公式ニュースルーム: 英国の広告なしプラン（2026-05-11）"
     url: "https://newsroom.tiktok.com/introducing-tiktok-ad-free-more-choices-for-how-you-experience-ads?lang=en-GB"
     accessedAt: "2026-12-23"
+  - label: "総務省: 令和7年度 情報通信メディアの利用時間と情報行動に関する調査報告書（2026-06-26公表、PDF）"
+    url: "https://www.soumu.go.jp/main_content/001079136.pdf"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "投稿（2027年1月14日からの規約）"
@@ -175,6 +178,8 @@ TikTokはByteDanceの子会社TikTok Ltd.（ケイマン諸島法人、拠点は
 
 :::fact
 日本の月間利用者は、2025年11月に4,200万人を超えたと発表された。軽量版のTikTok Liteを合わせ、重なりを除いた数で、およそ3人に1人にあたる。投稿して活動するクリエイターは226万人を超えるという（TikTok公式）。
+
+総務省が2025年12月に13〜79歳の1,800人に聞いた調査では、TikTokを使う人は36.7%で、前の年より増えた。10代が67.9%で最も高く、20代は61.5%、40代も42.6%が使っている。
 :::
 
 見る人にとっては、いまも無料のアプリだ。広告を消す有料プランは、英国で18歳以上に月3.99ポンドで始まっているが、日本での提供は確認できていない。
