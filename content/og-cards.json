@@ -989,6 +989,12 @@
     "image": "https://techacademy.jp/_nuxt/ogp/og-image.jpg",
     "fetchedAt": "2026-09-30"
   },
+  "telegram": {
+    "url": "https://telegram.org/",
+    "title": "Telegram",
+    "fetchedAt": "2026-12-23",
+    "siteName": "Telegram"
+  },
   "temu": {
     "url": "https://www.temu.com/",
     "fetchedAt": "2026-08-06"
