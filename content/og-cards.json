@@ -880,6 +880,12 @@
     "siteName": "Studio｜ノーコードWeb制作プラットフォーム",
     "fetchedAt": "2026-11-02"
   },
+  "substack": {
+    "url": "https://substack.com/",
+    "title": "Substack",
+    "fetchedAt": "2026-12-23",
+    "siteName": "Substack"
+  },
   "suno": {
     "url": "https://suno.com/",
     "title": "Suno | AI Music Generator",
