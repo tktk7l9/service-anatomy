@@ -6,7 +6,7 @@ lead: "note's front page has no ranking. The company has explained again and aga
 category: media
 tags: [creator-economy, publishing, subscription, nextjs, ruby-on-rails, llm, aws, ai]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://note.com/"
 # Affiliate link placeholder: no public affiliate or referral program for note pro or note
@@ -108,6 +108,9 @@ sources:
   - label: "note Help: FAQ on the AI training compensation program (in Japanese)"
     url: "https://www.help-note.com/hc/ja/articles/44723422427417-note%E3%81%AEAI%E5%AD%A6%E7%BF%92%E5%AF%BE%E4%BE%A1%E9%82%84%E5%85%83%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F"
     accessedAt: "2026-12-22"
+  - label: "note: When memberships are billed (official help, in Japanese)"
+    url: "https://www.help-note.com/hc/ja/articles/60464028042009"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Text of your articles (paid ones included)"
@@ -148,7 +151,7 @@ note's experience is aimed at two things at once: writers who are not pulled aro
 
 - **No rankings.** In the February 2026 interview, Kato explains that rankings push creators toward writing for numbers and erode diversity. What the front page shows instead is 53 categories, topics refreshed every hour, a new "Trending" section and a personalized "For you" section.
 - **An LLM reads and classifies each article.** According to the interview and an April 2026 event report, an LLM attaches tags and a quality score almost as soon as an article is posted, sorts it into topics, and matches it against each reader's behavior. Articles that look like AI-generated text pasted in as-is are given lower display priority, and aggressive expressions are detected. Impressions through category pages had grown about 4.5x and page views about 2.6x (approximate) by the end of February 2026.
-- **Selling opens up in steps.** According to the note premium page, monthly memberships have been available to free members since July 2022. The ¥500-a-month note premium adds subscription magazines, scheduled posting, a price ceiling of up to ¥100,000, an increase in magazines per account from 21 to 1,000, and an increase in daily file uploads from 10 to 100. The first month is free.
+- **Selling opens up in steps.** According to the note premium page, monthly memberships have been available to free members since July 2022. Its help pages say that since August 3, 2026, people who join are billed each month on the day they joined instead of on the 1st (some existing memberships can stay on the 1st). The ¥500-a-month note premium adds subscription magazines, scheduled posting, a price ceiling of up to ¥100,000, an increase in magazines per account from 21 to 1,000, and an increase in daily file uploads from 10 to 100. The first month is free.
 - **Japanese articles go abroad.** According to the earnings presentation, AI translation started for some creators in March 2026, extended to English translations of free articles for all creators in May, and in late August to English for paid articles and Korean for free articles. It adds that NAVER's "AI Briefing" in Korea has started citing note articles.
 - **The weak spot is how hard the fees are to read.** From what a reader pays, note deducts a platform fee set by content type and a processing fee set by payment method. The same ¥1,000 article leaves the writer with a different amount depending on how the reader paid.
 
