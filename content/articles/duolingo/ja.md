@@ -118,6 +118,9 @@ sources:
   - label: "Fortune: 「AIファースト」の文章についてのCEOの説明（2025-08-18、英語）"
     url: "https://fortune.com/2025/08/18/duolingo-ceo-admits-controversial-ai-memo-did-not-give-enough-context-insists-company-never-laid-off-full-time-employees/"
     accessedAt: "2026-12-23"
+  - label: "RecurDash: Super Duolingoの解約（英語、公式の説明の引用つき）"
+    url: "https://recurdash.com/guides/how-to-cancel-duolingo-plus"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "話した音声"
@@ -127,6 +130,13 @@ aiTraining:
   note: "音声は、アプリの設定で製品の改善のための共有をオフにできる。文章を止める設定は見つかっていない。子どもの音声は対象外。第三者のまとめによる内容で、ポリシーの本文は直接取得できていない。"
   sourceUrls:
     - "https://isittrainingonme.com/app/duolingo/"
+cancellation:
+  plan: "Super"
+  ends: period-end
+  refund: none
+  note: "払った期間の終わりまで使える。連続の記録と学習の進み具合は残る。ウェブで入った人はウェブで、iPhoneやAndroidのアプリで入った人は、それぞれのストアの画面でやめる。使わなかった分の返金はない。"
+  sourceUrls:
+    - "https://recurdash.com/guides/how-to-cancel-duolingo-plus"
 ---
 
 語学アプリは無数にあるが、「アプリを開かないと落ち着かない」状態まで人を持っていけるのはDuolingoだけだ。教材の質ではなく継続の設計で勝つ——このプロダクト哲学は賛否両方の議論を生みながら、6,000万人を超える人を毎日連れ戻し続けている。

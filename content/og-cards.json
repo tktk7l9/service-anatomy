@@ -6,6 +6,12 @@
     "image": "https://images.ctfassets.net/2h488pz7kgfv/4JAm44Htcrinu0sTomaEGi/1f7be85af3138e1d38bb31fe5ad6425b/open-graph-1password-business.jpg",
     "fetchedAt": "2026-09-28"
   },
+  "abema": {
+    "url": "https://abema.tv/",
+    "title": "ABEMA",
+    "fetchedAt": "2026-12-23",
+    "siteName": "ABEMA"
+  },
   "ablenet": {
     "url": "https://www.ablenet.jp/",
     "title": "ABLENET®（エイブルネット）｜ホスティングサービス",

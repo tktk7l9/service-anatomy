@@ -98,6 +98,9 @@ sources:
   - label: "DeepL公式: 料金プラン"
     url: "https://www.deepl.com/ja/pro?cta=features-compare"
     accessedAt: "2026-12-23"
+  - label: "DeepLヘルプセンター: 解約（英語）"
+    url: "https://support.deepl.com/hc/en-us/articles/360020723719-Cancel-subscription"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "無料版（翻訳・Write）"
@@ -108,6 +111,13 @@ aiTraining:
   sourceUrls:
     - "https://www.deepl.com/en/privacy"
     - "https://isittrainingonme.com/app/deepl/"
+cancellation:
+  plan: "Pro"
+  ends: period-end
+  refund: conditional
+  note: "請求期間の終わりまで使える。年払いなら1年の終わりまで。次の請求を避けるには、支払いの日の1日以上前に手続きをする。途中でやめた分の返金はない。返金の頼み方は、別のページにある。"
+  sourceUrls:
+    - "https://support.deepl.com/hc/en-us/articles/360020723719-Cancel-subscription"
 ---
 
 2017年、ケルンの小さな会社が公開した翻訳サービスは、広告費ではなく「Googleより自然」という口コミだけで世界に広がった。それから数年、生成AIが翻訳を「ついでに」こなすようになり、DeepLは挑戦者から防衛側に立場を変えた。当サイトで取り上げた[Nani翻訳](/ja/articles/nani-translation)のような「翻訳UXの再発明」勢とも、汎用LLMとも違う、「専業の砦」戦略を解剖する。

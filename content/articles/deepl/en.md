@@ -98,6 +98,9 @@ sources:
   - label: "DeepL: plans and pricing (Japanese page)"
     url: "https://www.deepl.com/ja/pro?cta=features-compare"
     accessedAt: "2026-12-23"
+  - label: "DeepL Help Center: cancel subscription"
+    url: "https://support.deepl.com/hc/en-us/articles/360020723719-Cancel-subscription"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Free (translator, Write)"
@@ -108,6 +111,13 @@ aiTraining:
   sourceUrls:
     - "https://www.deepl.com/en/privacy"
     - "https://isittrainingonme.com/app/deepl/"
+cancellation:
+  plan: "Pro"
+  ends: period-end
+  refund: conditional
+  note: "It works to the end of the billing period, which is the end of the year on a yearly plan. To avoid the next charge, cancel at least one day before the payment date. No credit is given for unused time; how to ask for a refund is on a separate page."
+  sourceUrls:
+    - "https://support.deepl.com/hc/en-us/articles/360020723719-Cancel-subscription"
 ---
 
 In 2017, a small company in Cologne released a translation service that spread worldwide without an ad budget — purely on the phrase "more natural than Google." A few years later, generative AI began translating as a side effect, and DeepL's position flipped from challenger to defender. We dissect its "specialist fortress" strategy — distinct both from translation-UX reinventors like [Nani Translation](/en/articles/nani-translation) and from the general-purpose LLMs.
