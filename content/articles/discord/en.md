@@ -108,6 +108,9 @@ sources:
   - label: "Pryv: Does Discord Use Your Data for AI?"
     url: "https://www.pryv.ai/guides/does-discord-use-your-data-for-ai"
     accessedAt: "2026-12-22"
+  - label: "Digital Citizen: Double Counter Discord bot breach (October 2026)"
+    url: "https://www.digitalcitizen.life/double-counter-discord-bot-breach-275000-emails/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Messages and other data"
@@ -175,6 +178,12 @@ The terms and privacy policy were renewed on December 15, 2026. According to PPC
 
 :::fact
 The realtime platform is Elixir, documented in the official Elixir case study. Message storage is detailed in the official blog (March 2023): running 177 Cassandra nodes hit its limits, prompting a migration to 72 ScyllaDB nodes. P99 latency for fetching historical messages improved from 40–125ms to 15ms, and inserts from 5–70ms to 5ms. The migration tool was rewritten in Rust, processed 3.2 million records per second, and moved trillions of messages in nine days. Rust data services sit between the API and the databases, coalescing requests to hot partitions. Most hardware runs in Google Cloud, where a "super-disk" combining Local SSDs and Persistent Disks stopped disk operations from queueing up even at peak load, per the official blog. Voice and video are WebRTC-based.
+:::
+
+:::fact
+Bots are run by outside companies, so how well they are protected varies by company. On October 4, 2026, Tellter, the French company behind Double Counter, a bot that spots raiders and alternate accounts, was breached. According to Digital Citizen, the company's own report says the attacker copied about 28 million Discord IDs and usernames, about 27 million records of IP addresses and rough locations, and about 1 million email addresses. The attacker also took over the bot's access and posted invitations to their own server in about 50 large communities.
+
+Discord said its own systems were not breached and blocked new installs of the bot while it investigated. No passwords or card numbers were involved, according to Tellter.
 :::
 
 :::guess

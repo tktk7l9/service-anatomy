@@ -6,7 +6,7 @@ lead: "友人と最大12人。1時間ごとに来る通知に合わせて2秒だ
 category: consumer-app
 tags: [video, social, closed-sns, bereal, gen-z]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://apps.apple.com/jp/app/setlog/id6587576438"
 vendor: "New Chat Inc."
@@ -46,6 +46,12 @@ sources:
   - label: "ケータイ Watch: 2026年App Store Awards受賞の「setlog」「ダレカレ」、開発者が明かす体験づくりのこだわり（2026-12-04）"
     url: "https://k-tai.watch.impress.co.jp/docs/news/2161649.html"
     accessedAt: "2026-12-22"
+  - label: "Business Insider Japan: Setlogと若者のつながり（2026-12-03）"
+    url: "https://www.businessinsider.jp/article/2611-setlog-sns-youth-connection/"
+    accessedAt: "2026-12-23"
+  - label: "財経新聞（PR TIMES 配信）: Z Venture Capital、Setlogへの投資（2026-10-28）"
+    url: "https://www.zaikei.co.jp/releases/3686204/"
+    accessedAt: "2026-12-23"
 ---
 
 BeRealが「2分以内に投稿しないと遅刻がバレる」という緊張でZ世代を疲れさせ始めた頃、韓国で火がついた小さなアプリがその疲労そのものを製品にした。setlogは、撮る瞬間を減らし、編集する自由を奪うことで、かえって「気楽なSNS」を作り上げた。
@@ -55,7 +61,7 @@ BeRealが「2分以内に投稿しないと遅刻がバレる」という緊張�
 setlogは、最大12人までの友人グループで日常を記録するビデオSNSだ。運営はNew Chat Inc.で、韓国でのヒットをきっかけに広がった。
 
 :::fact
-投資元のDG Daiwa Venturesが2026年9月9日に出したプレスリリースによれば、New Chat Inc.は2024年設立で、本社は米国ニューヨーク、CEOはTumblrやSnapchatでの経験を持つDevin Doty氏。同社はシードラウンドでDG Daiwa Venturesから出資を受けた（金額は非公表）。Impress Watch（2026年6月）は同社をニューヨークとソウルを拠点とする企業と報じている。
+投資元のDG Daiwa Venturesが2026年9月9日に出したプレスリリースによれば、New Chat Inc.は2024年設立で、本社は米国ニューヨーク、CEOはTumblrやSnapchatでの経験を持つDevin Doty氏。同社はシードラウンドでDG Daiwa Venturesから出資を受けた（金額は非公表）。2026年10月28日には、LINEヤフーの投資会社Z Venture Capitalも同じシードラウンドへの出資を発表した。Impress Watch（2026年6月）は同社をニューヨークとソウルを拠点とする企業と報じている。
 :::
 
 :::fact
@@ -68,6 +74,8 @@ Impress Watch（2026年6月）によれば、setlogは1時間ごとに届く通�
 
 :::fact
 2026年12月3日、Appleが発表した2026年のApp Store Awardsで、setlogは文化に影響を与えたアプリの部門に選ばれた。ケータイ Watch（2026年12月4日）によれば、利用者は約1,000万人、投稿される動画は月20億本を超え、宣伝をせずに広がったという。CEOのDevin Doty氏は、動画をすべて横長にしているのは、一つの物よりもその場の雰囲気を写すためだと説明し、今後は幅広い世代での利用を目指すとしている。
+
+日本の利用者は学生が中心だ。調査会社ヴァリューズの推計では、2026年7月の月間利用者は日本で約279万人、そのうち約7割が学生だった（Business Insider Japan、2026-12-03）。
 :::
 
 :::pull
