@@ -77,7 +77,7 @@ sources:
     accessedAt: "2026-10-19"
   - label: "Notion公式: 料金プラン（プラン構成・AIの提供範囲・カスタムエージェントの従量課金）"
     url: "https://www.notion.com/pricing"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-22"
   - label: "CNBC: Notion rides AI boom to $500 million in annual revenue（2025-09・2021年10月のシリーズCで評価額100億ドル）"
     url: "https://www.cnbc.com/2025/09/18/notion-launches-ai-agent-as-it-crosses-500-million-in-annual-revenue.html"
     accessedAt: "2026-10-19"
@@ -99,9 +99,6 @@ sources:
   - label: "Notion公式ヘルプ: Notion AI security & privacy practices"
     url: "https://www.notion.com/help/notion-ai-security-practices"
     accessedAt: "2026-12-22"
-  - label: "Notion公式: 料金ページ"
-    url: "https://www.notion.com/pricing"
-    accessedAt: "2026-12-22"
   - label: "Matthias Frank: Notion無料プランのブロック上限と全プランのファイル容量上限（2026年12月）"
     url: "https://matthiasfrank.de/en/notion-updates/notion-free-plan-block-limit-for-one-person-workspaces-and-a-file-storage-limit-on-every-plan/"
     accessedAt: "2026-12-22"
@@ -118,6 +115,15 @@ aiTraining:
   note: "初期設定では、NotionもAIの提供元も顧客のデータを学習に使わない。AIの提供元に内容が残る期間は、Free・Plus・Businessが30日以内、Enterpriseは大半のモデルで残らない。"
   sourceUrls:
     - "https://www.notion.com/help/notion-ai-security-practices"
+incidents:
+  - date: "2026-11-11"
+    kind: "leaked"
+    via: "Fireworks AI（AIの委託先）"
+    summary: "Notion AIとの会話の記録が、管理者向けの分析機能のために残っていた場所から取得された。影響は全ワークスペースの1%未満。ページの本体は含まれない。日本の会社でも、従業員が書いた内容を通じて漏えいの発表が続いた。"
+    advice: "対象の利用者には連絡が届いている。AIとの会話に鍵や個人の情報を書いていたら、鍵は作り直す。"
+    sourceUrls:
+      - "https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor"
+      - "https://www.bleepingcomputer.com/news/security/notion-says-fireworks-breach-exposed-customer-ai-chat-transcripts/"
 ---
 
 ノート、Wiki、タスク管理、データベース。普通は別々のアプリになる機能を、Notionはたった1つの抽象——ブロック——で全部表現するという賭けに出た。この賭けはプロダクトの柔軟性として実を結んだ一方、エンジニアリングには「全ユーザーの全コンテンツが1種類の巨大なテーブルに集まる」という重い代償を課した。ローカルファイルに賭けた[Obsidian](/ja/articles/obsidian)とは正反対の道を選んだ、クラウド側の代表を解剖する。

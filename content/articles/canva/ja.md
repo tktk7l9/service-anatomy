@@ -104,6 +104,14 @@ aiTraining:
   sourceUrls:
     - "https://www.canva.com/trust/privacy/"
     - "https://isittrainingonme.com/app/canva/"
+incidents:
+  - date: "2026-09-16"
+    kind: "leaked"
+    via: "Canny（要望を集めるツール）"
+    summary: "企業の顧客の記録の一部を見られた。担当者の氏名や業務用の連絡先、注文書、契約書、請求書などが含まれる。Canvaの製品とシステムは侵害されていないとしている。"
+    sourceUrls:
+      - "https://www.cyberdaily.au/security/14317-exclusive-aussie-software-giant-canva-confirms-third-party-data-incident"
+      - "https://innovatopia.jp/cyber-security/cyber-security-news/118944/"
 ---
 
 100社を超えるベンチャーキャピタルに断られた学生起業家が、外部資金への依存を最小限に抑えたまま、評価額420億ドルの企業を育て上げた。ここまでのCanvaは、財務規律の効いた逆張り成長の見本だった。2026年は、その規律がAIの原価という新しい相手に出会った年になった。

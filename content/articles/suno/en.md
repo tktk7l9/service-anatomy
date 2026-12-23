@@ -6,7 +6,7 @@ lead: "Suno generates a complete song — lyrics, melody, and vocals — from a 
 category: ai-tool
 tags: [ai-music, generative-ai, licensing, copyright, creative-tools]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://suno.com/"
 vendor: "Suno, Inc."
@@ -86,6 +86,13 @@ aiTraining:
   note: "This includes recordings made for its voice features. The privacy notice describes no way to decline training alone."
   sourceUrls:
     - "https://suno.com/privacy"
+incidents:
+  - date: "2026-07-21"
+    kind: "leaked"
+    summary: "Have I Been Pwned reported that data from more than 55 million accounts was circulating. Most of it is email addresses or phone numbers. Tens of thousands of payment records include names, addresses, card type and expiry, and the last four digits."
+    advice: "Watch for fake emails aimed at users of this service. Do not open links; go to the official app or site yourself."
+    sourceUrls:
+      - "https://www.theregister.com/security/2026/07/21/breach-of-ai-music-platform-suno-affected-55m-user-accounts/5275514"
 ---
 
 ## Service overview

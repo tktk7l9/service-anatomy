@@ -130,7 +130,7 @@ sources:
     accessedAt: "2026-10-11"
   - label: "Shin Rental Server News: Index (August 2025 to October 2026)"
     url: "https://www.shin-server.jp/news/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-21"
   - label: "Shin Rental Server News: Transfer of services to group company XServer Inc. (2025-09-02)"
     url: "https://www.shin-server.jp/news/detail.php?view_id=1632"
     accessedAt: "2026-10-11"
@@ -173,9 +173,6 @@ sources:
   - label: "Xserver official manual: XServer MCP Server, remote version"
     url: "https://www.xserver.ne.jp/manual/man_tool_mcp_remote.php"
     accessedAt: "2026-10-11"
-  - label: "Shin Rental Server: News (Japanese)"
-    url: "https://www.shin-server.jp/news/"
-    accessedAt: "2026-12-21"
 ---
 
 Shin Rental Server is a Japanese shared hosting service for WordPress blogs and small business websites. It is run by XServer Inc., the same company behind [Xserver](/en/articles/xserver), dissected on this site, and it lines up XPageSpeed and the Xwrite WordPress theme, both developed by Xserver, and X Accelerator, whose effect was measured on Xserver's servers; the API and MCP server added in 2026 also arrived in step with the parent service. Even so, the plan names, the amount of disk, the price tags and the referral programs are designed separately. On the comparison shelf where [ConoHa WING](/en/articles/conoha-wing), [mixhost](/en/articles/mixhost), [ColorfulBox](/en/articles/colorfulbox), [Lolipop!](/en/articles/lolipop) and [Sakura Rental Server](/en/articles/sakura-rental-server) sit, the same company has placed a second product.

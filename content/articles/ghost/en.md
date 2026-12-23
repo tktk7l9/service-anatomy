@@ -6,7 +6,7 @@ lead: "Ghost's official site displays, at this very moment, its ARR ($11.1 milli
 category: media
 tags: [publishing, newsletter, open-source, nonprofit, activitypub]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://ghost.org/"
 vendor: "Ghost Foundation"
@@ -63,6 +63,13 @@ sources:
   - label: "The Hacker News: Ghost CMS CVE-2026-26980 Exploited to Hijack 700+ Sites (2026-05, updated 06-23)"
     url: "https://thehackernews.com/2026/05/ghost-cms-cve-2026-26980-exploited-to.html"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-05-25"
+    kind: "intrusion"
+    summary: "More than 700 Ghost sites that had not been updated were hijacked, and malicious code was inserted into their posts to show visitors a fake verification screen. The fix had been out since February."
+    advice: "If you host it yourself, update to 6.19.1 or later, remove any code inserted into posts and create new admin API keys. Updating alone does not remove the code."
+    sourceUrls:
+      - "https://thehackernews.com/2026/05/ghost-cms-cve-2026-26980-exploited-to.html"
 ---
 
 ## Service overview

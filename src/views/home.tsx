@@ -80,6 +80,11 @@ export function HomeView({
             {dict.home.aiTrainingLink}
             <span aria-hidden="true"> →</span>
           </a>
+          <br />
+          <a href={`/${locale}/incidents`}>
+            {dict.home.incidentsLink}
+            <span aria-hidden="true"> →</span>
+          </a>
         </p>
       </section>
 

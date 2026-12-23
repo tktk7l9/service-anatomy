@@ -6,7 +6,7 @@ lead: "Sunoは、プロンプト1つで歌詞・メロディ・ボーカルま�
 category: ai-tool
 tags: [ai-music, generative-ai, licensing, copyright, creative-tools]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://suno.com/"
 vendor: "Suno, Inc."
@@ -86,6 +86,13 @@ aiTraining:
   note: "声の機能のために録音した音声も含む。学習だけを断る方法は、プライバシーに関する通知に書かれていない。"
   sourceUrls:
     - "https://suno.com/privacy"
+incidents:
+  - date: "2026-07-21"
+    kind: "leaked"
+    summary: "5,500万件を超えるアカウントの情報が出回っていると、Have I Been Pwnedが伝えた。大半はメールアドレスか電話番号。決済の記録数万件には、氏名、住所、カードの種類と有効期限、番号の下4桁が含まれる。"
+    advice: "このサービスの利用者を狙った偽のメールに注意する。リンクは開かず、公式のアプリやサイトを自分で開いて確かめる。"
+    sourceUrls:
+      - "https://www.theregister.com/security/2026/07/21/breach-of-ai-music-platform-suno-affected-55m-user-accounts/5275514"
 ---
 
 ## サービス解説

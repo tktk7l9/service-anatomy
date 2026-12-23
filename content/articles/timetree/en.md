@@ -6,7 +6,7 @@ lead: "Everything written in a calendar has yet to happen. Born in 2015, TimeTre
 category: consumer-app
 tags: [calendar, family, advertising, google-cloud, spanner]
 publishedAt: "2026-08-06"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://timetreeapp.com/"
 vendor: "TimeTree, Inc."
@@ -132,6 +132,13 @@ sources:
   - label: "TimeTree: possible leak through unauthorized access to an outside service used at work (2026-11-12, in Japanese)"
     url: "https://timetreeapp.com/intl/ja/newsroom/2026-11-12/announce"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-11-12"
+    kind: "possible"
+    via: "Fireworks AI, which ran models for Notion AI"
+    summary: "Names and other data of 13 people who took part in surveys or interviews, five business contacts and 81 employees and others may have leaked. The company says app users' accounts, events and passwords are not affected."
+    sourceUrls:
+      - "https://timetreeapp.com/intl/ja/newsroom/2026-11-12/announce"
 ---
 
 Almost all data in the world is a log of the past. Search history, purchase history, watch history — every one of them records something already finished, and companies pour machine learning over the pile in a desperate attempt to infer what comes next. Yet there is exactly one place where users write down the future by hand: a calendar. TimeTree spent ten years mining that single fact.

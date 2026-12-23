@@ -149,6 +149,14 @@ sources:
   - label: "Railway公式ブログ: Launching Railway's Affiliate Program（2025-06-24）"
     url: "https://blog.railway.com/p/launching-affiliate-program"
     accessedAt: "2026-09-28"
+incidents:
+  - date: "2026-10-22"
+    kind: "leaked"
+    summary: "ビルドの基盤に侵入され、暗号化して保存していた環境変数の一部を読める形に戻された。対象になりうるのは、最大で全ワークスペースの1.85%。盗まれたAI事業者の鍵が、少なくとも約74万ドル分使われた。"
+    advice: "2026年10月より前に環境変数へ入れた鍵は、作り直す。"
+    sourceUrls:
+      - "https://blog.railway.com/p/preliminary-report-october-security-incident"
+      - "https://www.csoonline.com/article/4247578/hackers-stole-ai-credentials-to-get-740000-in-free-compute-railway-picked-up-the-bill.html"
 ---
 
 「コードを置けば動く」開発者向けクラウド（PaaS）は、使う側から見れば土台がどこにあるかを意識させない商売だ。Railwayも最初はGoogle Cloudの上に建っていた。変わっているのは、途中でその土台を自分で作り直すと決め、実際にラックを組み、ケーブルを這わせ、CDNまで自作したことだ。

@@ -56,13 +56,18 @@ export function requireArray(obj: Record<string, unknown>, key: string, context:
 }
 
 export function parseSources(obj: Record<string, unknown>, context: string): SourceRef[] {
-  const values = requireArray(obj, "sources", context);
-  return values.map((raw, i) => {
+  const urls = new Set<string>();
+  return requireArray(obj, "sources", context).map((raw, i) => {
     const sourceContext = `${context}: sources[${i}]`;
     const record = asRecord(raw, sourceContext, "element");
+    const url = requireHttpsUrl(record, "url", sourceContext);
+    if (urls.has(url)) {
+      fail(sourceContext, `url is already listed (${url})`);
+    }
+    urls.add(url);
     return {
       label: requireString(record, "label", sourceContext),
-      url: requireHttpsUrl(record, "url", sourceContext),
+      url,
       accessedAt: requireIsoDate(record, "accessedAt", sourceContext),
     };
   });

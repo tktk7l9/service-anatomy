@@ -6,7 +6,7 @@ lead: "On December 1, 2026, Money Forward raised its prices for sole proprietors
 category: saas
 tags: [accounting, small-business, fintech, ruby-on-rails, mcp]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://biz.moneyforward.com/tax_return/"
 affiliate:
@@ -124,6 +124,20 @@ aiTraining:
   note: "You can stop it only where that AI service has an opt-out function. Check each one before you start."
   sourceUrls:
     - "https://biz.moneyforward.com/ai-agreement/"
+incidents:
+  - date: "2026-11-19"
+    kind: "possible"
+    via: "Fireworks AI, which ran models for Notion AI"
+    summary: "Names and email addresses of 4,797 customers, business contacts and others may have leaked. The service itself was not broken into, and passwords and account details were not included."
+    sourceUrls:
+      - "https://corp.moneyforward.com/news/info/corp/20261119-mf-press-2/"
+  - date: "2026-11-20"
+    kind: "leaked"
+    via: "KARTE, a customer engagement tool by Plaid"
+    summary: "62,394 identifiers the system had given to users leaked, among other data. At the group's \"Mikatano\" service, 19,648 users' email addresses were included too. Passwords and account details were not."
+    advice: "Watch for fake emails aimed at users of this service. Do not open links; go to the official app or site yourself."
+    sourceUrls:
+      - "https://corp.moneyforward.com/news/info/corp/20261120-mf-press-1/"
 ---
 
 In Money Forward Cloud's earnings materials, sole proprietors always sit on a small line: ¥3.12B of a ¥47.67B SaaS ARR at the end of May 2026, the latest breakdown available. Yet by headcount of paying customers, they are a block as large as the corporate one. In December 2026, the price for those sole proprietors was reset. We read what Money Forward — long known for its household-budget app — adjusted through the price of its tax-filing software.

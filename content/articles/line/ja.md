@@ -143,6 +143,13 @@ aiTraining:
     - "https://www.lycorp.co.jp/ja/news/release/020594/"
     - "https://www.soumu.go.jp/main_content/001087571.pdf"
     - "https://www.lycorp.co.jp/ja/company/privacypolicy/"
+incidents:
+  - date: "2026-07-31"
+    kind: "leaked"
+    via: "Treenod（LINEゲームの提携先）"
+    summary: "「LINEゲーム」のアプリの1つから、利用者を見分ける番号などが、承認も通知もないまま外部の会社へ約4年間送られていた。件数は約803万件。総務省が行政指導をした。"
+    sourceUrls:
+      - "https://www.soumu.go.jp/menu_news/s-news/01kiban18_01000286.html"
 ---
 
 家族への「着いたよ」も、店の予約も、学校の連絡も、同じ緑のアプリを通る。LINEは、使うかどうかを選ぶ道具というより、使っている前提で物事が進む土台になった。土台になったものは、便利さよりも、壊れ方と漏れ方で評価される。この記事は、LINEが何を閉じ、どこが開いていたのかを、2026年の出来事から見る。

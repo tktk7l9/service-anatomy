@@ -6,7 +6,7 @@ lead: "PostHogのハンドブックには、自社の料金の決め方が書い
 category: dev-tool
 tags: [product-analytics, session-replay, feature-flags, open-source, clickhouse, usage-based-pricing, ai-agent, y-combinator]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-11-02"
 serviceUrl: "https://posthog.com/"
 # Affiliate link placeholder: PostHog has no public affiliate or referral program (checked
@@ -163,6 +163,13 @@ sources:
   - label: "PostHog公式ブログ: PostHog got attacked. Here's what we're doing about it（2026-12-11）"
     url: "https://posthog.com/blog/posthog-attack-dec-2026"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-12-11"
+    kind: "leaked"
+    summary: "利用者が記録やAIとの会話に平文のまま送っていた、AI事業者のAPIキー329件と、顧客321人の氏名とメールアドレスを取られた。影響は組織の0.5%未満。分析のデータや録画が持ち出された証拠はない。"
+    advice: "AI Observabilityの設定に鍵を保存していた組織は、鍵を差し替える。"
+    sourceUrls:
+      - "https://posthog.com/blog/posthog-attack-dec-2026"
 ---
 
 PostHogは、Webやアプリの利用者の行動を記録して分析するツールとして始まり、いまはセッションリプレイ、フィーチャーフラグ、A/Bテスト、エラー追跡、アンケート、ログ、外部データの取り込み、AIの観測まで、料金ページだけで14の製品と8つの追加機能を1つのアカウントに並べている。どの製品にも月ごとの無料枠があり、その先は製品ごとに使った分だけ、量が増えるほど安い単価で請求する。基本料金はなく、利用者の席数でも課金しない。この料金の形は偶然ではなく、ハンドブックに書かれた「各製品で最も安い競合に合わせ、ほかの製品で取り返す」という方針から出てきたものだ。

@@ -129,6 +129,14 @@ sources:
   - label: "さくらのサポートサイト: PHPの脆弱性への対応（2026-10-22公開・11-09更新）"
     url: "https://help.sakura.ad.jp/notification/n-2700"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-08-17"
+    kind: "possible"
+    summary: "951アカウントの利用領域と、販売管理システムにあった1,360,563アカウント分の会員情報を見られた可能性がある。外へ持ち出されたことを裏付ける事実は確認されていない。カードの情報は持っていないという。"
+    advice: "契約時に発行された初期パスワードを使い続けている人は、すぐに替える。"
+    sourceUrls:
+      - "https://www.sakura.ad.jp/corporate/information/newsreleases/2026/08/17/1968225614/"
+      - "https://www.sakura.ad.jp/corporate/wp-content/uploads/2026/09/260910-ir_1.pdf"
 ---
 
 さくらのレンタルサーバは、1台のサーバーを複数の利用者で分け合う共用のレンタルサーバーだ。WordPressのブログから会社のホームページ、メールまでを、月数百円から置ける。当サイトが解剖した[エックスサーバー](/ja/articles/xserver)、[ConoHa WING](/ja/articles/conoha-wing)、[ロリポップ！](/ja/articles/lolipop)と並ぶ国内の定番の一つだ。3社が2026年にAIエージェント向けの入口を相次いで開けたのに対し、さくらのレンタルサーバは2月、AIのクローラーやアシスタントからのアクセスを止める機能を加えた。そして8月、自社のサーバーへの不正アクセスを公表した。

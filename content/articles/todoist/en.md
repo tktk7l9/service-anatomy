@@ -6,7 +6,7 @@ lead: "Type a task name into Todoist together with \"every other Tuesday\", \"#W
 category: productivity
 tags: [task-management, productivity, sync-engine, python, voice-ai]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.todoist.com/"
 # Affiliate link placeholder: the owner must join the Todoist affiliate program
@@ -170,6 +170,13 @@ aiTraining:
   note: "A revision on October 26, 2026 widened the promise in the privacy policy to all models."
   sourceUrls:
     - "https://isittrainingonme.com/app/todoist/"
+incidents:
+  - date: "2026-11-25"
+    kind: "leaked"
+    summary: "Email addresses, password hashes in an old format and other data of about 6% of users were taken. For about 0.003%, connection tokens were included, and for some of them tasks and comments were read. The attacker had searched for keys and passwords written in tasks."
+    advice: "Create new versions of any keys or passwords you had written in tasks; deleting them is not enough. Change the password elsewhere if you reused it."
+    sourceUrls:
+      - "https://www.todoist.com/help/todoist/get-started/security-incident-in-november-2026-cG0EIACNU"
 ---
 
 A to-do app is one of the easiest pieces of software to build and one of the easiest to leave. A paper note or the reminders app that ships with every phone will do in a pinch. In that market Todoist has kept sharpening two things — how fast you can get a task in, and how instantly the same list appears on every device — and gathered more than 50 million users without leaning on outside capital.

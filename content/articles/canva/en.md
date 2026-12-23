@@ -104,6 +104,14 @@ aiTraining:
   sourceUrls:
     - "https://www.canva.com/trust/privacy/"
     - "https://isittrainingonme.com/app/canva/"
+incidents:
+  - date: "2026-09-16"
+    kind: "leaked"
+    via: "Canny, a tool for collecting feature requests"
+    summary: "Some records of business customers were viewed, including contact names, work contact details, order forms, contracts and invoices. Canva says its own products and systems were not breached."
+    sourceUrls:
+      - "https://www.cyberdaily.au/security/14317-exclusive-aussie-software-giant-canva-confirms-third-party-data-incident"
+      - "https://innovatopia.jp/cyber-security/cyber-security-news/118944/"
 ---
 
 A student founder rejected by more than 100 venture capitalists grew a company to a $42 billion valuation while keeping outside-capital dependence to a minimum. Up to that point, Canva was a model of contrarian, financially disciplined growth. In 2026 that discipline met a new opponent: the cost of AI.

@@ -6,7 +6,7 @@ lead: "拡張機能として作れば早かったはずのAIコードエディ�
 category: dev-tool
 tags: [ai, code-editor, vscode, developer-tools, funding]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://cursor.com/"
 vendor: "Anysphere, Inc.（2026年8月にSpaceXが買収。11月にGrok Buildへ改称）"
@@ -127,6 +127,14 @@ aiTraining:
   sourceUrls:
     - "https://cursor.com/data-use"
     - "https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy"
+incidents:
+  - date: "2026-11-13"
+    kind: "leaked"
+    via: "Fireworks AI（推論の委託先）"
+    summary: "主に2025年のコーディングエージェントの記録が写し取られた。プライバシーモードを使っていない利用者の0.05%未満が対象。10月29日には、不正に作られた「Claude Code」の拡張機能が、多くて5,000人に配られた可能性もある。"
+    advice: "エージェントとの会話に鍵を書いたことがある人は、その鍵を作り直す。"
+    sourceUrls:
+      - "https://www.unite.ai/cursor-traces-breach-to-access-key-exposed-by-fireworks-ai/"
 ---
 
 拡張機能として作れば、開発は数ヶ月早く終わったはずだ。CursorはあえてVS Codeをフォークするという回り道を選んだ。[Linear](/ja/articles/linear)と同じく「開発者ツールの速度」を追求するこの会社は、公式発表によれば2025年1月に経常収益が1億ドルを超え、同年11月には年換算売上が10億ドルを超えた。

@@ -6,7 +6,7 @@ lead: "Few chores are as universally hated as Japan's year-end tax adjustment. S
 category: saas
 tags: [hr, saas, rails, react, b2b]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://smarthr.jp/"
 vendor: "SmartHR"
@@ -109,6 +109,18 @@ aiTraining:
   note: "It says it applies settings that keep providers from training on the data. The terms let SmartHR itself use the data for development and quality after turning it into statistics or removing what identifies people."
   sourceUrls:
     - "https://smarthr.jp/terms/terms-smarthr/"
+incidents:
+  - date: "2026-11-26"
+    kind: "possible"
+    via: "KARTE, a customer engagement tool by Plaid"
+    summary: "561 email addresses and 60,000 hashed ones in data from May to July 2023 may have leaked. The company had ended its contract with the tool in February."
+    sourceUrls:
+      - "https://smarthr.co.jp/news/info/20261126/"
+  - date: "2026-12-21"
+    kind: "possible"
+    summary: "By mistake, a sheet with the names, companies and email addresses of 1,137 business contacts could be seen by one person at a client. Access was withdrawn, and the logs show nothing was taken, the company says."
+    sourceUrls:
+      - "https://smarthr.co.jp/news/info/20261221/"
 ---
 
 Every B2B SaaS textbook says to enter through a narrow workflow with acute pain. SmartHR chose the paperwork every Japanese company suffers through annually: employee onboarding and the year-end tax adjustment. As our first article in the SaaS category, we dissect Japan's flagship example of wedging in through labor management — where it holds the #1 share — and expanding into an HR data platform.

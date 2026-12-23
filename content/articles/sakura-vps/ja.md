@@ -6,7 +6,7 @@ lead: "「『石狩リージョン 32GB Linuxプラン』の在庫が切迫し�
 category: dev-tool
 tags: [hosting, vps, small-business, api, security, data-center, ai]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-10-13"
 expires:
   - date: "2027-01-31"
@@ -181,6 +181,13 @@ sources:
   - label: "Publickey: Linuxカーネルの深刻な脆弱性「PwnEscape」（CVE-2026-99999）（2026-10-18）"
     url: "https://www.publickey1.jp/blog/26/linuxpwnescapecve-2026-99999linux_os.html"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-08-26"
+    kind: "possible"
+    summary: "会員情報を管理するシステムに侵入され、そこに保存されていた一部の契約の管理者（root）の初期パスワードを見られた可能性がある。VPSを動かす環境に侵入の兆候はなかったとしている。"
+    advice: "2022年8月までの契約で、管理者の初期パスワードを使い続けている人は、すぐに替える。"
+    sourceUrls:
+      - "https://www.sakura.ad.jp/corporate/wp-content/uploads/2026/09/260910-ir_1.pdf"
 ---
 
 さくらのVPSは、1台の物理サーバーを仮想化して複数の利用者で分け合い、そのうちの1台分をroot権限ごと貸すサービスだ。OSの設定からソフトの導入、セキュリティ対策までを利用者が受け持つ代わりに、料金は定額で、通信量による従量課金がない。運営するのは、当サイトが解剖した[さくらのレンタルサーバ](/ja/articles/sakura-rental-server)と同じさくらインターネットで、FAQは、共用のレンタルサーバよりも自由度が高く、さくらのクラウドよりも柔軟性に欠けるものの比較的低価格でスケールアップできるサービスとして位置づける。当サイトはほかに国内の[XServer VPS](/ja/articles/xserver-vps)、海外の[DigitalOcean](/ja/articles/digitalocean)、共用サーバーの[ConoHa WING](/ja/articles/conoha-wing)も解剖しており、置き場所を選ぶ際の読み比べに使える。

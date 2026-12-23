@@ -6,7 +6,7 @@ lead: "「example.comというドメインを追加して、WordPressをイン�
 category: dev-tool
 tags: [hosting, wordpress, api, mcp, small-business]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://www.xserver.ne.jp/"
 # Affiliate link placeholder: the owner must join the Xserver program on A8.net
@@ -194,6 +194,14 @@ sources:
   - label: "エックスサーバー公式ニュース: XServer APIのClaudeコネクタ対応（2026-11-04）"
     url: "https://www.xserver.ne.jp/news_detail.php?view_id=19815"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-10-23"
+    kind: "leaked"
+    via: "ブラストメール（メール配信）"
+    summary: "ニュースやキャンペーンの配信先の全件が漏えいした。メールアドレス459,679件、氏名380,384件、利用しているサービスの名前316,453件など。ログインのパスワード、住所、決済の情報は含まれない。"
+    advice: "エックスサーバーを名乗る「契約の更新」や「料金の未払い」のメールに注意する。管理画面を自分で開いて確かめる。"
+    sourceUrls:
+      - "https://www.xserver.ne.jp/news_detail.php?view_id=19739"
 ---
 
 日本で個人がブログを始めるとき、あるいは中小企業がホームページを作るとき、サーバー選びの記事で最初に名前が挙がることが多いのがエックスサーバーだ。派手な新興クラウドではない。月額換算で1,000円前後の共用サーバーを、23年間売り続けてきた大阪の会社である。その会社が2026年、管理画面を経由せずにAIエージェントからサーバーを操作できる入口を、立て続けに開けた。

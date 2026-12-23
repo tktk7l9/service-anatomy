@@ -78,6 +78,36 @@ describe("articles/export", () => {
     expect(third).not.toHaveProperty("aiTraining");
   });
 
+  it("incidents are written out in both languages, and only when both have them", () => {
+    const incident = { date: "2026-11-20", kind: "leaked" as const, sourceUrls: ["https://example.com"] };
+    const jaIncidents = [
+      { ...incident, via: "委託先", summary: "メールアドレスが漏えいした。", advice: "偽のメールに注意する。" },
+      { ...incident, summary: "氏名が漏えいした。" },
+    ];
+    const both = makeArticle(
+      "both",
+      { incidents: jaIncidents },
+      {
+        incidents: [
+          { ...incident, via: "a contractor", summary: "Email addresses leaked.", advice: "Beware of fake emails." },
+          { ...incident, summary: "Names leaked." },
+        ],
+      },
+    );
+    const jaOnly = makeArticle("ja-only", { incidents: jaIncidents }, {});
+    const [first, second] = buildAnatomyExport([both, jaOnly], BASE, "2026-07-17").articles;
+    expect(first.incidents).toEqual([
+      {
+        ...incident,
+        via: { ja: "委託先", en: "a contractor" },
+        summary: { ja: "メールアドレスが漏えいした。", en: "Email addresses leaked." },
+        advice: { ja: "偽のメールに注意する。", en: "Beware of fake emails." },
+      },
+      { ...incident, summary: { ja: "氏名が漏えいした。", en: "Names leaked." } },
+    ]);
+    expect(second).not.toHaveProperty("incidents");
+  });
+
   it("techStack is written out preserving whether evidenceUrl is present", () => {
     const withUrl = {
       layer: "Frontend",

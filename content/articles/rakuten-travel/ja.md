@@ -6,7 +6,7 @@ lead: "楽天トラベルは、ホテルや旅館、航空券とのセット、�
 category: consumer-app
 tags: [travel, marketplace, e-commerce, family, ai]
 publishedAt: "2026-09-29"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://travel.rakuten.co.jp/"
 # Affiliate link placeholder: the owner must join Rakuten Affiliate (https://affiliate.rakuten.co.jp/)
@@ -106,6 +106,13 @@ sources:
   - label: "トラベルボイス: 楽天トラベルで不正アクセス、海外ホテル予約で最大260万件、多言語サイトで最大86万件（2026-10-26）"
     url: "https://www.travelvoice.jp/20261026-160742"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-10-26"
+    kind: "possible"
+    summary: "海外ホテルの予約サイトと多言語の予約サイトに侵入された。ログインした人の氏名、メールアドレス、電話番号などが最大約260万件と約86万件。最大約3万6,000件は、カードの下4桁や有効期限を含む。パスワードとカード番号の全桁は含まれない。"
+    advice: "このサービスの利用者を狙った偽のメールに注意する。リンクは開かず、公式のアプリやサイトを自分で開いて確かめる。"
+    sourceUrls:
+      - "https://www.travelvoice.jp/20261026-160742"
 ---
 
 家族旅行の宿を楽天トラベルで予約すると、その月の楽天市場の買い物のポイントが1倍増える。何度も泊まれば、特定の宿がさらに割り引かれる。旅行者の側から見ると「お得」の仕組みが幾重にも重なっている。では、そのポイントや割引、検索結果での上位表示、そして旅行ブログに貼られる紹介リンクの報酬は、誰の財布から出ているのか。公式の規約と過去の報道を読んでいくと、答えのかなりの部分が宿の側にあるらしいことが見えてくる。

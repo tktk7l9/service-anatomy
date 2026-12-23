@@ -6,7 +6,7 @@ lead: "Udemyのテックブログには、自社の弱点が率直に書いて�
 category: consumer-app
 tags: [online-learning, marketplace, subscription, b2b, nextjs, django]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.udemy.com/"
 # Affiliate link placeholder: the owner must join the Udemy affiliate program
@@ -147,6 +147,13 @@ aiTraining:
   note: "講師は、年に1度の期間に申し出ると生成AIのプログラムから外れられる。新しい講師は、最初の講座を公開する前ならいつでも外れられる。"
   sourceUrls:
     - "https://teach.udemy.com/genai-program-faqs/"
+incidents:
+  - date: "2026-04-26"
+    kind: "leaked"
+    summary: "受講者と講師の約140万件のメールアドレスが公開された。氏名、住所、電話番号、勤務先と役職、講師への支払い方法が結び付いている（Have I Been Pwned）。"
+    advice: "このサービスの利用者を狙った偽のメールに注意する。リンクは開かず、公式のアプリやサイトを自分で開いて確かめる。"
+    sourceUrls:
+      - "https://haveibeenpwned.com/Breach/Udemy"
 ---
 
 オンライン講座のUdemyは、「誰でも講座を出せて、誰でも1本ずつ買える」市場として大きくなった。プログラミングの講座を1本だけ買って学んだことのある日本のエンジニアも多いだろう。ところが年次報告書を読むと、稼ぎ頭はとうに入れ替わっている。いまのUdemyを支えるのは、企業が社員の人数分をまとめて払う定額制と、個人向けの定額制だ。

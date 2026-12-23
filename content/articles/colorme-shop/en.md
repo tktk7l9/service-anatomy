@@ -6,7 +6,7 @@ lead: "On September 9, 2026, ColorMe Shop announced a price revision. For renewa
 category: saas
 tags: [e-commerce, small-business, php, mysql, mcp]
 publishedAt: "2026-09-29"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://shop-pro.jp/"
 affiliate:
@@ -121,6 +121,14 @@ sources:
   - label: "ColorMe Shop official: news list (Japanese)"
     url: "https://shop-pro.jp/news/"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-11-06"
+    kind: "possible"
+    via: "Cuenote FC, an email delivery service by Ymirlink"
+    summary: "Email addresses of shop owners may have leaked. No number is given. Passwords, card details and bank details were not in the system."
+    advice: "The addresses had received a real email asking owners to check their security. If a similar one arrives, open the admin screen yourself instead of using the link."
+    sourceUrls:
+      - "https://pepabo.com/news/information/202611061100"
 ---
 
 ColorMe Shop is one of the veterans among Japan's online-store builders. It launched in 2005, more than 21 years ago. Its contract count has slipped from about 50K to about 47K over the past two years, and its revenue is roughly flat. Yet its profit keeps growing. In September 2026, its prices went up again. The reason it gave was not a cloud bill. It was "server hardware."

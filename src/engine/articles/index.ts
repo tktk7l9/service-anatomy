@@ -1,4 +1,5 @@
 import { groupByAiTraining, type AiTrainingGroup } from "./ai-training";
+import { listIncidents, type ArticleIncident } from "./incidents";
 import { loadArticles, type Article, type ArticleFile } from "./load";
 import { loadOgCards, type OgCard } from "./og-cards";
 import {
@@ -46,6 +47,11 @@ export function articlesByTech(slug: string): Article[] {
 
 export function aiTrainingGroups(): AiTrainingGroup[] {
   return groupByAiTraining(ALL_ARTICLES);
+}
+
+/** Every leak or break-in stated in the articles, newest first. */
+export function allIncidents(): ArticleIncident[] {
+  return listIncidents(ALL_ARTICLES);
 }
 
 export function ogCardFor(slug: string): OgCard | undefined {

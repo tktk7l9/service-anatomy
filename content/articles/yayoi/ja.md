@@ -135,6 +135,13 @@ sources:
   - label: "弥生公式: AI活用に関する基本方針（2026-11-09制定）"
     url: "https://www.yayoi-kk.co.jp/company/aipolicy/"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-11-12"
+    kind: "possible"
+    via: "Fireworks AI（Notion AIの委託先）"
+    summary: "従業員がNotion AIに入力した内容とAIの回答の一部が流出した可能性があり、取引先や従業員の情報が含まれるおそれがある。件数は発表の時点で調査中だった。顧客向けのサービスに影響はないとしている。"
+    sourceUrls:
+      - "https://novaist.jp/articles/yayoi-notion-ai-data-leak/"
 ---
 
 クラウド会計の三つ巴は、よく「freeeとマネーフォワード」の二社の話として語られる。どちらも上場企業で、決算資料が毎四半期に数字を出すからだ。だが個人事業主の画面の上では、首位はずっと別の会社にいる。1978年創業で、パッケージソフトの「弥生シリーズ」を持つ弥生だ。会社情報によれば株主はKKRグループで、上場はしていない。その会社が、どうやって半分のシェアを保っているのかを、公開されている料金表と調査、そしてアプリが返すHTTPヘッダーから読む。

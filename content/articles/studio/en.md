@@ -6,7 +6,7 @@ lead: "Studio's help center contains a line that is hard to forget. Designs, pag
 category: saas
 tags: [website-builder, no-code, design-tool, cms, hosting, ai]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-23"
 lastVerified: "2026-11-02"
 serviceUrl: "https://studio.design/ja"
 vendor: "Studio, Inc."
@@ -249,6 +249,14 @@ sources:
   - label: "Studio Help: Refunds on project plans"
     url: "https://help.studio.design/ja/articles/3548049"
     accessedAt: "2026-11-02"
+incidents:
+  - date: "2026-10-16"
+    kind: "possible"
+    summary: "For two weeks, data could be fetched from outside: email addresses and hashed passwords of 947,355 registered users including former ones, site contents, form submissions, API keys for connected services and more. The company is treating it as taken."
+    advice: "Change your password and the API keys of connected services. If your forms collected personal data, consider telling the people who sent it."
+    sourceUrls:
+      - "https://studio.design/ja/whats-new/unauthorized-access-2026-10"
+      - "https://studio.design/ja/whats-new/unauthorized-access-2026-10-report"
 ---
 
 Set Studio beside the no-code tools from overseas and what stands out is not its feature list but one fact: you cannot export. Design editing, CMS, forms and delivery all live inside the company, and it has built no door out. Customers stop thinking about servers and, in return, leave the foundations of their site with Studio. Nearly everything that happened to Studio in 2026, good and heavy alike, follows from that structure.

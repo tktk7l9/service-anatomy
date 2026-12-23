@@ -6,7 +6,7 @@ lead: "On December 7, 2022, Money Forward ME cut the number of financial service
 category: consumer-app
 tags: [personal-finance, fintech, subscription, ruby-on-rails, flutter, mcp]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://moneyforward.com/me"
 # Affiliate link placeholder: as of 2026-10-01 no public page confirms which ASP
@@ -151,6 +151,20 @@ sources:
   - label: "Money Forward: leak of personal information through unauthorized access to the outside service KARTE (2026-11-20, updated 11-30, in Japanese)"
     url: "https://corp.moneyforward.com/news/info/corp/20261120-mf-press-1/"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-05-01"
+    kind: "possible"
+    via: "GitHub, where the code is kept"
+    summary: "The place where the code is kept was broken into. Names or email addresses of 124 customers and identifiers of 60,449 people that were mixed into it may have leaked. The company says the live database holding household records was not entered."
+    sourceUrls:
+      - "https://support.me.moneyforward.com/hc/ja/articles/57504390625305"
+      - "https://corp.moneyforward.com/news/info/20260623-mf-press-1/"
+  - date: "2026-11-20"
+    kind: "leaked"
+    via: "KARTE, a customer engagement tool by Plaid"
+    summary: "62,394 identifiers the system had given to users leaked, among other data. The live environment of the household app was not entered, and passwords, card details and bank account details had not been passed on, the company says."
+    sourceUrls:
+      - "https://corp.moneyforward.com/news/info/corp/20261120-mf-press-1/"
 ---
 
 In Money Forward's earnings materials, the budgeting app appears as the Home segment. Of the company's ¥47.67 billion in SaaS ARR, Home's premium subscriptions account for ¥4.02 billion. The product that became the company's face now makes up less than a tenth of its revenue. Even so, users have passed 18.3 million and paying users have passed 673,000, and both keep growing. How much to give away for free: the history of where that line has been drawn is the business of this app.

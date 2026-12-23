@@ -6,7 +6,7 @@ lead: "Rakuten Travel is Rakuten Group's travel booking service, covering hotels
 category: consumer-app
 tags: [travel, marketplace, e-commerce, family, ai]
 publishedAt: "2026-09-29"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://travel.rakuten.co.jp/"
 # Affiliate link placeholder: the owner must join Rakuten Affiliate (https://affiliate.rakuten.co.jp/)
@@ -106,6 +106,13 @@ sources:
   - label: "Travel Voice: Unauthorized access at Rakuten Travel, up to 2.6 million records on overseas hotel booking and 860,000 on the multilingual site (2026-10-26, in Japanese)"
     url: "https://www.travelvoice.jp/20261026-160742"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-10-26"
+    kind: "possible"
+    summary: "The booking site for hotels abroad and the multilingual booking site were broken into. Names, email addresses, phone numbers and so on of people who had logged in may have leaked: up to about 2.6 million and 860,000 records. Up to about 36,000 include the last four digits and expiry of a card. Passwords and full card numbers were not included."
+    advice: "Watch for fake emails aimed at users of this service. Do not open links; go to the official app or site yourself."
+    sourceUrls:
+      - "https://www.travelvoice.jp/20261026-160742"
 ---
 
 Book the hotel for a family trip on Rakuten Travel, and your points on that month's Rakuten Ichiba shopping go up by one multiplier. Stay often enough, and certain hotels get cheaper still. From the traveler's side, the perks stack up layer on layer. So whose wallet pays for those points and discounts, for the top spots in search results, and for the rewards on referral links pasted into travel blogs? Read the official terms and past reporting closely and a large part of the answer appears to sit with the hotels.

@@ -6,7 +6,7 @@ lead: "PayPay's annual report says the company recorded a loss every year from i
 category: consumer-app
 tags: [fintech, payments, mobile-app, points, ipo, microservices, rust, kafka]
 publishedAt: "2026-10-07"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://paypay.ne.jp/"
 # Affiliate link placeholder: the official site shows no consumer affiliate program for the PayPay
@@ -102,6 +102,13 @@ sources:
   - label: "Keitai Watch: outage of card functions at PayPay from the night of the 25th (2026-11-25, in Japanese)"
     url: "https://k-tai.watch.impress.co.jp/docs/news/2159303.html"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-11-20"
+    kind: "takeover"
+    summary: "PayPay warned of cases in which a linked Apple, Google or Yahoo! JAPAN account was taken over and then used to get into PayPay and spend money."
+    advice: "Turn on two-factor authentication for the linked accounts. Compensation for misuse requires, among other things, applying within 60 days."
+    sourceUrls:
+      - "https://www.itmedia.co.jp/mobile/articles/2611/20/news069.html"
 ---
 
 PayPay is a payment app: you pay by scanning a QR code with your smartphone or by showing one. Launched in 2018, it became Japan's front door to paying without cash, from small neighborhood shops to utility bills. Its operator, PayPay Corporation, listed on Nasdaq in March 2026, and it now describes itself as a company that stacks credit cards, banking, securities and, soon, life insurance on top of payments. Where [Square](/en/articles/square), dissected earlier on this site, spread cashless payments from the merchant side, PayPay spread them from the user side.

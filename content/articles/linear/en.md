@@ -6,7 +6,7 @@ lead: "Issue trackers are slow and heavy — Linear was built as a rebellion aga
 category: dev-tool
 tags: [project-management, local-first, sync-engine, graphql, saas]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://linear.app/"
 vendor: "Linear"
@@ -103,6 +103,12 @@ aiTraining:
   note: "It is promised in the contract, so there is no setting to look for. The contract also forbids the model providers from training on it."
   sourceUrls:
     - "https://linear.app/legal/ai-addendum"
+incidents:
+  - date: "2026-03-24"
+    kind: "possible"
+    summary: "For about an hour, members and guests of a workspace could receive issues, comments and attachments of private teams they were not in. Nothing left the workspace, and there is no evidence of misuse, the company says."
+    sourceUrls:
+      - "https://linear.app/now/linear-incident-on-mar-24th-2026"
 ---
 
 People open Jira or Asana with an unconscious habit of waiting a beat. Linear declared that wait the enemy. Born in 2019, this issue tracker achieved speed through architecture rather than features, and spread to more than 40,000 companies including OpenAI. If [Obsidian](/en/articles/obsidian) practiced local-first thinking for notes, Linear practiced it for team SaaS.

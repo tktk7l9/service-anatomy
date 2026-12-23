@@ -6,7 +6,7 @@ lead: "makeshop's pricing page says the \"sales fee is ¥0.\" However much sales
 category: saas
 tags: [e-commerce, b2b, payments, php, go, graphql, aws, mcp]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-10-13"
 expires:
   - date: "2026-12-31"
@@ -207,6 +207,20 @@ sources:
   - label: "makeshop Magazine: when MakeRepeater, the large-marketplace integration (Item Post) and web ad delivery (Ipo Click) will resume (2026-10-28, updated December 2, Japanese)"
     url: "https://www.magazine.makeshop.jp/release20261028-2/"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-11-05"
+    kind: "leaked"
+    via: "Arara Message, an email delivery service by Arara"
+    summary: "About 12.6 million email addresses of members and buyers at the online shops using this service were taken, along with the shops' own addresses. Passwords and card details were not included."
+    advice: "Watch for fake emails aimed at users of this service. Do not open links; go to the official app or site yourself."
+    sourceUrls:
+      - "https://www.makeshop.co.jp/news/info/2026-11-05_2/"
+  - date: "2026-11-30"
+    kind: "leaked"
+    via: "KARTE, a customer engagement tool by Plaid"
+    summary: "33 shop IDs were confirmed to have leaked, and 293 may have. The company says it had not passed on shoppers' data, email addresses or passwords."
+    sourceUrls:
+      - "https://www.makeshop.co.jp/news/info/2026-11-30/"
 ---
 
 makeshop is one of the veterans among Japan's e-commerce site builders. It started in earnest in November 2004 with a ¥500-a-month plan, and its annual GMV, ¥98.2 billion in 2012, grew to ¥380.4 billion in 2025. The company history says it launched a lineup that included a free monthly plan in 2005, yet every plan on the pricing page in October 2026 is a monthly-fee plan. How does a cart that takes no sales fee make money, and how is it being rebuilt?

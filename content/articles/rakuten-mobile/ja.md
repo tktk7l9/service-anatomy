@@ -6,7 +6,7 @@ lead: "「3GBまで968円、20GB超過後もギガ無制限で3,168円」。楽�
 category: consumer-app
 tags: [telecom, subscription, family, open-ran, cdn]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://network.mobile.rakuten.co.jp/"
 # Affiliate link placeholder: the owner must join Moshimo Affiliate (https://af.moshimo.com/)
@@ -114,6 +114,13 @@ sources:
   - label: "Security NEXT: 楽天モバイルに行政指導（2025-08-22）"
     url: "https://www.security-next.com/173662"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2025-08-19"
+    kind: "takeover"
+    summary: "他人のIDとパスワードで「my 楽天モバイル」に入り、eSIMの回線を契約する手口で、少なくとも4,609人、7,002回線の情報を取られた。通話先やSMSの相手も見られる状態だった。ログイン情報は社内から漏れたものではないとしている。"
+    advice: "ほかのサービスと同じパスワードを使わない。身に覚えのない回線がないかを、契約の一覧で確かめる。"
+    sourceUrls:
+      - "https://www.security-next.com/173662"
 ---
 
 楽天モバイルは、楽天グループが2019年に始めた4番目の携帯キャリアだ。料金は「使った分だけ」の1プランに近く、無制限でも月3,000円台に収まる。ただ、この会社を料金表だけで見ると半分を見落とす。決算資料は、契約者が楽天市場などで増やしたグループの売上の効果を、モバイル事業の1回線あたりの収入（ARPU）に数えている。

@@ -116,6 +116,14 @@ sources:
   - label: "It's FOSS: GentooがCodebergでの受け付けを開始（2026-02-17、英語）"
     url: "https://itsfoss.com/news/gentoo-github-switch-begins/"
     accessedAt: "2026-12-23"
+incidents:
+  - date: "2026-05-20"
+    kind: "intrusion"
+    via: "改ざんされたVS Codeの拡張機能"
+    summary: "社員の端末から侵入され、社内のリポジトリ約4,300件を盗まれた。顧客の組織やリポジトリにあるデータへの影響はなかったとしている。"
+    advice: "GitHub Enterprise Serverを自社で動かす会社は、更新の署名を確かめる鍵を入れ替える。"
+    sourceUrls:
+      - "https://bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident"
 ---
 
 ソフトウェアを作る人にとって、GitHubは道具というより場所に近い。コードを置き、直したい箇所を示し、ほかの人に見てもらい、自動の検査に通して、世に出す。そのすべてが1つの住所で済む。だから、そこが止まると、世界のあちこちで同時に手が止まる。2026年のGitHubは、その重さを何度も示した。しかも、荷物を運び込む側の顔ぶれが、人だけではなくなった。この記事では、数字、停止、引っ越し、侵入、料金の順に、場所が作り直されていく様子を追う。

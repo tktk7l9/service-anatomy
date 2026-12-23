@@ -6,7 +6,7 @@ lead: "LIFULL HOME'Sの稼ぎ方は、物件を載せる不動産会社や、カ
 category: consumer-app
 tags: [real-estate, portal, machine-learning, kubernetes, php]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.homes.co.jp/"
 # Affiliate link placeholder: the owner must join a LIFULL HOME'S affiliate program via an ASP
@@ -120,6 +120,19 @@ sources:
   - label: "LIFULL: 社内用業務管理ツールへの不正アクセスによる情報漏洩についてのお知らせとお詫び（2026-11-19）"
     url: "https://lifull.com/news/51226/"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-11-13"
+    kind: "leaked"
+    via: "COMSBI（LINEの連携サービス）"
+    summary: "LINE公式アカウントに友だち登録をした最大2,479人のLINEの表示名などが漏えいした。一部の人は、キャンペーンの送り先だった氏名、メールアドレス、住所も含まれる。"
+    advice: "このサービスの利用者を狙った偽のメールに注意する。リンクは開かず、公式のアプリやサイトを自分で開いて確かめる。"
+    sourceUrls:
+      - "https://lifull.com/news/51097/"
+  - date: "2026-11-19"
+    kind: "leaked"
+    summary: "社内の業務を管理するツールに侵入され、一般の顧客101人、取引先など3,597人、従業員2,165人の情報を持ち出された。顧客の情報は、HOME'Sを使ったことによるものではないとしている。"
+    sourceUrls:
+      - "https://lifull.com/news/51226/"
 ---
 
 不動産ポータルは、問い合わせの数で食べている。物件を載せる不動産会社も、カタログを配る工務店も、問い合わせが来るからお金を払う。そのポータルが、問い合わせを呼ぶはずの物件を自分の手で消していく。LIFULL HOME'Sは2025年から、募集の終わった「おとり物件」をAIで見つけて自動で非掲載にし、2026年には管理会社の業務システムとも直接つないだ。短期の問い合わせを削ってでも守ろうとしているものは何か。

@@ -25,6 +25,7 @@ const en: Dictionary = {
     viewAll: "See all {count} dissections",
     empty: "Articles are in preparation.",
     aiTrainingLink: "See which services train AI on what you put in",
+    incidentsLink: "Check whether a service you use has leaked data",
   },
   article: {
     toc: "Contents",
@@ -167,6 +168,33 @@ const en: Dictionary = {
     boxTitle: "Your content and AI training",
     boxLink: "See how other services handle this",
   },
+  incidents: {
+    indexTitle: "Has a service you use leaked your data?",
+    count: "{count} incidents at {services} services",
+    indexLead:
+      "For the services we have dissected, this page lists the leaks, break-ins and account takeovers announced since January 2025, newest first. The numbers and the kinds of data are those given at the time of the announcement or report.",
+    scopeNote:
+      "A service that is not listed is not necessarily safe. The date is the day the operator announced it or, if that is unknown, the day it was reported or happened. “What you can do” mixes the operator's guidance with our own suggestions.",
+    firstStepsTitle: "If you find a service you use",
+    firstSteps: [
+      "Do not open links in emails or texts that claim to be from it. Check in the official app or at an address you typed yourself.",
+      "If you used the same password elsewhere, change it there too. Turn on two-step verification or a passkey.",
+      "If you kept keys or passwords in notes or chats, make new ones instead of just deleting the text.",
+    ],
+    filterLabel: "Filter by service or word",
+    filterCount: "{count} incidents",
+    filterEmpty: "Nothing found. Not being listed does not prove that nothing leaked.",
+    kinds: {
+      leaked: "Leak confirmed",
+      possible: "Possible leak",
+      intrusion: "Break-in or tampering, no user data leak confirmed",
+      takeover: "Account takeover",
+    },
+    via: "Through",
+    advice: "What you can do",
+    boxTitle: "Disclosed leaks and break-ins",
+    boxLink: "See leaks at other services",
+  },
   about: {
     title: "About this site",
     lead: "Service Anatomy is an unofficial analysis magazine that dissects popular services from Japan and abroad.",
@@ -238,6 +266,7 @@ const en: Dictionary = {
     github: "GitHub",
     disclosure: "Advertising & affiliates",
     aiTraining: "Who trains AI on your content",
+    incidents: "Data leaks by service",
   },
   notFound: {
     title: "Page not found",

@@ -90,6 +90,19 @@ sources:
   - label: "Impress Watch: Mercari and Surugaya set up a US joint venture (2026-11-16, in Japanese)"
     url: "https://www.watch.impress.co.jp/docs/news/2157074.html"
     accessedAt: "2026-12-23"
+incidents:
+  - date: "2026-12-11"
+    kind: "possible"
+    via: "Fireworks AI, which ran models for Notion AI"
+    summary: "Part of what employees typed into Notion AI may have leaked. It covers 1,482 customers (for 1,032 of them only an ID), 571 business contacts and 163 job applicants, among others."
+    sourceUrls:
+      - "https://about.mercari.com/press/news/articles/20261211_incidentreport/"
+  - date: "2026-12-18"
+    kind: "possible"
+    summary: "An interface for reading internal records could be reached from outside. Staff notes in it held names, addresses, phone numbers and enquiries of 7,216 people. Card numbers and passwords were not included."
+    advice: "A self-check page, opened after logging in, tells you whether you are affected."
+    sourceUrls:
+      - "https://about.mercari.com/press/news/articles/20261218_incidentreport/"
 ---
 
 ## Service overview

@@ -6,7 +6,7 @@ lead: "PostHog's handbook spells out how the company sets its prices: \"roughly 
 category: dev-tool
 tags: [product-analytics, session-replay, feature-flags, open-source, clickhouse, usage-based-pricing, ai-agent, y-combinator]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-11-02"
 serviceUrl: "https://posthog.com/"
 # Affiliate link placeholder: PostHog has no public affiliate or referral program (checked
@@ -163,6 +163,13 @@ sources:
   - label: "PostHog blog: PostHog got attacked. Here's what we're doing about it (2026-12-11)"
     url: "https://posthog.com/blog/posthog-attack-dec-2026"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-12-11"
+    kind: "leaked"
+    summary: "329 API keys for AI providers, which users had sent in plain text in logs and AI chats, and the names and email addresses of 321 customers were taken. Under 0.5% of organizations were affected. There is no evidence that analytics data or recordings left."
+    advice: "Organizations that had saved keys in the AI Observability settings should replace them."
+    sourceUrls:
+      - "https://posthog.com/blog/posthog-attack-dec-2026"
 ---
 
 PostHog started as a tool for recording and analyzing what people do in websites and apps. Today a single account gives you session replay, feature flags, A/B testing, error tracking, surveys, logs, external data sources and AI observability as well; the pricing page alone lists 14 products and 8 add-ons. Every product has a monthly free tier, and beyond it each product is billed separately by usage, at per-unit prices that fall as volume grows. There is no base fee and no charge per seat. That shape is not an accident: it follows from a policy written in the company's handbook, "match the cheapest for each individual product" and make the money back on the other products.

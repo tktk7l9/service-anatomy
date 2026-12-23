@@ -6,7 +6,7 @@ lead: "Smaregi's earnings presentation reports monthly revenue per store, its AR
 category: saas
 tags: [pos, retail, restaurant, payments, fintech, saas, php, aws, ipo]
 publishedAt: "2026-10-11"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://smaregi.jp/"
 # Affiliate link placeholder: Smaregi runs an official affiliate program through the ASP "Dairin"
@@ -165,6 +165,13 @@ sources:
   - label: "Smaregi: Unauthorized access to some Smaregi EC B2B environments (2026-11-27, in Japanese)"
     url: "https://ec.smaregi.jp/b2b/news/20261127-2/"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-11-27"
+    kind: "possible"
+    summary: "At \"Smaregi EC\" for online shops, up to 3,373 records on subscribers, 59,593 on contracts and billing and 54,619 past enquiries may have leaked. For the B2B version, customers and orders of five companies are included. The company says it holds no card details."
+    sourceUrls:
+      - "https://ec.smaregi.jp/b2b/news/20261214-3/"
+      - "https://ec.smaregi.jp/b2b/news/20261127-2/"
 ---
 
 Smaregi is a POS register that turns iPads and iPhones into registers and gathers sales, inventory and customer records in the cloud. Where [Square](/en/articles/square), dissected on this site, built a register as a payments company, Smaregi started from register software and added payments, attendance and e-commerce later. For restaurants, retailers, clinics and event merchandise stands, it is free for a single store, and the monthly price rises as stores and features are added. Smaregi, Inc., which runs it, is listed on the Tokyo Stock Exchange's Growth market and headquartered in Osaka, and every earnings release publishes paying store counts, revenue per store, churn and transaction volume.

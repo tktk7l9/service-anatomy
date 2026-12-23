@@ -115,6 +115,21 @@ aiTraining:
   note: "The terms of use (revised 2026-02-17) do not say whether posted reviews and photos are used to train AI. They do give Kakaku.com a free licence to copy and adapt them"
   sourceUrls:
     - "https://tabelog.com/help/rules/"
+incidents:
+  - date: "2026-11-05"
+    kind: "leaked"
+    via: "Arara, an email delivery contractor"
+    summary: "About 5.7 million records with email addresses of people using Tabelog, Kakaku.com, Sumaity, Kyujin Box and icotto leaked. The text of emails was not included."
+    advice: "Watch for fake emails aimed at users of this service. Do not open links; go to the official app or site yourself."
+    sourceUrls:
+      - "https://enterprisezine.jp/news/detail/25435"
+  - date: "2026-12-10"
+    kind: "leaked"
+    summary: "A development and test environment was broken into and part of a database was taken. About 85,000 records hold a name, email address or phone number, about 61,000 of them users'. Card details were not included."
+    advice: "Watch for fake emails aimed at users of this service. Do not open links; go to the official app or site yourself."
+    sourceUrls:
+      - "https://scan.netsecurity.ne.jp/article/2026/12/15/57048.html"
+      - "https://scan.netsecurity.ne.jp/article/2026/12/22/57122.html"
 ---
 Tabelog is where people in Japan read reviews and scores of restaurants and then book a table. For a business dinner, a child's birthday or lunch on a trip, many people look at the score before they decide.
 

@@ -6,7 +6,7 @@ lead: "When Bitwarden took $100 million of investment in 2022, its official blog
 category: saas
 tags: [password-manager, security, open-source, end-to-end-encryption, azure, rust, ai-agent]
 publishedAt: "2026-10-10"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://bitwarden.com/"
 # Affiliate link placeholder: no public affiliate program was found (https://bitwarden.com/affiliates/
@@ -147,6 +147,14 @@ sources:
   - label: "BleepingComputer: Bitwarden CLI npm package compromised to steal developer credentials (2026-04-23)"
     url: "https://www.bleepingcomputer.com/news/security/bitwarden-cli-npm-package-compromised-to-steal-developer-credentials/"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-04-23"
+    kind: "intrusion"
+    via: "npm, the package registry"
+    summary: "For about an hour and a half, version 2026.4.0 of the command-line tool carried malicious code that collected GitHub and cloud credentials from the machine it was installed on. Bitwarden says there is no evidence that users' vault data was seen."
+    advice: "If you installed this version on April 22, 2026, treat every credential on that machine as leaked and replace it. People who only use the apps or extensions are not affected."
+    sourceUrls:
+      - "https://www.bleepingcomputer.com/news/security/bitwarden-cli-npm-package-compromised-to-steal-developer-credentials/"
 ---
 
 Bitwarden is a password manager that encrypts and stores passwords, passkeys, card numbers and more, and syncs them between browser extensions, desktop and mobile apps. It plays in the same market as [1Password](/en/articles/1password), dissected on this site, but from the opposite corner: its free plan syncs unlimited items across unlimited devices, all of its source code is published on GitHub, and it can run on your own server. It also has a Japanese website and pricing page. In 2026 the company repriced its paid plans and released an open-source mechanism for handing credentials to AI agents.

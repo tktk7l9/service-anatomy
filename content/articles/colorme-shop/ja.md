@@ -6,7 +6,7 @@ lead: "2026年9月9日、カラーミーショップは料金改定を告知し�
 category: saas
 tags: [e-commerce, small-business, php, mysql, mcp]
 publishedAt: "2026-09-29"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://shop-pro.jp/"
 affiliate:
@@ -121,6 +121,14 @@ sources:
   - label: "カラーミーショップ公式: お知らせ一覧"
     url: "https://shop-pro.jp/news/"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-11-06"
+    kind: "possible"
+    via: "Cuenote FC（ユミルリンクのメール配信）"
+    summary: "ショップのオーナーのメールアドレスが流出した可能性がある。件数は書かれていない。パスワード、カード、銀行口座の情報は対象外。"
+    advice: "「セキュリティ対策を確認してほしい」という件名のメールの配信先だった。似た文面のメールが来たら、リンクではなく管理画面を自分で開いて確かめる。"
+    sourceUrls:
+      - "https://pepabo.com/news/information/202611061100"
 ---
 
 カラーミーショップは、日本のネットショップ作成サービスの中でも古参にあたる。2005年に始まり、21年が過ぎた。契約件数はここ2年で約5.0万件から約4.7万件へ少しずつ減り、売上はほぼ横ばいだ。それでも利益は伸びている。2026年9月、その値段がまた上がることになった。理由として挙げられたのは、クラウドの利用料ではなく「サーバー機器」だった。

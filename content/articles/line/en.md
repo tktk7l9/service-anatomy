@@ -143,6 +143,13 @@ aiTraining:
     - "https://www.lycorp.co.jp/ja/news/release/020594/"
     - "https://www.soumu.go.jp/main_content/001087571.pdf"
     - "https://www.lycorp.co.jp/ja/company/privacypolicy/"
+incidents:
+  - date: "2026-07-31"
+    kind: "leaked"
+    via: "Treenod, a partner for LINE games"
+    summary: "One of the LINE games sent user identifiers and other data to an outside company for about four years without approval or notice. About 8.03 million records were involved, and the communications ministry issued administrative guidance."
+    sourceUrls:
+      - "https://www.soumu.go.jp/menu_news/s-news/01kiban18_01000286.html"
 ---
 
 "I got here safely" to the family, a table at a restaurant, a notice from school: in Japan they all pass through the same green app. LINE has become less a tool you choose to use than a foundation that things assume you have. A foundation is judged less by its convenience than by how it breaks and how it leaks. This article looks at what LINE had sealed, and what was open, through the events of 2026.

@@ -6,7 +6,7 @@ lead: "makeshopの料金ページは「販売手数料は0円」と書く。売�
 category: saas
 tags: [e-commerce, b2b, payments, php, go, graphql, aws, mcp]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-10-13"
 expires:
   - date: "2026-12-31"
@@ -207,6 +207,20 @@ sources:
   - label: "makeshopマガジン: 「MakeRepeater」「大型ECモール連携（アイテムポスト）」「WEB広告配信（アイポクリック）」サービス再開時期について（2026-10-28・12-02追記）"
     url: "https://www.magazine.makeshop.jp/release20261028-2/"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-11-05"
+    kind: "leaked"
+    via: "アララメッセージ（アララのメール配信）"
+    summary: "このサービスを使うネットショップの、会員と注文した人のメールアドレス約1,260万件と、ショップのメールアドレスが持ち出された。パスワードとカードの情報は対象外。"
+    advice: "このサービスの利用者を狙った偽のメールに注意する。リンクは開かず、公式のアプリやサイトを自分で開いて確かめる。"
+    sourceUrls:
+      - "https://www.makeshop.co.jp/news/info/2026-11-05_2/"
+  - date: "2026-11-30"
+    kind: "leaked"
+    via: "KARTE（プレイドの接客ツール）"
+    summary: "ショップを見分けるID 33件の流出が確認され、293件は流出の可能性がある。買い物をした人の情報、メールアドレス、パスワードは渡していなかったという。"
+    sourceUrls:
+      - "https://www.makeshop.co.jp/news/info/2026-11-30/"
 ---
 
 makeshopは、日本のECサイト構築サービスの中でも古参にあたる。2004年11月に月額500円のプランで本格的に始まり、2012年に982億円だった年間流通額は、2025年に3,804億円まで増えた。沿革には2005年に月額無料プランを含むラインナップを始めたとあるが、2026年10月の料金ページに並ぶのは、どれも月額制のプランだ。売上から販売手数料を取らないこのカートは、どこで稼ぎ、どう作り替えられているのか。

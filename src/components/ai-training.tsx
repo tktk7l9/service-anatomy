@@ -9,7 +9,7 @@ export function AiTrainingPlans({ plans, dict }: { plans: AiTrainingPlan[]; dict
       {plans.map((plan) => (
         <li key={plan.name}>
           <span>{plan.name}</span>{" "}
-          <span className={`training-badge training-${plan.use}`}>{dict.aiTraining.uses[plan.use]}</span>
+          <span className={`topic-badge training-${plan.use}`}>{dict.aiTraining.uses[plan.use]}</span>
         </li>
       ))}
     </ul>
@@ -37,11 +37,11 @@ export function AiTrainingBox({
           <div key={service}>
             {sides.length > 1 && <p className="training-service">{service}</p>}
             <AiTrainingPlans plans={training.plans} dict={dict} />
-            <p className="training-note">{training.note}</p>
+            <p className="topic-note">{training.note}</p>
           </div>
         ))}
       </div>
-      <p className="training-more">
+      <p className="topic-more">
         <a href={`/${locale}/ai-training`}>
           {dict.aiTraining.boxLink}
           <span aria-hidden="true"> →</span>

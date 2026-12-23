@@ -95,6 +95,18 @@ sources:
   - label: "The Logic: Cyber MondayのShopifyの障害（2025-12-03、英語）"
     url: "https://thelogic.co/news/shopify-cyber-monday-outage-merchants/"
     accessedAt: "2026-12-23"
+  - label: "Triple Whale公式: 不正アクセスの説明（2026-12-03）"
+    url: "https://www.triplewhale.com/blog/security-incident-update"
+    accessedAt: "2026-12-23"
+incidents:
+  - date: "2026-11-20"
+    kind: "leaked"
+    via: "Triple Whale（他社の分析アプリ）"
+    summary: "このアプリを使う店の約3分の1で、買った人の氏名、メールアドレス、電話番号、住所、購入額などを見られた。最大7万4,000の店の、担当者のメールアドレスも含まれうる。パスワードとカードの全桁は含まれない。Shopify本体への侵入ではない。"
+    advice: "店を営む人は、入れているアプリと、渡している権限を見直す。"
+    sourceUrls:
+      - "https://www.triplewhale.com/blog/security-incident-update"
+      - "https://www.shopvision.ai/blog/triple-whale-data-breach-november-2026-what-happened-and-what-data-was-exposed"
 ---
 
 「Railsは大規模運用には向かない」という業界の通説に、20年以上正面から反論し続けている企業がある。ShopifyはRailsを乗り換えるのではなく、Ruby本体にまで手を入れて若返らせることで、年間3,780億ドルの流通総額を処理する規模までRailsを連れてきた。
@@ -173,7 +185,7 @@ Shopifyで店を作っていない会社にも、扉を開けた。「Agenticプ
 :::
 
 :::fact
-Shopifyは該当するアプリの掲載や機能を止めた。10月14日から22日に478本のアプリがストアから消えたという外部の集計もあるが、Shopifyはこの数を確認しておらず、理由も大半は説明していない。11月には、分析ツールのTriple Whaleが10月31日に見つけた社内システムへの不正アクセスを公表した。顧客への通知を出した店の説明では、氏名、メールアドレス、電話番号、住所、購入の総額が含まれ、カードの情報は含まれない。
+Shopifyは該当するアプリの掲載や機能を止めた。10月14日から22日に478本のアプリがストアから消えたという外部の集計もあるが、Shopifyはこの数を確認しておらず、理由も大半は説明していない。11月には、分析ツールのTriple Whaleが10月31日に見つけた社内システムへの不正アクセスを公表した。12月3日の説明によれば、使っている店の約3分の1で、買った人の氏名、メールアドレス、電話番号、住所、購入額などを見られた。パスワードとカードの全桁は含まれない。最大7万4,000の店については、担当者のメールアドレスも取られた可能性がある。
 :::
 
 :::guess

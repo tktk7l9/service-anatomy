@@ -1,8 +1,8 @@
 import { AiTrainingPlans } from "@/components/ai-training";
 import { JsonLd } from "@/components/json-ld";
+import { TopicSources } from "@/components/topic-sources";
 import { aiTrainingGroups } from "@/engine/articles";
 import type { ArticleFrontmatter } from "@/engine/articles/schema";
-import { formatDate } from "@/engine/format/date";
 import { buildBreadcrumbList, buildItemList } from "@/engine/seo/jsonld";
 import type { PageMeta } from "@/engine/seo/page-head";
 import { BASE_URL } from "@/engine/site";
@@ -33,24 +33,13 @@ function ServiceEntry({
   const { aiTraining, sources, service } = frontmatter;
   if (!aiTraining) return null;
   return (
-    <li className="training-item">
+    <li className="topic-item">
       <h3>
         <a href={`/${locale}/articles/${slug}`}>{service}</a>
       </h3>
       <AiTrainingPlans plans={aiTraining.plans} dict={dict} />
-      <p className="training-note">{aiTraining.note}</p>
-      <ul className="training-sources" aria-label={dict.article.sources}>
-        {sources
-          .filter((source) => aiTraining.sourceUrls.includes(source.url))
-          .map((source) => (
-            <li key={source.url}>
-              <a href={source.url} rel="noopener noreferrer" target="_blank">
-                {source.label}
-              </a>{" "}
-              ({dict.article.accessedAt}: {formatDate(source.accessedAt, locale)})
-            </li>
-          ))}
-      </ul>
+      <p className="topic-note">{aiTraining.note}</p>
+      <TopicSources sources={sources} urls={aiTraining.sourceUrls} locale={locale} dict={dict} />
     </li>
   );
 }
@@ -89,7 +78,7 @@ export function AiTrainingView({
         <section key={use} className="training-group" aria-labelledby={`training-${use}`}>
           <h2 id={`training-${use}`}>{dict.aiTraining.groups[use].title}</h2>
           <p>{dict.aiTraining.groups[use].lead}</p>
-          <ul className="training-list">
+          <ul className="topic-list">
             {articles.map((article) => (
               <ServiceEntry
                 key={article.slug}

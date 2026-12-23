@@ -6,7 +6,7 @@ lead: "n8nの料金ページには「実行回数に応じた課金で、複雑�
 category: saas
 tags: [automation, no-code, ai, open-source, mcp, self-hosted, ai-agent, typescript]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://n8n.io/"
 # Affiliate link placeholder: n8n runs its own public affiliate program
@@ -133,6 +133,14 @@ aiTraining:
   note: "クラウド版ではAIアシスタントが初めからオンで、使えばデータは外部のAIサービスへ送られる。提供元の学習には使われないとしている。"
   sourceUrls:
     - "https://isittrainingonme.com/app/n8n/"
+incidents:
+  - date: "2026-12-11"
+    kind: "leaked"
+    via: "学習サイト「n8n Academy」"
+    summary: "外部の事業者が動かす学習サイトから、ユーザー名、メールアドレス、一部のアカウントのハッシュ化したパスワードが写し取られた。Academyのメールアカウントから、詐欺のメールも送られた。n8n本体は別の基盤で動いている。"
+    advice: "Academyと同じパスワードを、n8n本体やほかで使っていたら替える。"
+    sourceUrls:
+      - "https://community.n8n.io/t/update-security-incident-affecting-the-n8n-academy/337282"
 ---
 
 n8nは、ノードをつないで業務の自動化やAIエージェントを作るワークフローツールだ。[Make](/ja/articles/make)や[Zapier](/ja/articles/zapier)と同じ市場にいるが、ソースコードを公開し、自分のサーバーで無料で動かせる点が違う。その「無料で動く」部分がGitHubのスター20万件と170万人の月間アクティブビルダーを集め、「動かしてあげる」部分と「大企業向けの機能」が売上になっている。

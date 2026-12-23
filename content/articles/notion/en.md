@@ -77,7 +77,7 @@ sources:
     accessedAt: "2026-10-19"
   - label: "Notion official: Pricing (plan lineup, AI availability, Custom Agents usage pricing)"
     url: "https://www.notion.com/pricing"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-22"
   - label: "CNBC: Notion rides AI boom to $500 million in annual revenue (2025-09 — the October 2021 Series C at a $10B valuation)"
     url: "https://www.cnbc.com/2025/09/18/notion-launches-ai-agent-as-it-crosses-500-million-in-annual-revenue.html"
     accessedAt: "2026-10-19"
@@ -99,9 +99,6 @@ sources:
   - label: "Notion Help Center: Notion AI security & privacy practices"
     url: "https://www.notion.com/help/notion-ai-security-practices"
     accessedAt: "2026-12-22"
-  - label: "Notion: pricing page"
-    url: "https://www.notion.com/pricing"
-    accessedAt: "2026-12-22"
   - label: "Matthias Frank: Notion Free plan block limit for one-person workspaces and a file storage limit on every plan (December 2026)"
     url: "https://matthiasfrank.de/en/notion-updates/notion-free-plan-block-limit-for-one-person-workspaces-and-a-file-storage-limit-on-every-plan/"
     accessedAt: "2026-12-22"
@@ -118,6 +115,15 @@ aiTraining:
   note: "By default neither Notion nor its AI providers train on customer data. Providers keep content for up to 30 days on Free, Plus and Business, and for most models not at all on Enterprise."
   sourceUrls:
     - "https://www.notion.com/help/notion-ai-security-practices"
+incidents:
+  - date: "2026-11-11"
+    kind: "leaked"
+    via: "Fireworks AI, which ran some AI models"
+    summary: "Conversations with Notion AI were taken from where they had been kept for an analytics feature for admins. Under 1% of workspaces were affected, and pages themselves were not. In Japan, company after company then disclosed leaks through what employees had typed."
+    advice: "Affected users have been contacted. If you had put keys into AI chats, create new ones."
+    sourceUrls:
+      - "https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor"
+      - "https://www.bleepingcomputer.com/news/security/notion-says-fireworks-breach-exposed-customer-ai-chat-transcripts/"
 ---
 
 Notes, wikis, task boards, databases — features that normally become separate apps. Notion bet on expressing all of them with a single abstraction: the block. The bet paid off as product flexibility, but it charged engineering a heavy price — every user's every piece of content converges into one colossal table. Here we dissect the flagship of the cloud-side approach, the exact opposite of the local-file bet made by [Obsidian](/en/articles/obsidian).

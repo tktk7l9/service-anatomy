@@ -6,7 +6,7 @@ lead: "Someone using an app built with Lovable doesn't necessarily ever visit Lo
 category: dev-tool
 tags: [ai, app-builder, vibe-coding, supabase, developer-tools]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 expires:
   - date: "2026-12-31"
@@ -108,7 +108,7 @@ sources:
     accessedAt: "2026-10-02"
   - label: "Lovable official blog: Our response to the April 2026 incident (2026-04-22)"
     url: "https://lovable.dev/blog/our-response-to-the-april-2026-incident"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-22"
   - label: "Lovable official blog: You can now chat with Lovable for free (2026-09-24)"
     url: "https://lovable.dev/blog/chat-for-free"
     accessedAt: "2026-10-02"
@@ -133,9 +133,6 @@ sources:
   - label: "TechCrunch: Lovable now lets you vibe code native iOS and Android apps (2026-12-17)"
     url: "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
     accessedAt: "2026-12-21"
-  - label: "Lovable blog: Our response to the April 2026 incident (2026-04-22)"
-    url: "https://lovable.dev/blog/our-response-to-the-april-2026-incident"
-    accessedAt: "2026-12-22"
   - label: "The Next Web: Lovable projects exposed for 48 days (2026-04-21)"
     url: "https://thenextweb.com/news/lovable-vibe-coding-security-crisis-exposed"
     accessedAt: "2026-12-22"
@@ -151,6 +148,14 @@ aiTraining:
   note: "Turn off \"AI model training\" in the account preferences. Content is not pulled back out of datasets or models already made."
   sourceUrls:
     - "https://docs.lovable.dev/features/business/data-opt-out"
+incidents:
+  - date: "2026-04-22"
+    kind: "possible"
+    summary: "The chat history and source code of projects set to public could be read by anyone with the link from February 3 to April 20, 2026. Private projects were not affected."
+    advice: "If the code or chat of a public project held database credentials or keys, create new ones."
+    sourceUrls:
+      - "https://lovable.dev/blog/our-response-to-the-april-2026-incident"
+      - "https://thenextweb.com/news/lovable-vibe-coding-security-crisis-exposed"
 ---
 
 ## Service overview

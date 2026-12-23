@@ -1,5 +1,6 @@
 import { locales, type Localized } from "@/i18n/config";
 import type { AiTrainingUse } from "./ai-training";
+import type { IncidentKind } from "./incidents";
 import type { Article } from "./load";
 import type { Confidence, Scores } from "./schema";
 import type { CategoryId } from "./taxonomy";
@@ -29,6 +30,16 @@ export interface AnatomyAiTraining {
   sourceUrls: string[];
 }
 
+/** A leak or break-in that touched users. The fields are described in incidents.ts. */
+export interface AnatomyIncident {
+  date: string;
+  kind: IncidentKind;
+  via?: Localized<string>;
+  summary: Localized<string>;
+  advice?: Localized<string>;
+  sourceUrls: string[];
+}
+
 export interface AnatomyArticle {
   slug: string;
   url: Localized<string>;
@@ -47,6 +58,7 @@ export interface AnatomyArticle {
   techStack: AnatomyTechEntry[];
   sources: AnatomySource[];
   aiTraining?: AnatomyAiTraining;
+  incidents?: AnatomyIncident[];
 }
 
 export interface AnatomyExport {
@@ -76,9 +88,27 @@ function exportAiTraining(article: Article): AnatomyAiTraining | undefined {
   };
 }
 
+function exportIncidents(article: Article): AnatomyIncident[] | undefined {
+  const ja = article.ja.frontmatter.incidents;
+  const en = article.en.frontmatter.incidents;
+  if (!ja || !en) {
+    return undefined;
+  }
+  // The parity check requires the optional texts to be present in both languages or in neither.
+  return ja.map((incident, i) => ({
+    date: incident.date,
+    kind: incident.kind,
+    ...(incident.via && { via: { ja: incident.via, en: en[i].via! } }),
+    summary: { ja: incident.summary, en: en[i].summary },
+    ...(incident.advice && { advice: { ja: incident.advice, en: en[i].advice! } }),
+    sourceUrls: incident.sourceUrls,
+  }));
+}
+
 function exportArticle(article: Article, baseUrl: string): AnatomyArticle {
   const ja = article.ja.frontmatter;
   const aiTraining = exportAiTraining(article);
+  const incidents = exportIncidents(article);
   return {
     slug: article.slug,
     url: Object.fromEntries(
@@ -109,6 +139,7 @@ function exportArticle(article: Article, baseUrl: string): AnatomyArticle {
       accessedAt: source.accessedAt,
     })),
     ...(aiTraining && { aiTraining }),
+    ...(incidents && { incidents }),
   };
 }
 

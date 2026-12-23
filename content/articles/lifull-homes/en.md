@@ -6,7 +6,7 @@ lead: "LIFULL HOME'S makes money from listing and inquiry fees: real-estate agen
 category: consumer-app
 tags: [real-estate, portal, machine-learning, kubernetes, php]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.homes.co.jp/"
 # Affiliate link placeholder: the owner must join a LIFULL HOME'S affiliate program via an ASP
@@ -120,6 +120,19 @@ sources:
   - label: "LIFULL: leak through unauthorized access to an internal work management tool (2026-11-19, in Japanese)"
     url: "https://lifull.com/news/51226/"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-11-13"
+    kind: "leaked"
+    via: "COMSBI, a LINE integration service"
+    summary: "LINE display names and other data of up to 2,479 people who had added the official LINE account leaked. For some, the name, email address and postal address given for a campaign were included."
+    advice: "Watch for fake emails aimed at users of this service. Do not open links; go to the official app or site yourself."
+    sourceUrls:
+      - "https://lifull.com/news/51097/"
+  - date: "2026-11-19"
+    kind: "leaked"
+    summary: "An internal work management tool was broken into, and data on 101 customers, 3,597 business contacts and 2,165 employees was taken. The company says the customers' data did not come from their use of HOME'S."
+    sourceUrls:
+      - "https://lifull.com/news/51226/"
 ---
 
 A real-estate portal lives on inquiries. Agents who post properties and homebuilders who hand out catalogs pay because inquiries arrive. Yet this portal deletes, with its own hands, the properties that are supposed to draw them. Since 2025, LIFULL HOME'S has used AI to find "bait listings" — properties no longer on offer — and delist them automatically, and in 2026 it wired itself directly into property managers' business systems. What is it protecting, at the cost of short-term inquiries?

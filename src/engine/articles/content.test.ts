@@ -31,6 +31,12 @@ describe("cross-cutting consistency of article content", () => {
       expect(article.ja.frontmatter.publishedAt <= todayIso).toBe(true);
     });
 
+    it("incidents, if any, are not in the future", () => {
+      for (const { date } of article.ja.frontmatter.incidents ?? []) {
+        expect(date <= todayIso).toBe(true);
+      }
+    });
+
     it("publishedAt <= updatedAt", () => {
       expect(article.ja.frontmatter.publishedAt <= article.ja.frontmatter.updatedAt).toBe(true);
     });

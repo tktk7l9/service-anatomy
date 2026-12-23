@@ -6,7 +6,7 @@ lead: "What Signal can hand a court subpoena is an account registration date and
 category: consumer-app
 tags: [messaging, encryption, privacy, nonprofit, open-source]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://signal.org/"
 vendor: "Signal Technology Foundation"
@@ -93,6 +93,13 @@ sources:
   - label: "CyberInsider: Canada passes controversial Bill C-22 (2026-12-10)"
     url: "https://cyberinsider.com/canada-bill-c-22-lawful-access-privacy/"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-06-26"
+    kind: "takeover"
+    summary: "The FBI and others warned of people posing as support who get users to paste the recovery key for their backups into a chat. An earlier warning in March said thousands of accounts worldwide had been compromised. Signal's encryption and app were not broken."
+    advice: "Never give anyone the recovery key. If you did, create a new one in the settings and check \"Linked devices\" for any you do not know."
+    sourceUrls:
+      - "https://thehackernews.com/2026/06/fbi-warns-russian-intelligence-hackers.html"
 ---
 
 ## Service overview

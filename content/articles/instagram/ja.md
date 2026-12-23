@@ -128,6 +128,13 @@ aiTraining:
   note: "設定の切り替えではなく、Metaのプライバシーのページから異議を申し立てるフォームを送る。効くのは、その後に始まる学習だけ。友だちとのDMは、AIに見せないかぎり使わないと説明されている。"
   sourceUrls:
     - "https://isittrainingonme.com/app/metaai/"
+incidents:
+  - date: "2026-06-08"
+    kind: "takeover"
+    summary: "ログインできない人を助けるAIの窓口に欠陥があり、本人のものではないメールアドレスに、パスワードを変えるリンクを送っていた。2万225件のアカウントが乗っ取られた。"
+    advice: "奪われたのは、2段階の認証を設定していなかったアカウントだった。設定から入れておく。"
+    sourceUrls:
+      - "https://www.bleepingcomputer.com/news/security/meta-ai-support-data-breach-affects-20-000-instagram-accounts/"
 ---
 
 Instagramは、写真と動画を見せ合うサービスだ。2010年に、撮った写真を加工して友だちに見せるアプリとして始まり、いまは世界で月に30億人以上が使う。
