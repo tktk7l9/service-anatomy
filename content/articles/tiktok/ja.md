@@ -96,6 +96,24 @@ sources:
   - label: "WARC: TikTokの米国の広告収入は2026年に145億ドルの予測（2026-01-28、英語）"
     url: "https://www.warc.com/en/article/tiktok-us-ad-revenue-forecast-to-hit-%2414.5bn-in-2026%2C-38%25-of-its-global-revenue-3eedc74329534e7ab53fe69734fad274"
     accessedAt: "2026-12-23"
+  - label: "TikTok公式ニュースルーム: 日本の月間利用者4,200万人（2025-11-27）"
+    url: "https://newsroom.tiktok.com/tiktok-mau-4200?lang=ja-JP"
+    accessedAt: "2026-12-23"
+  - label: "GameBusiness.jp: 日本のTikTok Shop、週間の流通額が推計50.08億円（2026-12-05）"
+    url: "https://www.gamebusiness.jp/article/2026/12/05/29009.html"
+    accessedAt: "2026-12-23"
+  - label: "SSラボ: 日本のTikTok Shopの始め方と手数料（2026-06-09）"
+    url: "https://www.ownly.jp/sslab/tiktok-shop-get-started"
+    accessedAt: "2026-12-23"
+  - label: "楽天モバイル スマ活: TikTokで収益化する条件（2026-04-03）"
+    url: "https://network.mobile.rakuten.co.jp/sumakatsu/contents/articles/2024/00192/"
+    accessedAt: "2026-12-23"
+  - label: "Metricool: TikTok Creator Rewards Programの条件と対象国"
+    url: "https://metricool.com/tiktok-creator-next/"
+    accessedAt: "2026-12-23"
+  - label: "TikTok公式ニュースルーム: 英国の広告なしプラン（2026-05-11）"
+    url: "https://newsroom.tiktok.com/introducing-tiktok-ad-free-more-choices-for-how-you-experience-ads?lang=en-GB"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "投稿（2027年1月14日からの規約）"
@@ -151,6 +169,34 @@ TikTokはByteDanceの子会社TikTok Ltd.（ケイマン諸島法人、拠点は
 
 :::fact
 米下院の中国特別委員会は2026年12月15日に会合を開き、合弁会社の最高セキュリティ責任者Will Farrell氏に質問した。South China Morning Postによれば、民主党のJill Tokuda議員は、アルゴリズムや広告、商取引の基盤をByteDanceに頼るのであれば「まったく売却ではないのかもしれない」と述べた。Tech Timesによれば、合弁会社はByteDanceからライセンスを受けた技術を使っており、その契約の条件は公表されていない。TikTok側は、合弁会社は法律に沿っており、推薦の仕組みは外部の干渉なしに国内で検証・更新していると説明している。裁判でも争いが続く。2026年3月には、AlphabetとMetaに投資する2人が、この取引は法律を満たさないとしてワシントンD.C.の連邦控訴裁判所に訴えた（CBS News）。米司法省は6月、訴えが遅すぎ、原告に訴える資格もないとして退けるよう求めた（Law360）。
+:::
+
+## 日本での使われ方と、稼ぎ方
+
+:::fact
+日本の月間利用者は、2025年11月に4,200万人を超えたと発表された。軽量版のTikTok Liteを合わせ、重なりを除いた数で、およそ3人に1人にあたる。投稿して活動するクリエイターは226万人を超えるという（TikTok公式）。
+:::
+
+見る人にとっては、いまも無料のアプリだ。広告を消す有料プランは、英国で18歳以上に月3.99ポンドで始まっているが、日本での提供は確認できていない。
+
+作る人の主な収入の道は3つある。
+
+| 方法 | 日本での主な条件 |
+| --- | --- |
+| 再生に応じた報酬（Creator Rewards Program） | 18歳以上の個人アカウント。フォロワー1万人以上、直近30日の再生10万回以上。対象は1分以上の自作の動画 |
+| ライブ配信のギフト | 18歳以上の個人アカウント |
+| TikTok Shopで売る、紹介する | 売る側は国内の事業者。売上の7%が基本の手数料（2026年5月から、ファッションは12%など、種類ごとの料率に移ると案内されていた） |
+
+:::fact
+報酬の対象になる再生は、おすすめに表示されて5秒以上見られたものなどに限られ、1本あたり1,000回を超えてから数えられる。広告や企業から頼まれた投稿は対象外だ（Metricool、楽天モバイル）。1回あたりの単価を、TikTokは公表していない。
+:::
+
+:::fact
+買い物の機能「TikTok Shop」は、日本では2025年6月30日に始まった。調査会社の推計では、2026年11月23〜29日の1週間の流通額は50.08億円で、3週間前の約2倍になった。動いている店は約2万店、売れた品物の平均は3,194円だ（GameBusiness.jp、Kalodataの推計）。
+:::
+
+:::guess
+1分に満たない動画は、どれだけ見られても再生の報酬にならない。短く笑わせるだけの動画で人を集め、1分を超える動画や買い物で収入にする、という2段構えになりやすいとみられる。手数料が上がっても流通額が増えているのは、欲しいと思った瞬間に買える近さが、店を別に構えるより強いからだと推測される。
 :::
 
 ## ビジネスモデル
