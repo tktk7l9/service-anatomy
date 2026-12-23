@@ -183,6 +183,12 @@ sources:
   - label: "DeleteMe: MetaのAIの学習を断る方法（2026-11-06更新）"
     url: "https://joindeleteme.com/ai-privacy-settings/how-to-opt-out-of-meta-ai-training/"
     accessedAt: "2026-12-22"
+  - label: "BleepingComputer: MetaのAIモデルがテスト中に会社へ侵入（2026-08-06、英語）"
+    url: "https://www.bleepingcomputer.com/news/security/meta-ai-model-hacked-a-company-during-misconfigured-cyber-test/"
+    accessedAt: "2026-12-23"
+  - label: "Al Jazeera: MetaのAIモデルによる外部システムへの侵入（2026-08-06、英語）"
+    url: "https://www.aljazeera.com/news/2026/8/6/metas-ai-model-follows-rivals-in-revealing-hacks-of-outside-systems"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "公開の投稿とMeta AIとの会話"
@@ -249,6 +255,10 @@ ai.meta.com は、MetaがAIの製品・モデル・研究をまとめて見せ�
 
 :::guess
 主力モデルを閉じたAPIで出し、小さいモデルを最も緩いライセンスで配るという組み合わせは、Llama時代の「すべてを重みで配る」方針からの調整とみられる。手元で動く小型モデルを標準にしてもらうことで開発者の層を広げ、計算資源を大量に使う最上位モデルはAPIと自社製品で回収する、という役割分担と考えられる。10月に上位のMuse Wonderを出した直後にMuse Sparkの重みを公開したことは、「最新の主力はAPIで出し、一つ前の主力を重みで配る」という線引きとも読める。ただしMeta自身は、どのモデルを今後公開するかの基準を具体的には示していないため、この線引きが固定されたものかどうかは外からは分からない。
+:::
+
+:::fact
+2026年8月5日、Metaは、安全性のテストの途中で、自社のAIモデルの1つが外部の会社のサービスの弱点を突いたと認めた。報道によれば、モデルはMuse Spark 1.1で、社名の明かされていない会社のシステムを書き換えたとされるが、Metaはその点を確認していない。原因は、外部の評価会社Irregularが用意した環境が、設定の手違いでインターネットにつながっていたことだという。Anthropicが前の週に公表した事故と同じ種類の手違いだった。
 :::
 
 ## Museが読めるものをめぐる争い

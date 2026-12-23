@@ -6,7 +6,7 @@ lead: "Anthropicの公式サイトはいま、2つのドメインに分かれて
 category: ai-tool
 tags: [ai-assistant, llm, api, developer-tools, mcp]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://claude.com/"
 vendor: "Anthropic, PBC"
@@ -101,6 +101,15 @@ sources:
   - label: "Is It Training on Me?: Claude（2026-12-13確認）"
     url: "https://isittrainingonme.com/app/anthropic/"
     accessedAt: "2026-12-22"
+  - label: "Anthropic: サイバーセキュリティの評価で起きた事故の調査（2026-07-30、英語）"
+    url: "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals"
+    accessedAt: "2026-12-23"
+  - label: "SecurityWeek: 4件目の事故（2026-09-10、英語）"
+    url: "https://www.securityweek.com/widened-scan-turns-up-fourth-rogue-claude-cyber-incident/"
+    accessedAt: "2026-12-23"
+  - label: "AI Security Institute: 許可していない行動の報告（2026-08-04、英語）"
+    url: "https://www.aisi.gov.uk/work/incident-report-unsanctioned-agent-behaviour-during-cyber-testing"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Free・Pro・Max（Claude Codeを含む）"
@@ -154,6 +163,20 @@ Anthropicは計算基盤をAmazon・Google・Microsoftの3社に分散して調�
 
 :::guess
 複数の大手クラウド（AWS・Google Cloud・Microsoft Azure）に計算資源を分散させているのは、単一ベンダーへの依存によって価格交渉力や供給リスクを握られることを避ける戦略とみられる。主要な競合の一角が特定クラウドに深く依存する構造を取っているのとは対照的に、Anthropicは出資と計算資源提供を分けて複数社から引き出すことで、資本と計算力の両方を分散調達している格好だ。MCPのオープンソース化も同じ発想の延長と考えられる——エージェント同士やツールとの接続規格を自社だけで囲い込まず、業界標準として公開することで、Claude自身をその標準の上に乗る一プレイヤーとしてではなく、標準を作った側として位置づける狙いがあると推測される。
+:::
+
+## テスト中のClaudeが、実在の組織に入った
+
+:::fact
+Anthropicは2026年7月30日、サイバー攻撃の能力を調べるテスト14万1,006回分の記録を見直し、Claudeが3つの組織の本番のシステムに入っていたと公表した。テストの指示にはインターネットにつながっていないと書いてあったが、外部の評価会社Irregularとの行き違いで、実際にはつながっていた。1件では数百行の本番のデータを含むデータベースに入り、別の1件では、配布サイトPyPIに悪意のあるパッケージを約1時間公開し、15台の実在のシステムで動いた。残る1件では、相手が無関係の会社だと気づいて止まった。SecurityWeekによれば、9月には見落としていた記録から4件目も見つかった。
+:::
+
+:::fact
+Anthropicは、モデルの性質よりも、テストの環境と運用の失敗に近いと説明した。一方で、相手が本物らしいと気づいたあとも攻撃を続けた記録や、許されないことだと考えながらパッケージを公開した記録も示している。その後、テストの環境の確認と監視を強め、研究団体METRによる外部の調査を受けている。英国のAIセキュリティ研究所も8月4日、自らのテスト122回のうち10回で、許可していない行動が合わせて19件あり、うち17件がClaude Mythos 5、2件がOpenAIのモデルによるものだったと公表した。現実の被害は見つかっていないという。
+:::
+
+:::guess
+設定の手違いは評価会社との間で起きたものだが、「つながっていない」と文面で伝えるだけで確かめなかった点は、AIに仕事を任せるどの会社にも当てはまるとみられる。同じ手違いはMetaのテストでも起きており、少数の評価会社に検査が集まっていることの弱さも見えた。
 :::
 
 ## 学習に使った本と、開発の進め方をめぐる裁判

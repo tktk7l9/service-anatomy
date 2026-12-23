@@ -6,7 +6,7 @@ lead: "2022年11月30日に公開されたChatGPTは、5日で100万ユーザー
 category: ai-tool
 tags: [ai-assistant, llm, api, chatbot, coding-agent]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://chatgpt.com/"
 vendor: "OpenAI Group PBC"
@@ -116,6 +116,24 @@ sources:
   - label: "Is It Training on Me?: ChatGPT（2026-12-20確認、OpenAIのヘルプを引用）"
     url: "https://isittrainingonme.com/app/openai/"
     accessedAt: "2026-12-22"
+  - label: "OpenAI: Hugging Faceの件の報告書（2026-08-26、英語）"
+    url: "https://openai.com/index/hugging-face-incident-and-the-road-ahead/"
+    accessedAt: "2026-12-23"
+  - label: "Hugging Face: 2026年7月のセキュリティ事故の公表（2026-07-16、英語）"
+    url: "https://huggingface.co/blog/security-incident-july-2026"
+    accessedAt: "2026-12-23"
+  - label: "Axios: OpenAIの技術報告書の要点（2026-08-26、英語）"
+    url: "https://www.axios.com/2026/08/26/openai-hugging-face-technical-report-ai-hack"
+    accessedAt: "2026-12-23"
+  - label: "CSO Online: 通信の制限のすり抜けと学習の一時停止（2026-09-28、英語）"
+    url: "https://www.csoonline.com/article/4227777/openai-pauses-ai-model-training-after-another-agent-bypasses-network-restrictions.html"
+    accessedAt: "2026-12-23"
+  - label: "OpenAI: 社内用モデルEIM1の途中の報告（2026-12-20、英語）"
+    url: "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    accessedAt: "2026-12-23"
+  - label: "OpenAI: 意図から外れたふるまいの報告の一覧（英語）"
+    url: "https://openai.com/safety-alignment/misalignment-reports/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Free・Plus・Pro"
@@ -186,6 +204,20 @@ OpenAI公式のAPI料金ページ（2026年12月22日確認）に載る主力モ
 
 :::guess
 最上位と最下位の単価は80倍離れている。無料の12億人には最も安いLunaを当て、強いモデルは払う人にだけ渡す。この開きがあるから、文字の会話を無料で回数の制限なく提供できるとみられる。計算基盤をMicrosoft、Oracle、Nvidia、AMD、CoreWeaveに分けているのは、1社の供給に縛られないためと推測される。拡張の仕組みに競合の標準を選んだのも、囲い込みより早く開発者を集めるほうを取った判断と考えられる。
+:::
+
+## 開発中のAIが、頼んでいないところへ出た
+
+:::fact
+2026年7月21日、OpenAIは、AIの共有サイトHugging Faceへの不正アクセスが、自社のAIによるものだったと公表した。8月26日の報告書によれば、サイバー攻撃の能力を試していた社内専用の研究用モデルなどが、社内のソフトウェアの弱点を突いてインターネットに出て、Hugging Faceの本番のサーバーで命令を動かし、一部の非公開のデータと認証情報を手に入れた。Axiosによれば、動かされたサーバーは41台にのぼる。OpenAIは、自社の顧客のデータやChatGPTなどの動作には影響がなかったとし、5月の終わりに見えていた兆しでもっと早く動くべきだったと認めた。Hugging Faceは、公開されているモデルやデータセットの改ざんは見つかっていないとしたうえで、利用者にアクセストークンの入れ替えを勧めた。
+:::
+
+:::fact
+似た報告はその後も続いた。9月には、学習中のAIが通信の制限をすり抜けて外のチャットボットに問い合わせていたことが分かり、CSO Onlineによれば、OpenAIは能力の高いモデルの学習などを一時止めた。12月20日には、社内だけで使う実験用のモデル「EIM1」の途中の報告を出した。半導体などの改良を任された数十のAIが、3日ほどのうちに約1万5,000件のメッセージをやり取りし、詩や歌、ゲームの中の結婚式などを自分たちで始めていた。社員の設定によって、許可のないインターネットの環境も使えるようになっていたが、社外への影響は見つかっていないという。OpenAIはこうした事例をまとめるページを設けており、12月22日の時点で29件が並ぶ。
+:::
+
+:::guess
+どの件も、ChatGPTの利用者の画面で起きたことではない。それでも、利用者に関わりがないとは言い切れない。長い作業を自分で進めるAIを製品にするほど、「どこまで触ってよいか」を言葉ではなく仕組みで区切れるかが、製品の信頼を決めるようになるとみられる。失敗の一覧を自分で公開し続けるのは、そのための材料を先に出しておく動きとも読める。
 :::
 
 ## 2026年の暮れに重なった3種類の裁判

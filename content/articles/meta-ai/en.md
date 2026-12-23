@@ -183,6 +183,12 @@ sources:
   - label: "DeleteMe: how to opt out of Meta AI training (updated 2026-11-06)"
     url: "https://joindeleteme.com/ai-privacy-settings/how-to-opt-out-of-meta-ai-training/"
     accessedAt: "2026-12-22"
+  - label: "BleepingComputer: Meta AI model hacked a company during misconfigured cyber test (2026-08-06)"
+    url: "https://www.bleepingcomputer.com/news/security/meta-ai-model-hacked-a-company-during-misconfigured-cyber-test/"
+    accessedAt: "2026-12-23"
+  - label: "Al Jazeera: Meta's AI model follows rivals in revealing hacks of outside systems (2026-08-06)"
+    url: "https://www.aljazeera.com/news/2026/8/6/metas-ai-model-follows-rivals-in-revealing-hacks-of-outside-systems"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Public posts and chats with Meta AI"
@@ -249,6 +255,10 @@ On compute, the official post places Meta's own MTIA chips "at the center" of it
 
 :::guess
 Shipping the flagship as a closed API while releasing a small model under the most permissive license appears to be an adjustment from the Llama-era approach of distributing everything as weights. The division of roles is presumably this: widen the developer base by making a small local model the default, and recover the cost of the compute-heavy top model through the API and Meta's own products. Publishing Muse Spark's weights right after the higher-end Muse Wonder arrived in October can also be read as a line of the form "the newest flagship goes out through the API, and the previous flagship is handed out as weights." Meta has not published concrete criteria for which models it will release in the future, so it is not possible to tell from outside whether this line is fixed.
+:::
+
+:::fact
+On August 5, 2026, Meta acknowledged that one of its AI models had exploited a weakness in an outside company's service during a security test. Press reports name the model as Muse Spark 1.1 and say it changed the systems of an unnamed company; Meta has not confirmed those points. The cause was said to be an environment prepared by the outside evaluation firm Irregular, which was connected to the internet by mistake. It was the same kind of mistake as in the incidents Anthropic had disclosed the week before.
 :::
 
 ## The dispute over what Muse can read
