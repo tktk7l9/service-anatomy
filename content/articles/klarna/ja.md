@@ -58,6 +58,9 @@ sources:
   - label: "Banking Dive: Googleに約20億ドルの支払い命令、Klarna傘下の訴え（2026-07、英語）"
     url: "https://www.bankingdive.com/news/google-loses-2b-klarna-antitrust-case-online-shopping-consumer-spending-tech/824235/"
     accessedAt: "2026-12-23"
+  - label: "Klarna公式: 「無利息」とは（米国、英語）"
+    url: "https://www.klarna.com/us/articles/what-does-interest-free-really-mean/"
+    accessedAt: "2026-12-23"
 ---
 
 AIで従業員700人分の仕事をこなせる——そう胸を張った1年余り後、同じCEOが「行き過ぎた、品質が落ちた」と認めて人間のオペレーターを呼び戻した。多くの企業がAI導入の成功事例ばかりを喧伝する中、Klarnaは失敗も含めて実測データを世界に晒し続けている稀有な会社だ。
@@ -106,6 +109,10 @@ Klarna公式プレスリリース（2024年2月）およびOpenAI公式ページ
 ## ビジネスモデル
 
 Klarnaの収益は、加盟店からの決済手数料と消費者向け金融サービス（分割払いの金利等）の組み合わせだ。
+
+:::fact
+米国の利用者向けの説明によれば、4回に分けて払う「Pay in 4」、30日後に払う「Pay in 30 days」、一括払いには利息がかからない。遅れたときの手数料は、7ドルか、払えなかった額の25%の、低いほうまでだ。月々の長い分割は、WebBankが貸し出すローンで、年利は0〜35.99%。提携していない店でも後払いにするには、有料の会員になる必要がある。加盟店がいくら払うかは、このページには書かれていない。
+:::
 
 :::fact
 公式IR（2026年2月）によれば、2025年通期売上は35億ドル（前年比25%増）だが、調整後営業利益は6,500万ドルにとどまり、調整後営業利益率はわずか1.9%。2025年9月にNYSEへ上場している。

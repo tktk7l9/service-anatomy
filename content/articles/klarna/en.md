@@ -58,6 +58,9 @@ sources:
   - label: "Banking Dive: Google loses $2B Klarna antitrust case (July 2026)"
     url: "https://www.bankingdive.com/news/google-loses-2b-klarna-antitrust-case-online-shopping-consumer-spending-tech/824235/"
     accessedAt: "2026-12-23"
+  - label: "Klarna: what does interest-free really mean? (US)"
+    url: "https://www.klarna.com/us/articles/what-does-interest-free-really-mean/"
+    accessedAt: "2026-12-23"
 ---
 
 AI could do the work of 700 employees — that's what the company proudly announced. A little over a year later, the same CEO admitted the company "went too far" and quality suffered, and called human operators back. While most companies only ever publicize their AI adoption wins, Klarna has kept exposing real measured data to the world, failures included.
@@ -106,6 +109,10 @@ The initial numbers (resolution time dropping from 11 minutes to under 2, satisf
 ## Business model
 
 Klarna's revenue combines merchant payment processing fees with consumer financial services (interest on installment plans and similar).
+
+:::fact
+According to Klarna's explanation for US customers, Pay in 4, Pay in 30 days and paying in full carry no interest. A late fee is capped at $7 or 25% of the missed payment, whichever is lower. Longer monthly plans are loans issued by WebBank with an APR of 0% to 35.99%. Paying later at a store that is not a partner requires a paid membership. The page does not say what merchants pay.
+:::
 
 :::fact
 Per its official IR release (February 2026), full-year 2025 revenue was $3.5 billion (up 25% year over year), but adjusted operating profit was only $65 million, for an adjusted operating margin of just 1.9%. The company listed on the NYSE in September 2025.
