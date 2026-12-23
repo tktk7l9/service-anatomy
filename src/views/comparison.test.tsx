@@ -97,7 +97,17 @@ describe("comparison page advertising disclosure", () => {
     expect(container.querySelector(".affiliate-card")).toBeNull();
     expect(container.querySelector("a[rel~='sponsored']")).toBeNull();
     expect(container.querySelector(".affiliate-card-pixel")).toBeNull();
-    // The body is still followed directly by the sources list, as before.
-    expect(container.querySelector(".prose")!.nextElementSibling).toHaveClass("sources");
+    // Between the body and the sources there is nothing, or only the AI training box (shown when both articles
+    // state their terms).
+    const between: (string | null)[] = [];
+    let next = container.querySelector(".prose")!.nextElementSibling;
+    while (next && !next.classList.contains("sources")) {
+      between.push(next.getAttribute("aria-label"));
+      next = next.nextElementSibling;
+    }
+    expect(next).not.toBeNull();
+    const { articleA, articleB } = resolveComparison(withoutAffiliate!)!;
+    const statesTraining = articleA.ja.frontmatter.aiTraining && articleB.ja.frontmatter.aiTraining;
+    expect(between).toEqual(statesTraining ? [(await getDictionary(locale)).aiTraining.boxTitle] : []);
   });
 });
