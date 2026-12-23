@@ -123,6 +123,9 @@ sources:
   - label: "Square Japan: Preparing your register for the consumption tax cut on food (updated 2026-12-16, Japanese)"
     url: "https://squareup.com/jp/ja/townsquare/consumption-tax-cut-pos-register-preparation"
     accessedAt: "2026-12-23"
+  - label: "TechSpot: Jack Dorsey says AI is driving Block’s layoffs of 4,000 (2026-02-27)"
+    url: "https://www.techspot.com/news/111502-jack-dorsey-ai-driving-block-massive-layoffs-4000.html"
+    accessedAt: "2026-12-23"
 ---
 
 For a long time, accepting cards meant a merchant-account review, a fixed terminal and a monthly fee, all bundled together. Square replaced that with a free app, a small reader that plugs into a phone, and a fee paid only when a payment happens. Thirteen years after arriving in Japan, the reader is no longer free, the hardware line has grown to six devices, the fees have come down, and lending and AI now sit behind the payments. What is free and what pays the bills is spelled out plainly in the fee schedule and the parent company's filings.
@@ -193,6 +196,10 @@ That so much of the open source Square has published (OkHttp, Retrofit, Moshi, W
 ## Business model
 
 Square earns from per-payment fees, hardware sales, software subscriptions, and lending and cash-flow services for sellers. Figures for Japan alone are not disclosed, so the overall picture comes from the Square segment of parent Block, Inc.
+
+:::fact
+On February 26, 2026, Square's owner Block said it would cut more than 4,000 of its over 10,000 employees, about 40%. Founder and CEO Jack Dorsey said the reason was not weak results but AI tools, with which "a significantly smaller team" can "do more and do it better," and predicted that most companies would do the same within a year. The stock rose more than 24% in after-hours trading. TechSpot also notes the view that AI is being used as an excuse for layoffs. Its report does not say which products or countries were affected.
+:::
 
 :::fact
 According to Block, Inc.'s Form 10-K, the Square segment posted revenue of $8,451.9 million in 2025 (up 10% year over year) and segment gross profit of $3,935.0 million (up 9%). More than 4.5 million sellers made 5.9 billion transactions on Square in 2025, and Square GPV (payment volume net of refunds) was $250 billion.
