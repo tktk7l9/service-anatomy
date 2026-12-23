@@ -156,7 +156,7 @@ We have not tested Granola. What follows is an analysis of the design described 
 
 - **Neither a blank page nor full delegation**. Type just "10K" during a meeting, and afterwards it is fleshed out into something like "Photography budget can go up to 10K." A person decides what matters; the AI fills in around it.
 - **Color shows who wrote what**. According to the 2024 launch article, your words are black and the AI's are gray, and you can trace AI sentences back to the transcript.
-- **The same behavior in every meeting app**. Because it listens to the computer's audio, it does not distinguish between Zoom, Google Meet, Teams, Slack and Webex. It also works for meetings in person.
+- **The same behavior in every meeting app**. Because it listens to the computer's audio, it does not distinguish between [Zoom](/en/articles/zoom), Google Meet, Teams, Slack and Webex. It also works for meetings in person.
 - **It turns up before the meeting too**. Briefs, added on May 20, sums up who you are about to meet and what you discussed last time (paid plans).
 - **The people you share with can ask questions**. Anyone who opens a shared link can read the summary and ask the AI about that meeting. The full transcript is not shown.
 

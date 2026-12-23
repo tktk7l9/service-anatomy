@@ -1088,5 +1088,11 @@
     "image": "https://static.zenn.studio/images/logo-only-dark.png",
     "siteName": "Zenn",
     "fetchedAt": "2026-08-06"
+  },
+  "zoom": {
+    "url": "https://www.zoom.com/",
+    "title": "Zoom",
+    "fetchedAt": "2026-12-23",
+    "siteName": "Zoom"
   }
 }
