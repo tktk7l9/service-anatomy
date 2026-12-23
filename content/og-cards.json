@@ -977,6 +977,12 @@
     "image": "https://framerusercontent.com/images/RtIGTDwO43jR4ZDilesXiR5znc.jpg",
     "fetchedAt": "2026-10-01"
   },
+  "uber-eats": {
+    "url": "https://www.ubereats.com/jp",
+    "title": "Uber Eats",
+    "fetchedAt": "2026-12-23",
+    "siteName": "Uber Eats"
+  },
   "udemy": {
     "url": "https://www.udemy.com/",
     "title": "Udemy: Online Courses for Skills, Careers & AI",
