@@ -6,8 +6,11 @@ lead: "2009年に米国で生まれた小さな白いカードリーダーは、
 category: saas
 tags: [payments, fintech, pos, small-business, hardware, aws]
 publishedAt: "2026-09-30"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
+expires:
+  - date: "2027-03-31"
+    claim: "食料品の消費税が2027年4月1日から1%に下がる前の時点の、Squareの対応の説明"
 serviceUrl: "https://squareup.com/jp/ja"
 affiliate:
   url: "https://af.moshimo.com/af/c/click?a_id=5828004&p_id=1151&pc_id=1733&pl_id=17641"
@@ -117,6 +120,9 @@ sources:
   - label: "Newzino: Blockの合意の条件と認めた内容（2026-12-21）"
     url: "https://newzino.com/story/payments-firm-block-agrees-to-964-million-us-settlement-over-cash-app-af6b4c"
     accessedAt: "2026-12-22"
+  - label: "Square: 食料品の消費税引き下げに向けたレジの準備（2026-12-16更新）"
+    url: "https://squareup.com/jp/ja/townsquare/consumption-tax-cut-pos-register-preparation"
+    accessedAt: "2026-12-23"
 ---
 
 カード決済の導入は長く、加盟店契約の審査と据え置き型の端末と月額料金がセットだった。Squareはそれを、無料のアプリとスマートフォンに挿す小さなリーダーと、決済のたびに払う手数料だけに置き換えた。日本に来て13年、リーダーは有料になり、端末は6種類に増え、手数料は下がり、決済の先に融資とAIがついた。何を無料にし、何で稼いでいるのかは、料金表と親会社の決算書にはっきり書いてある。
@@ -135,6 +141,10 @@ Squareのプレスリリース（2013-05-23）によれば、Square, Inc.は2013
 
 :::fact
 公式のハードウェア一覧（2026-09-30閲覧）によれば、端末は税込でSquare リーダー（第2世代）4,980円、Square スタンド29,980円、Square キオスク29,980円、Square ターミナル39,980円、Square ハンディ44,980円、Square レジスター（第2世代）99,980円の6種類で、リーダー以外は12回または24回の分割払いに対応する。12月22日の確認では、このうちキオスクの専用端末が一覧から消え、Square スタンドでセルフ注文を受ける「Square キオスク Lite」アプリが代わりに紹介されている。2026年3月31日のプレスリリースによれば、第2世代のレジスターは高性能プロセッサーと拡張メモリの搭載で処理速度が最大40%向上し、IP54の防塵・防滴性能を備え、米国では2025年に年間決済額50万ドル以上の飲食加盟店の62%がSquare レジスターを使っていたという。
+:::
+
+:::fact
+飲食料品の消費税率は、2027年4月1日から2年間、8%から1%に下がる。Squareの解説ページ（2026-12-16更新）によれば、Square POSレジには1%の税率をいまから登録でき、税率を作って対象の商品に付ければよく、大がかりな改修は要らない。店内飲食と持ち帰りで税率を分ける、条件つきの税金ルールも設定できる。解説が示す手順では、税率を作るのも商品に付けるのも店の作業になる。
 :::
 
 :::pull

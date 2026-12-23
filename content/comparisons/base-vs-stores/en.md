@@ -5,11 +5,13 @@ lead: "Both can be started at 0 yen a month, and the two are weighed against eac
 slugA: "base"
 slugB: "stores"
 publishedAt: "2026-12-22"
-updatedAt: "2026-12-22"
-lastVerified: "2026-12-22"
+updatedAt: "2026-12-23"
+lastVerified: "2026-12-23"
 expires:
   - date: "2027-01-31"
     claim: "STORES Standard at 3,300 yen a month (annual contract) and 3,960 yen (monthly contract). Renewals from February 1, 2027 move to 4,950 and 6,930 yen, so recheck the tables and the cost illustration"
+  - date: "2027-03-31"
+    claim: "how the two companies describe their readiness, written before Japan's consumption tax on food falls to 1% on April 1, 2027 (check for a BASE announcement and whether STORES has shipped the bulk and scheduled rate changes)"
 sources:
   - label: "BASE official: plans and fees (payment methods, payout cycle, FAQ)"
     url: "https://thebase.com/price/"
@@ -95,6 +97,18 @@ sources:
   - label: "THREE D PLUS: BASE's response to the PHP vulnerability (a summary of the official completion notice, 2026-10-22, updated 11-20)"
     url: "https://threedplus.co.jp/2026/10/22/base-php-vulnerability-2026-10/"
     accessedAt: "2026-12-22"
+  - label: "STORES official: Support for the change in the consumption tax rate (information as of 2026-09-15, Japanese)"
+    url: "https://stores.fun/lp/tax-rate-change"
+    accessedAt: "2026-12-23"
+  - label: "National Tax Agency: The cut in the consumption tax on food and drink (pamphlet, December 2026, Japanese)"
+    url: "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_pamphlet.pdf"
+    accessedAt: "2026-12-23"
+  - label: "T&A Master: The bill cutting the consumption tax on food and drink passes the Diet (2026-12-17, Japanese)"
+    url: "https://www.sn-hoki.co.jp/article/tamasters/tamaster5063436/"
+    accessedAt: "2026-12-23"
+  - label: "Netshop Tantosha Forum: The consumption tax on food and drink is set to fall to 1% (2026-08-10, Japanese)"
+    url: "https://netshop.impress.co.jp/n/2026/08/10/16550"
+    accessedAt: "2026-12-23"
 ---
 
 [BASE](/en/articles/base) and [STORES](/en/articles/stores) are both Japanese online-shop builders that can be started at 0 yen a month. Each company runs a comparison with the other in its own media: the STORES article is written from the STORES side, and the BASE article from the BASE side. This page takes neither side and only lines up the numbers on both companies' pricing and Help pages.
@@ -219,6 +233,20 @@ BASE has no phone line and takes questions through a contact form. STORES Help l
 :::
 
 If you want to open under your own domain while staying on a free plan, that is BASE. If you want the register and bookings from the same company, that is STORES. As long as you only use the online shop, phone support does not separate the two.
+
+## If you sell food, decide this before the year ends
+
+From April 1, 2027 to March 31, 2029, Japan's consumption tax on food and drink falls from 8% to 1%. Online shops face one complication that a store register does not: the day an order comes in and the day the goods are delivered are different.
+
+:::fact
+According to the National Tax Agency's pamphlet (December 2026), the rate is decided when the goods are handed over, not by the date of the contract or the payment. An order taken in March and delivered in April is, in principle, taxed at 1%. Mail order has an exception, though: if the terms of sale were shown before January 1, 2027 and the order was received before April 1, the rate stays at 8% even when the goods arrive in April or later. Subscriptions also stay at 8% for the part paid before April 1 under a contract made before January 1, 2027. According to the tax journal T&A Master, terms and contracts that assumed the 1% rate from the start fall outside this exception.
+:::
+
+:::fact
+STORES's information page (as of September 15, 2026) says that the online shop and mobile ordering will be updated before the law takes effect. The features to change the rates of the shop and the register at once, and to schedule the change, are to follow. As for BASE, an August article in Netshop Tantosha Forum reports that it is preparing. In what we could find on December 23, 2026, there was no BASE announcement describing what it will do or when.
+:::
+
+Whichever you choose, if you list preorders or subscriptions this year for delivery in April or later, writing on the product page whether the price assumes 1% or 8% will save confusion in April. From February 1 to May 31, 2027, a tax-inclusive price may be shown at either 8% or 1%, as long as a notice keeps buyers from misunderstanding what they will actually pay. For how the rules apply to your shop, check the National Tax Agency's material or ask a tax accountant.
 
 ## On October 21, BASE stopped and STORES did not
 
