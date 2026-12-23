@@ -114,6 +114,9 @@ sources:
   - label: "Discord公式: サポートの委託先への不正アクセス（2025-10-03、10-09更新）"
     url: "https://discord.com/press-releases/update-on-security-incident-involving-third-party-customer-service"
     accessedAt: "2026-12-23"
+  - label: "GameBusiness.jp: Twitchの新しい社長にDiscordの会長（2026-12-04）"
+    url: "https://www.gamebusiness.jp/article/2026/12/04/28989.html"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "メッセージなどのデータ"
@@ -214,6 +217,10 @@ Discordの収益設計は、SNSの標準である広告モデルからの意図�
 
 :::fact
 柱はNitro（上位）とNitro Basic（廉価）のサブスクリプションで、アップロード上限やカスタム絵文字などの快適さを売る。コミュニティ側にはサーバーブーストという「場への課金」があり、近年はゲーム連動のQuestsなどスポンサー型の収益も導入された。Wikipedia集約によれば、2026年1月にゴールドマン・サックスとJPモルガンを引受人として非公開でIPOを申請したと報じられている（報道）。当サイトが確認した範囲では、2026年12月21日時点で上場や公開の登録届出書（S-1）の提出を伝える報道は見当たらない。
+:::
+
+:::fact
+2026年12月、Discordの会長を6年務めたStephen Gillett氏が、2027年1月に[Twitch](/ja/articles/twitch)の社長になると発表された。Discordの会長は年の初めに退く（GameBusiness.jp）。Discordの後任の会長は、確認した記事には書かれていない。
 :::
 
 :::guess
