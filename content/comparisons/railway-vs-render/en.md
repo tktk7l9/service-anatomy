@@ -5,10 +5,10 @@ lead: "When choosing a PaaS where connecting GitHub is enough to run an app, Rai
 slugA: "railway"
 slugB: "render"
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-11-02"
 expires:
-  - date: "2026-12-31"
+  - date: "2027-01-31"
     claim: "Render Sandboxes being in public beta, and both companies' sandbox pricing"
   - date: "2027-01-31"
     claim: "What the two comparison pages say (Railway's last updated 2026-10-30, Render's dated 2026-05-06; same versions on 2026-12-15) and Render's migration credits"
@@ -118,6 +118,12 @@ sources:
   - label: "Render official blog: Render raises $100M at $1.5B valuation (2026-02-17)"
     url: "https://render.com/blog/series-c-extension"
     accessedAt: "2026-11-02"
+  - label: "Railway official blog: lower prices and updates for Sandboxes (2026-12-11)"
+    url: "https://blog.railway.com/p/sandboxes-for-everything"
+    accessedAt: "2026-12-23"
+  - label: "Render docs: limits and pricing for Sandboxes"
+    url: "https://render.com/docs/sandboxes-limits"
+    accessedAt: "2026-12-23"
 ---
 
 [Railway](/en/articles/railway) and [Render](/en/articles/render) are both PaaS products that bring up web apps and databases from a GitHub repository or Docker image. Railway's own comparison page lists deployment methods, preview environments, rollbacks, cron, SSH, and IaC as things they share. On a feature table alone, the gap is small. What differs is the unit of billing and who owns the foundation. This article reads both companies' official pages as of November 2, 2026 and lays out the numbers and conditions as written. We did not subscribe to and measure either service; we are cross-checking public information. Amounts are in US dollars, and we could not find a Japanese yen price list from either company. Pricing changes, so check the official pages before signing up.
@@ -259,6 +265,26 @@ Both official comparison pages are useful, but what they say about the other sid
 - The same Render article says Railway's CDN was disabled as of May 2026. Railway's current docs say CDN caching is available on all plans at no additional cost (off by default).
 - The same Render article says Railway free-tier deploys are rejected from 8 AM to 8 PM local time. Railway's docs say Free and, more rarely, Hobby deployments may be queued during high load. We could not confirm the time-of-day claim on Railway's official pages.
 - Railway's comparison page puts Serverless sleep at 10 minutes while its Serverless docs say 5. Numbers do not line up even across one company's pages, so this article uses the value from the dedicated feature page.
+:::
+
+## A place for AI agents to work
+
+You may want to run code written by an AI away from production. Both companies sell throwaway virtual machines for that, under the same name: Sandboxes.
+
+:::fact
+| Item | Railway Sandboxes | Render Sandboxes |
+| --- | --- | --- |
+| Stage | Generally available (since September 2026) | Public beta (since November 2026) |
+| CPU used (per hour) | About $0.056 | $0.12 |
+| Memory (per GB-hour) | About $0.028 on what you use | $0.019 on what you allocate |
+| Running at once | 100 on Pro (per environment, more on request) | 100 on Hobby, 5,000 on Pro, 10,000 on Scale (per group) |
+| Regions | All four | Oregon only |
+
+From both companies' official pages as of December 23, 2026. Railway lists its rates per minute; we converted them to hours.
+:::
+
+:::guess
+Railway's CPU rate is less than half of Render's, while memory is counted differently: Railway bills what you use, Render what you allocate. Both charge for CPU only while it works, so for jobs that mostly wait for an AI to answer the gap is probably small. Scale is where they part. If you plan to run thousands at once, Render, which publishes its limits, is easier to plan around. If you want them near Japan, in Singapore, only Railway offers that today.
 :::
 
 ## Which fits whom

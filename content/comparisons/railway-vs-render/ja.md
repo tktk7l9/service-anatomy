@@ -5,10 +5,10 @@ lead: "「GitHubをつなげばアプリが動く」PaaSを選ぶとき、Railwa
 slugA: "railway"
 slugB: "render"
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-11-02"
 expires:
-  - date: "2026-12-31"
+  - date: "2027-01-31"
     claim: "Render Sandboxesがパブリックベータであること、両社のサンドボックスの料金"
   - date: "2027-01-31"
     claim: "両社の比較ページの記述（Railwayの最終更新2026-10-30、Renderの2026-05-06。2026-12-15の確認でも同じ版）と、Renderの移行クレジットの案内"
@@ -118,6 +118,12 @@ sources:
   - label: "Render公式ブログ: Render raises $100M at $1.5B valuation（2026-02-17）"
     url: "https://render.com/blog/series-c-extension"
     accessedAt: "2026-11-02"
+  - label: "Railway公式ブログ: Sandboxesの値下げと更新（2026-12-11）"
+    url: "https://blog.railway.com/p/sandboxes-for-everything"
+    accessedAt: "2026-12-23"
+  - label: "Render公式ドキュメント: Sandboxesの上限と料金"
+    url: "https://render.com/docs/sandboxes-limits"
+    accessedAt: "2026-12-23"
 ---
 
 [Railway](/ja/articles/railway)と[Render](/ja/articles/render)は、どちらもGitHubのリポジトリやDockerイメージからWebアプリとデータベースを立ち上げるPaaSだ。Railwayの公式の比較ページも、デプロイ方法、プレビュー環境、ロールバック、cron、SSH、IaCまで「共通点」として並べている。機能の表だけを見ると差は小さい。違うのは、請求の単位と、土台を誰が持っているかだ。この記事は、両社の公式ページを2026年11月2日に読み、書かれている数字と条件をそのまま並べる。当サイトは両サービスを契約して計測したのではなく、公開情報を突き合わせている。金額は米ドルで、日本円の料金表は両社とも確認できなかった。料金は改定されるので、申し込む前に公式ページを確認してほしい。
@@ -259,6 +265,26 @@ Railwayは原価を自分で握り、そのぶん運用の重さを背負う。R
 - 同じRenderの記事は、RailwayのCDNが2026年5月時点で無効とする。Railwayの現在のドキュメントは、CDNキャッシュは全プランで追加料金なしで使えると書いている（既定はオフ）。
 - 同じRenderの記事は、Railwayの無料枠のデプロイが現地時間の午前8時から午後8時まで拒否されると書く。Railwayのドキュメントには、高負荷時にFreeと、まれにHobbyのデプロイが待ち行列に入るとある。当サイトは時間帯の記述をRailwayの公式ページで確認できなかった。
 - Railwayの比較ページは、Serverlessの休止を10分と書き、Serverlessのドキュメントは5分と書く。同じ会社のページどうしでも数字が揃っていないので、本文では機能の専用ページの値を採った。
+:::
+
+## AIエージェントに使わせる場所
+
+AIに書かせたコードを、本番と切り離して動かしたい。そのための使い捨ての仮想マシンを、両社とも「Sandboxes」という同じ名前で売っている。
+
+:::fact
+| 項目 | Railway Sandboxes | Render Sandboxes |
+| --- | --- | --- |
+| 段階 | 正式版（2026年9月から） | パブリックベータ（2026年11月から） |
+| 使ったCPU（1時間） | 約0.056ドル | 0.12ドル |
+| メモリ（1GB・1時間） | 使った分に約0.028ドル | 割り当てた分に0.019ドル |
+| 同時に動かせる数 | Proで100（環境ごと。相談で増やせる） | Hobbyで100、Proで5,000、Scaleで10,000（グループごと） |
+| 置ける地域 | 4つすべて | オレゴンだけ |
+
+2026年12月23日時点の両社の公式ページによる。Railwayの単価は1分あたりで載っているので、1時間に直した。
+:::
+
+:::guess
+CPUの単価はRailwayが半分以下で、メモリは数え方が違う。Railwayは使った分、Renderは割り当てた分だけかかる。どちらもCPUは動いた時間だけなので、AIの返事を待つ時間が長い使い方なら差は小さいとみられる。差が出るのは規模だ。何千も同時に動かすなら、上限を公開しているRenderのほうが計画を立てやすい。日本に近いシンガポールに置きたいなら、いま選べるのはRailwayだけになる。
 :::
 
 ## どちらを選ぶと合いやすいか

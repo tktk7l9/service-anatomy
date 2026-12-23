@@ -6,11 +6,11 @@ lead: "2021年11月、Renderは無料のWebサービスを始めた。ほぼ1年
 category: dev-tool
 tags: [paas, hosting, kubernetes, indie-dev]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 expires:
-  - date: "2026-12-31"
-    claim: "Render Sandboxesがパブリックベータであること、ベータ中の料金と上限。2026年2月の発表が「今後数か月」とした残りの機能（オブジェクトストレージ、共有ファイルシステム、AIゲートウェイ）の提供状況"
+  - date: "2027-01-31"
+    claim: "Render Sandboxesがパブリックベータ、共有ファイルシステムが試験提供であること、ベータ中の料金と上限、オレゴンだけの提供。2026年2月の発表にあったオブジェクトストレージとAIゲートウェイが出たか"
   - date: "2027-01-31"
     claim: "料金ページのスタートアップ向けクレジット（最大10万ドル）と移行クレジット（最大1万ドル）の案内（2026-12-15の確認でも同じ。終了日の記載はない）"
 serviceUrl: "https://render.com/"
@@ -91,7 +91,7 @@ techStack:
 sources:
   - label: "Render公式: 料金ページ"
     url: "https://render.com/pricing"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-23"
   - label: "Render公式ブログ: Better pricing for fast-growing teams（2026-04-23）"
     url: "https://render.com/blog/better-pricing-for-fast-growing-teams.md"
     accessedAt: "2026-11-02"
@@ -154,7 +154,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Render公式ドキュメント: Intro to Render Sandboxes"
     url: "https://render.com/docs/sandboxes.md"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-23"
   - label: "Render公式ドキュメント: Render Workflows"
     url: "https://render.com/docs/workflows.md"
     accessedAt: "2026-11-02"
@@ -203,6 +203,21 @@ sources:
   - label: "Render公式ドキュメント: Migrate from Railway to Render"
     url: "https://render.com/docs/migrate-from-railway.md"
     accessedAt: "2026-11-02"
+  - label: "Render公式ブログ: Render Workflowsの正式版（2026年12月）"
+    url: "https://render.com/blog/render-workflows-generally-available"
+    accessedAt: "2026-12-23"
+  - label: "Render公式ブログ: Workflowsの料金の変更（2026-08-10）"
+    url: "https://render.com/blog/upcoming-changes-to-workflows-pricing"
+    accessedAt: "2026-12-23"
+  - label: "Render公式ブログ: Render Sandboxesの発表（2026-11-04）"
+    url: "https://render.com/blog/introducing-render-sandboxes"
+    accessedAt: "2026-12-23"
+  - label: "Render公式ドキュメント: Sandboxesの上限と料金"
+    url: "https://render.com/docs/sandboxes-limits"
+    accessedAt: "2026-12-23"
+  - label: "Render公式: 更新履歴"
+    url: "https://render.com/changelog"
+    accessedAt: "2026-12-23"
 ---
 
 クラウドの料金は「使った分だけ」へ流れてきた。Renderはその流れのなかで、少し古風な売り方を続けている。CPUとメモリの大きさが決まった箱を選び、その箱に月額を払う。箱はリクエストが来なくても動き続ける。Renderの面白さは、この「止まらない箱」を、無料枠と定額の入り口、そしてAWSとGoogle Cloudの上に自前で組んだKubernetesでどう成り立たせているかにある。
@@ -295,7 +310,15 @@ Renderの技術上の選択は、「計算資源はクラウドから借りる�
 :::
 
 :::fact
-エージェント向けには3つの製品が並ぶ。Render Workflowsは2026年4月7日にパブリックベータとして公開され、TypeScriptかPythonの関数をタスクとして定義すると、再試行や状態管理、並列実行を任せられる。1つのタスクは最大24時間動かせる。Render Sandboxesは信頼できないコードを隔離して動かす環境で、公式ドキュメントでパブリックベータと明記され、料金ページでは隔離されたmicroVMと説明されている。MCPサーバーは、Claude CodeやCodex、CursorなどのAIアプリからサービスの作成や再デプロイ、ログの分析を行えるようにする。2026年2月の発表が挙げた残りの構想には、ネイティブのオブジェクトストレージ、共有ファイルシステム、AIゲートウェイ、統合オブザーバビリティがある。当サイトが2026-11-02に確認した料金ページにオブジェクトストレージの料金は見当たらず、採用ページには担当の募集が出ていた。
+エージェント向けには3つの製品が並ぶ。
+
+1つ目のRender Workflowsは、TypeScriptかPythonの関数を登録すると、再試行や状態の保存、並列の実行を任せられる仕組みだ。2026年4月7日にパブリックベータとして始まり、12月に正式版になった。途中で止まっても、終わった手順は飛ばして続きから動く。1回の実行は最大24時間、待つだけの間は最大30日まで眠らせておける。2026年9月からは、待ち時間にお金がかからない「Flex」が標準の料金になった。使ったCPUが1時間0.20ドル、メモリが1GBあたり1時間0.05ドルだ。
+
+2つ目のRender Sandboxesは、AIが書いたコードのように、信用しきれないものを隔離して動かす場所だ。1つずつが別の小さな仮想マシン（Firecracker）で動く。2026年11月4日にパブリックベータになり、料金は使ったCPUが1時間0.12ドル、メモリが2GBあたり1時間0.038ドル。同時に動かせる数は、無料のHobbyで100、Proで5,000、Scaleで10,000まで。置ける地域はオレゴンだけだ。12月22日には、複数のサンドボックスが同じ置き場を読み書きできる共有ファイルシステムの試験提供も始まった。
+
+3つ目のMCPサーバーは、Claude CodeやCodex、CursorなどのAIアプリから、サービスの作成や再デプロイ、ログの分析を行えるようにする。
+
+2026年2月の発表が挙げた構想のうち、オブジェクトストレージとAIゲートウェイは、2026年12月23日の時点でも料金ページと更新履歴に見当たらなかった。
 :::
 
 ## ビジネスモデル

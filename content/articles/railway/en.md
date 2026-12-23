@@ -149,6 +149,9 @@ sources:
   - label: "Railway official blog: Launching Railway's Affiliate Program (2025-06-24)"
     url: "https://blog.railway.com/p/launching-affiliate-program"
     accessedAt: "2026-09-28"
+  - label: "Railway official blog: lower prices and updates for Sandboxes (2026-12-11)"
+    url: "https://blog.railway.com/p/sandboxes-for-everything"
+    accessedAt: "2026-12-23"
 incidents:
   - date: "2026-10-22"
     kind: "leaked"
@@ -230,7 +233,7 @@ According to the pricing page, there is a Free plan (a 30-day trial with higher 
 
 Usage rates are $0.00000772 per vCPU-second (about $20 per vCPU over a 30-day month), $0.00000386 per GB-second of memory (about $10 per GB over 30 days), $0.00000006 per GB-second for volumes (about $0.15 per GB over 30 days), $0.05 per GB of egress, and $0.015 per GB-month for object storage (with free egress). Static sites are free on every plan and are served from Railway's own CDN.
 
-According to the official blog, Railway announced this free static hosting, "Railway Websites," on December 10, 2026, and "Sandboxes," Linux VMs for AI agent workloads, the next day. Databases are billed by usage like apps, and automatic backups and restoring to a chosen moment up to about four weeks back require the Pro plan (official guide, checked December 23).
+According to the official blog, Railway announced this free static hosting, "Railway Websites," on December 10, 2026. The next day it cut the price of "Sandboxes," the Linux VMs for AI agent workloads that became generally available in September: $0.00093 per vCPU-minute used (down 20%) and $0.00046 per GB-minute of memory (down 60%). Databases are billed by usage like apps, and automatic backups and restoring to a chosen moment up to about four weeks back require the Pro plan (official guide, checked December 23).
 :::
 
 :::fact
