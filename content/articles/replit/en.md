@@ -163,6 +163,14 @@ aiTraining:
   sourceUrls:
     - "https://docs.replit.com/legal-and-security-info/model-improvement"
     - "https://isittrainingonme.com/app/replit/opt-out/"
+upcoming:
+  - date: "2027-01-15"
+    kind: "ending"
+    title: "Cline credits and paid plans stop working"
+    summary: "Credits and paid plans bought from Cline, the coding agent Replit acquired, can be used only until January 15. New sign-ups are already closed. The source code stays open."
+    advice: "If you have Cline credits left, use them by then."
+    sourceUrls:
+      - "https://unite.ai/replit-acquires-cline-to-expand-enterprise-ai-deployment-options"
 ---
 
 Before Replit became an AI company, it spent nine years as a company that made a development environment running in the browser. The asset from those nine years — a way to write, run, and publish code inside the cloud without depending on anyone's own computer — suddenly mattered once AI agents started building entire apps. Replit already owned both a place where an agent could work freely and a way to roll back when it failed.

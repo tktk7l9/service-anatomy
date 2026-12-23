@@ -183,6 +183,14 @@ sources:
   - label: "Paddle: Terms log of changes (2026-12-03, applies from 2027-01-03)"
     url: "https://www.paddle.com/legal/terms-log-of-changes-03-12-2026"
     accessedAt: "2026-12-21"
+upcoming:
+  - date: "2027-01-03"
+    kind: "terms"
+    title: "New terms for sellers take effect"
+    summary: "The terms now cover products priced by usage or credits, and require sellers to supply accurate, current usage data. They also spell out when Paddle may refuse a product, hold a payout or suspend an account. No change of fees was announced."
+    advice: "If you sell a usage-based product, check how you report usage."
+    sourceUrls:
+      - "https://www.paddle.com/legal/terms-log-of-changes-03-12-2026"
 ---
 
 When you choose a payment service, you usually compare the fees and the cards it accepts. To understand Paddle, you have to ask an earlier question first: who is doing the selling? Paddle's terms say the developer appoints Paddle as the reseller of its product. The customer buys from Paddle, and Paddle buys from the developer. Each purchase contains two transactions, and the tax, the refunds, the chargebacks and the customer's questions all land first on Paddle, because Paddle is the seller. The single-line pricing page, 5% + 50¢, follows from that position. We have not signed up for Paddle and used it; we read its public terms, help center, docs and blogs on November 2, 2026 and set out what they say.

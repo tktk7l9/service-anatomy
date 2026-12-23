@@ -3,6 +3,7 @@ import { ArticleBody } from "@/components/article-body";
 import { ArticleCard } from "@/components/article-card";
 import { HeroArt } from "@/components/hero-art";
 import { IncidentsBox } from "@/components/incidents";
+import { UpcomingBox } from "@/components/upcoming";
 import { JsonLd } from "@/components/json-ld";
 import { AffiliateCard } from "@/components/affiliate-card";
 import { AffiliateNotice } from "@/components/affiliate-notice";
@@ -40,10 +41,13 @@ export function ArticleView({
   article,
   locale,
   dict,
+  today,
 }: {
   article: Article;
   locale: Locale;
   dict: Dictionary;
+  /** "YYYY-MM-DD": changes announced for an earlier day are left out. */
+  today: string;
 }) {
   const { frontmatter, body } = article[locale];
 
@@ -139,6 +143,8 @@ export function ArticleView({
         <Toc entries={toc} label={dict.article.toc} />
         <div>
           <ArticleBody html={html} frontmatter={frontmatter} locale={locale} dict={dict} />
+
+          <UpcomingBox changes={frontmatter.upcoming} today={today} locale={locale} dict={dict} />
 
           {frontmatter.aiTraining && (
             <AiTrainingBox

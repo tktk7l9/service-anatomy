@@ -103,6 +103,13 @@ sources:
   - label: "Zenn: our policy on writing content with AI (2026-03-10, in Japanese)"
     url: "https://info.zenn.dev/2026-03-10-ai-contents-guideline"
     accessedAt: "2026-12-22"
+upcoming:
+  - date: "2027-01-12"
+    kind: "terms"
+    title: "Machine translation of articles enters the terms"
+    summary: "Articles are translated only if the author turns it on. The privacy policy now says that Zenn uses outside AI services for translation, summaries and search, limited to ones that do not train on the content."
+    sourceUrls:
+      - "https://info.zenn.dev/2026-12-08-update-terms-and-privacy-policy"
 ---
 
 For years, [Qiita](/en/articles/qiita) was practically the only answer to where Japanese engineers publish technical articles. In September 2020, a solo-built service appeared — and within a few years created a new default: "just write it on Zenn." This is the origin story and still the biggest product of catnose, the developer we covered in [Nani Translation](/en/articles/nani-translation) and [Shizuka na Internet](/en/articles/sizu-me).

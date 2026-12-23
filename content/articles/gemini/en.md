@@ -139,6 +139,14 @@ aiTraining:
   sourceUrls:
     - "https://9to5google.com/2026/11/24/gemini-history-ai-training/"
     - "https://support.google.com/gemini/answer/13594961?hl=en"
+upcoming:
+  - date: "2027-01-01"
+    kind: "price"
+    title: "API prices for 3.8 Flash and 3.6 Flash double"
+    summary: "In the developer API, Gemini 3.8 Flash and 3.6 Flash go from $0.75 to $1.50 per million input tokens and from $3.75 to $7.50 per million output tokens. This does not concern the price of the app."
+    advice: "If you use the API, revisit your spending limit on the assumption that the bill for these models doubles from January."
+    sourceUrls:
+      - "https://thenextweb.com/news/gemini-api-prices-double-carbon-argon-flash"
 ---
 
 ## Service overview

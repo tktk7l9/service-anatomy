@@ -3,6 +3,7 @@ import type { InferGetStaticPropsType } from "astro";
 import { ALL_ARTICLES } from "@/engine/articles";
 import { getDictionary } from "@/i18n/dictionaries";
 import SiteLayout from "@/layouts/site.astro";
+import { BUILD_DATE } from "@/lib/build-date";
 import { localizedPaths } from "@/lib/localized-paths";
 import { ArticleView, articleMeta } from "@/views/article";
 
@@ -17,5 +18,5 @@ const dict = await getDictionary(locale);
 ---
 
 <SiteLayout locale={locale} dict={dict} meta={articleMeta(article, locale)}>
-  <ArticleView article={article} locale={locale} dict={dict} />
+  <ArticleView article={article} locale={locale} dict={dict} today={BUILD_DATE} />
 </SiteLayout>

@@ -26,6 +26,7 @@ const en: Dictionary = {
     empty: "Articles are in preparation.",
     aiTrainingLink: "See which services train AI on what you put in",
     incidentsLink: "Check whether a service you use has leaked data",
+    upcomingLink: "See coming price rises, new terms and shutdowns by date",
   },
   article: {
     toc: "Contents",
@@ -195,6 +196,29 @@ const en: Dictionary = {
     boxTitle: "Disclosed leaks and break-ins",
     boxLink: "See leaks at other services",
   },
+  upcoming: {
+    indexTitle: "What is about to change",
+    count: "{count} changes at {services} services, as of {date}",
+    indexLead:
+      "For the services we have dissected, this page lists the price rises, new terms, shutdowns and new features that have already been announced, soonest first. Entries disappear once their date has passed.",
+    scopeNote:
+      "A service that is not listed may change too. Dates and prices can still be revised. “What to do” mixes the operator's guidance with our own suggestions.",
+    subscribe: "Subscribe in your calendar app (new entries arrive too)",
+    download: "Download the calendar file (today's entries only)",
+    calendarName: "What is about to change (Service Anatomy)",
+    filterLabel: "Filter by service or word",
+    filterCount: "{count} shown",
+    filterEmpty: "Nothing found. Not being listed does not prove that nothing will change.",
+    kinds: {
+      price: "Price",
+      terms: "Terms",
+      ending: "Ending",
+      feature: "Starting",
+    },
+    advice: "What to do",
+    boxTitle: "What is about to change",
+    boxLink: "See changes at other services",
+  },
   about: {
     title: "About this site",
     lead: "Service Anatomy is an unofficial analysis magazine that dissects popular services from Japan and abroad.",
@@ -267,6 +291,7 @@ const en: Dictionary = {
     disclosure: "Advertising & affiliates",
     aiTraining: "Who trains AI on your content",
     incidents: "Data leaks by service",
+    upcoming: "Coming changes by date",
   },
   notFound: {
     title: "Page not found",

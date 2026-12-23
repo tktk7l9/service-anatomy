@@ -108,6 +108,41 @@ describe("articles/export", () => {
     expect(second).not.toHaveProperty("incidents");
   });
 
+  it("upcoming is written out in both languages, and only when both have it", () => {
+    const change = { date: "2027-02-01", kind: "price" as const, sourceUrls: ["https://example.com"] };
+    const jaChanges = [
+      { ...change, title: "月額が上がる", summary: "500円から600円になる。", advice: "年払いにする。" },
+      { ...change, date: "2027-03", title: "旧版が終わる", summary: "旧版の提供を終える。" },
+    ];
+    const both = makeArticle(
+      "both",
+      { upcoming: jaChanges },
+      {
+        upcoming: [
+          { ...change, title: "The price goes up", summary: "From ¥500 to ¥600.", advice: "Pay yearly." },
+          { ...change, date: "2027-03", title: "The old version ends", summary: "It is withdrawn." },
+        ],
+      },
+    );
+    const jaOnly = makeArticle("ja-only", { upcoming: jaChanges }, {});
+    const [first, second] = buildAnatomyExport([both, jaOnly], BASE, "2026-07-17").articles;
+    expect(first.upcoming).toEqual([
+      {
+        ...change,
+        title: { ja: "月額が上がる", en: "The price goes up" },
+        summary: { ja: "500円から600円になる。", en: "From ¥500 to ¥600." },
+        advice: { ja: "年払いにする。", en: "Pay yearly." },
+      },
+      {
+        ...change,
+        date: "2027-03",
+        title: { ja: "旧版が終わる", en: "The old version ends" },
+        summary: { ja: "旧版の提供を終える。", en: "It is withdrawn." },
+      },
+    ]);
+    expect(second).not.toHaveProperty("upcoming");
+  });
+
   it("techStack is written out preserving whether evidenceUrl is present", () => {
     const withUrl = {
       layer: "Frontend",

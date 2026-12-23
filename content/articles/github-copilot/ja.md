@@ -208,6 +208,20 @@ aiTraining:
   sourceUrls:
     - "https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies"
     - "https://github.com/orgs/community/discussions/188488"
+upcoming:
+  - date: "2027-01-14"
+    kind: "terms"
+    title: "コードレビューの既定がAdaptiveに変わる"
+    summary: "プルリクエストの複雑さとリスクを見て、3段階から選ぶ「Adaptive」が既定になる。これまでの既定はBalancedで、1回の費用は選ばれた段階によって変わる。"
+    advice: "費用を一定にしたい組織は、使う段階を設定で決めておく。"
+    sourceUrls:
+      - "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
+  - date: "2027-05-17"
+    kind: "price"
+    title: "MAI Code 2の販促価格が終わる"
+    summary: "100万トークンあたり、MAI Code 2は入力0.50ドル、出力2.50ドルから、1.00ドルと5.00ドルになる。MAI Code 2 Flashも2倍になる。"
+    sourceUrls:
+      - "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"
 ---
 
 GitHub Copilotを説明するときに、いまも「AIペアプログラマー」という呼び名が使われることがある。ただ料金表を開くと、そこに並んでいるのは別の商品だ。月10ドルの定額で売り出された補完ツールは、2026年6月1日にトークン単位の従量課金へ移った。補完だけは枠の外に残り、チャットとエージェントは1クレジット0.01ドルのメーターで測られる。本稿は、当サイトが2026年11月2日に読んだ公式の料金表・ドキュメントと、MicrosoftのIRサイトに載る決算説明会の記録から、Copilotが何を売る商品になったのかを解剖する。当サイトは製品を長期間使い込んだ体験を書いているのではなく、公開情報を突き合わせている。

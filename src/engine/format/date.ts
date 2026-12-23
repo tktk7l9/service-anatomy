@@ -18,6 +18,13 @@ const MONTHS_EN = [
   "December",
 ] as const;
 
+/** Display of "YYYY-MM", or of "YYYY-MM-DD" as formatDate does. */
+export function formatDayOrMonth(isoDate: string, locale: Locale): string {
+  const [year, month, day] = isoDate.split("-").map(Number);
+  if (day !== undefined) return formatDate(isoDate, locale);
+  return locale === "ja" ? `${year}年${month}月` : `${MONTHS_EN[month - 1]} ${year}`;
+}
+
 export function formatDate(isoDate: string, locale: Locale): string {
   const [year, month, day] = isoDate.split("-").map(Number);
   if (locale === "ja") {

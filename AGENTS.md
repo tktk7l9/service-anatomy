@@ -96,6 +96,14 @@ tech editorial (magazine-style) design.
   through; `advice` is what a user can do. Both are optional, and present in both languages or in neither. State numbers as the
   source does and never raise `possible` to `leaked` yourself. `/[locale]/incidents`, the box on the article page and
   `/api/anatomy.json` are built from it. Vulnerabilities that were fixed without known harm to users are not incidents.
+- Coming changes: when the body states an announced change that will touch users (a price, terms, something that ends or
+  starts) with a day or a month, state it in the frontmatter of both files too, as
+  `upcoming: [{ date, kind, title, summary, advice, sourceUrls }]` (`src/engine/articles/upcoming.ts`). `date` is
+  "YYYY-MM-DD", or "YYYY-MM" while only the month is known. `kind` is `price`, `terms`, `ending` or `feature`. `title` is
+  short enough for a calendar entry; `advice` is what a user can do before the day (optional, in both languages or in
+  neither). Sales campaigns and company events (results, mergers, lawsuits) do not belong here. `/[locale]/upcoming`, its
+  calendar file, the box on the article page and `/api/anatomy.json` are built from it. A passed entry disappears from the
+  pages by itself; `npm run freshness` lists it, so that the body can say what happened and the entry can be removed.
 - Broken links: `npm run check-links` sends real requests to serviceUrl / sources[].url / techStack[].evidenceUrl / OGP image URLs
   (content/og-cards.json) to check whether they are alive. Run it in the weekly review (about 1 minute).
   Each URL is tried with HEAD first, then once more with a browser-like GET (some servers reject HEAD or

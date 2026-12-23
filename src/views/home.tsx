@@ -85,6 +85,11 @@ export function HomeView({
             {dict.home.incidentsLink}
             <span aria-hidden="true"> →</span>
           </a>
+          <br />
+          <a href={`/${locale}/upcoming`}>
+            {dict.home.upcomingLink}
+            <span aria-hidden="true"> →</span>
+          </a>
         </p>
       </section>
 

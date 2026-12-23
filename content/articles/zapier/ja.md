@@ -164,6 +164,14 @@ aiTraining:
   note: "公式ページから開くフォームで、いつでも外れられる。モデルの提供元による学習は契約で禁じている。"
   sourceUrls:
     - "https://zapier.com/legal/automation-platform-information"
+upcoming:
+  - date: "2027-01-05"
+    kind: "price"
+    title: "外のAIからの呼び出しが有料になる"
+    summary: "ClaudeやChatGPTなどからZapierの操作を呼び出すMCPは、米東部時間の1月5日正午まで無料。そのあとは、成功した呼び出し1回につき1タスクを使う。"
+    advice: "AIから何度も呼び出しているなら、1か月の回数を見て、プランのタスク数に収まるかを確かめる。"
+    sourceUrls:
+      - "https://zapier.com/pricing"
 ---
 
 Zapierは、アプリとアプリをつないで「これが起きたら、あれをする」を自動化するサービスだ。[Make](/ja/articles/make)や[n8n](/ja/articles/n8n)と同じ市場で、最も古く、最も多くのアプリをつないでいる。2012年の公開から14年、会社は増資せず、評価額は50億ドルになった。その間に料金表は一度も「タスク」という単位を手放していない。

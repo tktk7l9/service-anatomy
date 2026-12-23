@@ -207,6 +207,41 @@ sources:
   - label: "MrBruh: Firewreck 2.0 (a survey of misconfigured Firebase projects, 2026-01-28)"
     url: "https://mrbruh.com/firewreck2/"
     accessedAt: "2026-12-22"
+upcoming:
+  - date: "2027-01-21"
+    kind: "terms"
+    title: "App Check on AI Logic can no longer be turned off"
+    summary: "AI Logic, which lets apps call Gemini, requires App Check, a test that a call comes from the genuine app. It also applies to projects that had switched it off or postponed it. In old app versions without it, the AI features stop working."
+    advice: "Ship an app version that supports App Check before then."
+    sourceUrls:
+      - "https://firebase.google.com/docs/ai-logic/faq-and-troubleshooting"
+  - date: "2027-03-22"
+    kind: "ending"
+    title: "Firebase Studio shuts down"
+    summary: "The browser-based development environment closes. It has not accepted new projects since June 22, 2026."
+    advice: "Export any remaining projects before then, following the official migration guide."
+    sourceUrls:
+      - "https://firebase.google.com/docs/studio"
+      - "https://firebase.google.com/docs/studio/migrating-project"
+  - date: "2027-03-31"
+    kind: "ending"
+    title: "Firebase Extensions shuts down"
+    summary: "Installed extensions keep running, but can no longer be updated, reconfigured or uninstalled from the console or the command line."
+    advice: "Remove the extensions you do not use while you still can."
+    sourceUrls:
+      - "https://firebase.google.com/docs/extensions/faq-and-troubleshooting"
+  - date: "2027-06-15"
+    kind: "ending"
+    title: "Firebase ML shuts down"
+    summary: "Model delivery and image analysis end. The replacements are Cloud Storage for delivery, and AI Logic or the Cloud Vision API for image analysis."
+    sourceUrls:
+      - "https://firebase.google.com/docs/ml"
+  - date: "2027-09-30"
+    kind: "ending"
+    title: "Firebase Test Lab shuts down"
+    summary: "Test Lab, which runs apps on real devices, ends. Google Cloud's Developer Device Platform replaces it."
+    sourceUrls:
+      - "https://firebase.google.com/docs/test-lab/deprecation-faq"
 ---
 
 Firebase is Google's platform for using the parts of an app backend without running servers. Authentication, databases, file storage, functions and delivery sit in one console alongside Crashlytics and push notifications. Where [Supabase](/en/articles/supabase) bundles existing open source and calls itself a Firebase alternative, what Firebase bundles is Google Cloud. This article looks at how that bundling shows up in the price list and the bill, using official pages re-read on November 2, 2026. We have not operated Firebase ourselves for this piece; we are reading the public pricing pages, documentation and release notes against each other.

@@ -138,6 +138,14 @@ incidents:
     advice: "Watch for fake emails aimed at users of this service. Do not open links; go to the official app or site yourself."
     sourceUrls:
       - "https://corp.moneyforward.com/news/info/corp/20261120-mf-press-1/"
+upcoming:
+  - date: "2027-06-01"
+    kind: "price"
+    title: "Plans for companies cost more"
+    summary: "Paid monthly, Small Business goes from ¥5,980 to ¥6,980 and Business from ¥7,980 to ¥8,980 (before tax). For the one-person company plan, only the yearly price goes up, from ¥29,760 to ¥35,760."
+    advice: "If you are on the one-person plan, decide before then whether to pay yearly."
+    sourceUrls:
+      - "https://biz.moneyforward.com/support/plan/news/20260924.html"
 ---
 
 In Money Forward Cloud's earnings materials, sole proprietors always sit on a small line: ¥3.12B of a ¥47.67B SaaS ARR at the end of May 2026, the latest breakdown available. Yet by headcount of paying customers, they are a block as large as the corporate one. In December 2026, the price for those sole proprietors was reset. We read what Money Forward — long known for its household-budget app — adjusted through the price of its tax-filing software.

@@ -193,6 +193,14 @@ sources:
   - label: "logmi Finance: GMO Pepabo results briefing for Q3 FY2026 (2026-11-13, Japanese)"
     url: "https://finance.logmi.jp/articles/386445"
     accessedAt: "2026-12-22"
+upcoming:
+  - date: "2027-01-19"
+    kind: "price"
+    title: "Renewals of .xyz, .studio and .salon go up"
+    summary: "A one-year renewal goes from ¥2,013 to ¥2,510 for .xyz, from ¥5,500 to ¥6,578 for .studio and from ¥6,798 to ¥7,678 for .salon. Transfers of .xyz go up by the same amount."
+    advice: "If you plan to keep one of these domains, renewing by January 18 gets the current price."
+    sourceUrls:
+      - "https://muumuu-domain.com/information/news/6003"
 ---
 
 Muumuu Domain is a domain registration service run by GMO Pepabo, Inc. According to GMO Pepabo's company introduction materials, the same company also runs [Lolipop!](/en/articles/lolipop) and [ColorMe Shop](/en/articles/colorme-shop), both dissected on this site. The home page claims 5.6 million cumulative registrations and more than 620 kinds of domains, and lays out paths from a new domain to email, servers, site building and Google Workspace.

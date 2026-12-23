@@ -1,6 +1,8 @@
+import { outlineIssues } from "@/engine/content/outline";
 import {
   asRecord,
   fail,
+  parseListedUrls,
   requireArray,
   requireIsoDate,
   requireString,
@@ -56,34 +58,20 @@ export function parseIncidents(
       ...(entry.via !== undefined && { via: requireString(entry, "via", entryContext) }),
       summary: requireString(entry, "summary", entryContext),
       ...(entry.advice !== undefined && { advice: requireString(entry, "advice", entryContext) }),
-      sourceUrls: requireArray(entry, "sourceUrls", entryContext).map((url) => {
-        const source = sources.find((candidate) => candidate.url === url);
-        return source?.url ?? fail(entryContext, `sourceUrls must be listed in sources (${String(url)})`);
-      }),
+      sourceUrls: parseListedUrls(entry, sources, entryContext),
     };
   });
 }
 
 /** Everything but the wording must be the same in both languages. */
 export function incidentParityIssues(ja: Incident[] | undefined, en: Incident[] | undefined): string[] {
-  const outline = (incidents: Incident[] | undefined) =>
-    (incidents ?? []).map((incident) =>
-      [
-        incident.date,
-        incident.kind,
-        incident.via ? "via" : "own",
-        incident.advice ? "advice" : "no advice",
-        ...incident.sourceUrls,
-      ].join(" "),
-    );
-  const jaOutline = outline(ja);
-  const enOutline = outline(en);
-  if (jaOutline.length !== enOutline.length) {
-    return [`incidents count differs between ja/en (ja=${jaOutline.length} / en=${enOutline.length})`];
-  }
-  return jaOutline.flatMap((entry, i) =>
-    entry === enOutline[i] ? [] : [`incidents[${i}] differs between ja/en (ja=${entry} / en=${enOutline[i]})`],
-  );
+  return outlineIssues("incidents", ja, en, (incident) => [
+    incident.date,
+    incident.kind,
+    incident.via ? "via" : "own",
+    incident.advice ? "advice" : "no advice",
+    ...incident.sourceUrls,
+  ]);
 }
 
 export interface ArticleIncident {

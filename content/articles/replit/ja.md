@@ -163,6 +163,14 @@ aiTraining:
   sourceUrls:
     - "https://docs.replit.com/legal-and-security-info/model-improvement"
     - "https://isittrainingonme.com/app/replit/opt-out/"
+upcoming:
+  - date: "2027-01-15"
+    kind: "ending"
+    title: "買収したClineのクレジットと有料プランが使えなくなる"
+    summary: "Replitが買収したコーディングエージェント「Cline」で、買ってあったクレジットと有料プランが使えるのは1月15日まで。新しいアカウントの登録は、すでに閉じている。ソースコードの公開は続く。"
+    advice: "Clineにクレジットが残っていれば、期限までに使い切る。"
+    sourceUrls:
+      - "https://unite.ai/replit-acquires-cline-to-expand-enterprise-ai-deployment-options"
 ---
 
 ReplitはAIの会社になる前に、9年間ブラウザで動く開発環境の会社だった。その9年間の資産——誰のパソコンにも頼らず、クラウドの中でコードを書き、動かし、公開する仕組み——が、AIエージェントにアプリを丸ごと作らせる時代になって、急に意味を持った。エージェントが自由に手を動かせる場所と、失敗したときに戻せる仕組みを、もともと自分で持っていたからだ。

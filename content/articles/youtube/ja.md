@@ -106,6 +106,20 @@ aiTraining:
   sourceUrls:
     - "https://www.nbcbayarea.com/news/business/money-report/google-is-using-youtube-videos-to-train-its-ai-video-generator/3896620/"
     - "https://support.google.com/youtube/answer/15509945"
+upcoming:
+  - date: "2027-02-01"
+    kind: "terms"
+    title: "収益化の条件が2倍になる"
+    summary: "広告の収入を受け取るのに要る再生が、長い動画は1年で4,000時間から8,000時間に、ショートは90日で1,000万回から2,000万回に上がる。すでに入っている人は、そのまま続けられる。"
+    advice: "今の条件を満たしているなら、1月のうちに申し込む。"
+    sourceUrls:
+      - "https://blog.youtube/intl/ja-jp/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/"
+  - date: "2027-02-01"
+    kind: "price"
+    title: "ソフトバンクのPremiumの割引が小さくなる"
+    summary: "ソフトバンクの携帯電話の利用者が受けられるYouTube Premiumの割引が、最大25%から10%になる。"
+    sourceUrls:
+      - "https://www.softbank.jp/mobile/info/personal/news/price_plan/20261111a/"
 ---
 
 YouTubeは、誰でも動画を投稿でき、誰でも無料で見られるサービスだ。日本では月に8,000万人が使う。18歳以上でインターネットを使う人の95%にあたり、もはや使っていない人を探すほうが難しい。

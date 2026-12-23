@@ -133,6 +133,22 @@ sources:
   - label: "STORES Help Center: is STORES affected by the PHP vulnerabilities? (updated 2026-10-22, Japanese)"
     url: "https://help.stores.jp/hc/ja/articles/63488889644953--%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3-PHP%E3%81%AE%E8%84%86%E5%BC%B1%E6%80%A7%E3%81%AB%E3%82%88%E3%82%8BSTORES%E3%81%B8%E3%81%AE%E5%BD%B1%E9%9F%BF%E3%81%AF%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8B"
     accessedAt: "2026-12-22"
+upcoming:
+  - date: "2027-02-01"
+    kind: "price"
+    title: "The Standard plan costs more from the next renewal"
+    summary: "The yearly contract goes from ¥3,300 to ¥4,950 a month, and the monthly contract from ¥3,960 to ¥6,930. Existing customers pay the new price from their first renewal on or after February 1. The Free and Plus plans do not change."
+    advice: "If you are staying, switching from the monthly to the yearly contract by January 31 keeps the price at ¥3,300 a month for a year."
+    sourceUrls:
+      - "https://help.stores.jp/hc/ja/articles/64038976681369"
+  - date: "2027-04-01"
+    kind: "terms"
+    title: "Food is taxed at 1%, and registers and online stores need a new setting"
+    summary: "The consumption tax on food falls to 1% until March 31, 2029. STORES says its register, online store, mobile ordering and invoices are ready, at no extra cost."
+    advice: "Stores that sell food should check the official guide for what to set and when."
+    sourceUrls:
+      - "https://stores.fun/lp/tax-rate-change"
+      - "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_pamphlet.pdf"
 ---
 
 STORES sells an online shop builder, cashless payments, a POS register, and a booking system under one account. They began as separate services from separate startups, gathered under a holding company in 2018, merged into one company in 2021, and only in March 2026 arrived at "one plan." The time between the merger and the unified price list is also the time it took to integrate the systems.

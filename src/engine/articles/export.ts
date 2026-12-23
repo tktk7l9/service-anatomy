@@ -4,6 +4,7 @@ import type { IncidentKind } from "./incidents";
 import type { Article } from "./load";
 import type { Confidence, Scores } from "./schema";
 import type { CategoryId } from "./taxonomy";
+import type { ChangeKind } from "./upcoming";
 
 // Pure functions to publish the structured data of all articles as JSON (/api/anatomy.json).
 // Language-neutral fields (NEUTRAL_KEYS in parity.ts + name/confidence/evidenceUrl etc.)
@@ -27,6 +28,16 @@ export interface AnatomySource {
 export interface AnatomyAiTraining {
   plans: { name: Localized<string>; use: AiTrainingUse }[];
   note: Localized<string>;
+  sourceUrls: string[];
+}
+
+/** An announced change that will touch users. The fields are described in upcoming.ts. */
+export interface AnatomyChange {
+  date: string;
+  kind: ChangeKind;
+  title: Localized<string>;
+  summary: Localized<string>;
+  advice?: Localized<string>;
   sourceUrls: string[];
 }
 
@@ -59,6 +70,8 @@ export interface AnatomyArticle {
   sources: AnatomySource[];
   aiTraining?: AnatomyAiTraining;
   incidents?: AnatomyIncident[];
+  /** All of the article's entries; those with a past date have taken effect. */
+  upcoming?: AnatomyChange[];
 }
 
 export interface AnatomyExport {
@@ -105,10 +118,27 @@ function exportIncidents(article: Article): AnatomyIncident[] | undefined {
   }));
 }
 
+function exportUpcoming(article: Article): AnatomyChange[] | undefined {
+  const ja = article.ja.frontmatter.upcoming;
+  const en = article.en.frontmatter.upcoming;
+  if (!ja || !en) {
+    return undefined;
+  }
+  return ja.map((change, i) => ({
+    date: change.date,
+    kind: change.kind,
+    title: { ja: change.title, en: en[i].title },
+    summary: { ja: change.summary, en: en[i].summary },
+    ...(change.advice && { advice: { ja: change.advice, en: en[i].advice! } }),
+    sourceUrls: change.sourceUrls,
+  }));
+}
+
 function exportArticle(article: Article, baseUrl: string): AnatomyArticle {
   const ja = article.ja.frontmatter;
   const aiTraining = exportAiTraining(article);
   const incidents = exportIncidents(article);
+  const upcoming = exportUpcoming(article);
   return {
     slug: article.slug,
     url: Object.fromEntries(
@@ -140,6 +170,7 @@ function exportArticle(article: Article, baseUrl: string): AnatomyArticle {
     })),
     ...(aiTraining && { aiTraining }),
     ...(incidents && { incidents }),
+    ...(upcoming && { upcoming }),
   };
 }
 

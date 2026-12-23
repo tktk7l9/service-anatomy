@@ -123,6 +123,13 @@ aiTraining:
     - "https://www.uber.com/global/ja/privacy-notice-riders-order-recipients"
     - "https://uber.com/legal/privacy/"
     - "https://www.uber.com/au/en/legal/generative-ai-features-at-uber/"
+upcoming:
+  - date: "2027-04-01"
+    kind: "price"
+    title: "Sales tax on takeout and delivered food drops from 8% to 1%"
+    summary: "The consumption tax on food falls to 1% for two years. Eating in stays at 10%. Each restaurant decides how far its prices come down."
+    sourceUrls:
+      - "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_pamphlet.pdf"
 ---
 
 Uber Eats is an app that has couriers bring you food and everyday goods from nearby shops: on a day in bed, on a night when you cannot leave a small child, on a rainy lunch break. When you cannot get to the shop, the shop comes to you.

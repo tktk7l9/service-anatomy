@@ -1,6 +1,7 @@
 import {
   asRecord,
   fail,
+  parseListedUrls,
   requireArray,
   requireString,
   type SourceRef,
@@ -59,10 +60,7 @@ export function parseAiTraining(
       return { name: requireString(plan, "name", planContext), use: use as AiTrainingUse };
     }),
     note: requireString(record, "note", entryContext),
-    sourceUrls: requireArray(record, "sourceUrls", entryContext).map((url) => {
-      const source = sources.find((candidate) => candidate.url === url);
-      return source?.url ?? fail(entryContext, `sourceUrls must be listed in sources (${String(url)})`);
-    }),
+    sourceUrls: parseListedUrls(record, sources, entryContext),
   };
 }
 

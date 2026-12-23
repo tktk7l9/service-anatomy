@@ -118,6 +118,14 @@ aiTraining:
     - "https://www.airbnb.com/help/article/4097"
     - "https://www.rentalscaleup.com/airbnb-ai-strategy-april-2026/"
     - "https://airbnb.tech/ai-ml/de-identifying-text-at-scale-how-airbnb-protects-personal-data-in-ai-training/"
+upcoming:
+  - date: "2027-03-09"
+    kind: "price"
+    title: "Hosts who use outside software move to the 15.5% fee"
+    summary: "The split of 3% from the host plus a separate guest fee ends, and the host alone pays 15.5%. It applies to hosts who set prices with outside software and have not switched yet. Guests see the price the host sets."
+    advice: "Hosts who want to receive the same amount need to raise their price when the switch comes."
+    sourceUrls:
+      - "https://www.airbnb.jp/resources/hosting-homes/a/simplifying-airbnb-service-fees-746"
 ---
 
 Airbnb is a booking site where individuals and small inns rent out rooms and homes. For a family or a few friends, one house can cost less than several hotel rooms, and many have a kitchen and a washing machine.

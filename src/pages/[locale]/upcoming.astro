@@ -1,0 +1,21 @@
+---
+import type { InferGetStaticPropsType } from "astro";
+import { getDictionary } from "@/i18n/dictionaries";
+import SiteLayout from "@/layouts/site.astro";
+import { localizedPaths } from "@/lib/localized-paths";
+import { BUILD_DATE } from "@/lib/build-date";
+import { UpcomingView, upcomingMeta } from "@/views/upcoming";
+
+export function getStaticPaths() {
+  return localizedPaths();
+}
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { locale } = Astro.props;
+const dict = await getDictionary(locale);
+---
+
+<SiteLayout locale={locale} dict={dict} meta={upcomingMeta(dict)}>
+  <UpcomingView locale={locale} dict={dict} today={BUILD_DATE} />
+</SiteLayout>

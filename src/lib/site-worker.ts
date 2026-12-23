@@ -35,6 +35,7 @@ const OLD_SHARE_IMAGE = /\/opengraph-image$/;
 /** Headers that a static file cannot carry itself, by path. */
 function headersForPath(pathname: string): Record<string, string> {
   if (pathname.endsWith("/rss.xml")) return { "Content-Type": "application/rss+xml; charset=utf-8" };
+  if (pathname.endsWith(".ics")) return { "Content-Type": "text/calendar; charset=utf-8" };
   // Public data for developers: readable from any origin.
   if (pathname === "/api/anatomy.json") return { "Access-Control-Allow-Origin": "*" };
   return {};

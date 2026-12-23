@@ -106,6 +106,20 @@ aiTraining:
   sourceUrls:
     - "https://www.nbcbayarea.com/news/business/money-report/google-is-using-youtube-videos-to-train-its-ai-video-generator/3896620/"
     - "https://support.google.com/youtube/answer/15509945"
+upcoming:
+  - date: "2027-02-01"
+    kind: "terms"
+    title: "The bar for earning money doubles"
+    summary: "To earn ad revenue, a channel will need 8,000 hours of watch time in a year instead of 4,000, or 20 million Shorts views in 90 days instead of 10 million. Channels already in the program stay in."
+    advice: "If you meet the current conditions, apply in January."
+    sourceUrls:
+      - "https://blog.youtube/intl/ja-jp/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/"
+  - date: "2027-02-01"
+    kind: "price"
+    title: "SoftBank cuts its discount on Premium"
+    summary: "The discount on YouTube Premium for SoftBank mobile customers in Japan goes from up to 25% to 10%."
+    sourceUrls:
+      - "https://www.softbank.jp/mobile/info/personal/news/price_plan/20261111a/"
 ---
 
 YouTube lets anyone post a video and anyone watch for free. In Japan, over 80 million people use it each month, more than 95% of adults who are online.

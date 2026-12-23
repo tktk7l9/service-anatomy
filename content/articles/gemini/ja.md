@@ -139,6 +139,14 @@ aiTraining:
   sourceUrls:
     - "https://9to5google.com/2026/11/24/gemini-history-ai-training/"
     - "https://support.google.com/gemini/answer/13594961?hl=en"
+upcoming:
+  - date: "2027-01-01"
+    kind: "price"
+    title: "APIの3.8 Flashと3.6 Flashが2倍になる"
+    summary: "開発者向けのAPIで、Gemini 3.8 Flashと3.6 Flashの単価が上がる。100万トークンあたり、入力は0.75ドルから1.5ドル、出力は3.75ドルから7.5ドルになる。アプリの利用料の話ではない。"
+    advice: "APIを使っているなら、1月からの請求が2倍になる前提で上限の額を見直す。"
+    sourceUrls:
+      - "https://thenextweb.com/news/gemini-api-prices-double-carbon-argon-flash"
 ---
 
 ## サービス解説

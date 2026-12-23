@@ -179,6 +179,14 @@ sources:
   - label: "Clerk公式Changelog: Sign in with ChatGPT（2026-12-18）"
     url: "https://clerk.com/changelog/2026-12-18-sign-in-with-chatgpt"
     accessedAt: "2026-12-21"
+upcoming:
+  - date: "2027-01-01"
+    kind: "price"
+    title: "Directory Syncの課金が始まる"
+    summary: "社内の名簿とアカウントを同期する機能（SCIM、Google Workspace）に、料金がかかり始める。1つのアプリにつき1接続までは含まれ、2つ目からはSSOの接続と同じ単価になる。"
+    advice: "接続を2つ以上使っているなら、続ける数を決めておく。"
+    sourceUrls:
+      - "https://clerk.com/pricing"
 ---
 
 Clerkは、Webやモバイルのアプリに「サインアップ」「サインイン」「プロフィール」の画面と、その裏のユーザー管理をまとめて組み込むサービスだ。[Supabase](/ja/articles/supabase)や[Firebase](/ja/articles/firebase)がデータベースの付属品として認証を持つのに対し、Clerkは認証とユーザー管理そのものを主役にして、画面の部品から売る。比較の相手になりやすい[Auth0](/ja/articles/auth0)が、標準のログイン画面（Universal Login）を自社の認可サーバーに置き、アプリからそこへリダイレクトさせる設計を基本にするのに対して、Clerkの画面はアプリの中に置かれる。この記事は、2026年11月2日に読んだ料金ページ、ドキュメント、公式ブログ、障害の事後報告から、その仕組みと収益の構造を見ていく。当サイトはClerkを運用した体験を書いているのではなく、公開されている一次情報を読み合わせている。

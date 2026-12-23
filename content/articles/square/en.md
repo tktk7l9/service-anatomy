@@ -126,6 +126,14 @@ sources:
   - label: "TechSpot: Jack Dorsey says AI is driving Block’s layoffs of 4,000 (2026-02-27)"
     url: "https://www.techspot.com/news/111502-jack-dorsey-ai-driving-block-massive-layoffs-4000.html"
     accessedAt: "2026-12-23"
+upcoming:
+  - date: "2027-04-01"
+    kind: "terms"
+    title: "Food is taxed at 1%, and registers need a new setting"
+    summary: "The 1% rate can already be added in Square POS. Creating it and assigning it to items is up to the store. Eating in stays at 10%."
+    advice: "Stores that sell food should settle by March which items it covers and how takeout is rung up."
+    sourceUrls:
+      - "https://squareup.com/jp/ja/townsquare/consumption-tax-cut-pos-register-preparation"
 ---
 
 For a long time, accepting cards meant a merchant-account review, a fixed terminal and a monthly fee, all bundled together. Square replaced that with a free app, a small reader that plugs into a phone, and a fee paid only when a payment happens. Thirteen years after arriving in Japan, the reader is no longer free, the hardware line has grown to six devices, the fees have come down, and lending and AI now sit behind the payments. What is free and what pays the bills is spelled out plainly in the fee schedule and the parent company's filings.

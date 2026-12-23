@@ -10,7 +10,7 @@ import { ArticleView } from "./article";
 async function renderArticle(locale: "ja" | "en", slug: string) {
   const article = ALL_ARTICLES.find((a) => a.slug === slug)!;
   const dict = await getDictionary(locale);
-  return render(<ArticleView article={article} locale={locale} dict={dict} />).container;
+  return render(<ArticleView article={article} locale={locale} dict={dict} today="2026-12-23" />).container;
 }
 
 const withAffiliate = ALL_ARTICLES.find((a) => hasAffiliate(a.ja.frontmatter));

@@ -1404,6 +1404,34 @@ main:focus {
   list-style: none;
 }
 
+.change-price,
+.change-ending {
+  color: var(--accent);
+}
+
+.change-terms,
+.change-feature {
+  border-style: dashed;
+  color: var(--ink-soft);
+}
+
+.change-date {
+  color: var(--ink);
+  font-weight: 650;
+  font-size: 1rem;
+}
+
+.change-heading {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 1rem;
+}
+
+.change-title {
+  margin: 0.4rem 0 0;
+  font-weight: 650;
+}
+
 .incident-steps {
   max-width: 40rem;
   margin-top: 2rem;

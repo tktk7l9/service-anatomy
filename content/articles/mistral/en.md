@@ -142,6 +142,14 @@ aiTraining:
   note: "Turn it off in the settings or the Admin panel on the web, or under \"Data & Account Controls\" in the mobile apps. The API has a separate setting."
   sourceUrls:
     - "https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training"
+upcoming:
+  - date: "2027-04-30"
+    kind: "ending"
+    title: "Medium 3.5 and Large 3 leave the API"
+    summary: "Both models were deprecated on October 31, 2026 and are withdrawn on this day."
+    advice: "If your code names one of them, switch to a current model and test it."
+    sourceUrls:
+      - "https://docs.mistral.ai/models/overview"
 ---
 
 ## Service overview

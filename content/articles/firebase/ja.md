@@ -207,6 +207,41 @@ sources:
   - label: "MrBruh: Firewreck 2.0（Firebaseの設定の誤りの調査、2026-01-28）"
     url: "https://mrbruh.com/firewreck2/"
     accessedAt: "2026-12-22"
+upcoming:
+  - date: "2027-01-21"
+    kind: "terms"
+    title: "AI LogicのApp Checkを、外せなくなる"
+    summary: "アプリからGeminiを呼ぶAI Logicで、正しいアプリからの呼び出しかを確かめるApp Checkが必須になる。一時的に外していたプロジェクトや、延期していたプロジェクトにも適用される。対応していない古い版のアプリでは、AIの機能が動かなくなる。"
+    advice: "App Checkに対応した版のアプリを、この日までに配っておく。"
+    sourceUrls:
+      - "https://firebase.google.com/docs/ai-logic/faq-and-troubleshooting"
+  - date: "2027-03-22"
+    kind: "ending"
+    title: "Firebase Studioが終わる"
+    summary: "ブラウザで動く開発環境のFirebase Studioが終わる。新しいプロジェクトの作成は、2026年6月22日に止まっている。"
+    advice: "残っているプロジェクトは、公式の移行の手引きを見て、終わる前に書き出す。"
+    sourceUrls:
+      - "https://firebase.google.com/docs/studio"
+      - "https://firebase.google.com/docs/studio/migrating-project"
+  - date: "2027-03-31"
+    kind: "ending"
+    title: "Firebase Extensionsが終わる"
+    summary: "入れてある拡張機能は動き続けるが、更新、設定の変更、削除がコンソールやコマンドからできなくなる。"
+    advice: "使っていない拡張機能は、消せるうちに消す。"
+    sourceUrls:
+      - "https://firebase.google.com/docs/extensions/faq-and-troubleshooting"
+  - date: "2027-06-15"
+    kind: "ending"
+    title: "Firebase MLが終わる"
+    summary: "モデルの配信と画像の分析が終わる。移行先は、配信がCloud Storage、画像の分析がAI LogicかCloud Vision API。"
+    sourceUrls:
+      - "https://firebase.google.com/docs/ml"
+  - date: "2027-09-30"
+    kind: "ending"
+    title: "Firebase Test Labが終わる"
+    summary: "実機でアプリを試すTest Labが終わる。移行先はGoogle CloudのDeveloper Device Platform。"
+    sourceUrls:
+      - "https://firebase.google.com/docs/test-lab/deprecation-faq"
 ---
 
 Firebaseは、アプリのバックエンドに必要な部品を、サーバーを持たずに使えるようにするGoogleのプラットフォームだ。認証、データベース、ファイル保管、関数、配信に加えて、Crashlyticsやプッシュ通知まで同じコンソールに並ぶ。[Supabase](/ja/articles/supabase)が既製のOSSを束ねて「Firebaseの代替」を名乗るのに対して、Firebaseが束ねているのはGoogle Cloudの部品だ。この記事は、その束ね方が料金表と請求にどう現れているかを、2026年11月2日に読み直した公式ページから見ていく。当サイトはFirebaseを運用した体験を書いているのではなく、公開されている料金表、ドキュメント、リリースノートを読み合わせている。

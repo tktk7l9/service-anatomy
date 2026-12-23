@@ -190,6 +190,13 @@ sources:
   - label: "XServer VPS Cloud news: new and additional orders suspended (2026-12-18, Japanese)"
     url: "https://vpscloud.xserver.ne.jp/news/detail.php?view_id=20229"
     accessedAt: "2026-12-22"
+upcoming:
+  - date: "2026-12-25"
+    kind: "ending"
+    title: "Sign-ups for the business plans end (at noon)"
+    summary: "Because the successor, XServer VPS Cloud, has launched, new customers can sign up for the business plans only until noon (Japan time) on December 25. Existing customers can order more until noon on March 31, 2027. Servers under contract keep running and can be renewed."
+    sourceUrls:
+      - "https://vps.xserver.ne.jp/support/news_detail.php?view_id=20011"
 ---
 
 XServer VPS is a Japanese service that rents out virtual private servers (VPS), on which users decide everything from the choice of OS to the software they install, paid in advance for terms of one to 36 months. It is run by XServer Inc., the company that sells [Xserver](/en/articles/xserver) and [Shin Rental Server](/en/articles/shin-rental-server), both dissected on this site, and in 2026 the same "XServer API" gateway opened for the VPS as well. Its two banners are multiplayer game servers that come up the moment you sign up and a testing ground for AI tools such as Claude Code and Dify. In the summer of 2026, this VPS, which advertises "overwhelming cost performance," had to face rising equipment costs and more orders than expected through both its inventory and its price tags. This site has also dissected [DigitalOcean](/en/articles/digitalocean) and [ConoHa WING](/en/articles/conoha-wing), which can be read alongside this article when choosing where to host.

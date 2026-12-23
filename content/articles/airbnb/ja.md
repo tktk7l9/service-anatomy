@@ -118,6 +118,14 @@ aiTraining:
     - "https://www.airbnb.com/help/article/4097"
     - "https://www.rentalscaleup.com/airbnb-ai-strategy-april-2026/"
     - "https://airbnb.tech/ai-ml/de-identifying-text-at-scale-how-airbnb-protects-personal-data-in-ai-training/"
+upcoming:
+  - date: "2027-03-09"
+    kind: "price"
+    title: "外部の管理ツールを使う貸し手が、15.5%の手数料に移る"
+    summary: "貸す人から3%、泊まる人から別の手数料を取る形が終わり、貸す人だけが15.5%を払う形になる。対象は、外部のツールで値段を付けていて、まだ変わっていない貸し手。泊まる人には、貸す人が決めた値段がそのまま出る。"
+    advice: "同じ額を受け取りたい貸し手は、切り替えに合わせて値段を付け直す。"
+    sourceUrls:
+      - "https://www.airbnb.jp/resources/hosting-homes/a/simplifying-airbnb-service-fees-746"
 ---
 
 Airbnbは、個人や小さな宿が部屋を貸し、旅行者が泊まる予約サイトだ。家族や友人の数人で1軒を借りると、ホテルを何部屋も取るより安くなることがある。台所や洗濯機がある家も多い。

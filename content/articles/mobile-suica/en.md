@@ -109,6 +109,15 @@ sources:
   - label: "Wikipedia: Mobile Suica (history, in Japanese)"
     url: "https://ja.wikipedia.org/wiki/モバイルSuica"
     accessedAt: "2026-12-23"
+upcoming:
+  - date: "2027-03-13"
+    kind: "feature"
+    title: "Suica areas merge and more commuter passes can be bought"
+    summary: "Fares for Suica and PASMO are calculated on a server instead of in the gate. You use it as before. The six Suica areas of JR East become one, and 32 more stations accept it."
+    advice: "No preparation is asked of users. If you commute across two areas, check whether one pass will cover the trip."
+    sourceUrls:
+      - "https://www.watch.impress.co.jp/docs/news/2164934.html"
+      - "https://www.traicy.com/posts/20261211395948/"
 ---
 Mobile Suica puts JR East's Suica card on a phone. You hold it to a ticket gate, pay in a shop, or buy a commuter pass or a Green Car ticket. The phone does not even need to be awake, so people rarely think of it as an app.
 

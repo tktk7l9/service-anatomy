@@ -138,6 +138,21 @@ sources:
   - label: "Okta セキュリティ勧告: Auth0 Next.js SDKのプロキシのキャッシュの不適切な参照（CVE-2026-40155、2026-04-17）"
     url: "https://trust.okta.com/security-advisories/improper-proxy-cache-lookup-auth0-next-js-sdk-cve-2026-40155"
     accessedAt: "2026-12-22"
+upcoming:
+  - date: "2027-04-30"
+    kind: "ending"
+    title: "Hooksが終わる"
+    summary: "ログインの前後に自分のコードを動かす、古い仕組みのHooksが終わる。後継はActions。"
+    advice: "残っているHooksを、Actionsに書き直しておく。"
+    sourceUrls:
+      - "https://auth0.com/docs/troubleshoot/product-lifecycle/deprecations-and-migrations"
+  - date: "2028-01-31"
+    kind: "ending"
+    title: "Rulesが終わる"
+    summary: "この日のあと、Rulesは動かなくなり、削除される。ログインの判定をRulesに任せていると、その判定が抜け落ちる。"
+    advice: "残っているRulesを、Actionsに書き直しておく。"
+    sourceUrls:
+      - "https://auth0.com/docs/troubleshoot/product-lifecycle/deprecations-and-migrations"
 ---
 
 ログイン機能は、どのアプリにも要るのに、どのアプリの売りにもならない。しかもパスワードの保存、多要素認証、ソーシャルログイン、取引先企業のSSOと、要求は製品が育つほど増え、間違えたときの代償は大きい。Auth0はこの「誰もが作りたくないのに、全員が作らされる部分」を、月間アクティブユーザー（MAU）単位で借りられるサービスにした会社だ。入口を極端に広く取り、製品が本番に近づいたところで課金が始まる。その設計は、Oktaの傘下に入った今、AIエージェントにまで延びている。

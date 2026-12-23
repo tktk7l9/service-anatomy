@@ -135,6 +135,14 @@ incidents:
     advice: "奪われたのは、2段階の認証を設定していなかったアカウントだった。設定から入れておく。"
     sourceUrls:
       - "https://www.bleepingcomputer.com/news/security/meta-ai-support-data-breach-affects-20-000-instagram-accounts/"
+upcoming:
+  - date: "2027-02"
+    kind: "terms"
+    title: "米国で、18歳未満は1日2時間までになる"
+    summary: "州の司法長官との合意に基づき、InstagramとFacebookを合わせて1日2時間までの上限が、2027年2月に始まる予定。保護者は外せる。対象は合意に加わった州などで、日本で始めるという発表はない。"
+    sourceUrls:
+      - "https://www.igeeksblog.com/meta-teen-two-hour-limit-instagram-facebook/"
+      - "https://about.fb.com/news/2026/08/agreement-with-state-attorneys-general-supporting-teens/"
 ---
 
 Instagramは、写真と動画を見せ合うサービスだ。2010年に、撮った写真を加工して友だちに見せるアプリとして始まり、いまは世界で月に30億人以上が使う。

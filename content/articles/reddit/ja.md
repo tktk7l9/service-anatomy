@@ -131,6 +131,20 @@ aiTraining:
   note: "投稿した内容を、AIと機械学習のモデルの学習に使う権利が、利用規約の許可に含まれる。許可は取り消せない。GoogleやOpenAIには、契約で投稿を提供している。学習だけを断る方法の説明は、確認した文書にはなかった。"
   sourceUrls:
     - "https://ag.ny.gov/sites/default/files/social-media-policy-report/2026-q1q2-reddit-inc-policy-1.pdf"
+upcoming:
+  - date: "2027-01-12"
+    kind: "ending"
+    title: "登録していないアプリが、順に使えなくなる"
+    summary: "RedditのデータをAPIで読むアプリのうち、登録を済ませていないものが順に止まる。非公式の閲覧アプリや自作のツールが当てはまる。"
+    advice: "ふだんのアプリで開けなくなったら、公式のアプリかサイトに切り替える。"
+    sourceUrls:
+      - "https://ppc.land/reddit-to-halt-public-data-api-access-in-march-2027-as-14-000-apps-register/"
+  - date: "2027-03"
+    kind: "ending"
+    title: "公開APIが終わる"
+    summary: "誰でも申し込めた公開APIが2027年3月に終わる。書面の契約を結んだアプリや、目の不自由な人のためのアプリなどは使い続けられる。"
+    sourceUrls:
+      - "https://ppc.land/reddit-to-halt-public-data-api-access-in-march-2027-as-14-000-apps-register/"
 ---
 
 Redditは、話題ごとに分かれた掲示板の集まりだ。日本では長く「検索するとよく出てくる英語の掲示板」だった。旅行の失敗談も、家電の本音も、プログラムのエラーの直し方も、たいてい誰かがここで話している。
