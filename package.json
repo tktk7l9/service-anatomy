@@ -43,7 +43,7 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@vercel/og": "^1.4.0",
-    "@vitejs/plugin-react": "^6.2.1",
+    "@vitejs/plugin-react": "^6.4.0",
     "@vitest/coverage-v8": "^5.1.0",
     "eslint": "^10.16.0",
     "eslint-plugin-astro": "^3.2.3",
@@ -51,7 +51,7 @@
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.77.0",
     "vitest": "^5.0.0",
-    "wrangler": "^4.176.1"
+    "wrangler": "^4.177.0"
   },
   "overrides": {
     "svgo": {
