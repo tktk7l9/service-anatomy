@@ -1,12 +1,12 @@
 ---
 service: "Cloudflare"
 title: "The Internet's Bedrock — What Cloudflare Is, the Name That Appears in About 40% of the Services We've Dissected"
-description: "Cloudflare started as a CDN, replaced NGINX with a home-built Rust proxy, and stacked V8-isolate serverless on top. A dissection of the 'invisible infrastructure' that appears in the techStack of 60 of our 138 dissected services (as of December 22, 2026, its own article included) and that now serves this site too, using official engineering blogs and earnings releases."
-lead: "Across the 138 services this site has dissected, the same name appears in 60 techStacks (as of December 22, 2026, its own article included) — Cloudflare. It was also the single shared technology in our Notion vs. Obsidian comparison. This company spreads beneath individual services like a geological layer. What is it made of, and how does it make money? This time, we dig into the bedrock itself."
+description: "Cloudflare started as a CDN, replaced NGINX with a home-built Rust proxy, and stacked V8-isolate serverless on top. A dissection of the 'invisible infrastructure' that appears in the techStack of 60 of our 144 dissected services (as of December 23, 2026, its own article included) and that now serves this site too, using official engineering blogs and earnings releases."
+lead: "Across the 144 services this site has dissected, the same name appears in 60 techStacks (as of December 23, 2026, its own article included) — Cloudflare. It was also the single shared technology in our Notion vs. Obsidian comparison. This company spreads beneath individual services like a geological layer. What is it made of, and how does it make money? This time, we dig into the bedrock itself."
 category: dev-tool
 tags: [cdn, edge-computing, rust, serverless, security]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.cloudflare.com/"
 vendor: "Cloudflare, Inc."
@@ -76,13 +76,40 @@ sources:
   - label: "Startup Fortune: Cloudflare's Thanksgiving Incident Hit Its Dashboard and API, Not Its CDN (2026-11)"
     url: "https://startupfortune.com/cloudflares-thanksgiving-incident-hit-its-dashboard-and-api-not-its-cdn/"
     accessedAt: "2026-12-22"
+  - label: "Cloudflare press release: a permission-based approach to AI crawlers (2025-07-01)"
+    url: "https://www.cloudflare.com/en-ca/press/press-releases/2025/cloudflare-just-changed-how-ai-crawlers-scrape-the-internet-at-large/"
+    accessedAt: "2026-12-23"
+  - label: "Cloudflare press release: new defaults for AI crawlers (2026-07-01)"
+    url: "https://www.cloudflare.com/press/press-releases/2026/cloudflare-allows-the-agentic-internet-to-flourish-with-a-simple-philosophy-your-content-your-rules/"
+    accessedAt: "2026-12-23"
+  - label: "Search Engine Journal: Cloudflare lets sites disallow AI training without blocking Googlebot (2026-09-15)"
+    url: "https://www.searchenginejournal.com/cloudflare-lets-sites-disallow-ai-training-without-blocking-googlebot/589559/"
+    accessedAt: "2026-12-23"
+  - label: "TechNode Global: Cloudflare separates search from AI training (2026-09-16)"
+    url: "https://technode.global/2026/09/16/cloudflare-search-ai-training-controls/"
+    accessedAt: "2026-12-23"
+  - label: "Press Gazette: Cloudflare says bot blocking is fueling publisher AI deals (2026-08-17)"
+    url: "https://pressgazette.co.uk/platforms/cloudflare-says-bot-blocking-is-fueling-publisher-ai-deals/"
+    accessedAt: "2026-12-23"
+  - label: "Cloudflare Docs: AI Search limits & pricing (checked 2026-12-22)"
+    url: "https://developers.cloudflare.com/ai-search/platform/limits-pricing"
+    accessedAt: "2026-12-23"
+  - label: "SecurityWeek: Cloudflare lays off 1,100 employees in AI-driven restructuring (2026-05-11)"
+    url: "https://www.securityweek.com/cloudflare-lays-off-1100-employees-in-ai-driven-restructuring/"
+    accessedAt: "2026-12-23"
+  - label: "Debevoise & Plimpton: Delaware court enjoins Cloudflare recapitalization (October 2026)"
+    url: "https://www.debevoise.com/insights/publications/2026/10/delaware-court-enjoins-cloudflare-recapitalization"
+    accessedAt: "2026-12-23"
+  - label: "Billionaires.Africa: December ruling on founder control of Cloudflare (2026-12-15)"
+    url: "https://www.billionaires.africa/2026/12/15/american-billionaire-matthew-prince-loses-court-fight-to-keep-control-of-cloudflare/"
+    accessedAt: "2026-12-23"
 ---
 
 ## Service overview
 
 Cloudflare is the network service that stands in front of websites and APIs. Founded in 2009 and listed on the NYSE in 2019 (ticker: NET), it began with CDN, DDoS protection, and DNS, and has grown into an edge platform spanning serverless compute (Workers) and object storage (R2).
 
-Cloudflare holds a special place for this site, too. It appears in the techStack of 60 of the 138 services we've dissected (as of December 22, 2026, its own article included; 22 of 54 on September 28, 2026, and 12 of 25 when this article first ran in July 2026), and it was the single technology shared by both sides of our Notion vs. Obsidian comparison. This site itself moved from Vercel to Cloudflare Workers on September 12, 2026, and is now served from this layer. Dig into individual services and this layer keeps showing up — this article's subject is the layer itself.
+Cloudflare holds a special place for this site, too. It appears in the techStack of 60 of the 144 services we've dissected (as of December 23, 2026, its own article included; 22 of 54 on September 28, 2026, and 12 of 25 when this article first ran in July 2026), and it was the single technology shared by both sides of our Notion vs. Obsidian comparison. This site itself moved from Vercel to Cloudflare Workers on September 12, 2026, and is now served from this layer. Dig into individual services and this layer keeps showing up — this article's subject is the layer itself.
 
 :::fact
 Per the official earnings release (February 10, 2026), fiscal year 2025 revenue was $2,167.9 million, up 30% year over year. The full-year GAAP operating loss was $207.2 million (9.6% of revenue), while non-GAAP operating income was $303.9 million (14.0%). For Q4 alone, revenue was $614.5 million, the GAAP operating loss was $49.2 million (8% of revenue), and non-GAAP operating income was $89.6 million (14.6%). Q4 included the largest contract in company history, averaging $42.5 million per year, and remaining performance obligations grew 48% year over year as the shift to large contracts continues. Per the Q2 2026 earnings release (August 6, 2026), quarterly revenue was $696.1 million, up 36% year over year, and full-year revenue guidance is $2,864.0 to $2,870.0 million. The Q3 2026 release that followed (November 5, 2026) reported quarterly revenue of $782.5 million, up 39% year over year, a GAAP operating loss of $67.9 million (8.7% of revenue) and non-GAAP operating income of $137.1 million (17.5%), and raised full-year revenue guidance to $2,963.0 to $2,964.0 million. The network spans 348 cities in 100+ countries (official network page, checked September 28, 2026), within 50 milliseconds of 95% of the world's Internet-connected population.
@@ -91,7 +118,7 @@ Per the official earnings release (February 10, 2026), fiscal year 2025 revenue 
 Correction (September 28, 2026). The first version presented the Q4-only operating figures (a GAAP operating loss of $49.2 million and non-GAAP operating income of $89.6 million) as fiscal year 2025 figures, which was wrong. They have been replaced with the full-year figures, and the Q4 figures are now given as quarterly figures.
 
 :::pull
-A name that appears in 60 of 138 dissections is no longer "a service" — it is closer to the ground the other services stand on.
+A name that appears in 60 of 144 dissections is no longer "a service" — it is closer to the ground the other services stand on.
 :::
 
 ::scorecard
@@ -128,7 +155,25 @@ On May 1, 2026, the official blog reported that the company-wide plan that follo
 :::
 
 :::guess
-The speed at which a setting reaches the whole world in seconds is a strength against attacks, and it spreads mistakes just as fast. When a company named in the tech stack of 60 of this site's 138 anatomies has an outage, many services stop at once. That the impact on November 26 stayed within the dashboard and API can be read as a sign that designing for smaller failures has begun to work, but since no cause has been published, this cannot be stated with certainty.
+The speed at which a setting reaches the whole world in seconds is a strength against attacks, and it spreads mistakes just as fast. When a company named in the tech stack of 60 of this site's 144 anatomies has an outage, many services stop at once. That the impact on November 26 stayed within the dashboard and API can be read as a sign that designing for smaller failures has begun to work, but since no cause has been published, this cannot be stated with certainty.
+:::
+
+## Letting AI's robots in, or keeping them out
+
+:::fact
+Standing in front of so many sites, Cloudflare has also become the gatekeeper for the robots AI companies send to collect articles. On July 1, 2025 it announced that every newly registered domain would first be asked whether to let AI crawlers in, and it started testing Pay Per Crawl, which charges for each visit. In an announcement on July 1, 2026 it sorted the robots into three purposes, search, AI agents and training, and let site owners choose for each. By its own count, automated programs make more than half of all web requests.
+:::
+
+:::fact
+The hard case was Google, which uses one robot for both search and AI. Under the July plan, robots with mixed purposes were to be blocked from September 15 on pages with ads, which could have made those pages disappear from Google's search results as well. According to Search Engine Journal, the answer that arrived on September 15 was a new setting, Disallow AI Training. It states the refusal in robots.txt and still lets the robot in for search. It covers robots from companies that commit, among other things, to not letting the refusal affect search results; Google, Microsoft and Apple qualified. On new sites with ads, it is the preset.
+:::
+
+:::fact
+Getting paid is still an experiment. Press Gazette reported in August that Pay Per Crawl remained a closed test and that its successor, Pay Per Use, was "still at a very early stage." On December 1 Cloudflare began charging for AI Search, which makes your own site or files searchable by AI. Each month 5 million tokens of ingestion and 1,000 queries of each kind are free; beyond that, semantic search costs $0.75 per 1,000 queries.
+:::
+
+:::guess
+The power to make blocking the default comes not from law or a court but from sitting on the path the traffic takes. That is reassuring for people who run sites, and it is also an arrangement in which one company decides which robots count as good. The shift from blocking Google without exception to letting it in on conditions was probably made because customers could not be asked to risk vanishing from search. And robots.txt is a request, not an enforcement mechanism. Whether anyone can verify that content was kept out of training remains to be seen.
 :::
 
 ## Business model
@@ -143,8 +188,12 @@ Per the official earnings release, fiscal 2025 revenue of $2,167.9 million (up 3
 According to the official documentation (checked 2026-12-21), logs and traces from Workers, together with R2 and AI Gateway logs among others, moved to a single price based on data volume on December 1, 2026. The free plan covers 0.5 GB a day with seven days of retention, and anything beyond the limit is not recorded until the next day (00:00 UTC). Paid plans include 50 GB of ingestion and 10 GB-months of storage per billing cycle, then charge $0.25 per GB ingested and $0.10 per GB-month stored. Free, Pro and Business accounts switched automatically; Enterprise moves at its next contract renewal.
 :::
 
+:::fact
+Behind the growth there was pain inside the company and a dispute with shareholders. According to SecurityWeek, in May 2026 Cloudflare announced it would lay off more than 1,100 employees. Management said this was "not a cost-cutting exercise" and pointed to internal use of AI, up more than 600% in three months. The dispute was over the founders' votes. As Debevoise & Plimpton explains, the two founders' voting power had slipped from 60% in 2021 to 50.3% in June 2026, and a restructuring of the shares was proposed that would have let them keep control while selling stock. On October 16 a Delaware court temporarily blocked it, finding a reasonable probability that the special committee reviewing the plan had not acted in good faith. According to press reports, on December 9 it blocked the plan permanently because the two-thirds vote required by the company's charter had never been obtained.
+:::
+
 :::guess
 Continuing to invest through GAAP losses looks like a bet on the nature of infrastructure: once you become the bedrock, you cannot be swapped out. Maximize the base with a free plan, strengthen threat detection with the observed traffic, and use that credibility to win enterprise security and network budgets — to keep a loop where scale itself becomes product quality, expanding the surface beats near-term operating profit. The 48% growth in remaining performance obligations suggests the strategy is crystallizing into large contracts — and also, one suspects, that a head-on collision with the major clouds is drawing closer.
 :::
 
-A name that surfaced 60 times across 138 dissections is becoming less of a structure on the internet and more of its ground. Abandon NGINX and build your own; abandon containers and choose isolates — the obsession with staying light enough to remain the ground is the consistent theme of this company's engineering. Next time a dissection turns up a cf-ray header, this is the layer spreading underneath.
+A name that surfaced 60 times across 144 dissections is becoming less of a structure on the internet and more of its ground. Abandon NGINX and build your own; abandon containers and choose isolates — the obsession with staying light enough to remain the ground is the consistent theme of this company's engineering. Next time a dissection turns up a cf-ray header, this is the layer spreading underneath.
