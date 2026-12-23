@@ -1017,6 +1017,12 @@
     "siteName": "Whatnot",
     "fetchedAt": "2026-08-06"
   },
+  "whatsapp": {
+    "url": "https://www.whatsapp.com/",
+    "title": "WhatsApp",
+    "fetchedAt": "2026-12-23",
+    "siteName": "WhatsApp"
+  },
   "wix": {
     "url": "https://www.wix.com/",
     "title": "Website Builder - Create a Free Website In Minutes | Wix.com",
