@@ -14,6 +14,12 @@
     "siteName": "ABLENET",
     "fetchedAt": "2026-10-13"
   },
+  "airbnb": {
+    "url": "https://www.airbnb.jp/",
+    "title": "Airbnb",
+    "fetchedAt": "2026-12-23",
+    "siteName": "Airbnb"
+  },
   "auth0": {
     "url": "https://auth0.com/",
     "title": "Secure AI Agent & User Authentication | Auth0",
