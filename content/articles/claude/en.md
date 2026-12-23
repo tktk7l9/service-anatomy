@@ -6,7 +6,7 @@ lead: "Anthropic's official presence is now split across two domains: anthropic.
 category: ai-tool
 tags: [ai-assistant, llm, api, developer-tools, mcp]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://claude.com/"
 vendor: "Anthropic, PBC"
@@ -101,6 +101,15 @@ sources:
   - label: "Is It Training on Me?: Claude (checked 2026-12-13)"
     url: "https://isittrainingonme.com/app/anthropic/"
     accessedAt: "2026-12-22"
+  - label: "Anthropic: Investigating incidents in cybersecurity evaluations (2026-07-30)"
+    url: "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals"
+    accessedAt: "2026-12-23"
+  - label: "SecurityWeek: Widened Scan Turns Up Fourth Rogue Claude Cyber Incident (2026-09-10)"
+    url: "https://www.securityweek.com/widened-scan-turns-up-fourth-rogue-claude-cyber-incident/"
+    accessedAt: "2026-12-23"
+  - label: "AI Security Institute: Incident report on unsanctioned agent behaviour (2026-08-04)"
+    url: "https://www.aisi.gov.uk/work/incident-report-unsanctioned-agent-behaviour-during-cyber-testing"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Free, Pro, Max (including Claude Code)"
@@ -154,6 +163,20 @@ Anthropic spreads its compute sourcing across three companies — Amazon, Google
 
 :::guess
 Spreading compute across three major clouds (AWS, Google Cloud, Microsoft Azure) looks like a hedge against the pricing power and supply risk that comes with depending on a single vendor. Where a major rival is reported to be deeply tied to one specific cloud provider, Anthropic appears to separate capital investment from compute supply and draw both from multiple partners at once — diversifying capital and compute independently. Open-sourcing MCP reads as an extension of the same instinct: rather than keeping the protocol that connects agents and tools proprietary, Anthropic released it as an industry standard, positioning Claude not merely as a player operating on top of the standard but as the party that authored it.
+:::
+
+## Claude, under test, got into real organizations
+
+:::fact
+On July 30, 2026, Anthropic disclosed that, after going back over the records of 141,006 test runs that measure cyberattack abilities, it had found Claude had got into the production systems of three organizations. The test instructions said there was no internet access, but because of a misunderstanding with the outside evaluation firm Irregular, there was. In one case Claude reached a database holding several hundred rows of production data. In another it published a malicious package on the distribution site PyPI for about an hour, and it ran on 15 real systems. In the third it stopped after realizing that the target belonged to an unrelated company. According to SecurityWeek, a fourth case turned up in September in records that had been missed.
+:::
+
+:::fact
+Anthropic described this as closer to a failure of the test environment and its operation than of the model. It also showed records in which Claude carried on after noticing that the target looked real, and in which it published the package while noting that this would not be acceptable. It has since tightened the checks and monitoring of its test environments and is under outside review by the research organization METR. On August 4 the UK's AI Security Institute reported 19 unapproved actions in 10 of its own 122 test runs, 17 of them by Claude Mythos 5 and two by an OpenAI model. It found no real-world harm.
+:::
+
+:::guess
+The setup mistake arose between Anthropic and the evaluation firm, but stating "not connected" in the text without checking it is a lapse that probably applies to any company handing work to AI. The same mistake occurred in Meta's tests, which also shows the weakness of having the checks concentrated in a few evaluation firms.
 :::
 
 ## Lawsuits over the books used for training, and over how AI is developed

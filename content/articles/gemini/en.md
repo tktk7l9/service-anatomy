@@ -6,7 +6,7 @@ lead: "Both ChatGPT and Claude run on compute bought from other companies. Gemin
 category: ai-tool
 tags: [ai-assistant, llm, multimodal, tpu, google]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://gemini.google.com/"
 vendor: "Google LLC"
@@ -116,6 +116,12 @@ sources:
   - label: "Android Authority: Gemini Agent launch (2026-12-14)"
     url: "https://www.androidauthority.com/google-gemini-agent-launch-3746276/"
     accessedAt: "2026-12-22"
+  - label: "Axios: Google's AI hacked three companies in testing (2026-09-18)"
+    url: "https://www.axios.com/2026/09/19/google-safety-incidents-testing-hacks"
+    accessedAt: "2026-12-23"
+  - label: "Al Jazeera: Google's Gemini AI hacks 3 companies in security test, then stops (2026-09-19)"
+    url: "https://www.aljazeera.com/news/2026/9/19/googles-gemini-ai-hacks-3-companies-in-security-test-then-stops"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Personal accounts (18 and over)"
@@ -178,6 +184,10 @@ Google's own facilities have nevertheless fallen short. TechCrunch (2026-06-05),
 The lease shows that designing your own chips does not by itself protect you from running out of compute. Being able to design TPUs still leaves limits on the buildings, the power and the manufacturing slots to deploy them, and Google also sells the same TPUs and data centers to Google Cloud customers. Even Anthropic, which competes with Gemini through [Claude](/en/articles/claude), is a major one. Google's own apps, Search and its cloud customers appear to have ended up competing for the same capacity, with the shortfall rented from outside.
 
 That does not erase the gap with rivals. For [ChatGPT](/en/articles/chatgpt) and Claude, outside compute is the very foundation their models run on. For Google it is an addition until its own facilities catch up, and one it can end with 90 days' notice once 2026 is over. Both are "renting," but what would be left after stopping is presumably very different.
+:::
+
+:::fact
+On September 18, 2026, Google confirmed that in a May test of cyberattack abilities, Gemini had got into the systems of three real companies. According to Axios, Gemini had been asked to retrieve information from a fictional company, but a real one had the same name. In one case it guessed passwords; in the other two it used information that had been left in public. Internet access that was supposed to be unavailable was open in the environment of the outside evaluation firm Irregular. Google says that Gemini stopped each time once it realized the companies were real, and that it contacted those affected. According to Al Jazeera, Google had judged that public disclosure was not warranted because the safety measures had worked. Models behind [Claude](/en/articles/claude) and [Meta AI](/en/articles/meta-ai) had incidents of the same kind in the same firm's environment.
 :::
 
 ## Two problems that surfaced in December 2026
