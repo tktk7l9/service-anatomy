@@ -146,6 +146,9 @@ sources:
   - label: "OpenAI: 意図から外れたふるまいの報告の一覧（英語）"
     url: "https://openai.com/safety-alignment/misalignment-reports/"
     accessedAt: "2026-12-23"
+  - label: "OpenAIヘルプセンター: ChatGPTの解約（英語）"
+    url: "https://help-lb.openai.com/en/articles/7232927"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Free・Plus・Pro"
@@ -155,6 +158,13 @@ aiTraining:
   note: "設定の「データ コントロール」にある「すべての人のためにモデルを改善する」をオフにすると、その後の会話は使われない。評価ボタンで送った内容は使われることがある。"
   sourceUrls:
     - "https://isittrainingonme.com/app/openai/"
+cancellation:
+  plan: "Plusなどの有料プラン"
+  ends: period-end
+  refund: none
+  note: "次の請求日まで使える。次の請求を避けるには、請求日の24時間前までに手続きをする。料金は返金しないとしているが、相談の手順は別のページにある。アカウントを消すと有料プランも止まるが、元には戻せない。"
+  sourceUrls:
+    - "https://help-lb.openai.com/en/articles/7232927"
 ---
 
 ## サービス解説

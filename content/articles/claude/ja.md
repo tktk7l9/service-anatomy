@@ -116,6 +116,9 @@ sources:
   - label: "The New Stack: AnthropicがClaude Designを公開（2026-04、英語）"
     url: "https://thenewstack.io/anthropic-claude-design-launch/"
     accessedAt: "2026-12-23"
+  - label: "Claudeヘルプセンター: ProとMaxの解約（英語）"
+    url: "https://support.claude.com/en/articles/8325617-cancel-claude-pro-or-max"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Free・Pro・Max（Claude Codeを含む）"
@@ -126,6 +129,13 @@ aiTraining:
   sourceUrls:
     - "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings"
     - "https://isittrainingonme.com/app/anthropic/"
+cancellation:
+  plan: "Pro、Max"
+  ends: period-end
+  refund: unstated
+  note: "請求期間の終わりまで使える。次の請求を避けるには、請求日の24時間前までに手続きをする。買い足した利用分は返金されず、有料プランの間しか使えない。スマートフォンで入った人は、AppleかGoogle Playの画面でやめる。"
+  sourceUrls:
+    - "https://support.claude.com/en/articles/8325617-cancel-claude-pro-or-max"
 ---
 
 ## サービス解説

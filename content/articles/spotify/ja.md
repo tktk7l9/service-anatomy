@@ -80,6 +80,16 @@ sources:
   - label: "Spotify公式: AIに関する保護を強化（2025-09-25、英語）"
     url: "https://newsroom.spotify.com/2025-09-25/spotify-strengthens-ai-protections/"
     accessedAt: "2026-12-23"
+  - label: "Spotify公式サポート: Premiumをやめる方法（英語）"
+    url: "https://support.spotify.com/au/article/cancel-premium/"
+    accessedAt: "2026-12-23"
+cancellation:
+  plan: "Premium"
+  ends: period-end
+  refund: unstated
+  note: "次の請求日まで使え、そのあと広告つきの無料になる。プレイリストは残る。無料の体験の途中でやめると、その場で無料版に変わることがある。家族のプランは、管理者がやめると全員が無料に戻る。"
+  sourceUrls:
+    - "https://support.spotify.com/au/article/cancel-premium/"
 ---
 
 「スクワッド」「トライブ」「チャプター」「ギルド」——アジャイル業界でこの4つの単語を知らない人はいないだろう。「Spotifyモデル」として世界中の企業がコピーしようとした組織論だ。だが当のSpotifyは、この型を10年以上前に手放している。伝説の裏側で今も現役なのは、もっと地味で、もっと規模の大きい仕組みだった。

@@ -108,6 +108,9 @@ sources:
   - label: "9to5Mac: NotionがメールアプリのNotion Mailを終了へ（2026-06-25、英語）"
     url: "https://9to5mac.com/2026/06/25/notion-shutting-down-its-ai-powered-email-client-including-mac-and-ios-apps/"
     accessedAt: "2026-12-23"
+  - label: "Notionヘルプ: プランの変更（英語）"
+    url: "https://www.notion.com/help/upgrade-or-downgrade-your-plan"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "すべてのプラン"
@@ -124,6 +127,13 @@ incidents:
     sourceUrls:
       - "https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor"
       - "https://www.bleepingcomputer.com/news/security/notion-says-fireworks-breach-exposed-customer-ai-chat-transcripts/"
+cancellation:
+  plan: "有料プラン"
+  ends: period-end
+  refund: conditional
+  note: "請求期間の終わりまで有料の機能が使える。返金は、月払いなら申し込みから3日以内、年払いなら30日以内にやめたとき。無料プランに戻ると、ファイルの容量はワークスペース全体で512MBになる。"
+  sourceUrls:
+    - "https://www.notion.com/help/upgrade-or-downgrade-your-plan"
 ---
 
 ノート、Wiki、タスク管理、データベース。普通は別々のアプリになる機能を、Notionはたった1つの抽象——ブロック——で全部表現するという賭けに出た。この賭けはプロダクトの柔軟性として実を結んだ一方、エンジニアリングには「全ユーザーの全コンテンツが1種類の巨大なテーブルに集まる」という重い代償を課した。ローカルファイルに賭けた[Obsidian](/ja/articles/obsidian)とは正反対の道を選んだ、クラウド側の代表を解剖する。

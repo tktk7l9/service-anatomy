@@ -108,6 +108,9 @@ sources:
   - label: "食べログ公式: 海外からの旅行者向けの予約の規約"
     url: "https://tabelog.com/en/help/reservation_rules"
     accessedAt: "2026-12-23"
+  - label: "食べログヘルプ: クレジットカード決済の解約"
+    url: "https://help.tabelog.com/%E3%82%AF%E3%83%AC%E3%82%B8%E3%83%83%E3%83%88%E3%82%AB%E3%83%BC%E3%83%89%E6%B1%BA%E6%B8%88%E3%81%AE%E5%A0%B4%E5%90%88%EF%BC%88%E8%A7%A3%E7%B4%84%EF%BC%89-664d9a9d52bdca001d1d37fa"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "食べログ（会員）"
@@ -130,6 +133,13 @@ incidents:
     sourceUrls:
       - "https://scan.netsecurity.ne.jp/article/2026/12/15/57048.html"
       - "https://scan.netsecurity.ne.jp/article/2026/12/22/57122.html"
+cancellation:
+  plan: "食べログプレミアム（カード払い）"
+  ends: period-end
+  refund: unstated
+  note: "やめた月の終わりまで使える。ただし、無料の期間のうちにやめると、その場で使えなくなる。無料で試すだけの人は、期間の終わり近くに手続きをする。"
+  sourceUrls:
+    - "https://help.tabelog.com/%E3%82%AF%E3%83%AC%E3%82%B8%E3%83%83%E3%83%88%E3%82%AB%E3%83%BC%E3%83%89%E6%B1%BA%E6%B8%88%E3%81%AE%E5%A0%B4%E5%90%88%EF%BC%88%E8%A7%A3%E7%B4%84%EF%BC%89-664d9a9d52bdca001d1d37fa"
 ---
 食べログは、飲食店の口コミと点数を見て、そのまま席を予約できるサービスだ。会社の会食でも、子どもの誕生日でも、旅行先の昼ごはんでも、店を決める前に点数を見る人は多い。
 

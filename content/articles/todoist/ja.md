@@ -163,6 +163,9 @@ sources:
   - label: "Is It Training on Me?: Todoist（2026-12-13確認）"
     url: "https://isittrainingonme.com/app/todoist/"
     accessedAt: "2026-12-22"
+  - label: "Todoistヘルプ: 解約（英語）"
+    url: "https://www.todoist.com/help/todoist/billing/cancel-a-todoist-subscription-08AmJLVkC"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "すべてのプラン"
@@ -177,6 +180,13 @@ incidents:
     advice: "タスクに書いていた鍵やパスワードは、消すだけでなく作り直す。同じパスワードをほかで使っていたら替える。"
     sourceUrls:
       - "https://www.todoist.com/help/todoist/get-started/security-incident-in-november-2026-cG0EIACNU"
+cancellation:
+  plan: "Pro"
+  ends: period-end
+  refund: conditional
+  note: "請求期間の終わりまでProのまま使え、そのあと無料のBeginnerになる。返金は、年払いを買ってから30日以内にやめたときだけ。無料で動かせる自分のプロジェクトは5件までで、超えた分は古いものから見るだけになる。"
+  sourceUrls:
+    - "https://www.todoist.com/help/todoist/billing/cancel-a-todoist-subscription-08AmJLVkC"
 ---
 
 ToDoアプリは、ソフトウェアの中でいちばん作りやすく、いちばん乗り換えやすい道具のひとつだ。紙のメモでも、スマートフォンに最初から入っているリマインダーでも代わりがきく。Todoistはその市場で、入力の速さと、どの端末でも同じリストが即座にそろう同期を磨き続け、外部の資本に頼らずに5,000万人超の利用者を集めた。

@@ -1,5 +1,6 @@
 import { locales, type Localized } from "@/i18n/config";
 import type { AiTrainingUse } from "./ai-training";
+import type { CancellationEnds, CancellationRefund } from "./cancellation";
 import type { IncidentKind } from "./incidents";
 import type { Article } from "./load";
 import type { Confidence, Scores } from "./schema";
@@ -27,6 +28,15 @@ export interface AnatomySource {
 /** Whether user content trains AI. The values of `use` are described in ai-training.ts. */
 export interface AnatomyAiTraining {
   plans: { name: Localized<string>; use: AiTrainingUse }[];
+  note: Localized<string>;
+  sourceUrls: string[];
+}
+
+/** What happens to a paid plan once it is cancelled. The values are described in cancellation.ts. */
+export interface AnatomyCancellation {
+  plan: Localized<string>;
+  ends: CancellationEnds;
+  refund: CancellationRefund;
   note: Localized<string>;
   sourceUrls: string[];
 }
@@ -69,6 +79,7 @@ export interface AnatomyArticle {
   techStack: AnatomyTechEntry[];
   sources: AnatomySource[];
   aiTraining?: AnatomyAiTraining;
+  cancellation?: AnatomyCancellation;
   incidents?: AnatomyIncident[];
   /** All of the article's entries; those with a past date have taken effect. */
   upcoming?: AnatomyChange[];
@@ -96,6 +107,21 @@ function exportAiTraining(article: Article): AnatomyAiTraining | undefined {
   }
   return {
     plans: ja.plans.map((plan, i) => ({ name: { ja: plan.name, en: en.plans[i].name }, use: plan.use })),
+    note: { ja: ja.note, en: en.note },
+    sourceUrls: ja.sourceUrls,
+  };
+}
+
+function exportCancellation(article: Article): AnatomyCancellation | undefined {
+  const ja = article.ja.frontmatter.cancellation;
+  const en = article.en.frontmatter.cancellation;
+  if (!ja || !en) {
+    return undefined;
+  }
+  return {
+    plan: { ja: ja.plan, en: en.plan },
+    ends: ja.ends,
+    refund: ja.refund,
     note: { ja: ja.note, en: en.note },
     sourceUrls: ja.sourceUrls,
   };
@@ -137,6 +163,7 @@ function exportUpcoming(article: Article): AnatomyChange[] | undefined {
 function exportArticle(article: Article, baseUrl: string): AnatomyArticle {
   const ja = article.ja.frontmatter;
   const aiTraining = exportAiTraining(article);
+  const cancellation = exportCancellation(article);
   const incidents = exportIncidents(article);
   const upcoming = exportUpcoming(article);
   return {
@@ -169,6 +196,7 @@ function exportArticle(article: Article, baseUrl: string): AnatomyArticle {
       accessedAt: source.accessedAt,
     })),
     ...(aiTraining && { aiTraining }),
+    ...(cancellation && { cancellation }),
     ...(incidents && { incidents }),
     ...(upcoming && { upcoming }),
   };

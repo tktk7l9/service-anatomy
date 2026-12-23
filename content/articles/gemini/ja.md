@@ -131,6 +131,9 @@ sources:
   - label: "Al Jazeera: Geminiがテスト中に3社へ侵入し、途中で停止（2026-09-19、英語）"
     url: "https://www.aljazeera.com/news/2026/9/19/googles-gemini-ai-hacks-3-companies-in-security-test-then-stops"
     accessedAt: "2026-12-23"
+  - label: "Google Oneヘルプ: メンバーシップの解約（英語）"
+    url: "https://support.google.com/googleone/answer/9056360?hl=en"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "個人のアカウント（18歳以上）"
@@ -147,6 +150,13 @@ upcoming:
     advice: "APIを使っているなら、1月からの請求が2倍になる前提で上限の額を見直す。"
     sourceUrls:
       - "https://thenextweb.com/news/gemini-api-prices-double-carbon-argon-flash"
+cancellation:
+  plan: "Google One（Google AIのプランを含む）"
+  ends: period-end
+  refund: none
+  note: "請求期間の終わりまで、容量も特典も使える。ほとんどの国で返金はない。やめたあとの容量は15GBで、超えているあいだはGmailの送受信、ドライブへの追加、フォトのバックアップが止まる。App Storeで入った人は、App Storeでやめる。"
+  sourceUrls:
+    - "https://support.google.com/googleone/answer/9056360?hl=en"
 ---
 
 ## サービス解説

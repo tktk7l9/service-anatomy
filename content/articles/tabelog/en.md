@@ -108,6 +108,9 @@ sources:
   - label: "Tabelog: reservation terms for inbound tourists"
     url: "https://tabelog.com/en/help/reservation_rules"
     accessedAt: "2026-12-23"
+  - label: "Tabelog Help: cancelling a card payment (in Japanese)"
+    url: "https://help.tabelog.com/%E3%82%AF%E3%83%AC%E3%82%B8%E3%83%83%E3%83%88%E3%82%AB%E3%83%BC%E3%83%89%E6%B1%BA%E6%B8%88%E3%81%AE%E5%A0%B4%E5%90%88%EF%BC%88%E8%A7%A3%E7%B4%84%EF%BC%89-664d9a9d52bdca001d1d37fa"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Tabelog (members)"
@@ -130,6 +133,13 @@ incidents:
     sourceUrls:
       - "https://scan.netsecurity.ne.jp/article/2026/12/15/57048.html"
       - "https://scan.netsecurity.ne.jp/article/2026/12/22/57122.html"
+cancellation:
+  plan: "Tabelog Premium (paid by card)"
+  ends: period-end
+  refund: unstated
+  note: "It works to the end of the month you cancel in. If you cancel during the free trial, it stops at once, so if you are only trying it, cancel near the end of the trial."
+  sourceUrls:
+    - "https://help.tabelog.com/%E3%82%AF%E3%83%AC%E3%82%B8%E3%83%83%E3%83%88%E3%82%AB%E3%83%BC%E3%83%89%E6%B1%BA%E6%B8%88%E3%81%AE%E5%A0%B4%E5%90%88%EF%BC%88%E8%A7%A3%E7%B4%84%EF%BC%89-664d9a9d52bdca001d1d37fa"
 ---
 Tabelog is where people in Japan read reviews and scores of restaurants and then book a table. For a business dinner, a child's birthday or lunch on a trip, many people look at the score before they decide.
 

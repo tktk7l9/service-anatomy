@@ -94,6 +94,9 @@ sources:
   - label: "Canva公式: 料金プラン"
     url: "https://www.canva.com/ja_jp/pricing/"
     accessedAt: "2026-12-23"
+  - label: "Uravation: Canvaの解約と返金（公式ヘルプを確認した一覧）"
+    url: "https://uravation.com/media/canva-cancel-refund-guide-2026/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "個人（Free・Pro）"
@@ -112,6 +115,13 @@ incidents:
     sourceUrls:
       - "https://www.cyberdaily.au/security/14317-exclusive-aussie-software-giant-canva-confirms-third-party-data-incident"
       - "https://innovatopia.jp/cyber-security/cyber-security-news/118944/"
+cancellation:
+  plan: "プロ"
+  ends: period-end
+  refund: conditional
+  note: "請求期間の終わりまで有料の機能が使える。作ったデザインは無料プランでも開けるが、プロの素材には透かしが入る。容量は100GBから5GBに減る。返金は原則なしで、申し込みごとに判断される。"
+  sourceUrls:
+    - "https://uravation.com/media/canva-cancel-refund-guide-2026/"
 ---
 
 100社を超えるベンチャーキャピタルに断られた学生起業家が、外部資金への依存を最小限に抑えたまま、評価額420億ドルの企業を育て上げた。ここまでのCanvaは、財務規律の効いた逆張り成長の見本だった。2026年は、その規律がAIの原価という新しい相手に出会った年になった。

@@ -132,6 +132,9 @@ sources:
   - label: "総務省: 令和7年度 情報通信メディアの利用時間と情報行動に関する調査報告書（2026-06-26公表、PDF）"
     url: "https://www.soumu.go.jp/main_content/001079136.pdf"
     accessedAt: "2026-12-23"
+  - label: "アプリオ: LYPプレミアムの解約と、使えなくなるもの"
+    url: "https://appllio.com/lyp-premium-cancellation"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "友だちとのトークの履歴"
@@ -150,6 +153,13 @@ incidents:
     summary: "「LINEゲーム」のアプリの1つから、利用者を見分ける番号などが、承認も通知もないまま外部の会社へ約4年間送られていた。件数は約803万件。総務省が行政指導をした。"
     sourceUrls:
       - "https://www.soumu.go.jp/menu_news/s-news/01kiban18_01000286.html"
+cancellation:
+  plan: "LYPプレミアム"
+  ends: varies
+  refund: none
+  note: "ウェブで入った人は、手続きが終わった時点で特典が止まる。請求は毎月1日なので、月末にやめる。アプリの中から入った人は、有効期限まで使える。どちらも、アルバムの動画は30日後に消える。"
+  sourceUrls:
+    - "https://appllio.com/lyp-premium-cancellation"
 ---
 
 家族への「着いたよ」も、店の予約も、学校の連絡も、同じ緑のアプリを通る。LINEは、使うかどうかを選ぶ道具というより、使っている前提で物事が進む土台になった。土台になったものは、便利さよりも、壊れ方と漏れ方で評価される。この記事は、LINEが何を閉じ、どこが開いていたのかを、2026年の出来事から見る。

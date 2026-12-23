@@ -101,6 +101,9 @@ sources:
   - label: "StockStory: key points of the third-quarter 2026 earnings call"
     url: "https://stockstory.org/us/stocks/nasdaq/dbx/news/earnings-call/dbx-q3-2026-deep-dive-ai-initiatives-and-tigris-acquisition-shift-growth-narrative"
     accessedAt: "2026-12-23"
+  - label: "Dropbox Help: cancelling or changing an individual plan (Japanese page)"
+    url: "https://help.dropbox.com/ja-jp/billing/cancel-subscription"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Documents you store and their metadata (Dropbox's own models)"
@@ -132,6 +135,13 @@ upcoming:
     advice: "If you want to keep your chat history, ask Dropbox support for it before February 12. Files stored in Dropbox are not affected."
     sourceUrls:
       - "https://help.dropbox.com/installs/dash-deprecation"
+cancellation:
+  plan: "Paid plans for individuals"
+  ends: period-end
+  refund: none
+  note: "It works to the last day of the billing cycle, then becomes Basic with 2 GB. If you are over that, syncing and sharing can stop, and Dropbox may delete files if it stays that way, so move them first. If you joined through the App Store or Google Play, cancel there."
+  sourceUrls:
+    - "https://help.dropbox.com/ja-jp/billing/cancel-subscription"
 ---
 Dropbox lets you open the files on your computer or phone the same way from any other device. It began in 2007 and has more than 700 million registered users. Its idea was sync that anyone could use: change a file in one place, and it changes in the other.
 

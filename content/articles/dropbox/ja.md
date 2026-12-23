@@ -101,6 +101,9 @@ sources:
   - label: "StockStory: 2026年7〜9月期の決算説明会の要点（英語）"
     url: "https://stockstory.org/us/stocks/nasdaq/dbx/news/earnings-call/dbx-q3-2026-deep-dive-ai-initiatives-and-tigris-acquisition-shift-growth-narrative"
     accessedAt: "2026-12-23"
+  - label: "Dropboxヘルプ: 個人用プランのキャンセルと変更"
+    url: "https://help.dropbox.com/ja-jp/billing/cancel-subscription"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "保管した文書とその付随情報（Dropbox自身のモデル）"
@@ -132,6 +135,13 @@ upcoming:
     advice: "会話の履歴を残したい人は、2月12日までにDropboxのサポートへ頼む。Dropboxに置いたファイルは、そのまま残る。"
     sourceUrls:
       - "https://help.dropbox.com/installs/dash-deprecation"
+cancellation:
+  plan: "個人の有料プラン"
+  ends: period-end
+  refund: none
+  note: "支払いの期間の最後の日まで使え、そのあと2GBのBasicになる。超えていると同期や共有が止まり、そのままだとファイルを消されることがあるので、やめる前に移す。App StoreやGoogle Playで入った人は、それぞれのストアでやめる。"
+  sourceUrls:
+    - "https://help.dropbox.com/ja-jp/billing/cancel-subscription"
 ---
 Dropboxは、パソコンやスマホに入れたファイルを、どの機械からも同じように開けるようにするサービスだ。2007年に始まり、登録者は7億人を超える。片方で直せばもう片方も直る「同期」を、だれでも使える形にして広めた。
 

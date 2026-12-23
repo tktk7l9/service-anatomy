@@ -6,7 +6,7 @@ lead: "\"A quick chat question and a multi-hour autonomous coding session can co
 category: dev-tool
 tags: [ai, developer-tools, code-assistant, coding-agent, github, usage-based-pricing]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-11-02"
 serviceUrl: "https://github.com/features/copilot"
 vendor: "GitHub, Inc. (owned by Microsoft)"
@@ -190,6 +190,9 @@ sources:
   - label: "The GitHub Blog: Investigating unauthorized access to GitHub's internal repositories (2026-05-20, updated 05-26)"
     url: "https://blog.github.com/security/investigating-unauthorized-access-to-githubs-internal-repositories/"
     accessedAt: "2026-12-22"
+  - label: "GitHub Docs: viewing and changing your Copilot plan"
+    url: "https://docs.github.com/en/copilot/how-tos/manage-your-account/view-and-change-your-copilot-plan"
+    accessedAt: "2026-12-23"
 expires:
   - date: "2026-12-30"
     claim: "The default billing target of code review is scheduled to switch to the organization on December 30. Rewrite once it has changed"
@@ -234,6 +237,13 @@ upcoming:
     summary: "Per million tokens, MAI Code 2 goes from $0.50 in and $2.50 out to $1.00 and $5.00. MAI Code 2 Flash doubles as well."
     sourceUrls:
       - "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"
+cancellation:
+  plan: "Paid plans for individuals"
+  ends: period-end
+  refund: unstated
+  note: "You keep your current features to the end of the billing cycle, then move to Copilot Free automatically."
+  sourceUrls:
+    - "https://docs.github.com/en/copilot/how-tos/manage-your-account/view-and-change-your-copilot-plan"
 ---
 
 GitHub Copilot is still sometimes described as an "AI pair programmer." Open the price list, though, and a different product appears. The autocomplete tool launched at a flat $10 a month moved to token-based usage billing on June 1, 2026. Completions alone stay outside; chat and agents run on a meter at $0.01 per credit. This piece reads the official price lists and documentation, and the earnings-call records on Microsoft's investor relations site, all accessed on November 2, 2026, to work out what Copilot now sells. We are not reporting on long-term hands-on use; we are comparing public information.

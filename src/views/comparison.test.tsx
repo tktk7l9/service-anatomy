@@ -97,8 +97,8 @@ describe("comparison page advertising disclosure", () => {
     expect(container.querySelector(".affiliate-card")).toBeNull();
     expect(container.querySelector("a[rel~='sponsored']")).toBeNull();
     expect(container.querySelector(".affiliate-card-pixel")).toBeNull();
-    // Between the body and the sources there is nothing, or only the AI training box (shown when both articles
-    // state their terms).
+    // Between the body and the sources there is nothing but the boxes on cancelling and on AI training (each
+    // shown when both articles state their terms).
     const between: (string | null)[] = [];
     let next = container.querySelector(".prose")!.nextElementSibling;
     while (next && !next.classList.contains("sources")) {
@@ -107,7 +107,9 @@ describe("comparison page advertising disclosure", () => {
     }
     expect(next).not.toBeNull();
     const { articleA, articleB } = resolveComparison(withoutAffiliate!)!;
-    const statesTraining = articleA.ja.frontmatter.aiTraining && articleB.ja.frontmatter.aiTraining;
-    expect(between).toEqual(statesTraining ? [(await getDictionary(locale)).aiTraining.boxTitle] : []);
+    const dict = await getDictionary(locale);
+    const bothState = (field: "cancellation" | "aiTraining") =>
+      articleA.ja.frontmatter[field] && articleB.ja.frontmatter[field] ? [dict[field].boxTitle] : [];
+    expect(between).toEqual([...bothState("cancellation"), ...bothState("aiTraining")]);
   });
 });

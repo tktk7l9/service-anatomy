@@ -151,6 +151,9 @@ sources:
   - label: "Money Forward: leak of personal information through unauthorized access to the outside service KARTE (2026-11-20, updated 11-30, in Japanese)"
     url: "https://corp.moneyforward.com/news/info/corp/20261120-mf-press-1/"
     accessedAt: "2026-12-22"
+  - label: "Money Forward ME support: how to cancel Premium (in Japanese)"
+    url: "https://support.me.moneyforward.com/hc/ja/articles/900003481486"
+    accessedAt: "2026-12-23"
 incidents:
   - date: "2026-05-01"
     kind: "possible"
@@ -165,6 +168,13 @@ incidents:
     summary: "62,394 identifiers the system had given to users leaked, among other data. The live environment of the household app was not entered, and passwords, card details and bank account details had not been passed on, the company says."
     sourceUrls:
       - "https://corp.moneyforward.com/news/info/corp/20261120-mf-press-1/"
+cancellation:
+  plan: "Premium"
+  ends: period-end
+  refund: none
+  note: "It works to the last day you paid for, with no partial refund. Linked institutions and records are not deleted, and come back if you rejoin. On the free plan only four linked accounts and one year of records are shown."
+  sourceUrls:
+    - "https://support.me.moneyforward.com/hc/ja/articles/900003481486"
 ---
 
 In Money Forward's earnings materials, the budgeting app appears as the Home segment. Of the company's ¥47.67 billion in SaaS ARR, Home's premium subscriptions account for ¥4.02 billion. The product that became the company's face now makes up less than a tenth of its revenue. Even so, users have passed 18.3 million and paying users have passed 673,000, and both keep growing. How much to give away for free: the history of where that line has been drawn is the business of this app.

@@ -80,6 +80,16 @@ sources:
   - label: "Spotify strengthens AI protections (2025-09-25)"
     url: "https://newsroom.spotify.com/2025-09-25/spotify-strengthens-ai-protections/"
     accessedAt: "2026-12-23"
+  - label: "Spotify Support: how to cancel Premium plans"
+    url: "https://support.spotify.com/au/article/cancel-premium/"
+    accessedAt: "2026-12-23"
+cancellation:
+  plan: "Premium"
+  ends: period-end
+  refund: unstated
+  note: "Premium lasts until the next billing date, then the account becomes free with ads. Playlists stay. Cancelling during a free trial can move you to the free version at once. If the manager of a family plan cancels, everyone on it goes back to free."
+  sourceUrls:
+    - "https://support.spotify.com/au/article/cancel-premium/"
 ---
 
 Squads, tribes, chapters, guilds — anyone in the agile world knows these four words. Companies everywhere have tried to copy this organizational model as "the Spotify model." But Spotify itself set the framework aside over a decade ago. Behind the legend, what's still actually running is quieter, and operates at a far larger scale.
