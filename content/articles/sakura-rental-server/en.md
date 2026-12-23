@@ -6,7 +6,7 @@ lead: "Sakura Rental Server's price list shows four shared plans starting with L
 category: dev-tool
 tags: [hosting, wordpress, small-business, php, security, data-center, nvidia, ai]
 publishedAt: "2026-10-07"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://rs.sakura.ad.jp/"
 # Affiliate link placeholder: Sakura Internet runs an official affiliate program on A8.net
@@ -123,6 +123,9 @@ sources:
   - label: "Sakura Internet support site: Sakura Rental Server outage (2026-12-21, in Japanese)"
     url: "https://support.sakura.ad.jp/mainte/mainteentry.php?id=40351"
     accessedAt: "2026-12-22"
+  - label: "Sakura support: Emergency system maintenance for PHP vulnerabilities (2026-12-17 to 21, in Japanese)"
+    url: "https://support.sakura.ad.jp/mainte/mainteentry.php?id=40335"
+    accessedAt: "2026-12-23"
   - label: "Sakura support site: response to the PHP vulnerabilities (2026-10-22, updated 11-09, in Japanese)"
     url: "https://help.sakura.ad.jp/notification/n-2700"
     accessedAt: "2026-12-22"
@@ -193,7 +196,7 @@ In autumn, new sign-ups stopped for a different reason. According to Sakura's su
 :::
 
 :::fact
-On October 21, critical flaws in PHP (CVE-2026-109618 and CVE-2026-109619, nicknamed PHP2Shell) were made public too. According to Sakura's support site (posted October 22, 2026, updated November 9), it patched every version that can be chosen in the control panel, from PHP 5.2 to 8.3. Versions 8.1 and older have no fixed release from the developers, so only the fix was brought in and the version number shown does not change. Work on related functions ended with the staging feature on November 9. People who installed PHP themselves have to fix it themselves.
+On October 21, critical flaws in PHP (CVE-2026-109618 and CVE-2026-109619, nicknamed PHP2Shell) were made public too. According to Sakura's support site (posted October 22, 2026, updated November 9), it patched every version that can be chosen in the control panel, from PHP 5.2 to 8.3. Versions 8.1 and older have no fixed release from the developers, so only the fix was brought in and the version number shown does not change. Work on related functions ended with the staging feature on November 9. People who installed PHP themselves have to fix it themselves. For the next PHP fixes, released on the night of December 17, it suspended operations such as the control panel, the file manager, webmail and SSL certificate applications from 10 p.m. and finished everything at 2:26 p.m. on December 21. Customers' sites and email kept working.
 :::
 
 ## Business model

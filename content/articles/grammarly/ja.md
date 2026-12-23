@@ -6,7 +6,7 @@ lead: "Grammarlyの赤い下線は、利用者がボタンを押さなくても�
 category: ai-tool
 tags: [ai, ai-assistant, llm, writing, aws, kubernetes]
 publishedAt: "2026-10-10"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.grammarly.com/"
 # Affiliate link placeholder: Grammarly runs its own affiliate program
@@ -136,6 +136,12 @@ sources:
   - label: "Settlement Insight: Grammarly Lawsuit — Expert Review Case（英語）"
     url: "https://settlementinsight.com/grammarly-lawsuit"
     accessedAt: "2026-12-22"
+  - label: "Matrix News: Expert Reviewの訴訟で和解に合意（The Vergeの2026-12-22の報道にもとづく、英語）"
+    url: "https://web.matrixnews.in/news/g67v5yvrw6hra/grammarly-parent-agrees-to-pay-up-to-3-5-million-in-ai-feature-lawsuit"
+    accessedAt: "2026-12-23"
+  - label: "Startup Fortune: Expert Reviewの和解の内容（2026-12、英語）"
+    url: "https://startupfortune.com/grammarly-parent-superhuman-pays-up-to-35-million-to-settle-expert-review-suit/"
+    accessedAt: "2026-12-23"
   - label: "Grammarly公式ヘルプ: Product Improvement and Training Control"
     url: "https://support.grammarly.com/hc/en-us/articles/25555503115277-Product-Improvement-and-Training-Control"
     accessedAt: "2026-12-22"
@@ -218,14 +224,16 @@ Grammarlyは2024年12月17日、ドキュメントのCodaを買収し、Codaの�
 | 2025年10月 | 社名をSuperhumanに変更、Superhuman Goを発表 |
 | 2026年3月 | Expert Reviewを停止、名前の使用をめぐる集団訴訟 |
 | 2026年6〜9月 | GPTZeroの買収（合意・完了）、Superhuman Docs、Fathomの買収 |
-| 2026年12月 | タスク管理のHoopの買収 |
+| 2026年12月 | タスク管理のHoopの買収、Expert Reviewの訴訟で和解に合意したと報道 |
 
 :::fact
 Superhumanの公式ブログ（2026年12月1日）によれば、同社はAIのタスク管理アプリHoopを買収した。Hoopは、Atlassianが2017年に買ったTrelloのチームの出身者が2022年に始めたサービスで、Hoopのチームは今後、メールやSlack、会議の記録から自動で更新されるタスクの一覧「Superhuman Tasks」を作る。タスクはSuperhuman Mail、Fathomの会議メモ、Superhuman Docsのコメントにも現れ、Superhuman Goに片付けを頼めるようにするとしている。買収の条件は公表されておらず、Superhuman Tasksは早期利用の順番待ちを受け付けている段階だ。同じ記事は、Superhumanの利用者を4,000万人としている。
 :::
 
 :::fact
-止めた機能もある。Nieman Lab（2026年3月12日）によれば、「Expert Review」は、記者や学者、作家の名前を挙げて、その人の助言のような形でAIが文章への意見を出す機能だった。名前を使われた記者の一人であるJulia Angwin氏は、本人の同意がなかったとして、2026年3月11日にニューヨークの連邦地裁に集団訴訟を起こした。Superhumanは機能を止め、CEOのShishir Mehrotra氏は「的を外した」と述べたうえで、停止は提訴の前に決めたもので、利用はごくわずかだったと説明し、請求には理由がないとして争う姿勢を示した。Settlement Insightによれば、訴訟は6月から調停のために中断し、和解や裁判所の判断は公表されていない。
+止めた機能もある。Nieman Lab（2026年3月12日）によれば、「Expert Review」は、記者や学者、作家の名前を挙げて、その人の助言のような形でAIが文章への意見を出す機能だった。名前を使われた記者の一人であるJulia Angwin氏は、本人の同意がなかったとして、2026年3月11日にニューヨークの連邦地裁に集団訴訟を起こした。Superhumanは機能を止め、CEOのShishir Mehrotra氏は「的を外した」と述べたうえで、停止は提訴の前に決めたもので、利用はごくわずかだったと説明し、請求には理由がないとして争う姿勢を示した。訴訟は6月から、調停のために中断していた。
+
+12月22日、The Vergeなどが、双方が和解に合意したと伝えた。その内容をまとめたMatrix NewsとStartup Fortuneによれば、Superhumanは300万〜350万ドルを支払う。同じような機能をまた出すなら、少なくとも3年間は、専門家本人の同意を得て、報酬を取り決め、名前がどう使われるかを説明する。無断で使われたという申し出は45日以内に調べ、専門家による助言の会議も設ける。Mehrotra氏は「専門家は、自分がどう扱われるかに意見を言えるべきだ」と述べた。裁判所が和解を認めたという記録は、まだ見つかっていない（12月23日確認）。
 :::
 
 :::guess

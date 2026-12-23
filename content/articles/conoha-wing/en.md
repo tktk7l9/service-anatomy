@@ -6,7 +6,7 @@ lead: "\"Read ConoHa WING's SKILL.md and follow the instructions to set it up\" 
 category: dev-tool
 tags: [hosting, wordpress, small-business, ai, php]
 publishedAt: "2026-09-30"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 expires:
   - date: "2027-01-15"
@@ -173,7 +173,7 @@ sources:
     accessedAt: "2026-12-21"
   - label: "ConoHa notice: Unauthorized access and resumption of service (2026-12-20, Japanese)"
     url: "https://www.conoha.jp/wing/news/?btn_id=wing-news--news_wing-news&ap=2015055114"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-23"
   - label: "ConoHa news: new sign-ups resume (2026-11-13, Japanese)"
     url: "https://www.conoha.jp/news/?ap=2015055009"
     accessedAt: "2026-12-22"
@@ -267,7 +267,7 @@ According to ConoHa's news posts, the company stopped accepting new sign-ups on 
 :::
 
 :::fact
-According to ConoHa's news posts (checked 2026-12-15), around 19:50 on December 12, 2026 the company detected unauthorized third-party access to another rental server service it manages, and to prevent further damage and determine the scope it stopped every ConoHa WING server from around 13:20 on December 13. Sending and receiving mail resumed at 19:00 that day except for some customers (all of it was back at around 19:00 on December 14), but website display, SSH and FTP, webmail, phpMyAdmin and the control panel stayed down. A December 15 post says that from that evening service would resume in stages after restoring the latest backups taken before the detection onto newly built server environments and confirming they are safe, and asks customers to check their sites after the restart and re-apply changes if needed. It says no traces of unauthorized access to the mail servers and no leak of personal information it holds have been confirmed, while the route and cause of the intrusion, and whether and how far third parties accessed data on ConoHa WING's servers, are still under investigation. On the same December 15, the same company's Onamae.com reported unauthorized access to some web servers of "お名前.com レンタルサーバー" (Onamae.com Rental Server), all of its web servers stopped from the same time, and a restart by the same procedure. According to the final report on December 20, web display resumed in stages from about 8:00 on December 17, and every service was back by about 15:30 on December 20. The report says traces of unauthorized access were confirmed and that the affected environments were rebuilt rather than reused. A December 16 post says that data stored on some customers' servers may have been viewed. The restoration used the latest backup taken before 6:00 on December 12, so later updates may be missing. Details of the response are withheld for security reasons, and the periodic reports that began on December 13 end with this notice.
+According to ConoHa's news posts (checked 2026-12-15), around 19:50 on December 12, 2026 the company detected unauthorized third-party access to another rental server service it manages, and to prevent further damage and determine the scope it stopped every ConoHa WING server from around 13:20 on December 13. Sending and receiving mail resumed at 19:00 that day except for some customers (all of it was back at around 19:00 on December 14), but website display, SSH and FTP, webmail, phpMyAdmin and the control panel stayed down. A December 15 post says that from that evening service would resume in stages after restoring the latest backups taken before the detection onto newly built server environments and confirming they are safe, and asks customers to check their sites after the restart and re-apply changes if needed. It says no traces of unauthorized access to the mail servers and no leak of personal information it holds have been confirmed, while the route and cause of the intrusion, and whether and how far third parties accessed data on ConoHa WING's servers, are still under investigation. On the same December 15, the same company's Onamae.com reported unauthorized access to some web servers of "お名前.com レンタルサーバー" (Onamae.com Rental Server), all of its web servers stopped from the same time, and a restart by the same procedure. According to the final report on December 20, web display resumed in stages from about 8:00 on December 17, and every service was back by about 15:30 on December 20. The report says traces of unauthorized access were confirmed and that the affected environments were rebuilt rather than reused. A December 16 post says that data stored on some customers' servers may have been viewed. The restoration used the latest backup taken before 6:00 on December 12, so later updates may be missing. Details of the response are withheld for security reasons, and the periodic reports that began on December 13 end with this notice. It asks customers to change their FTP, database and WordPress admin passwords and to recreate their SSH accounts. After changing the database password, the WordPress configuration file (wp-config.php) has to be updated to match.
 :::
 
 :::guess
