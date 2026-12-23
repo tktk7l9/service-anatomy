@@ -6,8 +6,11 @@ lead: "The API price list reads $0.04 per 1,000 characters and about 100ms. The 
 category: ai-tool
 tags: [ai-voice, text-to-speech, api, voice-agents, creator-economy]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
+expires:
+  - date: "2026-12-31"
+    claim: "The Kotoba Technologies acquisition is described as expected to close in Q4 2026; check whether it has closed"
 serviceUrl: "https://elevenlabs.io/"
 # Affiliate link placeholder: the owner must sign up for the ElevenLabs affiliate program
 # (https://elevenlabs.io/affiliates, managed on PartnerStack) before enabling this block.
@@ -156,6 +159,9 @@ sources:
   - label: "ElevenLabs Help: Is my data used to improve ElevenLabs AI models?"
     url: "https://elevenlabs.io/docs/help-center/legal/is-my-data-used-to-improve-eleven-labs-ai-models"
     accessedAt: "2026-12-22"
+  - label: "The Bridge: ElevenLabs to acquire Kotoba Technologies (2026-11-18, in Japanese)"
+    url: "https://thebridge.jp/2026/11/elevenlabs-to-acquire-kotoba-technologies"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Everyone except Enterprise"
@@ -196,6 +202,12 @@ It owns the models that make voices, the market that sells voices, and the call 
 :::
 
 ::scorecard
+
+:::fact
+In Japan, it is buying a whole company. On November 16, 2026 (local time), ElevenLabs announced it would acquire Kotoba Technologies, a Japanese voice AI company. According to The Bridge (November 18), Kotoba was founded in July 2023 by Hiroyuki Kojima and Jungo Kasai and develops Koto, a speech foundation model used for Japanese text to speech, transcription and simultaneous interpretation. It also handles the Japanese conversations of Salesforce's Agentforce Voice.
+
+The price was not disclosed. The same article cites a Nikkei Asia report that ElevenLabs is paying more than $100 million for all the shares. Closing was expected in the fourth quarter of 2026, subject to regulatory approval and other conditions.
+:::
 
 ## UX Analysis
 

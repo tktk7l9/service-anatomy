@@ -6,9 +6,11 @@ lead: "On August 4, 2022, the PHP monolith known internally as web-2 was shut do
 category: consumer-app
 tags: [marketplace, c2c, fintech, go, kubernetes]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 expires:
+  - date: "2026-12-31"
+    claim: "The US joint venture with Surugaya is described as due to be set up in December; check whether it exists and whether a store opening date is announced"
   - date: "2027-01-11"
     claim: "The change to the Full Compensation Support Program (from January 12, 2027) is written as upcoming; rewrite once it takes effect"
 serviceUrl: "https://jp.mercari.com/"
@@ -85,6 +87,9 @@ sources:
   - label: "Mercari Guide: fees (in Japanese)"
     url: "https://help.jp.mercari.com/guide/articles/65/"
     accessedAt: "2026-12-22"
+  - label: "Impress Watch: Mercari and Surugaya set up a US joint venture (2026-11-16, in Japanese)"
+    url: "https://www.watch.impress.co.jp/docs/news/2157074.html"
+    accessedAt: "2026-12-23"
 ---
 
 ## Service overview
@@ -97,6 +102,10 @@ Per the earnings report for the fiscal year ending June 2025, full-year revenue 
 According to that year's IR material (the CEO and shareholder dialogue), monthly active users stood at about 23 million and Mercard, launched in November 2022, had surpassed five million cards issued. A gold tier was added in March 2025, and the US business turned profitable for the full year (segment profit of about ¥0.7 billion). In the following fiscal year ending June 2026, the earnings report shows revenue of ¥229.3 billion (up 19.0%) and core operating profit of ¥44.2 billion (up 60.2%), both record highs, with Marketplace GMV back to double-digit growth at ¥1,285.6 billion (up 14.7%).
 
 For Q1 of the fiscal year ending June 2027 (July to September), reported on November 12, 2026, a results summary by Quartr gives revenue of ¥63.05 billion (up 27.5% year on year), core operating profit of ¥15.01 billion (up 59.9%), and profit attributable to owners of the parent of ¥10.21 billion (up 104.6%); the full-year targets are GMV growth of 10-15%, Fintech core operating profit of at least ¥10 billion, and a profitable US business.
+:::
+
+:::fact
+In the US, where it now makes a profit, it is also going into physical stores. On November 16, 2026, Mercari announced a joint venture, Mercari Surugaya Inc., with Surugaya, a dealer in second-hand games and hobby goods. According to Impress Watch, Mercari will own 51% and Surugaya 49%, and the company was due to be set up in December. Based in Los Angeles, it will buy and sell entertainment and hobby goods both online and in stores, and will also list them on the US Mercari and the Mercari Global App. The start date is to be announced once it is decided.
 :::
 
 :::pull

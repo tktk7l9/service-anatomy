@@ -6,7 +6,7 @@ lead: "Proton's official blog describes the company this way: it depends on no v
 category: consumer-app
 tags: [privacy, email, vpn, end-to-end-encryption, open-source, security]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://proton.me/"
 # Affiliate link placeholder: the owner must join the Proton Partners Program
@@ -140,6 +140,15 @@ sources:
   - label: "TechRadar: Proton VPN halts Canadian infrastructure investment over Bill C-22 (2026-12-18)"
     url: "https://www.techradar.com/vpn/vpn-privacy-security/proton-vpn-halts-canadian-infrastructure-investment-and-warns-of-server-exit-over-bill-c-22"
     accessedAt: "2026-12-22"
+  - label: "CyberInsider: Proton Mail payment data helped FBI identify account holder (2026-03-06)"
+    url: "https://cyberinsider.com/proton-mail-payment-data-helped-fbi-identify-stop-cop-city-account-holder/"
+    accessedAt: "2026-12-23"
+  - label: "heise online: Proton payment data and anonymity (March 2026, in German)"
+    url: "https://heise.de/-11203086"
+    accessedAt: "2026-12-23"
+  - label: "404 Media: Proton's CEO cancels AI re-interviews (2026-10-30)"
+    url: "https://404media.co/protons-ceo-cancels-ai-re-interviews"
+    accessedAt: "2026-12-23"
 ---
 
 Encrypted email and VPNs are businesses built on a promise not to look inside. Yet most free email and free VPNs are paid for by ads, by user data, or by investors' money. Proton says openly that it relies on none of these: it hands out free plans and runs the business on paying users alone. What sets Proton apart is how it embeds the means of keeping that promise into its cryptography, into how it owns its servers, and even into who owns the company.
@@ -197,7 +206,7 @@ Since then, a motion asking the government to rework the revision and consult ag
 :::
 
 :::fact
-A similar question has come up outside Switzerland. On December 16, 2026, a Canadian law (Bill C-22) took its final step, allowing the government to order designated providers to keep communications records such as IP addresses and connection times for up to six months. According to TechRadar (December 18), David Peterson, who heads Proton VPN, said it will not comply, because following foreign surveillance orders without Swiss legal process is a criminal offence, and that it has paused investment in Canadian infrastructure. He also raised the possibility of moving its servers across the border, as it did with India in 2022.
+A similar question has come up outside Switzerland. On December 16, 2026, a Canadian law (Bill C-22) received Royal Assent, allowing the government to order designated providers to keep communications records such as IP addresses and connection times for up to six months. According to TechRadar (December 18), David Peterson, who heads Proton VPN, said it will not comply, because following foreign surveillance orders without Swiss legal process is a criminal offence, and that it has paused investment in Canadian infrastructure. He also raised the possibility of moving its servers across the border, as it did with India in 2022.
 :::
 
 :::guess
@@ -208,9 +217,27 @@ Proton appears to maintain OpenPGP.js and GopenPGP itself so as not to leave the
 The decision to own its servers and network seems to be less about cost than about buying "jurisdictional options". A company renting cloud capacity is partly subject to its provider's choices about which countries data can sit in. With its own hardware and its own address space, Proton can move to Germany or Norway in response to a Swiss law revision on its own authority. Placing Lumo in Germany first is presumably an example of actually using that option.
 :::
 
+## What encryption protects, and what it does not
+
+Encrypting the contents of a message does not erase the record of who paid for the account. In March 2026, court records showed where that line runs.
+
+:::fact
+According to CyberInsider (March 6, 2026), reporting on court records reviewed by 404 Media, the FBI identified the person who had paid for a Proton Mail account linked to the movement against a police training center in Atlanta. The FBI asked the Swiss authorities for legal assistance, and they passed on payment information obtained from Proton. The affidavit says the Swiss authorities identified an individual as the source of the payment on January 25, 2024.
+
+Proton said that it gave nothing directly to the FBI and complied with a legally binding Swiss order. It added that credit card payments carry identifiers that let the issuing bank find the cardholder, and that it also accepts cash and cryptocurrency. heise online pointed out that what encryption protects is the content of communication.
+:::
+
+:::guess
+This was not a case of broken encryption. Among the information Proton held, the part encryption cannot hide (the source of the payment) went out through a legal process. For someone who needs to stay unidentified, how they pay and what they register as recovery contacts probably matter as much as which email service they choose.
+:::
+
 ## Business model
 
 Proton's revenue comes from subscriptions for individuals, families, and businesses. It shows no ads, and paying users cover the cost of the free plans.
+
+:::fact
+According to 404 Media (October 30, 2026), which cites six current employees and a recording, Proton's leadership had planned "re-interviews" for nearly the whole company, in which employees would explain how they use AI, and had intended to fire those not using it enough. On October 30, CEO Andy Yen cancelled the re-interviews. According to the same article, Yen told an all-hands meeting to "stop thinking always of how to be slower, and focus more on how to be faster" and asked staff to use AI more for writing code. The article added that the cancellation would probably not settle users' worries that security is losing priority.
+:::
 
 :::fact
 According to Proton's support site, Mail Plus costs €4.99 a month (€3.99 a month billed yearly), Proton Unlimited, which bundles every service, costs €12.99 a month (€9.99 a month billed yearly), the two-person Duo costs €19.99 a month (€14.99 a month billed yearly), Family for up to six people costs €29.99 a month (€23.99 a month billed yearly), and the top-tier Visionary costs €49.99 a month (€39.99 a month billed yearly). Proton VPN's free page states that the free service is supported by paying users. The February 2024 blog post says Proton earns almost all of its revenue by selling services to users profitably, has not raised prices in ten years, and has no venture capital investors, and that it has donated more than $2.7 million to like-minded organizations.

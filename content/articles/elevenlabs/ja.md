@@ -6,8 +6,11 @@ lead: "APIの料金表には「1,000文字あたり0.04ドル」「約100ミリ�
 category: ai-tool
 tags: [ai-voice, text-to-speech, api, voice-agents, creator-economy]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
+expires:
+  - date: "2026-12-31"
+    claim: "Kotoba Technologiesの買収は2026年第4四半期中に完了する見込みと書いている。完了したかを確かめる"
 serviceUrl: "https://elevenlabs.io/"
 # Affiliate link placeholder: the owner must sign up for the ElevenLabs affiliate program
 # (https://elevenlabs.io/affiliates, managed on PartnerStack) before enabling this block.
@@ -156,6 +159,9 @@ sources:
   - label: "ElevenLabs公式ヘルプ: データがAIモデルの改善に使われるか"
     url: "https://elevenlabs.io/docs/help-center/legal/is-my-data-used-to-improve-eleven-labs-ai-models"
     accessedAt: "2026-12-22"
+  - label: "THE BRIDGE: ElevenLabsがKotoba Technologiesを買収へ（2026-11-18）"
+    url: "https://thebridge.jp/2026/11/elevenlabs-to-acquire-kotoba-technologies"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Enterprise以外"
@@ -196,6 +202,12 @@ Wikipediaによれば、ElevenLabsは2022年に、元Googleのエンジニアだ
 :::
 
 ::scorecard
+
+:::fact
+日本では、会社ごと取り込む動きもあった。ElevenLabsは2026年11月16日（現地時間）、日本の音声AIの会社Kotoba Technologiesを買収すると発表した。THE BRIDGE（11月18日）によれば、Kotobaは2023年7月に小島熙之氏と笠井淳吾氏が創業し、日本語の読み上げ、文字起こし、同時通訳に使う音声の基盤モデル「Koto」を開発している。Salesforceの「Agentforce Voice」の日本語の会話も担う。
+
+金額は公表されていない。同じ記事は、全株式を1億ドル超で取得するという日経アジアの報道を紹介している。規制当局の承認などを経て、2026年の第4四半期中に完了する見込みとされた。
+:::
 
 ## UX分析
 

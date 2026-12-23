@@ -6,7 +6,7 @@ lead: "GitHubは、人が書いたコードを人が確かめる場所として�
 category: dev-tool
 tags: [developer-tools, github, open-source, ruby-on-rails, ai-agent, security]
 publishedAt: "2026-12-22"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 expires:
   - date: "2027-01-31"
@@ -110,6 +110,12 @@ sources:
   - label: "Wikipedia: GitHub（創業者と沿革）"
     url: "https://en.wikipedia.org/wiki/GitHub"
     accessedAt: "2026-12-22"
+  - label: "Zig公式ブログ: GitHubからCodebergへの移行（2025-11-26、英語）"
+    url: "https://ziglang.org/news/migrating-from-github-to-codeberg/"
+    accessedAt: "2026-12-23"
+  - label: "It's FOSS: GentooがCodebergでの受け付けを開始（2026-02-17、英語）"
+    url: "https://itsfoss.com/news/gentoo-github-switch-begins/"
+    accessedAt: "2026-12-23"
 ---
 
 ソフトウェアを作る人にとって、GitHubは道具というより場所に近い。コードを置き、直したい箇所を示し、ほかの人に見てもらい、自動の検査に通して、世に出す。そのすべてが1つの住所で済む。だから、そこが止まると、世界のあちこちで同時に手が止まる。2026年のGitHubは、その重さを何度も示した。しかも、荷物を運び込む側の顔ぶれが、人だけではなくなった。この記事では、数字、停止、引っ越し、侵入、料金の順に、場所が作り直されていく様子を追う。
@@ -223,6 +229,12 @@ Gitのデータは、とりわけ動かしにくい。書き込みのたびに�
 
 :::fact
 ターミナル「[Ghostty](/ja/articles/ghostty)」の作者Mitchell Hashimoto氏は4月28日、プロジェクトをGitHubから移すと発表した。障害で仕事が止まった日に印を付ける日記を続けたところ、「ほとんど毎日に×が付いた」という。移転先はこの時点では示さず、GitHubには読み取り専用の写しを残すとした。
+:::
+
+:::fact
+先に動いたのは、プログラミング言語のZigだ。2025年11月26日の公式ブログで、開発の場所を非営利の「Codeberg」へ移したと発表した。理由に挙げたのは、Actionsの不具合が放置されて自動テストが滞ることと、CopilotにIssueを書かせる機能の押し出しが、AIの利用を認めないZigの規約への違反を増やすことだ。GitHubのリポジトリは読み取り専用で残し、寄付もGitHub Sponsorsから別の窓口へ移すよう支援者に頼んでいる。
+
+Linuxディストリビューションの「Gentoo」も2026年2月16日、Codebergでプルリクエストを受け付け始めた。It's FOSSによれば、理由は「リポジトリにCopilotを使わせようとする試みが続いていること」だという。
 :::
 
 :::guess

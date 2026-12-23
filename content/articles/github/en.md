@@ -6,7 +6,7 @@ lead: "GitHub grew up as the place where people check code that other people wro
 category: dev-tool
 tags: [developer-tools, github, open-source, ruby-on-rails, ai-agent, security]
 publishedAt: "2026-12-22"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 expires:
   - date: "2027-01-31"
@@ -110,6 +110,12 @@ sources:
   - label: "Wikipedia: GitHub (founders and history)"
     url: "https://en.wikipedia.org/wiki/GitHub"
     accessedAt: "2026-12-22"
+  - label: "Zig: Migrating from GitHub to Codeberg (2025-11-26)"
+    url: "https://ziglang.org/news/migrating-from-github-to-codeberg/"
+    accessedAt: "2026-12-23"
+  - label: "It's FOSS: Gentoo takes the first step away from GitHub (2026-02-17)"
+    url: "https://itsfoss.com/news/gentoo-github-switch-begins/"
+    accessedAt: "2026-12-23"
 ---
 
 For people who make software, GitHub is closer to a place than a tool. You keep the code there, point at the lines that need changing, have others look, run the automated checks and ship. All of it happens at one address, so when that address goes quiet, work stops in many places at once. GitHub showed how much weight it carries several times in 2026. And the ones bringing in the load were no longer only people. This article follows the rebuilding in order: the numbers, the outages, the move, the break-in and the prices.
@@ -223,6 +229,12 @@ Some have decided to leave.
 
 :::fact
 Mitchell Hashimoto, the author of the terminal [Ghostty](/en/articles/ghostty), announced on April 28 that the project would move off GitHub. After keeping a journal and marking each day an outage got in the way of work, Hashimoto wrote that "Almost every day has an X." The post did not name the new home and said a read-only copy would stay on GitHub.
+:::
+
+:::fact
+The programming language Zig moved earlier. In an official post on November 26, 2025, it announced that development had moved to the nonprofit Codeberg. It gave two main reasons: neglected bugs in Actions that hold up its automated tests, and the push for features such as filing issues with Copilot, which it says leads to more violations of Zig's no-AI policy. The GitHub repository stays as read-only, and donors are asked to move from GitHub Sponsors to another platform.
+
+The Linux distribution Gentoo began accepting pull requests on Codeberg on February 16, 2026. According to It's FOSS, the reason was "mostly because of the continuous attempts to force Copilot usage for our repositories".
 :::
 
 :::guess
