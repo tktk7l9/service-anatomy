@@ -108,6 +108,9 @@ sources:
   - label: "Pryv: DiscordはデータをAIに使うか"
     url: "https://www.pryv.ai/guides/does-discord-use-your-data-for-ai"
     accessedAt: "2026-12-22"
+  - label: "Digital Citizen: DiscordのボットDouble Counterの情報流出（2026年10月、英語）"
+    url: "https://www.digitalcitizen.life/double-counter-discord-bot-breach-275000-emails/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "メッセージなどのデータ"
@@ -169,6 +172,12 @@ BleepingComputer（2026年10月28日）によれば、Discordはメンバー1,00
 
 :::fact
 リアルタイム基盤はElixirで、Elixir公式の導入事例に大規模採用が記録されている。メッセージ保存は公式ブログ（2023年3月）に詳しく、Cassandra 177ノードの運用が限界を迎え、ScyllaDB 72ノードへ移行。過去メッセージ取得のp99レイテンシは40〜125msから15msへ、書き込みは5〜70msから5msへ改善した。移行ツールはRustで書き直され、秒間320万件を処理して数兆件を9日間で移し切った。APIとDBの間にはRust製データサービスを挟み、ホットパーティションへのリクエストを合流させる。ハードウェアの大半はGoogle Cloud上で、Local SSDとPersistent Diskを組み合わせた「スーパーディスク」により、ピーク負荷時にもディスク操作の滞留が起きなくなったことも公式に解説されている。音声・映像はWebRTCベースだ。
+:::
+
+:::fact
+ボットは外の会社が動かしているので、守りの強さも会社ごとに違う。2026年10月4日、荒らしや別アカウントを見分けるボット「Double Counter」を運営するフランスのTellterが侵入された。Digital Citizenによれば、同社の報告では、約2,800万人分のDiscordのIDとユーザー名、約2,700万件のIPアドレスとおおまかな位置の記録、約100万件のメールアドレスが写し取られた。攻撃者はボットの権限も奪い、約50の大きなサーバーに自分のサーバーへの招待を投稿した。
+
+Discordは、自社のシステムは侵入されていないとしたうえで、調査のあいだ、このボットを新しく入れられないようにした。パスワードやカード番号は含まれていないという。
 :::
 
 :::guess

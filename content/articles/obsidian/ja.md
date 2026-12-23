@@ -6,7 +6,7 @@ lead: "ノートアプリの主流がクラウドへ向かった10年に、Obsid
 category: productivity
 tags: [markdown, local-first, electron, plugins, note-taking]
 publishedAt: "2026-07-16"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://obsidian.md/"
 vendor: "Obsidian"
@@ -69,6 +69,12 @@ sources:
   - label: "Is It Training on Me?: Obsidian（2026-12-13確認）"
     url: "https://isittrainingonme.com/app/obsidian/opt-out/"
     accessedAt: "2026-12-22"
+  - label: "GIGAZINE: Obsidianのプラグインの配布と審査の刷新（2026-05-13、英語版）"
+    url: "https://www.gigazine.net/gsc_news/en/20260513-obsidian-plugin-future"
+    accessedAt: "2026-12-23"
+  - label: "Obsidian公式ブログ: Cure53とTrail of BitsによるSyncの監査（2026-05-13）"
+    url: "https://obsidian.md/ja/blog/cure53-tob-sync-audits/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "手元のノートと、初期設定のSync"
@@ -128,6 +134,12 @@ ObsidianのUXは、一般的な「使いやすさ」の物差しでは測れな�
 
 :::fact
 2026年4月14日、Elastic Security Labsは、Obsidianのプラグインを悪用して遠隔操作のマルウェア「PhantomPulse」を送り込む手口を公表した。金融や暗号資産の関係者を狙ったもので、投資会社を装ってLinkedInで近づき、Telegramのグループに誘い、共有の保管庫（Vault）にログインさせる。相手がコミュニティプラグインの同期を自分で有効にすると、正規のプラグイン「Shell Commands」に仕込まれた命令が、保管庫を開いたときに動く。Elasticによれば、Obsidianの欠陥を突いたものではなく、本来の機能を悪用している。保管庫の同期だけでプラグインが勝手に入ることはなく、観測した1件の侵入は途中で止められた。公式ヘルプによれば、Obsidianは初期状態でコミュニティプラグインを動かさない制限モードになっていて、有効にしたプラグインはパソコンのファイルを読み、ネットワークに接続し、別のプログラムを入れることまでできる。
+:::
+
+:::fact
+この1か月後の2026年5月、Obsidianはプラグインの配り方を作り直した（GIGAZINE、2026-05-13、英語版）。2020年からの累計で4,000を超えるプラグインとテーマが作られ、ダウンロードは1億2,000万回を上回り、少人数の手作業の審査では追いつかなくなっていた。いまは提出のたびに、規約、コードの質、既知の脆弱性、マルウェアを自動で調べ、新しい版が出るたびにもやり直す。プラグインのページには安全性の採点が載る。通信やファイル、クリップボードを使うかどうかを示す表示も予定している。
+
+同期サービスのSyncは、外部の会社に2回調べてもらった結果を公開している（公式ブログ、2026-05-13）。2024年10月に終えたCure53の監査では、中程度が1件、低いものが4件。2025年12月に終えたTrail of Bitsの監査では11件が見つかった。直したものは監査会社が確かめ、残した3件は、何が残っているかを文書に書いている。
 :::
 
 :::guess

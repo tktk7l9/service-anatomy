@@ -6,7 +6,7 @@ lead: "Up to 12 friends. A notification arrives once an hour, and you have that 
 category: consumer-app
 tags: [video, social, closed-sns, bereal, gen-z]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://apps.apple.com/jp/app/setlog/id6587576438"
 vendor: "New Chat Inc."
@@ -46,6 +46,12 @@ sources:
   - label: "Keitai Watch: Developers of App Store Awards 2026 winners setlog and Darekare on designing the experience (2026-12-04, in Japanese)"
     url: "https://k-tai.watch.impress.co.jp/docs/news/2161649.html"
     accessedAt: "2026-12-22"
+  - label: "Business Insider Japan: Setlog and how young people connect (2026-12-03, in Japanese)"
+    url: "https://www.businessinsider.jp/article/2611-setlog-sns-youth-connection/"
+    accessedAt: "2026-12-23"
+  - label: "Zaikei Shimbun (PR TIMES): Z Venture Capital, investing in Setlog (2026-10-28, in Japanese and English)"
+    url: "https://www.zaikei.co.jp/releases/3686204/"
+    accessedAt: "2026-12-23"
 ---
 
 Around the time BeReal started exhausting Gen Z with the anxiety of "post within two minutes or get caught being late," a small app that first caught fire in Korea turned that exact fatigue into a product. setlog made a lighter social network by shooting fewer moments and removing the freedom to edit them.
@@ -55,7 +61,7 @@ Around the time BeReal started exhausting Gen Z with the anxiety of "post within
 setlog is a video social app for recording daily life within friend groups of up to 12 people. It's operated by New Chat Inc., and it spread after becoming a hit in Korea.
 
 :::fact
-According to a press release issued on September 9, 2026 by investor DG Daiwa Ventures, New Chat Inc. was founded in 2024, is headquartered in New York, and is led by CEO Devin Doty, who has experience at Tumblr and Snapchat. The company received seed funding from DG Daiwa Ventures (amount undisclosed). Impress Watch (June 2026) reported the company as based in New York and Seoul.
+According to a press release issued on September 9, 2026 by investor DG Daiwa Ventures, New Chat Inc. was founded in 2024, is headquartered in New York, and is led by CEO Devin Doty, who has experience at Tumblr and Snapchat. The company received seed funding from DG Daiwa Ventures (amount undisclosed). On October 28, 2026, Z Venture Capital, the investment arm of LY Corporation, announced that it had invested in the same seed round. Impress Watch (June 2026) reported the company as based in New York and Seoul.
 :::
 
 :::fact
@@ -68,6 +74,8 @@ As of December 21, 2026, the Japanese App Store page showed an average rating of
 
 :::fact
 On December 3, 2026, Apple named setlog a winner in the Cultural Impact category of the 2026 App Store Awards. According to Keitai Watch (December 4, 2026), it has about 10 million users and more than 2 billion videos posted a month, and it spread without marketing. CEO Devin Doty said the videos are all landscape so that they capture the atmosphere of a place rather than a single object, and that the aim is to reach a wider range of generations.
+
+In Japan, most users are students. Research firm Values estimates about 2.79 million monthly users in Japan in July 2026, roughly 70% of them students (Business Insider Japan, December 3, 2026).
 :::
 
 :::pull

@@ -6,7 +6,7 @@ lead: "In a decade when note-taking apps rushed to the cloud, Obsidian bet the o
 category: productivity
 tags: [markdown, local-first, electron, plugins, note-taking]
 publishedAt: "2026-07-16"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://obsidian.md/"
 vendor: "Obsidian"
@@ -69,6 +69,12 @@ sources:
   - label: "Is It Training on Me?: Obsidian (checked 2026-12-13)"
     url: "https://isittrainingonme.com/app/obsidian/opt-out/"
     accessedAt: "2026-12-22"
+  - label: "GIGAZINE: Obsidian overhauls plugin distribution and review (2026-05-13)"
+    url: "https://www.gigazine.net/gsc_news/en/20260513-obsidian-plugin-future"
+    accessedAt: "2026-12-23"
+  - label: "Obsidian blog: Sync audits by Cure53 and Trail of Bits (2026-05-13)"
+    url: "https://obsidian.md/ja/blog/cure53-tob-sync-audits/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Local notes, and Sync with its default encryption"
@@ -128,6 +134,12 @@ Storing data as plain Markdown files reads less like a technical choice than a b
 
 :::fact
 On April 14, 2026, Elastic Security Labs described a method that abuses Obsidian plugins to deliver remote-control malware it calls PhantomPulse. The targets were people in finance and cryptocurrency. The attackers posed as an investment firm, made contact on LinkedIn, moved the conversation to a Telegram group and had the target log in to a shared vault. If the target then turned on syncing of community plugins, commands planted in the legitimate Shell Commands plugin ran when the vault was opened. According to Elastic, the attack does not exploit a flaw in Obsidian but abuses features as intended. Syncing a vault cannot by itself install a plugin, and the one intrusion Elastic observed was stopped partway. According to the official help, Obsidian starts in Restricted Mode, which does not run community plugins, and a plugin that has been turned on can read files on the computer, connect to the internet and even install other programs.
+:::
+
+:::fact
+A month later, in May 2026, Obsidian rebuilt how plugins are distributed (GIGAZINE, May 13, 2026). Since 2020 the community had made more than 4,000 plugins and themes with over 120 million downloads, and manual review by a small team could no longer keep up. Every submission, and every new version, now goes through automated checks for policy, code quality, known vulnerabilities and malware, and each plugin page shows a safety scorecard. A label showing whether a plugin uses the network, files or the clipboard is planned.
+
+The company has also published two outside audits of its Sync service (official blog, May 13, 2026). Cure53's audit, finished in October 2024, found one medium and four low-severity issues. Trail of Bits' audit, finished in December 2025, found 11. The auditors verified the fixes, and three remaining issues are documented, with what is left explained.
 :::
 
 :::guess
