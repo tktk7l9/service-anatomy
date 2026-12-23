@@ -85,7 +85,19 @@ sources:
   - label: "Nikkei: Tsutsumi on starting music in the year to August 2026 (2025, in Japanese)"
     url: "https://www.nikkei.com/article/DGXZQOUC216360R21C25A0000000/"
     accessedAt: "2026-12-23"
-  - label: "Wikipedia: U-Next (history, the HBO deal and pack prices)"
+  - label: "U-NEXT Help: the end of the HBO Max brand (2026-09-02, in Japanese)"
+    url: "https://help.unext.jp/info-video/detail/info060c"
+    accessedAt: "2026-12-23"
+  - label: "Branc: HBO Max moves to Hulu and Prime Video from October 1 (2026-09-07, in Japanese)"
+    url: "https://branc.jp/article/2026/09/07/3077.html"
+    accessedAt: "2026-12-23"
+  - label: "BANGER!!!: price of the soccer pack (as of 2026-10-25, in Japanese)"
+    url: "https://www.banger.jp/news/190066/"
+    accessedAt: "2026-12-23"
+  - label: "Showcase Plus: paying for the soccer pack with points, and no pro-rating (in Japanese)"
+    url: "https://www.showcase-tv.com/entertainment/unext-soccer-pack/"
+    accessedAt: "2026-12-23"
+  - label: "Wikipedia: U-Next (history)"
     url: "https://en.wikipedia.org/wiki/U-Next"
     accessedAt: "2026-12-23"
   - label: "U-NEXT job posting: server-side engineer, core systems (in Japanese)"
@@ -116,7 +128,13 @@ It began in 2007 as GyaO NEXT and took its present name in 2009. In 2023 it abso
 There are 440,000 videos, of which 390,000 are included in the plan and 50,000 are rentals paid for with points or money (U-NEXT, January 6, 2026). Each episode of a drama counts as one video. Counted by title, the main genres such as films, drama and anime come to more than 48,000.
 :::
 
-For foreign titles, it is the exclusive home in Japan of drama from HBO and Max. In August 2026 it also signed a partnership with NBCUniversal of the United States.
+Its foreign titles changed a great deal in autumn 2026. "HBO Max", which it had long carried exclusively in Japan, ended there on September 30. In its place, it had signed a partnership with NBCUniversal of the United States in August.
+
+:::fact
+U-NEXT stopped offering titles under the HBO Max brand on September 30, 2026. The last day can differ by title and is shown on each title's page. It says Warner Bros. films and others continue (U-NEXT notice, September 2, 2026). Since October 1 they can be watched on Hulu at no extra charge, or on Prime Video with an add-on from ¥1,000 a month (Branc, September 7, 2026).
+:::
+
+**If HBO drama is what you want, U-NEXT is no longer the place**. Some older guides still call it the exclusive home.
 
 :::fact
 Under the deal, "Universal+" titles have been arriving in stages since October 2026, exclusively in Japan. From spring 2027, films that have only recently left theaters are due to join them. The two companies also plan benefits for members at the Universal Studios Japan theme park (K-tai Watch, August 31, 2026).
@@ -149,7 +167,7 @@ The 1,200 points a month mean different things to people who use them all and pe
 | You use all the points every month | ¥1,200 of the ¥2,189 becomes new films or books, so the included video costs ¥989 |
 | You do not use the points | ¥2,189 for the included video and magazines |
 | Four family members share it | About ¥547 each, and the points can be shared |
-| You also watch soccer | The soccer pack was ¥2,600 a month when it launched |
+| You also watch soccer | The soccer pack is ¥2,600 a month. With 1,200 points put toward it, ¥3,589 in all |
 
 :::fact
 Points expire. The monthly 1,200 last 90 days, the 500 you receive when you first join last 30 days, and points you buy last 180 days. They cannot be used to pay the monthly fee (Money Upload's summary of the official help).
@@ -203,7 +221,7 @@ Facing cheaper rivals, U-NEXT has added more to the plan rather than cutting the
 TBS Holdings became a shareholder with about 20% in 2023. In 2026 the group made an anime studio a subsidiary, moving from buying titles into making them.
 
 :::guess
-The wider the catalog, the higher the cost. A service with members only in Japan is at a disadvantage when it bids for the same titles as a company with members around the world. That is presumably why U-NEXT signs exclusive deals for whole catalogs, as with HBO and NBCUniversal: it is more predictable than competing title by title. It also means that when a contract ends, many titles would go at once.
+The wider the catalog, the higher the cost. A service with members only in Japan is at a disadvantage when it bids for the same titles as a company with members around the world. That is presumably why U-NEXT signs exclusive deals for whole catalogs, as with NBCUniversal: it is more predictable than competing title by title. The price is that when a contract ends, many titles leave at once. With HBO Max, that is what happened.
 :::
 
 ## Conclusion
