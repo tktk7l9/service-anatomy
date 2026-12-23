@@ -6,7 +6,7 @@ lead: "1Password's security white paper spells out a worst case: a malicious dat
 category: saas
 tags: [password-manager, security, developer-tools, rust, end-to-end-encryption]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://1password.com/"
 # Affiliate link placeholder: the owner must join the 1Password affiliate program before enabling
@@ -150,6 +150,9 @@ sources:
   - label: "Is It Training on Me?: 1Password (checked 2026-12-13)"
     url: "https://isittrainingonme.com/app/1password/"
     accessedAt: "2026-12-22"
+  - label: "MacRumors: 1Password getting more expensive starting in March (2026-02-24)"
+    url: "https://www.macrumors.com/2026/02/24/1password-march-price-increase/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Vault contents"
@@ -240,7 +243,7 @@ No official document states the server-side language, however. Since an official
 1Password's revenue comes from subscriptions for individuals and families and seat-based subscriptions for businesses. More than three quarters of revenue comes from businesses.
 
 :::fact
-According to the official pricing pages, Individual costs $3.99 a month and Families (up to five people) $5.99 a month, both billed annually. New customers who subscribe annually and directly through 1Password.com pay $2.99 and $4.49 respectively for the first year. For businesses, the Teams Starter Pack for up to 10 people costs $24.95 a month, and Business costs $8.99 per user per month, including SSO integrations and Watchtower (alerts for leaked or weak passwords).
+According to the official pricing pages, Individual costs $3.99 a month and Families (up to five people) $5.99 a month, both billed annually. Both rose by a dollar, from $2.99 and $4.99, on March 27, 2026 (MacRumors, February 24, 2026). New customers who subscribe annually and directly through 1Password.com pay $2.99 and $4.49 respectively for the first year. For businesses, the Teams Starter Pack for up to 10 people costs $24.95 a month, and Business costs $8.99 per user per month, including SSO integrations and Watchtower (alerts for leaked or weak passwords).
 
 Business gives every user a free Families plan for personal use. Enterprise is quoted individually. Individual, Families, the Teams Starter Pack, and Business each have a 14-day free trial, and the business pricing page says it is trusted by "200,000 businesses". For comparison, the open-source [Bitwarden](/en/articles/bitwarden) syncs across unlimited devices on its free plan; its pricing page lists Premium at $19.80 a year and the Teams business plan at $4 per user per month.
 
