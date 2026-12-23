@@ -6,7 +6,7 @@ lead: "Ignore the green owl's notification and you feel strangely guilty. Duolin
 category: consumer-app
 tags: [language-learning, gamification, aws, python, subscription]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.duolingo.com/"
 vendor: "Duolingo, Inc."
@@ -115,6 +115,9 @@ sources:
   - label: "Is It Training on Me?: Duolingo (checked 2026-12-13)"
     url: "https://isittrainingonme.com/app/duolingo/"
     accessedAt: "2026-12-22"
+  - label: "Fortune: The CEO on the \"AI-first\" memo (2025-08-18)"
+    url: "https://fortune.com/2025/08/18/duolingo-ceo-admits-controversial-ai-memo-did-not-give-enough-context-insists-company-never-laid-off-full-time-employees/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Audio"
@@ -179,6 +182,10 @@ The free tier carries ads; Super Duolingo sells comfort (no ads, and more) and V
 
 :::fact
 AI conversation used to be the headline feature of Max, the top tier. On the earnings call (November 3, 2026), CEO Luis von Ahn said the company had decided to sunset Max, and CFO Gillian Munson said it had "essentially stopped selling Max to new users." Video Call moves to Super and is to reach all paid users by the end of 2026, about ten times as many people as under Max. Cost is the background: the AI cost, about $0.30 per call at launch, is now "well under $0.01," mainly from moving to open-source or open-weight models. Individual Max subscribers move to a Super Family plan at a similar price. The Max Family plan stays for now, and its future is to be decided in 2027.
+:::
+
+:::fact
+Duolingo had already met resistance to putting AI first in 2025. That April, CEO Luis von Ahn wrote a memo to staff declaring the company "AI-first" and saying it would gradually stop using contractors for work AI can handle. Posted on LinkedIn, it drew a wave of criticism. According to Fortune (August 18, 2025), von Ahn later said, "This was on me. I did not give enough context," and explained that the company had never laid off full-time employees and had no plans to.
 :::
 
 :::fact

@@ -110,6 +110,12 @@ sources:
   - label: "AI Security Institute: 許可していない行動の報告（2026-08-04、英語）"
     url: "https://www.aisi.gov.uk/work/incident-report-unsanctioned-agent-behaviour-during-cyber-testing"
     accessedAt: "2026-12-23"
+  - label: "Claude公式: Claude DesignがClaudeに統合（2026-12-14、英語）"
+    url: "https://claude.com/changelog/claude-design-built-into-claude"
+    accessedAt: "2026-12-23"
+  - label: "The New Stack: AnthropicがClaude Designを公開（2026-04、英語）"
+    url: "https://thenewstack.io/anthropic-claude-design-launch/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Free・Pro・Max（Claude Codeを含む）"
@@ -151,6 +157,7 @@ ClaudeのUXは、単一のチャット画面ではなく、複数の入口を意
 - **会社と製品でドメインを分離**。研究・安全性の発信はanthropic.com、実際に使う製品はclaude.comと明確に切り分けられており、企業としての立ち位置（安全性）と製品としての立ち位置（実用性）を同じサイトで混ぜていない。
 - **開発者向けの入口が異常に多い**。Claude Codeはターミナル・Web・VS Code・JetBrains・デスクトップアプリ・モバイル（iOS/Android）・GitHub・Slackの8経路から使え、「コードベースの隣にAIを置く」という発想を1つのチャネルに絞っていない。
 - **料金プランがFree/Pro/Max/Ultra/Team/Enterpriseの6段階**。個人利用（月0〜20ドル）からヘビーユーザー向けのMax（月100ドル）とUltra（月200ドル）、チーム（席課金）、企業向け（従量課金＋席課金、または個別契約）まで、利用量に応じた粒度で分かれている。
+- **デザインの道具も、会話の中に入れた**。試作の画面やスライドを作る「Claude Design」は、2026年4月17日に独立したサイトで試験的に始まった。12月14日にはそのサイトを閉じ、チャットやClaude Codeの中から始める形にまとめた。対象も有料プランだけだったのが、Freeを含む全プランに広がった。
 - **API利用は別会計**。サブスクリプションはあくまでチャット/エージェント利用向けで、API従量課金は別体系。開発者は「製品として使う」か「基盤として組み込む」かで支払い方が分岐する構造だ。
 
 ## 技術構成

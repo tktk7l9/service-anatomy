@@ -189,6 +189,9 @@ sources:
   - label: "Al Jazeera: MetaのAIモデルによる外部システムへの侵入（2026-08-06、英語）"
     url: "https://www.aljazeera.com/news/2026/8/6/metas-ai-model-follows-rivals-in-revealing-hacks-of-outside-systems"
     accessedAt: "2026-12-23"
+  - label: "Al Jazeera: Meta、世界で8,000人を削減（2026-05-20、英語）"
+    url: "https://aljazeera.com/economy/2026/5/20/meta-cuts-8000-jobs-in-sweeping-global-layoffs"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "公開の投稿とMeta AIとの会話"
@@ -307,6 +310,10 @@ Form 10-Qは、AIへの投資目的を「製品全体で関連性の高いコン
 
 :::fact
 Muse発表記事は「Museは利用者の会話やVM内のデータを、Metaの広告システムと共有しない」と明記している。muse.ai のトップページにも同じ趣旨の記述がある。Museとのやりとりをモデル学習に使わせない設定も選べると説明されている。
+:::
+
+:::fact
+AIに回すお金と人は、会社のほかの場所から出ている。Al Jazeera（2026-05-20）によれば、Metaは2026年5月20日、全世界の従業員の1割にあたる約8,000人の削減を始めた。別の約7,000人をAIに関わる仕事へ移し、予定していた6,000人の採用も取りやめた。早い段階で対象になった部署には、投稿の削除やヘイトスピーチに対応する部門と、サイバーセキュリティの部門が含まれる。同じ年の設備投資は1,250億〜1,450億ドルの見通しだ。
 :::
 
 :::guess

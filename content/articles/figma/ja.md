@@ -6,7 +6,7 @@ lead: "ブラウザはゲームエンジンを動かす場所ではない、と�
 category: productivity
 tags: [design-tool, webassembly, collaboration, rust, ipo]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.figma.com/"
 vendor: "Figma, Inc."
@@ -83,6 +83,9 @@ sources:
   - label: "Bloomberg Law: FigmaのAI学習をめぐる訴えは仲裁へ（2026-05-11）"
     url: "https://news.bloomberglaw.com/litigation/startup-founder-must-arbitrate-ai-training-claims-against-figma"
     accessedAt: "2026-12-22"
+  - label: "The New Stack: AnthropicがClaude Designを公開（2026-04、英語）"
+    url: "https://thenewstack.io/anthropic-claude-design-launch/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Starter・Professional"
@@ -145,6 +148,10 @@ Figmaの収益はシート課金のSaaSだが、その経営史はM&A劇その�
 
 :::fact
 席の料金の上に、AIの利用量という二つ目の軸が乗り始めた。ヘルプセンターによれば、Professionalプランには1か月あたり、フルシートに3,000、ほかのシートに500のAIクレジットが付く。BigGo Financeがまとめた第3四半期の決算説明会によれば、年1万ドルを超える顧客でクレジットを週ごとに使う人は、7月の初めから10月末までに50%近く増えた。10月6日に正式版になったFigma Agentの前後で、エージェントのクレジット消費は2.5倍になり、外部のAIツールからデザインを読み書きするMCPサーバーは、週およそ100万の利用があって消費全体の5%を占める。非GAAPの粗利益率は85%から82%へ下がり、会社は、正式版の前に推論の費用を自社で負担した結果だと説明した。12月には、教育プランのクレジットが3,000から500に減ったという利用者の投稿がフォーラムに出て、サポートは、教育プランの枠は地域によって違うことがあると答えている。
+:::
+
+:::fact
+2026年4月には、AIの会社がすぐ隣に店を出した。The New Stackによれば、Anthropicは4月17日、言葉の指示から画面の試作やスライドを作る「Claude Design」を公開した。同じ週に、同社の製品の責任者だったMike Krieger氏はFigmaの取締役を退いている。公開のあと、すでに1年で半分近くまで下がっていたFigmaの株価は、さらに5%ほど下げた。
 :::
 
 訂正（2026年11月3日）。初版では上場日を2025年8月1日と書いていたが、誤りだった。Figmaの発表によれば取引の開始は7月31日で、8月1日は払い込みの完了の予定日だった。

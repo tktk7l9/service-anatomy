@@ -6,7 +6,7 @@ lead: "On Slack's Free plan, past conversations you can no longer see are not go
 category: saas
 tags: [business-chat, collaboration, b2b, salesforce, ai-agent, api-platform, hack, vitess]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-11-02"
 expires:
   - date: "2027-01-31"
@@ -181,6 +181,9 @@ sources:
   - label: "Slack: How Slack protects your data when using machine learning and AI (2025-04-07)"
     url: "https://slack.com/intl/en-gb/blog/news/how-slack-protects-your-data-when-using-machine-learning-and-ai"
     accessedAt: "2026-12-22"
+  - label: "Slack developer documentation: API terms and rate limit changes (2025-05-29)"
+    url: "https://docs.slack.dev/ja-jp/2025-05-terms-rate-limit-update-and-faq"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Generative AI (summaries, answers)"
@@ -260,6 +263,10 @@ According to the August 2023 post, Slack's core compute sits in multiple Availab
 
 :::fact
 According to the AI platform post (2026-05-28), Slack started on AWS SageMaker in early 2023 and ran Anthropic's models in an escrow VPC, a setup in which the model provider cannot reach customer data and Slack cannot reach the model weights. GPU scarcity and the burden of idle capacity were heavy, and new models increasingly reached Bedrock first, so Slack moved to Amazon Bedrock in mid-2024 and shifted work such as nightly recaps to on-demand capacity. In early 2026 it added Google Cloud's Vertex AI, choosing models per feature and building a path that automatically switches to another model or provider when degradation is detected. Slack reports about a 10% improvement in quality metrics for complex reasoning tasks and about a 67% reduction in latency for lightweight workloads. The Help Center explains that data is not used to train LLMs and that Slack uses Retrieval Augmented Generation (RAG), passing only what each inference needs.
+:::
+
+:::fact
+The way conversation records leave Slack narrowed in 2025. According to its developer documentation, since May 29, 2025 commercial apps that are not listed in the Slack Marketplace may call the APIs that read channel history only once a minute and get at most 15 messages each time; before that, the maximum was 1,000. Marketplace apps and custom apps that a company builds for itself are not affected, and internal apps keep roughly 50 requests a minute with up to 1,000 messages each. Slack says the aim is to stop unreviewed apps from pulling out large volumes of sensitive conversations.
 :::
 
 :::guess

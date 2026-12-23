@@ -6,7 +6,7 @@ lead: "緑のフクロウの通知を無視すると、なぜか罪悪感が湧�
 category: consumer-app
 tags: [language-learning, gamification, aws, python, subscription]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.duolingo.com/"
 vendor: "Duolingo, Inc."
@@ -115,6 +115,9 @@ sources:
   - label: "Is It Training on Me?: Duolingo（2026-12-13確認）"
     url: "https://isittrainingonme.com/app/duolingo/"
     accessedAt: "2026-12-22"
+  - label: "Fortune: 「AIファースト」の文章についてのCEOの説明（2025-08-18、英語）"
+    url: "https://fortune.com/2025/08/18/duolingo-ceo-admits-controversial-ai-memo-did-not-give-enough-context-insists-company-never-laid-off-full-time-employees/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "話した音声"
@@ -179,6 +182,10 @@ Duolingoの収益は「無料ユーザーを広告とバイラルの燃料にし
 
 :::fact
 AIの会話は、もとは最上位のMaxの目玉だった。決算説明会（2026年11月3日）でCEOのLuis von Ahn氏はMaxを終えることにしたと述べ、CFOのGillian Munson氏は新しい利用者への販売を実質的にやめたと説明した。Video CallはSuperに移し、2026年の終わりまでに有料会員の全員へ広げる。届く人数はMaxのときの約10倍になる。背景は費用で、始めたころ1回およそ0.30ドルだったAIの費用が、主にオープンソースやオープンウェイトのモデルへ移したことで0.01ドルを大きく下回ったという。個人でMaxを契約していた人は、近い料金のSuperのファミリープランへ移る。Maxのファミリープランは当面残り、扱いは2027年に決めるとされる。
+:::
+
+:::fact
+AIを前に出すことへの反発は、2025年にすでに経験していた。CEOのLuis von Ahn氏は同年4月、社内に宛てた文章で「AIファースト」を掲げ、AIでできる仕事は外部の契約者に頼むのを少しずつやめると書いた。LinkedInに公開されると批判が集まった。Fortune（2025年8月18日）によれば、von Ahn氏は後に「私の責任だ。十分な説明をしなかった」と述べ、正社員をレイオフしたことは一度もなく、その予定もないと説明している。
 :::
 
 :::fact

@@ -6,7 +6,7 @@ lead: "A page, a bullet point, a database row — inside Notion they are all the
 category: productivity
 tags: [note-taking, collaboration, block-editor, postgres, saas]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.notion.com/"
 vendor: "Notion Labs"
@@ -108,6 +108,9 @@ sources:
   - label: "Fast Company: Notion’s AI pivot is alienating the users who made it popular (2026-12-07)"
     url: "https://fastcompany.com/91654035/notions-ai-pivot-is-alienating-the-users-who-made-it-popular"
     accessedAt: "2026-12-22"
+  - label: "9to5Mac: Notion shutting down its AI-powered email client (2026-06-25)"
+    url: "https://9to5mac.com/2026/06/25/notion-shutting-down-its-ai-powered-email-client-including-mac-and-ios-apps/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "All plans"
@@ -125,6 +128,10 @@ Notion is a collaboration tool that bills itself as the all-in-one workspace. In
 
 :::fact
 Per the official blog, Notion reached 100 million users in 2024. Forbes (April 2024) reported it as a company valued at $10 billion. The data scale is documented first-hand too — the official engineering blog discloses that block rows in Postgres grew from more than 20 billion in early 2021 to over 200 billion by 2024, hundreds of terabytes even compressed.
+:::
+
+:::fact
+Notion also folds up products it has branched into. According to 9to5Mac (June 25, 2026), Notion Mail, the email app launched in April 2025, was set to shut down on September 22, 2026. Drafts and scheduled messages that were not exported were to be deleted that day, while the emails themselves stay in Gmail. The reason Notion gave is that "more than half of Notion Mail users manage emails without ever opening their inbox," so it is putting its effort into agents that handle the inbox rather than the inbox itself.
 :::
 
 :::fact

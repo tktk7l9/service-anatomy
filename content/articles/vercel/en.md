@@ -86,6 +86,9 @@ sources:
   - label: "Vercel documentation: Flat Rate CDN (updated 2026-12-16)"
     url: "https://vercel.com/docs/pricing/flat-rate-cdn"
     accessedAt: "2026-12-22"
+  - label: "Vercel: React2Shell security bulletin (updated 2025-12-11)"
+    url: "https://vercel.com/kb/bulletin/react2shell"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Hobby, Pro trials"
@@ -136,6 +139,10 @@ Vercel's infrastructure consists of 126 PoPs and 19 compute regions (official do
 
 :::guess
 Fluid compute reads as a response to AI workloads breaking the serverless billing model. A function awaiting an LLM response spends most of its life billed for doing nothing; an execution model that serves other requests during the wait looks like a precondition for calling yourself an AI cloud. Keeping AWS underneath while building only the layers that define the experience — CDN, execution model, build — is one more answer to the question our Canva and Netflix dissections kept raising: at what abstraction do you build, and what do you buy? Vercel's split is consistent: build everything the developer touches, rent everything they don't.
+:::
+
+:::fact
+Vercel has also had to close a hole in its own framework at its own front door. "React2Shell" (CVE-2025-55182, and CVE-2025-66478 for Next.js), made public in December 2025, is a critical flaw in React Server Components that lets a crafted request run arbitrary code on the server. According to the official bulletin, Next.js 15.0.0 through 16.0.6 was affected, and exploit code was public on December 4. Vercel deployed firewall rules before the disclosure, blocked new deployments of vulnerable versions, and offered up to $50,000 for reports of ways around its protections. It also said that the rules alone could not guarantee full protection, and asked customers to upgrade and rotate their secrets.
 :::
 
 ## The unauthorized access of April 2026

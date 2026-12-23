@@ -6,7 +6,7 @@ lead: "ページも、箇条書きも、データベースの行も、Notionの�
 category: productivity
 tags: [note-taking, collaboration, block-editor, postgres, saas]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.notion.com/"
 vendor: "Notion Labs"
@@ -108,6 +108,9 @@ sources:
   - label: "Fast Company: Notion’s AI pivot is alienating the users who made it popular（2026-12-07）"
     url: "https://fastcompany.com/91654035/notions-ai-pivot-is-alienating-the-users-who-made-it-popular"
     accessedAt: "2026-12-22"
+  - label: "9to5Mac: NotionがメールアプリのNotion Mailを終了へ（2026-06-25、英語）"
+    url: "https://9to5mac.com/2026/06/25/notion-shutting-down-its-ai-powered-email-client-including-mac-and-ios-apps/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "すべてのプラン"
@@ -125,6 +128,10 @@ Notionは「オールインワン・ワークスペース」を掲げるコラ�
 
 :::fact
 公式ブログによれば、Notionは2024年にユーザー1億人に到達した。Forbes（2024年4月）は評価額100億ドルの企業として報じている。データ規模の一次情報もある——公式エンジニアリングブログは、Postgres上のブロック行が2021年初頭の200億から2024年には2,000億超・数百TB（圧縮後）に達したと明かしている。
+:::
+
+:::fact
+広げた製品をたたむこともある。9to5Mac（2026-06-25）によれば、2025年4月に始めたメールアプリのNotion Mailは、2026年9月22日で終わると発表された。書き出さなかった下書きや送信予約はこの日に消え、メールそのものはGmailに残る。Notionが挙げた理由は「利用者の半数以上が、受信箱を開かずにメールを処理している」ことで、受信箱の画面ではなく、代わりに処理するエージェントに力を入れるとしている。
 :::
 
 :::fact

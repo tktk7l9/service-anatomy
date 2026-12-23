@@ -6,7 +6,7 @@ lead: "DeepSeek's API price list shows six prices for a single model: cache hit 
 category: ai-tool
 tags: [ai-assistant, llm, api, open-weights, coding-agent]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://www.deepseek.com/"
 vendor: "Hangzhou DeepSeek Artificial Intelligence Co., Ltd."
@@ -154,6 +154,9 @@ sources:
   - label: "TechCrunch: State AGs say they do not need new laws to rein in frontier AI (2026-12-16)"
     url: "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
     accessedAt: "2026-12-22"
+  - label: "Dawn (Reuters): DeepSeek sparks AI sell-off, Nvidia loses about $593bn of value (2025-01-28)"
+    url: "https://www.dawn.com/news/1888233"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Chat"
@@ -170,6 +173,10 @@ DeepSeek (深度求索) is an AI lab registered in Hangzhou, China. It develops 
 
 :::fact
 The footer of the Chinese-language site names the operator as 杭州深度求索人工智能基础技术研究有限公司. The privacy policy (we were served the Japanese-language version) says the service is provided and controlled by Hangzhou DeepSeek Artificial Intelligence Co., Ltd., with a registered address in China. There are two current model lines: DeepSeek-V4.1-Flash, released on 10 September 2026 (API name deepseek-flash), and DeepSeek-V4-Pro, which reached general availability on 13 August 2026 (deepseek-v4-pro). According to the official docs, both have a context length of one million tokens and a maximum output of 384K tokens. The weights are published on Hugging Face, where the model cards list the licence as MIT. According to official news on 14 December 2026, Flash moved to an updated DeepSeek-V4.1-Flash-1214. DeepSeek says it improves long-horizon computer use (reading the screen and operating a computer in the background) and parallel tool calls, and that API prices are unchanged. The weights are published on Hugging Face and ModelScope.
+:::
+
+:::fact
+The name became known worldwide in January 2025. According to a Reuters report carried by Dawn (January 28, 2025), the reasoning model DeepSeek-R1, released that month, pushed the company's AI assistant past ChatGPT in downloads on Apple's App Store. On January 27 Nvidia's shares fell by just under 17% and about $592.7 billion of its market value disappeared, the largest one-day loss ever for a US stock. The company's paper had put the computing cost of training its previous model, V3, at less than $6 million, and DeepSeek said R1 was 20 to 50 times cheaper to use than OpenAI's o1.
 :::
 
 :::fact

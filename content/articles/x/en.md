@@ -6,7 +6,7 @@ lead: "Publish your entire recommendation algorithm on GitHub — no other socia
 category: media
 tags: [social-media, ai, open-source, moderation, x-corp]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://x.com/"
 vendor: "X Corp. (Space Exploration Technologies Corp.)"
@@ -104,6 +104,9 @@ sources:
   - label: "MacRumors: X Training Grok AI On Tweets Without Notifying Users (2024-07-26)"
     url: "https://www.macrumors.com/2024/07/26/x-grok-ai-tweets-auto-opt-in/"
     accessedAt: "2026-12-22"
+  - label: "TechSpot: X Money now open to all US users (December 2026)"
+    url: "https://techspot.com/news/115018-elon-musk-x-money-now-open-all-us.html"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Public posts and chats with Grok"
@@ -175,6 +178,10 @@ X's revenue is being restructured around three pillars: advertising, subscriptio
 
 :::fact
 According to SpaceX's Form S-1, X Corp. entered into a $6.705 billion term loan, a $500 million revolving facility and two $3 billion bridge facilities in 2022, for roughly $13.2 billion of acquisition-era borrowing capacity. The Form 10-Q for the quarter ended June 2026 states that X's term loans were repaid with a SpaceX bridge loan. Advertising revenue was $2.323 billion in 2023, $1.728 billion in 2024 and $1.844 billion in 2025, and $367 million in the April–June 2026 quarter (versus $426 million a year earlier); the company attributes the decline to its transition to a new advertising platform. For the third quarter (July–September), reported on October 20, 2026, advertising revenue in the Super Intelligence segment was $538 million, about 47% more than the previous quarter (per a results summary by Stock Titan); the segment as a whole had revenue of $7.56 billion and operating income of $431 million. X and Grok subscription revenue grew by $365 million in 2025 from the prior year. X's standalone profit and loss is not reported separately.
+:::
+
+:::fact
+X has also taken on holding and sending money. According to TechSpot, X Money, a payments and savings service, is now open to every user aged 18 or over in the 50 US states and Washington, D.C.; at first it was limited to paying subscribers. Balances earn 4% a year, or 6% on the first $150,000 for subscribers. Deposits are held at Cross River Bank and insured up to $250,000, and a Visa debit card is included. It is not available in Japan.
 :::
 
 :::guess

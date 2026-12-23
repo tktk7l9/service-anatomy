@@ -6,7 +6,7 @@ lead: "Stripeの製品を画面で見たことがある人は少ない。開発�
 category: saas
 tags: [payments, fintech, api, ruby, developer-experience, merchant-of-record, sales-tax, ai-agent]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-11-03"
 serviceUrl: "https://stripe.com/"
 expires:
@@ -181,6 +181,9 @@ sources:
   - label: "Settlement Insight: Stripe Data Breach — 659 Merchant Keys Leaked（2026-10）"
     url: "https://settlementinsight.com/stripe-data-breach-lawsuit"
     accessedAt: "2026-12-22"
+  - label: "Axios: StripeとAdvent、PayPalの買収を断念（2026-08-28、英語）"
+    url: "https://www.axios.com/2026/08/28/stripe-advent-end-paypal-pursuit"
+    accessedAt: "2026-12-23"
 ---
 
 Stripeはオンライン決済のインフラを提供する。2010年にアイルランド出身のPatrick・John Collison兄弟が米国で創業し、「インターネットのGDPを増やす」をミッションに掲げる。エンドユーザーがStripeの画面を見ることはほとんどない。ECサイトやSaaSの決済ボタンの裏側で、APIとして動くのがこの会社の製品だ。その製品の範囲が、2026年に大きく広がった。決済の部品を売る会社が、税とチャージバックと購入者の問い合わせを丸ごと引き受ける「売り手」にもなり、従量課金の計測、AIモデルへの振り分け、中小企業向けの融資まで買い足している。
@@ -197,6 +200,10 @@ Stripeはオンライン決済のインフラを提供する。2010年にアイ�
 
 :::fact
 2026年に入ってからの公式ニュースルームの発表は、ほぼすべてが「AIの経済インフラ」という言葉でまとめられている。1月14日に従量課金の計測・請求の会社Metronomeの買収を完了し、CEOのPatrick Collison氏は「メータリングと請求は、まさに『製品』と『ビジネス』の境界面だ」と書き、MetronomeがOpenAI、Anthropic、NVIDIAの課金を支えていると紹介した。4月29日の年次カンファレンスSessionsでは288の製品・機能を発表し、AIアプリの中で商品を売るAgentic Commerce Suite（2025年12月11日の発表では、複数のAIエージェントでの販売を1つの連携で扱う低コードの仕組み）のGoogle対応（AI ModeとGeminiアプリ）、2億5,000万人超の利用者がいるウォレットLinkをエージェントが使えるようにする機能、トークン単位で代金を受け取る「ストリーミング決済」、15通貨を持てる法人口座としてのStripe Treasuryの拡張、開発者やエージェントが外部サービスの契約と組み込みをまとめて行えるStripe Projectsの一般提供を並べた。8月19日には、400超のモデルを80超の提供元へ振り分けるAIモデルのゲートウェイOpenRouterの買収に、9月30日にはプラットフォーム向けに中小企業への融資を提供するParafinの買収に合意したと発表している。Parafinの発表によれば、Stripe上で事業をするプラットフォームは18,000を超え、2026年4〜6月にStripeで新しく立ち上がった事業者は前年同期比86%増だった。Parafinの買収は「今後数か月のうちに」完了する見込みとされている。
+:::
+
+:::fact
+実らなかった買収もある。Axios（2026-08-28）によれば、Stripeは投資会社Advent Internationalと組み、約530億ドル（1株60.50ドル）でのPayPalの買収を目指していたが、断念した。理由は公表されていない。撤退が伝わった日のPayPalの終値は61.47ドルで、提案の価格を上回っていた。
 :::
 
 :::pull

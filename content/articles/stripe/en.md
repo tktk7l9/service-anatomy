@@ -6,7 +6,7 @@ lead: "Few people have ever seen Stripe's product on a screen. Developers call a
 category: saas
 tags: [payments, fintech, api, ruby, developer-experience, merchant-of-record, sales-tax, ai-agent]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-11-03"
 serviceUrl: "https://stripe.com/"
 expires:
@@ -181,6 +181,9 @@ sources:
   - label: "Settlement Insight: Stripe Data Breach — 659 Merchant Keys Leaked (2026-10)"
     url: "https://settlementinsight.com/stripe-data-breach-lawsuit"
     accessedAt: "2026-12-22"
+  - label: "Axios: Stripe and Advent end PayPal pursuit (2026-08-28)"
+    url: "https://www.axios.com/2026/08/28/stripe-advent-end-paypal-pursuit"
+    accessedAt: "2026-12-23"
 ---
 
 Stripe provides the infrastructure for online payments. Brothers Patrick and John Collison, from Ireland, founded it in the US in 2010 with the mission to "increase the GDP of the internet." End users almost never see a Stripe screen; its product is an API running behind the payment buttons of online stores and SaaS apps. In 2026 the scope of that product widened sharply. The company that sells payment parts also became a "seller" that takes on tax, chargebacks and buyer questions, and it has been buying in usage metering, AI model routing and small-business lending.
@@ -197,6 +200,10 @@ According to the same announcement, more new companies joined Stripe in 2025 tha
 
 :::fact
 Almost every official newsroom announcement since January 2026 is framed as "economic infrastructure for AI." On January 14 Stripe completed its acquisition of Metronome, a company that meters and bills usage-based models; CEO Patrick Collison wrote that "metering and billing are in a very direct sense the interface between 'product' and 'business'," noting that Metronome already powers OpenAI, Anthropic and NVIDIA. At its annual Sessions conference on April 29 it announced 288 products and features, including support for Google (AI Mode and the Gemini app) in the Agentic Commerce Suite for selling inside AI apps (launched December 11, 2025 as a low-code way to sell across multiple AI agents with a single integration), Link wallets for agents (Link has more than 250 million users), "streaming payments" that charge per token, an expanded Stripe Treasury business account that holds funds in 15 currencies, and general availability of Stripe Projects, which lets developers or their agents sign up for, buy and integrate outside services in one place. On August 19 it agreed to acquire OpenRouter, an AI model gateway routing across 400+ models from more than 80 providers, and on September 30 it agreed to acquire Parafin, which provides small-business credit products for platforms. The Parafin announcement says more than 18,000 platforms build on Stripe and that new businesses launching on Stripe rose 86% year over year in Q2 2026. The Parafin deal is expected to close "in the coming months."
+:::
+
+:::fact
+One acquisition did not happen. According to Axios (August 28, 2026), Stripe and the investment firm Advent International pursued PayPal at about $53 billion ($60.50 a share) and then gave up. No reason was given. On the day the withdrawal was reported, PayPal closed at $61.47, above the offered price.
 :::
 
 :::pull

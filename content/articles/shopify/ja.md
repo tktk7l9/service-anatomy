@@ -6,7 +6,7 @@ lead: "「Railsは大規模には向かない」という通説に、Shopifyは�
 category: saas
 tags: [e-commerce, ruby-on-rails, saas, google-cloud, open-source]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.shopify.com/"
 affiliate:
@@ -80,6 +80,15 @@ sources:
   - label: "ShopVision: Triple Whale Data Breach (November 2026)"
     url: "https://www.shopvision.ai/blog/triple-whale-data-breach-november-2026-what-happened-and-what-data-was-exposed"
     accessedAt: "2026-12-22"
+  - label: "Shopify公式: Universal Commerce ProtocolをGoogleと共同開発（2026-01-11、英語）"
+    url: "https://www.shopify.com/news/ai-commerce-at-scale"
+    accessedAt: "2026-12-23"
+  - label: "Shopify公式: AIとの会話での販売を広げる（2026-03-24、英語）"
+    url: "https://shopify.com/news/agentic-commerce-momentum"
+    accessedAt: "2026-12-23"
+  - label: "PPC Land: Shopifyの第3四半期、AI経由の注文は3.3倍（2026-11、英語）"
+    url: "https://ppc.land/shopify-revenue-gains-32-to-3-7bn-as-ai-referred-orders-rise-3-3x/"
+    accessedAt: "2026-12-23"
 ---
 
 「Railsは大規模運用には向かない」という業界の通説に、20年以上正面から反論し続けている企業がある。ShopifyはRailsを乗り換えるのではなく、Ruby本体にまで手を入れて若返らせることで、年間3,780億ドルの流通総額を処理する規模までRailsを連れてきた。
@@ -132,6 +141,20 @@ ShopifyのUXは、マーチャント（出店者）という非エンジニア�
 :::
 
 訂正（2026年9月28日）。初版ではBFCMへの準備期間を「3月から8ヶ月」と書いていたが、誤りだった。公式ブログは準備期間を「9ヶ月」としている。
+
+## AIとの会話の中に、店を出す
+
+:::fact
+買い物の入口がAIとの会話に移ることに、Shopifyは早くから手を打った。2026年1月11日の公式発表で、AIが店とやり取りして買い物を済ませるための共通の約束事「Universal Commerce Protocol（UCP）」を、Googleと共同で作ったと明かした。3月24日には、ChatGPT、Microsoft Copilot、Google検索のAIモードとGeminiアプリへの出品を、Shopifyの管理画面からまとめて扱えるようにした。ChatGPTで商品を選んだ人は、アプリの中のブラウザで店の決済画面に進む。販売の当事者は店のままで、客の情報も店に残る。ChatGPT経由の注文に、通常の決済手数料のほかの手数料はかからないという。
+:::
+
+:::fact
+Shopifyで店を作っていない会社にも、扉を開けた。「Agenticプラン」に入ると、商品をShopifyのカタログに載せ、AIの会話や自社アプリ「Shop」で売れる。発表の時点で、Geminiなどで売れるのは一部のブランドに限られていた。PPC Landによれば、第3四半期にAIの検索から来た注文は前年の3.3倍になったが、Shopifyは元の数が小さいとしており、全体に占める割合は明かしていない。利用者のエージェントが代わりに買う例も、この四半期に初めて見え始めたという。
+:::
+
+:::guess
+店の入口が検索や広告からAIへ移っても、決済と在庫と客の情報を握っていれば、Shopifyの取り分は減らない。Googleと共通の約束事を作ったのは、どのAIが勝っても自社の店が並ぶようにするためとみられる。店の側から見れば、売り場が増える代わりに、商品をどの順で薦めるかを決めるのはAIの会社になる。
+:::
 
 ## アプリの生態系が、偽の決済画面の入口になった
 
