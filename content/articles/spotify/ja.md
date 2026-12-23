@@ -6,7 +6,7 @@ lead: "「Spotifyモデル」という組織論を知らないアジャイル実
 category: media
 tags: [music-streaming, cloud-migration, engineering-culture, subscription, audio]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://open.spotify.com/"
 vendor: "Spotify Technology S.A."
@@ -68,6 +68,18 @@ sources:
   - label: "Music Business Worldwide: Anna's Archiveがサーバーから締め出されたと告知（2026-12-17）"
     url: "https://www.musicbusinessworldwide.com/annas-archive-sued-by-spotify-and-the-majors-over-86m-track-scrape-says-it-is-locked-out-of-its-servers-this-will-likely-be-the-end/"
     accessedAt: "2026-12-22"
+  - label: "ねあげ年表: Spotifyの料金と値上げの年表"
+    url: "https://neage-nenpyo.com/spotify/"
+    accessedAt: "2026-12-23"
+  - label: "NPR: SpotifyのDaniel Ek氏、CEOを退任へ（2025-09-30、英語）"
+    url: "https://www.npr.org/2025/09/30/nx-s1-5558012/spotifys-daniel-ek-announces-that-hell-step-aside-as-ceo"
+    accessedAt: "2026-12-23"
+  - label: "Spotify公式: Premiumでロスレス再生を開始（2025-09-10、英語）"
+    url: "https://newsroom.spotify.com/2025-09-10/lossless-listening-arrives-on-spotify-premium-with-a-richer-more-detailed-listening-experience/"
+    accessedAt: "2026-12-23"
+  - label: "Spotify公式: AIに関する保護を強化（2025-09-25、英語）"
+    url: "https://newsroom.spotify.com/2025-09-25/spotify-strengthens-ai-protections/"
+    accessedAt: "2026-12-23"
 ---
 
 「スクワッド」「トライブ」「チャプター」「ギルド」——アジャイル業界でこの4つの単語を知らない人はいないだろう。「Spotifyモデル」として世界中の企業がコピーしようとした組織論だ。だが当のSpotifyは、この型を10年以上前に手放している。伝説の裏側で今も現役なのは、もっと地味で、もっと規模の大きい仕組みだった。
@@ -78,6 +90,10 @@ Spotifyはスウェーデン発の音楽・ポッドキャスト・オーディ�
 
 :::fact
 2025年第4四半期の株主向け資料によれば、2025年末の月間アクティブユーザー（MAU）は7億5,100万人、有料会員（Premium）は2億9,000万人に達し、年間売上は171.9億ユーロ（前年比9.7%増）、うちPremium会員収益が153.5億ユーロと全社売上の89.3%を占める。2026年6月末にはMAUが7億7,700万人、有料会員が3億人に増え（2026年第2四半期の株主向け資料）、9月末にはMAUが7億8,800万人（前年同期比11%増）、有料会員が3億600万人（同9%増）になった（2026年第3四半期の決算発表）。「Spotifyモデル」という組織論は、開発者Henrik Kniberg氏とAnders Ivarsson氏が2012年に発表した論文『Scaling Agile @ Spotify』が起源で、両氏自身が後に「当時のスナップショットに過ぎず、汎用フレームワークとして意図したものではない」と繰り返し説明している。
+:::
+
+:::fact
+創業者のDaniel Ek氏は、2026年1月1日にCEOを退いて会長に移り、Gustav Söderström氏とAlex Norström氏が共同CEOになった。NPR（2025-09-30）によれば、発表の数か月前には、Ek氏の投資会社Prima Materiaが、軍事技術を開発するドイツのHelsingに7億ドル超を投資していた。これに反対して、DeerhoofやMassive Attackなどが自分たちの曲をSpotifyから引き上げている。
 :::
 
 :::pull
@@ -94,6 +110,12 @@ SpotifyのUXは「機械学習によるキュレーション」を核に据え�
 - **無料プランは制約込みで「体験の入口」として機能する**。広告と一部機能制限のある無料プランは、有料転換のファネルであると同時に、音楽以外（ポッドキャスト・オーディオブック）への接触機会にもなっている。
 - **オーディオブックへの拡張はUXの一貫性を試している**。音楽アプリの中に本を組み込む拡張は、既存ユーザーには機能過多に映る場面もあり、プラットフォームの守備範囲が広がるほど「音楽アプリとしてのシンプルさ」との綱引きが続く。
 - **値上げへの反応は静かだが確実に効いている**。Premium収益が売上の9割近くを占める以上、価格改定への感応度がビジネス全体の健全性に直結する構造だ。
+
+:::fact
+音質の弱みは、2025年に消えた。公式発表（2025-09-10）によれば、最大24ビット・44.1kHzのロスレス再生がPremiumに加わり、日本は最初に始まった市場の1つだった。
+
+AIで作られた曲への線引きも、同じ秋に示された。公式発表（2025-09-25）によれば、それまでの12か月で7,500万を超える迷惑な曲を取り除いた。他人の声をまねる曲は、本人が許した場合だけ認める。大量の投稿や重複、極端に短い曲を見分けるフィルターも入れ、該当する曲はおすすめに出さない。作り方にAIを使ったことを曲のクレジットに書ける仕組みもあるが、書かれていないからといってAIを使っていないとは限らないと断っている。
+:::
 
 ## 技術構成
 
@@ -114,6 +136,10 @@ KafkaからGoogle Cloud Pub/Subへの移行は、当時のKafkaバージョン�
 ## ビジネスモデル
 
 Spotifyの収益は、Premium会員のサブスクリプションが9割近くを占める構造だ。
+
+:::fact
+日本の料金は、値上げの記録を集める「ねあげ年表」（2026-11-01に公式ページで確認とある）によれば、1人用のStandardが月1,080円、2人用のDuoが月1,480円、最大6人のFamilyが月1,880円、学生用のStudentが月580円。2016年に月980円で始まってから2025年8月まで、1人用の値段は変わらなかった。その2025年8月に全プランが上がり、上げ幅は1人用で100円、Familyで300円だった。
+:::
 
 :::fact
 株主向け資料によれば、2025年通期売上171.9億ユーロのうちPremium会員収益は153.5億ユーロ（89.3%）、広告収益を含むAd-Supported事業は残り約1割にとどまる。2025年末の有料会員は2億9,000万人、MAUは7億5,100万人。2026年第2四半期は売上47.77億ユーロのうちPremiumが43.31億ユーロ（90.7%）、Ad-Supportedが4.46億ユーロで、6月末の有料会員は3億人、MAUは7億7,700万人だった。2026年10月22日の第3四半期決算発表では、売上は50億ユーロ（前年同期比16%増、為替影響を除くと14%増）、売上総利益率は33.0%、営業利益は6.72億ユーロだった。

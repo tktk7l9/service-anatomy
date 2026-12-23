@@ -6,7 +6,7 @@ lead: "DeepL once spread across the world on word of mouth alone — 'more natur
 category: ai-tool
 tags: [translation, ai, llm, nvidia, b2b]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.deepl.com/ja/translator"
 vendor: "DeepL SE"
@@ -95,6 +95,9 @@ sources:
   - label: "Is It Training on Me?: DeepL (checked 2026-12-13)"
     url: "https://isittrainingonme.com/app/deepl/"
     accessedAt: "2026-12-22"
+  - label: "DeepL: plans and pricing (Japanese page)"
+    url: "https://www.deepl.com/ja/pro?cta=features-compare"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Free (translator, Write)"
@@ -151,6 +154,10 @@ On the delivery side, our observation found Cloudflare (server: cloudflare, cach
 ## Business model
 
 DeepL's revenue follows classic freemium — the free translator is the funnel into Pro, API, and enterprise contracts. But quality is not the only thing being sold.
+
+:::fact
+According to the official pricing page, billed annually, Individual costs €7.49 a month, Team €24.99 per user a month and Business €49.99 per user a month (all shown with tax included, in euros in our browsing environment; prices vary by country). Enterprise is quoted individually. The monthly allowance is 50,000 characters and one file on the free version, 300,000 characters and 3 files on Individual, 1,000,000 characters and 20 files on Team, and on Business no character limit within fair use, with up to 100 files.
+:::
 
 :::fact
 The Pro plan sells not just higher limits but explicit data handling: texts are deleted after translation. The May 2024 funding announcement framed the raise around global demand for AI language solutions and a focus on B2B growth.

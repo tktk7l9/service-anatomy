@@ -6,7 +6,7 @@ lead: "Founder Melanie Perkins was turned down by more than 100 venture capitali
 category: consumer-app
 tags: [design-tool, bootstrapped, saas, aws, ai]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://www.canva.com/"
 vendor: "Canva Pty Ltd"
@@ -91,6 +91,9 @@ sources:
   - label: "Is It Training on Me?: Canva (checked 2026-12-13)"
     url: "https://isittrainingonme.com/app/canva/"
     accessedAt: "2026-12-22"
+  - label: "Canva: plans and pricing (Japanese page)"
+    url: "https://www.canva.com/ja_jp/pricing/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Personal (Free, Pro)"
@@ -163,6 +166,10 @@ No designs leaked here, but the more business contracts a company signs, the mor
 ## Business model
 
 Canva's revenue is freemium subscription, anchored by a free tier.
+
+:::fact
+According to the official pricing page for Japan, Canva Pro, for one person, costs ¥1,180 a month and Canva Business, which teams can use, ¥1,880 per person a month; paying annually takes 16% off. Enterprise is quoted individually. The free plan already includes more than 1,000 design types, over 1.6 million templates, 5 GB of storage and a limited amount of AI use.
+:::
 
 :::fact
 Per Canva's official newsroom, revenue reached $3.5 billion in 2025, and per Bloomberg's reporting (August 2025) the company had been profitable for eight consecutive years at that point. An employee share sale the same month valued it at $42 billion, and reporting on the hire of former Zoom CFO Kelly Steckelberg pointed to ongoing IPO preparation.

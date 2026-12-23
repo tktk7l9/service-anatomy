@@ -6,7 +6,7 @@ lead: "2025年6月、ノーコードの代名詞だったWixは、1人で創業�
 category: saas
 tags: [website-builder, no-code, e-commerce, ai, kafka]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.wix.com/"
 # Affiliate link placeholder: the owner must register with the Wix Affiliate Program
@@ -106,6 +106,12 @@ sources:
   - label: "Self Employed: Wix Revenue Climbs 13% In Q3 As AI Builder Base44 Nears $250M ARR（2026-11-10）"
     url: "https://www.selfemployed.com/news/wix-q3-2026-results-base44-arr-solo-builders/"
     accessedAt: "2026-12-21"
+  - label: "Pricey: Wixの料金プラン（2026-10-11更新）"
+    url: "https://www.pricey.jp/web/articles/5011"
+    accessedAt: "2026-12-23"
+  - label: "Wixヘルプセンター: プレミアムプランの料金"
+    url: "https://support.wix.com/ja/article/wix-premium-plan-pricing"
+    accessedAt: "2026-12-23"
 ---
 
 ドラッグ&ドロップでWebサイトを作る——この体験を20年近く磨いてきたWixが、2025年から急に別の顔を見せ始めた。創業半年のAIアプリ生成サービスBase44を買い、自社の看板サイトビルダーも「話しかけて作る」Wix Harmonyへ組み替えた。ノーコードの老舗が、ノーコードの次に賭けている。
@@ -156,6 +162,10 @@ WixのUXは「何も知らない人が、今日中に公開できる」ことに
 ## ビジネスモデル
 
 Wixの収益は、サイトの有料プラン（Creative Subscriptions）と、決済・EC・配送などの業務機能（Business Solutions）の二本柱だ。
+
+:::fact
+日本の月額は、比較サイトPriceyが公式の料金ページから写した表（2026-10-11更新、税別）によれば、パーソナルが1,300円、スモールビジネスが2,300円、ビジネスが2,700円、ビジネスプライムが1万3,500円。契約期間の分をまとめて払う。保存容量は順に2GB、50GB、100GB、無制限だ。公式のヘルプセンターは、料金は地域で異なるとし、全プランに14日間の返金保証があると書いている。
+:::
 
 :::fact
 SEC提出書類によれば、2025年の売上19.9億ドルのうち、Creative Subscriptionsが14.1億ドル（前年比11%増）、Business Solutionsが5.83億ドル（同18%増）。Business Solutionsのうち、主にWix Paymentsによる取引収益は2.55億ドル（同19%増）だった。他人のサイトやアプリを作る制作会社・フリーランスと、LegalZoomやVistaprintのようなB2Bの再販パートナーを経由した売上（Partners revenue）は7.50億ドルで、前年比23%増と全社を上回る伸びだった。フリーキャッシュフローは5.73億ドルで、買収関連費用を除くと6.05億ドル（売上の30%）になる。2026年3月の時点では、2026年のブッキング・売上ともに10%台半ばの成長を見込んでいた。

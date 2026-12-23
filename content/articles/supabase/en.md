@@ -6,7 +6,7 @@ lead: "Supabase's official architecture document carries an unusual declaration:
 category: dev-tool
 tags: [database, postgres, open-source, backend, baas]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://supabase.com/"
 vendor: "Supabase Inc."
@@ -74,6 +74,9 @@ sources:
   - label: "OpenSourceMalware: Vercel and Netlify preview builds ran attacker code without a merge (2026-12-21)"
     url: "https://opensourcemalware.com/blog/github-attack-google-supabase"
     accessedAt: "2026-12-22"
+  - label: "Supabase: pricing"
+    url: "https://supabase.com/pricing.md"
+    accessedAt: "2026-12-23"
 ---
 
 ## Service overview
@@ -128,6 +131,10 @@ It is not only users' settings: the company's own builds were targeted, too. Acc
 ## Business model
 
 Supabase's revenue is subscription-based managed hosting. Self-hosting the OSS is possible; the paid cloud that shoulders operations is the actual business.
+
+:::fact
+According to the official pricing page (as of December 22, 2026), there are four plans. Free costs $0 and covers 50,000 monthly active users, a 500 MB database, 1 GB of files and 5 GB of egress; it allows two active projects, which are paused after a week without activity. Pro starts at $25 a month with 100,000 users, an 8 GB database, 100 GB of files and 250 GB of egress, and its projects are not paused. Team starts at $599 a month, and Enterprise is quoted individually. Compute is billed separately by the hour: a $10 monthly credit covers one instance of the smallest size, Micro ($10 a month), and each additional project adds $10 a month or more.
+:::
 
 :::fact
 The official Series F post names three uses for the capital: accelerating open source and Postgres tooling, funding growth, and providing employee stock liquidity. The Series E officially reserved an allocation for community members to invest alongside institutional partners.

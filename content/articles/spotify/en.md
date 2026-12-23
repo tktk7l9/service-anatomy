@@ -6,7 +6,7 @@ lead: "Every agile practitioner has heard of 'the Spotify model.' But Spotify it
 category: media
 tags: [music-streaming, cloud-migration, engineering-culture, subscription, audio]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://open.spotify.com/"
 vendor: "Spotify Technology S.A."
@@ -68,6 +68,18 @@ sources:
   - label: "Music Business Worldwide: Anna's Archive says it is locked out of its servers (2026-12-17)"
     url: "https://www.musicbusinessworldwide.com/annas-archive-sued-by-spotify-and-the-majors-over-86m-track-scrape-says-it-is-locked-out-of-its-servers-this-will-likely-be-the-end/"
     accessedAt: "2026-12-22"
+  - label: "Neage Nenpyo: history of Spotify prices in Japan (in Japanese)"
+    url: "https://neage-nenpyo.com/spotify/"
+    accessedAt: "2026-12-23"
+  - label: "NPR: Spotify's Daniel Ek announces he will step aside as CEO (2025-09-30)"
+    url: "https://www.npr.org/2025/09/30/nx-s1-5558012/spotifys-daniel-ek-announces-that-hell-step-aside-as-ceo"
+    accessedAt: "2026-12-23"
+  - label: "Spotify: lossless listening arrives on Premium (2025-09-10)"
+    url: "https://newsroom.spotify.com/2025-09-10/lossless-listening-arrives-on-spotify-premium-with-a-richer-more-detailed-listening-experience/"
+    accessedAt: "2026-12-23"
+  - label: "Spotify strengthens AI protections (2025-09-25)"
+    url: "https://newsroom.spotify.com/2025-09-25/spotify-strengthens-ai-protections/"
+    accessedAt: "2026-12-23"
 ---
 
 Squads, tribes, chapters, guilds — anyone in the agile world knows these four words. Companies everywhere have tried to copy this organizational model as "the Spotify model." But Spotify itself set the framework aside over a decade ago. Behind the legend, what's still actually running is quieter, and operates at a far larger scale.
@@ -78,6 +90,10 @@ Spotify is a Swedish music, podcast, and audiobook streaming service, founded in
 
 :::fact
 Per its Q4 2025 shareholder deck, Spotify ended 2025 with 751 million monthly active users (MAU) and 290 million Premium subscribers, with annual revenue of €17.19 billion (up 9.7% year over year) — of which Premium subscriber revenue was €15.35 billion, 89.3% of total revenue. By the end of June 2026, MAU had grown to 777 million and Premium subscribers to 300 million (Q2 2026 shareholder deck), and by the end of September to 788 million MAU (up 11% year over year) and 306 million subscribers (up 9%) (Q3 2026 results release). "The Spotify model" traces back to a 2012 paper, "Scaling Agile @ Spotify," by Henrik Kniberg and Anders Ivarsson, who have since repeatedly explained it was only a snapshot of that moment, never intended as a generic framework.
+:::
+
+:::fact
+Founder Daniel Ek stepped down as CEO on January 1, 2026 and became executive chairman; Gustav Söderström and Alex Norström took over as co-CEOs. According to NPR (September 30, 2025), a few months before the announcement Ek's investment firm, Prima Materia, had put more than $700 million into Helsing, a German company that develops military technology. In protest, artists including Deerhoof and Massive Attack pulled their music from Spotify.
 :::
 
 :::pull
@@ -94,6 +110,12 @@ Spotify's UX centers on machine-learning-driven curation, polished to minimize t
 - **The free tier functions as an entry point, constraints included.** The ad-supported free plan is both a funnel toward paid conversion and an exposure point for content beyond music — podcasts and audiobooks.
 - **The audiobook expansion tests UX consistency.** Folding books into a music app can read as feature bloat to existing users, and as the platform's scope widens, the tension with "simplicity as a music app" persists.
 - **Reaction to price increases is quiet but consequential.** With Premium accounting for nearly 90% of revenue, sensitivity to pricing changes ties directly to the health of the whole business.
+
+:::fact
+The weakness in sound quality went away in 2025. According to the official announcement (September 10, 2025), lossless playback at up to 24-bit/44.1 kHz was added to Premium, and Japan was among the first markets to get it.
+
+The line on AI-made music was drawn the same autumn. According to the official announcement (September 25, 2025), Spotify had removed more than 75 million spam tracks in the previous 12 months. Songs that imitate someone's voice are allowed only with that person's permission, and a filter that spots mass uploads, duplicates and extremely short tracks keeps them out of recommendations. Creators can state in a song's credits that AI was used, but Spotify notes that a missing credit does not mean AI was not used.
+:::
 
 ## Tech stack
 
@@ -114,6 +136,10 @@ Moving from Kafka to Google Cloud Pub/Sub looks like a response to a specific de
 ## Business model
 
 Spotify's revenue structure leans almost entirely on Premium subscriptions.
+
+:::fact
+In Japan, according to Neage Nenpyo, a site that records price rises (it says it checked the official page on November 1, 2026), Standard for one person costs ¥1,080 a month, Duo for two ¥1,480, Family for up to six ¥1,880 and Student ¥580. The price for one person stayed at ¥980 from the 2016 launch until August 2025, when every plan went up: by ¥100 for one person and by ¥300 for Family.
+:::
 
 :::fact
 Per its shareholder decks, of €17.19 billion in full-year 2025 revenue, Premium subscriber revenue was €15.35 billion (89.3%), with the Ad-Supported business — including advertising revenue — making up roughly the remaining tenth. At the end of 2025, Premium subscribers stood at 290 million and MAU at 751 million. In Q2 2026, revenue was €4.777 billion, of which Premium was €4.331 billion (90.7%) and Ad-Supported €446 million; at the end of June, Premium subscribers were 300 million and MAU 777 million. In its Q3 2026 results on October 22, 2026, revenue was €5.0 billion (up 16% year over year, 14% in constant currency), gross margin 33.0%, and operating income €672 million.

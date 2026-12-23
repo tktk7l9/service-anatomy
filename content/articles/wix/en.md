@@ -6,7 +6,7 @@ lead: "In June 2025, Wix — long a byword for no-code — bought Base44, a six-
 category: saas
 tags: [website-builder, no-code, e-commerce, ai, kafka]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.wix.com/"
 # Affiliate link placeholder: the owner must register with the Wix Affiliate Program
@@ -106,6 +106,12 @@ sources:
   - label: "Self Employed: Wix Revenue Climbs 13% In Q3 As AI Builder Base44 Nears $250M ARR (2026-11-10)"
     url: "https://www.selfemployed.com/news/wix-q3-2026-results-base44-arr-solo-builders/"
     accessedAt: "2026-12-21"
+  - label: "Pricey: Wix plans in Japan (updated 2026-10-11, in Japanese)"
+    url: "https://www.pricey.jp/web/articles/5011"
+    accessedAt: "2026-12-23"
+  - label: "Wix Help Center: premium plan pricing (in Japanese)"
+    url: "https://support.wix.com/ja/article/wix-premium-plan-pricing"
+    accessedAt: "2026-12-23"
 ---
 
 Building a website by drag-and-drop — Wix spent almost twenty years polishing that experience. Then, in 2025, it started showing a different face. It bought Base44, a six-month-old AI app builder, and rebuilt its flagship site builder into Wix Harmony, which you direct by talking to it. The no-code veteran is betting on whatever comes after no-code.
@@ -156,6 +162,10 @@ In our observation, wix.com's response headers showed server: Pepyaka alongside 
 ## Business model
 
 Wix earns revenue from two pillars: paid site plans (Creative Subscriptions) and business features such as payments, e-commerce and shipping (Business Solutions).
+
+:::fact
+In Japan, according to a table that the comparison site Pricey copied from the official pricing page (updated October 11, 2026, excluding tax), the plans cost ¥1,300, ¥2,300, ¥2,700 and ¥13,500 a month, paid up front for the whole term, with 2 GB, 50 GB, 100 GB and unlimited storage. The Help Center says prices vary by region and that every plan has a 14-day money-back guarantee.
+:::
 
 :::fact
 According to the SEC filing, of 2025 revenue of $1.99 billion, Creative Subscriptions contributed $1.41 billion (up 11%) and Business Solutions $583.3 million (up 18%). Within Business Solutions, transaction revenue — primarily from Wix Payments — was $255.0 million (up 19%). Revenue through agencies and freelancers who build sites or apps for others, plus B2B resellers such as LegalZoom and Vistaprint (Partners revenue), was $750.3 million, up 23% — faster than the company overall. Free cash flow was $573.0 million; excluding acquisition-related costs it would have been $605.1 million, or 30% of revenue. As of March 2026, Wix expected both bookings and revenue to grow at a mid-teens percentage in 2026.

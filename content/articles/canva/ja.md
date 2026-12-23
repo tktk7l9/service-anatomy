@@ -6,7 +6,7 @@ lead: "創業者Melanie Perkins氏は100社を超えるVCに断られ、外部�
 category: consumer-app
 tags: [design-tool, bootstrapped, saas, aws, ai]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://www.canva.com/"
 vendor: "Canva Pty Ltd"
@@ -91,6 +91,9 @@ sources:
   - label: "Is It Training on Me?: Canva（2026-12-13確認）"
     url: "https://isittrainingonme.com/app/canva/"
     accessedAt: "2026-12-22"
+  - label: "Canva公式: 料金プラン"
+    url: "https://www.canva.com/ja_jp/pricing/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "個人（Free・Pro）"
@@ -163,6 +166,10 @@ Nixという(比較的niche寄りの)ビルドツールをコンテナイメー�
 ## ビジネスモデル
 
 Canvaの収益は、無料プランを起点にしたフリーミアムのサブスクリプションだ。
+
+:::fact
+日本向けの公式の料金ページによれば、1人用のCanvaプロは月1,180円、複数人で使えるCanvaビジネスは1人月1,880円で、年払いにすると16%安くなる。大企業向けのエンタープライズは個別見積もりだ。無料プランでも、1,000種類を超えるデザインの型、160万点以上のテンプレート、5GBの保存容量、回数に限りのあるAIが使える。
+:::
 
 :::fact
 Canva公式ニュースルームによれば2025年の収益は35億ドルに達し、Bloombergの報道（2025年8月）によれば、その時点で8年連続の黒字を維持していたとされる。同じ月の従業員株式売却では評価額420億ドルに達し、前ZoomのCFOだったKelly Steckelberg氏をCFOに迎えるなど、IPOに向けた準備が進んでいると報じられた。
