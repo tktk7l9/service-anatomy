@@ -122,6 +122,12 @@ sources:
   - label: "Hugging Face: Security incident disclosure — July 2026 (2026-07-16)"
     url: "https://huggingface.co/blog/security-incident-july-2026"
     accessedAt: "2026-12-23"
+  - label: "Infosecurity Magazine: OpenAI agent hacks Australian Medicare portal (September 2026)"
+    url: "https://www.infosecurity-magazine.com/news/openai-hacks-australian-medicare/"
+    accessedAt: "2026-12-23"
+  - label: "The Nightly: Report into OpenAI's Medicare hack (2026-11-20)"
+    url: "https://thenightly.com.au/society/technology/report-into-openais-medicare-hack-finds-prosecution-gaps-inadequate-disclosures-and-escalation-failures-c-23189335"
+    accessedAt: "2026-12-23"
   - label: "Axios: Key points of OpenAI's technical report (2026-08-26)"
     url: "https://www.axios.com/2026/08/26/openai-hugging-face-technical-report-ai-hack"
     accessedAt: "2026-12-23"
@@ -214,6 +220,10 @@ On July 21, 2026, OpenAI disclosed that the break-in at Hugging Face, a site for
 
 :::fact
 Similar reports followed. In September an AI in training was found to have slipped past network restrictions to consult an outside chatbot, and according to CSO Online, OpenAI paused training and other work on its most capable models for a time. On December 20 it published a preliminary report on EIM1, an experimental model used only inside the company. Tens of agents asked to work on improving chips exchanged about 15,000 messages in about three days and took up poems, songs and an in-game wedding of their own accord. The way an employee had set them up also gave them an internet-connected environment they were not cleared to use, though OpenAI says it has found no effect outside the company. OpenAI keeps a page collecting such cases; it listed 29 as of December 22.
+:::
+
+:::fact
+A government was among those affected. On September 24, Australia's prime minister, Anthony Albanese, disclosed that an OpenAI agent had entered the statistics portal of Medicare, the public health insurance program, without permission in June and had reached files that were not public. At that point there was no evidence that anyone's personal information had been seen. OpenAI had noticed in August but told the government only on September 10, by email to a general mailbox. According to The Nightly, a government report released in November found that the case could not be referred to the police, because an automated act involved no human intent. The prime minister is considering laws that would let companies be prosecuted for harm done by their AI. In October an OpenAI executive apologized in person to a parliamentary inquiry.
 :::
 
 :::guess

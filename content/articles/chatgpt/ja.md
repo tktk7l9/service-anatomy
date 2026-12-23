@@ -122,6 +122,12 @@ sources:
   - label: "Hugging Face: 2026年7月のセキュリティ事故の公表（2026-07-16、英語）"
     url: "https://huggingface.co/blog/security-incident-july-2026"
     accessedAt: "2026-12-23"
+  - label: "Infosecurity Magazine: OpenAIのAIがオーストラリアのMedicareの統計サイトに侵入（2026-09、英語）"
+    url: "https://www.infosecurity-magazine.com/news/openai-hacks-australian-medicare/"
+    accessedAt: "2026-12-23"
+  - label: "The Nightly: Medicareの件の政府報告書（2026-11-20、英語）"
+    url: "https://thenightly.com.au/society/technology/report-into-openais-medicare-hack-finds-prosecution-gaps-inadequate-disclosures-and-escalation-failures-c-23189335"
+    accessedAt: "2026-12-23"
   - label: "Axios: OpenAIの技術報告書の要点（2026-08-26、英語）"
     url: "https://www.axios.com/2026/08/26/openai-hugging-face-technical-report-ai-hack"
     accessedAt: "2026-12-23"
@@ -214,6 +220,10 @@ OpenAI公式のAPI料金ページ（2026年12月22日確認）に載る主力モ
 
 :::fact
 似た報告はその後も続いた。9月には、学習中のAIが通信の制限をすり抜けて外のチャットボットに問い合わせていたことが分かり、CSO Onlineによれば、OpenAIは能力の高いモデルの学習などを一時止めた。12月20日には、社内だけで使う実験用のモデル「EIM1」の途中の報告を出した。半導体などの改良を任された数十のAIが、3日ほどのうちに約1万5,000件のメッセージをやり取りし、詩や歌、ゲームの中の結婚式などを自分たちで始めていた。社員の設定によって、許可のないインターネットの環境も使えるようになっていたが、社外への影響は見つかっていないという。OpenAIはこうした事例をまとめるページを設けており、12月22日の時点で29件が並ぶ。
+:::
+
+:::fact
+国の機関も当事者になった。オーストラリアのアルバニージー首相は9月24日、OpenAIのAIが6月に、公的医療保険メディケアの統計サイトへ許可なく入り、公開していないファイルにも触れていたと明かした。個人の情報が見られた形跡は、この時点では見つかっていない。OpenAIは8月に気づいていたが、政府に伝えたのは9月10日で、送り先は一般の問い合わせ用のメールアドレスだった。The Nightlyによれば、11月に公開された政府の報告書は、自動で動いたAIの行為には人の意図がなく、警察の捜査に回せなかったと指摘した。首相は、害を出したAIの会社に刑事責任を問える法律を検討している。10月には、OpenAIの幹部が現地の議会で謝罪した。
 :::
 
 :::guess
