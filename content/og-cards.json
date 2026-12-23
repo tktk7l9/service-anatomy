@@ -1000,6 +1000,12 @@
     "image": "https://www.todoist.com/static/ogimages/en/og-image-home.png",
     "fetchedAt": "2026-09-28"
   },
+  "twitch": {
+    "url": "https://www.twitch.tv/",
+    "title": "Twitch",
+    "fetchedAt": "2026-12-23",
+    "siteName": "Twitch"
+  },
   "typesafe-ai": {
     "url": "https://typesafe.ai/",
     "title": "Home - TypeSafe AI",

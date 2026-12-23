@@ -114,6 +114,9 @@ sources:
   - label: "Discord: update on a security incident involving third-party customer service (2025-10-03, updated 10-09)"
     url: "https://discord.com/press-releases/update-on-security-incident-involving-third-party-customer-service"
     accessedAt: "2026-12-23"
+  - label: "GameBusiness.jp: Discord's chairman to become Twitch's CEO (2026-12-04, in Japanese)"
+    url: "https://www.gamebusiness.jp/article/2026/12/04/28989.html"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Messages and other data"
@@ -216,6 +219,10 @@ Discord's revenue design is best read as a deliberate deviation from the social-
 
 :::fact
 The pillars are the Nitro (premium) and Nitro Basic subscriptions, selling comforts like higher upload limits and custom emoji. Communities can pay for their spaces through server boosts, and sponsor-driven revenue such as game-linked Quests has been introduced in recent years. According to the Wikipedia aggregate, Discord was reported to have filed confidentially for an IPO in January 2026, with Goldman Sachs and JPMorgan as underwriters (press reports). As far as we could find, as of December 21, 2026 there were no reports of a listing or of a public registration statement (S-1).
+:::
+
+:::fact
+In December 2026 it was announced that Stephen Gillett, who has chaired Discord's board for six years, will become chief executive of [Twitch](/en/articles/twitch) in January 2027. He leaves the Discord post at the start of the year (GameBusiness.jp). The article we read does not name his successor at Discord.
 :::
 
 :::guess
