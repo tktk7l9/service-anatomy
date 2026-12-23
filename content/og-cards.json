@@ -1124,5 +1124,11 @@
     "title": "Zoom",
     "fetchedAt": "2026-12-23",
     "siteName": "Zoom"
+  },
+  "zozotown": {
+    "url": "https://zozo.jp/",
+    "title": "ZOZOTOWN",
+    "fetchedAt": "2026-12-23",
+    "siteName": "ZOZOTOWN"
   }
 }
