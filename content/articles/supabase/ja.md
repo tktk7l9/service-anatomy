@@ -6,7 +6,7 @@ lead: "Supabaseの公式アーキテクチャ文書には、異例の宣言が�
 category: dev-tool
 tags: [database, postgres, open-source, backend, baas]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://supabase.com/"
 vendor: "Supabase Inc."
@@ -74,6 +74,9 @@ sources:
   - label: "OpenSourceMalware: VercelとNetlifyのプレビューのビルドで攻撃者のコードが動いた件（2026-12-21）"
     url: "https://opensourcemalware.com/blog/github-attack-google-supabase"
     accessedAt: "2026-12-22"
+  - label: "Supabase公式: 料金"
+    url: "https://supabase.com/pricing.md"
+    accessedAt: "2026-12-23"
 ---
 
 ## サービス解説
@@ -128,6 +131,10 @@ HaskellのPostgRESTやEnvoyをそのまま使う判断は、一貫した基準�
 ## ビジネスモデル
 
 Supabaseの収益はマネージドホスティングのサブスクリプションだ。OSSとしてセルフホストも可能だが、運用を肩代わりする有償クラウドが事業の本体である。
+
+:::fact
+公式の料金ページ（2026-12-22時点）によれば、プランは4つある。Freeは0ドルで、月間の利用者5万人、データベース500MB、ファイル1GB、転送5GBまで。動かせるプロジェクトは2つで、1週間使わないと一時停止する。Proは月25ドルからで、利用者10万人、データベース8GB、ファイル100GB、転送250GBを含み、止まらない。Teamは月599ドルから、Enterpriseは個別見積もりだ。計算資源は別に時間で数える。月10ドル分のクレジットが付き、いちばん小さいMicro（月10ドル）1台をまかなえるが、プロジェクトを足すと1つにつき月10ドルから増える。
+:::
 
 :::fact
 公式のSeries F発表は、調達資金の使途としてOSS・Postgresツールの開発加速、事業成長、従業員株式の流動性提供の3点を挙げる。コミュニティメンバーが機関投資家と並んで出資できる枠をSeries Eで設けたことも公式に発表されている。

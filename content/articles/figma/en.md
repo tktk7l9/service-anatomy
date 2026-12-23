@@ -86,6 +86,12 @@ sources:
   - label: "The New Stack: Anthropic launches Claude Design (April 2026)"
     url: "https://thenewstack.io/anthropic-claude-design-launch/"
     accessedAt: "2026-12-23"
+  - label: "Figma: pricing (Japanese page)"
+    url: "https://www.figma.com/ja-jp/pricing/"
+    accessedAt: "2026-12-23"
+  - label: "Figma Help Center: updates to pricing, seats and billing (from March 11, 2025)"
+    url: "https://help.figma.com/hc/en-us/articles/27468498501527"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Starter, Professional"
@@ -141,6 +147,10 @@ Deliberately adopting neither of the two academically established approaches —
 ## Business model
 
 Figma's revenue is seat-based SaaS, but its business history is defined by an M&A drama that overshadows the pricing model itself.
+
+:::fact
+The price depends on the type of seat and the size of the company. According to the official pricing page, a Full seat, which can design and edit, costs $16 a month on Professional, $55 on Organization (named "Business" on the Japanese page) and $90 on Enterprise. A Dev seat for developers costs $12, $25 and $35, and a Collab seat for tools such as FigJam $3, $5 and $5. View-only seats are free, and there is a free Starter plan. In yen, the Help Center lists the Professional Full seat, from March 11, 2025, at ¥2,400 a month billed annually or ¥3,000 billed monthly.
+:::
 
 :::fact
 In September 2022, Adobe announced its intent to acquire Figma for roughly $20 billion (split roughly evenly between cash and stock), but with no clear path to European and UK regulatory approval, the deal was mutually terminated in December 2023. Per the termination agreement, Adobe paid Figma a $1 billion breakup fee. Figma subsequently listed on the New York Stock Exchange on July 31, 2025, at $33 per share. In Q3 2026 (announced November 4, 2026), its revenue was $391.4 million, up 43% year over year. GAAP operating loss was $119.2 million (a -30% operating margin), while non-GAAP operating income was $47.0 million (12%). Net dollar retention was 131%, and 1,717 customers had more than $100,000 in ARR. Full-year 2026 revenue guidance was raised to $1.497–$1.499 billion (about 42% growth).

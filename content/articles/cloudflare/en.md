@@ -103,6 +103,9 @@ sources:
   - label: "Billionaires.Africa: December ruling on founder control of Cloudflare (2026-12-15)"
     url: "https://www.billionaires.africa/2026/12/15/american-billionaire-matthew-prince-loses-court-fight-to-keep-control-of-cloudflare/"
     accessedAt: "2026-12-23"
+  - label: "Cloudflare: network and CDN plans"
+    url: "https://www.cloudflare.com/plans/network-cdn.md"
+    accessedAt: "2026-12-23"
 ---
 
 ## Service overview
@@ -179,6 +182,10 @@ The power to make blocking the default comes not from law or a court but from si
 ## Business model
 
 Cloudflare's revenue is subscription-based, climbing a staircase from the free plan through paid self-serve tiers to enterprise contracts.
+
+:::fact
+According to the official pricing page, the plans that protect and speed up a site come in four steps. Free costs $0. Pro is $20 a month billed annually or $25 billed monthly, and Business is $200 or $250. Above that are individual contracts. Moving up a step adds more rules, better support channels (from community forums to tickets, chat and phone) and uptime commitments; the 100% uptime SLA starts with Business.
+:::
 
 :::fact
 Per the official earnings release, fiscal 2025 revenue of $2,167.9 million (up 30%) came with a GAAP operating loss of $207.2 million. Meanwhile, new annual contract value grew nearly 50% year over year — the fastest since 2021 — including the record deal averaging $42.5 million per year, and full-year non-GAAP operating margin held at 14.0%. In Q2 2026 (announced August 6, 2026), revenue was $696.1 million (up 36%), the GAAP operating loss was $205.7 million (30% of revenue), and non-GAAP operating income was $96.1 million (14%). In Q3 (announced November 5, 2026), revenue was $782.5 million (up 39%), the GAAP operating loss narrowed to $67.9 million (8.7%), and non-GAAP operating income rose to $137.1 million (17.5%).

@@ -6,7 +6,7 @@ lead: "かつて「Google翻訳より自然」という口コミだけで世界�
 category: ai-tool
 tags: [translation, ai, llm, nvidia, b2b]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.deepl.com/ja/translator"
 vendor: "DeepL SE"
@@ -95,6 +95,9 @@ sources:
   - label: "Is It Training on Me?: DeepL（2026-12-13確認）"
     url: "https://isittrainingonme.com/app/deepl/"
     accessedAt: "2026-12-22"
+  - label: "DeepL公式: 料金プラン"
+    url: "https://www.deepl.com/ja/pro?cta=features-compare"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "無料版（翻訳・Write）"
@@ -151,6 +154,10 @@ DeepLのUXは「翻訳の道具」として徹底的に実務側に振れてい�
 ## ビジネスモデル
 
 DeepLの収益は、無料の翻訳体験を入口に、Pro・API・法人契約へ引き上げる古典的なフリーミアムだ。ただしその売り物は訳質だけではない。
+
+:::fact
+公式の料金ページによれば、個人向けのIndividualは年払いで月7.49ユーロ、Teamは1人月24.99ユーロ、Businessは1人月49.99ユーロ（どれも税込の表示。当サイトの閲覧環境ではユーロで表示され、日本での円の価格は確かめていない）。Enterpriseは個別見積もりだ。1か月に訳せる量は、無料版が5万字とファイル1つ、Individualが30万字と3つ、Teamが100万字と20、Businessは公正な利用の範囲で文字数の上限がなく、ファイルは100まで。
+:::
 
 :::fact
 Proプランは訳質・文字数の開放に加えて、テキストが翻訳後に削除されるといったデータ取り扱いを明示的な売りにしている。2024年5月の調達発表では、AI言語ソリューションへの世界的な需要とB2B成長への注力が資金使途として語られた。

@@ -89,6 +89,9 @@ sources:
   - label: "PPC Land: Shopify Q3, AI-referred orders rise 3.3x (November 2026)"
     url: "https://ppc.land/shopify-revenue-gains-32-to-3-7bn-as-ai-referred-orders-rise-3-3x/"
     accessedAt: "2026-12-23"
+  - label: "Wise: Shopify plans and fees in Japan (as of 2026-04-08, in Japanese)"
+    url: "https://wise.com/jp/blog/shopify-fees"
+    accessedAt: "2026-12-23"
 ---
 
 "Rails doesn't scale" has been industry conventional wisdom for over two decades — and one company has spent that entire time disproving it head-on. Rather than migrating off Rails, Shopify reached into Ruby itself to rejuvenate it, carrying the framework all the way to a scale that now processes $378 billion a year in merchandise volume.
@@ -173,6 +176,10 @@ In neither case was Shopify itself broken into. To a shopper, though, it all hap
 ## Business model
 
 Shopify's revenue combines flat monthly subscriptions with usage-based fees tied to merchant transaction volume.
+
+:::fact
+In Japan, according to a summary by Wise (as of April 8, 2026), Basic costs ¥3,650 a month billed annually or ¥4,850 billed monthly, Grow ¥10,100 or ¥13,500, and Advanced ¥44,000 or ¥58,500; Plus, for large companies, starts at ¥368,000. The fee for domestic cards taken through Shopify Payments falls as the plan goes up, from 3.55% on Basic to 2.9% on Plus. Using another payment company instead adds a transaction fee of 0.2–2%.
+:::
 
 :::fact
 Per its results release, of the $11.6 billion in total 2025 revenue, Merchant Solutions (payment processing fees, lending, referrals, advertising, and more) accounted for the majority at $8.8 billion, growing 35% year over year — outpacing the company's overall growth rate. GMV reached $378.4 billion, up 29%. In Q3 2026, Merchant Solutions revenue again outpaced the rest at $2.91 billion (up 35% year over year), against $836 million in Subscription Solutions revenue (up 20%).
