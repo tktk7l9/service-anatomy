@@ -100,6 +100,9 @@ sources:
   - label: "gori.me: unrequested password reset emails (2026-01-12, in Japanese)"
     url: "https://gori.me/facebook/instagram/163035"
     accessedAt: "2026-12-23"
+  - label: "GIGAZINE: Meta One and Plus plan prices in Japan (2026-09-16, in Japanese)"
+    url: "https://gigazine.net/news/20260916-meta-one"
+    accessedAt: "2026-12-23"
   - label: "ITmedia NEWS: how to stop reuse of public posts (2026-07-08, in Japanese)"
     url: "https://www.itmedia.co.jp/news/article/2607/08/1260708087/"
     accessedAt: "2026-12-23"
@@ -169,6 +172,8 @@ Instagram Plus launched worldwide in June 2026. In Japan it costs ¥319 a month 
 
 :::fact
 The announcement groups the features into Stories, previews for viewers and decorating your profile. It does not say that ads are removed (Meta, Web Tantosha Forum).
+
+In September 2026 Meta One Core began, at ¥949 a month in Japan. It combines the Plus plans of Instagram, Facebook and [WhatsApp](/en/articles/whatsapp) with more use of Meta AI. The three plans bought separately come to ¥877 a month, so the difference of ¥72 is the AI part (GIGAZINE).
 :::
 
 :::guess

@@ -100,6 +100,9 @@ sources:
   - label: "ゴリミー: 頼んでいないパスワード再設定のメール（2026-01-12）"
     url: "https://gori.me/facebook/instagram/163035"
     accessedAt: "2026-12-23"
+  - label: "GIGAZINE: Meta Oneと各Plusの日本の料金（2026-09-16）"
+    url: "https://gigazine.net/news/20260916-meta-one"
+    accessedAt: "2026-12-23"
   - label: "ITmedia NEWS: 公開アカウントの再利用を防ぐ設定（2026-07-08）"
     url: "https://www.itmedia.co.jp/news/article/2607/08/1260708087/"
     accessedAt: "2026-12-23"
@@ -169,6 +172,8 @@ Instagramは、写真と動画を見せ合うサービスだ。2010年に、撮�
 
 :::fact
 発表の記事が挙げている機能は、ストーリーズ、見る側の下見、プロフィールの飾りの3つにまとまっている。広告がなくなるとは書かれていない（Meta公式、Web担当者Forum）。
+
+2026年9月には、Instagram、Facebook、[WhatsApp](/ja/articles/whatsapp)の3つのPlusと、Meta AIの利用枠をまとめた「Meta One Core」も月949円で始まった。3つを別々に契約すると合わせて月877円なので、差の72円がAIの分にあたる（GIGAZINE）。
 :::
 
 :::guess
