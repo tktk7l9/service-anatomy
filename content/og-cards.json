@@ -219,6 +219,12 @@
     "image": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/665643dd8c7ac752237b5cef_Discord-OG-1200x630.jpg",
     "fetchedAt": "2026-08-06"
   },
+  "dropbox": {
+    "url": "https://www.dropbox.com/",
+    "title": "Dropbox",
+    "fetchedAt": "2026-12-23",
+    "siteName": "Dropbox"
+  },
   "duolingo": {
     "url": "https://www.duolingo.com/",
     "title": "Learn a language for free",
