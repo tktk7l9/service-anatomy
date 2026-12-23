@@ -48,6 +48,7 @@ const ja = {
     tagsLabel: "タグ",
     scoresTitle: "解剖スコア",
     scoresNote: "編集部による主観的評価（5点満点）",
+    scoreOverall: "総合",
     scoreAxes: {
       product: "プロダクト",
       ux: "UX",

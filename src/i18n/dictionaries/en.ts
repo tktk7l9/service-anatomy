@@ -46,6 +46,7 @@ const en: Dictionary = {
     tagsLabel: "Tags",
     scoresTitle: "Anatomy score",
     scoresNote: "Editorial, subjective ratings out of 5",
+    scoreOverall: "Overall",
     scoreAxes: {
       product: "Product",
       ux: "UX",

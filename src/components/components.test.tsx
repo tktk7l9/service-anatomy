@@ -1,7 +1,8 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import { makeArticle, makeFrontmatter } from "@/engine/articles/__fixtures__/factories";
 import { buildScoreTrend } from "@/engine/articles/revision-trend";
+import { SCORE_AXES } from "@/engine/articles/schema";
 import { renderMarkdown } from "@/engine/markdown/render";
 import { extractToc } from "@/engine/markdown/toc";
 import en from "@/i18n/dictionaries/en";
@@ -485,9 +486,19 @@ describe("components smoke", () => {
         dict={ja}
       />,
     );
-    expect(screen.getByText("Alpha")).toBeInTheDocument();
-    expect(screen.getByText("Beta")).toBeInTheDocument();
-    expect(screen.getAllByText("4.5").length).toBeGreaterThan(0);
+    expect(screen.getAllByRole("columnheader").map((th) => th.textContent)).toEqual(["Alpha", "Beta"]);
+    const rows = screen.getAllByRole("row").slice(1);
+    expect(rows.map((row) => within(row).getByRole("rowheader").textContent)).toEqual([
+      ...SCORE_AXES.map((axis) => ja.article.scoreAxes[axis]),
+      ja.article.scoreOverall,
+    ]);
+    expect(rows.map((row) => within(row).getAllByRole("cell").map((td) => td.textContent))).toEqual([
+      ["4.0", "3.0"],
+      ["3.5", "4.0"],
+      ["3.0", "4.5"],
+      ["4.5", "3.0"],
+      ["3.8", "3.6"],
+    ]);
   });
 
   it("ComparisonAffiliates renders one card per side under its service name, in order", () => {
