@@ -6,11 +6,11 @@ lead: "In November 2021, Render launched free web services. Almost a year later 
 category: dev-tool
 tags: [paas, hosting, kubernetes, indie-dev]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 expires:
-  - date: "2026-12-31"
-    claim: "Render Sandboxes being in public beta, with its beta pricing and limits, and the status of the remaining features the February 2026 announcement placed in the coming months (object storage, shared filesystem, AI gateway)"
+  - date: "2027-01-31"
+    claim: "Render Sandboxes being in public beta and shared filesystems in alpha, with the beta prices, limits and Oregon-only availability, and whether the object storage and AI gateway from the February 2026 announcement have arrived"
   - date: "2027-01-31"
     claim: "The pricing page's startup credits (up to $100K) and migration credits (up to $10K) (unchanged on 2026-12-15; no end date is stated)"
 serviceUrl: "https://render.com/"
@@ -91,7 +91,7 @@ techStack:
 sources:
   - label: "Render official: Pricing"
     url: "https://render.com/pricing"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-23"
   - label: "Render official blog: Better pricing for fast-growing teams (2026-04-23)"
     url: "https://render.com/blog/better-pricing-for-fast-growing-teams.md"
     accessedAt: "2026-11-02"
@@ -154,7 +154,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Render docs: Intro to Render Sandboxes"
     url: "https://render.com/docs/sandboxes.md"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-23"
   - label: "Render docs: Render Workflows"
     url: "https://render.com/docs/workflows.md"
     accessedAt: "2026-11-02"
@@ -203,6 +203,21 @@ sources:
   - label: "Render docs: Migrate from Railway to Render"
     url: "https://render.com/docs/migrate-from-railway.md"
     accessedAt: "2026-11-02"
+  - label: "Render official blog: Render Workflows are now generally available (December 2026)"
+    url: "https://render.com/blog/render-workflows-generally-available"
+    accessedAt: "2026-12-23"
+  - label: "Render official blog: upcoming changes to Workflows pricing (2026-08-10)"
+    url: "https://render.com/blog/upcoming-changes-to-workflows-pricing"
+    accessedAt: "2026-12-23"
+  - label: "Render official blog: introducing Render Sandboxes (2026-11-04)"
+    url: "https://render.com/blog/introducing-render-sandboxes"
+    accessedAt: "2026-12-23"
+  - label: "Render docs: limits and pricing for Sandboxes"
+    url: "https://render.com/docs/sandboxes-limits"
+    accessedAt: "2026-12-23"
+  - label: "Render: changelog"
+    url: "https://render.com/changelog"
+    accessedAt: "2026-12-23"
 ---
 
 Cloud pricing has been drifting toward "pay only for what you use." Render keeps to a slightly old-fashioned way of selling inside that drift: you pick a box with a set amount of CPU and memory and pay a monthly price for it, and the box keeps running whether requests arrive or not. What makes Render interesting is how it makes this "box that never stops" work, through a free tier, flat entry plans, and its own Kubernetes assembled on top of AWS and Google Cloud.
@@ -295,7 +310,15 @@ Render's technical choices can be summed up as "rent the compute, but keep the l
 :::
 
 :::fact
-Three products stand out for agents. Render Workflows went into public beta on April 7, 2026: you define TypeScript or Python functions as tasks and leave retries, state management, and parallel execution to Render, with each task able to run for up to 24 hours. Render Sandboxes is an environment for running untrusted code in isolation, marked as public beta in the official docs and described on the pricing page as isolated microVMs. The MCP server lets AI apps such as Claude Code, Codex, and Cursor create and redeploy services and analyze logs. The rest of the February 2026 plan includes native object storage, a shared filesystem, an AI gateway, and unified observability. On the pricing page as checked on 2026-11-02 we found no object storage pricing, while the careers page listed roles for it.
+Three products stand out for agents.
+
+The first, Render Workflows, takes TypeScript or Python functions and handles retries, saved state and parallel runs for you. It went into public beta on April 7, 2026 and became generally available in December. If a run is interrupted, it skips the steps already finished and carries on. One run can last up to 24 hours, and a run that is only waiting can sleep for up to 30 days. Since September 2026 the standard price is "Flex", which does not charge for waiting: $0.20 per CPU-hour used and $0.05 per GB-hour of memory.
+
+The second, Render Sandboxes, is a place to run things you cannot fully trust, such as code written by an AI. Each one runs in its own small virtual machine (Firecracker). It entered public beta on November 4, 2026 and costs $0.12 per CPU-hour used, plus $0.038 an hour for each 2 GB of memory. You can run up to 100 at once on the free Hobby plan, 5,000 on Pro and 10,000 on Scale, and only in Oregon. On December 22 a trial began of shared filesystems, which let several sandboxes read and write the same storage.
+
+The third, the MCP server, lets AI apps such as Claude Code, Codex, and Cursor create and redeploy services and analyze logs.
+
+Of the plans announced in February 2026, object storage and an AI gateway were still missing from the pricing page and the changelog as of December 23, 2026.
 :::
 
 ## Business model
