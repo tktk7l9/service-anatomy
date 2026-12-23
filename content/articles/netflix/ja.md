@@ -101,6 +101,14 @@ sources:
   - label: "セレクトラ: LYPプレミアム with Netflixの料金と注意点（2026-12-07更新）"
     url: "https://selectra.jp/streaming/netflix/lyp-premium"
     accessedAt: "2026-12-23"
+cancellation:
+  plan: "3つのプランすべて"
+  ends: period-end
+  refund: none
+  note: "早めに手続きをしても、請求期間の終わりまで見られる。カードで払う人は、やめる代わりに1か月ずつ、最長3か月まで止められる。"
+  sourceUrls:
+    - "https://help.netflix.com/ja/node/407"
+    - "https://charagoo.jp/netflix-price/"
 ---
 
 ## サービス解説

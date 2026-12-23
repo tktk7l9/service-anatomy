@@ -11,6 +11,7 @@ import {
 } from "@/engine/content/validators";
 import { parseExpires, type ExpiringClaim } from "@/engine/content/expires";
 import { parseAiTraining, type AiTraining } from "./ai-training";
+import { parseCancellation, type Cancellation } from "./cancellation";
 import { parseIncidents, type Incident } from "./incidents";
 import { parseUpcoming, type UpcomingChange } from "./upcoming";
 import { isCategoryId, type CategoryId } from "./taxonomy";
@@ -85,6 +86,8 @@ export interface ArticleFrontmatter {
   expires?: ExpiringClaim[];
   /** Whether user content trains AI, per plan (see ai-training.ts). Set it when the body answers this. */
   aiTraining?: AiTraining;
+  /** What happens to a paid plan once it is cancelled (see cancellation.ts). Set it when the body answers this. */
+  cancellation?: Cancellation;
   /** Leaks and break-ins that touched users (see incidents.ts). Set it when the body describes one. */
   incidents?: Incident[];
   /** Announced changes users should know about (see upcoming.ts). Set it when the body announces one. */
@@ -243,6 +246,7 @@ export function parseFrontmatter(data: unknown, context: string): ArticleFrontma
     affiliate: parseAffiliate(obj, context),
     expires: parseExpires(obj, context),
     aiTraining: parseAiTraining(obj, sources, context),
+    cancellation: parseCancellation(obj, sources, context),
     incidents: parseIncidents(obj, sources, context),
     upcoming: parseUpcoming(obj, sources, context),
   };

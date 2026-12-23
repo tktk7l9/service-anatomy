@@ -1,5 +1,6 @@
 import { expiresParityIssues } from "@/engine/content/expires";
 import { aiTrainingParityIssues } from "./ai-training";
+import { cancellationParityIssues } from "./cancellation";
 import { incidentParityIssues } from "./incidents";
 import type { Article } from "./load";
 import { upcomingParityIssues } from "./upcoming";
@@ -73,6 +74,7 @@ export function localeParityIssues(article: Article): string[] {
   }
   issues.push(...expiresParityIssues(ja.expires, en.expires));
   issues.push(...aiTrainingParityIssues(ja.aiTraining, en.aiTraining));
+  issues.push(...cancellationParityIssues(ja.cancellation, en.cancellation));
   issues.push(...incidentParityIssues(ja.incidents, en.incidents));
   issues.push(...upcomingParityIssues(ja.upcoming, en.upcoming));
   if (ja.affiliate?.url !== en.affiliate?.url) {

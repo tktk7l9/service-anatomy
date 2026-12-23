@@ -10,6 +10,7 @@ import {
   articlesByCategory,
   articlesByTag,
   articlesByTech,
+  cancellationGroups,
   ogCardFor,
   relatedTo,
   usedCategories,
@@ -48,6 +49,13 @@ describe("articles/index", () => {
   it("aiTrainingGroups holds every article that states aiTraining exactly once", () => {
     const grouped = aiTrainingGroups().flatMap((group) => group.articles);
     const stated = ALL_ARTICLES.filter((article) => article.ja.frontmatter.aiTraining);
+    expect(new Set(grouped)).toEqual(new Set(stated));
+    expect(grouped).toHaveLength(stated.length);
+  });
+
+  it("cancellationGroups holds every article that states cancellation exactly once", () => {
+    const grouped = cancellationGroups().flatMap((group) => group.articles);
+    const stated = ALL_ARTICLES.filter((article) => article.ja.frontmatter.cancellation);
     expect(new Set(grouped)).toEqual(new Set(stated));
     expect(grouped).toHaveLength(stated.length);
   });

@@ -91,6 +91,9 @@ sources:
   - label: "PetaPixel: Midjourneyの最初の動画モデルV1（2025-06-20、英語）"
     url: "https://petapixel.com/2025/06/20/midjourney-arrives-in-the-ai-video-space-with-v1-model/"
     accessedAt: "2026-12-23"
+  - label: "Midjourney公式ドキュメント: 解約（英語）"
+    url: "https://docs.midjourney.com/hc/en-us/articles/25384024738573"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "プロンプトなど、利用者が入れた内容"
@@ -99,6 +102,13 @@ aiTraining:
   sourceUrls:
     - "https://docs.midjourney.com/hc/en-us/articles/42829949256205-AB2013-Documentation"
     - "https://isittrainingonme.com/app/midjourney/"
+cancellation:
+  plan: "有料プラン"
+  ends: period-end
+  refund: unstated
+  note: "請求期間の終わりまで、残った高速の生成時間も使える。作った画像と履歴は残る。"
+  sourceUrls:
+    - "https://docs.midjourney.com/hc/en-us/articles/25384024738573"
 ---
 
 普通のスタートアップは、まずアプリを作る。Midjourneyはそれを省略した。[Discord](/ja/articles/discord)のサーバーを1つ借り、`/imagine`というコマンド1つを製品にして、外部資金を一度も受けずに黒字化した。いまは自社のサイトが主な入口になり、2026年には全身を撮る超音波のスキャナーまで発表している。借り物の場所から始めた会社が、黒字で得た自由を何に使ったのかを見ていく。

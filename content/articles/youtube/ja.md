@@ -98,6 +98,9 @@ sources:
   - label: "総務省: 令和7年度 情報通信メディアの利用時間と情報行動に関する調査報告書（2026-06-26公表、PDF）"
     url: "https://www.soumu.go.jp/main_content/001079136.pdf"
     accessedAt: "2026-12-23"
+  - label: "YouTubeヘルプ: Premiumの解約（英語）"
+    url: "https://support.google.com/youtube/answer/6308278?hl=en"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "動画を投稿する人"
@@ -120,6 +123,13 @@ upcoming:
     summary: "ソフトバンクの携帯電話の利用者が受けられるYouTube Premiumの割引が、最大25%から10%になる。"
     sourceUrls:
       - "https://www.softbank.jp/mobile/info/personal/news/price_plan/20261111a/"
+cancellation:
+  plan: "YouTube Premium"
+  ends: period-end
+  refund: unstated
+  note: "請求期間の終わりまで特典が続く。やめる代わりに、一時停止もできる。iPhoneのアプリから入った人は、Appleのアカウントの画面でやめる。"
+  sourceUrls:
+    - "https://support.google.com/youtube/answer/6308278?hl=en"
 ---
 
 YouTubeは、誰でも動画を投稿でき、誰でも無料で見られるサービスだ。日本では月に8,000万人が使う。18歳以上でインターネットを使う人の95%にあたり、もはや使っていない人を探すほうが難しい。

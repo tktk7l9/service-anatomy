@@ -153,6 +153,12 @@ sources:
   - label: "MacRumors: 1Password getting more expensive starting in March (2026-02-24)"
     url: "https://www.macrumors.com/2026/02/24/1password-march-price-increase/"
     accessedAt: "2026-12-23"
+  - label: "1Password Support: refund policy"
+    url: "https://support.1password.com/refund-policy/"
+    accessedAt: "2026-12-23"
+  - label: "1Password Support: if your account is frozen"
+    url: "https://support.1password.com/frozen-account/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Vault contents"
@@ -168,6 +174,14 @@ incidents:
     sourceUrls:
       - "https://1password.com/blog/update-on-nov-2026-security-incident"
       - "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+cancellation:
+  plan: "Individual and family plans"
+  ends: period-end
+  refund: none
+  note: "It works to the end of the billing period, and then the account is frozen. You can still see your items, copy passwords and copy items to vaults elsewhere, but not add, edit or fill them in the browser. Past payments are not refunded."
+  sourceUrls:
+    - "https://support.1password.com/refund-policy/"
+    - "https://support.1password.com/frozen-account/"
 ---
 
 A password manager is a tool for gathering every key in one place. The price of that convenience is that if the one place falls, everything falls. 1Password's answer has been a design in which the vault stays shut even if the provider's servers are stolen outright. And it has stretched that same design into a business that protects developers' API keys, employees' devices, and the credentials of AI agents.

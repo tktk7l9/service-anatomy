@@ -6,7 +6,7 @@ lead: "「手軽な質問と数時間の自律コーディングが、利用者�
 category: dev-tool
 tags: [ai, developer-tools, code-assistant, coding-agent, github, usage-based-pricing]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-11-02"
 serviceUrl: "https://github.com/features/copilot"
 vendor: "GitHub, Inc.（Microsoft傘下）"
@@ -190,6 +190,9 @@ sources:
   - label: "GitHub公式ブログ: GitHubの社内リポジトリへの不正アクセスの調査（2026-05-20公開、05-26更新）"
     url: "https://blog.github.com/security/investigating-unauthorized-access-to-githubs-internal-repositories/"
     accessedAt: "2026-12-22"
+  - label: "GitHub Docs: Copilotのプランの確認と変更（英語）"
+    url: "https://docs.github.com/en/copilot/how-tos/manage-your-account/view-and-change-your-copilot-plan"
+    accessedAt: "2026-12-23"
 expires:
   - date: "2026-12-30"
     claim: "コードレビューの請求先の既定が、12月30日に組織へ変わる予定。変わったあとの記述に直す"
@@ -234,6 +237,13 @@ upcoming:
     summary: "100万トークンあたり、MAI Code 2は入力0.50ドル、出力2.50ドルから、1.00ドルと5.00ドルになる。MAI Code 2 Flashも2倍になる。"
     sourceUrls:
       - "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"
+cancellation:
+  plan: "個人の有料プラン"
+  ends: period-end
+  refund: unstated
+  note: "請求期間の終わりまで今の機能が使え、そのあと自動でCopilot Freeになる。"
+  sourceUrls:
+    - "https://docs.github.com/en/copilot/how-tos/manage-your-account/view-and-change-your-copilot-plan"
 ---
 
 GitHub Copilotを説明するときに、いまも「AIペアプログラマー」という呼び名が使われることがある。ただ料金表を開くと、そこに並んでいるのは別の商品だ。月10ドルの定額で売り出された補完ツールは、2026年6月1日にトークン単位の従量課金へ移った。補完だけは枠の外に残り、チャットとエージェントは1クレジット0.01ドルのメーターで測られる。本稿は、当サイトが2026年11月2日に読んだ公式の料金表・ドキュメントと、MicrosoftのIRサイトに載る決算説明会の記録から、Copilotが何を売る商品になったのかを解剖する。当サイトは製品を長期間使い込んだ体験を書いているのではなく、公開情報を突き合わせている。

@@ -6,7 +6,7 @@ lead: "Known for search that answers with sources, Perplexity changed a great de
 category: ai-tool
 tags: [ai-search, answer-engine, llm-routing, api, publisher-licensing]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://www.perplexity.ai/"
 vendor: "Perplexity AI, Inc."
@@ -102,6 +102,9 @@ sources:
   - label: "Perplexity Help Center: Data Collection at Perplexity"
     url: "https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity"
     accessedAt: "2026-12-22"
+  - label: "Perplexity Help Center: canceling a subscription"
+    url: "https://www.perplexity.ai/help-center/en/articles/10354283-canceling-a-subscription.md"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Free, Pro, Max"
@@ -111,6 +114,13 @@ aiTraining:
   note: "Turn off \"AI data retention\" under Preferences in the account settings. Training data already collected cannot be deleted."
   sourceUrls:
     - "https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity"
+cancellation:
+  plan: "Pro"
+  ends: period-end
+  refund: unstated
+  note: "The account goes back to the free version when the billing cycle ends. If you joined through the App Store or Google Play, Perplexity's settings do not show a cancel option; use the store's own screen."
+  sourceUrls:
+    - "https://www.perplexity.ai/help-center/en/articles/10354283-canceling-a-subscription.md"
 ---
 
 ## Service overview

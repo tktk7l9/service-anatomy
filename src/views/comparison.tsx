@@ -1,5 +1,6 @@
 import { AffiliateNotice } from "@/components/affiliate-notice";
 import { AiTrainingBox } from "@/components/ai-training";
+import { CancellationBox } from "@/components/cancellation";
 import { ComparisonAffiliates } from "@/components/comparison-affiliates";
 import { ComparisonScorecard } from "@/components/comparison-scorecard";
 import { ComparisonTechStack } from "@/components/comparison-techstack";
@@ -46,6 +47,8 @@ export function ComparisonView({
   const serviceB = articleB[locale].frontmatter.service;
   const trainingA = articleA[locale].frontmatter.aiTraining;
   const trainingB = articleB[locale].frontmatter.aiTraining;
+  const cancellationA = articleA[locale].frontmatter.cancellation;
+  const cancellationB = articleB[locale].frontmatter.cancellation;
   const diff = techOverlap(articleA[locale].frontmatter.techStack, articleB[locale].frontmatter.techStack);
   const url = `${BASE_URL}/${locale}/compare/${comparison.slug}`;
   // Affiliate links come from the two compared articles. This one list drives both the notice
@@ -107,6 +110,17 @@ export function ComparisonView({
       <ComparisonTechStack diff={diff} serviceA={serviceA} serviceB={serviceB} locale={locale} dict={dict} />
 
       <div className="prose" dangerouslySetInnerHTML={{ __html: html }} />
+
+      {cancellationA && cancellationB && (
+        <CancellationBox
+          sides={[
+            { service: serviceA, cancellation: cancellationA },
+            { service: serviceB, cancellation: cancellationB },
+          ]}
+          locale={locale}
+          dict={dict}
+        />
+      )}
 
       {trainingA && trainingB && (
         <AiTrainingBox

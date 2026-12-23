@@ -131,6 +131,9 @@ sources:
   - label: "Al Jazeera: Google's Gemini AI hacks 3 companies in security test, then stops (2026-09-19)"
     url: "https://www.aljazeera.com/news/2026/9/19/googles-gemini-ai-hacks-3-companies-in-security-test-then-stops"
     accessedAt: "2026-12-23"
+  - label: "Google One Help: cancel your membership"
+    url: "https://support.google.com/googleone/answer/9056360?hl=en"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Personal accounts (18 and over)"
@@ -147,6 +150,13 @@ upcoming:
     advice: "If you use the API, revisit your spending limit on the assumption that the bill for these models doubles from January."
     sourceUrls:
       - "https://thenextweb.com/news/gemini-api-prices-double-carbon-argon-flash"
+cancellation:
+  plan: "Google One, including the Google AI plans"
+  ends: period-end
+  refund: none
+  note: "Storage and benefits last to the end of the billing cycle. In most countries there is no refund. After that you have 15 GB; while you are over it, Gmail stops sending and receiving, and you cannot add to Drive or back up photos. If you joined in the App Store, cancel there."
+  sourceUrls:
+    - "https://support.google.com/googleone/answer/9056360?hl=en"
 ---
 
 ## Service overview

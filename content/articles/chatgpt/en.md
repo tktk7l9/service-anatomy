@@ -146,6 +146,9 @@ sources:
   - label: "OpenAI: Misalignment and control reports and notices"
     url: "https://openai.com/safety-alignment/misalignment-reports/"
     accessedAt: "2026-12-23"
+  - label: "OpenAI Help Center: canceling your ChatGPT subscription"
+    url: "https://help-lb.openai.com/en/articles/7232927"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Free, Plus, Pro"
@@ -155,6 +158,13 @@ aiTraining:
   note: "Turn off \"Improve the model for everyone\" under Data controls and later conversations are not used. What you send with the rating buttons still may be."
   sourceUrls:
     - "https://isittrainingonme.com/app/openai/"
+cancellation:
+  plan: "Plus and other paid plans"
+  ends: period-end
+  refund: none
+  note: "You can use it until the next billing date. To avoid the next charge, cancel at least 24 hours before it. Fees are described as non-refundable, though a separate page explains how to ask. Deleting the account also ends the plan, but that cannot be undone."
+  sourceUrls:
+    - "https://help-lb.openai.com/en/articles/7232927"
 ---
 
 ## About the service

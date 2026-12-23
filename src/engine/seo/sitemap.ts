@@ -30,6 +30,7 @@ export function sitemapEntries(): SitemapEntry[] {
     add("/about");
     add(DISCLOSURE_PATH);
     add("/ai-training");
+    add("/cancel");
     add("/incidents");
     add("/upcoming");
     for (const article of ALL_ARTICLES) add(`/articles/${article.slug}`, article.ja.frontmatter.updatedAt);

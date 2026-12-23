@@ -108,6 +108,9 @@ sources:
   - label: "9to5Mac: Notion shutting down its AI-powered email client (2026-06-25)"
     url: "https://9to5mac.com/2026/06/25/notion-shutting-down-its-ai-powered-email-client-including-mac-and-ios-apps/"
     accessedAt: "2026-12-23"
+  - label: "Notion Help: upgrade or downgrade your plan"
+    url: "https://www.notion.com/help/upgrade-or-downgrade-your-plan"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "All plans"
@@ -124,6 +127,13 @@ incidents:
     sourceUrls:
       - "https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor"
       - "https://www.bleepingcomputer.com/news/security/notion-says-fireworks-breach-exposed-customer-ai-chat-transcripts/"
+cancellation:
+  plan: "Paid plans"
+  ends: period-end
+  refund: conditional
+  note: "Paid features work to the end of the billing period. You get a refund if you go back within three days of signing up for a monthly plan, or 30 days for a yearly one. On the Free plan, a workspace has 512 MB for files."
+  sourceUrls:
+    - "https://www.notion.com/help/upgrade-or-downgrade-your-plan"
 ---
 
 Notes, wikis, task boards, databases — features that normally become separate apps. Notion bet on expressing all of them with a single abstraction: the block. The bet paid off as product flexibility, but it charged engineering a heavy price — every user's every piece of content converges into one colossal table. Here we dissect the flagship of the cloud-side approach, the exact opposite of the local-file bet made by [Obsidian](/en/articles/obsidian).

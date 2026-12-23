@@ -117,6 +117,9 @@ sources:
   - label: "GameBusiness.jp: Twitchの新しい社長にDiscordの会長（2026-12-04）"
     url: "https://www.gamebusiness.jp/article/2026/12/04/28989.html"
     accessedAt: "2026-12-23"
+  - label: "Discordヘルプ: Nitroの解約（英語）"
+    url: "https://support.discord.com/hc/articles/19580873036695"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "メッセージなどのデータ"
@@ -140,6 +143,13 @@ incidents:
     advice: "自分のサーバーに入れているボットと、その権限を見直す。"
     sourceUrls:
       - "https://www.digitalcitizen.life/double-counter-discord-bot-breach-275000-emails/"
+cancellation:
+  plan: "Nitro"
+  ends: period-end
+  refund: conditional
+  note: "請求期間の終わりまで特典が続く。それまでは、やめる手続きを取り消せる。買ったのと同じ種類の端末でやめる必要があり、iPhoneで買った人はAppleの画面でやめる。返金は、公式の返金の条件に当てはまるときだけ。"
+  sourceUrls:
+    - "https://support.discord.com/hc/articles/19580873036695"
 ---
 
 2015年、ゲーム中に使える軽い音声チャットとして生まれたDiscordは、いつの間にか勉強会・OSS・推し活・AIコミュニティまで、あらゆる「常設の溜まり場」の既定値になった。その裏側は、流行の技術を次々と試す実験場ではない。「困るまで替えない、困ったら躊躇なく替える」という現実主義の見本市だ。

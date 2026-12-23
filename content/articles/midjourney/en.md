@@ -91,6 +91,9 @@ sources:
   - label: "PetaPixel: Midjourney arrives in the AI video space with V1 (2025-06-20)"
     url: "https://petapixel.com/2025/06/20/midjourney-arrives-in-the-ai-video-space-with-v1-model/"
     accessedAt: "2026-12-23"
+  - label: "Midjourney docs: canceling your subscription"
+    url: "https://docs.midjourney.com/hc/en-us/articles/25384024738573"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Prompts and other content you provide"
@@ -99,6 +102,13 @@ aiTraining:
   sourceUrls:
     - "https://docs.midjourney.com/hc/en-us/articles/42829949256205-AB2013-Documentation"
     - "https://isittrainingonme.com/app/midjourney/"
+cancellation:
+  plan: "Paid plans"
+  ends: period-end
+  refund: unstated
+  note: "Everything, including fast time you have left, works to the end of the billing cycle. Your images and history stay."
+  sourceUrls:
+    - "https://docs.midjourney.com/hc/en-us/articles/25384024738573"
 ---
 
 Most startups build an app first. Midjourney skipped that step: it rented a single [Discord](/en/articles/discord) server, turned one command, `/imagine`, into its entire product, and reached profitability without ever taking outside capital. Today its own website is the main entrance, and in 2026 it even announced an ultrasound scanner for the whole body. This looks at what a company that started in a borrowed place did with the freedom its profits bought.

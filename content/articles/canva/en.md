@@ -94,6 +94,9 @@ sources:
   - label: "Canva: plans and pricing (Japanese page)"
     url: "https://www.canva.com/ja_jp/pricing/"
     accessedAt: "2026-12-23"
+  - label: "Uravation: cancelling Canva and refunds, checked against its help pages (in Japanese)"
+    url: "https://uravation.com/media/canva-cancel-refund-guide-2026/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Personal (Free, Pro)"
@@ -112,6 +115,13 @@ incidents:
     sourceUrls:
       - "https://www.cyberdaily.au/security/14317-exclusive-aussie-software-giant-canva-confirms-third-party-data-incident"
       - "https://innovatopia.jp/cyber-security/cyber-security-news/118944/"
+cancellation:
+  plan: "Pro"
+  ends: period-end
+  refund: conditional
+  note: "Paid features work to the end of the billing period. Your designs still open on the free plan, but Pro elements in them carry a watermark. Storage drops from 100 GB to 5 GB. Refunds are not normally given, and each request is judged on its own."
+  sourceUrls:
+    - "https://uravation.com/media/canva-cancel-refund-guide-2026/"
 ---
 
 A student founder rejected by more than 100 venture capitalists grew a company to a $42 billion valuation while keeping outside-capital dependence to a minimum. Up to that point, Canva was a model of contrarian, financially disciplined growth. In 2026 that discipline met a new opponent: the cost of AI.

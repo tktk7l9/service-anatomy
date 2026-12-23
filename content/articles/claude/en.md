@@ -116,6 +116,9 @@ sources:
   - label: "The New Stack: Anthropic launches Claude Design (April 2026)"
     url: "https://thenewstack.io/anthropic-claude-design-launch/"
     accessedAt: "2026-12-23"
+  - label: "Claude Help Center: cancel Claude Pro or Max"
+    url: "https://support.claude.com/en/articles/8325617-cancel-claude-pro-or-max"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Free, Pro, Max (including Claude Code)"
@@ -126,6 +129,13 @@ aiTraining:
   sourceUrls:
     - "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings"
     - "https://isittrainingonme.com/app/anthropic/"
+cancellation:
+  plan: "Pro, Max"
+  ends: period-end
+  refund: unstated
+  note: "You can use it to the end of the billing period. To avoid the next charge, cancel at least 24 hours before it. Extra usage you bought is not refunded and works only while you have a paid plan. If you joined on a phone, cancel with Apple or Google Play."
+  sourceUrls:
+    - "https://support.claude.com/en/articles/8325617-cancel-claude-pro-or-max"
 ---
 
 ## Service overview

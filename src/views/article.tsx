@@ -1,4 +1,5 @@
 import { AiTrainingBox } from "@/components/ai-training";
+import { CancellationBox } from "@/components/cancellation";
 import { ArticleBody } from "@/components/article-body";
 import { ArticleCard } from "@/components/article-card";
 import { HeroArt } from "@/components/hero-art";
@@ -145,6 +146,14 @@ export function ArticleView({
           <ArticleBody html={html} frontmatter={frontmatter} locale={locale} dict={dict} />
 
           <UpcomingBox changes={frontmatter.upcoming} today={today} locale={locale} dict={dict} />
+
+          {frontmatter.cancellation && (
+            <CancellationBox
+              sides={[{ service: frontmatter.service, cancellation: frontmatter.cancellation }]}
+              locale={locale}
+              dict={dict}
+            />
+          )}
 
           {frontmatter.aiTraining && (
             <AiTrainingBox

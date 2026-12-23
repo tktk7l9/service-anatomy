@@ -1274,7 +1274,7 @@ main:focus {
   color: var(--ink-faint);
 }
 
-/* Pages that gather one topic from the articles (/[locale]/ai-training, /[locale]/incidents), and
+/* Pages that gather one topic from the articles (/[locale]/ai-training, /[locale]/cancel, …), and
    the boxes with the same facts on article and comparison pages */
 .home-hero .home-topic {
   margin-top: 1.2rem;
@@ -1366,6 +1366,36 @@ main:focus {
 
 .training-off,
 .training-none {
+  color: var(--fact);
+}
+
+.cancel-plan {
+  margin: 0;
+  font-size: 0.88rem;
+}
+
+.cancel-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cancel-at-once {
+  color: var(--accent);
+}
+
+.cancel-varies,
+.refund-none,
+.refund-conditional,
+.refund-unstated {
+  border-style: dashed;
+  color: var(--ink-soft);
+}
+
+.cancel-period-end {
   color: var(--fact);
 }
 

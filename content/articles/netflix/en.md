@@ -101,6 +101,14 @@ sources:
   - label: "Selectra: LYP Premium with Netflix, prices and cautions (updated 2026-12-07, in Japanese)"
     url: "https://selectra.jp/streaming/netflix/lyp-premium"
     accessedAt: "2026-12-23"
+cancellation:
+  plan: "All three plans"
+  ends: period-end
+  refund: none
+  note: "You can watch to the end of the billing period, however early you cancel. If you pay by card, you can pause a month at a time instead, up to three months."
+  sourceUrls:
+    - "https://help.netflix.com/ja/node/407"
+    - "https://charagoo.jp/netflix-price/"
 ---
 
 ## Service overview

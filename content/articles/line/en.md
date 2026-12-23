@@ -132,6 +132,9 @@ sources:
   - label: "Ministry of Internal Affairs and Communications: FY2025 survey of media use (published 2026-06-26, PDF, in Japanese)"
     url: "https://www.soumu.go.jp/main_content/001079136.pdf"
     accessedAt: "2026-12-23"
+  - label: "Appllio: cancelling LYP Premium, and what you lose (in Japanese)"
+    url: "https://appllio.com/lyp-premium-cancellation"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "History of chats with friends"
@@ -150,6 +153,13 @@ incidents:
     summary: "One of the LINE games sent user identifiers and other data to an outside company for about four years without approval or notice. About 8.03 million records were involved, and the communications ministry issued administrative guidance."
     sourceUrls:
       - "https://www.soumu.go.jp/menu_news/s-news/01kiban18_01000286.html"
+cancellation:
+  plan: "LYP Premium"
+  ends: varies
+  refund: none
+  note: "If you joined on the web, the benefits stop when you finish cancelling. You are billed on the 1st, so do it at the end of the month. If you joined in the app, they last until the expiry date. Either way, videos in albums are deleted after 30 days."
+  sourceUrls:
+    - "https://appllio.com/lyp-premium-cancellation"
 ---
 
 "I got here safely" to the family, a table at a restaurant, a notice from school: in Japan they all pass through the same green app. LINE has become less a tool you choose to use than a foundation that things assume you have. A foundation is judged less by its convenience than by how it breaks and how it leaks. This article looks at what LINE had sealed, and what was open, through the events of 2026.

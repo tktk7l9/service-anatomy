@@ -153,6 +153,12 @@ sources:
   - label: "MacRumors: 1Passwordの個人・家族プランが3月から値上げ（2026-02-24、英語）"
     url: "https://www.macrumors.com/2026/02/24/1password-march-price-increase/"
     accessedAt: "2026-12-23"
+  - label: "1Passwordサポート: 返金の方針（英語）"
+    url: "https://support.1password.com/refund-policy/"
+    accessedAt: "2026-12-23"
+  - label: "1Passwordサポート: 凍結されたアカウントでできること（英語）"
+    url: "https://support.1password.com/frozen-account/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "保管庫の中身"
@@ -168,6 +174,14 @@ incidents:
     sourceUrls:
       - "https://1password.com/blog/update-on-nov-2026-security-incident"
       - "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+cancellation:
+  plan: "個人・家族のプラン"
+  ends: period-end
+  refund: none
+  note: "請求期間の終わりまで使え、そのあとアカウントが凍結される。凍結されても、保存したものを見る、パスワードをコピーする、ほかの保管庫へ写すことはできる。足す、直す、ブラウザーで自動入力することはできない。払った分の返金はない。"
+  sourceUrls:
+    - "https://support.1password.com/refund-policy/"
+    - "https://support.1password.com/frozen-account/"
 ---
 
 パスワード管理アプリは、全部の鍵を1か所に集める道具だ。便利さと引き換えに、その1か所が破られたら終わる。1Passwordはこの弱点に、「提供元のサーバーが丸ごと盗まれても、金庫は開かない」という設計で答えてきた。そして同じ設計を、開発者のAPIキーや社員の端末、AIエージェントの資格情報を守る商売にまで広げている。

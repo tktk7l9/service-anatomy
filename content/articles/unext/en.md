@@ -106,6 +106,14 @@ sources:
   - label: "Japan Dev: U-NEXT's tech stack (third-party summary, not verified by the company)"
     url: "https://japan-dev.com/companies/unext"
     accessedAt: "2026-12-23"
+cancellation:
+  plan: "Monthly plan (signed up on the web)"
+  ends: at-once
+  refund: none
+  note: "You are billed on the 1st, so cancel just before the month ends. Points left over can be used until they expire, and books and videos you bought stay."
+  sourceUrls:
+    - "https://usedoor.jp/howto/web/web-service/u-next-kaiyaku/"
+    - "https://www.suyamatakuji.com/unext-itsu-keiyaku"
 ---
 
 U-NEXT is a Japanese service that puts films, drama, anime, sport, magazines and e-books under one contract. At the end of August 2026 it had 5.4 million paying members, the most of any video service run by a Japanese company.

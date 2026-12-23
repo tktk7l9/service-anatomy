@@ -145,6 +145,9 @@ sources:
   - label: "Grammarly公式ヘルプ: Product Improvement and Training Control"
     url: "https://support.grammarly.com/hc/en-us/articles/25555503115277-Product-Improvement-and-Training-Control"
     accessedAt: "2026-12-22"
+  - label: "Grammarlyサポート: 解約（英語）"
+    url: "https://support.grammarly.com/hc/en-us/articles/115000090172"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Free・個人のPro"
@@ -156,6 +159,13 @@ aiTraining:
   note: "「Data Training」の設定でオフにできる。複数人の契約で変えられるのは管理者だけ。文章の統計のような内容以外のデータは、オフでも使われることがある。"
   sourceUrls:
     - "https://support.grammarly.com/hc/en-us/articles/25555503115277-Product-Improvement-and-Training-Control"
+cancellation:
+  plan: "有料プラン"
+  ends: period-end
+  refund: unstated
+  note: "契約期間の終わりまで有料の機能が使える。返金の条件は、解約の案内とは別のページにある。"
+  sourceUrls:
+    - "https://support.grammarly.com/hc/en-us/articles/115000090172"
 ---
 
 Grammarlyは、ブラウザやメール、文書作成のアプリの上で、書いている英語の誤りに赤い下線を引き、言い換えや語調の調整を提案するAIの文章アシスタントだ。当サイトが解剖した[DeepL](/ja/articles/deepl)が翻訳から書き直しへ広がったのとは逆に、Grammarlyは英語の添削から始まり、いまは[ChatGPT](/ja/articles/chatgpt)のような生成AIの機能も抱える。2025年10月、運営会社は名前をGrammarlyからSuperhumanに変えた。製品としてのGrammarlyは、その新しい会社のスイートの中心に残っている。

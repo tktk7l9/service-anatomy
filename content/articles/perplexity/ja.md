@@ -6,7 +6,7 @@ lead: "出典を付けて答える検索として知られるPerplexityは、202
 category: ai-tool
 tags: [ai-search, answer-engine, llm-routing, api, publisher-licensing]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://www.perplexity.ai/"
 vendor: "Perplexity AI, Inc."
@@ -102,6 +102,9 @@ sources:
   - label: "Perplexity公式ヘルプ: Data Collection at Perplexity"
     url: "https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity"
     accessedAt: "2026-12-22"
+  - label: "Perplexityヘルプセンター: 解約（英語）"
+    url: "https://www.perplexity.ai/help-center/en/articles/10354283-canceling-a-subscription.md"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Free・Pro・Max"
@@ -111,6 +114,13 @@ aiTraining:
   note: "アカウント設定のPreferencesにある「AI data retention」でオフにできる。すでに集められた学習用のデータは消せない。"
   sourceUrls:
     - "https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity"
+cancellation:
+  plan: "Pro"
+  ends: period-end
+  refund: unstated
+  note: "請求期間が終わると無料版に戻る。App StoreやGoogle Playで入った人は、Perplexityの設定には解約の項目が出ないので、それぞれのストアの画面でやめる。"
+  sourceUrls:
+    - "https://www.perplexity.ai/help-center/en/articles/10354283-canceling-a-subscription.md"
 ---
 
 ## サービス解説

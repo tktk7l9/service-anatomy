@@ -151,6 +151,9 @@ sources:
   - label: "株式会社マネーフォワード: 外部サービス「KARTE」への不正アクセスに伴う、個人情報漏えいに関するお知らせ（2026-11-20、11-30追記）"
     url: "https://corp.moneyforward.com/news/info/corp/20261120-mf-press-1/"
     accessedAt: "2026-12-22"
+  - label: "マネーフォワード MEサポート: プレミアムサービスの解約方法"
+    url: "https://support.me.moneyforward.com/hc/ja/articles/900003481486"
+    accessedAt: "2026-12-23"
 incidents:
   - date: "2026-05-01"
     kind: "possible"
@@ -165,6 +168,13 @@ incidents:
     summary: "システムが利用者に付けた識別子62,394件などが漏えいした。家計簿の本番の環境への侵入はなく、パスワード、カード、金融機関の口座の情報は渡していなかったという。"
     sourceUrls:
       - "https://corp.moneyforward.com/news/info/corp/20261120-mf-press-1/"
+cancellation:
+  plan: "プレミアム"
+  ends: period-end
+  refund: none
+  note: "払った期間の最後の日まで使える。日割りの返金はない。連携した金融機関と記録は消えず、入り直せばまた見られる。無料に戻ると、表示される連携先は4件まで、見られる記録は1年分になる。"
+  sourceUrls:
+    - "https://support.me.moneyforward.com/hc/ja/articles/900003481486"
 ---
 
 マネーフォワードの決算資料で、家計簿アプリはHomeセグメントという名前で出てくる。全社のSaaS ARR476.7億円のうち、Homeのプレミアム課金は40.2億円。会社の看板になった製品の売上は、いまでは全体の1割を切る。それでも利用者は1,830万人を超え、課金ユーザーは67万人を超えて伸び続けている。無料で使える範囲をどこまでにするか。その線引きの歴史が、このアプリのビジネスそのものだ。

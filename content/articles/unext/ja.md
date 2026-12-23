@@ -106,6 +106,14 @@ sources:
   - label: "Japan Dev: U-NEXTの技術スタック（会社の確認を経ていない第三者の整理）"
     url: "https://japan-dev.com/companies/unext"
     accessedAt: "2026-12-23"
+cancellation:
+  plan: "月額プラン（ウェブで申し込んだ人）"
+  ends: at-once
+  refund: none
+  note: "請求は毎月1日。月の終わりの直前に手続きをする。残ったポイントは期限まで使え、買った本や動画も残る。"
+  sourceUrls:
+    - "https://usedoor.jp/howto/web/web-service/u-next-kaiyaku/"
+    - "https://www.suyamatakuji.com/unext-itsu-keiyaku"
 ---
 
 U-NEXT（ユーネクスト）は、映画、ドラマ、アニメ、スポーツ、雑誌、電子書籍を、1つの契約で楽しむ日本のサービスだ。2026年8月末に、お金を払う会員は540万人になった。日本の会社が運営する動画配信では、いちばん多い。

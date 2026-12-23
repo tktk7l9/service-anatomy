@@ -1,4 +1,5 @@
 import { groupByAiTraining, type AiTrainingGroup } from "./ai-training";
+import { groupByCancellation, type CancellationGroup } from "./cancellation";
 import { listIncidents, type ArticleIncident } from "./incidents";
 import { loadArticles, type Article, type ArticleFile } from "./load";
 import { loadOgCards, type OgCard } from "./og-cards";
@@ -48,6 +49,10 @@ export function articlesByTech(slug: string): Article[] {
 
 export function aiTrainingGroups(): AiTrainingGroup[] {
   return groupByAiTraining(ALL_ARTICLES);
+}
+
+export function cancellationGroups(): CancellationGroup[] {
+  return groupByCancellation(ALL_ARTICLES);
 }
 
 /** Every leak or break-in stated in the articles, newest first. */

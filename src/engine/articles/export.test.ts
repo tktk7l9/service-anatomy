@@ -78,6 +78,21 @@ describe("articles/export", () => {
     expect(third).not.toHaveProperty("aiTraining");
   });
 
+  it("cancellation is written out in both languages, and only when both have it", () => {
+    const answer = { ends: "at-once" as const, refund: "none" as const, sourceUrls: ["https://example.com"] };
+    const ja = { cancellation: { ...answer, plan: "月額プラン", note: "月末に手続きをする。" } };
+    const both = makeArticle("both", ja, {
+      cancellation: { ...answer, plan: "Monthly plan", note: "Cancel at the end of the month." },
+    });
+    const [first, second] = buildAnatomyExport([both, makeArticle("ja-only", ja, {})], BASE, "2026-07-17").articles;
+    expect(first.cancellation).toEqual({
+      ...answer,
+      plan: { ja: "月額プラン", en: "Monthly plan" },
+      note: { ja: "月末に手続きをする。", en: "Cancel at the end of the month." },
+    });
+    expect(second).not.toHaveProperty("cancellation");
+  });
+
   it("incidents are written out in both languages, and only when both have them", () => {
     const incident = { date: "2026-11-20", kind: "leaked" as const, sourceUrls: ["https://example.com"] };
     const jaIncidents = [

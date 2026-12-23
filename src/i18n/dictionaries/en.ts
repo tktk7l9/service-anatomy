@@ -25,6 +25,7 @@ const en: Dictionary = {
     viewAll: "See all {count} dissections",
     empty: "Articles are in preparation.",
     aiTrainingLink: "See which services train AI on what you put in",
+    cancellationLink: "See how long each service keeps working after you cancel",
     incidentsLink: "Check whether a service you use has leaked data",
     upcomingLink: "See coming price rises, new terms and shutdowns by date",
   },
@@ -169,6 +170,44 @@ const en: Dictionary = {
     boxTitle: "Your content and AI training",
     boxLink: "See how other services handle this",
   },
+  cancellation: {
+    indexTitle: "How long does it keep working after you cancel?",
+    count: "{count} services",
+    indexLead:
+      "For the paid plans we have dissected, this page lists how long you can keep using them once you cancel. Some stop the moment you finish cancelling, and others work until the end of the period you paid for. The rules can differ by country and by where you signed up, so check the end date the service shows you before you confirm.",
+    tipsTitle: "Check these first, whatever the service",
+    tips: [
+      "Remember where you signed up. If it was inside a phone app, cancel on the subscriptions screen of the App Store or Google Play, not on the service's website.",
+      "Deleting the app does not stop the payments.",
+      "Finish by the day before the billing date, not on the day. Then see that an end date is shown.",
+    ],
+    groups: {
+      "at-once": {
+        title: "Stops as soon as you cancel",
+        lead: "You lose access even if days you paid for are left. Wait until just before the renewal date.",
+      },
+      varies: {
+        title: "Depends on where you signed up or on the contract",
+        lead: "The same service ends on different days depending on how you joined.",
+      },
+      "period-end": {
+        title: "Works until the end of the period you paid for",
+        lead: "You can cancel early and still use the days that are left.",
+      },
+    },
+    ends: {
+      "at-once": "Stops at once",
+      varies: "Depends on how you joined",
+      "period-end": "Works to the end of the period",
+    },
+    refunds: {
+      none: "No refund for unused days",
+      conditional: "Refund in some cases",
+      unstated: "Refunds not mentioned",
+    },
+    boxTitle: "When you cancel",
+    boxLink: "See the rules of other services",
+  },
   incidents: {
     indexTitle: "Has a service you use leaked your data?",
     count: "{count} incidents at {services} services",
@@ -290,6 +329,7 @@ const en: Dictionary = {
     github: "GitHub",
     disclosure: "Advertising & affiliates",
     aiTraining: "Who trains AI on your content",
+    cancellation: "What happens after you cancel",
     incidents: "Data leaks by service",
     upcoming: "Coming changes by date",
   },

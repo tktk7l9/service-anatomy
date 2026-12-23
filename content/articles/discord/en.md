@@ -117,6 +117,9 @@ sources:
   - label: "GameBusiness.jp: Discord's chairman to become Twitch's CEO (2026-12-04, in Japanese)"
     url: "https://www.gamebusiness.jp/article/2026/12/04/28989.html"
     accessedAt: "2026-12-23"
+  - label: "Discord Support: cancelling Nitro"
+    url: "https://support.discord.com/hc/articles/19580873036695"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Messages and other data"
@@ -140,6 +143,13 @@ incidents:
     advice: "Review the bots in your servers and the permissions they hold."
     sourceUrls:
       - "https://www.digitalcitizen.life/double-counter-discord-bot-breach-275000-emails/"
+cancellation:
+  plan: "Nitro"
+  ends: period-end
+  refund: conditional
+  note: "The perks last to the end of the billing period, and until then you can undo the cancellation. You have to cancel on the same kind of device you bought it on; if you bought it on an iPhone, cancel with Apple. Refunds are only for purchases that meet the refund policy."
+  sourceUrls:
+    - "https://support.discord.com/hc/articles/19580873036695"
 ---
 
 Born in 2015 as lightweight voice chat for gaming sessions, Discord somehow became the default "standing hangout" for everything — study groups, OSS projects, fandoms, AI communities. Under the hood it is not a playground for fashionable tech. It is a showcase of pragmatism: don't replace it until it hurts; when it hurts, replace it without hesitation.

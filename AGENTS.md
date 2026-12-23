@@ -88,6 +88,13 @@ tech editorial (magazine-style) design.
   allowed) or `none`. List the plan an individual starts on first: it decides the group on `/[locale]/ai-training`.
   `sourceUrls` must be in `sources`. That page, the box on article and comparison pages and `/api/anatomy.json` are all
   built from this field, so a change of terms is edited in the article only. Never guess: use `unstated`.
+- Cancelling: for a paid plan that people buy for themselves, state what happens after they cancel in the frontmatter of
+  both files, as `cancellation: { plan, ends, refund, note, sourceUrls }` (`src/engine/articles/cancellation.ts`). `ends` is
+  `at-once`, `varies` (depends on where the user signed up or on the contract) or `period-end`; `refund` is `none`,
+  `conditional` or `unstated`. `plan` names what the answer covers, and `note` says until when to cancel, where, and what is
+  kept or lost. Take it from the service's help pages where they can be read, and leave the field out when `ends` cannot be
+  confirmed. `/[locale]/cancel`, the box on article and comparison pages and `/api/anatomy.json` are built from it, so the
+  body does not have to repeat it.
 - Leaks and break-ins: when the body describes one that was announced in 2025 or later and touched users, state it in the
   frontmatter of both files too, as `incidents: [{ date, kind, via, summary, advice, sourceUrls }]`
   (`src/engine/articles/incidents.ts`). `date` is the day the operator announced it. `kind` is `leaked` (the operator or a

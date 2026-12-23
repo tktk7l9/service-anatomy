@@ -98,6 +98,9 @@ sources:
   - label: "Ministry of Internal Affairs and Communications: FY2025 survey of media use (published 2026-06-26, PDF, in Japanese)"
     url: "https://www.soumu.go.jp/main_content/001079136.pdf"
     accessedAt: "2026-12-23"
+  - label: "YouTube Help: cancel YouTube Premium"
+    url: "https://support.google.com/youtube/answer/6308278?hl=en"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "People who upload videos"
@@ -120,6 +123,13 @@ upcoming:
     summary: "The discount on YouTube Premium for SoftBank mobile customers in Japan goes from up to 25% to 10%."
     sourceUrls:
       - "https://www.softbank.jp/mobile/info/personal/news/price_plan/20261111a/"
+cancellation:
+  plan: "YouTube Premium"
+  ends: period-end
+  refund: unstated
+  note: "The benefits last to the end of the billing period. You can pause instead of cancelling. If you joined in the iPhone app, cancel from your Apple account."
+  sourceUrls:
+    - "https://support.google.com/youtube/answer/6308278?hl=en"
 ---
 
 YouTube lets anyone post a video and anyone watch for free. In Japan, over 80 million people use it each month, more than 95% of adults who are online.
