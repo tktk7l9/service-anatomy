@@ -16,6 +16,6 @@ const { locale, item: tag } = Astro.props;
 const dict = await getDictionary(locale);
 ---
 
-<SiteLayout locale={locale} dict={dict} meta={tagMeta(tag)}>
+<SiteLayout locale={locale} dict={dict} meta={tagMeta(tag, locale, dict)}>
   <TagView tag={tag} locale={locale} dict={dict} />
 </SiteLayout>

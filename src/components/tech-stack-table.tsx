@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import type { TechStackEntry } from "@/engine/articles/schema";
-import { techRefs } from "@/engine/articles/tech";
+import { techRefs, type TechUse } from "@/engine/articles/tech";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 
@@ -34,6 +34,21 @@ function linkifyTechName(name: string, locale: Locale): ReactNode[] {
   return nodes;
 }
 
+function ConfidenceBadge({ entry, dict }: { entry: TechStackEntry; dict: Dictionary }) {
+  return <span className={`conf-badge conf-${entry.confidence}`}>{dict.article.confidence[entry.confidence]}</span>;
+}
+
+/** The evidence, linked when there is a URL. */
+function Evidence({ entry }: { entry: TechStackEntry }) {
+  return entry.evidenceUrl ? (
+    <a href={entry.evidenceUrl} rel="noopener noreferrer" target="_blank">
+      {entry.evidence}
+    </a>
+  ) : (
+    entry.evidence
+  );
+}
+
 export function TechStackTable({
   entries,
   locale,
@@ -64,24 +79,51 @@ export function TechStackTable({
                 <td className="techstack-layer">{entry.layer}</td>
                 <td className="techstack-name">{linkifyTechName(entry.name, locale)}</td>
                 <td>
-                  <span className={`conf-badge conf-${entry.confidence}`}>
-                    {dict.article.confidence[entry.confidence]}
-                  </span>
+                  <ConfidenceBadge entry={entry} dict={dict} />
                 </td>
                 <td className="techstack-evidence">
-                  {entry.evidenceUrl ? (
-                    <a href={entry.evidenceUrl} rel="noopener noreferrer" target="_blank">
-                      {entry.evidence}
-                    </a>
-                  ) : (
-                    entry.evidence
-                  )}
+                  <Evidence entry={entry} />
                 </td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
+    </section>
+  );
+}
+
+/**
+ * The other way round, on /tech/<slug>: which services name one technology, and on what evidence.
+ * A list, not a table: five columns would leave a phone with one word per line.
+ */
+export function TechEvidenceList({ uses, locale, dict }: { uses: TechUse[]; locale: Locale; dict: Dictionary }) {
+  return (
+    <section className="anatomy-block" aria-labelledby="tech-evidence">
+      <h2 className="anatomy-block-title" id="tech-evidence">
+        {dict.tech.evidenceTitle}
+      </h2>
+      <p className="anatomy-block-note">{dict.tech.evidenceNote}</p>
+      <ul className="tech-evidence">
+        {uses.map(({ article, entry }, i) => (
+          <li key={i}>
+            <p className="tech-evidence-service">
+              <a href={`/${locale}/articles/${article.slug}`}>{article[locale].frontmatter.service}</a>
+              <ConfidenceBadge entry={entry} dict={dict} />
+            </p>
+            <div>
+              <p className="tech-evidence-use">
+                {entry.layer}
+                {dict.tech.layerSeparator}
+                {entry.name}
+              </p>
+              <p className="techstack-evidence">
+                <Evidence entry={entry} />
+              </p>
+            </div>
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }

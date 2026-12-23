@@ -2,13 +2,19 @@ import { ArticleCard } from "@/components/article-card";
 import { JsonLd } from "@/components/json-ld";
 import { articlesByTag } from "@/engine/articles";
 import { buildBreadcrumbList, buildItemList } from "@/engine/seo/jsonld";
+import { listingDescription } from "@/engine/seo/listing-description";
 import type { PageMeta } from "@/engine/seo/page-head";
 import { BASE_URL } from "@/engine/site";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 
-export function tagMeta(tag: string): PageMeta {
-  return { path: `/tag/${tag}`, title: `#${tag}` };
+export function tagMeta(tag: string, locale: Locale, dict: Dictionary): PageMeta {
+  const services = articlesByTag(tag).map((article) => article[locale].frontmatter.service);
+  return {
+    path: `/tag/${tag}`,
+    title: `#${tag}`,
+    description: listingDescription(dict.listing.tagDescription, tag, services, dict.listing),
+  };
 }
 
 export function TagView({

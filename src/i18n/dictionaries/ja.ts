@@ -90,6 +90,15 @@ const ja = {
     countSuffix: "本の記事",
     allTitle: "すべての解剖記事",
     allLead: "公開したすべての解剖記事を、新しい順に並べています。",
+    // Meta descriptions. {services} is up to four service names, then moreServices.
+    techDescription:
+      "技術構成に{name}が挙がるサービスの解剖記事です（{services}）。採用の根拠と確度も、サービスごとにまとめています。",
+    tagDescription:
+      "タグ「#{name}」の解剖記事です（{services}）。プロダクト・UX・技術構成・ビジネスモデルの4面から読み解きます。",
+    categoryDescription:
+      "カテゴリ「{name}」の解剖記事です（{services}）。プロダクト・UX・技術構成・ビジネスモデルの4面から読み解きます。",
+    serviceSeparator: "、",
+    moreServices: "ほか{n}件",
   },
   filter: {
     articles: "サービス名やタイトルでしぼり込む",
@@ -103,6 +112,11 @@ const ja = {
     indexLead:
       "記事で確認・推定した技術構成を横断する索引です。技術を選ぶと、それを採用しているサービスの解剖記事が並びます。確度（確認済み/有力/推測）は各記事の技術構成表を参照してください。",
     servicesSuffix: "サービス",
+    evidenceTitle: "採用の根拠",
+    evidenceNote:
+      "各記事の技術構成表から、この技術を挙げた行を抜き出したものです。公開情報からの推定を含みます。",
+    // Between the layer and the technology, such as "キャッシュ：Redis"
+    layerSeparator: "：",
   },
   compare: {
     indexTitle: "比較解剖",

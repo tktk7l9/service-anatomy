@@ -88,6 +88,15 @@ const en: Dictionary = {
     countSuffix: "articles",
     allTitle: "All dissections",
     allLead: "Every published dissection, newest first.",
+    // Meta descriptions. {services} is up to four service names, then moreServices.
+    techDescription:
+      "Services with {name} in their tech stack: {services}. Each one comes with the evidence and how certain it is.",
+    tagDescription:
+      "Dissections tagged #{name}: {services}. Each one covers the product, UX, tech stack and business model.",
+    categoryDescription:
+      "Dissections in the category {name}: {services}. Each one covers the product, UX, tech stack and business model.",
+    serviceSeparator: ", ",
+    moreServices: " and {n} more",
   },
   filter: {
     articles: "Filter by service or title",
@@ -101,6 +110,11 @@ const en: Dictionary = {
     indexLead:
       "A cross-reference of the technologies confirmed or estimated in our articles. Pick a technology to see the dissections of services that use it. For confidence levels (confirmed / likely / speculative), see each article's tech stack table.",
     servicesSuffix: "services",
+    evidenceTitle: "Evidence",
+    evidenceNote:
+      "The rows of each article's tech stack table that name this technology. They include estimates from public information.",
+    // Between the layer and the technology, such as "Cache: Redis"
+    layerSeparator: ": ",
   },
   compare: {
     indexTitle: "Comparisons",

@@ -3,13 +3,20 @@ import { JsonLd } from "@/components/json-ld";
 import { articlesByCategory } from "@/engine/articles";
 import type { CategoryId } from "@/engine/articles/taxonomy";
 import { buildBreadcrumbList, buildItemList } from "@/engine/seo/jsonld";
+import { listingDescription } from "@/engine/seo/listing-description";
 import type { PageMeta } from "@/engine/seo/page-head";
 import { BASE_URL } from "@/engine/site";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 
-export function categoryMeta(category: CategoryId, dict: Dictionary): PageMeta {
-  return { path: `/category/${category}`, title: dict.categories[category] };
+export function categoryMeta(category: CategoryId, locale: Locale, dict: Dictionary): PageMeta {
+  const name = dict.categories[category];
+  const services = articlesByCategory(category).map((article) => article[locale].frontmatter.service);
+  return {
+    path: `/category/${category}`,
+    title: name,
+    description: listingDescription(dict.listing.categoryDescription, name, services, dict.listing),
+  };
 }
 
 export function CategoryView({

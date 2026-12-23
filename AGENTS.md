@@ -18,6 +18,8 @@ tech editorial (magazine-style) design.
   `src/layouts/base.astro`. It finds its markup by class, id or `data-*`. Every page must work without it.
 - **`<head>` comes from `buildPageHead()`** (`src/engine/seo/page-head.ts`): each view exports a `*Meta` with its path,
   title and description; canonical, hreflang, Open Graph and Twitter tags follow from that.
+  Technology, tag and category pages build theirs from the services they list (`listingDescription()`): with the
+  site's own description, 1,430 pages per language looked the same in search results.
 - **`scripts/check-dist.mjs` is the last step of `npm run build`** and fails it on: inline script or style (the CSP blocks
   them), an external image whose origin the page's CSP does not list, a broken internal link, a page missing from the
   sitemap, a wrong canonical or `lang`, more or less than one `<main>` / `<h1>`, a missing skip link, or an RSS feed
