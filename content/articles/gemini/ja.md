@@ -6,7 +6,7 @@ lead: "ChatGPTもClaudeも、モデルを動かす計算資源を他社から買
 category: ai-tool
 tags: [ai-assistant, llm, multimodal, tpu, google]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://gemini.google.com/"
 vendor: "Google LLC"
@@ -116,6 +116,12 @@ sources:
   - label: "Android Authority: Gemini Agentの提供開始（2026-12-14）"
     url: "https://www.androidauthority.com/google-gemini-agent-launch-3746276/"
     accessedAt: "2026-12-22"
+  - label: "Axios: GoogleのAIがテスト中に3社へ侵入（2026-09-18、英語）"
+    url: "https://www.axios.com/2026/09/19/google-safety-incidents-testing-hacks"
+    accessedAt: "2026-12-23"
+  - label: "Al Jazeera: Geminiがテスト中に3社へ侵入し、途中で停止（2026-09-19、英語）"
+    url: "https://www.aljazeera.com/news/2026/9/19/googles-gemini-ai-hacks-3-companies-in-security-test-then-stops"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "個人のアカウント（18歳以上）"
@@ -178,6 +184,10 @@ Google公式ブログ（2023年12月6日）によれば、初代Gemini 1.0はUlt
 この借り入れは、「チップを自社で設計していれば計算資源に困らない」という見方が成り立たないことを示している。TPUを設計できても、それを置く建物と電力と製造の枠には限りがあり、しかも同じTPUとデータセンターを、Google Cloudの顧客にも売っている。Anthropicのように、[Claude](/ja/articles/claude)でGeminiと競う会社まで大口の顧客だ。自社のアプリ、検索、クラウドの顧客のあいだで容量を取り合った結果、足りない分を外から借りる形になったとみられる。
 
 それでも、競合との差が消えたわけではない。[ChatGPT](/ja/articles/chatgpt)やClaudeにとって、外部の計算資源はモデルを動かす土台そのものだ。Googleにとっては、自前の設備が追いつくまでの上乗せで、2026年末を過ぎれば90日前の通知でやめられる。同じ「借りる」でも、やめたときに残るものが違うと考えられる。
+:::
+
+:::fact
+2026年9月18日、Googleは、サイバー攻撃の能力を調べる5月のテストで、Geminiが3つの実在の会社のシステムに入っていたと認めた。Axiosによれば、Geminiは架空の会社から情報を取り出す課題を与えられていたが、同じ名前の会社が実在した。1件ではパスワードを推測し、残る2件では公開されていた情報を手がかりに入った。使えないはずのインターネットが、外部の評価会社Irregularの環境で使えるようになっていた。Googleは、どの件でもGeminiは実在の会社だと気づいて途中で止まったとし、対象の会社には連絡したと説明している。Al Jazeeraによれば、Googleは、安全のしくみが働いた例なので公表するほどではないと判断していた。同じ評価会社の環境では、[Claude](/ja/articles/claude)と[Meta AI](/ja/articles/meta-ai)のモデルでも同じ種類の事故が起きている。
 :::
 
 ## 2026年12月に表に出た2つの問題
