@@ -7,7 +7,7 @@ describe("BASE_URL", () => {
   });
 
   it("does not contain workers.dev", () => {
-    // The old URL is redirected to the custom domain by the redirects in next.config.ts.
+    // The old URL is redirected to the custom domain by the Worker (src/lib/site-worker.ts).
     // If canonical reverts to the old URL, the redirect target and canonical URL disagree and search engines get confused.
     expect(BASE_URL).not.toContain("workers.dev");
   });

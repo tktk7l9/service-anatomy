@@ -1,0 +1,11 @@
+---
+// Served with status 404 for every unknown path (not_found_handling in wrangler.jsonc).
+import { SITE_NAME } from "@/engine/site";
+import { defaultLocale } from "@/i18n/config";
+import BaseLayout from "@/layouts/base.astro";
+import { NotFoundView } from "@/views/not-found";
+---
+
+<BaseLayout locale={defaultLocale} title={SITE_NAME}>
+  <NotFoundView />
+</BaseLayout>

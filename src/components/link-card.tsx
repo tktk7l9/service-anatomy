@@ -24,7 +24,7 @@ export function LinkCard({
         <span className="link-card-host">{host} ↗</span>
       </span>
       {card.image && (
-        // eslint-disable-next-line @next/next/no-img-element -- external OGP image (unknown dimensions; not routed through the optimization proxy)
+        // External OGP image, shown from the company's own server (unknown dimensions).
         <img
           className="link-card-image"
           src={card.image}

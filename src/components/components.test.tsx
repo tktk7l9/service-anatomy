@@ -1,5 +1,5 @@
-import { fireEvent, render, screen } from "@testing-library/react";
-import { describe, expect, it, vi } from "vitest";
+import { render, screen } from "@testing-library/react";
+import { describe, expect, it } from "vitest";
 import { makeArticle, makeFrontmatter } from "@/engine/articles/__fixtures__/factories";
 import { buildScoreTrend } from "@/engine/articles/revision-trend";
 import { renderMarkdown } from "@/engine/markdown/render";
@@ -18,25 +18,20 @@ import { Footer } from "./footer";
 import { Header } from "./header";
 import { HeroArt } from "./hero-art";
 import { LinkCard } from "./link-card";
-import { MobileNav } from "./mobile-nav";
 import { ScoreTrend } from "./score-trend";
 import { Scorecard } from "./scorecard";
 import { SourcesList } from "./sources-list";
 import { TechStackTable } from "./tech-stack-table";
 import { Toc } from "./toc";
 
-vi.mock("next/navigation", () => ({
-  usePathname: () => "/ja/articles/x",
-}));
-
 // Smoke tests for the presentation layer (outside the coverage gate).
 
 describe("components smoke", () => {
   it("Header / Footer", () => {
-    render(<Header locale="ja" dict={ja} />);
+    render(<Header locale="ja" path="/articles/x" dict={ja} />);
     render(<Footer locale="ja" dict={ja} />);
     expect(screen.getAllByText("Service Anatomy").length).toBeGreaterThan(0);
-    expect(screen.getByText("English")).toHaveAttribute("href", "/en/articles/x");
+    expect(screen.getByRole("link", { name: "English" })).toHaveAttribute("href", "/en/articles/x");
     expect(screen.getByText("広告・アフィリエイトについて")).toHaveAttribute("href", "/ja/disclosure");
   });
 
@@ -54,8 +49,7 @@ describe("components smoke", () => {
   });
 
   it("HeroArt keeps its markup compact: whole-unit coordinates and one path per stroke group", () => {
-    // Listing pages inline one of these per article and the RSC payload repeats it,
-    // so the markup size is the page's HTML size.
+    // Listing pages inline one of these per article, so its markup size is the page's HTML size.
     const { container } = render(<HeroArt theme="alpha" label="Alpha" />);
     expect(container.querySelector("line")).toBeNull();
     const geometry = [...container.querySelectorAll("path, circle")].flatMap((el) =>
@@ -290,7 +284,7 @@ describe("components smoke", () => {
     // Decorative: an empty alt removes it from the accessibility tree.
     expect(pixel).toHaveAttribute("alt", "");
     expect(screen.queryByRole("img")).toBeNull();
-    // The CSP has no nonce for inline styles to lean on and the layout must not shift: class only.
+    // The CSP blocks inline styles and the layout must not shift: class only.
     expect(pixel).not.toHaveAttribute("style");
     expect(pixel).toHaveClass("affiliate-card-pixel");
     expect(pixel?.previousElementSibling).toBe(container.querySelector("a.affiliate-card-cta"));
@@ -467,27 +461,6 @@ describe("components smoke", () => {
     );
     expect(screen.getByText("Example")).toBeInTheDocument();
     expect(container.querySelector("img")).toBeNull();
-  });
-
-  it("MobileNav toggles with the button and closes on link click and Escape", () => {
-    render(<MobileNav locale="ja" labels={ja.nav} />);
-    const button = screen.getByRole("button", { name: ja.nav.menu });
-    expect(button).toHaveAttribute("aria-expanded", "false");
-    expect(screen.queryByRole("navigation")).toBeNull();
-
-    fireEvent.click(button);
-    expect(button).toHaveAttribute("aria-expanded", "true");
-    const panel = screen.getByRole("navigation");
-    expect(panel).toBeInTheDocument();
-    expect(screen.getByText(ja.nav.compare)).toHaveAttribute("href", "/ja/compare");
-
-    fireEvent.keyDown(document, { key: "Escape" });
-    expect(screen.queryByRole("navigation")).toBeNull();
-    expect(button).toHaveFocus();
-
-    fireEvent.click(button);
-    fireEvent.click(screen.getByText(ja.nav.tech));
-    expect(screen.queryByRole("navigation")).toBeNull();
   });
 
   it("ScoreTrend renders each checkpoint's scores, deltas, and note", () => {

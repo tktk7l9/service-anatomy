@@ -1,0 +1,67 @@
+---
+// <html> and <head> of every page. src/engine/seo/page-head.ts builds the metadata.
+import "@/styles/globals.css";
+import interTight from "@/assets/fonts/inter-tight.woff2?url";
+import type { PageHead } from "@/engine/seo/page-head";
+import type { Locale } from "@/i18n/config";
+
+interface Props {
+  locale: Locale;
+  /** Omitted on the 404 page, which has no address of its own. */
+  head?: PageHead;
+  /** Title when there is no `head`. */
+  title?: string;
+}
+
+const { locale, head, title } = Astro.props;
+---
+
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preload" href={interTight} as="font" type="font/woff2" crossorigin />
+    <title>{head?.title ?? title}</title>
+    {
+      head ? (
+        <>
+          <meta name="description" content={head.description} />
+          <meta name="robots" content="index, follow" />
+          <link rel="canonical" href={head.canonical} />
+          {Object.entries(head.alternates).map(([hreflang, href]) => (
+            <link rel="alternate" hreflang={hreflang} href={href} />
+          ))}
+          <link rel="alternate" type="application/rss+xml" href={head.feedUrl} />
+          {head.openGraph.map(([property, content]) => (
+            <meta property={property} content={content} />
+          ))}
+          {head.twitter.map(([name, content]) => (
+            <meta name={name} content={content} />
+          ))}
+        </>
+      ) : (
+        <meta name="robots" content="noindex" />
+      )
+    }
+    <link rel="icon" href="/favicon.ico" sizes="32x32" type="image/x-icon" />
+    <link rel="icon" href="/icon.svg" sizes="any" type="image/svg+xml" />
+    {
+      /* Site ownership verification for Impact (affiliate network for Shopify etc.). Added 2026-09-23.
+         The tag Impact issued uses a value attribute instead of content, so it is written as is.
+         content is added too so that checkers reading meta the usual way also pass.
+         It is public information identifying the owner, not a secret. */
+    }
+    <meta
+      name="impact-site-verification"
+      {...{ value: "522ef2d5-88ce-4612-949d-235b3c6776c3" /* gitleaks:allow */ }}
+      content="522ef2d5-88ce-4612-949d-235b3c6776c3" /* gitleaks:allow */
+    />
+  </head>
+  <body>
+    <slot />
+    <script>
+      import "@/scripts/site";
+    </script>
+  </body>
+</html>

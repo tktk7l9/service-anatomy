@@ -1,9 +1,3 @@
-"use client";
-
-// A client component only for its size: the RSC payload then carries { theme, label } instead of
-// repeating the whole SVG that is already in the HTML (about 2 KB per card on the listing pages).
-// It has no state or effects, and the SVG is still rendered into the HTML at build time.
-//
 // Deterministic "anatomical specimen plate"-style SVG art generated from a heroTheme key.
 // No external images (zero copyright risk, keeps CSP `img-src 'self' data:`, light LCP).
 // Colors reference CSS variables, so it follows light/dark automatically.

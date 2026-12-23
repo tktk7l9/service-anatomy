@@ -1,4 +1,3 @@
-import { IntentLink } from "./intent-link";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { LocaleSwitcher } from "./locale-switcher";
@@ -20,23 +19,34 @@ function BrandMark() {
   );
 }
 
-export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
+export function Header({
+  locale,
+  path,
+  dict,
+}: {
+  locale: Locale;
+  /** Path of the current page after the locale, for the language switch. */
+  path: string;
+  dict: Dictionary;
+}) {
   return (
     <header className="site-header">
       <div className="container">
-        <IntentLink href={`/${locale}`} className="brand">
+        <a href={`/${locale}`} className="brand">
           <BrandMark />
           <span>{dict.meta.siteName}</span>
-        </IntentLink>
+        </a>
         <nav className="site-nav" aria-label="Site">
-          <IntentLink href={`/${locale}/articles`}>{dict.nav.home}</IntentLink>
-          <IntentLink href={`/${locale}/tech`}>{dict.nav.tech}</IntentLink>
-          <IntentLink href={`/${locale}/compare`}>{dict.nav.compare}</IntentLink>
-          <IntentLink href={`/${locale}/about`}>{dict.nav.about}</IntentLink>
-          <a href={`/${locale}/rss.xml`}>{dict.nav.rss}</a>
-          <LocaleSwitcher locale={locale} label={dict.nav.switchLocale} />
+          <a href={`/${locale}/articles`}>{dict.nav.home}</a>
+          <a href={`/${locale}/tech`}>{dict.nav.tech}</a>
+          <a href={`/${locale}/compare`}>{dict.nav.compare}</a>
+          <a href={`/${locale}/about`}>{dict.nav.about}</a>
+          <a href={`/${locale}/rss.xml`} data-astro-prefetch="false">
+            {dict.nav.rss}
+          </a>
+          <LocaleSwitcher locale={locale} path={path} label={dict.nav.switchLocale} />
         </nav>
-        <MobileNav locale={locale} labels={dict.nav} />
+        <MobileNav locale={locale} path={path} labels={dict.nav} />
       </div>
     </header>
   );

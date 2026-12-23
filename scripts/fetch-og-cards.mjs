@@ -1,9 +1,8 @@
 #!/usr/bin/env node
 // Fetches OGP metadata from each article's serviceUrl and generates
-//   content/og-cards.json      … slug → { title, description, image, siteName, fetchedAt }
-//   content/og-image-hosts.json … list of og:image origins (next.config.ts reads it and passes it to the CSP img-src)
+//   content/og-cards.json … slug → { title, description, image, siteName, fetchedAt }
 // Run manually with `npm run og-cards` when adding/updating articles, and commit the result.
-// next.config.ts reads it at build time, so newly added hosts reach the CSP only after a rebuild.
+// The build derives the CSP img-src of each article from it (src/engine/articles/image-origins.ts).
 // Images themselves are not stored (shown directly from each company's server as a link card = no copying).
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
@@ -167,21 +166,8 @@ for (const slug of slugs) {
   }
 }
 
-const hosts = [
-  ...new Set(
-    Object.values(cards)
-      .map((card) => card.image)
-      .filter(Boolean)
-      .map((image) => new URL(image).origin),
-  ),
-].sort();
-
 writeFileSync(
   path.join(process.cwd(), "content", "og-cards.json"),
   `${JSON.stringify(cards, null, 2)}\n`,
 );
-writeFileSync(
-  path.join(process.cwd(), "content", "og-image-hosts.json"),
-  `${JSON.stringify(hosts, null, 2)}\n`,
-);
-console.log(`\nwrote og-cards.json (${Object.keys(cards).length} cards) / og-image-hosts.json (${hosts.length} hosts)`);
+console.log(`\nwrote og-cards.json (${Object.keys(cards).length} cards)`);

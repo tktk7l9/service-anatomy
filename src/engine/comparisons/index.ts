@@ -5,10 +5,6 @@ import { comparisonsOfArticle, type ComparisonOfArticle } from "./related";
 // Read all comparisons once at module load (server only). Same shape as articles.
 export const ALL_COMPARISONS: ComparisonItem[] = loadComparisons();
 
-export function comparisonBySlug(slug: string): ComparisonItem | undefined {
-  return ALL_COMPARISONS.find((comparison) => comparison.slug === slug);
-}
-
 export interface ResolvedComparison {
   comparison: ComparisonItem;
   articleA: Article;

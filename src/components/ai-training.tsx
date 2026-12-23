@@ -1,4 +1,3 @@
-import { IntentLink } from "./intent-link";
 import type { AiTraining, AiTrainingPlan } from "@/engine/articles/ai-training";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -43,10 +42,10 @@ export function AiTrainingBox({
         ))}
       </div>
       <p className="training-more">
-        <IntentLink href={`/${locale}/ai-training`}>
+        <a href={`/${locale}/ai-training`}>
           {dict.aiTraining.boxLink}
           <span aria-hidden="true"> →</span>
-        </IntentLink>
+        </a>
       </p>
     </section>
   );

@@ -1,5 +1,5 @@
 // Pure-function builders for schema.org structured data. Rendering is done by components/json-ld.tsx
-// (ld+json is a data block and is not executed, so it is outside CSP script-src and needs no nonce).
+// (ld+json is a data block and is not executed, so it is outside CSP script-src).
 // Keeping the builders pure makes them testable.
 
 export interface BreadcrumbItem {
@@ -66,8 +66,7 @@ export function buildBreadcrumbList(items: BreadcrumbItem[]): object {
 
 /**
  * ItemList of a listing page. Entries carry only position and url (all a "summary page" list
- * needs): the titles are already in the links, and the RSC payload repeats this JSON, so names
- * counted twice in the HTML size.
+ * needs): the titles are already in the links, so names would only repeat them.
  * https://developers.google.com/search/docs/appearance/structured-data/carousel
  */
 export function buildItemList(items: { url: string }[]): object {

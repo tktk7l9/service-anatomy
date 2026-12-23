@@ -1,5 +1,4 @@
 import { describe, expect, it } from "vitest";
-import ogImageHosts from "../../../content/og-image-hosts.json";
 import { expiredClaims } from "@/engine/content/expires";
 import { locales } from "@/i18n/config";
 import { renderMarkdown } from "../markdown/render";
@@ -82,14 +81,6 @@ describe("cross-cutting consistency of article content", () => {
     it("og-cards.json has a link card entry (run npm run og-cards if missing)", () => {
       expect(ogCards[article.slug]).toBeDefined();
       expect(ogCards[article.slug].url).toBe(article.ja.frontmatter.serviceUrl);
-    });
-
-    it("the link card image origin is in og-image-hosts.json (CSP img-src)", () => {
-      // Images not included are silently blocked by the CSP, so detect it here.
-      const image = ogCards[article.slug]?.image;
-      if (image) {
-        expect(ogImageHosts).toContain(new URL(image).origin);
-      }
     });
   });
 });

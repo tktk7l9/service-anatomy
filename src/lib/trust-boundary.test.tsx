@@ -1,8 +1,7 @@
-// Guards the trust boundary that the per-request script nonce relies on (src/lib/csp-nonce.ts).
-// The Worker stamps the nonce on every inline <script> in the HTML and cannot tell an injected
-// one from Next's own, so the server must never emit untrusted HTML. React escapes everything it
-// renders except dangerouslySetInnerHTML, so that prop is allowed only in the files listed in
-// ALLOWED, and each of those sinks is fed hostile input below.
+// Keeps untrusted HTML out of the pages. The CSP blocks an injected inline script (src/lib/csp.ts),
+// but not injected markup such as a link or a form. React and Astro escape everything they render
+// except dangerouslySetInnerHTML and set:html, so the first is allowed only in the files listed in
+// ALLOWED, where each sink is fed hostile input below, and the second nowhere.
 // The scan reads the TypeScript AST: a mention in a comment or in JSX text does not count.
 // A dependency that renders raw HTML internally is outside the scan; review one before adding it.
 import { readdirSync, readFileSync } from "node:fs";
@@ -19,7 +18,7 @@ const ROOT = resolve(__dirname, "../..");
 const ALLOWED: Record<string, string> = {
   "src/components/json-ld.tsx": "JSON-LD helper: JSON.stringify output with every < escaped",
   "src/components/article-body.tsx": "article body from renderMarkdown, which drops raw HTML",
-  "src/app/[locale]/compare/[slug]/page.tsx": "comparison body from renderMarkdown, which drops raw HTML",
+  "src/views/comparison.tsx": "comparison body from renderMarkdown, which drops raw HTML",
 };
 
 const SCRIPT_KINDS: Record<string, ts.ScriptKind> = {
@@ -33,15 +32,14 @@ const SCRIPT_KINDS: Record<string, ts.ScriptKind> = {
   ".jsx": ts.ScriptKind.JSX,
 };
 
-/** App source under src/. Tests are skipped: they never reach the server-rendered HTML. */
-function appSourceFiles(dir: string): string[] {
-  return readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
-    const path = join(dir, entry.name);
-    if (entry.isDirectory()) return entry.name === "__tests__" ? [] : appSourceFiles(path);
-    const isTest = /\.test\.[cm]?[jt]sx?$/.test(entry.name);
-    return extname(entry.name) in SCRIPT_KINDS && !isTest ? [path] : [];
-  });
+/** Every file under `dir` except tests, which never reach the pages. */
+function sourceFiles(dir: string): string[] {
+  return readdirSync(dir, { withFileTypes: true, recursive: true })
+    .filter((entry) => entry.isFile() && !/\.test\.[cm]?[jt]sx?$/.test(entry.name))
+    .map((entry) => join(entry.parentPath, entry.name));
 }
+
+const SOURCE_FILES = sourceFiles(join(ROOT, "src"));
 
 /**
  * True when the code names `name` as an identifier or a string: a JSX attribute, an object key,
@@ -60,7 +58,7 @@ function fileNames(file: string, name: string): boolean {
 }
 
 describe("dangerouslySetInnerHTML", () => {
-  const users = appSourceFiles(join(ROOT, "src"))
+  const users = SOURCE_FILES.filter((file) => extname(file) in SCRIPT_KINDS)
     .filter((file) => fileNames(file, "dangerouslySetInnerHTML"))
     .map((file) => relative(ROOT, file).split(sep).join("/"));
 
@@ -79,6 +77,14 @@ describe("dangerouslySetInnerHTML", () => {
     expect(codeNames('const props = { ["dangerouslySetInnerHTML"]: html };', ".ts", prop)).toBe(true);
     expect(codeNames("// dangerouslySetInnerHTML is not used here\nexport {};", ".ts", prop)).toBe(false);
     expect(codeNames("const p = <p>dangerouslySetInnerHTML</p>;", ".tsx", prop)).toBe(false);
+  });
+});
+
+describe("set:html", () => {
+  it("is not used in any Astro file", () => {
+    const astroFiles = SOURCE_FILES.filter((file) => extname(file) === ".astro");
+    expect(astroFiles.length).toBeGreaterThan(0);
+    expect(astroFiles.filter((file) => readFileSync(file, "utf8").includes("set:html"))).toEqual([]);
   });
 });
 

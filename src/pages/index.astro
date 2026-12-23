@@ -1,0 +1,17 @@
+---
+// "/" is the default-locale home page itself instead of a redirect to "/ja".
+// A redirect costs a full extra round trip before the first byte of the page, which on
+// Lighthouse mobile was ~0.8s of simulated time and kept "/" at 82–89 while "/ja" scored higher.
+// The canonical and shared URL stay "/ja" (homeMeta), so search engines index one page, and every
+// link on the page already points into "/ja/..." or "/en/...".
+import { defaultLocale } from "@/i18n/config";
+import { getDictionary } from "@/i18n/dictionaries";
+import SiteLayout from "@/layouts/site.astro";
+import { HomeView, homeMeta } from "@/views/home";
+
+const dict = await getDictionary(defaultLocale);
+---
+
+<SiteLayout locale={defaultLocale} dict={dict} meta={homeMeta}>
+  <HomeView locale={defaultLocale} dict={dict} />
+</SiteLayout>
