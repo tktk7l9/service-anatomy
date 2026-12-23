@@ -206,6 +206,12 @@
     "image": "https://www.deepseek.com/images/deepseek-social.jpg",
     "fetchedAt": "2026-10-01"
   },
+  "demaecan": {
+    "url": "https://demae-can.com/",
+    "title": "出前館",
+    "fetchedAt": "2026-12-23",
+    "siteName": "出前館"
+  },
   "digitalocean": {
     "url": "https://www.digitalocean.com/",
     "title": "AI-Native Cloud | DigitalOcean",

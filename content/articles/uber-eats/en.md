@@ -78,6 +78,9 @@ sources:
   - label: "J-CAST: results and exits in Japanese food delivery (2026-08-23, in Japanese)"
     url: "https://www.j-cast.com/2026/08/23517331.html?p=all"
     accessedAt: "2026-12-23"
+  - label: "BigGo Finance: key points of Demae-can's earnings report for the year to August 2026 (2026-10-15, in Japanese)"
+    url: "https://finance.biggo.jp/news/jpx_tdnet_140120261013550031"
+    accessedAt: "2026-12-23"
   - label: "GFS: Wolt leaves, menu ends, and who remains (August 2026, in Japanese)"
     url: "https://official.gfs.tokyo/blog/hayashi-wolt-withdraws-menu-to-shut-down-where-is-japans-food-delivery-market-headed"
     accessedAt: "2026-12-23"
@@ -217,15 +220,15 @@ In 2026 the choice narrowed.
 Wolt ended its service in Japan on March 4. In August, menu, run by a KDDI subsidiary, announced that it would close on September 30. The large ones left are Uber Eats, Demae-can and Rocket Now, which belongs to South Korea's Coupang (GFS, J-CAST).
 :::
 
-| | Uber Eats | Demae-can | Rocket Now |
+| | Uber Eats | [Demae-can](/en/articles/demaecan) | Rocket Now |
 | --- | --- | --- | --- |
 | Same price as the shop | Over 24,000 shops (October) | About 25,000 shops (August) | Participating shops |
 | Delivery fee | Changes by shop and time | Free where Demae-can delivers | Free |
-| Service fee | About 10% | Not given in our sources | Free |
-| Coverage | 47 prefectures | Not given in our sources | 46 prefectures, 420 cities (August) |
+| Service fee | About 10% | Charged (rate not published) | Free |
+| Coverage | 47 prefectures | 47 prefectures | 46 prefectures, 420 cities (August) |
 
 :::guess
-If you order only now and then, it probably pays to look for the shop on the two apps without delivery fees first, and then on Uber Eats. Free may not last, though. Demae-can expects an operating loss of ¥7.9 billion for the year to August 2026. For now, the companies are paying for the free part.
+If you order only now and then, it probably pays to look for the shop on the two apps without delivery fees first, and then on Uber Eats. Free may not last, though. Demae-can made an operating loss of ¥8.288 billion in the year to August 2026. For now, the companies are paying for the free part.
 :::
 
 ## Who employs the people who deliver?
