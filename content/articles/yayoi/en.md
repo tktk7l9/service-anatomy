@@ -6,7 +6,7 @@ lead: "More than half of the sole proprietors who file their taxes with cloud so
 category: saas
 tags: [accounting, small-business, fintech, azure, mcp]
 publishedAt: "2026-09-29"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 expires:
   - date: "2027-03-15"
@@ -81,9 +81,12 @@ sources:
   - label: "Yayoi Co., Ltd.: Notice of price revision for Yayoi Blue Return Online (Japanese, 2025-09-01)"
     url: "https://www.yayoi-kk.co.jp/yss/info/detail.20250901/"
     accessedAt: "2026-09-29"
-  - label: "Yayoi Co., Ltd.: Yayoi Blue Return 26 prices (Japanese)"
+  - label: "Yayoi Co., Ltd.: Yayoi Blue Return 27 prices (Japanese)"
     url: "https://www.yayoi-kk.co.jp/shinkoku/aoiroshinkoku/yayoiaoiro/price/"
-    accessedAt: "2026-09-29"
+    accessedAt: "2026-12-23"
+  - label: "Yayoi Co., Ltd.: The Yayoi 27 series desktop software goes on sale on October 16 (2026-08-03, Japanese)"
+    url: "https://prtimes.jp/main/html/rd/p/000000404.000015865.html"
+    accessedAt: "2026-12-23"
   - label: "Yayoi Co., Ltd.: Yayoi Blue Return Online and Yayoi White Return Online start supporting 2025 income tax returns (Japanese, 2026-01-30)"
     url: "https://www.yayoi-kk.co.jp/company/pressrelease/detail.2060130_2/"
     accessedAt: "2026-09-29"
@@ -138,7 +141,7 @@ Japan's three-way race in cloud accounting is often told as a story about two co
 
 ## What It Is
 
-Yayoi Blue Return Online (Yayoi no Aoiro Shinkoku Online) is Yayoi's cloud tax-filing software for sole proprietors. It pulls in bank and credit-card statements and receipts, turns them into journal entries, and carries users through the blue-form financial statements and income tax return to e-filing with e-Tax. It sits beside Yayoi White Return Online for white-form filers and Yayoi Blue Return 26, installed on a PC. For corporations, Yayoi launched Yayoi Kaikei Next in April 2025 under a new cloud brand, "Yayoi Next."
+Yayoi Blue Return Online (Yayoi no Aoiro Shinkoku Online) is Yayoi's cloud tax-filing software for sole proprietors. It pulls in bank and credit-card statements and receipts, turns them into journal entries, and carries users through the blue-form financial statements and income tax return to e-filing with e-Tax. It sits beside Yayoi White Return Online for white-form filers and Yayoi Blue Return 27, installed on a PC (released October 16, 2026). For corporations, Yayoi launched Yayoi Kaikei Next in April 2025 under a new cloud brand, "Yayoi Next."
 
 :::fact
 According to MM Research Institute's web survey of 15,845 sole proprietors who filed returns for 2025, run March 23–26, 2026, 40.9% of sole proprietors use accounting software, and 38.4% of them use cloud accounting software (38.3% a year earlier). By vendor, Yayoi holds 54.0% of cloud accounting users (down 1.4 points), freee 25.1% and Money Forward 15.7%; the top three account for 94.8%. Among accounting-software users, 51.0% use software installed on a PC. Yayoi's press release says it has held first place with more than 50% every year since the survey began in 2016, and that registered users exceed 3.5 million. In its February 2016 announcement of the Misoca acquisition, Yayoi said it had been rolling out its cloud business in earnest since 2014, offering Yayoi Kaikei Online, Yayoi Blue Return Online and Yayoi White Return Online.
@@ -162,7 +165,7 @@ Yayoi Blue Return Online's UX starts with a price list that says: whichever plan
 - **A free first year, and a notice before renewal.** The free first year requires a registered payment method and then renews automatically. The pricing FAQ says nothing is charged without notice: an email about renewal goes out the month before the contract ends, and users can cancel on the web until the end of that month. Separately, a free trial plan lets users try the software for up to two months, excluding the closing and filing features.
 - **Import from Mynaportal.** A January 30, 2026 press release says that from the 2025 returns, users can fetch donation-deduction certificates, life-insurance-premium deduction certificates and medical-expense notices online via Mynaportal, the government's My Number portal, and import them directly.
 - **Ahead of the ¥750K deduction change.** The official site says the software meets the "high-quality electronic books" requirement for the ¥750,000 blue-form special deduction revised from the 2027 tax year. The MM Research survey summarizes the change: meeting both electronic books and e-Tax raises the maximum deduction from ¥650,000 to ¥750,000, while not going digital shrinks it from ¥550,000 to ¥100,000.
-- **Shown side by side with the packaged version.** The pricing page recommends the online version to people who want to keep costs down and the installed Yayoi Blue Return 26 to people who want to keep books properly with vouchers and ledgers. Version 26 is sold in the online store with a maintenance-support plan: ¥14,000 before tax in the first year (with Self or Basic support), then the yearly support fee (¥12,300 for Self, ¥20,700 for Basic, and so on).
+- **Shown side by side with the packaged version.** The pricing page recommends the online version to people who want to keep costs down and the installed Yayoi Blue Return to people who want to keep books properly with vouchers and ledgers. Version 27, released on October 16, 2026, is sold in the online store with a maintenance-support plan: ¥14,000 before tax in the first year (with Self or Basic support), then the yearly support fee (¥12,300 for Self, ¥20,700 for Basic, and so on). The press release for the 27 series says that the products will also be updated for the consumption tax on food and drink, which falls to 1% in April 2027, once the details are settled.
 
 ## Tech Stack
 

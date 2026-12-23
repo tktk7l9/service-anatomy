@@ -6,11 +6,13 @@ lead: "Online shop, cashless payments, POS register, booking system. Almost noth
 category: saas
 tags: [e-commerce, payments, pos, small-business, ruby-on-rails, mongodb, ai]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 expires:
   - date: "2027-01-31"
     claim: "Standard plan at ¥3,300 a month (annual) and ¥3,960 (monthly). Renewals from February 1, 2027 move to ¥4,950 and ¥6,930, so recheck the prices in the title, description and body"
+  - date: "2027-03-31"
+    claim: "how STORES describes its readiness, written before Japan's consumption tax on food falls to 1% on April 1, 2027 (check whether the bulk and scheduled rate changes have shipped)"
 serviceUrl: "https://stores.fun/"
 # Affiliate link placeholder: no official STORES page confirms an affiliate program.
 # Third-party listings (2026-10-06) report that A8.net carries STORES programs
@@ -95,6 +97,12 @@ sources:
   - label: "STORES, Inc.: STORES supports the planned cut of the consumption tax rate on food to 1% across stores and online shops (2026-07-31)"
     url: "https://www.st.inc/news/2026-07-31-tax-rate-change"
     accessedAt: "2026-10-06"
+  - label: "STORES official: Support for the change in the consumption tax rate (information as of 2026-09-15, Japanese)"
+    url: "https://stores.fun/lp/tax-rate-change"
+    accessedAt: "2026-12-23"
+  - label: "National Tax Agency: The cut in the consumption tax on food and drink (pamphlet, December 2026, Japanese)"
+    url: "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_pamphlet.pdf"
+    accessedAt: "2026-12-23"
   - label: "STORES, Inc.: Announcement of STORES Tech Conf 2026 \"World 2\" (2026-07-17)"
     url: "https://www.st.inc/news/2026-07-17-storestechconf2026"
     accessedAt: "2026-10-06"
@@ -162,7 +170,7 @@ The STORES experience is built around "we take over the whole digitization of yo
 - **Two plans, fees by channel.** The monthly fee is a clear choice between ¥0 and ¥3,300. Payment fees, however, differ by sales channel even on the same Standard plan: from 1.98% for in-person credit cards, from 3.6% for the online shop, from 3.3% for booking prepayments, and from 2.98% for invoice payments. And what sits behind each "from" depends on the payment method, the size of the business, and an application-based "small business special rate." The simplicity of the monthly fee and the complexity of the fee tables live side by side.
 - **The lowest rate requires an application.** According to the press release of 2026-07-22, the booking prepayment rate from 3.3% applies when a shop is on the Standard plan and has been approved for the "small business special rate," which requires being a small or medium enterprise under Japan's Small and Medium-sized Enterprise Basic Act, less than ¥30 million in annual cashless payments, and an in-person setting such as a physical store. For sign-ups from August 3, the application is filed automatically together with the credit card review and applied in as little as five days after approval. Signing up without reading is unlikely to cost you, but whether the smallest number in the table applies to your shop takes checking.
 - **Setup can be handed to people and AI.** According to the press release of 2026-08-03, "Omakase Start" sets up the online shop, booking, mobile ordering, POS register, and payments on the shop's behalf for ¥55,000 (tax included) per shop, delivers in as little as 10 days, and gives 14 days of direct access to the person in charge after delivery. It is available to subscribers of the Standard plan or a paid booking plan, and the company positions it as a new "AI BPO" service.
-- **It prepares for rule changes ahead of time.** According to the press release of 2026-07-31, in anticipation of the government's planned cut of the consumption tax rate on food to 1% from April 2027, the company completed development to support the new rate in the POS register, online shop, mobile ordering, and invoice payments, plans to offer bulk and scheduled rate settings across channels, and charges nothing extra for it. Because the details depend on the bill passing the Diet, the company says it will adapt to the final rules.
+- **It prepares for rule changes ahead of time.** Under a law passed on December 14, 2026, Japan's consumption tax on food and drink falls to 1% from April 1, 2027 to March 31, 2029. On July 31, before the law passed, STORES announced that it had finished developing support for the new rate in the POS register, online shop, mobile ordering, and invoice payments, at no extra charge. According to its information page (as of September 15, 2026), the POS register only needs a change of rate settings and can apply 1% to takeout and 10% to eating in order by order. The online shop and mobile ordering will be updated before the law takes effect, and the features to change rates across channels at once and to schedule the change are to follow.
 
 ## Tech stack
 

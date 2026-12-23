@@ -6,8 +6,11 @@ lead: "A small white card reader born in the United States in 2009 turned a smar
 category: saas
 tags: [payments, fintech, pos, small-business, hardware, aws]
 publishedAt: "2026-09-30"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
+expires:
+  - date: "2027-03-31"
+    claim: "how Square describes its readiness, written before Japan's consumption tax on food falls to 1% on April 1, 2027"
 serviceUrl: "https://squareup.com/jp/ja"
 affiliate:
   url: "https://af.moshimo.com/af/c/click?a_id=5828004&p_id=1151&pc_id=1733&pl_id=17641"
@@ -117,6 +120,9 @@ sources:
   - label: "Newzino: Terms of the Block settlement and what it admitted (2026-12-21)"
     url: "https://newzino.com/story/payments-firm-block-agrees-to-964-million-us-settlement-over-cash-app-af6b4c"
     accessedAt: "2026-12-22"
+  - label: "Square Japan: Preparing your register for the consumption tax cut on food (updated 2026-12-16, Japanese)"
+    url: "https://squareup.com/jp/ja/townsquare/consumption-tax-cut-pos-register-preparation"
+    accessedAt: "2026-12-23"
 ---
 
 For a long time, accepting cards meant a merchant-account review, a fixed terminal and a monthly fee, all bundled together. Square replaced that with a free app, a small reader that plugs into a phone, and a fee paid only when a payment happens. Thirteen years after arriving in Japan, the reader is no longer free, the hardware line has grown to six devices, the fees have come down, and lending and AI now sit behind the payments. What is free and what pays the bills is spelled out plainly in the fee schedule and the parent company's filings.
@@ -135,6 +141,10 @@ According to the official pricing page (viewed 2026-09-30), there are no setup o
 
 :::fact
 According to the official hardware page (viewed 2026-09-30), the line-up consists of six devices, tax included: Square Reader (2nd generation) at ¥4,980, Square Stand at ¥29,980, Square Kiosk at ¥29,980, Square Terminal at ¥39,980, Square Handheld at ¥44,980 and Square Register (2nd generation) at ¥99,980. All but the reader can be paid in 12 or 24 monthly installments. When checked on December 22, the dedicated Kiosk device was gone from the list, and the page instead introduced the "Square Kiosk Lite" app, which takes self-service orders on a Square Stand. According to the press release of March 31, 2026, the second-generation Register processes up to 40% faster thanks to a higher-performance processor and expanded memory, carries an IP54 dust and splash rating, and in 2025 62% of US food and beverage sellers with more than $500,000 in annual volume were using Square Register.
+:::
+
+:::fact
+Japan's consumption tax on food and drink falls from 8% to 1% for two years from April 1, 2027. According to Square's explanation page (updated 2026-12-16), the 1% rate can already be registered in Square Point of Sale: create the rate, apply it to the products concerned, and no major system change is needed. Conditional tax rules can also separate eating in from takeout. As the page describes it, creating the rate and applying it to products is work the shop does itself.
 :::
 
 :::pull

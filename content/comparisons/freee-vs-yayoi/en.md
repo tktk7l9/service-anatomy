@@ -5,7 +5,7 @@ lead: "freee splits its plans by whether you can file consumption tax. Yayoi giv
 slugA: "freee"
 slugB: "yayoi"
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 expires:
   - date: "2027-03-15"
@@ -65,9 +65,12 @@ sources:
   - label: "Yayoi Co., Ltd.: Yayoi Blue Return Online invoice-system support"
     url: "https://www.yayoi-kk.co.jp/shinkoku/aoiroshinkoku/function/invoice-system/"
     accessedAt: "2026-10-01"
-  - label: "Yayoi Co., Ltd.: Yayoi Blue Return 26 (installed desktop version)"
+  - label: "Yayoi Co., Ltd.: Yayoi Blue Return 27 (installed desktop version)"
     url: "https://www.yayoi-kk.co.jp/shinkoku/aoiroshinkoku/yayoiaoiro/"
     accessedAt: "2026-10-01"
+  - label: "Yayoi Co., Ltd.: The Yayoi 27 series desktop software goes on sale on October 16 (2026-08-03, Japanese)"
+    url: "https://prtimes.jp/main/html/rd/p/000000404.000015865.html"
+    accessedAt: "2026-12-23"
   - label: "Yayoi Co., Ltd.: Notice of price revision for Yayoi Blue Return Online (2025-09-01)"
     url: "https://www.yayoi-kk.co.jp/yss/info/detail.20250901/"
     accessedAt: "2026-10-01"
@@ -150,7 +153,7 @@ According to freee's Help Center, the basic input format for bookkeeping in free
 :::
 
 :::fact
-According to Yayoi's feature list, the entry menu of Yayoi Blue Return Online has three items: "Kantan (easy) transaction entry", "Smart transaction import", and "Journal entry". The official site says that even without bookkeeping knowledge, entering the date and amount is enough for double-entry books to be created automatically. The product can output a cash book, deposit book, accounts receivable and payable ledgers, the journal, and the general ledger. The FAQ on the pricing page, meanwhile, recommends the installed product "Yayoi Blue Return 26" to people who want to keep books carefully with slips and ledgers. That product's official page says entries can be made either from simplified ledgers or from receipt, payment, and transfer slips.
+According to Yayoi's feature list, the entry menu of Yayoi Blue Return Online has three items: "Kantan (easy) transaction entry", "Smart transaction import", and "Journal entry". The official site says that even without bookkeeping knowledge, entering the date and amount is enough for double-entry books to be created automatically. The product can output a cash book, deposit book, accounts receivable and payable ledgers, the journal, and the general ledger. The FAQ on the pricing page, meanwhile, recommends the installed product "Yayoi Blue Return" to people who want to keep books carefully with slips and ledgers. That product's official page says entries can be made either from simplified ledgers or from receipt, payment, and transfer slips.
 :::
 
 So the tidy contrast "freee hides bookkeeping, Yayoi shows the ledgers" does not hold between the two online products. Both are built so that someone who does not know bookkeeping can start from a date and an amount. The traditional style of entering through ledgers and slips is handled, at Yayoi, by the installed product. What is specific to freee is that a deal carries a settled or unsettled state, which the Help Center says can be used to manage receivables and payables.
@@ -236,7 +239,7 @@ As for the means of switching, Yayoi says it can import journal data (CSV) expor
 ## The structure behind the difference — cloud-born versus a company that came from boxed software
 
 :::fact
-According to freee K.K.'s company profile, the company was established in July 2012. According to Yayoi Co., Ltd.'s company information, Yayoi was founded in 1978 and its shareholder is the KKR group. Yayoi still sells "Yayoi Blue Return 26", which is installed on a PC, alongside the online version. According to Yayoi's notice, Yayoi Blue Return Online revised its prices from January 1, 2026: the annual fee (tax excluded) went from ¥10,300 to ¥11,800 for Self, from ¥17,250 to ¥22,800 for Basic, and from ¥30,000 to ¥39,600 for Total.
+According to freee K.K.'s company profile, the company was established in July 2012. According to Yayoi Co., Ltd.'s company information, Yayoi was founded in 1978 and its shareholder is the KKR group. Yayoi still sells "Yayoi Blue Return" (version 27 since October 16, 2026), which is installed on a PC, alongside the online version. According to Yayoi's notice, Yayoi Blue Return Online revised its prices from January 1, 2026: the annual fee (tax excluded) went from ¥10,300 to ¥11,800 for Self, from ¥17,250 to ¥22,800 for Basic, and from ¥30,000 to ¥39,600 for Total.
 :::
 
 :::guess
