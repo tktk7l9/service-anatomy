@@ -118,6 +118,9 @@ sources:
   - label: "ByteByteGo: How Instagram Scaled Its Infrastructure"
     url: "https://blog.bytebytego.com/p/how-instagram-scaled-its-infrastructure"
     accessedAt: "2026-12-23"
+  - label: "Ministry of Internal Affairs and Communications: FY2025 survey of media use (published 2026-06-26, PDF, in Japanese)"
+    url: "https://www.soumu.go.jp/main_content/001079136.pdf"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Public posts and comments"
@@ -141,6 +144,8 @@ Monthly users passed 3 billion in September 2025. The previous published figure,
 
 :::fact
 For Japan, the last figure we could confirm on Meta's own site is 33 million monthly accounts in March 2019. An estimate cited by Wikipedia puts it at about 57.5 million in January 2025, the sixth highest of any country.
+
+In December 2025 Japan's Ministry of Internal Affairs and Communications asked 1,800 people aged 13 to 79, and 54.8% used Instagram. Use was highest in their 20s (82.6%), followed by the 30s (76.6%) and 40s (67.1%), and even 15.8% of people in their 70s used it. The share was up from the year before, and higher among women.
 :::
 
 :::pull

@@ -129,6 +129,9 @@ sources:
   - label: "Impress Watch: LINE's Premium Block to become an LYP Premium perk at its official launch this winter or later (Japanese, 2026-12-01)"
     url: "https://www.watch.impress.co.jp/docs/news/2160752.html"
     accessedAt: "2026-12-23"
+  - label: "Ministry of Internal Affairs and Communications: FY2025 survey of media use (published 2026-06-26, PDF, in Japanese)"
+    url: "https://www.soumu.go.jp/main_content/001079136.pdf"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "History of chats with friends"
@@ -150,6 +153,8 @@ LINE is a free app for exchanging text, stickers, photos and calls one-on-one or
 
 :::fact
 LINE started on June 23, 2011. According to an LY Corporation announcement (January 29, 2026), its monthly users in Japan passed 100 million at the end of December 2025. The figure counts iOS and Android users who have an account tied to a smartphone and opened LINE at least once in the month.
+
+In a survey of 1,800 people aged 13 to 79 by Japan's Ministry of Internal Affairs and Communications that same December, 92.9% used LINE: 97.9% of people in their 30s, and 77.8% even among those in their 70s, the lowest group.
 :::
 
 :::fact

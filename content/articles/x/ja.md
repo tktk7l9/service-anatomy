@@ -107,6 +107,9 @@ sources:
   - label: "TechSpot: X Moneyが米国の全利用者に（2026-12、英語）"
     url: "https://techspot.com/news/115018-elon-musk-x-money-now-open-all-us.html"
     accessedAt: "2026-12-23"
+  - label: "総務省: 令和7年度 情報通信メディアの利用時間と情報行動に関する調査報告書（2026-06-26公表、PDF）"
+    url: "https://www.soumu.go.jp/main_content/001079136.pdf"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "公開の投稿とGrokとの会話"
@@ -127,6 +130,8 @@ Xは旧Twitterが2023年に改称したマイクロブログ型SNSだ。2022年1
 Musk氏自身のX投稿（2025年3月28日）によれば、xAIがXを全株式交換で買収し、xAIを800億ドル、Xを330億ドル（企業価値450億ドルから負債120億ドルを控除）と評価する取引だった。SpaceXのForm S-1（2026年5月20日提出）は、SpaceXがX.AI Holdings Corp.を2026年2月2日付で取得し、X Corp.は同社の間接子会社だと記載している。
 
 SpaceXは2026年6月に新規株式公開を完了し、Nasdaqに「SPCX」で上場した（Form 10-Q）。同S-1によれば、GrokとXを合わせた月間アクティブユーザーは2026年3月末時点で約5.5億、X PremiumとPremium+の有料会員は約440万だ。
+
+日本での広がりは、総務省の調査が目安になる。2025年12月に13〜79歳の1,800人に聞いたところ、Xを使う人は44.7%だった。20代が73.4%で最も高く、30代は67.7%、40代は57.0%、10代は56.4%と続く。
 
 2026年10月2日時点のApp Storeのアプリ内課金は、米国でPremium Basic 月4ドル・Premium 月11ドル・Premium Plus 月50ドル、日本で月450円・1,270円・8,000円と表示されていた。この料金体系は、10日後に始まった新しいプランで置き換えられた。
 :::
