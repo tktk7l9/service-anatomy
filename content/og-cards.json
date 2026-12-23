@@ -504,6 +504,12 @@
     "siteName": "レンタルサーバー mixhost (ミックスホスト) | WordPressにおすすめ！レンタルサーバーmixhost",
     "fetchedAt": "2026-10-10"
   },
+  "mobile-suica": {
+    "url": "https://www.jreast.co.jp/mobilesuica/",
+    "title": "モバイルSuica",
+    "fetchedAt": "2026-12-23",
+    "siteName": "モバイルSuica"
+  },
   "moneyforward-cloud": {
     "url": "https://biz.moneyforward.com/tax_return/",
     "title": "確定申告ソフト - 個人事業主向け会計ソフト マネーフォワード クラウド",
