@@ -6,11 +6,13 @@ lead: "Open the Lolipop! pricing page and the ¥121-a-month Economy and ¥330 Li
 category: dev-tool
 tags: [hosting, wordpress, ai, mcp, small-business, ai-agent, vibe-coding]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 expires:
   - date: "2027-01-31"
     claim: "The stop on new rental-server sign-ups, free trials included (since October 24, 2026; still in place when checked on December 22), and follow-ups on the investigation and prevention measures"
+  - date: "2026-12-31"
+    claim: "The end of the developers' support for PHP 8.2 (December 31, 2026). Put the sentence in the past tense once it has passed"
 serviceUrl: "https://lolipop.jp/"
 # Affiliate link placeholder: Lolipop's official "取次店制度" (https://lolipop.jp/partner/) is a
 # referral scheme for web agencies and freelancers who introduce clients (rewards per plan:
@@ -142,6 +144,9 @@ sources:
   - label: "Lolipop! official: report on the PHP vulnerability maintenance and its course (in Japanese)"
     url: "https://lolipop.jp/info/news/8239/"
     accessedAt: "2026-12-22"
+  - label: "Lolipop! notice: Response to the December 17 PHP security release (updated 2026-12-18, in Japanese)"
+    url: "https://lolipop.jp/info/news/8300/"
+    accessedAt: "2026-12-23"
 ---
 
 Lolipop! is a Japanese shared hosting service that GMO Pepabo has run since 2001. It rents shared servers from ¥121 a month, mostly for WordPress sites and email. On top of that base, 2026 stacked five new services for AI agents in six months. A business of renting cheap servers in volume and a signboard reading "domestic infrastructure for AI" now live under the same brand. When we checked on December 22, 2026, however, new sign-ups for the rental server were closed, and in November the company had announced a leak of customer information.
@@ -204,7 +209,9 @@ The shared servers themselves appear to sit on the company's own bare metal and 
 ## Early on October 22, customers' sites go dark
 
 :::fact
-On the night of October 21, 2026, details and fixes were published for two flaws in PHP (CVE-2026-109618 and CVE-2026-109619, known as PHP2Shell) that could let outsiders run programs without signing in. According to Lolipop!'s official report, it stopped showing customers' sites on some servers at around 3:09 on October 22 and resumed at around 13:00. Because the stop was applied per server, sites on fixed versions and sites that do not use PHP also became unavailable. Official fixed releases existed only for 8.2 and later, so it applied the fix code provided by the PHP developers to 7.4 through 8.1, and its own fixes based on the official ones to 5.3 through 7.3. It says it saw traffic that appeared to target the flaws, but has not confirmed any unauthorized access or leak.
+On the night of October 21, 2026, details and fixes were published for two flaws in PHP (CVE-2026-109618 and CVE-2026-109619, known as PHP2Shell) that could let outsiders run programs without signing in. According to Lolipop!'s official report, it stopped showing customers' sites on some servers at around 3:09 on October 22 and resumed at around 13:00. Because the stop was applied per server, sites on fixed versions and sites that do not use PHP also became unavailable. Official fixed releases existed only for 8.2 and later, so it applied the fix code provided by the PHP developers to 7.4 through 8.1, and its own fixes based on the official ones to 5.3 through 7.3. It says it saw traffic that appeared to target the flaws, but has not confirmed any unauthorized access or leak. 
+
+For the next PHP fixes, released on the night of December 17, it did not take sites down as a precaution. Its notice, updated at 10:42 on December 18, says it had applied the fixed releases to versions the PHP developers support and its own fixes to those they no longer do, and that some servers might be hard to reach for about a minute. The developers' support for PHP 8.2 ends on December 31, 2026, so it advises anyone on 8.2 or older to move to 8.3 or later.
 :::
 
 :::guess

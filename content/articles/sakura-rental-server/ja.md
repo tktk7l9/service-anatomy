@@ -6,7 +6,7 @@ lead: "さくらのレンタルサーバの料金表には、月121円のライ�
 category: dev-tool
 tags: [hosting, wordpress, small-business, php, security, data-center, nvidia, ai]
 publishedAt: "2026-10-07"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://rs.sakura.ad.jp/"
 # Affiliate link placeholder: Sakura Internet runs an official affiliate program on A8.net
@@ -123,6 +123,9 @@ sources:
   - label: "さくらインターネット公式サポートサイト: さくらのレンタルサーバの障害（2026-12-21）"
     url: "https://support.sakura.ad.jp/mainte/mainteentry.php?id=40351"
     accessedAt: "2026-12-22"
+  - label: "さくらのサポート情報: PHP脆弱性対応に伴う緊急のシステムメンテナンス（2026-12-17〜21）"
+    url: "https://support.sakura.ad.jp/mainte/mainteentry.php?id=40335"
+    accessedAt: "2026-12-23"
   - label: "さくらのサポートサイト: PHPの脆弱性への対応（2026-10-22公開・11-09更新）"
     url: "https://help.sakura.ad.jp/notification/n-2700"
     accessedAt: "2026-12-22"
@@ -193,7 +196,7 @@ sources:
 :::
 
 :::fact
-10月21日には、PHPの重大な欠陥（CVE-2026-109618、CVE-2026-109619、通称PHP2Shell）も公開された。さくらのサポートサイト（2026年10月22日公開、11月9日更新）によれば、コントロールパネルで選べるPHPの5.2から8.3まで、すべてのバージョンに修正を入れた。8.1以前は開発元の修正版がないため、同じ版のまま修正だけを取り込んでおり、表示されるバージョンの番号は変わらない。関連する機能への対応は、11月9日のステージング機能で終わった。自分でPHPを入れている人は、自分で直す必要がある。
+10月21日には、PHPの重大な欠陥（CVE-2026-109618、CVE-2026-109619、通称PHP2Shell）も公開された。さくらのサポートサイト（2026年10月22日公開、11月9日更新）によれば、コントロールパネルで選べるPHPの5.2から8.3まで、すべてのバージョンに修正を入れた。8.1以前は開発元の修正版がないため、同じ版のまま修正だけを取り込んでおり、表示されるバージョンの番号は変わらない。関連する機能への対応は、11月9日のステージング機能で終わった。自分でPHPを入れている人は、自分で直す必要がある。12月17日の夜に出た次のPHPの修正版では、22時からコントロールパネル、ファイルマネージャ、Webメール、SSL証明書の申し込みなどの操作を止めて作業し、21日14時26分にすべて終えた。利用者のサイトの表示とメールの送受信は止めていない。
 :::
 
 ## ビジネスモデル

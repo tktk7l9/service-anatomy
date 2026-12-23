@@ -6,7 +6,7 @@ lead: "Grammarly's red underlines appear on their own, in the middle of a senten
 category: ai-tool
 tags: [ai, ai-assistant, llm, writing, aws, kubernetes]
 publishedAt: "2026-10-10"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.grammarly.com/"
 # Affiliate link placeholder: Grammarly runs its own affiliate program
@@ -136,6 +136,12 @@ sources:
   - label: "Settlement Insight: Grammarly Lawsuit — Expert Review Case"
     url: "https://settlementinsight.com/grammarly-lawsuit"
     accessedAt: "2026-12-22"
+  - label: "Matrix News: Settlement agreed in the Expert Review lawsuit (based on The Verge, 2026-12-22)"
+    url: "https://web.matrixnews.in/news/g67v5yvrw6hra/grammarly-parent-agrees-to-pay-up-to-3-5-million-in-ai-feature-lawsuit"
+    accessedAt: "2026-12-23"
+  - label: "Startup Fortune: Terms of the Expert Review settlement (December 2026)"
+    url: "https://startupfortune.com/grammarly-parent-superhuman-pays-up-to-35-million-to-settle-expert-review-suit/"
+    accessedAt: "2026-12-23"
   - label: "Grammarly Support: Product Improvement and Training Control"
     url: "https://support.grammarly.com/hc/en-us/articles/25555503115277-Product-Improvement-and-Training-Control"
     accessedAt: "2026-12-22"
@@ -218,14 +224,16 @@ On December 17, 2024, Grammarly announced its acquisition of Coda, the document 
 | October 2025 | Company renamed Superhuman; Superhuman Go announced |
 | March 2026 | Expert Review disabled; class action over the use of names |
 | June–September 2026 | GPTZero acquisition (agreed and completed), Superhuman Docs, Fathom acquisition |
-| December 2026 | Acquires the task manager Hoop |
+| December 2026 | Acquires the task manager Hoop; the Expert Review lawsuit is reported to be settled |
 
 :::fact
 According to Superhuman's official blog (December 1, 2026), the company acquired the AI task manager Hoop. Hoop was started in 2022 by people from the team behind Trello, which Atlassian bought in 2017, and the Hoop team will now build "Superhuman Tasks," a task list that updates itself from email, Slack and meeting transcripts. Tasks are to appear in Superhuman Mail, in Fathom meeting notes and as comments in Superhuman Docs, and users will be able to ask Superhuman Go to complete them. Terms were not disclosed, and Superhuman Tasks is at the stage of taking sign-ups for early access. The same post puts Superhuman's users at 40 million.
 :::
 
 :::fact
-One feature was withdrawn. According to Nieman Lab (March 12, 2026), "Expert Review" had AI comment on a user's writing in the form of advice presented under the names of journalists, academics and authors. Julia Angwin, one of the journalists named, filed a class action in federal court in New York on March 11, 2026, saying the names were used without consent. Superhuman disabled the feature. CEO Shishir Mehrotra said it had "missed the mark," that it was taken down before the claim was filed and had very little usage, and that the company considers the claims without merit and will defend against them. According to Settlement Insight, the case has been paused for mediation since June, and no settlement or ruling has been made public.
+One feature was withdrawn. According to Nieman Lab (March 12, 2026), "Expert Review" had AI comment on a user's writing in the form of advice presented under the names of journalists, academics and authors. Julia Angwin, one of the journalists named, filed a class action in federal court in New York on March 11, 2026, saying the names were used without consent. Superhuman disabled the feature. CEO Shishir Mehrotra said it had "missed the mark," that it was taken down before the claim was filed and had very little usage, and that the company considers the claims without merit and will defend against them. The case had been paused for mediation since June.
+
+On December 22 The Verge and others reported that the two sides had agreed to settle. According to Matrix News and Startup Fortune, which summarised the terms, Superhuman will pay $3 million to $3.5 million. For at least three years, if it offers a similar feature again, it must get each expert's consent, agree on payment and explain how the name will be used. It must look into reports of unauthorised use within 45 days and set up an advisory panel of experts. Mehrotra said that "experts should have a say in how they're represented." We have not found a record of the court approving the settlement (checked December 23).
 :::
 
 :::guess
