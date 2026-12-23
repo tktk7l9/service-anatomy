@@ -39,9 +39,9 @@ npm run coverage   # カバレッジ（engine/i18n 100% ゲート）
 
 - `src/engine/**` / `src/i18n/**` カバレッジ 100%（CI ゲート）
 - CI: gitleaks / npm audit / typecheck / coverage / build / Lighthouse リグレッションガード
-- 目標: Lighthouse mobile 98+ / desktop 100
-- Mozilla Observatory: **A+（score 125・12/12）** — 2026-10-06 に serviceanatomy.com で実測
-  - 経緯: 2026-09-14 B（75）→ ビーコンを HTML から外して B+（80）→ 2026-10-06 A+（125）
+- 目標: Lighthouse mobile 98+ / desktop 100（2026-12-23 の本番の実測: mobile 99/100/100/100、転送量はホーム 51KB・記事 56KB）
+- Mozilla Observatory: **A+（score 130・12/12）** — 2026-12-23 に serviceanatomy.com で実測
+  - 経緯: 2026-09-14 B（75）→ ビーコンを HTML から外して B+（80）→ 2026-10-06 A+（125）→ 2026-12-23 Astro への移行で A+（130）
   - `content-security-policy`: HTML にインラインのスクリプトとスタイルが無いので、`'unsafe-inline'` も
     nonce も使わない（`src/lib/csp.ts`）。Astro への移行前は Worker が nonce を付けていた。`'strict-dynamic'` は付けない
   - `subresource-integrity`: ビーコンはページの読み込み後に追加するので HTML に外部スクリプトが無い。
