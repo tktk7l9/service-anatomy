@@ -96,6 +96,24 @@ sources:
   - label: "WARC: TikTok US ad revenue forecast to hit $14.5bn in 2026 (2026-01-28)"
     url: "https://www.warc.com/en/article/tiktok-us-ad-revenue-forecast-to-hit-%2414.5bn-in-2026%2C-38%25-of-its-global-revenue-3eedc74329534e7ab53fe69734fad274"
     accessedAt: "2026-12-23"
+  - label: "TikTok Newsroom: 42 million monthly users in Japan (2025-11-27, in Japanese)"
+    url: "https://newsroom.tiktok.com/tiktok-mau-4200?lang=ja-JP"
+    accessedAt: "2026-12-23"
+  - label: "GameBusiness.jp: TikTok Shop in Japan at an estimated ¥5.008 billion a week (2026-12-05, in Japanese)"
+    url: "https://www.gamebusiness.jp/article/2026/12/05/29009.html"
+    accessedAt: "2026-12-23"
+  - label: "SS Lab: how to start on TikTok Shop in Japan, and its fees (2026-06-09, in Japanese)"
+    url: "https://www.ownly.jp/sslab/tiktok-shop-get-started"
+    accessedAt: "2026-12-23"
+  - label: "Rakuten Mobile: conditions for earning on TikTok (2026-04-03, in Japanese)"
+    url: "https://network.mobile.rakuten.co.jp/sumakatsu/contents/articles/2024/00192/"
+    accessedAt: "2026-12-23"
+  - label: "Metricool: TikTok Creator Rewards Program, conditions and countries"
+    url: "https://metricool.com/tiktok-creator-next/"
+    accessedAt: "2026-12-23"
+  - label: "TikTok Newsroom: TikTok Ad-Free in the UK (2026-05-11)"
+    url: "https://newsroom.tiktok.com/introducing-tiktok-ad-free-more-choices-for-how-you-experience-ads?lang=en-GB"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Posts (terms from January 14, 2027)"
@@ -151,6 +169,34 @@ Nearly a year after launch, how real that independence is remains disputed.
 
 :::fact
 On December 15, 2026, the US House Select Committee on China questioned Will Farrell, the joint venture's chief security officer. Per the South China Morning Post, Rep. Jill Tokuda, a Democrat, said that if TikTok still relies on ByteDance for its algorithm, advertising, or commerce platform, the deal "may not be divestiture at all." Per Tech Times, the venture uses technology licensed from ByteDance, and the terms of that license have not been disclosed. TikTok says the venture complies with the law and that the recommendation system is tested and updated locally without outside interference. The dispute is also in court: in March 2026 two investors in Alphabet and Meta sued in the federal appeals court in Washington, D.C., arguing that the deal does not satisfy the law (CBS News). In June the Justice Department asked the court to dismiss the case, saying it was filed too late and the plaintiffs lack standing (Law360).
+:::
+
+## How Japan uses it, and how people earn
+
+:::fact
+TikTok announced in November 2025 that it had more than 42 million monthly users in Japan, about one in three people. The figure combines the main app and the lighter TikTok Lite without counting anyone twice. It says more than 2.26 million people there are active as creators (TikTok Newsroom).
+:::
+
+For viewers it is still a free app. A paid plan without ads exists in the UK, at £3.99 a month for people aged 18 and over. We found no sign of it in Japan.
+
+People who post have three main ways to earn.
+
+| Method | Main conditions in Japan |
+| --- | --- |
+| Rewards based on views (Creator Rewards Program) | A personal account, aged 18 or over, with at least 10,000 followers and 100,000 views in the last 30 days. Only original videos of one minute or longer count |
+| Gifts during live streams | A personal account, aged 18 or over |
+| Selling or recommending through TikTok Shop | Sellers must be businesses in Japan. The basic fee is 7% of sales (rates by category, such as 12% for fashion, were announced from May 2026) |
+
+:::fact
+The views that count are those from the recommendation feed that last at least five seconds, among other rules, and a video needs 1,000 of them first. Ads and sponsored posts are excluded (Metricool, Rakuten Mobile). TikTok does not publish the rate per view.
+:::
+
+:::fact
+TikTok Shop opened in Japan on June 30, 2025. A research firm estimates sales of ¥5.008 billion in the week of November 23 to 29, 2026, about twice the level three weeks earlier. About 20,000 shops were active and the average item sold for ¥3,194 (GameBusiness.jp, estimates by Kalodata).
+:::
+
+:::guess
+A video shorter than a minute earns no view rewards, however often it is watched. That probably pushes creators into two steps: attract people with something short, then earn from longer videos or shopping. Sales keep growing even as fees rise, presumably because being able to buy the moment you want something beats running a separate shop.
 :::
 
 ## Business model
