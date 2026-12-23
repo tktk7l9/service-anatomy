@@ -161,7 +161,7 @@ incidents:
       - "https://corp.moneyforward.com/news/info/20260623-mf-press-1/"
   - date: "2026-11-20"
     kind: "leaked"
-    via: "KARTE, a customer engagement tool by Plaid"
+    via: "KARTE, a customer engagement tool by PLAID (Japan)"
     summary: "62,394 identifiers the system had given to users leaked, among other data. The live environment of the household app was not entered, and passwords, card details and bank account details had not been passed on, the company says."
     sourceUrls:
       - "https://corp.moneyforward.com/news/info/corp/20261120-mf-press-1/"
@@ -233,7 +233,7 @@ The company says there was no unauthorized access to the production database tha
 :::
 
 :::fact
-On November 20, 2026, the company announced that 62,394 identifiers its systems assign to users, among other data, had leaked through unauthorized access to KARTE, an outside tool it used on some web services (the count is from the November 30 update). It says there was no unauthorized access to the production environment of Money Forward ME, and that passwords, credit cards and bank account details had not been passed to KARTE.
+On November 20, 2026, the company announced that 62,394 identifiers its systems assign to users, among other data, had leaked through unauthorized access to [KARTE](/en/articles/karte), an outside tool it used on some web services (the count is from the November 30 update). It says there was no unauthorized access to the production environment of Money Forward ME, and that passwords, credit cards and bank account details had not been passed to KARTE.
 :::
 
 ## Business model

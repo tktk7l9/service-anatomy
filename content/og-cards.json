@@ -378,6 +378,12 @@
     "siteName": "Atlassian",
     "fetchedAt": "2026-10-06"
   },
+  "karte": {
+    "url": "https://karte.io/",
+    "title": "KARTE",
+    "fetchedAt": "2026-12-23",
+    "siteName": "KARTE"
+  },
   "kinsta": {
     "url": "https://kinsta.com/",
     "title": "Kinsta® - Simply better hosting for WordPress",

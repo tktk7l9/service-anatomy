@@ -133,7 +133,7 @@ incidents:
       - "https://corp.moneyforward.com/news/info/corp/20261119-mf-press-2/"
   - date: "2026-11-20"
     kind: "leaked"
-    via: "KARTE, a customer engagement tool by Plaid"
+    via: "KARTE, a customer engagement tool by PLAID (Japan)"
     summary: "62,394 identifiers the system had given to users leaked, among other data. At the group's \"Mikatano\" service, 19,648 users' email addresses were included too. Passwords and account details were not."
     advice: "Watch for fake emails aimed at users of this service. Do not open links; go to the official app or site yourself."
     sourceUrls:
@@ -195,7 +195,7 @@ The operations are narrowed to reading and writing the books. Compared with [fre
 ## Leaks that kept happening outside the core
 
 :::fact
-In autumn 2026, Money Forward announced one leak after another through outside services it uses. According to its November 20 announcement (updated on the 30th), KARTE, a tool for interacting with visitors on websites, was accessed without authorization, and 62,394 identifiers that its systems assign to users, 625 entries giving the prefecture where a company is located, and employees' names and email addresses, among other data, leaked. At the group company Money Forward X, 19,648 email addresses of Mikatano users were included. The day before, on the 19th, it had also announced that the names or email addresses of 4,797 customers, business contacts and others may have leaked through unauthorized access to a vendor behind [Notion](/en/articles/notion) AI, which it uses internally.
+In autumn 2026, Money Forward announced one leak after another through outside services it uses. According to its November 20 announcement (updated on the 30th), [KARTE](/en/articles/karte), a tool for interacting with visitors on websites, was accessed without authorization, and 62,394 identifiers that its systems assign to users, 625 entries giving the prefecture where a company is located, and employees' names and email addresses, among other data, leaked. At the group company Money Forward X, 19,648 email addresses of Mikatano users were included. The day before, on the 19th, it had also announced that the names or email addresses of 4,797 customers, business contacts and others may have leaked through unauthorized access to a vendor behind [Notion](/en/articles/notion) AI, which it uses internally.
 :::
 
 :::fact

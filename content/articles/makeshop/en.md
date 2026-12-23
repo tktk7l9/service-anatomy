@@ -217,7 +217,7 @@ incidents:
       - "https://www.makeshop.co.jp/news/info/2026-11-05_2/"
   - date: "2026-11-30"
     kind: "leaked"
-    via: "KARTE, a customer engagement tool by Plaid"
+    via: "KARTE, a customer engagement tool by PLAID (Japan)"
     summary: "33 shop IDs were confirmed to have leaked, and 293 may have. The company says it had not passed on shoppers' data, email addresses or passwords."
     sourceUrls:
       - "https://www.makeshop.co.jp/news/info/2026-11-30/"
@@ -309,7 +309,7 @@ According to a makeshop Magazine notice (updated December 2), MakeRepeater, whic
 :::fact
 According to the news page (checked 2026-12-21), two external services used by GMO MakeShop suffered unauthorized access in autumn 2026. The first was Arara's mail delivery service "Arara Message," used by Mail Delivery Plus, MakeRepeater byGMO and makeshop CRM byGMO: following Arara's report of November 2, the company said about 12.6 million email addresses of members and orderers (from July 1 to October 28, 2026; about 40,000 for the CRM) and the email addresses of shops registered in the admin panel were taken, while passwords and credit card information were not involved.
 
-A December 2 update said delivery would resume in stages from the week of December 21, and a December 8 update said Arara had filed its final report with the Personal Information Protection Commission on December 4. The second was PLAID's "KARTE," which the admin panel used to show notices and surveys to shops: after unauthorized access on November 13, the company said 33 shop IDs (32 shops) were confirmed leaked and 293 (279 shops) possibly leaked, and that email addresses, member and orderer data, login passwords and card information had not been linked to KARTE. Both notices say no unauthorized access to makeshop itself has been confirmed.
+A December 2 update said delivery would resume in stages from the week of December 21, and a December 8 update said Arara had filed its final report with the Personal Information Protection Commission on December 4. The second was PLAID's "[KARTE](/en/articles/karte)," which the admin panel used to show notices and surveys to shops: after unauthorized access on November 13, the company said 33 shop IDs (32 shops) were confirmed leaked and 293 (279 shops) possibly leaked, and that email addresses, member and orderer data, login passwords and card information had not been linked to KARTE. Both notices say no unauthorized access to makeshop itself has been confirmed.
 :::
 
 ## ¥380.4 billion in GMV, broken down
