@@ -6,7 +6,7 @@ lead: "Every March, freee's paying sole-proprietor base jumps, and by June it ha
 category: saas
 tags: [accounting, small-business, fintech, ruby-on-rails, mcp]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 expires:
   - date: "2027-01-11"
@@ -127,6 +127,14 @@ aiTraining:
   sourceUrls:
     - "https://www.freee.co.jp/terms/ai-assistant/"
     - "https://www.freee.co.jp/terms/ai/"
+incidents:
+  - date: "2026-10-29"
+    kind: "possible"
+    via: "an email delivery service used by Life Card"
+    summary: "Some data of people with the co-branded \"freee Mastercard\" may have leaked. Which data and how many people were still being investigated when it was announced. No leak from freee's own systems has been confirmed."
+    advice: "Life Card contacts the people affected."
+    sourceUrls:
+      - "https://corp.freee.co.jp/news/20261029freee_announcement.html"
 ---
 
 freee grew up alongside Japan's tax-filing season. In 2026, the same company wrote "a SaaS chosen by AI" into the headings of its investor materials. From a tool where people keep their books on screen, to the "system of record" that AI agents write into on their behalf: the flagship of Japanese cloud accounting is trying to rewrite its own role.

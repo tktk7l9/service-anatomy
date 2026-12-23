@@ -6,7 +6,7 @@ lead: "An AI code editor could have shipped faster as a plugin. Cursor chose the
 category: dev-tool
 tags: [ai, code-editor, vscode, developer-tools, funding]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://cursor.com/"
 vendor: "Anysphere, Inc. (acquired by SpaceX in August 2026; renamed Grok Build in November)"
@@ -127,6 +127,14 @@ aiTraining:
   sourceUrls:
     - "https://cursor.com/data-use"
     - "https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy"
+incidents:
+  - date: "2026-11-13"
+    kind: "leaked"
+    via: "Fireworks AI, which ran inference"
+    summary: "Records of coding agents, mostly from 2025, were copied. They belong to under 0.05% of users who had not turned on privacy mode. On October 29, a forged \"Claude Code\" extension may also have reached up to 5,000 people."
+    advice: "If you ever wrote a key in a conversation with the agent, create a new one."
+    sourceUrls:
+      - "https://www.unite.ai/cursor-traces-breach-to-access-key-exposed-by-fireworks-ai/"
 ---
 
 Building it as a plugin would have shipped months faster. Cursor chose the detour of forking VS Code instead. Like [Linear](/en/articles/linear), the company competes on "developer tool speed"; per its official announcements, recurring revenue passed $100 million in January 2025 and annualized revenue passed $1 billion in November of the same year.

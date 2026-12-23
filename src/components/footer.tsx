@@ -13,6 +13,9 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           <a href={`/${locale}/ai-training`}>{dict.footer.aiTraining}</a>
         </p>
         <p>
+          <a href={`/${locale}/incidents`}>{dict.footer.incidents}</a>
+        </p>
+        <p>
           <a href={`/${locale}${DISCLOSURE_PATH}`}>{dict.footer.disclosure}</a>
         </p>
         <p>

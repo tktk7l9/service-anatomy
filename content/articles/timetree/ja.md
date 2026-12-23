@@ -6,7 +6,7 @@ lead: "カレンダーに書かれることは、例外なくまだ起きてい�
 category: consumer-app
 tags: [calendar, family, advertising, google-cloud, spanner]
 publishedAt: "2026-08-06"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://timetreeapp.com/"
 vendor: "株式会社TimeTree"
@@ -132,6 +132,13 @@ sources:
   - label: "TimeTree: 当社が業務で利用する外部サービスにおける不正アクセスに伴う情報漏えいの可能性について（2026-11-12）"
     url: "https://timetreeapp.com/intl/ja/newsroom/2026-11-12/announce"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-11-12"
+    kind: "possible"
+    via: "Fireworks AI（Notion AIの委託先）"
+    summary: "アンケートやインタビューの協力者13人、取引先の担当者5人、従業員など81人の氏名などが漏えいした可能性がある。アプリの利用者のアカウント、予定、パスワードには影響がないとしている。"
+    sourceUrls:
+      - "https://timetreeapp.com/intl/ja/newsroom/2026-11-12/announce"
 ---
 
 世の中のデータのほとんどは、過去のログである。検索履歴も、購買履歴も、視聴履歴も、すべて「もう終わったこと」の記録だ。企業はそれを機械学習にかけて、必死に未来を推定しようとする。ところが、ユーザーが自分の手で未来を書き込んでくれる場所が、ひとつだけある。カレンダーだ。TimeTreeの10年は、その一点を掘り続けた10年である。

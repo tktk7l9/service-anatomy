@@ -111,6 +111,9 @@ sources:
   - label: "Digital Citizen: Double Counter Discord bot breach (October 2026)"
     url: "https://www.digitalcitizen.life/double-counter-discord-bot-breach-275000-emails/"
     accessedAt: "2026-12-23"
+  - label: "Discord: update on a security incident involving third-party customer service (2025-10-03, updated 10-09)"
+    url: "https://discord.com/press-releases/update-on-security-incident-involving-third-party-customer-service"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Messages and other data"
@@ -119,6 +122,21 @@ aiTraining:
   sourceUrls:
     - "https://ppc.land/discords-december-15-policy-names-ad-ids-it-collects-on-sponsored-content/"
     - "https://www.pryv.ai/guides/does-discord-use-your-data-for-ai"
+incidents:
+  - date: "2025-10-03"
+    kind: "leaked"
+    via: "5CA, a customer support contractor"
+    summary: "Names, email addresses and messages of people who had contacted support leaked. ID photos sent for age checks, from about 70,000 people, may also have been seen. Passwords and full card numbers were not included."
+    advice: "Discord says it only contacts people from noreply@discord.com and never calls."
+    sourceUrls:
+      - "https://discord.com/press-releases/update-on-security-incident-involving-third-party-customer-service"
+  - date: "2026-10-04"
+    kind: "leaked"
+    via: "Double Counter, another company's bot"
+    summary: "The company behind a bot that spots troublemakers was broken into. Discord IDs and usernames of about 28 million people, about 27 million IP addresses with rough locations and about a million email addresses were copied. Discord's own systems were not breached."
+    advice: "Review the bots in your servers and the permissions they hold."
+    sourceUrls:
+      - "https://www.digitalcitizen.life/double-counter-discord-bot-breach-275000-emails/"
 ---
 
 Born in 2015 as lightweight voice chat for gaming sessions, Discord somehow became the default "standing hangout" for everything — study groups, OSS projects, fandoms, AI communities. Under the hood it is not a playground for fashionable tech. It is a showcase of pragmatism: don't replace it until it hurts; when it hurts, replace it without hesitation.
@@ -166,7 +184,7 @@ State attorneys general have also kept suing over child safety: New Jersey first
 :::
 
 :::guess
-Discord's own past is a reason for its caution with IDs. In October 2025, a company handling its customer support was breached, exposing among other things copies of IDs submitted for age checks (reportedly for about 70,000 people). It has since stopped manual reviews of ID documents. Part of Discord's ease was that a room worked without the operator needing to know who was in it, or in what capacity. The changes of 2026, making conversations on public servers searchable while estimating everyone's age, appear to be moving a closed hangout step by step toward a place that can be seen from outside and that asks about the people inside.
+Discord's own past is a reason for its caution with IDs. In October 2025, a company handling its customer support was breached, exposing among other things copies of IDs submitted for age checks. Discord named the company as 5CA and said about 70,000 people may have had photos of their IDs exposed. It has since stopped manual reviews of ID documents. Part of Discord's ease was that a room worked without the operator needing to know who was in it, or in what capacity. The changes of 2026, making conversations on public servers searchable while estimating everyone's age, appear to be moving a closed hangout step by step toward a place that can be seen from outside and that asks about the people inside.
 :::
 :::fact
 The terms and privacy policy were renewed on December 15, 2026. According to PPC Land, they now say Discord may use data to develop machine learning models, including ones that estimate age group and rank notifications, but the words "AI" and "generative" never appear, and nothing is said about training large language models. The collection of advertising IDs when you engage with sponsored content was added too. According to Pryv, use for improving features can be turned off with "Use Data to Improve Discord" under Data & Privacy in the user settings, though use for safety cannot.

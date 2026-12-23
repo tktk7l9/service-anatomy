@@ -149,6 +149,14 @@ sources:
   - label: "Railway official blog: Launching Railway's Affiliate Program (2025-06-24)"
     url: "https://blog.railway.com/p/launching-affiliate-program"
     accessedAt: "2026-09-28"
+incidents:
+  - date: "2026-10-22"
+    kind: "leaked"
+    summary: "The build system was broken into, and some stored environment variables were decrypted. Up to 1.85% of workspaces may be affected. Stolen keys for AI providers were used for at least about $740,000 worth of tokens."
+    advice: "Create new versions of any keys you had put in environment variables before late October 2026."
+    sourceUrls:
+      - "https://blog.railway.com/p/preliminary-report-october-security-incident"
+      - "https://www.csoonline.com/article/4247578/hackers-stole-ai-credentials-to-get-740000-in-free-compute-railway-picked-up-the-bill.html"
 ---
 
 A developer cloud where you "just push code and it runs" (a PaaS) is, from the user's side, a business built on not making you think about where the foundation sits. Railway, too, started out on top of Google Cloud. What sets it apart is that it decided midway to rebuild that foundation itself — and then actually assembled racks, ran cables, and even wrote its own CDN.

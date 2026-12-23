@@ -6,7 +6,7 @@ lead: "スマレジの決算説明資料は、1店舗あたりの月額の売上
 category: saas
 tags: [pos, retail, restaurant, payments, fintech, saas, php, aws, ipo]
 publishedAt: "2026-10-11"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://smaregi.jp/"
 # Affiliate link placeholder: Smaregi runs an official affiliate program through the ASP "Dairin"
@@ -165,6 +165,13 @@ sources:
   - label: "スマレジ: スマレジEC・B2Bの一部利用環境への不正アクセスについて（2026-11-27）"
     url: "https://ec.smaregi.jp/b2b/news/20261127-2/"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-11-27"
+    kind: "possible"
+    summary: "ネットショップ向けの「スマレジEC」で、契約者などの情報が最大3,373件、契約や請求の情報が最大59,593件、問い合わせの履歴が最大54,619件、漏えいしたおそれがある。B2B向けでは5社の取引先や受注の情報も含まれる。カードの情報は持っていないという。"
+    sourceUrls:
+      - "https://ec.smaregi.jp/b2b/news/20261214-3/"
+      - "https://ec.smaregi.jp/b2b/news/20261127-2/"
 ---
 
 スマレジは、iPadやiPhoneをレジにして、売上、在庫、顧客の記録をクラウドに集めるPOSレジだ。当サイトが解剖した[Square](/ja/articles/square)が決済の会社としてレジを作ったのに対し、スマレジはレジのソフトから始めて、あとから決済と勤怠とECを足した。飲食店、小売、クリニック、イベントの物販まで、1店舗なら無料で使え、店が増え、機能が要るほど月額が上がる。運営する株式会社スマレジは大阪に本社を置く東証グロースの上場企業で、決算のたびに有料店舗数、1店舗あたりの売上、解約率、取扱高を公表する。

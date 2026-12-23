@@ -95,6 +95,18 @@ sources:
   - label: "The Logic: Shopify’s Cyber Monday outage (2025-12-03)"
     url: "https://thelogic.co/news/shopify-cyber-monday-outage-merchants/"
     accessedAt: "2026-12-23"
+  - label: "Triple Whale: an update on the security incident (2026-12-03)"
+    url: "https://www.triplewhale.com/blog/security-incident-update"
+    accessedAt: "2026-12-23"
+incidents:
+  - date: "2026-11-20"
+    kind: "leaked"
+    via: "Triple Whale, another company's analytics app"
+    summary: "At about a third of the shops using this app, buyers' names, email addresses, phone numbers, addresses and purchase amounts were accessed. Staff email addresses of up to 74,000 merchants may be included too. Passwords and full card details were not. Shopify itself was not breached."
+    advice: "If you run a shop, review the apps you have installed and the permissions they hold."
+    sourceUrls:
+      - "https://www.triplewhale.com/blog/security-incident-update"
+      - "https://www.shopvision.ai/blog/triple-whale-data-breach-november-2026-what-happened-and-what-data-was-exposed"
 ---
 
 "Rails doesn't scale" has been industry conventional wisdom for over two decades — and one company has spent that entire time disproving it head-on. Rather than migrating off Rails, Shopify reached into Ruby itself to rejuvenate it, carrying the framework all the way to a scale that now processes $378 billion a year in merchandise volume.
@@ -173,7 +185,7 @@ In October 2026, shoppers at Shopify stores were found to be sent to a fake paym
 :::
 
 :::fact
-Shopify took down the listings or features of the apps concerned. One outside count says 478 apps disappeared from the store between October 14 and 22, but Shopify has not confirmed that number or explained most of the removals. In November, the analytics tool Triple Whale announced unauthorized access to internal systems that it had detected on October 31. According to a store that notified its customers, the data includes names, email addresses, phone numbers, postal addresses and total spending, and does not include card details.
+Shopify took down the listings or features of the apps concerned. One outside count says 478 apps disappeared from the store between October 14 and 22, but Shopify has not confirmed that number or explained most of the removals. In November, the analytics tool Triple Whale announced unauthorized access to internal systems that it had detected on October 31. According to its statement of December 3, buyers' names, email addresses, phone numbers, postal addresses and purchase amounts were accessed at about a third of the stores that use it. Passwords and full card details were not included. The attacker may also have obtained staff email addresses for up to 74,000 merchants.
 :::
 
 :::guess

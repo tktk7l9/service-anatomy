@@ -6,7 +6,7 @@ lead: "課題管理ツールは遅くて重い——その業界常識への反�
 category: dev-tool
 tags: [project-management, local-first, sync-engine, graphql, saas]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://linear.app/"
 vendor: "Linear"
@@ -103,6 +103,12 @@ aiTraining:
   note: "契約で約束しているため、利用者が触る設定はない。モデルの提供元による学習も契約で禁じている。"
   sourceUrls:
     - "https://linear.app/legal/ai-addendum"
+incidents:
+  - date: "2026-03-24"
+    kind: "possible"
+    summary: "約1時間、ワークスペースの参加者やゲストが、入っていない非公開チームの課題やコメント、添付ファイルを受け取りうる状態だった。ワークスペースの外には漏れておらず、悪用の証拠もないという。"
+    sourceUrls:
+      - "https://linear.app/now/linear-incident-on-mar-24th-2026"
 ---
 
 JiraやAsanaを開くとき、人は無意識にワンテンポ待つ癖がついている。Linearはその「待ち」を敵と定めた。2019年に生まれたこの課題管理ツールは、速さを機能ではなく建築で実現し、OpenAIを含む4万社超に浸透した。ローカルファーストの思想を[Obsidian](/ja/articles/obsidian)がノートで実践したなら、LinearはチームのSaaSで実践した例だ。

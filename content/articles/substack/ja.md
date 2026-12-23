@@ -124,6 +124,14 @@ aiTraining:
   sourceUrls:
     - "https://substack.com/pa"
     - "https://support.substack.com/hc/en-us/articles/20382615953556"
+incidents:
+  - date: "2026-02-05"
+    kind: "leaked"
+    summary: "利用者のメールアドレスと電話番号などを、許可なく見られていた。見られたのは2025年10月で、気づくまでに約4か月かかった。会社は人数を公表していないが、Have I Been Pwnedは約66万3,000件を確認している。カード番号とパスワードは含まれない。"
+    advice: "このサービスの利用者を狙った偽のメールに注意する。リンクは開かず、公式のアプリやサイトを自分で開いて確かめる。"
+    sourceUrls:
+      - "https://techcrunch.com/2026/02/05/substack-confirms-data-breach-affecting-email-addresses-and-phone-numbers"
+      - "https://haveibeenpwned.com/Breach/Substack"
 ---
 
 Substackは、書いたものをメールで読者に届け、気に入った人から毎月の購読料を受け取るためのサービスだ。使い始めるのに費用はかからない。日本でも2026年の春ごろから、メールマガジンや[note](/ja/articles/note)で書いてきた人が新しく始める動きが目立つようになった。

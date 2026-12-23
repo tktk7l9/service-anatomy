@@ -100,6 +100,14 @@ aiTraining:
   note: "チーム設定のData Preferencesか、プロジェクトごとの設定でオフにできる。すでに共有された分は取り消せない。"
   sourceUrls:
     - "https://vercel.com/changelog/updates-to-terms-of-service-march-2026"
+incidents:
+  - date: "2026-04-19"
+    kind: "leaked"
+    via: "Context.ai（従業員が使うAIツール）"
+    summary: "従業員のアカウントを乗っ取られ、一部の顧客の環境変数のうち、「sensitive」の印が付いていないものを読まれた。配布しているnpmのパッケージは改ざんされていないとしている。"
+    advice: "通知を受けた人は、環境変数に入れていた鍵を作り直す。鍵には「sensitive」の印を付ける。"
+    sourceUrls:
+      - "https://vercel.com/kb/bulletin/vercel-april-2026-security-incident"
 ---
 
 ## サービス解説

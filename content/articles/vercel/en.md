@@ -100,6 +100,14 @@ aiTraining:
   note: "Turn it off under Data Preferences in the team settings or per project. What has already been shared cannot be taken back."
   sourceUrls:
     - "https://vercel.com/changelog/updates-to-terms-of-service-march-2026"
+incidents:
+  - date: "2026-04-19"
+    kind: "leaked"
+    via: "Context.ai, an AI tool used by an employee"
+    summary: "An employee's account was taken over, and environment variables of some customers that were not marked \"sensitive\" were read. The company says the npm packages it publishes were not tampered with."
+    advice: "If you were notified, create new versions of the keys in your environment variables. Mark keys as \"sensitive\"."
+    sourceUrls:
+      - "https://vercel.com/kb/bulletin/vercel-april-2026-security-incident"
 ---
 
 ## Service overview

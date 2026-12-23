@@ -6,7 +6,7 @@ lead: "Udemy's tech blog is candid about its own weak spot: most of its traffic 
 category: consumer-app
 tags: [online-learning, marketplace, subscription, b2b, nextjs, django]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.udemy.com/"
 # Affiliate link placeholder: the owner must join the Udemy affiliate program
@@ -147,6 +147,13 @@ aiTraining:
   note: "Instructors can leave the generative AI program during a window offered once a year. New instructors can leave any time before publishing their first course."
   sourceUrls:
     - "https://teach.udemy.com/genai-program-faqs/"
+incidents:
+  - date: "2026-04-26"
+    kind: "leaked"
+    summary: "About 1.4 million email addresses of learners and instructors were published, linked to names, addresses, phone numbers, employers, job titles and how instructors are paid (Have I Been Pwned)."
+    advice: "Watch for fake emails aimed at users of this service. Do not open links; go to the official app or site yourself."
+    sourceUrls:
+      - "https://haveibeenpwned.com/Breach/Udemy"
 ---
 
 Udemy grew into a marketplace where anyone could publish a course and anyone could buy one at a time. Plenty of engineers in Japan have bought a single programming course there. Read the annual report, though, and the main breadwinner has long since changed. What holds Udemy up today is subscriptions: companies paying for every employee seat, and individuals paying a flat fee.

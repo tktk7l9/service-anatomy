@@ -124,6 +124,14 @@ aiTraining:
   sourceUrls:
     - "https://substack.com/pa"
     - "https://support.substack.com/hc/en-us/articles/20382615953556"
+incidents:
+  - date: "2026-02-05"
+    kind: "leaked"
+    summary: "Users' email addresses, phone numbers and other data were viewed without permission. It happened in October 2025 and took about four months to notice. The company gives no number; Have I Been Pwned counts about 663,000 addresses. Card numbers and passwords were not included."
+    advice: "Watch for fake emails aimed at users of this service. Do not open links; go to the official app or site yourself."
+    sourceUrls:
+      - "https://techcrunch.com/2026/02/05/substack-confirms-data-breach-affecting-email-addresses-and-phone-numbers"
+      - "https://haveibeenpwned.com/Breach/Substack"
 ---
 
 Substack sends what you write to readers by email and collects a monthly subscription from the ones who want more. It costs nothing to start. In Japan, people who had been writing email magazines or posting on [note](/en/articles/note) began opening Substacks in noticeable numbers in the spring of 2026.

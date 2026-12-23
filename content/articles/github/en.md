@@ -116,6 +116,14 @@ sources:
   - label: "It's FOSS: Gentoo takes the first step away from GitHub (2026-02-17)"
     url: "https://itsfoss.com/news/gentoo-github-switch-begins/"
     accessedAt: "2026-12-23"
+incidents:
+  - date: "2026-05-20"
+    kind: "intrusion"
+    via: "a tampered VS Code extension"
+    summary: "Someone got in through an employee's computer and stole about 4,300 internal repositories. GitHub says data in customers' organizations and repositories was not affected."
+    advice: "Companies running GitHub Enterprise Server themselves should replace the key that verifies updates."
+    sourceUrls:
+      - "https://bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident"
 ---
 
 For people who make software, GitHub is closer to a place than a tool. You keep the code there, point at the lines that need changing, have others look, run the automated checks and ship. All of it happens at one address, so when that address goes quiet, work stops in many places at once. GitHub showed how much weight it carries several times in 2026. And the ones bringing in the load were no longer only people. This article follows the rebuilding in order: the numbers, the outages, the move, the break-in and the prices.

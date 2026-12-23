@@ -6,7 +6,7 @@ lead: "裁判所の召喚状にSignalが提出できるのは、アカウント�
 category: consumer-app
 tags: [messaging, encryption, privacy, nonprofit, open-source]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://signal.org/"
 vendor: "Signal Technology Foundation"
@@ -93,6 +93,13 @@ sources:
   - label: "CyberInsider: カナダで法案C-22が成立（2026-12-10）"
     url: "https://cyberinsider.com/canada-bill-c-22-lawful-access-privacy/"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-06-26"
+    kind: "takeover"
+    summary: "サポートを名乗る相手が、バックアップの復元用の鍵をチャットに貼らせる手口に、FBIなどが注意を呼びかけた。3月の警告では、世界で数千のアカウントが被害に遭ったとされる。Signalの暗号やアプリが破られたわけではない。"
+    advice: "復元用の鍵は、だれにも渡さない。渡してしまったら設定で作り直し、「リンク済みデバイス」に知らない端末がないかを見る。"
+    sourceUrls:
+      - "https://thehackernews.com/2026/06/fbi-warns-russian-intelligence-hackers.html"
 ---
 
 ## サービス解説

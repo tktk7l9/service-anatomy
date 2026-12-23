@@ -129,6 +129,14 @@ sources:
   - label: "Sakura support site: response to the PHP vulnerabilities (2026-10-22, updated 11-09, in Japanese)"
     url: "https://help.sakura.ad.jp/notification/n-2700"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-08-17"
+    kind: "possible"
+    summary: "The space of 951 accounts and member data of 1,360,563 accounts in the sales management system may have been viewed. No evidence that it was taken out has been found. The company says it holds no card details."
+    advice: "If you still use the initial password issued when you signed up, change it now."
+    sourceUrls:
+      - "https://www.sakura.ad.jp/corporate/information/newsreleases/2026/08/17/1968225614/"
+      - "https://www.sakura.ad.jp/corporate/wp-content/uploads/2026/09/260910-ir_1.pdf"
 ---
 
 Sakura Rental Server is shared hosting: many customers split one server. It holds anything from a WordPress blog to a company website and email, starting at a few hundred yen a month. It is one of Japan's standard choices alongside [Xserver](/en/articles/xserver), [ConoHa WING](/en/articles/conoha-wing) and [Lolipop](/en/articles/lolipop), all dissected on this site. While those three opened entry points for AI agents one after another in 2026, Sakura Rental Server added, in February, a feature that blocks access from AI crawlers and assistants. Then in August, it disclosed unauthorized access to its own servers.

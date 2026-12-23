@@ -6,7 +6,7 @@ lead: "毎年3月、freeeの個人事業主ユーザーは一気に増え、6月
 category: saas
 tags: [accounting, small-business, fintech, ruby-on-rails, mcp]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 expires:
   - date: "2027-01-11"
@@ -127,6 +127,14 @@ aiTraining:
   sourceUrls:
     - "https://www.freee.co.jp/terms/ai-assistant/"
     - "https://www.freee.co.jp/terms/ai/"
+incidents:
+  - date: "2026-10-29"
+    kind: "possible"
+    via: "ライフカードが使うメール配信サービス"
+    summary: "提携カード「freee Mastercard」の利用者の情報の一部が漏えいした可能性がある。項目と件数は、発表の時点で調査中だった。freeeのシステムからの漏えいは確認されていない。"
+    advice: "対象の人には、ライフカードから連絡が来る。"
+    sourceUrls:
+      - "https://corp.freee.co.jp/news/20261029freee_announcement.html"
 ---
 
 freeeは、確定申告の季節とともに大きくなってきた会社だ。その会社が2026年、決算資料の見出しに「AIに選ばれるSaaS」と書いた。人が画面で帳簿をつける道具から、AIエージェントが代わりに帳簿をつける先の「記録の置き場」へ。日本のクラウド会計の代表格が、自分の役割を書き換えようとしている。

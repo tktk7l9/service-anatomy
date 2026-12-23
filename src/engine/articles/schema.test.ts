@@ -202,6 +202,11 @@ describe("parseFrontmatter", () => {
       /sources\[0\]: url must be a URL starting with https:\/\//,
     ],
     [
+      "sources lists the same url twice",
+      (r: Record<string, unknown>) => (r.sources as unknown[]).push((r.sources as unknown[])[0]),
+      /sources\[1\]: url is already listed \(https:\/\/example\.com\)/,
+    ],
+    [
       "sources.accessedAt has an invalid format",
       (r: Record<string, unknown>) => ((r.sources as Record<string, unknown>[])[0].accessedAt = "July 1"),
       /sources\[0\]: accessedAt must be a quoted string in "YYYY-MM-DD"/,

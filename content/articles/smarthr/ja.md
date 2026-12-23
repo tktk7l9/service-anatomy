@@ -6,7 +6,7 @@ lead: "年末調整ほど嫌われている書類仕事は少ない。SmartHRは
 category: saas
 tags: [hr, saas, rails, react, b2b]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://smarthr.jp/"
 vendor: "SmartHR"
@@ -109,6 +109,18 @@ aiTraining:
   note: "提供元の学習に使われない設定などで管理するとしている。自社での利用は、統計にするか個人が分からないように加工したうえで、サービスの開発や品質の向上に使えると規約にある。"
   sourceUrls:
     - "https://smarthr.jp/terms/terms-smarthr/"
+incidents:
+  - date: "2026-11-26"
+    kind: "possible"
+    via: "KARTE（プレイドの接客ツール）"
+    summary: "2023年5月から7月のデータに含まれるメールアドレス561件と、ハッシュ化したメールアドレス6万件が漏えいした可能性がある。契約は2月に終えていた。"
+    sourceUrls:
+      - "https://smarthr.co.jp/news/info/20261126/"
+  - date: "2026-12-21"
+    kind: "possible"
+    summary: "取引先の担当者など1,137人の氏名、会社名、メールアドレスを含むシートを、作業の誤りで取引先の1人が見られる状態にした。権限は取り消し、持ち出しがないことを記録で確かめたという。"
+    sourceUrls:
+      - "https://smarthr.co.jp/news/info/20261221/"
 ---
 
 BtoB SaaSの教科書には「強いペインを持つ狭い業務から入れ」と書いてある。SmartHRが選んだ入口は、日本の全企業が毎年必ず苦しむ書類仕事——入社手続きと年末調整だった。労務のシェアNo.1を足場に人事データ基盤へ広がっていく国内SaaSの代表例を、当サイト初のsaasカテゴリ記事として解剖する。

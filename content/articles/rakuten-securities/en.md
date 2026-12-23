@@ -6,7 +6,7 @@ lead: "What sets Rakuten Securities apart is less its low fees than the route mo
 category: consumer-app
 tags: [fintech, securities, investing, nisa, points, cloud]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-23"
 lastVerified: "2026-11-02"
 serviceUrl: "https://www.rakuten-sec.co.jp/"
 # Affiliate link placeholder: the official page (https://www.rakuten-sec.co.jp/web/service/affiliate.html)
@@ -206,6 +206,40 @@ expires:
     claim: "Check when 23-hour US stock trading starts (postponed in a notice on November 27, 2026, with no new date)."
   - date: "2027-05-31"
     claim: "Check whether the premium membership service Star CLUB (full launch planned for next spring) has begun."
+incidents:
+  - date: "2025-07-25"
+    kind: "takeover"
+    summary: "From late 2024, stolen login details from fake sites and malware were used to trade in people's accounts without permission. The company says nothing leaked from inside, and it compensated 50% of losses as a rule."
+    advice: "Set up a passkey. After that, nobody can log in with only an ID and password."
+    sourceUrls:
+      - "https://www.rakuten-sec.co.jp/web/info/info20250725-04.html"
+      - "https://www.rakuten-sec.co.jp/web/security/passkey/"
+  - date: "2026-10-31"
+    kind: "possible"
+    via: "a contractor of NTT Data"
+    summary: "362 records of people who bought three bonds with digital perks may have been taken. Nothing needed to log in or trade was included."
+    sourceUrls:
+      - "https://www.rakuten-sec.co.jp/web/info/info20261031-01.html"
+  - date: "2026-11-05"
+    kind: "possible"
+    via: "a contractor that delivered economic indicator alerts by email"
+    summary: "2,109 email addresses of people signed up for economic indicator alerts may have leaked."
+    sourceUrls:
+      - "https://www.rakuten-sec.co.jp/web/info/info20261105-01.html"
+  - date: "2026-11-17"
+    kind: "leaked"
+    summary: "Live data kept in a test environment was taken. Names, birth dates, addresses, phone numbers and more leaked in about 4.41 million records, including people who never opened an account. For some, bands of assets or income were included. No leak of login passwords or trading PINs has been confirmed."
+    advice: "Beware of scams by phone or at the door from people who know your address or assets. The company is paying ¥2,000 each to the customers behind about 2.71 million of the records."
+    sourceUrls:
+      - "https://www.rakuten-sec.co.jp/web/info/info20261117-02.html"
+      - "https://www.rakuten-sec.co.jp/web/info/info20261124-04.html"
+      - "https://www.rakuten-sec.co.jp/web/info/info20261211-05.html"
+  - date: "2026-12-10"
+    kind: "leaked"
+    via: "KARTE, a customer engagement tool by Plaid"
+    summary: "Up to about 64,000 hashed branch and customer codes and up to about 1.568 million records of age group, sex, birth month and so on leaked. The company says no contact details or data that identifies a person were included."
+    sourceUrls:
+      - "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html"
 ---
 
 The commission war among Japan's online brokers reached its end point in 2023. Rakuten Securities made Japanese stock trading commissions free in October of that year. Three years on, its operating margin has risen to the 35% range and it has 14.39 million general accounts. How can it earn more after taking down the sign it used to trade under? Half of the answer is income from the balances that pile up in accounts. The other half is the route those balances travel. Monthly investing flows through Rakuten Card, the points are Rakuten's, and idle cash sits at Rakuten Bank. Read Rakuten Securities as a broker built at the exit of Rakuten's payment network, and the numbers start to connect.

@@ -6,7 +6,7 @@ lead: "Ghostの公式サイトには、いま この瞬間のARR（2026年9月28
 category: media
 tags: [publishing, newsletter, open-source, nonprofit, activitypub]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://ghost.org/"
 vendor: "Ghost Foundation"
@@ -63,6 +63,13 @@ sources:
   - label: "The Hacker News: Ghost CMS CVE-2026-26980 Exploited to Hijack 700+ Sites（2026-05、06-23更新）"
     url: "https://thehackernews.com/2026/05/ghost-cms-cve-2026-26980-exploited-to.html"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-05-25"
+    kind: "intrusion"
+    summary: "更新していないGhostのサイト700以上が乗っ取られ、記事に不正なプログラムを差し込まれた。訪れた人に偽の認証画面を見せる手口だった。修正版は2月に出ていた。"
+    advice: "自分で動かしている人は、6.19.1以降に更新したうえで、記事に差し込まれたコードを消し、管理用のAPIキーを作り直す。更新だけではコードは消えない。"
+    sourceUrls:
+      - "https://thehackernews.com/2026/05/ghost-cms-cve-2026-26980-exploited-to.html"
 ---
 
 ## サービス解説

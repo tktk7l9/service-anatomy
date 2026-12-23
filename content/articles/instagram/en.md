@@ -128,6 +128,13 @@ aiTraining:
   note: "There is no switch: you send an objection form from Meta's privacy pages, and it affects only training that begins afterwards. DMs with friends are said not to be used unless you share them with an AI."
   sourceUrls:
     - "https://isittrainingonme.com/app/metaai/"
+incidents:
+  - date: "2026-06-08"
+    kind: "takeover"
+    summary: "An AI helpdesk for people locked out of their accounts had a flaw and sent password reset links to email addresses that were not the owner's. 20,225 accounts were taken over."
+    advice: "Only accounts without two-factor authentication were taken. Turn it on in the settings."
+    sourceUrls:
+      - "https://www.bleepingcomputer.com/news/security/meta-ai-support-data-breach-affects-20-000-instagram-accounts/"
 ---
 
 Instagram is a service for sharing photos and videos. It began in 2010 as an app for editing a photo and showing it to friends, and more than 3 billion people a month now use it.

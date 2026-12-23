@@ -6,7 +6,7 @@ lead: "\"Add the domain example.com and install WordPress\" — in May 2026, Xse
 category: dev-tool
 tags: [hosting, wordpress, api, mcp, small-business]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://www.xserver.ne.jp/"
 # Affiliate link placeholder: the owner must join the Xserver program on A8.net
@@ -194,6 +194,14 @@ sources:
   - label: "Xserver news: XServer API supports the Claude connector (2026-11-04, Japanese)"
     url: "https://www.xserver.ne.jp/news_detail.php?view_id=19815"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-10-23"
+    kind: "leaked"
+    via: "Blast Mail, an email delivery service"
+    summary: "The whole mailing list for news and campaigns leaked: 459,679 email addresses, 380,384 names, 316,453 names of services in use and more. Login passwords, addresses and payment details were not included."
+    advice: "Beware of emails posing as Xserver about renewals or unpaid fees. Open the admin screen yourself to check."
+    sourceUrls:
+      - "https://www.xserver.ne.jp/news_detail.php?view_id=19739"
 ---
 
 When someone in Japan starts a blog, or a small company builds its website, the first name that comes up in many "which server should I pick" articles is Xserver. It is not a flashy new cloud. It is an Osaka company that has spent 23 years selling shared servers for roughly ¥1,000 a month. In 2026, that company opened a series of doors that let AI agents operate a server without going through the control panel.

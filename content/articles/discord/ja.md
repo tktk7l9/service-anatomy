@@ -111,6 +111,9 @@ sources:
   - label: "Digital Citizen: DiscordのボットDouble Counterの情報流出（2026年10月、英語）"
     url: "https://www.digitalcitizen.life/double-counter-discord-bot-breach-275000-emails/"
     accessedAt: "2026-12-23"
+  - label: "Discord公式: サポートの委託先への不正アクセス（2025-10-03、10-09更新）"
+    url: "https://discord.com/press-releases/update-on-security-incident-involving-third-party-customer-service"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "メッセージなどのデータ"
@@ -119,6 +122,21 @@ aiTraining:
   sourceUrls:
     - "https://ppc.land/discords-december-15-policy-names-ad-ids-it-collects-on-sponsored-content/"
     - "https://www.pryv.ai/guides/does-discord-use-your-data-for-ai"
+incidents:
+  - date: "2025-10-03"
+    kind: "leaked"
+    via: "5CA（サポートの委託先）"
+    summary: "サポートに問い合わせた人の氏名、メールアドレス、やり取りの内容などが流出した。年齢の確認のために送った身分証の写真も、約7万人分が見られた可能性がある。パスワードとカード番号の全桁は含まれない。"
+    advice: "Discordからの連絡は noreply@discord.com からのメールだけで、電話はかけないという。"
+    sourceUrls:
+      - "https://discord.com/press-releases/update-on-security-incident-involving-third-party-customer-service"
+  - date: "2026-10-04"
+    kind: "leaked"
+    via: "Double Counter（他社のボット）"
+    summary: "荒らしを見分けるボットの運営会社が侵入され、約2,800万人分のDiscordのIDとユーザー名、約2,700万件のIPアドレスとおおまかな位置、約100万件のメールアドレスが写し取られた。Discordのシステムへの侵入ではない。"
+    advice: "自分のサーバーに入れているボットと、その権限を見直す。"
+    sourceUrls:
+      - "https://www.digitalcitizen.life/double-counter-discord-bot-breach-275000-emails/"
 ---
 
 2015年、ゲーム中に使える軽い音声チャットとして生まれたDiscordは、いつの間にか勉強会・OSS・推し活・AIコミュニティまで、あらゆる「常設の溜まり場」の既定値になった。その裏側は、流行の技術を次々と試す実験場ではない。「困るまで替えない、困ったら躊躇なく替える」という現実主義の見本市だ。
@@ -160,7 +178,7 @@ BleepingComputer（2026年10月28日）によれば、Discordはメンバー1,00
 :::
 
 :::guess
-身分証に慎重にならざるを得ない理由は、Discord自身の過去にある。2025年10月、サポートを委託していた会社が侵入され、年齢確認のために送られた身分証の写しなどが流出した（約7万人分とされる）。その後、手作業で身分証を確かめる方法はやめている。「誰が、どんな立場でその部屋にいるか」を運営が知らなくても成り立ってきたのがDiscordの気楽さだった。公開サーバーの会話を検索できるようにし、同時に年齢を推定する2026年の変更は、閉じた溜まり場を、外から見え、中の人の属性も問われる場所へ少しずつ近づけているとみられる。
+身分証に慎重にならざるを得ない理由は、Discord自身の過去にある。2025年10月、サポートを委託していた会社が侵入され、年齢確認のために送られた身分証の写しなどが流出した。Discordの発表では、身分証の写真を見られた可能性があるのは約7万人で、委託先は5CAだった。その後、手作業で身分証を確かめる方法はやめている。「誰が、どんな立場でその部屋にいるか」を運営が知らなくても成り立ってきたのがDiscordの気楽さだった。公開サーバーの会話を検索できるようにし、同時に年齢を推定する2026年の変更は、閉じた溜まり場を、外から見え、中の人の属性も問われる場所へ少しずつ近づけているとみられる。
 :::
 :::fact
 規約とプライバシーポリシーは、2026年12月15日に新しくなった。PPC Landによれば、利用者のデータを、年齢層の推定や通知の並べ替えなどの機械学習モデルの開発に使うことがあると書かれたが、「AI」や「生成」という言葉は出てこず、大規模言語モデルの学習に使うかどうかは述べていない。スポンサー付きの内容に反応したときの広告IDの収集も書き加えられた。Pryvによれば、機能の改善のための利用は、ユーザー設定の「データ・プライバシー」にある「Use Data to Improve Discord」でオフにできるが、安全のための利用は止まらない。

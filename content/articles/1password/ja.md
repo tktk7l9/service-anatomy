@@ -160,6 +160,14 @@ aiTraining:
   note: "会社には復号できない。連絡先や利用の記録、診断のデータは「新しい技術の開発と学習」に使うことがあると、プライバシーポリシーにある。"
   sourceUrls:
     - "https://isittrainingonme.com/app/1password/"
+incidents:
+  - date: "2026-11-25"
+    kind: "leaked"
+    summary: "従業員の業務用GitHubアカウントから侵入され、一部の顧客の氏名、メールアドレス、公開鍵などの管理用データを取得された。保管庫の中身、アカウントのパスワード、Secret Keyは影響を受けていないとしている。"
+    advice: "対象の人には、12月1日までに個別の通知が届いている。通知を受けた人は、その案内に従う。"
+    sourceUrls:
+      - "https://1password.com/blog/update-on-nov-2026-security-incident"
+      - "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
 ---
 
 パスワード管理アプリは、全部の鍵を1か所に集める道具だ。便利さと引き換えに、その1か所が破られたら終わる。1Passwordはこの弱点に、「提供元のサーバーが丸ごと盗まれても、金庫は開かない」という設計で答えてきた。そして同じ設計を、開発者のAPIキーや社員の端末、AIエージェントの資格情報を守る商売にまで広げている。

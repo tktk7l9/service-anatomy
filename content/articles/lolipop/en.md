@@ -147,6 +147,14 @@ sources:
   - label: "Lolipop! notice: Response to the December 17 PHP security release (updated 2026-12-18, in Japanese)"
     url: "https://lolipop.jp/info/news/8300/"
     accessedAt: "2026-12-23"
+incidents:
+  - date: "2026-11-27"
+    kind: "leaked"
+    summary: "Internal systems were broken into and 516,564 user records were taken: names, postcodes, prefectures, email addresses and more. Temporary FTP passwords and about 100,000 IDs and passwords for restricted pages also leaked in readable form."
+    advice: "The affected passwords were reset by the company. If you used the same one elsewhere, change it there too."
+    sourceUrls:
+      - "https://lolipop.jp/info/news/8279/"
+      - "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news032.html"
 ---
 
 Lolipop! is a Japanese shared hosting service that GMO Pepabo has run since 2001. It rents shared servers from ¥121 a month, mostly for WordPress sites and email. On top of that base, 2026 stacked five new services for AI agents in six months. A business of renting cheap servers in volume and a signboard reading "domestic infrastructure for AI" now live under the same brand. When we checked on December 22, 2026, however, new sign-ups for the rental server were closed, and in November the company had announced a leak of customer information.

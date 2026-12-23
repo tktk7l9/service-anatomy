@@ -90,6 +90,19 @@ sources:
   - label: "Impress Watch: メルカリと駿河屋が米国に合弁会社（2026-11-16）"
     url: "https://www.watch.impress.co.jp/docs/news/2157074.html"
     accessedAt: "2026-12-23"
+incidents:
+  - date: "2026-12-11"
+    kind: "possible"
+    via: "Fireworks AI（Notion AIの委託先）"
+    summary: "従業員がNotion AIに入力した内容の一部が流出した可能性がある。顧客1,482人（うち1,032人は顧客IDのみ）、取引先571人、採用の応募者163人などが含まれる。"
+    sourceUrls:
+      - "https://about.mercari.com/press/news/articles/20261211_incidentreport/"
+  - date: "2026-12-18"
+    kind: "possible"
+    summary: "社内システムの記録を見るための入口が、社外からも届く状態だった。担当者のメモに、7,216人の氏名、住所、電話番号、問い合わせの内容などが含まれていた。カード番号とパスワードは含まれない。"
+    advice: "ログインして開くセルフチェックのページで、対象かどうかを確かめられる。"
+    sourceUrls:
+      - "https://about.mercari.com/press/news/articles/20261218_incidentreport/"
 ---
 
 ## サービス解説

@@ -6,7 +6,7 @@ lead: "Bitwardenの公式ブログは、2022年に1億ドルの出資を受け�
 category: saas
 tags: [password-manager, security, open-source, end-to-end-encryption, azure, rust, ai-agent]
 publishedAt: "2026-10-10"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://bitwarden.com/"
 # Affiliate link placeholder: no public affiliate program was found (https://bitwarden.com/affiliates/
@@ -147,6 +147,14 @@ sources:
   - label: "BleepingComputer: Bitwarden CLI npm package compromised to steal developer credentials（2026-04-23）"
     url: "https://www.bleepingcomputer.com/news/security/bitwarden-cli-npm-package-compromised-to-steal-developer-credentials/"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-04-23"
+    kind: "intrusion"
+    via: "npm（プログラムの配布所）"
+    summary: "コマンドライン版の2026.4.0に、約1時間半のあいだ悪意のあるコードが入っていた。入れた端末から、GitHubやクラウドの資格情報を集める作りだった。利用者の保管庫のデータが見られた証拠はないとしている。"
+    advice: "2026年4月22日にこの版を入れた人は、端末にあった資格情報をすべて漏れたものとして替える。アプリや拡張機能だけを使う人は対象外。"
+    sourceUrls:
+      - "https://www.bleepingcomputer.com/news/security/bitwarden-cli-npm-package-compromised-to-steal-developer-credentials/"
 ---
 
 Bitwardenは、パスワードやパスキー、カード番号などを暗号化して預かり、ブラウザの拡張機能、デスクトップ、スマートフォンのあいだで同期するパスワード管理サービスだ。当サイトが解剖した[1Password](/ja/articles/1password)と同じ市場にいるが、立ち位置は対照的で、無料プランで台数も件数も無制限に使え、ソースコードはすべてGitHubで公開され、自分のサーバーに置くこともできる。日本語のサイトと料金ページもある。その会社が2026年、有料プランの値段を改め、AIエージェントに資格情報を渡す仕組みをオープンソースで出した。

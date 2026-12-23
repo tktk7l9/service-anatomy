@@ -1274,14 +1274,15 @@ main:focus {
   color: var(--ink-faint);
 }
 
-/* Whether user content trains AI (/[locale]/ai-training, article and comparison pages) */
+/* Pages that gather one topic from the articles (/[locale]/ai-training, /[locale]/incidents), and
+   the boxes with the same facts on article and comparison pages */
 .home-hero .home-topic {
   margin-top: 1.2rem;
   font-size: 0.92rem;
 }
 
 .home-topic a,
-.training-more a {
+.topic-more a {
   display: inline-block;
   padding-block: 0.4rem;
   color: var(--accent);
@@ -1307,7 +1308,7 @@ main:focus {
   color: var(--ink-soft);
 }
 
-.training-list {
+.topic-list {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr));
   gap: 1.2rem;
@@ -1316,14 +1317,14 @@ main:focus {
   list-style: none;
 }
 
-.training-item {
+.topic-item {
   border: 1px solid var(--rule);
   border-top: 3px solid var(--rule-strong);
   background: var(--paper-raised);
   padding: 1.1rem 1.3rem;
 }
 
-.training-item h3 {
+.topic-item :is(h2, h3) {
   margin: 0 0 0.6rem;
   font-family: var(--display);
   font-size: 1.1rem;
@@ -1345,7 +1346,7 @@ main:focus {
   gap: 0.2rem 1rem;
 }
 
-.training-badge {
+.topic-badge {
   font-size: 0.76rem;
   font-weight: 700;
   border: 1px solid currentcolor;
@@ -1368,14 +1369,67 @@ main:focus {
   color: var(--fact);
 }
 
-.training-note {
+.incident-leaked,
+.incident-takeover {
+  color: var(--accent);
+}
+
+.incident-possible,
+.incident-intrusion {
+  border-style: dashed;
+  color: var(--ink-soft);
+}
+
+.incident-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.8rem;
+  align-items: center;
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.86rem;
+}
+
+.incident-summary {
+  margin: 0.5rem 0 0;
+  font-size: 0.92rem;
+  line-height: 1.8;
+}
+
+.incident-box-list {
+  display: grid;
+  gap: 1.4rem;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.incident-steps {
+  max-width: 40rem;
+  margin-top: 2rem;
+}
+
+.incident-steps h2 {
+  margin: 0 0 0.4rem;
+  font-family: var(--display);
+  font-weight: 650;
+  font-size: 1.2rem;
+}
+
+.incident-steps ol {
+  margin: 0;
+  padding-left: 1.4rem;
+  color: var(--ink-soft);
+}
+
+.topic-note {
   margin: 0.7rem 0 0;
   color: var(--ink-soft);
   font-size: 0.86rem;
   line-height: 1.75;
 }
 
-.training-sources {
+.topic-sources {
   margin: 0.7rem 0 0;
   padding: 0;
   list-style: none;
@@ -1395,7 +1449,7 @@ main:focus {
   font-weight: 600;
 }
 
-.training-more {
+.topic-more {
   margin: 0.8rem 0 0;
   font-size: 0.86rem;
 }

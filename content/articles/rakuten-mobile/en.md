@@ -6,7 +6,7 @@ lead: "\"Up to 3 GB for ¥968, unlimited data past 20 GB for ¥3,168.\" Rakuten 
 category: consumer-app
 tags: [telecom, subscription, family, open-ran, cdn]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://network.mobile.rakuten.co.jp/"
 # Affiliate link placeholder: the owner must join Moshimo Affiliate (https://af.moshimo.com/)
@@ -114,6 +114,13 @@ sources:
   - label: "Security NEXT: Administrative guidance for Rakuten Mobile (2025-08-22, in Japanese)"
     url: "https://www.security-next.com/173662"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2025-08-19"
+    kind: "takeover"
+    summary: "People logged in to \"my Rakuten Mobile\" with other people's IDs and passwords and signed up for eSIM lines. Data on at least 4,609 people and 7,002 lines was taken, including who they had called or texted. The company says the login details did not leak from inside."
+    advice: "Do not reuse a password from another service. Check your list of contracts for lines you do not recognize."
+    sourceUrls:
+      - "https://www.security-next.com/173662"
 ---
 
 Rakuten Mobile is the fourth mobile carrier in Japan, launched by Rakuten Group in 2019. Its pricing is close to a single pay-for-what-you-use plan, and even unlimited data stays in the ¥3,000 range per month. Judging the company by its price list alone, though, misses half the picture. The earnings materials count the uplift in group sales that subscribers generate on Rakuten Ichiba and other services in the mobile business's revenue per line (ARPU).

@@ -6,7 +6,7 @@ lead: "Lovableで作ったアプリの利用者は、Lovableのサイトを訪�
 category: dev-tool
 tags: [ai, app-builder, vibe-coding, supabase, developer-tools]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 expires:
   - date: "2026-12-31"
@@ -108,7 +108,7 @@ sources:
     accessedAt: "2026-10-02"
   - label: "Lovable公式ブログ: Our response to the April 2026 incident（2026-04-22）"
     url: "https://lovable.dev/blog/our-response-to-the-april-2026-incident"
-    accessedAt: "2026-10-02"
+    accessedAt: "2026-12-22"
   - label: "Lovable公式ブログ: You can now chat with Lovable for free（2026-09-24）"
     url: "https://lovable.dev/blog/chat-for-free"
     accessedAt: "2026-10-02"
@@ -133,9 +133,6 @@ sources:
   - label: "TechCrunch: Lovable now lets you vibe code native iOS and Android apps（2026-12-17）"
     url: "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
     accessedAt: "2026-12-21"
-  - label: "Lovable公式ブログ: Our response to the April 2026 incident（2026-04-22）"
-    url: "https://lovable.dev/blog/our-response-to-the-april-2026-incident"
-    accessedAt: "2026-12-22"
   - label: "The Next Web: Lovableの公開プロジェクトが48日間見える状態だった件（2026-04-21、英語）"
     url: "https://thenextweb.com/news/lovable-vibe-coding-security-crisis-exposed"
     accessedAt: "2026-12-22"
@@ -151,6 +148,14 @@ aiTraining:
   note: "アカウント設定の「AI model training」でオフにできる。それまでに作られた学習用のデータやモデルからは取り消されない。"
   sourceUrls:
     - "https://docs.lovable.dev/features/business/data-opt-out"
+incidents:
+  - date: "2026-04-22"
+    kind: "possible"
+    summary: "公開に設定したプロジェクトの会話の履歴とソースコードが、2026年2月3日から4月20日まで、リンクを知る人なら読める状態だった。非公開のプロジェクトは影響を受けていない。"
+    advice: "公開のプロジェクトのコードや会話に、データベースの接続情報や鍵を書いていた人は、作り直す。"
+    sourceUrls:
+      - "https://lovable.dev/blog/our-response-to-the-april-2026-incident"
+      - "https://thenextweb.com/news/lovable-vibe-coding-security-crisis-exposed"
 ---
 
 ## サービス解説

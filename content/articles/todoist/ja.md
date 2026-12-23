@@ -6,7 +6,7 @@ lead: "Todoistの入力欄に、タスク名と一緒に「every other Tuesday�
 category: productivity
 tags: [task-management, productivity, sync-engine, python, voice-ai]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.todoist.com/"
 # Affiliate link placeholder: the owner must join the Todoist affiliate program
@@ -170,6 +170,13 @@ aiTraining:
   note: "プライバシーポリシーの約束は、2026年10月26日の改定ですべてのモデルに広がった。"
   sourceUrls:
     - "https://isittrainingonme.com/app/todoist/"
+incidents:
+  - date: "2026-11-25"
+    kind: "leaked"
+    summary: "約6%の利用者の、メールアドレスと、古い方式のパスワードのハッシュなどを持ち出された。約0.003%では連携用のトークンが含まれ、一部ではタスクやコメントの中身も読まれた。タスクに書かれた鍵やパスワードが、検索されていた。"
+    advice: "タスクに書いていた鍵やパスワードは、消すだけでなく作り直す。同じパスワードをほかで使っていたら替える。"
+    sourceUrls:
+      - "https://www.todoist.com/help/todoist/get-started/security-incident-in-november-2026-cG0EIACNU"
 ---
 
 ToDoアプリは、ソフトウェアの中でいちばん作りやすく、いちばん乗り換えやすい道具のひとつだ。紙のメモでも、スマートフォンに最初から入っているリマインダーでも代わりがきく。Todoistはその市場で、入力の速さと、どの端末でも同じリストが即座にそろう同期を磨き続け、外部の資本に頼らずに5,000万人超の利用者を集めた。

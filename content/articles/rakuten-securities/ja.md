@@ -6,7 +6,7 @@ lead: "楽天証券の特徴は、手数料の安さよりも、お金が口座�
 category: consumer-app
 tags: [fintech, securities, investing, nisa, points, cloud]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-23"
 lastVerified: "2026-11-02"
 serviceUrl: "https://www.rakuten-sec.co.jp/"
 # Affiliate link placeholder: the official page (https://www.rakuten-sec.co.jp/web/service/affiliate.html)
@@ -206,6 +206,40 @@ expires:
     claim: "米国株の23時間取引の開始時期（2026年11月27日に延期を告知し、開始時期は未定）を確かめる"
   - date: "2027-05-31"
     claim: "プレミアム会員制サービス「Star CLUB」（来春本格開始予定）が始まったかを確かめる"
+incidents:
+  - date: "2025-07-25"
+    kind: "takeover"
+    summary: "偽のサイトやウイルスで盗まれたログイン情報を使い、口座で勝手に売買される被害が2024年の末から続いた。社内からの漏えいはなかったとし、被害額の50%を基本に補償した。"
+    advice: "パスキーを設定する。設定すると、IDとパスワードだけでは入れなくなる。"
+    sourceUrls:
+      - "https://www.rakuten-sec.co.jp/web/info/info20250725-04.html"
+      - "https://www.rakuten-sec.co.jp/web/security/passkey/"
+  - date: "2026-10-31"
+    kind: "possible"
+    via: "NTTデータの委託先"
+    summary: "「デジタル特典付き社債」3銘柄を買った人の情報、延べ362件が持ち出された可能性がある。ログインや取引に必要な情報は含まれない。"
+    sourceUrls:
+      - "https://www.rakuten-sec.co.jp/web/info/info20261031-01.html"
+  - date: "2026-11-05"
+    kind: "possible"
+    via: "「経済指標アラートメール」の配信の委託先"
+    summary: "「経済指標アラートメール」に登録した人のメールアドレス2,109件が漏えいした可能性がある。"
+    sourceUrls:
+      - "https://www.rakuten-sec.co.jp/web/info/info20261105-01.html"
+  - date: "2026-11-17"
+    kind: "leaked"
+    summary: "試験用の環境に置いていた本番のデータを持ち出された。氏名、生年月日、住所、電話番号などが約441万件で、口座を開かなかった人も含まれる。資産や年収の区分が入っていた人もいる。ログインのパスワードと取引暗証番号の漏えいは確認されていない。"
+    advice: "住所や資産を知ったうえでの、電話や訪問の詐欺に注意する。対象の約271万件には、1人2,000円が支払われる。"
+    sourceUrls:
+      - "https://www.rakuten-sec.co.jp/web/info/info20261117-02.html"
+      - "https://www.rakuten-sec.co.jp/web/info/info20261124-04.html"
+      - "https://www.rakuten-sec.co.jp/web/info/info20261211-05.html"
+  - date: "2026-12-10"
+    kind: "leaked"
+    via: "KARTE（プレイドの接客ツール）"
+    summary: "ハッシュ化された部店・お客様コード最大約6.4万件と、年代や性別、生年月などの情報最大約156.8万件が漏えいした。連絡先や、個人を特定できる情報は含まれないとしている。"
+    sourceUrls:
+      - "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html"
 ---
 
 ネット証券の手数料競争は、2023年に行き着くところまで行った。楽天証券も同じ年の10月に国内株式の取引手数料を無料にした。それから3年で、同社の営業利益率は35%台に上がり、総合口座は1,439万になった。手数料という看板を外しても、なぜ稼げているのか。答えの半分は、口座に積み上がる残高から入る収益にある。もう半分は、その残高を運んでくる経路にある。積立の代金は楽天カードを通り、ポイントは楽天のものが使われ、待機資金は楽天銀行に置かれる。楽天証券は、楽天の決済網の出口に建てられた証券会社だと読むと、数字のつながりが見えてくる。

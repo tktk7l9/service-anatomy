@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   ALL_ARTICLES,
   aiTrainingGroups,
+  allIncidents,
   allTags,
   allTech,
   articleBySlug,
@@ -47,6 +48,16 @@ describe("articles/index", () => {
     const stated = ALL_ARTICLES.filter((article) => article.ja.frontmatter.aiTraining);
     expect(new Set(grouped)).toEqual(new Set(stated));
     expect(grouped).toHaveLength(stated.length);
+  });
+
+  it("allIncidents holds every stated incident, newest first and none before 2025", () => {
+    const incidents = allIncidents();
+    const stated = ALL_ARTICLES.flatMap((article) => article.ja.frontmatter.incidents ?? []);
+    expect(incidents).toHaveLength(stated.length);
+    const dates = incidents.map(({ date }) => date);
+    expect(dates).toEqual([...dates].sort().reverse());
+    // The page says it covers what was announced since January 2025.
+    expect(dates.at(-1)! >= "2025-01-01").toBe(true);
   });
 
   it("articlesByTag returns an empty array for an unknown tag", () => {

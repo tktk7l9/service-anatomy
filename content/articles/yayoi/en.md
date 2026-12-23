@@ -135,6 +135,13 @@ sources:
   - label: "Yayoi: Basic policy on the use of AI (adopted 2026-11-09, in Japanese)"
     url: "https://www.yayoi-kk.co.jp/company/aipolicy/"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-11-12"
+    kind: "possible"
+    via: "Fireworks AI, which ran models for Notion AI"
+    summary: "Part of what employees typed into Notion AI and its answers may have leaked, possibly with data on business contacts and employees. The number was still being investigated at the time. The company says services for customers are not affected."
+    sourceUrls:
+      - "https://novaist.jp/articles/yayoi-notion-ai-data-leak/"
 ---
 
 Japan's three-way race in cloud accounting is often told as a story about two companies, freee and Money Forward. Both are listed, and their earnings materials put out numbers every quarter. But on the screens of sole proprietors, first place has always belonged to someone else: Yayoi, founded in 1978 and maker of the "Yayoi Series" of packaged software. Its company information lists the KKR group as its shareholder; it is not listed. We read how that company keeps half the market, from its public price list, an industry survey, and the HTTP headers its app sends back.

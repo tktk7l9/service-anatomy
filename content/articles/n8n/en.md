@@ -6,7 +6,7 @@ lead: "The n8n pricing page says that pricing is based on workflow executions, r
 category: saas
 tags: [automation, no-code, ai, open-source, mcp, self-hosted, ai-agent, typescript]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://n8n.io/"
 # Affiliate link placeholder: n8n runs its own public affiliate program
@@ -133,6 +133,14 @@ aiTraining:
   note: "On n8n Cloud the AI Assistant is on by default, and using it sends data to outside AI services, which n8n says do not train on it."
   sourceUrls:
     - "https://isittrainingonme.com/app/n8n/"
+incidents:
+  - date: "2026-12-11"
+    kind: "leaked"
+    via: "n8n Academy, the learning site"
+    summary: "Usernames, email addresses and, for some accounts, hashed passwords were copied from the learning site run by an outside company. Scam emails were also sent from the Academy's own mail account. n8n itself runs on separate infrastructure."
+    advice: "If you used your Academy password for n8n itself or elsewhere, change it."
+    sourceUrls:
+      - "https://community.n8n.io/t/update-security-incident-affecting-the-n8n-academy/337282"
 ---
 
 n8n is a workflow tool for building business automations and AI agents by connecting nodes. It plays in the same market as [Make](/en/articles/make) and [Zapier](/en/articles/zapier), but differs in publishing its source code and letting you run it free on your own server. The "runs free" part gathered 200,000 GitHub stars and 1.7 million monthly active builders; the "we run it for you" part and the "features for large companies" part are the revenue.

@@ -2,6 +2,7 @@ import { AiTrainingBox } from "@/components/ai-training";
 import { ArticleBody } from "@/components/article-body";
 import { ArticleCard } from "@/components/article-card";
 import { HeroArt } from "@/components/hero-art";
+import { IncidentsBox } from "@/components/incidents";
 import { JsonLd } from "@/components/json-ld";
 import { AffiliateCard } from "@/components/affiliate-card";
 import { AffiliateNotice } from "@/components/affiliate-notice";
@@ -145,6 +146,10 @@ export function ArticleView({
               locale={locale}
               dict={dict}
             />
+          )}
+
+          {frontmatter.incidents && (
+            <IncidentsBox incidents={frontmatter.incidents} locale={locale} dict={dict} />
           )}
 
           {ogCard && (

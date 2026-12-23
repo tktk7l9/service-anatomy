@@ -6,7 +6,7 @@ lead: "お名前.comのトップページでは、.comや.jpの横に大きく�
 category: dev-tool
 tags: [domains, hosting, small-business, security, subscription]
 publishedAt: "2026-10-11"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-10-11"
 expires:
   - date: "2026-12-31"
@@ -196,6 +196,21 @@ sources:
   - label: "お名前.com公式: レンタルサーバー（新規受付の停止の案内・料金・ドメインの特典）"
     url: "https://www.onamae.com/server/"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-10-21"
+    kind: "leaked"
+    summary: "「お名前.com デスクトップクラウド」に侵入され、利用者の情報を持ち出された。影響の可能性があるサーバーは26,739件。一部の利用者から、取引の口座で身に覚えのない取引があったと報告されている。"
+    advice: "このサーバーで使っていた取引の口座、メール、サイトのパスワードを、すべて替える。不正な取引の損失には、同社の補償の案内がある。"
+    sourceUrls:
+      - "https://www.onamae.com/news/article/11584"
+      - "https://www.onamae.com/news/article/11598"
+  - date: "2026-12-15"
+    kind: "intrusion"
+    summary: "「お名前.com レンタルサーバー」の一部のWebサーバーに侵入され、全Webサーバーを止めた。預かっている個人情報の漏えいは確認されていないとしている。"
+    advice: "サイトは検知より前のバックアップに戻っている。抜けた更新がないかを確かめる。"
+    sourceUrls:
+      - "https://www.onamae.com/news/article/11709"
+      - "https://www.onamae.com/news/article/11718"
 ---
 
 お名前.comは、「ドメイン取るならお名前.com」を掲げる国内のドメイン登録サービスだ。運営は東証プライム上場のGMOインターネット株式会社で、同じ会社は当サイトが解剖した[ConoHa WING](/ja/articles/conoha-wing)を含むConoHaブランドも持つ。.comや.jpを「1円」で売る入口の裏側で、料金表は、保有数で変わる更新料金と、為替状況の変動を主な要因に毎月見直す「サービス維持調整費」という二つの仕組みを抱えている。

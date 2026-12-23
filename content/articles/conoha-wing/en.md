@@ -192,6 +192,20 @@ sources:
   - label: "ConoHa WING notice: response to the PHP vulnerabilities (final report, 2026-10-22, in Japanese)"
     url: "https://www.conoha.jp/wing/news/?ap=2015054909"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-09-20"
+    kind: "intrusion"
+    summary: "Some servers were broken into, and malicious programs were placed in the space of 426 accounts. The company says member, contract and payment data did not leak."
+    advice: "Affected users are contacted individually by email."
+    sourceUrls:
+      - "https://www.conoha.jp/wing/news/?ap=2015054834"
+  - date: "2026-12-15"
+    kind: "intrusion"
+    summary: "An intrusion was detected on December 12, and all servers were stopped from the next day. The company says no leak of the personal data it holds has been confirmed. Everything was back on December 20, on a rebuilt environment."
+    advice: "Sites were restored from a backup taken before the intrusion was detected. Check for missing updates, and change your WordPress and FTP passwords too."
+    sourceUrls:
+      - "https://www.conoha.jp/wing/news/?ap=2015055103"
+      - "https://internet.gmo/info/news/6"
 ---
 
 When someone in Japan compares rental servers before starting a blog, ConoHa WING comes up next to [Xserver](/en/articles/xserver). It is run by GMO Internet, Inc., a company listed on the Tokyo Stock Exchange Prime market that also runs a domain registrar business and ConoHa VPS. Launched in 2018 under a "fastest in Japan" banner, the service still keeps hourly billing, a rarity among shared servers, while putting the discounted price of its 36-month prepaid "WING Pack" front and center (Basic was ¥659 a month during a campaign as of November 2, 2026, and ¥968 with no campaign running as of December 15). And in 2026 it opened a door for AI agents — through FTPS rather than an API. For now, though, you cannot sign up: when we checked on December 22, 2026, the official site was not accepting new applications.

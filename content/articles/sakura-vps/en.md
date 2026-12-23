@@ -6,7 +6,7 @@ lead: "\"We are in a situation where inventory of the 'Ishikari region 32GB Linu
 category: dev-tool
 tags: [hosting, vps, small-business, api, security, data-center, ai]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-10-13"
 expires:
   - date: "2027-01-31"
@@ -181,6 +181,13 @@ sources:
   - label: "Publickey: the serious Linux kernel vulnerability PwnEscape (CVE-2026-99999) (2026-10-18, Japanese)"
     url: "https://www.publickey1.jp/blog/26/linuxpwnescapecve-2026-99999linux_os.html"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-08-26"
+    kind: "possible"
+    summary: "The system that manages member data was broken into, and the initial administrator (root) passwords of some contracts stored there may have been viewed. No sign of intrusion was found in the environment that runs the VPSs, the company says."
+    advice: "If your contract dates from August 2022 or earlier and you still use the initial administrator password, change it now."
+    sourceUrls:
+      - "https://www.sakura.ad.jp/corporate/wp-content/uploads/2026/09/260910-ir_1.pdf"
 ---
 
 Sakura VPS virtualizes a physical server so that several customers share it, and rents out one of those virtual servers with root access. Users take care of everything from configuring the OS to installing software and securing the server, and in exchange the price is flat, with no usage-based charges for traffic. It is run by SAKURA internet, the same company behind [Sakura Rental Server](/en/articles/sakura-rental-server), dissected on this site, and its FAQ places it as a service that offers more freedom than the shared rental server and, while less flexible than Sakura Cloud, can be scaled up at a relatively low price. This site has also dissected [XServer VPS](/en/articles/xserver-vps) in Japan, [DigitalOcean](/en/articles/digitalocean) overseas and the shared hosting service [ConoHa WING](/en/articles/conoha-wing), which can be read alongside this article when choosing where to host.

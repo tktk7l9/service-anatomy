@@ -6,7 +6,7 @@ lead: "PayPayの年次報告書には、創業から2024年3月期まで毎年�
 category: consumer-app
 tags: [fintech, payments, mobile-app, points, ipo, microservices, rust, kafka]
 publishedAt: "2026-10-07"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://paypay.ne.jp/"
 # Affiliate link placeholder: the official site shows no consumer affiliate program for the PayPay
@@ -102,6 +102,13 @@ sources:
   - label: "ケータイ Watch: PayPayで障害、クレカ機能で 25日夜～（2026-11-25）"
     url: "https://k-tai.watch.impress.co.jp/docs/news/2159303.html"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-11-20"
+    kind: "takeover"
+    summary: "連携しているApple、Google、Yahoo! JAPANのアカウントを乗っ取られ、そこからPayPayに入られて使われる例があるとして、PayPayが注意を呼びかけた。"
+    advice: "連携している3つのアカウントで、2要素認証を入れる。不正に使われた分の補償は、被害の日から60日以内の申請などが条件。"
+    sourceUrls:
+      - "https://www.itmedia.co.jp/mobile/articles/2611/20/news069.html"
 ---
 
 PayPayは、スマートフォンでQRコードを読み取るか見せるかして支払う決済アプリだ。2018年に始まり、街の小さな店から公共料金の請求書まで、日本の「現金以外の払い方」の入口になった。運営のPayPay株式会社は2026年3月に米国のNasdaqに上場し、いまは決済の上にクレジットカード、銀行、証券、そして生命保険を重ねる会社として自らを説明している。当サイトが解剖した[Square](/ja/articles/square)が店の側からキャッシュレスを広げたのに対し、PayPayは利用者の側から広げてきた。

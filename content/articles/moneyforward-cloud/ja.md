@@ -6,7 +6,7 @@ lead: "2026年12月1日、マネーフォワードは個人事業主向けの料
 category: saas
 tags: [accounting, small-business, fintech, ruby-on-rails, mcp]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://biz.moneyforward.com/tax_return/"
 affiliate:
@@ -124,6 +124,20 @@ aiTraining:
   note: "止められるのは、そのAIサービスに学習への利用を止める機能がある場合だけ。使い始める前に、機能ごとに確かめたい。"
   sourceUrls:
     - "https://biz.moneyforward.com/ai-agreement/"
+incidents:
+  - date: "2026-11-19"
+    kind: "possible"
+    via: "Fireworks AI（Notion AIの委託先）"
+    summary: "顧客や取引先など4,797人分の氏名やメールアドレスが漏えいした可能性がある。サービス本体への侵入はなく、パスワードや口座の情報は含まれない。"
+    sourceUrls:
+      - "https://corp.moneyforward.com/news/info/corp/20261119-mf-press-2/"
+  - date: "2026-11-20"
+    kind: "leaked"
+    via: "KARTE（プレイドの接客ツール）"
+    summary: "システムが利用者に付けた識別子62,394件などが漏えいした。グループの「Mikatano」では、利用者のメールアドレス19,648件も含まれる。パスワードや口座の情報は含まれない。"
+    advice: "このサービスの利用者を狙った偽のメールに注意する。リンクは開かず、公式のアプリやサイトを自分で開いて確かめる。"
+    sourceUrls:
+      - "https://corp.moneyforward.com/news/info/corp/20261120-mf-press-1/"
 ---
 
 マネーフォワード クラウドの決算資料で、個人事業主はいつも小さな行にいる。内訳がわかる2026年5月末で、SaaS ARR476.7億円のうち31.2億円。それでも課金顧客の数では、法人と並ぶ大きな塊だ。2026年12月、その個人事業主向けの値段が付け直された。家計簿アプリの会社として知られたマネーフォワードが、確定申告ソフトの価格で何を調整したのかを読む。

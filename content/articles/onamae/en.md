@@ -6,7 +6,7 @@ lead: "On Onamae.com's home page, a large \"1 yen\" sits next to .com and .jp. R
 category: dev-tool
 tags: [domains, hosting, small-business, security, subscription]
 publishedAt: "2026-10-11"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-10-11"
 expires:
   - date: "2026-12-31"
@@ -196,6 +196,21 @@ sources:
   - label: "Onamae.com official: rental server (notice of suspended sign-ups, pricing and domain perks, Japanese)"
     url: "https://www.onamae.com/server/"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-10-21"
+    kind: "leaked"
+    summary: "\"Onamae.com Desktop Cloud\" was broken into and user data was taken. Up to 26,739 servers may be affected. Some users reported trades they had not made in their trading accounts."
+    advice: "Change every password used on that server: trading accounts, email and websites. The company offers compensation for losses from unauthorized trades."
+    sourceUrls:
+      - "https://www.onamae.com/news/article/11584"
+      - "https://www.onamae.com/news/article/11598"
+  - date: "2026-12-15"
+    kind: "intrusion"
+    summary: "Some web servers of \"Onamae.com Rental Server\" were broken into, and all web servers were stopped. The company says no leak of the personal data it holds has been confirmed."
+    advice: "Sites were restored from a backup taken before the intrusion was detected. Check for missing updates."
+    sourceUrls:
+      - "https://www.onamae.com/news/article/11709"
+      - "https://www.onamae.com/news/article/11718"
 ---
 
 Onamae.com is a Japanese domain registration service whose slogan is "ドメイン取るならお名前.com" (if you are getting a domain, get it at Onamae.com). It is run by GMO Internet, Inc., listed on the Prime Market of the Tokyo Stock Exchange, and the same company owns the ConoHa brand, including [ConoHa WING](/en/articles/conoha-wing), dissected on this site. Behind an entrance that sells .com and .jp for "one yen," the price list carries two mechanisms: renewal prices that change with the number of domains held, and a "service maintenance adjustment fee" revised every month with exchange rate fluctuations as the main factor.

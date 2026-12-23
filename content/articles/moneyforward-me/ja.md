@@ -6,7 +6,7 @@ lead: "2022年12月7日、マネーフォワード MEは無料会員が連携で
 category: consumer-app
 tags: [personal-finance, fintech, subscription, ruby-on-rails, flutter, mcp]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://moneyforward.com/me"
 # Affiliate link placeholder: as of 2026-10-01 no public page confirms which ASP
@@ -151,6 +151,20 @@ sources:
   - label: "株式会社マネーフォワード: 外部サービス「KARTE」への不正アクセスに伴う、個人情報漏えいに関するお知らせ（2026-11-20、11-30追記）"
     url: "https://corp.moneyforward.com/news/info/corp/20261120-mf-press-1/"
     accessedAt: "2026-12-22"
+incidents:
+  - date: "2026-05-01"
+    kind: "possible"
+    via: "GitHub（プログラムの管理）"
+    summary: "プログラムの保管場所に侵入され、そこに混じっていた顧客124人分の氏名かメールアドレスと、60,449人分の識別子が流出した可能性がある。家計の記録が入った本番のデータベースへの侵入はないとしている。"
+    sourceUrls:
+      - "https://support.me.moneyforward.com/hc/ja/articles/57504390625305"
+      - "https://corp.moneyforward.com/news/info/20260623-mf-press-1/"
+  - date: "2026-11-20"
+    kind: "leaked"
+    via: "KARTE（プレイドの接客ツール）"
+    summary: "システムが利用者に付けた識別子62,394件などが漏えいした。家計簿の本番の環境への侵入はなく、パスワード、カード、金融機関の口座の情報は渡していなかったという。"
+    sourceUrls:
+      - "https://corp.moneyforward.com/news/info/corp/20261120-mf-press-1/"
 ---
 
 マネーフォワードの決算資料で、家計簿アプリはHomeセグメントという名前で出てくる。全社のSaaS ARR476.7億円のうち、Homeのプレミアム課金は40.2億円。会社の看板になった製品の売上は、いまでは全体の1割を切る。それでも利用者は1,830万人を超え、課金ユーザーは67万人を超えて伸び続けている。無料で使える範囲をどこまでにするか。その線引きの歴史が、このアプリのビジネスそのものだ。

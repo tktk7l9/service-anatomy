@@ -130,7 +130,7 @@ sources:
     accessedAt: "2026-10-11"
   - label: "シン・レンタルサーバーのニュース: 一覧（2025年8月〜2026年10月）"
     url: "https://www.shin-server.jp/news/"
-    accessedAt: "2026-10-11"
+    accessedAt: "2026-12-21"
   - label: "シン・レンタルサーバーのニュース: グループ会社（エックスサーバー株式会社）へのサービス移管のお知らせ（2025-09-02）"
     url: "https://www.shin-server.jp/news/detail.php?view_id=1632"
     accessedAt: "2026-10-11"
@@ -173,9 +173,6 @@ sources:
   - label: "エックスサーバー公式マニュアル: XServer MCP Server リモート版"
     url: "https://www.xserver.ne.jp/manual/man_tool_mcp_remote.php"
     accessedAt: "2026-10-11"
-  - label: "シン・レンタルサーバー公式: お知らせ一覧"
-    url: "https://www.shin-server.jp/news/"
-    accessedAt: "2026-12-21"
 ---
 
 シン・レンタルサーバーは、WordPressのブログや小さな事業のサイトを置くための国内の共用レンタルサーバーだ。運営するのは、当サイトが解剖した[エックスサーバー](/ja/articles/xserver)と同じエックスサーバー株式会社で、エックスサーバーが開発したXPageSpeedとWordPressテーマのXwrite、エックスサーバーのサーバーで効果を測ったXアクセラレータが並び、2026年に加わったAPIとMCPサーバーも本体と足並みをそろえて出てきた。それでも、プランの名前、ディスクの量、値札、紹介の仕組みは別に設計されている。

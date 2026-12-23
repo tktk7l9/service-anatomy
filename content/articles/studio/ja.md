@@ -6,7 +6,7 @@ lead: "Studioのヘルプセンターには、一度読むと忘れにくい一�
 category: saas
 tags: [website-builder, no-code, design-tool, cms, hosting, ai]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-23"
 lastVerified: "2026-11-02"
 serviceUrl: "https://studio.design/ja"
 vendor: "Studio株式会社"
@@ -249,6 +249,14 @@ sources:
   - label: "Studioヘルプ: プロジェクトプランの返金について"
     url: "https://help.studio.design/ja/articles/3548049"
     accessedAt: "2026-11-02"
+incidents:
+  - date: "2026-10-16"
+    kind: "possible"
+    summary: "2週間のあいだ、データを外から取得できる状態だった。対象は退会者を含む947,355件の登録者のメールアドレスとハッシュ化したパスワード、サイトの内容、フォームに送られた内容、連携先のAPIキーなど。取得されたとみなして対応している。"
+    advice: "パスワードと、連携先のAPIキーを替える。フォームで個人の情報を受け取っていた人は、送ってくれた人への連絡も考える。"
+    sourceUrls:
+      - "https://studio.design/ja/whats-new/unauthorized-access-2026-10"
+      - "https://studio.design/ja/whats-new/unauthorized-access-2026-10-report"
 ---
 
 海外のノーコードツールと比べるとき、Studioの特徴は機能の多さより「書き出せない」という一点にある。デザインの編集からCMS、フォーム、配信までを自社の中に置き、外へ持ち出す口を作っていない。利用者はサーバーのことを考えなくてよくなり、その代わりにサイトの土台をStudioに預ける。2026年のStudioに起きた出来事は、よいことも重いことも、ほぼすべてこの構造から説明できる。

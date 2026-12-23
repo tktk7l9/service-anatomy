@@ -160,6 +160,14 @@ aiTraining:
   note: "The company cannot decrypt it. The privacy policy says contact, service and diagnostic data may be processed \"to develop and train new technology.\""
   sourceUrls:
     - "https://isittrainingonme.com/app/1password/"
+incidents:
+  - date: "2026-11-25"
+    kind: "leaked"
+    summary: "Someone got in through an employee's work GitHub account and took administrative data on some customers, such as names, email addresses and public keys. The company says vault contents, account passwords and Secret Keys were not affected."
+    advice: "Affected customers were notified individually by December 1. If you were, follow that notice."
+    sourceUrls:
+      - "https://1password.com/blog/update-on-nov-2026-security-incident"
+      - "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
 ---
 
 A password manager is a tool for gathering every key in one place. The price of that convenience is that if the one place falls, everything falls. 1Password's answer has been a design in which the vault stays shut even if the provider's servers are stolen outright. And it has stretched that same design into a business that protects developers' API keys, employees' devices, and the credentials of AI agents.
