@@ -1,4 +1,6 @@
+import type { Locale } from "@/i18n/config";
 import type { Article } from "./load";
+import type { TechStackEntry } from "./schema";
 
 // Pure functions that auto-generate the "tech stack cross-cutting pages" (/tech/<slug>) from
 // the name in techStack frontmatter. Because name allows compound forms such as "Next.js (App Router)"
@@ -73,6 +75,24 @@ export function collectTech(articles: Article[]): TechIndexEntry[] {
   return [...bySlug.entries()]
     .map(([slug, { name, count }]) => ({ slug, name, count }))
     .sort((a, b) => b.count - a.count || a.slug.localeCompare(b.slug));
+}
+
+export interface TechUse {
+  article: Article;
+  entry: TechStackEntry;
+}
+
+/**
+ * The techStack rows that name the tech, in article order: what each service uses it for and the
+ * evidence, in the given language. One service can have several rows. The names are the same in ja
+ * and en (parity.ts), and they decide the slug.
+ */
+export function techUses(articles: readonly Article[], slug: string, locale: Locale): TechUse[] {
+  return articles.flatMap((article) =>
+    article[locale].frontmatter.techStack
+      .filter((entry) => techRefs(entry.name).some((ref) => ref.slug === slug))
+      .map((entry) => ({ article, entry })),
+  );
 }
 
 /** Filters the articles that use the tech with the given slug (keeps original article order). */

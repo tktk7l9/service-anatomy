@@ -16,6 +16,6 @@ const { locale, item: entry } = Astro.props;
 const dict = await getDictionary(locale);
 ---
 
-<SiteLayout locale={locale} dict={dict} meta={techMeta(entry)}>
+<SiteLayout locale={locale} dict={dict} meta={techMeta(entry, locale, dict)}>
   <TechView entry={entry} locale={locale} dict={dict} />
 </SiteLayout>

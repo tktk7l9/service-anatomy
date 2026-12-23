@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { makeArticle, makeArticleFile } from "./__fixtures__/factories";
-import { collectTech, filterByTech, techRefs, techSlug, techTokens } from "./tech";
+import { collectTech, filterByTech, techRefs, techSlug, techTokens, techUses } from "./tech";
 
 describe("techTokens", () => {
   it.each([
@@ -87,6 +87,30 @@ describe("collectTech", () => {
 
   it("empty for an empty array", () => {
     expect(collectTech([])).toEqual([]);
+  });
+});
+
+describe("techUses", () => {
+  const uses = (slug: string, locale: "ja" | "en" = "ja") =>
+    techUses(articles, slug, locale).map(({ article, entry }) => [article.slug, entry.name]);
+
+  it("returns every row that names the tech, in article order", () => {
+    expect(uses("next-js")).toEqual([
+      ["a", "Next.js (App Router)"],
+      ["c", "Vercel / Next.js"],
+    ]);
+    // An article with two rows for the same tech gives both
+    expect(uses("vercel").filter(([slug]) => slug === "c")).toHaveLength(2);
+    expect(uses("no-such")).toEqual([]);
+  });
+
+  it("takes the rows of the given language", () => {
+    const row = (evidence: string) => ({
+      techStack: [{ layer: "Web", name: "React", confidence: "likely" as const, evidence }],
+    });
+    const article = makeArticle("a", row("日本語"), row("English"));
+    expect(techUses([article], "react", "en")[0].entry.evidence).toBe("English");
+    expect(techUses([article], "react", "ja")[0].entry.evidence).toBe("日本語");
   });
 });
 
