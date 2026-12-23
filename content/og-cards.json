@@ -688,6 +688,12 @@
     "fetchedAt": "2026-12-22",
     "siteName": "Raycast"
   },
+  "reddit": {
+    "url": "https://www.reddit.com/",
+    "title": "Reddit",
+    "fetchedAt": "2026-12-23",
+    "siteName": "Reddit"
+  },
   "render": {
     "url": "https://render.com/",
     "title": "Render | The cloud for builders",
