@@ -1018,6 +1018,12 @@
     "image": "https://www.todoist.com/static/ogimages/en/og-image-home.png",
     "fetchedAt": "2026-09-28"
   },
+  "tver": {
+    "url": "https://tver.jp/",
+    "title": "TVer",
+    "fetchedAt": "2026-12-23",
+    "siteName": "TVer"
+  },
   "twitch": {
     "url": "https://www.twitch.tv/",
     "title": "Twitch",
