@@ -6,7 +6,7 @@ lead: "普通のスタートアップは自社アプリを作る。Midjourneyは
 category: ai-tool
 tags: [image-generation, ai, discord, bootstrapped, indie-dev]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://www.midjourney.com/"
 vendor: "Midjourney, Inc."
@@ -88,6 +88,9 @@ sources:
   - label: "Is It Training on Me?: Midjourney（2026-12-13確認）"
     url: "https://isittrainingonme.com/app/midjourney/"
     accessedAt: "2026-12-22"
+  - label: "PetaPixel: Midjourneyの最初の動画モデルV1（2025-06-20、英語）"
+    url: "https://petapixel.com/2025/06/20/midjourney-arrives-in-the-ai-video-space-with-v1-model/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "プロンプトなど、利用者が入れた内容"
@@ -106,6 +109,10 @@ Midjourneyはテキストから画像を生成するAIツールだ。2021年にD
 
 :::fact
 Forbes（2022年9月）のインタビューでHolz氏は「我々のDiscordは200万人超で、現時点で最大のアクティブDiscordサーバーだ」と述べている。自社のWeb版は、複数メディアの報道によれば2023年12月にアルファ公開（生成画像1万枚以上のユーザー限定）、2024年8月に一般開放された。2026年12月に既定になったV9は、WebとDiscordの両方で使えるが、入力しながら絵が変わっていくライブプレビューは、新しくなったWeb版だけの機能だ（i-SCOOP）。Holz氏は自社を「製品を作る応用研究ラボ」と位置づけている。
+:::
+
+:::fact
+作るのは静止画だけではない。PetaPixel（2025-06-20）によれば、最初の動画モデルV1を2025年6月18日に公開した。画像から5秒の動画を作り、4秒ずつ4回まで、最長21秒に延ばせる。料金は画像を1回生成するときの約8倍で、月10ドルのプランから使える。文章から直接動画を作る点ではOpenAIやGoogle、Adobeに及ばないと評されたが、Holz氏はこれを、動き続ける世界をその場で描く技術への足がかりだと説明した。
 :::
 
 :::fact

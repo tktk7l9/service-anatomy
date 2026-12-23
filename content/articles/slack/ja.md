@@ -6,7 +6,7 @@ lead: "Slackのフリープランで見えなくなった過去の会話は、�
 category: saas
 tags: [business-chat, collaboration, b2b, salesforce, ai-agent, api-platform, hack, vitess]
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-11-02"
 expires:
   - date: "2027-01-31"
@@ -181,6 +181,9 @@ sources:
   - label: "Slack公式ブログ: 機械学習とAIを使うときのデータの保護（2025-04-07）"
     url: "https://slack.com/intl/en-gb/blog/news/how-slack-protects-your-data-when-using-machine-learning-and-ai"
     accessedAt: "2026-12-22"
+  - label: "Slack開発者向けドキュメント: APIの規約と呼び出し回数の変更（2025-05-29）"
+    url: "https://docs.slack.dev/ja-jp/2025-05-terms-rate-limit-update-and-faq"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "要約や回答を作る生成AI"
@@ -260,6 +263,10 @@ Engineering at Slackの記事によれば、Slackの出発点はLinux・Apache�
 
 :::fact
 AI基盤の記事（2026-05-28）によれば、Slackは2023年初めにAWS SageMakerから始め、エスクローVPCの中でAnthropicのモデルを動かした。モデル提供元が顧客データに触れず、Slackもモデルの重みに触れない構成だ。しかしGPUの不足や遊休の負担が大きく、新しいモデルが先にBedrockへ来る差も広がったため、2024年半ばにAmazon Bedrockへ移り、夜間のまとめのような処理はオンデマンドに回した。2026年初めにはGoogle CloudのVertex AIを加え、機能ごとにモデルを選び、劣化を検知すると別のモデルや提供元へ自動で切り替える経路を作った。Slackは、複雑な推論の品質指標が約10%改善し、処理の軽い負荷の遅延が約67%減ったと書いている。ヘルプセンターは、データをLLMの学習に使わず、毎回の推論に必要な分だけ渡す検索拡張生成（RAG）を採用していると説明する。
+:::
+
+:::fact
+会話の記録を外へ取り出す口は、2025年に細くなった。公式の開発者向けドキュメントによれば、2025年5月29日から、Slackのマーケットプレイスに載っていない市販のアプリは、チャンネルの履歴を読むAPIを1分に1回、1回15件までしか呼べなくなった。それまでは1回に1,000件まで読めた。マーケットプレイスのアプリと、会社が自分たちのために作った社内用のアプリは対象外で、社内用は1分におよそ50回、1回1,000件までのままだ。Slackは理由を、審査を受けていないアプリが機密の会話を大量に持ち出すのを防ぐためと説明している。
 :::
 
 :::guess

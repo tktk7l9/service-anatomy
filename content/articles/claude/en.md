@@ -110,6 +110,12 @@ sources:
   - label: "AI Security Institute: Incident report on unsanctioned agent behaviour (2026-08-04)"
     url: "https://www.aisi.gov.uk/work/incident-report-unsanctioned-agent-behaviour-during-cyber-testing"
     accessedAt: "2026-12-23"
+  - label: "Claude: Claude Design is now built into Claude (2026-12-14)"
+    url: "https://claude.com/changelog/claude-design-built-into-claude"
+    accessedAt: "2026-12-23"
+  - label: "The New Stack: Anthropic launches Claude Design (April 2026)"
+    url: "https://thenewstack.io/anthropic-claude-design-launch/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Free, Pro, Max (including Claude Code)"
@@ -151,6 +157,7 @@ Claude's UX deliberately spreads across multiple entry points rather than conver
 - **Company and product live on separate domains.** Research and safety messaging stays on anthropic.com; the actual product lives on claude.com. The company's public posture (safety) and the product's posture (usefulness) are not blended on the same site.
 - **An unusually large number of developer entry points.** Claude Code is reachable from the terminal, the web, VS Code, JetBrains, a desktop app, mobile (iOS/Android), GitHub, and Slack — eight channels for the same idea of "put AI next to the codebase," rather than betting on one channel.
 - **Six pricing tiers from Free through Enterprise.** Individual use ($0–$20/month), heavy use via Max ($100/month) and Ultra ($200/month), Team (per-seat), and Enterprise (usage-based plus seats, or custom contracts) segment by usage intensity rather than a single flat plan.
+- **The design tool moved into the conversation too.** Claude Design, which makes prototypes and slides, began on April 17, 2026 as a research preview on its own site. On December 14 that site closed, and designs now start from a chat or from Claude Code. Once limited to paid plans, it is now part of every plan, including Free.
 - **API billing is separate.** Subscriptions cover chat/agent usage; API usage is billed separately on a usage basis. Developers effectively choose between "using it as a product" and "embedding it as infrastructure," with different payment models for each.
 
 ## Tech stack

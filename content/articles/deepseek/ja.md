@@ -6,7 +6,7 @@ lead: "DeepSeekのAPI料金表には、同じモデルに6つの値段が並ん�
 category: ai-tool
 tags: [ai-assistant, llm, api, open-weights, coding-agent]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://www.deepseek.com/"
 vendor: "Hangzhou DeepSeek Artificial Intelligence Co., Ltd."
@@ -154,6 +154,9 @@ sources:
   - label: "TechCrunch: 4州によるAI企業への訴訟（2026-12-16）"
     url: "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
     accessedAt: "2026-12-22"
+  - label: "Dawn（Reuters配信）: DeepSeekをきっかけにAI関連株が急落、NVIDIAは約5,930億ドル減（2025-01-28、英語）"
+    url: "https://www.dawn.com/news/1888233"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "チャット"
@@ -170,6 +173,10 @@ DeepSeek（深度求索）は、中国・杭州に登記のあるAI研究所だ�
 
 :::fact
 公式サイトのフッターは、運営会社を「杭州深度求索人工智能基础技术研究有限公司」と表記している。プライバシーポリシー（日本語版）は、サービスの提供・管理者を「中国に登記住所を有するHangzhou DeepSeek Artificial Intelligence Co., Ltd.」と記す。現行モデルは2系統ある。2026年9月10日公開のDeepSeek-V4.1-Flash（API名は deepseek-flash）と、同年8月13日に正式版となったDeepSeek-V4-Pro（deepseek-v4-pro）だ。公式ドキュメントによれば、どちらも文脈長は100万トークン、最大出力は384Kトークンである。重みはHugging Faceで公開されており、モデルカードのライセンス欄はMITになっている。2026年12月14日の公式ニュースによれば、Flashは更新版のDeepSeek-V4.1-Flash-1214に切り替わった。長い手順のコンピューター操作（画面を読み、背後でPCを操作する）と並列のツール呼び出しを強化したとし、API料金は変えていない。重みはHugging FaceとModelScopeで公開されている。
+:::
+
+:::fact
+名前が世界に知られたのは、2025年1月だ。Reutersの配信記事（Dawn掲載、2025-01-28）によれば、同月に公開した推論モデルDeepSeek-R1をきっかけに、AIアシスタントのアプリがAppleのアプリストアのダウンロードでChatGPTを抜いた。1月27日、NVIDIAの株価は17%近く下がり、時価総額は1日で約5,927億ドル減った。米国株の1日の減少額として過去最大だった。論文では、1つ前のV3の訓練に使った計算資源の費用を600万ドル未満と説明し、R1の利用料はOpenAIのo1の20分の1から50分の1だと発表していた。
 :::
 
 :::fact

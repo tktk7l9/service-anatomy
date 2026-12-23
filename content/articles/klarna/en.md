@@ -6,7 +6,7 @@ lead: "A year after proudly announcing AI could handle the work of 700 customer 
 category: saas
 tags: [fintech, bnpl, ai, customer-service, ipo]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.klarna.com/"
 vendor: "Klarna Group plc"
@@ -52,6 +52,12 @@ sources:
   - label: "Crowdfund Insider: Klarna agrees to $16M settlement over FTC buyer protection claims (2026-12-17)"
     url: "https://www.crowdfundinsider.com/2026/12/330385-bnpl-fintech-klarna-agrees-to-16m-settlement-over-ftc-buyer-protection-claims/"
     accessedAt: "2026-12-22"
+  - label: "Klarna press release: application for a U.S. banking license (2026-07-06)"
+    url: "https://www.klarna.com/international/press/klarna-submits-application-for-u-s-banking-license/"
+    accessedAt: "2026-12-23"
+  - label: "Banking Dive: Google loses $2B Klarna antitrust case (July 2026)"
+    url: "https://www.bankingdive.com/news/google-loses-2b-klarna-antitrust-case-online-shopping-consumer-spending-tech/824235/"
+    accessedAt: "2026-12-23"
 ---
 
 AI could do the work of 700 employees — that's what the company proudly announced. A little over a year later, the same CEO admitted the company "went too far" and quality suffered, and called human operators back. While most companies only ever publicize their AI adoption wins, Klarna has kept exposing real measured data to the world, failures included.
@@ -111,6 +117,10 @@ Per its later official IR release (August 18, 2026), second-quarter 2026 (three 
 
 :::fact
 In December 2026 its weight as a bank grew too. According to Quartz (2026-12-18), the Swedish National Debt Office designated Klarna Bank a systemically important bank, one whose failure could disrupt the wider financial system. Three banks were added, bringing the total to 11. Klarna's minimum level of own funds and eligible liabilities, held in case of failure, is set at 21.04% of risk-weighted exposure and applies from December 31, 2029. Klarna said the designation stems from its growing deposit base in Sweden and that nothing changes for its customers.
+:::
+
+:::fact
+Klarna wants a bank of its own in the United States as well. In an official release on July 6, 2026, it said it had applied to Utah's regulator and the Federal Deposit Insurance Corporation (FDIC) to establish Klarna Bank USA. It has been a licensed bank in Europe since 2017 but has served US customers, 30 million a year by its count, through partner banks. Another large figure moved that same month. According to Banking Dive, on July 1 a Swedish court ordered Google to pay nearly $2 billion. The case was brought by PriceRunner, the price comparison site Klarna acquired in 2022, which argued that Google had favored its own comparison service in search results. The ruling is not final, and Google disputes it.
 :::
 
 :::guess

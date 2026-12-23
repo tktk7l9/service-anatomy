@@ -6,7 +6,7 @@ lead: "The conventional wisdom was that browsers weren't built to run game engin
 category: productivity
 tags: [design-tool, webassembly, collaboration, rust, ipo]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.figma.com/"
 vendor: "Figma, Inc."
@@ -83,6 +83,9 @@ sources:
   - label: "Bloomberg Law: Startup founder must arbitrate AI training claims against Figma (2026-05-11)"
     url: "https://news.bloomberglaw.com/litigation/startup-founder-must-arbitrate-ai-training-claims-against-figma"
     accessedAt: "2026-12-22"
+  - label: "The New Stack: Anthropic launches Claude Design (April 2026)"
+    url: "https://thenewstack.io/anthropic-claude-design-launch/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Starter, Professional"
@@ -145,6 +148,10 @@ In September 2022, Adobe announced its intent to acquire Figma for roughly $20 b
 
 :::fact
 A second axis, AI usage, has begun to sit on top of the price per seat. According to the help center, the Professional plan includes 3,000 AI credits a month for Full seats and 500 for other seats. According to BigGo Finance's summary of the third-quarter earnings call, weekly credit users at customers paying more than $10,000 a year grew by nearly 50% from early in the quarter to the end of October. Credit consumption by Figma Agent rose 2.5 times through its general release on October 6, and the MCP server, through which outside AI tools read and write designs, has about 1 million weekly actives and accounts for 5% of all consumption. Non-GAAP gross margin fell from 85% to 82%, which the company attributed to absorbing inference costs before that release. In December, users posted on the forum that credits on the Education plan had dropped from 3,000 to 500; support replied that Education allowances can vary by region.
+:::
+
+:::fact
+In April 2026 an AI company set up shop next door. According to The New Stack, on April 17 Anthropic released Claude Design, which turns written instructions into screen prototypes and slides. That same week Mike Krieger, Anthropic's chief product officer, left Figma's board. After the release Figma's stock, already down almost 50% over the previous 12 months, fell about another 5%.
 :::
 
 Correction (November 3, 2026). The first version gave the listing date as August 1, 2025. That was wrong. According to Figma's announcement, trading began on July 31; August 1 was the expected closing date of the offering.

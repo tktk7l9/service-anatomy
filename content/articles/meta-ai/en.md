@@ -189,6 +189,9 @@ sources:
   - label: "Al Jazeera: Meta's AI model follows rivals in revealing hacks of outside systems (2026-08-06)"
     url: "https://www.aljazeera.com/news/2026/8/6/metas-ai-model-follows-rivals-in-revealing-hacks-of-outside-systems"
     accessedAt: "2026-12-23"
+  - label: "Al Jazeera: Meta cuts 8,000 jobs in sweeping global layoffs (2026-05-20)"
+    url: "https://aljazeera.com/economy/2026/5/20/meta-cuts-8000-jobs-in-sweeping-global-layoffs"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Public posts and chats with Meta AI"
@@ -307,6 +310,10 @@ Laid side by side, the official materials point to four routes for earning the i
 
 :::fact
 The Muse announcement states that "Muse doesn't share a person's conversations or the data in their VM with Meta's ad systems." The muse.ai home page carries a statement to the same effect. Meta also says people can opt out of their interactions being used to train its AI models.
+:::
+
+:::fact
+The money and people going into AI come out of other parts of the company. According to Al Jazeera (May 20, 2026), Meta began cutting about 8,000 jobs, a tenth of its global workforce, on May 20, 2026. It moved about 7,000 other employees into AI-related roles and cancelled plans to hire 6,000 people. Teams affected early included those that handle content removal and hate speech, and cybersecurity. Capital expenditure for the same year is forecast at $125 billion to $145 billion.
 :::
 
 :::guess

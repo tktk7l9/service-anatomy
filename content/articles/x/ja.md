@@ -6,7 +6,7 @@ lead: "自社の推薦アルゴリズムを丸ごとGitHubに公開する——S
 category: media
 tags: [social-media, ai, open-source, moderation, x-corp]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://x.com/"
 vendor: "X Corp. (Space Exploration Technologies Corp.)"
@@ -104,6 +104,9 @@ sources:
   - label: "MacRumors: 投稿をGrokの学習に使う設定が初めからオンで追加（2024-07-26）"
     url: "https://www.macrumors.com/2024/07/26/x-grok-ai-tweets-auto-opt-in/"
     accessedAt: "2026-12-22"
+  - label: "TechSpot: X Moneyが米国の全利用者に（2026-12、英語）"
+    url: "https://techspot.com/news/115018-elon-musk-x-money-now-open-all-us.html"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "公開の投稿とGrokとの会話"
@@ -175,6 +178,10 @@ Xの収益構造は、広告・サブスクリプション・Grokとのバンド
 
 :::fact
 SpaceXのForm S-1によれば、X Corp.は2022年に67.05億ドルのタームローン、5億ドルの回転信用枠、30億ドルずつ2本のブリッジ融資を契約しており、買収時の借入枠は合計約132億ドルだった。Form 10-Q（2026年6月期）は、このうちXのタームローンをSpaceXのブリッジローンで返済したと記載している。広告売上は2023年23.23億ドル、2024年17.28億ドル、2025年18.44億ドルで、2026年4〜6月期は3.67億ドル（前年同期4.26億ドル）だった。同社は減少の理由を新しい広告プラットフォームへの移行と説明している。2026年10月20日に発表された第3四半期（7〜9月）では、Super Intelligence部門の広告売上が5.38億ドルで、前四半期から約47%増えた（Stock Titanの決算まとめによる）。同部門全体の売上は75.6億ドル、営業利益は4.31億ドルだった。XとGrokのサブスクリプション売上は2025年に前年から3.65億ドル増えた。X単体の損益は区分して開示されていない。
+:::
+
+:::fact
+お金を預かり、送る役目も加わった。TechSpotによれば、送金と預金のサービス「X Money」が、米国の50州とワシントンD.C.に住む18歳以上の利用者全員に開かれた。はじめは有料会員だけが対象だった。預けたお金の利回りは年4%で、有料会員は合計15万ドルまでの分が6%になる。預金はCross River Bankに置かれ、25万ドルまで保険の対象になる。Visaのデビットカードも付く。日本では使えない。
 :::
 
 :::guess

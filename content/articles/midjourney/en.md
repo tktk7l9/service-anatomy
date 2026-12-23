@@ -6,7 +6,7 @@ lead: "Most startups build their own app. Midjourney did not: it turned a single
 category: ai-tool
 tags: [image-generation, ai, discord, bootstrapped, indie-dev]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://www.midjourney.com/"
 vendor: "Midjourney, Inc."
@@ -88,6 +88,9 @@ sources:
   - label: "Is It Training on Me?: Midjourney (checked 2026-12-13)"
     url: "https://isittrainingonme.com/app/midjourney/"
     accessedAt: "2026-12-22"
+  - label: "PetaPixel: Midjourney arrives in the AI video space with V1 (2025-06-20)"
+    url: "https://petapixel.com/2025/06/20/midjourney-arrives-in-the-ai-video-space-with-v1-model/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Prompts and other content you provide"
@@ -106,6 +109,10 @@ Midjourney is a text-to-image AI tool. Founded by David Holz in 2021, it was ini
 
 :::fact
 In a September 2022 Forbes interview, Holz stated, "Our Discord is over two million. It's the biggest active Discord server by far now." Its own web version entered alpha in December 2023 (limited to users with 10,000+ generated images) per multiple reports, then opened broadly in August 2024. V9, the default since December 2026, works both on the web and in Discord, but the live preview, which changes the picture as you type, exists only on the redesigned website (i-SCOOP). Holz frames the company as "an applied research lab that makes products."
+:::
+
+:::fact
+Midjourney makes more than still images. According to PetaPixel (June 20, 2025), its first video model, V1, was released on June 18, 2025. It turns an image into a five-second clip that can be extended four seconds at a time, up to four times, for a maximum of 21 seconds. A video job costs about eight times as much as generating an image, and is available from the $10-a-month plan. The review placed it behind OpenAI, Google and Adobe in making video directly from text, while Holz called it a stepping stone toward simulating open worlds in real time.
 :::
 
 :::fact

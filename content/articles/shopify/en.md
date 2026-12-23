@@ -6,7 +6,7 @@ lead: "'Rails doesn't scale' has been conventional wisdom for years. Shopify has
 category: saas
 tags: [e-commerce, ruby-on-rails, saas, google-cloud, open-source]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.shopify.com/"
 affiliate:
@@ -80,6 +80,15 @@ sources:
   - label: "ShopVision: Triple Whale Data Breach (November 2026)"
     url: "https://www.shopvision.ai/blog/triple-whale-data-breach-november-2026-what-happened-and-what-data-was-exposed"
     accessedAt: "2026-12-22"
+  - label: "Shopify: AI commerce at scale, Universal Commerce Protocol (2026-01-11)"
+    url: "https://www.shopify.com/news/ai-commerce-at-scale"
+    accessedAt: "2026-12-23"
+  - label: "Shopify: Agentic commerce momentum (2026-03-24)"
+    url: "https://shopify.com/news/agentic-commerce-momentum"
+    accessedAt: "2026-12-23"
+  - label: "PPC Land: Shopify Q3, AI-referred orders rise 3.3x (November 2026)"
+    url: "https://ppc.land/shopify-revenue-gains-32-to-3-7bn-as-ai-referred-orders-rise-3-3x/"
+    accessedAt: "2026-12-23"
 ---
 
 "Rails doesn't scale" has been industry conventional wisdom for over two decades — and one company has spent that entire time disproving it head-on. Rather than migrating off Rails, Shopify reached into Ruby itself to rejuvenate it, carrying the framework all the way to a scale that now processes $378 billion a year in merchandise volume.
@@ -132,6 +141,20 @@ Not switching frameworks reads as a rational call to preserve two decades of acc
 :::
 
 Correction (September 28, 2026). The first version said preparation for BFCM took "eight months" starting in March, which was incorrect. The official blog describes the preparation period as "nine months."
+
+## Setting up shop inside a conversation with AI
+
+:::fact
+Shopify moved early on the idea that shopping will start in conversations with AI. In an official announcement on January 11, 2026, it said it had developed the Universal Commerce Protocol (UCP) with Google, a shared standard that lets AI deal with a store and complete a purchase. On March 24 it let merchants manage selling through ChatGPT, Microsoft Copilot, AI Mode in Google Search and the Gemini app from the Shopify admin. Someone who picks a product in ChatGPT goes to the store's own checkout in a browser inside the app. The merchant remains the seller of record and keeps the customer's data. For orders through ChatGPT, Shopify says there are no transaction fees beyond standard processing rates.
+:::
+
+:::fact
+It also opened the door to companies that do not run their store on Shopify. The Agentic plan puts their products in Shopify's catalog so they can be sold in AI conversations and in Shopify's own Shop app. At the time of the announcement, only select brands could sell in Gemini and AI Mode. According to PPC Land, orders that came from AI searches grew 3.3 times year over year in the third quarter, but Shopify called the base small and did not say what share of all orders they make up. It was also the first quarter in which shoppers were seen letting personal agents buy for them.
+:::
+
+:::guess
+If the way into a store shifts from search and ads to AI, Shopify's share does not shrink as long as it holds the payments, the inventory and the customer data. Building a shared standard with Google was probably a way to make sure its merchants are on the shelf whichever AI wins. For merchants, there are more places to sell, but the AI companies decide which products get recommended first.
+:::
 
 ## When the app ecosystem became the door to a fake checkout
 
