@@ -23,6 +23,8 @@ import { ARTICLE_COMPONENTS, type ArticleComponent } from "./split";
 // Tables are wrapped in a labelled, keyboard-focusable scroll container (role="region"), so a table
 // wider than a phone screen scrolls inside its own box instead of the whole page, and keyboard users
 // can reach and scroll it. Each region is numbered ("Table 1", "Table 2", ...) so the names stay unique.
+// GFM tables must start with a header row, so the corner of a comparison table is an empty <th>, which a
+// screen reader announces as a nameless header: it becomes a plain <td>.
 // Unknown container/leaf directives are unwrapped into their children (neither silently dropped
 // nor passed through).
 // Inline text directives (":name") are not part of this site's syntax, but remark-directive parses
@@ -112,6 +114,7 @@ function rehypeTableRegions(label: string) {
   return (tree: HastRoot) => {
     let count = 0;
     visit(tree, "element", (node: Element, index, parent) => {
+      if (node.tagName === "th" && node.children.length === 0) node.tagName = "td";
       if (node.tagName !== "table") return;
       /* v8 ignore next -- a table element always has a parent in the tree */
       if (!parent || index === undefined) return;
@@ -128,7 +131,7 @@ function rehypeTableRegions(label: string) {
         children: [node],
       };
       parent.children.splice(index, 1, region);
-      // Skip the wrapped table: visiting it again would wrap it a second time.
+      // Go on inside the wrapped table: visiting the table itself again would wrap it a second time.
       return index + 1;
     });
   };
