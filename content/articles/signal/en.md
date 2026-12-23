@@ -179,7 +179,7 @@ In the EU, debate continues over what is commonly called "Chat Control," proposa
 :::
 
 :::fact
-The same question has become real in Canada. On December 16, 2026, a law (Bill C-22) took its final step there, allowing the government, among other things, to require designated providers to keep communications records for up to six months. According to A Digital Boom (December 17), Signal vice-president Udbhav Tiwari had told a House of Commons committee in June: "If we are ever forced to choose between betraying the people who rely on us and leaving a market, we will leave." The site found no new statement since the law passed, and there is no start date yet for the part that sets out providers' duties.
+The same question has become real in Canada. On December 16, 2026, a law (Bill C-22) received Royal Assent there, allowing the government, among other things, to require designated providers to keep communications records for up to six months. According to A Digital Boom (December 17), Signal vice-president Udbhav Tiwari had told a House of Commons committee in June: "If we are ever forced to choose between betraying the people who rely on us and leaving a market, we will leave." The site found no new statement since the law passed, and there is no start date yet for the part that sets out providers' duties.
 :::
 
 :::guess

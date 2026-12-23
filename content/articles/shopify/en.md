@@ -92,6 +92,9 @@ sources:
   - label: "Wise: Shopify plans and fees in Japan (as of 2026-04-08, in Japanese)"
     url: "https://wise.com/jp/blog/shopify-fees"
     accessedAt: "2026-12-23"
+  - label: "The Logic: Shopify’s Cyber Monday outage (2025-12-03)"
+    url: "https://thelogic.co/news/shopify-cyber-monday-outage-merchants/"
+    accessedAt: "2026-12-23"
 ---
 
 "Rails doesn't scale" has been industry conventional wisdom for over two decades — and one company has spent that entire time disproving it head-on. Rather than migrating off Rails, Shopify reached into Ruby itself to rejuvenate it, carrying the framework all the way to a scale that now processes $378 billion a year in merchandise volume.
@@ -128,6 +131,10 @@ Shopify's UX is designed around the merchant — a non-engineer decision-maker �
 - **Technical investment concentrates on checkout optimization.** Payment abandonment maps directly to e-commerce revenue, so Shopify treats the checkout experience itself as core competitive advantage.
 - **BFCM (Black Friday/Cyber Monday) — an annual stress test — builds UX trust.** Per the official blog, 2024's BFCM processed 57.3 petabytes of data and 10.5 trillion database queries, peaking at 284 million requests per minute at the edge, with 12 terabytes per minute flowing on Black Friday alone. For BFCM 2026, Shopify's official announcement (December 1, 2026) put merchant sales at $18.1 billion (up 24% year over year); over the weekend it handled 117 petabytes of data, 20.8 trillion database queries and 3.5 trillion database writes, and 3.6 trillion edge requests, with the edge peaking at 13.1 million requests per second. Absorbing that scale without buckling is itself the biggest reassurance for merchants.
 - **Admin complexity is a trade-off with scale.** As features accumulate, smaller merchants sometimes find the interface over-equipped for their needs — balancing simplicity with extensibility remains an ongoing challenge.
+
+:::fact
+It has also gone down at the worst moment. On Cyber Monday 2025 (December 1), some merchants could not log in to the admin or the mobile app for hours, and could not add inventory, change prices or process orders. The point-of-sale system stopped briefly as well. According to The Logic (December 3), Shopify pointed to "a system degradation" that temporarily took down backend services for some merchants.
+:::
 
 Correction (September 28, 2026). The first version's article description said Shopify handles "trillions of database queries in a single Black Friday," which was incorrect. The official blog's 10.5 trillion queries covers the entire 2024 BFCM period; the figure it gives for Black Friday alone is 12 terabytes of data per minute.
 
