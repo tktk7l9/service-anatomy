@@ -6,7 +6,7 @@ lead: "Paint anything you like on your blank white body, then blend into the sta
 category: game
 tags: [steam, multiplayer, streaming, unreal-engine, indie-dev]
 publishedAt: "2026-07-16"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://store.steampowered.com/app/4704690/MECCHA_CHAMELEON/"
 vendor: "lemorion_1224 (independent developers)"
@@ -132,7 +132,7 @@ The two-month development time owes much to reusing the online-play foundation f
 The revenue structure is a single ¥790 buy-to-play purchase — almost classical in a Japanese market dominated by free-to-play and gacha.
 
 :::guess
-A naive calculation gives 20 million PC copies × ¥790 ≈ ¥15.8 billion gross. Actual net revenue is far lower after regional pricing (much cheaper in emerging markets), Steam's standard 30% cut, and refunds — but against a development cost of two people × two months, the return is still plausibly in the billions of yen. With zero ad and server costs, revenue converts to gross profit almost directly.
+A naive calculation gives 20 million PC copies × ¥790 ≈ ¥15.8 billion gross. Actual net revenue is far lower after regional pricing (much cheaper in emerging markets), Steam's cut (30% as standard, 25% above $10 million and 20% above $50 million; see the [Steam article](/en/articles/steam)), and refunds — but against a development cost of two people × two months, the return is still plausibly in the billions of yen. With zero ad and server costs, revenue converts to gross profit almost directly.
 :::
 
 Marketing was carried by streamers and social media. The developers note that quote-reposts from overseas accounts were already climbing when the first trailer went out, and the guideline requiring only that videos include the game's title means every video doubles as a searchable ad.

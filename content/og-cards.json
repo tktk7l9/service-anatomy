@@ -864,6 +864,12 @@
     "siteName": "低価格×高性能でコスパ最強！ブログ・ホームページなら【スターレンタルサーバー】",
     "fetchedAt": "2026-10-13"
   },
+  "steam": {
+    "url": "https://store.steampowered.com/",
+    "title": "Welcome to Steam",
+    "fetchedAt": "2026-12-23",
+    "siteName": "Steam"
+  },
   "stores": {
     "url": "https://stores.fun/",
     "title": "売れるお店をつくる、店舗運営プラットフォーム｜STORES（ストアーズ）",
