@@ -99,7 +99,13 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Slack Help Center: Slackbot limits and credit usage"
     url: "https://slack.com/intl/ja-jp/help/articles/53579676130195"
-    accessedAt: "2026-12-15"
+    accessedAt: "2026-12-23"
+  - label: "Slack Help Center: Set up regional AI inference"
+    url: "https://slack.com/help/articles/56414332905363-Set-up-regional-AI-inference-for-Slack/"
+    accessedAt: "2026-12-23"
+  - label: "Slack Help Center: Slack updates and changes"
+    url: "https://slack.com/help/articles/115004846068-Slack-updates-and-changes"
+    accessedAt: "2026-12-23"
   - label: "Salesforce: General availability of Slackbot (2026-01-13)"
     url: "https://www.salesforce.com/news/press-releases/2026/01/13/slackbot-announcement/"
     accessedAt: "2026-11-02"
@@ -147,7 +153,7 @@ sources:
     accessedAt: "2026-11-02"
   - label: "Slack Help Center: Slack data residency"
     url: "https://slack.com/intl/ja-jp/help/articles/360035633934"
-    accessedAt: "2026-11-02"
+    accessedAt: "2026-12-23"
   - label: "Slack Help Center: Security for AI features in Slack"
     url: "https://slack.com/intl/ja-jp/help/articles/28310650165907"
     accessedAt: "2026-11-02"
@@ -242,7 +248,8 @@ The core of the Slack experience is that conversations stay in channels and can 
 - **Because downgrading is possible, what you lose is spelled out.** The "feature limitations" page lists what stops one item at a time. Slack Connect channels are disconnected and outside work is limited to one-to-one DMs, guest accounts are deactivated, canvases and lists become read-only, workflows stop running, and apps are limited to 10. It advises checking workspace analytics before downgrading to see how much would be hidden.
 - **You pay for those who use it.** Under the official Fair Billing Policy, plans bought through the website charge only active members, and when a paid member becomes inactive the unused portion is reflected as prorated credit on the next bill. The pricing FAQ says a member who took an action in Slack at any point in 28 days counts as active. Single-channel guests and bots are free; multi-channel guests are paid.
 - **AI reads more widely as the tier rises.** According to the Help Center's table, Pro has two features, conversation and thread summaries and huddle notes. Business+ and above add search, recaps, translation, file summaries and workflow automation, and enterprise search across connected outside apps is Enterprise+ only.
-- **Slackbot is metered in messages.** According to the Help Center, the new Slackbot made generally available in January 2026 accepts 15 messages per person per week on Business+ (resetting at midnight on Monday). Free and Pro have it only during a trial or preview, and the included allowance does not reset once used. Enterprise+ has no weekly or lifetime message limit. Automatic task runs are limited to three a day. Guests and frontline members cannot use it.
+- **Slackbot is metered in messages.** According to the Help Center, the new Slackbot made generally available in January 2026 accepts 15 messages per person per week on Business+ (resetting at midnight on Monday). Free and Pro have it only during a trial or preview, and the included allowance does not reset once used. Enterprise+ has no weekly or lifetime message limit. Automatic task runs are limited to 15 a day on every plan, after the cap was raised in October 2026. Guests and frontline members cannot use it.
+- **Keeping things in Japan takes two settings, not one.** Data residency, which stores messages and files in Tokyo (with backups in Osaka), is separate from regional AI inference, which runs the LLM calls in Tokyo or Osaka. The second arrived in November 2026, starting with Japan, and the EU followed in December. Both need Business+ or higher, and the workspace's primary owner has to ask Slack support to turn regional inference on. If the chosen region cannot process a request, the request fails instead of moving elsewhere.
 - **The weakness is that the line gets harder to see.** The same AI now involves three overlapping measures: whether a feature is included, the weekly message count, and the action type under Flex Credits. The pricing FAQ says Slackbot will soon be available to try on all plans, while the limits page says Free and Pro have it "only during a trial or preview". Some readers may find it hard to tell quickly how many times they can use it on their own plan.
 
 ## Tech stack

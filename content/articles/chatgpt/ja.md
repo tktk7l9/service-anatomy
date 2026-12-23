@@ -74,6 +74,12 @@ sources:
   - label: "OpenAI Help Center: カスタムGPTの提供終了と移行のFAQ"
     url: "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
     accessedAt: "2026-12-22"
+  - label: "AI Toolbox: カスタムGPTの終了後の作り方（2026-12-14更新）"
+    url: "https://www.ai-toolbox.co/chatgpt-management-and-productivity/how-to-create-custom-gpts-walkthrough-2026"
+    accessedAt: "2026-12-23"
+  - label: "izzedo.chat: カスタムGPTが止まった日と、残るもの（2026-12-22更新）"
+    url: "https://www.izzedo.chat/blog/custom-gpts-retired"
+    accessedAt: "2026-12-23"
   - label: "OpenAI Help Center: Atlasの提供終了とChatGPTへの移行"
     url: "https://help-lb.openai.com/en/articles/20001371-evolving-atlas-into-chatgpt-for-browser-based-agentic-work"
     accessedAt: "2026-12-22"
@@ -162,7 +168,13 @@ ChatGPTは2022年11月30日にOpenAIが公開した対話型AIだ。OpenAIは201
 2026年のChatGPTは、製品の数を減らしながら役割を増やした。
 
 :::fact
-なくなったものから並べる。専用ブラウザの「ChatGPT Atlas」は、公開から1年たたない2026年8月9日に提供を終え、機能はデスクトップアプリとChromeの拡張機能に移った。利用者が自作するカスタムGPTは、公式のFAQによれば、Enterpriseの対象ワークスペースで12月11日に提供を終え、「プラグイン」に置き換わる。指示文は変換できるが、外部とつなぐActionsは作り直しになる。12月14日からは、会話の「Chat」と作業を任せる「Work」が1つの会話にまとまり始めた（Digital Boomによるリリースノートの要約）。
+なくなったものから並べる。専用ブラウザの「ChatGPT Atlas」は、公開から1年たたない2026年8月9日に提供を終え、機能はデスクトップアプリとChromeの拡張機能に移った。12月14日からは、会話の「Chat」と作業を任せる「Work」が1つの会話にまとまり始めた（Digital Boomによるリリースノートの要約）。
+:::
+
+:::fact
+利用者が自作するカスタムGPTも、2026年12月11日の午前10時（米国太平洋時間）に、個人を含む全プランで止まった。izzedo.chat（12月22日更新）によれば、サイドバーから消え、共有していたリンクは開けなくなる。有料プランに上げても戻らない。延期を認められた一部の法人だけが、2027年2月28日まで使える。
+
+カスタムGPTと交わした過去の会話は、履歴に残って読める。なくなった分は、指示文を貼って「プロジェクト」で作り直すのが簡単だ。AI Toolbox（12月14日更新）によれば、プロジェクトは無料プランでも使え、無料では1つのプロジェクトにファイルを5つまで置ける。Go以上なら「プラグイン」としても作れる。公式のFAQによれば、外部とつなぐActionsは引き継がれず、作り直しになる。
 :::
 
 :::fact

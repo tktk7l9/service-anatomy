@@ -11,6 +11,8 @@ lastVerified: "2026-12-22"
 expires:
   - date: "2027-01-31"
     claim: "Azureへ移していないMySQLのプライマリは51台中5台で、最後の1台は1月に移る見込み。1月の可用性レポートで完了を確かめる"
+  - date: "2027-02-28"
+    claim: "npmの、2要素認証を飛ばすトークンでの直接公開の終了（2027年2月28日を目標）。予定どおり終わったかを確かめる"
   - date: "2027-03-31"
     claim: "Gitの新しい保存方式は限られた相手への非公開プレビューで、広い提供は「来年の早い時期」。始まったかを確かめる"
 serviceUrl: "https://github.com"
@@ -116,6 +118,9 @@ sources:
   - label: "It's FOSS: GentooがCodebergでの受け付けを開始（2026-02-17、英語）"
     url: "https://itsfoss.com/news/gentoo-github-switch-begins/"
     accessedAt: "2026-12-23"
+  - label: "GitHub Changelog: npmで2要素認証を飛ばすトークンでの直接公開が終わる（2026-12-14）"
+    url: "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/"
+    accessedAt: "2026-12-23"
 incidents:
   - date: "2026-05-20"
     kind: "intrusion"
@@ -124,6 +129,14 @@ incidents:
     advice: "GitHub Enterprise Serverを自社で動かす会社は、更新の署名を確かめる鍵を入れ替える。"
     sourceUrls:
       - "https://bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident"
+upcoming:
+  - date: "2027-02-28"
+    kind: "ending"
+    title: "npmで2要素認証を飛ばす直接公開が終わる"
+    summary: "2要素認証を飛ばせるアクセストークンでは、npmのパッケージを直接公開できなくなる。直接公開の権限を持つ該当のトークンは、この日にまとめて失効する予定だ。"
+    advice: "自動で公開している人は、CIから公開する「Trusted publishing」か、保守者が1回ずつ承認する方式へ先に移しておく。"
+    sourceUrls:
+      - "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/"
 ---
 
 ソフトウェアを作る人にとって、GitHubは道具というより場所に近い。コードを置き、直したい箇所を示し、ほかの人に見てもらい、自動の検査に通して、世に出す。そのすべてが1つの住所で済む。だから、そこが止まると、世界のあちこちで同時に手が止まる。2026年のGitHubは、その重さを何度も示した。しかも、荷物を運び込む側の顔ぶれが、人だけではなくなった。この記事では、数字、停止、引っ越し、侵入、料金の順に、場所が作り直されていく様子を追う。
@@ -253,6 +266,10 @@ Linuxディストリビューションの「Gentoo」も2026年2月16日、Codeb
 
 :::fact
 BleepingComputerによれば、GitHubは2026年5月20日、社内のリポジトリが盗み出されたと公表した。社員のノートPCに、改ざんされた「Nx Console」というVS Codeの拡張機能が入り、GitHubのコマンドラインの道具が使う認証の鍵を奪われた。拡張機能の改ざんは、TanStackのnpmパッケージを狙った供給網への攻撃から連鎖したものだ。当初は約3,800とした数を、12月に約4,300へ改めた。攻撃者は、11の社内リポジトリで自動処理を動かし、秘密の値を抜き出していた。
+:::
+
+:::fact
+npmも、GitHubが運営している。供給網への攻撃の多くは、盗んだ鍵で偽の版を公開するところから始まる。GitHubは12月14日、2要素認証を飛ばせるアクセストークンでの直接の公開を、2027年2月28日を目標に終えると告知した。該当するトークンは、この日に自動で失効する。CIから鍵を置かずに公開する「Trusted publishing」、保守者が1回ずつ2要素認証で承認する方式、2要素認証を通した直接の公開は、引き続き使える。
 :::
 
 :::fact

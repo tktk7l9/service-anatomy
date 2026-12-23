@@ -184,10 +184,15 @@ sources:
   - label: "GitHub Changelog: Copilot code review: Max, Adaptive, security scans, and holiday discount (2026-12-15)"
     url: "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
     accessedAt: "2026-12-22"
+  - label: "GitHub Changelog: Copilot code review billing will default to the organization (2026-11-25)"
+    url: "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/"
+    accessedAt: "2026-12-23"
   - label: "The GitHub Blog: Investigating unauthorized access to GitHub's internal repositories (2026-05-20, updated 05-26)"
     url: "https://blog.github.com/security/investigating-unauthorized-access-to-githubs-internal-repositories/"
     accessedAt: "2026-12-22"
 expires:
+  - date: "2026-12-30"
+    claim: "The default billing target of code review is scheduled to switch to the organization on December 30. Rewrite once it has changed"
   - date: "2026-12-31"
     claim: "The 30% model-cost discount on Copilot Fusion for paid plans (extended from November 30 to December 31, checked 2026-12-15). Check what applies after it ends"
   - date: "2027-01-13"
@@ -209,6 +214,13 @@ aiTraining:
     - "https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies"
     - "https://github.com/orgs/community/discussions/188488"
 upcoming:
+  - date: "2026-12-30"
+    kind: "price"
+    title: "Code review is billed to the organization"
+    summary: "In Business and Enterprise organizations that have not chosen a billing target, code reviews by members with a paid seat are billed to the organization instead of the member's own allowance."
+    advice: "To keep the current behavior, select and save \"Member\" in the Copilot policy settings before that day."
+    sourceUrls:
+      - "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/"
   - date: "2027-01-14"
     kind: "terms"
     title: "Code review defaults to Adaptive"
@@ -340,6 +352,8 @@ The official announcements show this sequence.
 | June 17, 2026 | Sign-ups reopen | Student, Pro, Pro+ and Max reopened gradually over a couple of weeks |
 
 In its April 20 post GitHub said that "agentic workflows have fundamentally changed Copilot's compute demands" and that "it's now common for a handful of requests to incur costs that exceed the plan price." The April 27 post said that "a quick chat question and a multi-hour autonomous coding session can cost the user the same amount" and called the premium request model no longer sustainable. Since June, input, output and cached tokens are charged at each model's published API rates, and the fallback to cheaper models has been removed. Copilot code review also consumes Actions minutes.
+
+Who pays for code review changes on December 30, 2026. According to GitHub's November 25 notice, in Business and Enterprise organizations that have not chosen a billing target, reviews by members with a paid seat will be billed to the organization that owns the repository instead of the member's own allowance. Organizations that want to keep things as they are have to select "Member" in the policy settings before that day.
 :::
 
 :::fact

@@ -11,6 +11,8 @@ lastVerified: "2026-12-22"
 expires:
   - date: "2027-01-31"
     claim: "5 of the 51 MySQL primaries are not yet in Azure, the last expected in January; check the January availability report for completion"
+  - date: "2027-02-28"
+    claim: "The end of direct npm publishing with bypass-2FA tokens (targeted for February 28, 2027); check whether it happened as planned"
   - date: "2027-03-31"
     claim: "The new Git storage is in a limited private preview with a broader rollout \"early next year\"; check whether it has started"
 serviceUrl: "https://github.com"
@@ -116,6 +118,9 @@ sources:
   - label: "It's FOSS: Gentoo takes the first step away from GitHub (2026-02-17)"
     url: "https://itsfoss.com/news/gentoo-github-switch-begins/"
     accessedAt: "2026-12-23"
+  - label: "GitHub Changelog: npm is ending direct publishing with bypass-2FA tokens (2026-12-14)"
+    url: "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/"
+    accessedAt: "2026-12-23"
 incidents:
   - date: "2026-05-20"
     kind: "intrusion"
@@ -124,6 +129,14 @@ incidents:
     advice: "Companies running GitHub Enterprise Server themselves should replace the key that verifies updates."
     sourceUrls:
       - "https://bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident"
+upcoming:
+  - date: "2027-02-28"
+    kind: "ending"
+    title: "npm ends direct publishing without 2FA"
+    summary: "Access tokens that bypass two-factor authentication can no longer publish npm packages directly. Tokens of that kind with direct-publishing access are due to expire together on this day."
+    advice: "If you publish automatically, move first to trusted publishing from CI or to staged publishing, where a maintainer approves each release."
+    sourceUrls:
+      - "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/"
 ---
 
 For people who make software, GitHub is closer to a place than a tool. You keep the code there, point at the lines that need changing, have others look, run the automated checks and ship. All of it happens at one address, so when that address goes quiet, work stops in many places at once. GitHub showed how much weight it carries several times in 2026. And the ones bringing in the load were no longer only people. This article follows the rebuilding in order: the numbers, the outages, the move, the break-in and the prices.
@@ -253,6 +266,10 @@ Publishing each month's incidents with causes and counts helps the people who de
 
 :::fact
 According to BleepingComputer, GitHub disclosed on May 20, 2026 that internal repositories had been stolen. A tampered version of the VS Code extension Nx Console had reached an employee's laptop and taken the credential used by GitHub's command-line tool. The extension itself had been compromised as a consequence of the supply-chain attack on TanStack's npm packages. The count, first given as about 3,800, was revised in December to about 4,300. The attackers also ran workflows in 11 internal repositories to pull out secrets.
+:::
+
+:::fact
+GitHub also runs npm. Many supply-chain attacks begin with a stolen key being used to publish a fake version. On December 14 GitHub said it aims to end direct publishing with access tokens that bypass two-factor authentication on February 28, 2027, when the tokens concerned will expire automatically. Trusted publishing, which releases from CI without a stored key, staged publishing, where a maintainer approves each release with 2FA, and direct publishing with 2FA all remain available.
 :::
 
 :::fact
