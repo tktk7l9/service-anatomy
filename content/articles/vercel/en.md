@@ -2,11 +2,11 @@
 service: "Vercel"
 title: "Give the Framework Away, Sell the Land It Runs Best On — Dissecting Vercel, Which Used to Host This Very Site"
 description: "Vercel distributes Next.js as free open source and sells its optimal hosting. A dissection of the funnel behind a framework that topped 500 million downloads in twelve months, Fluid compute's bid to move past serverless, and the $9.3B pivot to an AI cloud — from official blogs and docs. Full disclosure: this site was served from Vercel until September 12, 2026 (it now runs on Cloudflare Workers)."
-lead: "Until September 12, 2026, the pages of this site were delivered from Vercel's servers — this site is written in Next.js and was deployed on Vercel (it is still Next.js, now served from Cloudflare Workers). Give the framework away for free, sell the place where it runs best: we dissect a business model we were inside of as a customer, one step removed."
+lead: "Until September 12, 2026, the pages of this site were delivered from Vercel's servers — this site is written in Next.js and was deployed on Vercel (it later moved to Cloudflare Workers, and on December 23, 2026 it was rewritten from Next.js to Astro). Give the framework away for free, sell the place where it runs best: we dissect a business model we were inside of as a customer, one step removed."
 category: dev-tool
 tags: [hosting, nextjs, serverless, rust, ai]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://vercel.com/"
 vendor: "Vercel Inc."
@@ -80,6 +80,12 @@ sources:
   - label: "Vercel changelog: Updates to Terms of Service (AI training, 2026-03-17)"
     url: "https://vercel.com/changelog/updates-to-terms-of-service-march-2026"
     accessedAt: "2026-12-22"
+  - label: "Vercel: Pricing"
+    url: "https://vercel.com/pricing"
+    accessedAt: "2026-12-22"
+  - label: "Vercel documentation: Flat Rate CDN (updated 2026-12-16)"
+    url: "https://vercel.com/docs/pricing/flat-rate-cdn"
+    accessedAt: "2026-12-22"
 aiTraining:
   plans:
     - name: "Hobby, Pro trials"
@@ -95,7 +101,7 @@ aiTraining:
 
 ## Service overview
 
-Vercel is a hosting platform for web applications. It sells an experience where a git push covers build, deploy, and global delivery — and as the entrance to that experience, it develops and gives away [Next.js](https://nextjs.org/), the de facto React framework, as free open source. This site itself is written in Next.js and was served from Vercel until September 12, 2026 (it now runs on Cloudflare Workers) — this article is an attempt to dissect the ground under our own feet.
+Vercel is a hosting platform for web applications. It sells an experience where a git push covers build, deploy, and global delivery — and as the entrance to that experience, it develops and gives away [Next.js](https://nextjs.org/), the de facto React framework, as free open source. This site itself was written in Next.js and served from Vercel until September 12, 2026 (it is now written in Astro and runs on Cloudflare Workers) — this article is an attempt to dissect the ground under our own feet.
 
 :::fact
 Per the official Series F announcement (September 30, 2025), Vercel raised $300 million co-led by Accel and GIC at a $9.3 billion valuation, alongside a roughly $300 million tender offer for employees and early investors. Next.js downloads exceeded 500 million in the past twelve months — described as more than from 2016 through 2024 combined. Weekly downloads of the AI SDK grew from 446,000 to 3.2 million in a year, and the post notes that the frontends of Grok, Claude, and Cursor run on Next.js.
@@ -151,6 +157,16 @@ In December 2026, the preview mechanism itself was used as a way in. According t
 Vercel's revenue is hosting subscriptions plus usage-based billing, climbing from the free Hobby tier through Pro to enterprise contracts.
 
 :::fact
+According to the official pricing page and documentation (checked on December 22, 2026), Hobby is free and covers 100 GB of delivery, 1 million requests and 4 hours of function CPU time a month, for one person and non-commercial use only. Pro costs $20 a month and includes one developer and $20 of usage; each additional developer is another $20 a month, and people who only view are free. Delivery comes in flat steps called "Flat Rate CDN": Pro includes 1 million requests and 1 TB a month, and the next steps are $20 a month for 10 million requests and 50 TB, $100 for 50 million requests, and $300 for 150 million requests. A month with a sudden spike does not change that month's bill; going over moves the team up a step from the next month.
+:::
+
+:::guess
+A bill that jumps with traffic was presumably a worry for people using Vercel. The flat steps take part of that worry out of the pricing itself. Functions and AI are still billed by use, though, so bills have not become fully predictable.
+:::
+
+Our [comparison with Netlify](/en/compare/netlify-vs-vercel) estimates both companies' prices at four sizes.
+
+:::fact
 The Series F post names the uses of the new capital: scaling v0 (UI generation from natural language), the AI Gateway, the AI SDK, and AI Sandbox — an official repositioning from "the company for web pages" to "the platform for AI applications," with the AI SDK's 3.2 million weekly downloads and Next.js's 500 million annual downloads presented as its footing. In Japan, the official blog announced on November 23, 2026 that Kazunari Hanao had joined as Country Manager.
 :::
 
@@ -162,4 +178,4 @@ Vercel has also begun selling AI usage as a monthly fee. According to AICoder (D
 Next.js, the free OSS, functions as a device that drives the acquisition cost of the paid product toward zero. A developer learning the framework naturally picks Vercel for their first deploy, and prospects flow in worldwide without a sales motion. The same structure permanently carries a tension — steward of the OSS versus seller of its hosting — and whether Next.js runs truly equally outside Vercel will remain a point the community keeps watching. The $9.3 billion valuation is aggressive against estimated revenue, and looks like a price paid in advance for the AI-cloud transition — for whether v0 and the AI SDK can become the second Next.js.
 :::
 
-A framework given away for free was downloaded five hundred million times in twelve months, and its makers' cloud is where it lands. This site is one of those five hundred million, and until September 12, 2026 this article was served from inside the structure it describes. It is still Next.js, now moved to Cloudflare Workers. The completed form of the OSS-as-funnel strategy, and the conflict-of-interest homework that comes with it — Vercel's dissection is a textbook of the modern developer business.
+A framework given away for free was downloaded five hundred million times in twelve months, and its makers' cloud is where it lands. This site is one of those five hundred million, and until September 12, 2026 this article was served from inside the structure it describes. It then moved to Cloudflare Workers while still on Next.js, and on December 23 it swapped the framework for Astro as well: first it left the place, then the framework. The completed form of the OSS-as-funnel strategy, and the conflict-of-interest homework that comes with it — Vercel's dissection is a textbook of the modern developer business.

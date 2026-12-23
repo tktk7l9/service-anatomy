@@ -6,11 +6,13 @@ lead: "When people discuss how safe LINE is, the attention always goes to the co
 category: consumer-app
 tags: [messaging, encryption, privacy, mobile-app, advertising, subscription, kafka, ai-agent]
 publishedAt: "2026-12-22"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 expires:
   - date: "2027-02-28"
     claim: "LY Corporation's results and LYP Premium member counts are from the second quarter of fiscal 2026 (announced November 5); replace with the third quarter"
+  - date: "2027-02-28"
+    claim: "Premium Block and the list of users who added you are free to try in LINE Labs. Rewrite once they launch officially (this winter or later, as an LYP Premium perk)"
   - date: "2027-03-31"
     claim: "For the data sent out by nine apps, disclosed December 4, neither the number of people affected nor any government response has been given yet"
 serviceUrl: "https://line.me/"
@@ -121,6 +123,12 @@ sources:
   - label: "Ministry's working group on user information: LY Corporation's fiscal 2026 hearing sheet (PDF, in Japanese)"
     url: "https://www.soumu.go.jp/main_content/001087571.pdf"
     accessedAt: "2026-12-22"
+  - label: "LY Corporation press release: Premium Block and the list of users who added you, offered in LINE Labs (Japanese, 2026-12-01)"
+    url: "https://www.lycorp.co.jp/ja/news/release/020970/"
+    accessedAt: "2026-12-23"
+  - label: "Impress Watch: LINE's Premium Block to become an LYP Premium perk at its official launch this winter or later (Japanese, 2026-12-01)"
+    url: "https://www.watch.impress.co.jp/docs/news/2160752.html"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "History of chats with friends"
@@ -167,7 +175,12 @@ A lot can be done for free. But over the past year or so, what you can do after 
 - **Less time to unsend**. Since November 7, 2025, free users can unsend a message only within one hour of sending it. Paying members have up to seven days.
 - **Rewriting became paid**. Editing a sent message was free while it was in the trial area "LINE Labs", but became an LYP Premium perk on October 20, 2026. Messages can be edited within 15 minutes of sending.
 - **Scheduling became paid too**. Message scheduling took the same road and became a perk on December 9.
+- **Blocking gets a paid tier**. On December 1, 2026, LY Corporation announced "Premium Block". Unlike an ordinary block, it removes your name and icon from the other person's friend list. Along with a list of the people who have added you as a friend, it became free to try in LINE Labs from December 2, and it becomes an LYP Premium perk once it launches officially.
 - **Only the higher plans qualify**. The Light plan at ¥290 a month includes neither editing nor scheduling.
+
+:::fact
+According to the announcement and Impress Watch (December 1, 2026), Premium Block does not remove past chats or history from the other person's side. If they use an old version of LINE (before 26.6.0 on phones or 26.2.0 on PCs), your name may still be shown. The official launch is planned for "this winter or later", for plans such as Standard at ¥508 a month. After you cancel, it turns into an ordinary block 30 days later.
+:::
 
 :::fact
 According to gori.me (October 7, 2026) and Keitai Watch (December 10), editing and scheduling work on the "Standard" plan and the "with Netflix" plan. Standard costs ¥508 a month when you sign up on the web and ¥650 in the app; "with Netflix" starts at ¥890. If the scheduled time comes without a subscription, the message stays on the screen but is not sent.

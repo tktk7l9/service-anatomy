@@ -5,7 +5,7 @@ lead: "この記事は2026年9月12日までVercelから配信され、いまは
 slugA: "vercel"
 slugB: "cloudflare"
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 sources:
   - label: "Vercel公式ブログ: Towards the AI Cloud — Series F（評価額93億ドル・2025-09-30）"
@@ -56,7 +56,7 @@ Vercelの技術選定は、[Canvaの解剖記事](/ja/articles/canva)で見た�
 機械比較したtechStackの重なりは実装言語のRustだけだが、当サイトというたった1つのプロダクトの中では、両社は無関係ではない。
 
 :::fact
-当サイトは公開時からVercelにデプロイされていたが、2026年9月12日にCloudflare Workersへ移り、2026年9月23日からは独自ドメイン serviceanatomy.com で配信している。Next.jsはそのまま使い、OpenNextでビルドしてWorkersで動かしている。同時に、これまでの解剖記事137本のうち60本のtechStackにCloudflareが登場し（2026年12月21日時点・Cloudflare自身の記事を含む）、[Notion vs Obsidianの比較解剖](/ja/compare/notion-vs-obsidian)では両社で唯一重なる技術としてCloudflareが挙げられている。
+当サイトは公開時からVercelにデプロイされていたが、2026年9月12日にCloudflare Workersへ移り、2026年9月23日からは独自ドメイン serviceanatomy.com で配信している。移ったあとも2026年12月23日まではNext.jsのままで、OpenNextでビルドしてWorkersで動かしていた。いまはAstroで全ページを静的なファイルにし、Workersから配信している。同時に、これまでの解剖記事137本のうち60本のtechStackにCloudflareが登場し（2026年12月21日時点・Cloudflare自身の記事を含む）、[Notion vs Obsidianの比較解剖](/ja/compare/notion-vs-obsidian)では両社で唯一重なる技術としてCloudflareが挙げられている。
 :::
 
 :::guess

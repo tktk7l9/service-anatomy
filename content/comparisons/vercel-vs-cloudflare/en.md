@@ -5,7 +5,7 @@ lead: "This article was served from Vercel until September 12, 2026, and is now 
 slugA: "vercel"
 slugB: "cloudflare"
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 sources:
   - label: "Vercel official blog: Towards the AI Cloud — Series F ($9.3B valuation, 2025-09-30)"
@@ -56,7 +56,7 @@ Correction (September 28, 2026). The first version said the two companies shared
 The mechanical techStack comparison returns only Rust, an implementation language, as shared, but inside this single product — this site — the two companies aren't unrelated at all.
 
 :::fact
-This site was deployed to Vercel from launch, moved to Cloudflare Workers on September 12, 2026, and has been served from its own domain, serviceanatomy.com, since September 23, 2026. It still uses Next.js, built with OpenNext and run on Workers. At the same time, Cloudflare shows up in the techStack of 60 of the 137 dissections published so far (as of December 21, 2026, Cloudflare's own article included), and the [Notion vs Obsidian comparison](/en/compare/notion-vs-obsidian) named Cloudflare as the single technology shared between those two services.
+This site was deployed to Vercel from launch, moved to Cloudflare Workers on September 12, 2026, and has been served from its own domain, serviceanatomy.com, since September 23, 2026. It stayed on Next.js after the move, built with OpenNext and run on Workers, until December 23, 2026. Now Astro turns every page into static files, and Workers serves them. At the same time, Cloudflare shows up in the techStack of 60 of the 137 dissections published so far (as of December 21, 2026, Cloudflare's own article included), and the [Notion vs Obsidian comparison](/en/compare/notion-vs-obsidian) named Cloudflare as the single technology shared between those two services.
 :::
 
 :::guess
