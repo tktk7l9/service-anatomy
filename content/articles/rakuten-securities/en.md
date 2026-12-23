@@ -236,7 +236,7 @@ incidents:
       - "https://www.rakuten-sec.co.jp/web/info/info20261211-05.html"
   - date: "2026-12-10"
     kind: "leaked"
-    via: "KARTE, a customer engagement tool by Plaid"
+    via: "KARTE, a customer engagement tool by PLAID (Japan)"
     summary: "Up to about 64,000 hashed branch and customer codes and up to about 1.568 million records of age group, sex, birth month and so on leaked. The company says no contact details or data that identifies a person were included."
     sourceUrls:
       - "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html"
@@ -354,7 +354,7 @@ According to the fourth report on December 11, about 2.71 million customers whos
 :::
 
 :::fact
-Incidents through outside contractors continued in the same period. On November 5 the company announced that the email delivery contractor of Minkabu The Infonoid, which provides its "economic indicator alert emails," had been accessed without authorization and that 2,109 subscribers' email addresses may have leaked (the service was stopped on October 28). On December 10 it announced that Plaid's KARTE, used for on-site messaging and campaigns, had been accessed without authorization and that up to about 64,000 hashed branch and customer codes and up to about 1.568 million records of age bracket, age, gender, birth year and month and similar data had leaked. It says no contact details or information identifying individuals were included. For the NTT Data contractor matter announced on October 31, the notice page showed no update when checked on December 15, 2026.
+Incidents through outside contractors continued in the same period. On November 5 the company announced that the email delivery contractor of Minkabu The Infonoid, which provides its "economic indicator alert emails," had been accessed without authorization and that 2,109 subscribers' email addresses may have leaked (the service was stopped on October 28). On December 10 it announced that PLAID's [KARTE](/en/articles/karte), used for on-site messaging and campaigns, had been accessed without authorization and that up to about 64,000 hashed branch and customer codes and up to about 1.568 million records of age bracket, age, gender, birth year and month and similar data had leaked. It says no contact details or information identifying individuals were included. For the NTT Data contractor matter announced on October 31, the notice page showed no update when checked on December 15, 2026.
 :::
 
 :::guess

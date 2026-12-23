@@ -6,7 +6,7 @@ lead: "RENOSY lets salaried workers invest in real estate — buying a used stud
 category: consumer-app
 tags: [real-estate, marketplace, fintech, ruby-on-rails, snowflake]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.renosy.com/"
 # Affiliate link placeholder: the owner must join a RENOSY affiliate program via an ASP
@@ -124,6 +124,17 @@ sources:
   - label: "logmi Finance: GA technologies posts record ¥10 billion business profit; Mid-term Performance Vision 2029 drives transformation with AI (2026-12-14, Japanese)"
     url: "https://finance.logmi.jp/articles/386490"
     accessedAt: "2026-12-21"
+  - label: "GA technologies: leak through the intrusion at KARTE (2026-11-20, in Japanese)"
+    url: "https://www.ga-tech.co.jp/en/news/qehozmfnf4ycy8ti/"
+    accessedAt: "2026-12-23"
+incidents:
+  - date: "2026-11-20"
+    kind: "leaked"
+    via: "KARTE, a customer engagement tool by PLAID (Japan)"
+    summary: "Email addresses, dates of birth, ages, genders, prefectures and ID numbers of some RENOSY members leaked. The notice gives no number of people. The company says names, card numbers and account numbers were never passed on and no leak of them has been found."
+    advice: "The company says it will notify affected members individually, by email or other means, as soon as it is ready. Watch for suspicious messages claiming to be from the company or PLAID."
+    sourceUrls:
+      - "https://www.ga-tech.co.jp/en/news/qehozmfnf4ycy8ti/"
 ---
 
 A property company usually describes itself by its sales. GA technologies, which runs RENOSY, booked ¥306.46 billion in revenue in the fiscal year ended October 2026. Yet what it puts at the top of its earnings materials is "net revenue," less than a fifth of that figure. And it explains its business as a "marketplace," placing itself next to Amazon. Why does a company that buys properties and sells them to investors describe itself by gross profit and turnover days instead of sales?
@@ -173,6 +184,14 @@ According to official news (2026-03-31), RENOSY speeds up purchasing with techno
 :::guess
 In our own observation, www.renosy.com is served by nginx behind CloudFront, and its response headers and HTML carry traces that match Ruby on Rails defaults. The company's developer blog has posts on upgrading to Rails 8.0 and moving to RSpec, and it sponsors RubyKaigi and Kaigi on Rails, so the core of RENOSY's web application appears to be built on Rails. We could not, however, find a primary source that states RENOSY's architecture officially. The center of gravity of its technology seems to be data rather than screens. Reading purchase offers, predicting rent, and collecting even consultation records in one DWH is presumably an investment lined up with the "turn inventory quickly" business described below.
 :::
+
+Members' data has also leaked through an outside tool used behind the site.
+
+:::fact
+On November 20, 2026, GA technologies announced that through the intrusion at [KARTE](/en/articles/karte), a customer engagement tool, email addresses, dates of birth, ages, genders, prefectures and ID numbers of some RENOSY members leaked. It did not say how many people. It says names, card numbers and account numbers were never passed on, and no leak of them has been found (GA technologies).
+:::
+
+If a call or email posing as a property salesperson knows your age and prefecture, that is no reason to trust it.
 
 ## Business model
 

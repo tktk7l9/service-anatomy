@@ -6,7 +6,7 @@ lead: "RENOSYは、会社員が中古のワンルームマンションなどを�
 category: consumer-app
 tags: [real-estate, marketplace, fintech, ruby-on-rails, snowflake]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.renosy.com/"
 # Affiliate link placeholder: the owner must join a RENOSY affiliate program via an ASP
@@ -124,6 +124,17 @@ sources:
   - label: "ログミーファイナンス: GA technologies、事業利益は100億円と過去最高 「中期業績ビジョン2029」はAIで事業変革を推進（2026-12-14）"
     url: "https://finance.logmi.jp/articles/386490"
     accessedAt: "2026-12-21"
+  - label: "GA technologies: KARTEへの不正アクセスに伴う情報の流出（2026-11-20）"
+    url: "https://www.ga-tech.co.jp/en/news/qehozmfnf4ycy8ti/"
+    accessedAt: "2026-12-23"
+incidents:
+  - date: "2026-11-20"
+    kind: "leaked"
+    via: "KARTE（プレイドの接客ツール）"
+    summary: "RENOSYの会員の一部のメールアドレス、生年月日、年齢、性別、住んでいる都道府県、識別番号が漏えいした。人数は発表にない。氏名、カード番号、口座番号は渡しておらず、漏えいも確認されていないとしている。"
+    advice: "対象の人には、準備ができしだいメールなどで個別に知らせるとしている。会社やプレイドを名乗る怪しい連絡に注意する。"
+    sourceUrls:
+      - "https://www.ga-tech.co.jp/en/news/qehozmfnf4ycy8ti/"
 ---
 
 不動産の会社は、ふつう「売上」で自分を語る。RENOSYを運営するGA technologiesの売上収益は、2026年10月期に3,064.6億円ある。ところが会社が決算資料の先頭に置くのは、その2割にも満たない「ネット売上収益」だ。そして自社の事業を、Amazonと並べて「マーケットプレイス」と説明する。物件を仕入れて投資家に売る会社が、なぜ売上ではなく粗利と回転日数で自分を語るのか。
@@ -173,6 +184,14 @@ GA technologiesの公式ニュース（2026-09-02）によれば、同社のData
 :::guess
 当サイトの実観測では、www.renosy.com はCloudFrontの背後でnginxが応答し、レスポンスヘッダとHTMLにRuby on Railsの既定の挙動と一致する痕跡がある。同社の開発者ブログにはRails 8.0への更新やRSpecへの移行の記事が並び、RubyKaigiやKaigi on Railsに協賛していることから、RENOSYのWebアプリケーションの中核はRailsで作られているとみられる。ただし公式にRENOSYの構成を明言した一次資料は見つけられなかった。技術の重心は、画面よりもデータの側にあるようにみえる。仕入情報を読み取り、家賃を予測し、面談の記録まで一つのDWHに集めるという投資の並びは、後述する「在庫を短く回す」ビジネスの要求に沿ったものと推測される。
 :::
+
+サイトの裏で使っていた外部の道具から、会員の情報が漏れたこともある。
+
+:::fact
+2026年11月20日、GA technologiesは、接客ツール[KARTE](/ja/articles/karte)への不正アクセスで、RENOSYの会員の一部のメールアドレス、生年月日、年齢、性別、住んでいる都道府県、識別番号が流出したと発表した。人数は示していない。氏名、カード番号、口座番号は渡しておらず、流出も確認されていないとしている（GA technologies）。
+:::
+
+不動産の営業を装った電話やメールに、年齢や住んでいる県を言い当てられても、信用する理由にはならない。
 
 ## ビジネスモデル
 

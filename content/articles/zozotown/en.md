@@ -2,7 +2,7 @@
 service: "ZOZOTOWN"
 title: "¥660 on top of a ¥3,000 shirt: buying wisely on ZOZOTOWN, and what to do about its two data leaks"
 description: "ZOZOTOWN is the Japanese fashion mall where 13.55 million people buy each year. We look at why flat ¥330 shipping and the pay-later fee make cheap clothes expensive, the 60 minutes to cancel and 7 days to return, what leaked in the two incidents disclosed in November 2026 and what to do, and how selling clothes on behalf of brands makes money (as of December 23, 2026)."
-lead: "Shipping and the pay-later fee are ¥330 each, however little you buy. One ¥3,000 garment on \"tsuke-barai\" ends up costing over 20% more. In November 2026 two data leaks were disclosed in a row, the first covering about 15.18 million people, including former members. Here is what to know first, so that you get only the good part: clothes that fit."
+lead: "Shipping and the pay-later fee are ¥330 each, however little you buy. One ¥3,000 garment on \"tsuke-barai\" ends up costing over 20% more. In November 2026 two data leaks were disclosed in a row, the first covering about 15.24 million people, including former members. Here is what to know first, so that you get only the good part: clothes that fit."
 category: consumer-app
 tags: [e-commerce, marketplace, payments, aws, advertising]
 publishedAt: "2026-12-23"
@@ -65,6 +65,9 @@ sources:
   - label: "ZOZO: leak through the intrusion at KARTE (2026-11-20, in Japanese)"
     url: "https://corp.zozo.com/information/20261120-482917/"
     accessedAt: "2026-12-23"
+  - label: "aevus: 212 companies and organisations that disclosed leaks through KARTE (as of 2026-12-11, in Japanese)"
+    url: "https://aevus.jp/blog/karte-plaid-unauthorized-access-affected-companies-2026.html"
+    accessedAt: "2026-12-23"
   - label: "ZOZO: intrusion and possible leak (2026-11-27, in Japanese)"
     url: "https://corp.zozo.com/information/20261127-029115/"
     accessedAt: "2026-12-23"
@@ -126,11 +129,12 @@ aiTraining:
 incidents:
   - date: "2026-11-20"
     kind: "leaked"
-    via: "KARTE, a customer engagement tool by Plaid"
-    summary: "Member IDs, ages, genders and postal codes of about 15.18 million people leaked, including former members. For about 47,000 of them the login name, email address and phone number leaked too. ZOZO says passwords were not included and no leak of card details has been confirmed."
+    via: "KARTE, a customer engagement tool by PLAID (Japan)"
+    summary: "Member IDs, ages, genders and postal codes of about 15.18 million people (about 15.24 million in the follow-up of December 9) leaked, including former members. For about 47,000 of them the login name, email address and phone number leaked too. ZOZO says passwords were not included and no leak of card details has been confirmed."
     advice: "Watch for fake emails aimed at users of this service. Do not open links; go to the official app or site yourself."
     sourceUrls:
       - "https://corp.zozo.com/information/20261120-482917/"
+      - "https://aevus.jp/blog/karte-plaid-unauthorized-access-affected-companies-2026.html"
   - date: "2026-11-27"
     kind: "possible"
     summary: "Someone broke into the development environment of ZOZO. Orders, points, postal codes, shoe sizes and other data of up to about 5.94 million people may have leaked, without names or contact details, as well as images attached to gift cards for up to about 456,000 people. A leak from the live database was confirmed for one person."
@@ -220,7 +224,7 @@ Your build and weight are also things you may not want others to know. Telling t
 The two incidents have different causes and different contents. ZOZO says neither includes passwords or credit card details.
 
 :::fact
-**Disclosed on November 20: through KARTE, an outside tool.** KARTE, made by Plaid, shows each visitor messages chosen for them. It was broken into on November 13. For ZOZOTOWN, member IDs, ages, genders and postal codes of about 15.18 million people leaked, including people who had closed their accounts. For about 47,000 of them the login name, email address and phone number leaked too. At WEAR, an app for posting outfits, it was the member IDs, ages and genders of about 13.93 million people, and among brand staff the member IDs, company names and names of about 24,000 (ZOZO's notice).
+**Disclosed on November 20: through KARTE, an outside tool.** [KARTE](/en/articles/karte), made by PLAID, shows each visitor messages chosen for them. It was broken into on November 13. For ZOZOTOWN, member IDs, ages, genders and postal codes of about 15.18 million people leaked, including people who had closed their accounts. A follow-up on December 9 raised the number to about 15.24 million (list by aevus). For about 47,000 of them the login name, email address and phone number leaked too. At WEAR, an app for posting outfits, it was the member IDs, ages and genders of about 13.93 million people, and among brand staff the member IDs, company names and names of about 24,000 (ZOZO's notice).
 :::
 
 :::fact
