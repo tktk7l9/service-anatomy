@@ -8,6 +8,9 @@ tags: [ai-assistant, llm, multimodal, tpu, google]
 publishedAt: "2026-07-23"
 updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
+expires:
+  - date: "2026-12-31"
+    claim: "API prices for Gemini 3.8 Flash and 3.6 Flash are due to double on January 1, 2027. Check that they did, then change the wording to the past tense"
 serviceUrl: "https://gemini.google.com/"
 vendor: "Google LLC"
 origin: "US"
@@ -15,7 +18,7 @@ heroTheme: "gemini"
 scores: { product: 4.5, ux: 3.5, tech: 4.5, business: 4.0 }
 techStack:
   - layer: "Foundation models"
-    name: "Gemini (model family: Gemini 4 Carbon / Argon / Neon / Hydrogen, etc.)"
+    name: "Gemini (model family: Gemini 4 Carbon / Neon / Hydrogen, etc.)"
     confidence: confirmed
     evidence: "Verified on the official Google DeepMind model page that multiple purpose-specific models are listed, including the Gemini 4 generation's Carbon, Neon and Hydrogen, December's Helium, and the multimodal Omni (2026-12-21; on 2026-09-28 it listed 3.8 Flash, 3.1 Pro, 3.1 Deep Think and more)"
     evidenceUrl: "https://deepmind.google/models/gemini/"
@@ -104,6 +107,12 @@ sources:
   - label: "Triple Frontiers: Google search antitrust case, remedies and appeals (accessed 2026-12-22)"
     url: "https://www.triplefrontiers.com/technology/google-search-antitrust-remedies/"
     accessedAt: "2026-12-22"
+  - label: "TechRepublic: Gemini 4 Carbon and Argon API prices (December 2026)"
+    url: "https://www.techrepublic.com/article/news-gemini-4-carbon-argon-api-prices/"
+    accessedAt: "2026-12-23"
+  - label: "The Next Web: Gemini API prices double, with Flash to follow in January 2027 (December 2026)"
+    url: "https://thenextweb.com/news/gemini-api-prices-double-carbon-argon-flash"
+    accessedAt: "2026-12-23"
   - label: "9to5Google: New Gemini setting lets you keep chat history but turn off AI training (2026-11-24)"
     url: "https://9to5google.com/2026/11/24/gemini-history-ai-training/"
     accessedAt: "2026-12-22"
@@ -141,7 +150,7 @@ According to Alphabet, monthly users of the Gemini app grew from 650 million in 
 :::
 
 :::fact
-In autumn 2026 the models moved to the Gemini 4 generation, and the names changed from numbers plus "Pro" and "Flash" to chemical elements. Per Google's official blog (Japan edition), Gemini 4 Carbon, available from November 11, 2026, is its "most powerful model," while Gemini 4 Argon remains the best fit for most software engineering and knowledge work. Gemini 4 Neon, announced on November 18, sits between Carbon, for the hardest long-running tasks, and Hydrogen, for fast everyday execution. As of December 21, 2026, the official Google DeepMind model page lists these along with December's Gemini Helium and the multimodal-focused Gemini Omni, among others.
+In autumn 2026 the models moved to the Gemini 4 generation, and the names changed from numbers plus "Pro" and "Flash" to chemical elements. Per Google's official blog (Japan edition), Gemini 4 Carbon, available from November 11, 2026, is its "most powerful model," while Gemini 4 Argon was recommended at that point for most software engineering and knowledge work. Argon can no longer be called since December 15; requests that name it are answered by Carbon. Gemini 4 Neon, announced on November 18, sits between Carbon, for the hardest long-running tasks, and Hydrogen, for fast everyday execution. As of December 21, 2026, the official Google DeepMind model page lists these along with December's Gemini Helium and the multimodal-focused Gemini Omni, among others.
 :::
 
 :::fact
@@ -214,6 +223,10 @@ For individuals there are the Google AI Plus, Pro, and Ultra plans, bundled with
 
 :::fact
 Supplying models to other companies has become a bigger channel too. In a joint statement on January 12, 2026, Google and Apple announced a multi-year collaboration under which the next generation of Apple Foundation Models is based on Gemini models and Google's cloud technology. Apple launched Siri AI on September 14 as a beta in English, saying its models were "custom-built in collaboration with Google and its Gemini models" and run on the device and on Apple's servers (Private Cloud Compute). Neither company has disclosed the amount. Other channels include API access for businesses, embedding into every Google Workspace product, and placement on Android devices.
+:::
+
+:::fact
+For developers, the API price of the main models doubled on December 1, 2026. According to TechRepublic, Gemini 4 Carbon went from $2 to $4 per million input tokens and from $10 to $20 per million output tokens. Google says a half-price launch discount, announced in advance, had come to an end. Since December 15, calls to Argon have been routed to Carbon and billed at Carbon's rate. On January 1, 2027 the lighter Gemini 3.8 Flash and 3.6 Flash are due to go up as well, from $0.75 to $1.50 for input and from $3.75 to $7.50 for output.
 :::
 
 :::fact
