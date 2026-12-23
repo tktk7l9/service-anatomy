@@ -230,4 +230,4 @@ U-NEXT is not an expensive streaming plan. It is a streaming plan with a ¥1,200
 
 For someone who buys new films or manga each month, it is good value. For someone who wants only what is included, it is expensive. If you are unsure, add up what you spent last month on books and film rentals. Whether it reaches ¥1,200 is roughly where the line falls.
 
-If you do join, do it on the web rather than in the app, and early in the month. If all you want is commercial TV programs that have just aired, the free [TVer](/en/articles/tver) is often enough.
+If you do join, do it on the web rather than in the app, and early in the month. If all you want is commercial TV programs that have just aired, the free [TVer](/en/articles/tver) is often enough. [Netflix vs U-NEXT](/en/compare/netflix-vs-unext) sets out how the two differ in what you pay and how you leave.

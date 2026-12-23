@@ -8,6 +8,9 @@ tags: [streaming, video, aws, cdn, microservices]
 publishedAt: "2026-07-21"
 updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
+expires:
+  - date: "2027-01-31"
+    claim: "Check whether LYP Premium with Netflix still starts at ¥890 a month, and whether ¥990, ¥1,790, ¥2,590 and ¥590 for an extra member still hold"
 serviceUrl: "https://www.netflix.com/"
 vendor: "Netflix, Inc."
 origin: "US"
@@ -83,6 +86,21 @@ sources:
   - label: "Fortune: Reed Hastings to depart the Netflix board (2026-04-16)"
     url: "https://fortune.com/2026/04/16/netflix-reed-hastings-depart-board-warner-stock-results/"
     accessedAt: "2026-12-23"
+  - label: "Netflix Help Center: plans and pricing (quality and screens, Japanese page)"
+    url: "https://help.netflix.com/ja/node/24926"
+    accessedAt: "2026-12-23"
+  - label: "Netflix Help Center: sharing outside the household and extra members (Japanese page)"
+    url: "https://help.netflix.com/ja/node/123277"
+    accessedAt: "2026-12-23"
+  - label: "Netflix Help Center: cancelling and pausing (Japanese page)"
+    url: "https://help.netflix.com/ja/node/407"
+    accessedAt: "2026-12-23"
+  - label: "charagoo: the three plans in Japan and the price of extra members (December 2026, in Japanese)"
+    url: "https://charagoo.jp/netflix-price/"
+    accessedAt: "2026-12-23"
+  - label: "Selectra: LYP Premium with Netflix, prices and cautions (updated 2026-12-07, in Japanese)"
+    url: "https://selectra.jp/streaming/netflix/lyp-premium"
+    accessedAt: "2026-12-23"
 ---
 
 ## Service overview
@@ -113,6 +131,26 @@ Netflix's UX is fully committed to one goal: eliminating the effort of choosing.
 - **Friction before playback is near zero.** Auto-playing next episodes, intro skipping, synced resume across devices — the obstacles to continuing are systematically removed. But autoplay is also a watch-time maximization device; stopping deliberately becomes the user's job.
 - **Global simultaneous release and multilingual experience.** The quality and coverage of subtitles and dubbing enable non-English titles to become global hits — content strategy and UX are directly coupled.
 - **The ad-supported tier built a pricing staircase.** A cheap entrance rising toward ad-free, higher resolution, and more screens is also an escape route design: steering users toward downgrade instead of cancellation.
+
+### Which plan to choose in Japan
+
+| | Standard with ads | Standard | Premium |
+| --- | --- | --- | --- |
+| Per month | ¥990 | ¥1,790 | ¥2,590 |
+| Quality | 1080p | 1080p | 4K, HDR |
+| Screens at the same time | 2 | 2 | 4 |
+| Devices for downloads | 2 | 2 | 6 |
+| Adding someone who lives elsewhere | Not possible | 1 person | 2 people |
+
+:::fact
+Family living elsewhere do not count as your household. Adding one as an "extra member" costs ¥590 a month each (Netflix Help Center, charagoo). On the plan with ads, titles marked with a lock cannot be watched. There is no free trial.
+:::
+
+- **Start with ads.** Quality and the number of screens are the same as Standard. What differs is the ads, the locked titles and whether you can add family living elsewhere.
+- **If you use LINE, compare the entrances.** As of December 7, 2026, "LYP Premium with Netflix" still starts at ¥890 a month, the price before the increase (Selectra). No end date has been given.
+- **Cancel whenever you like.** You can watch until the end of the period you paid for. If you pay by card, you can also pause a month at a time, up to three months.
+
+How the top two services in Japan differ is covered in [Netflix vs U-NEXT](/en/compare/netflix-vs-unext).
 
 ## Tech stack
 

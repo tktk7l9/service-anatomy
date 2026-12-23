@@ -8,6 +8,9 @@ tags: [streaming, video, aws, cdn, microservices]
 publishedAt: "2026-07-21"
 updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
+expires:
+  - date: "2027-01-31"
+    claim: "LYPプレミアム with Netflixが月890円からのままか、広告つき990円・スタンダード1,790円・プレミアム2,590円と追加メンバー590円に変わりがないかを確かめる"
 serviceUrl: "https://www.netflix.com/"
 vendor: "Netflix, Inc."
 origin: "US"
@@ -83,6 +86,21 @@ sources:
   - label: "Fortune: Reed Hastings氏がNetflixの取締役を退任へ（2026-04-16、英語）"
     url: "https://fortune.com/2026/04/16/netflix-reed-hastings-depart-board-warner-stock-results/"
     accessedAt: "2026-12-23"
+  - label: "Netflixヘルプセンター: プランと料金（画質、同時に見られる数）"
+    url: "https://help.netflix.com/ja/node/24926"
+    accessedAt: "2026-12-23"
+  - label: "Netflixヘルプセンター: 世帯の外の人との共有と追加メンバー"
+    url: "https://help.netflix.com/ja/node/123277"
+    accessedAt: "2026-12-23"
+  - label: "Netflixヘルプセンター: 解約と一時停止"
+    url: "https://help.netflix.com/ja/node/407"
+    accessedAt: "2026-12-23"
+  - label: "charagoo: 日本の3つのプランの違いと追加メンバーの料金（2026年12月）"
+    url: "https://charagoo.jp/netflix-price/"
+    accessedAt: "2026-12-23"
+  - label: "セレクトラ: LYPプレミアム with Netflixの料金と注意点（2026-12-07更新）"
+    url: "https://selectra.jp/streaming/netflix/lyp-premium"
+    accessedAt: "2026-12-23"
 ---
 
 ## サービス解説
@@ -113,6 +131,26 @@ NetflixのUXは「選ぶ手間を消す」ことに全振りされている。�
 - **再生までの摩擦が極端に少ない**。次エピソードの自動再生、イントロスキップ、途中再開の同期——「見続ける」ための障害物を系統的に排除している。一方で自動再生は視聴時間を最大化する装置でもあり、意図的に見るのをやめる操作をユーザー側に要求する。
 - **世界同時配信と多言語体験**。字幕・吹替の品質と網羅性が「非英語作品の世界ヒット」を可能にし、コンテンツ戦略とUXが直結している。
 - **広告付きプランで価格の階段を作った**。安い入口から広告なし・高画質・同時視聴数へ登る段差の設計は、解約ではなくダウングレードへ誘導する退路の用意でもある。
+
+### 日本では、どのプランを選ぶか
+
+| | 広告つきスタンダード | スタンダード | プレミアム |
+| --- | --- | --- | --- |
+| 月額 | 990円 | 1,790円 | 2,590円 |
+| 画質 | 1080p | 1080p | 4K、HDR |
+| 同時に見られる数 | 2台 | 2台 | 4台 |
+| ダウンロードできる端末 | 2台 | 2台 | 6台 |
+| 離れて住む人を足す | できない | 1人まで | 2人まで |
+
+:::fact
+離れて住む家族は、同じ世帯の人とは扱われない。「追加メンバー」として足すと、1人月590円かかる（Netflixのヘルプセンター、charagoo）。広告つきのプランでは、鍵の印が付いた作品は見られない。無料で試せる期間はない。
+:::
+
+- **まず広告つきで始める**。画質と同時に見られる数は、スタンダードと同じだ。違いは、広告、見られない作品、離れた家族を足せるかどうかになる。
+- **LINEを使う人は、入り口を比べる**。「LYPプレミアム with Netflix」は、2026年12月7日の時点で、値上げ前の月890円からのままだ（セレクトラ）。いつまで続くかは示されていない。
+- **やめる手続きは、いつしてもいい**。解約しても、払った期間の終わりまで見られる。カードで払う人なら、1か月ずつ、最長3か月まで止めることもできる。
+
+日本の1位と2位の違いは、[NetflixとU-NEXTの比較](/ja/compare/netflix-vs-unext)にまとめた。
 
 ## 技術構成
 
