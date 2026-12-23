@@ -358,6 +358,12 @@
     "siteName": "Hostinger",
     "fetchedAt": "2026-09-30"
   },
+  "instagram": {
+    "url": "https://www.instagram.com/",
+    "title": "Instagram",
+    "fetchedAt": "2026-12-23",
+    "siteName": "Instagram"
+  },
   "jira": {
     "url": "https://www.atlassian.com/software/jira",
     "title": "Jira: Project Management for the AI Era",
