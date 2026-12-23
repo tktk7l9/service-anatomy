@@ -6,7 +6,7 @@ lead: "The biggest weakness of secondhand e-commerce was that photos and text co
 category: consumer-app
 tags: [live-shopping, marketplace, collectibles, e-commerce, creator-economy]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.whatnot.com/"
 vendor: "Whatnot Inc."
@@ -46,6 +46,9 @@ sources:
   - label: "Baseball America: Arbitration claims over card breaks on Whatnot (2026-03-16, citing The Athletic)"
     url: "https://www.baseballamerica.com/stories/lawsuit-accuses-breaking-platform-whatnot-of-being-unregulated-online-casino-for-sports-cards-report/"
     accessedAt: "2026-12-22"
+  - label: "Whatnot: seller fees"
+    url: "https://www.whatnot.com/seller/fees"
+    accessedAt: "2026-12-23"
 ---
 
 ## Service overview
@@ -86,6 +89,10 @@ The Shopify integration looks aimed at connecting the livestream sales channel t
 ## Business model
 
 Whatnot's revenue is reported to rest on seller commissions and influencer/brand collaborations.
+
+:::fact
+According to the official fees page (rates as of September 2026), the commission starts at 8% of the item price and falls in six steps with sales over four weeks: 7.75% from $15,000, down to 6.5% from $500,000. Some large sellers get an individual rate, as low as 3%, by invitation. On top of that comes a payment processing fee of 2.9% of the whole order, including shipping and tax, plus $0.30 per order. Rates differ by country and product category.
+:::
 
 :::fact
 Per aggregated Wikipedia reporting, Whatnot's revenue comes from seller fees and collaborations with influencers and brands. Gross merchandise value grew from $3 billion in 2024 to over $8 billion in 2025, while valuation more than doubled in the same window, from $4.97 billion (2025 Series E) to $11.5 billion (that October's Series F). Per press reports, the Series G in August 2026 took the valuation to $20 billion. It reportedly holds roughly 60% of the live commerce market across North America and Europe, establishing itself as the category leader. Per the same aggregated reporting, in September 2026 Whatnot revised its commission rates, lowering them for sellers who pass monthly sales thresholds starting at $15,000. For the Black Friday weekend of November 27–30, 2026, its official blog announced 0% commission on Black Friday, 0% for eligible small sellers on Saturday, and half-price commission on Sunday and Monday.

@@ -6,7 +6,7 @@ lead: "1Password's security white paper spells out a worst case: a malicious dat
 category: saas
 tags: [password-manager, security, developer-tools, rust, end-to-end-encryption]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://1password.com/"
 # Affiliate link placeholder: the owner must join the 1Password affiliate program before enabling
@@ -150,6 +150,9 @@ sources:
   - label: "Is It Training on Me?: 1Password (checked 2026-12-13)"
     url: "https://isittrainingonme.com/app/1password/"
     accessedAt: "2026-12-22"
+  - label: "MacRumors: 1Password getting more expensive starting in March (2026-02-24)"
+    url: "https://www.macrumors.com/2026/02/24/1password-march-price-increase/"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Vault contents"
@@ -202,7 +205,9 @@ According to the official blog, on September 29, 2023, 1Password detected suspic
 :::
 
 :::fact
-According to the official blog (published November 25, 2026, with a root cause analysis added on December 17), 1Password began investigating on November 19, 2026, after signs that an attacker had accessed an employee's corporate GitHub account. From that account the attacker pushed malicious code to backend services and obtained administrative data on a subset of customers (names, email addresses, account and user IDs, creation and last sign-in times, public keys, SRP parameters and similar). Tokens in some invitation, provisioning and account recovery emails were also exposed; the company says they cannot grant access on their own and lengthened the confirmation codes from six digits to ten alphanumeric characters. Source code from private repositories was copied, and infrastructure secrets held in CI/CD were rotated. The company says vault contents, the keys protecting them, account recovery keys, and its apps and browser extensions were not affected, and that it never stores account passwords or Secret Keys. Affected customers were notified individually by December 1.
+According to the official blog (published November 25, 2026, with a root cause analysis added on December 17), 1Password began investigating on November 19, 2026, after signs that an attacker had accessed an employee's corporate GitHub account. From that account the attacker pushed malicious code to backend services and obtained administrative data on a subset of customers (names, email addresses, account and user IDs, creation and last sign-in times, public keys, SRP parameters and similar).
+
+Tokens in some invitation, provisioning and account recovery emails were also exposed; the company says they cannot grant access on their own and lengthened the confirmation codes from six digits to ten alphanumeric characters. Source code from private repositories was copied, and infrastructure secrets held in CI/CD were rotated. The company says vault contents, the keys protecting them, account recovery keys, and its apps and browser extensions were not affected, and that it never stores account passwords or Secret Keys. Affected customers were notified individually by December 1.
 
 The way in was a fake job interview. According to the root cause analysis, on November 14 someone posing as a recruiter had a developer complete a "live coding challenge" on a personal computer, and the challenge carried malicious code. From that computer the attacker used SSH to reach the developer's corporate Linux device and, by way of a token for 1Password's command-line tool, obtained a GitHub token. On November 17 the attacker copied repositories, and on November 19 tagged malicious code as a release, which triggered an automated deployment to one production service. It was rolled back 24 minutes later, but part of two database tables had been read by then. Only the US environment (1Password.com) was affected, not Canada or Europe. The company has blocked inbound remote access to corporate devices, is phasing out internal Linux devices, and now lets only approved automation create releases. It has not published how many people were affected.
 :::
@@ -216,7 +221,9 @@ In December 2026 a weakness in the browser extension's autofill was also publish
 ::techstack
 
 :::fact
-The official blog post "1Password 8: The Story So Far" (August 12, 2021) explains that 1Password abandoned its separate per-platform implementations and rewrote a shared backend library in Rust. The core is shared across macOS, iOS, Windows, Android, Linux, the browser extension, and the web app, and handles server communication, the database, permission enforcement, and cryptography all the way up to the UI. The UI is chosen per platform: Electron for Windows, Linux, and macOS, SwiftUI for iOS, and Android View for Android. The official security white paper describes two-secret key derivation (2SKD): the account password is hashed with 650,000 rounds of PBKDF2-HMAC-SHA256 and XORed with a value derived from the Secret Key via HKDF. It explains that a more modern hashing scheme was passed over because PBKDF2 has efficient implementations on every client, and in particular is not too slow in JavaScript in web browsers. Authentication uses SRP, which never sends the password to the server, and data is encrypted with AES256-GCM.
+The official blog post "1Password 8: The Story So Far" (August 12, 2021) explains that 1Password abandoned its separate per-platform implementations and rewrote a shared backend library in Rust. The core is shared across macOS, iOS, Windows, Android, Linux, the browser extension, and the web app, and handles server communication, the database, permission enforcement, and cryptography all the way up to the UI. The UI is chosen per platform: Electron for Windows, Linux, and macOS, SwiftUI for iOS, and Android View for Android.
+
+The official security white paper describes two-secret key derivation (2SKD): the account password is hashed with 650,000 rounds of PBKDF2-HMAC-SHA256 and XORed with a value derived from the Secret Key via HKDF. It explains that a more modern hashing scheme was passed over because PBKDF2 has efficient implementations on every client, and in particular is not too slow in JavaScript in web browsers. Authentication uses SRP, which never sends the password to the server, and data is encrypted with AES256-GCM.
 :::
 
 :::fact
@@ -236,7 +243,11 @@ No official document states the server-side language, however. Since an official
 1Password's revenue comes from subscriptions for individuals and families and seat-based subscriptions for businesses. More than three quarters of revenue comes from businesses.
 
 :::fact
-According to the official pricing pages, Individual costs $3.99 a month and Families (up to five people) $5.99 a month, both billed annually. New customers who subscribe annually and directly through 1Password.com pay $2.99 and $4.49 respectively for the first year. For businesses, the Teams Starter Pack for up to 10 people costs $24.95 a month, and Business costs $8.99 per user per month, including SSO integrations and Watchtower (alerts for leaked or weak passwords). Business gives every user a free Families plan for personal use. Enterprise is quoted individually. Individual, Families, the Teams Starter Pack, and Business each have a 14-day free trial, and the business pricing page says it is trusted by "200,000 businesses". For comparison, the open-source [Bitwarden](/en/articles/bitwarden) syncs across unlimited devices on its free plan; its pricing page lists Premium at $19.80 a year and the Teams business plan at $4 per user per month. According to Bitwarden's official blog (2026-01-21), Premium was repriced at that $19.80 a year, with existing subscribers getting a 25% discount on their next annual renewal only (the blog does not state the previous price).
+According to the official pricing pages, Individual costs $3.99 a month and Families (up to five people) $5.99 a month, both billed annually. Both rose by a dollar, from $2.99 and $4.99, on March 27, 2026 (MacRumors, February 24, 2026). New customers who subscribe annually and directly through 1Password.com pay $2.99 and $4.49 respectively for the first year. For businesses, the Teams Starter Pack for up to 10 people costs $24.95 a month, and Business costs $8.99 per user per month, including SSO integrations and Watchtower (alerts for leaked or weak passwords).
+
+Business gives every user a free Families plan for personal use. Enterprise is quoted individually. Individual, Families, the Teams Starter Pack, and Business each have a 14-day free trial, and the business pricing page says it is trusted by "200,000 businesses". For comparison, the open-source [Bitwarden](/en/articles/bitwarden) syncs across unlimited devices on its free plan; its pricing page lists Premium at $19.80 a year and the Teams business plan at $4 per user per month.
+
+According to Bitwarden's official blog (2026-01-21), Premium was repriced at that $19.80 a year, with existing subscribers getting a 25% discount on their next annual renewal only (the blog does not state the previous price).
 :::
 
 :::fact

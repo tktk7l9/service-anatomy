@@ -172,7 +172,9 @@ aiTraining:
 DeepSeek (深度求索) is an AI lab registered in Hangzhou, China. It develops large language models in-house and publishes their weights. It also offers the same models through a free chat app and a pay-as-you-go API. The home page of the official site has five product entry points: "DeepSeek Web", "DeepSeek Harness", "API Platform", "API Docs" and "Downloads" (plus a link to job openings). We found no page offering monthly subscription plans.
 
 :::fact
-The footer of the Chinese-language site names the operator as 杭州深度求索人工智能基础技术研究有限公司. The privacy policy (we were served the Japanese-language version) says the service is provided and controlled by Hangzhou DeepSeek Artificial Intelligence Co., Ltd., with a registered address in China. There are two current model lines: DeepSeek-V4.1-Flash, released on 10 September 2026 (API name deepseek-flash), and DeepSeek-V4-Pro, which reached general availability on 13 August 2026 (deepseek-v4-pro). According to the official docs, both have a context length of one million tokens and a maximum output of 384K tokens. The weights are published on Hugging Face, where the model cards list the licence as MIT. According to official news on 14 December 2026, Flash moved to an updated DeepSeek-V4.1-Flash-1214. DeepSeek says it improves long-horizon computer use (reading the screen and operating a computer in the background) and parallel tool calls, and that API prices are unchanged. The weights are published on Hugging Face and ModelScope.
+The footer of the Chinese-language site names the operator as 杭州深度求索人工智能基础技术研究有限公司. The privacy policy (we were served the Japanese-language version) says the service is provided and controlled by Hangzhou DeepSeek Artificial Intelligence Co., Ltd., with a registered address in China. There are two current model lines: DeepSeek-V4.1-Flash, released on 10 September 2026 (API name deepseek-flash), and DeepSeek-V4-Pro, which reached general availability on 13 August 2026 (deepseek-v4-pro).
+
+According to the official docs, both have a context length of one million tokens and a maximum output of 384K tokens. The weights are published on Hugging Face, where the model cards list the licence as MIT. According to official news on 14 December 2026, Flash moved to an updated DeepSeek-V4.1-Flash-1214. DeepSeek says it improves long-horizon computer use (reading the screen and operating a computer in the background) and parallel tool calls, and that API prices are unchanged. The weights are published on Hugging Face and ModelScope.
 :::
 
 :::fact
@@ -180,7 +182,11 @@ The name became known worldwide in January 2025. According to a Reuters report c
 :::
 
 :::fact
-On founding and ownership, we could not find a page on DeepSeek's own site that describes its investors or funding. Everything below is secondary information, mostly press reports; we have not found an official announcement by the company. According to Wikipedia's aggregated account, the Chinese hedge fund High-Flyer announced an AGI research lab on 14 April 2023, and that lab was spun off as an independent company on 17 July 2023. Co-founder Liang Wenfeng serves as CEO. Its first outside round closed in June 2026 at about 50 billion yuan (roughly $7 billion) (The Next Web, 2026-09-24). On 22 October, Bloomberg reported that a second round had raised about 100 billion yuan (roughly $15 billion), with CATL and Tencent among the biggest investors. According to Reuters (2026-12-10), that round valued DeepSeek at more than 600 billion yuan (about $90 billion), and the company now aims for a listing on Shanghai's STAR Market at a valuation of around $250 billion, with filings by early February 2027.
+On founding and ownership, we could not find a page on DeepSeek's own site that describes its investors or funding. Everything below is secondary information, mostly press reports; we have not found an official announcement by the company.
+
+According to Wikipedia's aggregated account, the Chinese hedge fund High-Flyer announced an AGI research lab on 14 April 2023, and that lab was spun off as an independent company on 17 July 2023. Co-founder Liang Wenfeng serves as CEO. Its first outside round closed in June 2026 at about 50 billion yuan (roughly $7 billion) (The Next Web, 2026-09-24). On 22 October, Bloomberg reported that a second round had raised about 100 billion yuan (roughly $15 billion), with CATL and Tencent among the biggest investors.
+
+According to Reuters (2026-12-10), that round valued DeepSeek at more than 600 billion yuan (about $90 billion), and the company now aims for a listing on Shanghai's STAR Market at a valuation of around $250 billion, with filings by early February 2027.
 :::
 
 :::pull
@@ -234,7 +240,9 @@ The fact that the architectural changes cluster around KV cache compression look
 ## Shut out of the U.S. federal government
 
 :::fact
-On October 20, 2026, an order by the U.S. Department of Homeland Security (DHS) removing DeepSeek's products and services from federal civilian agencies was published in the Federal Register. According to an explanation by the law firm Haynes Boone, the order is dated July 24 and rests on a law on supply chain security (FASCSA). Civilian agencies may not procure DeepSeek's products and must remove those in use. It extends to other companies' products and services developed using DeepSeek implementations, and contractors working for the government have to check and report. National security systems fall outside the order. The reasons given include servers in China, where the government has broad access to information, the possibility that what users enter is sent to China, and critical flaws found in the iOS app. According to Fortune, a spokesperson for China's foreign ministry said China opposes overstretching the concept of national security; DeepSeek did not immediately respond to the magazine.
+On October 20, 2026, an order by the U.S. Department of Homeland Security (DHS) removing DeepSeek's products and services from federal civilian agencies was published in the Federal Register. According to an explanation by the law firm Haynes Boone, the order is dated July 24 and rests on a law on supply chain security (FASCSA). Civilian agencies may not procure DeepSeek's products and must remove those in use. It extends to other companies' products and services developed using DeepSeek implementations, and contractors working for the government have to check and report.
+
+National security systems fall outside the order. The reasons given include servers in China, where the government has broad access to information, the possibility that what users enter is sent to China, and critical flaws found in the iOS app. According to Fortune, a spokesperson for China's foreign ministry said China opposes overstretching the concept of national security; DeepSeek did not immediately respond to the magazine.
 :::
 
 :::guess

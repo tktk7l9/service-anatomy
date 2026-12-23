@@ -209,7 +209,11 @@ ai.meta.com は、MetaがAIの製品・モデル・研究をまとめて見せ�
 1年前まで、Metaの生成AIといえばLlamaだった。いまサイトの中心にあるのは「Muse」という名前で、これはモデルの系列名であり、同時にエージェント製品の名前でもある。
 
 :::fact
-公式ブログによれば、Muse Sparkは2026年4月8日に発表された、Meta Superintelligence Labs（MSL）による最初のMuse系モデルだ。Metaはこれを「AIへの取り組みを土台から作り直した最初の成果」と位置づけ、以前のモデルLlama 4 Maverickと同じ性能に、1桁以上少ない学習の計算量で到達できると説明している（小さなモデル群に当てはめたスケーリング則にもとづく同社自身の比較）。7月9日にはMuse Spark 1.1と同時にMeta Model APIの公開プレビューが始まり、8月10日には30Bパラメータの「Muse Glimmer」がApache 2.0で公開された。10月12日には上位モデルの「Muse Wonder」が発表され、Meta Model APIとMuse Codeで提供が始まった。10月15日にはMuse Sparkの重みを公開した「Muse Spark Open」（総8,160億パラメータ、1トークンあたり420億）がHugging Faceに公開されている。ライセンスはApache 2.0ではなく、独自のMuse Model Licenseだ。エージェント製品のMuseは9月8日に発表され、発表記事は米国での提供開始を伝えた。9月29日のMeta Newsroomの記事は、Museを「米国とカナダで利用できる」と記している。
+公式ブログによれば、Muse Sparkは2026年4月8日に発表された、Meta Superintelligence Labs（MSL）による最初のMuse系モデルだ。Metaはこれを「AIへの取り組みを土台から作り直した最初の成果」と位置づけ、以前のモデルLlama 4 Maverickと同じ性能に、1桁以上少ない学習の計算量で到達できると説明している（小さなモデル群に当てはめたスケーリング則にもとづく同社自身の比較）。
+
+7月9日にはMuse Spark 1.1と同時にMeta Model APIの公開プレビューが始まり、8月10日には30Bパラメータの「Muse Glimmer」がApache 2.0で公開された。10月12日には上位モデルの「Muse Wonder」が発表され、Meta Model APIとMuse Codeで提供が始まった。
+
+10月15日にはMuse Sparkの重みを公開した「Muse Spark Open」（総8,160億パラメータ、1トークンあたり420億）がHugging Faceに公開されている。ライセンスはApache 2.0ではなく、独自のMuse Model Licenseだ。エージェント製品のMuseは9月8日に発表され、発表記事は米国での提供開始を伝えた。9月29日のMeta Newsroomの記事は、Museを「米国とカナダで利用できる」と記している。
 :::
 
 :::fact

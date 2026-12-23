@@ -156,7 +156,11 @@ sources:
 GMOペパボ株式会社は東証スタンダード上場（証券コード3633）の会社で、ロリポップ！のほかにムームードメイン、[カラーミーショップ](/ja/articles/colorme-shop)、minne、SUZURIを運営する。決算説明資料の沿革によれば、ロリポップ！の提供開始は2001年11月で、会社の設立（2003年1月、福岡の有限会社paperboy&co.）より早い。2004年3月にGMOインターネットグループの連結子会社になり、2008年12月にJASDAQに上場、2014年4月にGMOペパボへ社名を変えた。
 
 :::fact
-GMOペパボの2026年12月期第2四半期決算説明資料（2026-08-13）によれば、ロリポップ！は「国内最大級のレンタルサーバーサービス」で、契約件数は38万件（2026年6月末時点）、主なユーザーは個人や中小法人、利用料金は月額121円〜。2026年上期（2Q累計）のロリポップ！の売上高は1,348百万円（前年同期比102.7%、+35百万円）、営業利益は562百万円（同93.5%、△39百万円）で、増収の要因に「ロリポップ！ for Gamers」と「ロリポップ！固定IPアクセス」、減益の要因に「AI関連サービスの開発、プロモーションに伴う費用計上」が挙げられている。この数字にはfor Gamers、固定IPアクセス、AIエージェントクラウド、デプロイナウ、ゼロトラストリンクが含まれる。四半期ごとの売上は2024年2Qの642百万円から2026年2Qの678百万円へ緩やかに伸び、営業利益は同じ期間に304百万円から268百万円へ下がっている。続く第3四半期の決算説明（2026-11-13、ログミーファイナンスの書き起こし）では、契約数は37万件とされ、「for Gamers」と固定IPアクセスで増収した一方、AI関連の開発と販促への投資で減益だったと説明された。8月に始めた「ロリポップ！AIゲートウェイ」は、ClaudeやGeminiを含む15社67モデルを1つのAPIで選べるとされ、海外からの提携の打診もあるとして、法人での利用を広げる方針が示された。
+GMOペパボの2026年12月期第2四半期決算説明資料（2026-08-13）によれば、ロリポップ！は「国内最大級のレンタルサーバーサービス」で、契約件数は38万件（2026年6月末時点）、主なユーザーは個人や中小法人、利用料金は月額121円〜。
+
+2026年上期（2Q累計）のロリポップ！の売上高は1,348百万円（前年同期比102.7%、+35百万円）、営業利益は562百万円（同93.5%、△39百万円）で、増収の要因に「ロリポップ！ for Gamers」と「ロリポップ！固定IPアクセス」、減益の要因に「AI関連サービスの開発、プロモーションに伴う費用計上」が挙げられている。この数字にはfor Gamers、固定IPアクセス、AIエージェントクラウド、デプロイナウ、ゼロトラストリンクが含まれる。
+
+四半期ごとの売上は2024年2Qの642百万円から2026年2Qの678百万円へ緩やかに伸び、営業利益は同じ期間に304百万円から268百万円へ下がっている。続く第3四半期の決算説明（2026-11-13、ログミーファイナンスの書き起こし）では、契約数は37万件とされ、「for Gamers」と固定IPアクセスで増収した一方、AI関連の開発と販促への投資で減益だったと説明された。8月に始めた「ロリポップ！AIゲートウェイ」は、ClaudeやGeminiを含む15社67モデルを1つのAPIで選べるとされ、海外からの提携の打診もあるとして、法人での利用を広げる方針が示された。
 :::
 
 :::fact
@@ -187,15 +191,23 @@ GMOペパボの2026年12月期第2四半期決算説明資料（2026-08-13）に
 ::techstack
 
 :::fact
-Pepabo Tech Portalの「GMOペパボの技術スタック · ロリポップ・ムームードメイン事業部」（2026-10-06時点）によれば、ホスティングの基盤はBaremetal、OpenStack、Kubernetes、Google Cloud、IDCF Cloudで、物理サーバーのセットアップにMAASとCobbler、WebとストレージにNginx、ngx_mruby、Apache httpd、LiteSpeed、ProFTPD、OpenSSH、データベースにMySQLとPostgreSQL、メールとDNSにPostfix、Dovecot、Courier-IMAP、Amazon SES、PowerDNS、コンテナランタイムにdockerd、containerd、haconiwa、監視にPrometheus、Kafka、Fluentd、Elastic APM、Mackerel、Sentry、Datadog、CI/CDにGitHub ActionsとArgoCD、構成管理にChef、Puppet、Ansible、Terraformを使う。サービスサイト側の言語はRuby、Perl、TypeScriptで、フロントエンドにReact/Next.jsとVue.js/Nuxt.jsが並ぶ。同ページは、お客様のコンテンツが動くホスティング環境の言語はここに載せていないと断っている。
+Pepabo Tech Portalの「GMOペパボの技術スタック · ロリポップ・ムームードメイン事業部」（2026-10-06時点）によれば、ホスティングの基盤はBaremetal、OpenStack、Kubernetes、Google Cloud、IDCF Cloudで、物理サーバーのセットアップにMAASとCobbler、WebとストレージにNginx、ngx_mruby、Apache httpd、LiteSpeed、ProFTPD、OpenSSH、データベースにMySQLとPostgreSQL、メールとDNSにPostfix、Dovecot、Courier-IMAP、Amazon SES、PowerDNS、コンテナランタイムにdockerd、containerd、haconiwa、監視にPrometheus、Kafka、Fluentd、Elastic APM、Mackerel、Sentry、Datadog、CI/CDにGitHub ActionsとArgoCD、構成管理にChef、Puppet、Ansible、Terraformを使う。
+
+サービスサイト側の言語はRuby、Perl、TypeScriptで、フロントエンドにReact/Next.jsとVue.js/Nuxt.jsが並ぶ。同ページは、お客様のコンテンツが動くホスティング環境の言語はここに載せていないと断っている。
 :::
 
 :::fact
-公式の「サーバーの仕様」ページ（2026-10-06時点）によれば、サーバーのOSはLinux（Ubuntu）、種類は1つのサーバーを複数のユーザーで使う共用サーバーで、ハイスピードプラン・エンタープライズプランのWebサーバーはLiteSpeed 6.3。PHPはエコノミーが8.3〜8.5のCGI版、ライト・スタンダードは8.4にモジュール版もあり、SSLは有料のGlobalSignと無料のLet's Encrypt、TLSは1.2と1.3、メールのウイルスチェックはF-Secure、FTPアカウントは1サーバー契約につき1つ。料金ページは、エコノミー〜スタンダードのWebサーバーをNginx+Apache、ハイスピード以上をNginx+LiteSpeedとし、LiteSpeedの説明に「WordPressの速度はApacheのWebサーバーと比較すると84倍の性能」と書いている。当サイトの実観測（2026-10-06）では、lolipop.jp のIPアドレスのwhoisはnetnameがPEPABO-NYAHで、GMOペパボ自身のネットワークだった。
+公式の「サーバーの仕様」ページ（2026-10-06時点）によれば、サーバーのOSはLinux（Ubuntu）、種類は1つのサーバーを複数のユーザーで使う共用サーバーで、ハイスピードプラン・エンタープライズプランのWebサーバーはLiteSpeed 6.3。PHPはエコノミーが8.3〜8.5のCGI版、ライト・スタンダードは8.4にモジュール版もあり、SSLは有料のGlobalSignと無料のLet's Encrypt、TLSは1.2と1.3、メールのウイルスチェックはF-Secure、FTPアカウントは1サーバー契約につき1つ。
+
+料金ページは、エコノミー〜スタンダードのWebサーバーをNginx+Apache、ハイスピード以上をNginx+LiteSpeedとし、LiteSpeedの説明に「WordPressの速度はApacheのWebサーバーと比較すると84倍の性能」と書いている。当サイトの実観測（2026-10-06）では、lolipop.jp のIPアドレスのwhoisはnetnameがPEPABO-NYAHで、GMOペパボ自身のネットワークだった。
 :::
 
 :::fact
-2026年に加わったAI関連のサービスは、プレスリリースの日付で追える。4月22日にOpenClawをブラウザ操作だけで動かすAIエージェントクラウドを提供開始し、4月28日にHermes Agentに対応、公式ページ（2026-10-06時点）はNanoClawを含む3種類、月1,200円、ユーザーごとに独立したサーバーと説明する。7月2日に、Claude CodeなどのAIエージェントと作ったWebアプリをdeployコマンドひとつで https://◯◯◯.lolipop-now.app に公開するデプロイナウを開始。公式ページ（同時点）はFreeが0円で200プロジェクト・月間CPU実行時間4時間・CDN帯域100GB/月、Personalが980円で500プロジェクト・40時間・1TB/月、Proは近日公開、対応はNext.js・Nuxt・Astro、全プロジェクトで自動HTTPSとWAFと書く。7月16日に公開APIとMCPサーバーを提供開始し、GMOペパボは同年3月にカラーミーショップとムームードメイン、6月にSUZURIでもMCPサーバーを出していたと説明している。8月25日にAIゲートウェイを開始し、Anthropic・OpenAI互換の統一APIで14社のモデルを呼び、初期費用・月額基本料は無料、前払いクレジットの購入時に5%の手数料がかかる。9月18日に米TypeSafe AIの判定特化モデルJevに対応し、公式ページは15社・65モデル、クレジットの有効期限は購入から1年と書く。
+2026年に加わったAI関連のサービスは、プレスリリースの日付で追える。4月22日にOpenClawをブラウザ操作だけで動かすAIエージェントクラウドを提供開始し、4月28日にHermes Agentに対応、公式ページ（2026-10-06時点）はNanoClawを含む3種類、月1,200円、ユーザーごとに独立したサーバーと説明する。
+
+7月2日に、Claude CodeなどのAIエージェントと作ったWebアプリをdeployコマンドひとつで https://◯◯◯.lolipop-now.app に公開するデプロイナウを開始。公式ページ（同時点）はFreeが0円で200プロジェクト・月間CPU実行時間4時間・CDN帯域100GB/月、Personalが980円で500プロジェクト・40時間・1TB/月、Proは近日公開、対応はNext.js・Nuxt・Astro、全プロジェクトで自動HTTPSとWAFと書く。
+
+7月16日に公開APIとMCPサーバーを提供開始し、GMOペパボは同年3月にカラーミーショップとムームードメイン、6月にSUZURIでもMCPサーバーを出していたと説明している。8月25日にAIゲートウェイを開始し、Anthropic・OpenAI互換の統一APIで14社のモデルを呼び、初期費用・月額基本料は無料、前払いクレジットの購入時に5%の手数料がかかる。9月18日に米TypeSafe AIの判定特化モデルJevに対応し、公式ページは15社・65モデル、クレジットの有効期限は購入から1年と書く。
 :::
 
 :::fact

@@ -6,7 +6,7 @@ lead: "In August 2023, SBI Securities announced what it called the \"Zero Revolu
 category: consumer-app
 tags: [fintech, securities, investing, nisa, aws, points]
 publishedAt: "2026-09-29"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.sbisec.co.jp/"
 # Affiliate link placeholder: the owner must join the SBI Securities program on
@@ -97,6 +97,18 @@ sources:
   - label: "Voix: the SBI Securities FX collateral failure and its response (October 2026, in Japanese)"
     url: "https://voix.jp/money/stock-trading/34127/"
     accessedAt: "2026-12-22"
+  - label: "Financial Services Agency: Unauthorized access and trades in online brokerage services (2026-12-11, PDF, in Japanese)"
+    url: "https://www.fsa.go.jp/ordinary/chuui/chuui_phishing/20261211.pdf"
+    accessedAt: "2026-12-23"
+  - label: "SBI Securities: Compensation for unauthorized access through phishing (in Japanese)"
+    url: "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=none&dir=info&file=home_info250502_compensation.html"
+    accessedAt: "2026-12-23"
+  - label: "SBI Securities FAQ: Will passkeys become mandatory? (in Japanese)"
+    url: "https://faq.sbisec.co.jp/answer/6937e6e3b14749ed0cd6062a/"
+    accessedAt: "2026-12-23"
+  - label: "@IT: Account takeovers through Google and Apple accounts, a warning from SBI Securities (2026-10-09, in Japanese)"
+    url: "https://atmarkit.itmedia.co.jp/ait/articles/2610/09/news034.html"
+    accessedAt: "2026-12-23"
 ---
 
 For a long time, a brokerage made its money by taking a fee on every trade. Online brokers won customers from full-service firms by cutting that fee, but in 2023 SBI Securities cut the commission on Japanese stock trades to zero. Two and a half years later, its results are at a record high. What replaced the fee shows up in the pie chart of its earnings presentation, in the way its trading system is built, and in its web of point partnerships.
@@ -138,6 +150,18 @@ The apps and trading sites appear to be split by purpose because it is hard to s
 
 :::fact
 According to the AWS press release of April 23, 2024, SBI Securities moved its online trading system for Japanese stocks to the AWS Tokyo Region and, using multiple Availability Zones, handles up to 100 million visits to its trading site and about 3.6 million orders a day. Its infrastructure is defined as code with AWS CDK and built with CloudFormation; failure testing that used to be manual is automated with AWS Fault Injection Service, and traffic spikes are simulated with AWS Distributed Load Testing. The release says other business systems are scheduled to move to AWS in stages, targeting 2026.
+:::
+
+:::fact
+The login changed a great deal after the wave of brokerage account takeovers in 2025. According to figures from Japan's Financial Services Agency (published December 11, 2026), there were 10,921 unauthorized trades across all brokerages from January 2025 to November 2026, with about ¥445.8 billion of securities sold and ¥390.3 billion bought without the owners' consent. The figures are not broken down by company.
+
+SBI Securities introduced passkeys on October 25, 2025. For damage up to that date, it compensates in principle 50% of the loss in cash and refunds all fees. For damage from October 26, 2025, it examines each case, including how passwords were managed and security features used, before deciding whether and how to compensate. Its FAQ says passkeys are in principle mandatory from June 30, 2026, but that customers can still log in with a username and password until they set one up.
+
+On October 2, 2026 it warned about a method that takes over the Google or Apple account where passkeys are stored. The company says the warning was based on cases at other brokerages and that it has confirmed no damage on its own accounts (@IT, October 9, 2026).
+:::
+
+:::guess
+For customers, then, the line of defence appears to be moving from the brokerage's login screen to the phone or cloud account that holds the passkey. Anyone who wants to protect an SBI account would do well to check the two-step verification, recovery phone number and recovery email of their Google or Apple account too.
 :::
 
 :::fact

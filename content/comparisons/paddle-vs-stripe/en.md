@@ -87,7 +87,9 @@ sources:
     accessedAt: "2026-12-21"
 ---
 
-[Paddle](/en/articles/paddle) and [Stripe](/en/articles/stripe) both come up as "what you use to bill for SaaS or apps." But the role each takes on is not the same. Paddle becomes the seller by reselling the developer's product, so tax, chargebacks and buyers' questions land on Paddle first. In Stripe's default setup the seller is the developer; Stripe processes the payment and hands over components for tax calculation and billing. Now that Stripe has launched Managed Payments, which takes on the role of seller as a merchant of record (MoR), the axis of comparison has moved from "what's the rate" to "who takes on how much." This piece reads both companies' official pricing pages, terms and docs as of November 2, 2026 and sets out what they say. We have not signed up for and used either service. Prices and conditions change, so always check the official pages before you sign up. Sales tax, VAT and consumption tax treatment differs from business to business, and nothing here is tax advice.
+[Paddle](/en/articles/paddle) and [Stripe](/en/articles/stripe) both come up as "what you use to bill for SaaS or apps." But the role each takes on is not the same. Paddle becomes the seller by reselling the developer's product, so tax, chargebacks and buyers' questions land on Paddle first. In Stripe's default setup the seller is the developer; Stripe processes the payment and hands over components for tax calculation and billing.
+
+Now that Stripe has launched Managed Payments, which takes on the role of seller as a merchant of record (MoR), the axis of comparison has moved from "what's the rate" to "who takes on how much." This piece reads both companies' official pricing pages, terms and docs as of November 2, 2026 and sets out what they say. We have not signed up for and used either service. Prices and conditions change, so always check the official pages before you sign up. Sales tax, VAT and consumption tax treatment differs from business to business, and nothing here is tax advice.
 
 ## Two models: become the seller, or process the payment
 

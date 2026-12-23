@@ -140,7 +140,9 @@ Webflowは、デザイナーやマーケターがビジュアル操作でWebサ�
 :::
 
 :::fact
-2024年6月17日のプレスリリースによれば、それまで2年間President兼COOを務めたLinda TongがCEOに就き、共同創業者のVlad Magdalinは取締役会長を続けながらChief Innovation Officerに移った。同年10月15日のプレスリリースでは、自らを「Website Experience Platform（WXP）」と名乗り直し、AIアシスタントとAI Optimizeを発表するとともに、アニメーションライブラリGSAPの開発元GreenSockの事業を買収した。同じリリースは、同年4月にAIでサイトを訪問者ごとに出し分けるIntellimizeを買収したこと、顧客が30万、認定パートナーが1,300超であることにも触れている。2026年9月のWebflow Conf 2026では、コードベースとマーケティングツールを一つの環境につないでエージェントと画面操作の両方で開発する「Source by Webflow」（限定的な研究プレビュー）や、ブリーフからランディングページと広告を作る「Campaigns」、サイト全体を枝分かれさせて大きな公開を準備する「Releases」、キャンバス上でエージェントの作業を見せる「Agent Presence」など、AIエージェントを前提にした機能を並べた（公式ブログ）。
+2024年6月17日のプレスリリースによれば、それまで2年間President兼COOを務めたLinda TongがCEOに就き、共同創業者のVlad Magdalinは取締役会長を続けながらChief Innovation Officerに移った。同年10月15日のプレスリリースでは、自らを「Website Experience Platform（WXP）」と名乗り直し、AIアシスタントとAI Optimizeを発表するとともに、アニメーションライブラリGSAPの開発元GreenSockの事業を買収した。同じリリースは、同年4月にAIでサイトを訪問者ごとに出し分けるIntellimizeを買収したこと、顧客が30万、認定パートナーが1,300超であることにも触れている。
+
+2026年9月のWebflow Conf 2026では、コードベースとマーケティングツールを一つの環境につないでエージェントと画面操作の両方で開発する「Source by Webflow」（限定的な研究プレビュー）や、ブリーフからランディングページと広告を作る「Campaigns」、サイト全体を枝分かれさせて大きな公開を準備する「Releases」、キャンバス上でエージェントの作業を見せる「Agent Presence」など、AIエージェントを前提にした機能を並べた（公式ブログ）。
 :::
 
 :::fact

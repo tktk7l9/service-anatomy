@@ -131,7 +131,11 @@ In a November 20, 2026 blog post, Signal announced defences against AI agents bu
 ::techstack
 
 :::fact
-In September 2023, Signal upgraded its key agreement to PQXDH, layering post-quantum CRYSTALS-Kyber over the existing X25519 curve so that an attacker must defeat both to compute keys — a preemptive move against Harvest Now, Decrypt Later attacks that collect ciphertext today for future quantum decryption. In October 2025 the official blog went further, announcing a gradual rollout of the "Triple Ratchet," which runs a post-quantum Sparse Post-Quantum Ratchet (SPQR, using ML-KEM 768 for key encapsulation) alongside the existing Double Ratchet and mixes both keys — extending quantum resistance from the initial key agreement to the keys that keep updating throughout a conversation. In August 2026 it added "Automatic Key Verification," which checks that no unexpected party sits in an end-to-end encrypted session, alongside comparing safety numbers. The implementations are public: libsignal, the cryptographic core shared across clients, is written in Rust, and Signal-Server in Java, both verifiable on the official GitHub.
+In September 2023, Signal upgraded its key agreement to PQXDH, layering post-quantum CRYSTALS-Kyber over the existing X25519 curve so that an attacker must defeat both to compute keys — a preemptive move against Harvest Now, Decrypt Later attacks that collect ciphertext today for future quantum decryption.
+
+In October 2025 the official blog went further, announcing a gradual rollout of the "Triple Ratchet," which runs a post-quantum Sparse Post-Quantum Ratchet (SPQR, using ML-KEM 768 for key encapsulation) alongside the existing Double Ratchet and mixes both keys — extending quantum resistance from the initial key agreement to the keys that keep updating throughout a conversation.
+
+In August 2026 it added "Automatic Key Verification," which checks that no unexpected party sits in an end-to-end encrypted session, alongside comparing safety numbers. The implementations are public: libsignal, the cryptographic core shared across clients, is written in Rust, and Signal-Server in Java, both verifiable on the official GitHub.
 :::
 
 :::guess

@@ -117,7 +117,9 @@ Qiita for Business (checked December 22, 2026) cites about 8 million unique user
 :::
 
 :::fact
-According to Zenn's official Publication page (checked December 22, 2026), there are three plans for companies and organizations. Free costs nothing and offers linking members' articles, shared draft previews and a Publication home page. Pro costs ¥9,980 a month or ¥99,800 a year with the first 30 days free, and adds article reviews, a statistics dashboard, PR banners on articles, connecting all members to one GitHub repository, Google Analytics integration and the ability to disable comments. The Connect plan costs ¥396,000 for six months (¥66,000 a month), on a six-month contract when paid by card or an annual contract when invoiced, and adds a Q&A box on articles, newsletters to followers, repeat-reader analytics, executive reports and priority speaking slots. According to What's New in Zenn (2026-09-16), the terms of use were revised to allow multiple paid plans, effective October 16, 2026. The page counted 1,990 Publications in December, and more than 100 used Pro as of July 22, 2026.
+According to Zenn's official Publication page (checked December 22, 2026), there are three plans for companies and organizations. Free costs nothing and offers linking members' articles, shared draft previews and a Publication home page. Pro costs ¥9,980 a month or ¥99,800 a year with the first 30 days free, and adds article reviews, a statistics dashboard, PR banners on articles, connecting all members to one GitHub repository, Google Analytics integration and the ability to disable comments.
+
+The Connect plan costs ¥396,000 for six months (¥66,000 a month), on a six-month contract when paid by card or an annual contract when invoiced, and adds a Q&A box on articles, newsletters to followers, repeat-reader analytics, executive reports and priority speaking slots. According to What's New in Zenn (2026-09-16), the terms of use were revised to allow multiple paid plans, effective October 16, 2026. The page counted 1,990 Publications in December, and more than 100 used Pro as of July 22, 2026.
 :::
 
 :::fact
@@ -160,7 +162,11 @@ Both have started responding to generative AI making articles easier to write, b
 :::
 
 :::fact
-After this comparison was written, according to What's New in Zenn (checked December 21, 2026), Zenn introduced a system on December 9 that detects automated posting and asks for confirmation that a person is operating the account before an article or book suspected of being posted automatically is published. On October 20 it also released the Zenn Public API, with scrap posting and image upload from Zenn CLI. The revised terms announced on December 8 add machine translation of posts, used only when the writer turns it on (effective January 12, 2027), and the privacy policy says the outside AI services Zenn uses are ones that do not use the content to train AI models. On Qiita, a flaw in the Advent Calendar that let third parties obtain the URLs and titles of articles before their publication date was fixed on December 4. It had been there for about five years, since November 2021, and affected limited-sharing articles and non-Qiita articles registered in slots whose date had not yet come.
+After this comparison was written, according to What's New in Zenn (checked December 21, 2026), Zenn introduced a system on December 9 that detects automated posting and asks for confirmation that a person is operating the account before an article or book suspected of being posted automatically is published.
+
+On October 20 it also released the Zenn Public API, with scrap posting and image upload from Zenn CLI. The revised terms announced on December 8 add machine translation of posts, used only when the writer turns it on (effective January 12, 2027), and the privacy policy says the outside AI services Zenn uses are ones that do not use the content to train AI models.
+
+On Qiita, a flaw in the Advent Calendar that let third parties obtain the URLs and titles of articles before their publication date was fixed on December 4. It had been there for about five years, since November 2021, and affected limited-sharing articles and non-Qiita articles registered in slots whose date had not yet come.
 :::
 
 ## Writing tools

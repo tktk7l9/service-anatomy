@@ -139,11 +139,19 @@ PayPayの体験は「店が何も買わなくても始められ、利用者は�
 ::techstack
 
 :::fact
-PayPayのプロダクトブログ（2019-04-19）は、話題になった「100億円キャンペーン」を支えるシステムとして全体像を紹介している。それによれば、PayPayのシステムはAWS上のKubernetesのクラスターで動くマイクロサービスの集まりで、アプリ用のBFF、決済、残高、ユーザー、リスク、加盟店、キャンペーン管理の7つのコンポーネントに分かれ、決済のコンポーネントだけで十数個のマイクロサービスがある。各システムは主にJavaとSpring Bootで書かれ、一部にScalaとNode.jsを使い、マイクロサービスごとにAmazon RDS（MySQL）を持ち、キャッシュにElastiCache、サービス間のメッセージングにApache Kafkaを使う。PayPay公式のSpeaker Deckに載る2020年6月26日の登壇資料は、サービス開始から1年7カ月の2020年4月に利用者が2,800万人を超え、1秒あたりのトランザクション数が伸びて決済のマイクロサービスのAmazon Auroraがボトルネックになったため、MySQL互換で水平に拡張できるTiDBを選び、検証ではAuroraの3倍のトランザクションを処理したと説明する。
+PayPayのプロダクトブログ（2019-04-19）は、話題になった「100億円キャンペーン」を支えるシステムとして全体像を紹介している。それによれば、PayPayのシステムはAWS上のKubernetesのクラスターで動くマイクロサービスの集まりで、アプリ用のBFF、決済、残高、ユーザー、リスク、加盟店、キャンペーン管理の7つのコンポーネントに分かれ、決済のコンポーネントだけで十数個のマイクロサービスがある。
+
+各システムは主にJavaとSpring Bootで書かれ、一部にScalaとNode.jsを使い、マイクロサービスごとにAmazon RDS（MySQL）を持ち、キャッシュにElastiCache、サービス間のメッセージングにApache Kafkaを使う。PayPay公式のSpeaker Deckに載る2020年6月26日の登壇資料は、サービス開始から1年7カ月の2020年4月に利用者が2,800万人を超え、1秒あたりのトランザクション数が伸びて決済のマイクロサービスのAmazon Auroraがボトルネックになったため、MySQL互換で水平に拡張できるTiDBを選び、検証ではAuroraの3倍のトランザクションを処理したと説明する。
 :::
 
 :::fact
-2025年2月19日の記事「Scaling PayPay with Rust」によれば、PayPayは創業の日からJavaとNode.jsで動いてきたが、規模が大きくなるにつれてKubernetes上のCPUとメモリの使用量とサーバー費が増え、2023年末にGraalVM、Go、Rustなどを比べてRustを選んだ。最初の検証では、APIゲートウェイのNginxの各Podに、Actix Webで書いたRustのサイドカー「proxy companion」を置き、認証やヘッダの正規化などの共通処理を移した。トラフィックの少ない機能ではJavaの1.5 CPU・6GBがRustの0.15 CPU・75MBに、次の機能ではNode.jsの40 CPU・24GBが2.4 CPU・240MBに減り、平均の遅延は約30%下がったとしている。2025年11月5日の記事は、PayPayカードが共有のKafkaのクラスターをAmazon MSKで運用し、AWS Glue（Spark）からの毎日の一括投入でほかの書き手の遅延が跳ねた問題を、並列数の調整とzstd圧縮で解いたと書く。年次報告書は、基盤をクラウドネイティブのマイクロサービスと説明し、2026年3月末にPayPay株式会社とPayPay Indiaの従業員の約48%が製品と技術の開発に携わり、その人材は48カ国にわたると書く。Paytm Labsからは、加盟店向けのPayPay My Storeと不正防止・マーケティングに使うソフトウェアのライセンスを受けている。当サイトの実観測（2026-10-07）では、paypay.ne.jp は server: nginx と CloudFront を返した。
+2025年2月19日の記事「Scaling PayPay with Rust」によれば、PayPayは創業の日からJavaとNode.jsで動いてきたが、規模が大きくなるにつれてKubernetes上のCPUとメモリの使用量とサーバー費が増え、2023年末にGraalVM、Go、Rustなどを比べてRustを選んだ。
+
+最初の検証では、APIゲートウェイのNginxの各Podに、Actix Webで書いたRustのサイドカー「proxy companion」を置き、認証やヘッダの正規化などの共通処理を移した。トラフィックの少ない機能ではJavaの1.5 CPU・6GBがRustの0.15 CPU・75MBに、次の機能ではNode.jsの40 CPU・24GBが2.4 CPU・240MBに減り、平均の遅延は約30%下がったとしている。
+
+2025年11月5日の記事は、PayPayカードが共有のKafkaのクラスターをAmazon MSKで運用し、AWS Glue（Spark）からの毎日の一括投入でほかの書き手の遅延が跳ねた問題を、並列数の調整とzstd圧縮で解いたと書く。年次報告書は、基盤をクラウドネイティブのマイクロサービスと説明し、2026年3月末にPayPay株式会社とPayPay Indiaの従業員の約48%が製品と技術の開発に携わり、その人材は48カ国にわたると書く。
+
+Paytm Labsからは、加盟店向けのPayPay My Storeと不正防止・マーケティングに使うソフトウェアのライセンスを受けている。当サイトの実観測（2026-10-07）では、paypay.ne.jp は server: nginx と CloudFront を返した。
 :::
 
 :::guess

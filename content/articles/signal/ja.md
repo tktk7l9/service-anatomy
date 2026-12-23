@@ -131,7 +131,11 @@ SignalのUXは「セキュアであることを意識させない」ことに向
 ::techstack
 
 :::fact
-Signalの暗号プロトコルは2023年9月、鍵合意をPQXDHへ更新した。既存の楕円曲線X25519に耐量子のCRYSTALS-Kyberを重ね、「攻撃者は両方を破らない限り鍵を得られない」構成で、今のうちに暗号文を収集し将来の量子計算機で復号するHarvest Now, Decrypt Later攻撃に先回りした。2025年10月にはさらに、既存のDouble Ratchetと並行して耐量子のSparse Post-Quantum Ratchet（SPQR、鍵カプセル化はML-KEM 768）を動かし、両者の鍵を混ぜる「Triple Ratchet」の段階的な展開を公式ブログで発表した。2026年8月には、セーフティナンバーの照合に加えて、暗号化されたセッションに想定外の相手が入っていないかを確かめる「Automatic Key Verification」を導入している。最初の鍵合意だけでなく、会話の途中で鍵を更新し続ける部分まで耐量子化する。実装も公開されており、クライアント横断の暗号コアlibsignalはRust、サーバー実装Signal-ServerはJavaで、いずれも公式GitHubで確認できる。
+Signalの暗号プロトコルは2023年9月、鍵合意をPQXDHへ更新した。既存の楕円曲線X25519に耐量子のCRYSTALS-Kyberを重ね、「攻撃者は両方を破らない限り鍵を得られない」構成で、今のうちに暗号文を収集し将来の量子計算機で復号するHarvest Now, Decrypt Later攻撃に先回りした。
+
+2025年10月にはさらに、既存のDouble Ratchetと並行して耐量子のSparse Post-Quantum Ratchet（SPQR、鍵カプセル化はML-KEM 768）を動かし、両者の鍵を混ぜる「Triple Ratchet」の段階的な展開を公式ブログで発表した。
+
+2026年8月には、セーフティナンバーの照合に加えて、暗号化されたセッションに想定外の相手が入っていないかを確かめる「Automatic Key Verification」を導入している。最初の鍵合意だけでなく、会話の途中で鍵を更新し続ける部分まで耐量子化する。実装も公開されており、クライアント横断の暗号コアlibsignalはRust、サーバー実装Signal-ServerはJavaで、いずれも公式GitHubで確認できる。
 :::
 
 :::guess

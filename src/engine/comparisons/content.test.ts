@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { ALL_ARTICLES } from "@/engine/articles";
 import { expiredClaims } from "@/engine/content/expires";
+import { longParagraphs, PARAGRAPH_LIMITS } from "@/engine/content/paragraphs";
 import { renderMarkdown } from "@/engine/markdown/render";
 import { locales } from "@/i18n/config";
 import { ALL_COMPARISONS } from "./index";
@@ -48,6 +49,10 @@ describe("cross-cutting consistency of comparison content", () => {
       const html = renderMarkdown(comparison[locale].body);
       expect(html.length).toBeGreaterThan(0);
       expect(html).not.toContain("<script");
+    });
+
+    it.each(locales)("%s: no paragraph is a wall of text (split it at a sentence)", (locale) => {
+      expect(longParagraphs(comparison[locale].body, PARAGRAPH_LIMITS[locale])).toEqual([]);
     });
 
     it.each(locales)("%s: emphasis (**) does not break next to CJK brackets", (locale) => {

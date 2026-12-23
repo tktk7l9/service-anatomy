@@ -167,7 +167,9 @@ Qiita社のエンジニアが2024年12月2日に書いた記事によれば、Qi
 :::
 
 :::fact
-2024年12月1日の記事は、インフラのコスト削減として、2019年から使っていたTreasure Data中心のデータ基盤をBigQuery中心に移したこと、RDSの監査ログをCloudWatch LogsからLambda経由でS3に移したこと、RDSとOpenSearchのサイズを見直し、古い世代のインスタンスをGravitonのr6gやt4gに替えたことを挙げる。Fargateへの移行の理由には、Datadogの課金がホスト単位からタスク単位に変わることも挙げている。当サイトの実観測（2026-10-06）では、qiita.com は server: nginx と CloudFront を返し、Railsの応答に付く x-runtime ヘッダと _qiita_login_session のCookieがあり、HTMLには React on Rails のマウント要素とGoogle Publisher Tagの読み込みがあった。GitHubでは、QiitaのMarkdown処理系 qiita-markdown（Ruby・MIT）と Qiita CLI（TypeScript・Apache-2.0）が公開されている。
+2024年12月1日の記事は、インフラのコスト削減として、2019年から使っていたTreasure Data中心のデータ基盤をBigQuery中心に移したこと、RDSの監査ログをCloudWatch LogsからLambda経由でS3に移したこと、RDSとOpenSearchのサイズを見直し、古い世代のインスタンスをGravitonのr6gやt4gに替えたことを挙げる。Fargateへの移行の理由には、Datadogの課金がホスト単位からタスク単位に変わることも挙げている。
+
+当サイトの実観測（2026-10-06）では、qiita.com は server: nginx と CloudFront を返し、Railsの応答に付く x-runtime ヘッダと _qiita_login_session のCookieがあり、HTMLには React on Rails のマウント要素とGoogle Publisher Tagの読み込みがあった。GitHubでは、QiitaのMarkdown処理系 qiita-markdown（Ruby・MIT）と Qiita CLI（TypeScript・Apache-2.0）が公開されている。
 :::
 
 :::guess

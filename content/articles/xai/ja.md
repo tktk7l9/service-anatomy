@@ -191,7 +191,11 @@ SpaceXがSECに提出したForm S-1（2026-05-20）によれば、xAIは2023年�
 :::
 
 :::fact
-社名の表記は2回変わった。The Verge（2026-05-06）は、Anthropicとの提携の発表でこの会社が初めて「SpaceXAI」を名乗ったこと、Elon Muskが「xAIは独立した会社としては解消され、SpaceXのAI製品であるSpaceXAIになる」と述べたことを伝えた。Business Insider（2026-07-06）によれば、X上のxAIのアカウント名がSpaceXAIに変わり、新しいロゴも公開された。同記事は、SpaceXが2026年6月に上場し、750億ドルを調達、評価額は約1兆7,700億ドルだったとも伝えている。続いてFox Business（2026-10-04）は、「AI」より「Super Intelligence」のほうが技術の能力をよく表すとした米国の大統領令を受けて、MuskがSpaceXAIを「SpaceXSI」に改めると述べたと報じた。当サイトが2026-12-22に確認した範囲では、公式ドキュメントは社名を「SpaceXSI」と書き、grok.comの料金ページのフッターは「SpaceX Super Intelligence LLC」になっている。ドキュメントとAPIのドメインも、x.aiからgrok.comに移った。一方、App Storeの著作権表記（xAI Inc.）や求人ページのURLにはxAIの名前が残る。
+社名の表記は2回変わった。The Verge（2026-05-06）は、Anthropicとの提携の発表でこの会社が初めて「SpaceXAI」を名乗ったこと、Elon Muskが「xAIは独立した会社としては解消され、SpaceXのAI製品であるSpaceXAIになる」と述べたことを伝えた。
+
+Business Insider（2026-07-06）によれば、X上のxAIのアカウント名がSpaceXAIに変わり、新しいロゴも公開された。同記事は、SpaceXが2026年6月に上場し、750億ドルを調達、評価額は約1兆7,700億ドルだったとも伝えている。続いてFox Business（2026-10-04）は、「AI」より「Super Intelligence」のほうが技術の能力をよく表すとした米国の大統領令を受けて、MuskがSpaceXAIを「SpaceXSI」に改めると述べたと報じた。
+
+当サイトが2026-12-22に確認した範囲では、公式ドキュメントは社名を「SpaceXSI」と書き、grok.comの料金ページのフッターは「SpaceX Super Intelligence LLC」になっている。ドキュメントとAPIのドメインも、x.aiからgrok.comに移った。一方、App Storeの著作権表記（xAI Inc.）や求人ページのURLにはxAIの名前が残る。
 :::
 
 :::fact
@@ -218,7 +222,9 @@ GrokのUXは、「どの製品をどれだけ使ったか」を利用者に数�
 - **Grok Botは、会話ではなく仕事の受け渡しを前提にする**。公式ドキュメントによれば、名前と役割を持つBotが、ブラウザ・ファイルシステム・ターミナルを備えたクラウド上のコンピューターで作業を続け、承認が必要なときだけ利用者に戻ってくる。The X SubscriptionではPremium以上に含まれる。
 
 :::fact
-grok.comの料金ページ（2026-12-22確認）は、The X Subscriptionとして、Free（月0ドル）、Plus（月8ドル）、Premium（月30ドル）、Super（月100ドル）、Ultra（月200ドル）を並べている。使える量はPlusを1として、Premiumが4倍、Superが15倍、Ultraが50倍。Plusから、チャット・Grok Build・APIの利用が1つの枠に入り、Xの認証マークも付く。Premiumからは、Grok Bot、画像と動画の生成、クラウドで動くエージェントが加わる。Grok Buildで他社のモデルを使った分は別に請求される。一方、App Store（米国）のGrokの掲載情報（2026-12-22確認）には、いまもSuperGrok Lite 10.00ドル、SuperGrok 30.00ドル、SuperGrok Plus 100.00ドル、SuperGrok Heavy 300.00ドルという旧プランの名前が、追加クレジット（5〜100ドル）と並んでいる（掲載情報は課金の周期を示していない）。販売元はX Corp.だ。
+grok.comの料金ページ（2026-12-22確認）は、The X Subscriptionとして、Free（月0ドル）、Plus（月8ドル）、Premium（月30ドル）、Super（月100ドル）、Ultra（月200ドル）を並べている。使える量はPlusを1として、Premiumが4倍、Superが15倍、Ultraが50倍。Plusから、チャット・Grok Build・APIの利用が1つの枠に入り、Xの認証マークも付く。Premiumからは、Grok Bot、画像と動画の生成、クラウドで動くエージェントが加わる。
+
+Grok Buildで他社のモデルを使った分は別に請求される。一方、App Store（米国）のGrokの掲載情報（2026-12-22確認）には、いまもSuperGrok Lite 10.00ドル、SuperGrok 30.00ドル、SuperGrok Plus 100.00ドル、SuperGrok Heavy 300.00ドルという旧プランの名前が、追加クレジット（5〜100ドル）と並んでいる（掲載情報は課金の周期を示していない）。販売元はX Corp.だ。
 :::
 
 :::guess
@@ -276,7 +282,11 @@ SpaceXの2026年第3四半期（7〜9月）の決算発表（Form 8-K、2026-10-
 :::
 
 :::fact
-計算資源の貸し出しは、S-1に「第三者との計算サービス契約」として書かれている。2026年5月、SpaceXはAnthropicとクラウドサービス契約を結び、AnthropicはCOLOSSUSとCOLOSSUS IIの計算能力の利用に対して、2029年5月まで月12億5,000万ドルを支払う（2026年5〜6月は立ち上げ期間として減額）。契約はどちらの側からも90日前の通知で解約できる。Yahoo Finance（2026-05-06）は、AnthropicがCOLOSSUS 1の全容量、300メガワット超・NVIDIAのGPU 22万基超を使うと伝えた。CNBC（2026-06-05）は、SpaceXの提出書類をもとに、Googleも約11万基のNVIDIAのGPUを月9億2,000万ドルで2026年10月から2029年6月まで借りる契約を結んだと報じている。S-1は、AnthropicとGoogleをAIの競合としても挙げている。Anthropicとの契約はその後さらに広がった。Tesla North（2026-10-26）によれば、Anthropicが10月に提出した上場目論見書は、2026年5月から10月にSpaceXの子会社と結んだ複数の契約の総額を、2029年までで最大1,205億ドルとしている。契約したすべての容量は2026年12月に引き渡される見込みで、そのあとの支払いは月およそ31億ドル。解約できない期間は2027年1月と3月に終わり、以後はどちらの側からも90日前の通知で解約できる。SpaceXのForm 10-Qは、SI部門の顧客1社（名前は伏せて「Customer B」と記載）が第3四半期の会社全体の売上の34.5%を占めたとしている。
+計算資源の貸し出しは、S-1に「第三者との計算サービス契約」として書かれている。2026年5月、SpaceXはAnthropicとクラウドサービス契約を結び、AnthropicはCOLOSSUSとCOLOSSUS IIの計算能力の利用に対して、2029年5月まで月12億5,000万ドルを支払う（2026年5〜6月は立ち上げ期間として減額）。契約はどちらの側からも90日前の通知で解約できる。
+
+Yahoo Finance（2026-05-06）は、AnthropicがCOLOSSUS 1の全容量、300メガワット超・NVIDIAのGPU 22万基超を使うと伝えた。CNBC（2026-06-05）は、SpaceXの提出書類をもとに、Googleも約11万基のNVIDIAのGPUを月9億2,000万ドルで2026年10月から2029年6月まで借りる契約を結んだと報じている。S-1は、AnthropicとGoogleをAIの競合としても挙げている。Anthropicとの契約はその後さらに広がった。
+
+Tesla North（2026-10-26）によれば、Anthropicが10月に提出した上場目論見書は、2026年5月から10月にSpaceXの子会社と結んだ複数の契約の総額を、2029年までで最大1,205億ドルとしている。契約したすべての容量は2026年12月に引き渡される見込みで、そのあとの支払いは月およそ31億ドル。解約できない期間は2027年1月と3月に終わり、以後はどちらの側からも90日前の通知で解約できる。SpaceXのForm 10-Qは、SI部門の顧客1社（名前は伏せて「Customer B」と記載）が第3四半期の会社全体の売上の34.5%を占めたとしている。
 :::
 
 :::fact

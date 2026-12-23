@@ -58,6 +58,9 @@ sources:
   - label: "Banking Dive: Google loses $2B Klarna antitrust case (July 2026)"
     url: "https://www.bankingdive.com/news/google-loses-2b-klarna-antitrust-case-online-shopping-consumer-spending-tech/824235/"
     accessedAt: "2026-12-23"
+  - label: "Klarna: what does interest-free really mean? (US)"
+    url: "https://www.klarna.com/us/articles/what-does-interest-free-really-mean/"
+    accessedAt: "2026-12-23"
 ---
 
 AI could do the work of 700 employees — that's what the company proudly announced. A little over a year later, the same CEO admitted the company "went too far" and quality suffered, and called human operators back. While most companies only ever publicize their AI adoption wins, Klarna has kept exposing real measured data to the world, failures included.
@@ -108,11 +111,17 @@ The initial numbers (resolution time dropping from 11 minutes to under 2, satisf
 Klarna's revenue combines merchant payment processing fees with consumer financial services (interest on installment plans and similar).
 
 :::fact
+According to Klarna's explanation for US customers, Pay in 4, Pay in 30 days and paying in full carry no interest. A late fee is capped at $7 or 25% of the missed payment, whichever is lower. Longer monthly plans are loans issued by WebBank with an APR of 0% to 35.99%. Paying later at a store that is not a partner requires a paid membership. The page does not say what merchants pay.
+:::
+
+:::fact
 Per its official IR release (February 2026), full-year 2025 revenue was $3.5 billion (up 25% year over year), but adjusted operating profit was only $65 million, for an adjusted operating margin of just 1.9%. The company listed on the NYSE in September 2025.
 :::
 
 :::fact
-Per its later official IR release (August 18, 2026), second-quarter 2026 (three months) revenue was $1.042 billion (up 27% year over year), adjusted operating income was $91 million (up 214%), and IFRS net income was $9 million (versus a $53 million loss a year earlier). Adjusted operating income for the first half of 2026 was $159 million, already above the $65 million for all of 2025. At the same time, the company guided third-quarter 2026 adjusted operating income to $5–15 million, calling Q3 its "investment quarter." The actual third quarter of 2026 (announced November 17, 2026) brought GMV of $36.1 billion (up 10% year over year; up 24% in the US) and revenue of $1,009 million (up 12%). Adjusted operating income came in at $21 million, above that guidance, while IFRS showed a net loss of $65 million (a $30 million improvement on a year earlier). Active consumers reached 122 million (up 7%) and merchants 1.35 million (up 59%), and provisions for credit losses were 0.56% of GMV (versus 0.72% a year earlier). Full-year 2026 adjusted operating income guidance was reiterated at $280–$300 million.
+Per its later official IR release (August 18, 2026), second-quarter 2026 (three months) revenue was $1.042 billion (up 27% year over year), adjusted operating income was $91 million (up 214%), and IFRS net income was $9 million (versus a $53 million loss a year earlier). Adjusted operating income for the first half of 2026 was $159 million, already above the $65 million for all of 2025. At the same time, the company guided third-quarter 2026 adjusted operating income to $5–15 million, calling Q3 its "investment quarter."
+
+The actual third quarter of 2026 (announced November 17, 2026) brought GMV of $36.1 billion (up 10% year over year; up 24% in the US) and revenue of $1,009 million (up 12%). Adjusted operating income came in at $21 million, above that guidance, while IFRS showed a net loss of $65 million (a $30 million improvement on a year earlier). Active consumers reached 122 million (up 7%) and merchants 1.35 million (up 59%), and provisions for credit losses were 0.56% of GMV (versus 0.72% a year earlier). Full-year 2026 adjusted operating income guidance was reiterated at $280–$300 million.
 :::
 
 :::fact

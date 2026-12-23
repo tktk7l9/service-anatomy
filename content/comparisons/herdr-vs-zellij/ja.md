@@ -146,7 +146,9 @@ RustとtokioはどちらのCargo.tomlでも確かめられ、Zellijの0.44.0の�
 Herdrの公式サイトには、ほかのツールとの比較表がある。10月にそこでZellijがどう書かれていたかを、言葉どおりに引く。すべてHerdr側の整理であり、Zellij側の見解ではない。
 
 :::fact
-Herdrの比較ページ（2026-10-02取得）は、9つのツールを4つの列に分け、Zellijをtmuxと同じ列「tmux · zellij」に置いている。この列の「種類」は terminal multiplexer（Herdr自身は runtime + clients）。「UIを閉じても作業が残るか」の行は、この列が「yes, detach」、Herdrが「yes, the server owns the terminals」。「エージェントの状態の意味づけ」の行は、Herdrが「blocked · working · done · idle」、この列は「—」。「エージェントが自分で叩けるAPI」の行は、Herdrが「read · send · wait · split · attach」、この列は「terminal scripting」。同じページの1行の対比は「Zellij is a friendlier workspace for humans in terminals. Herdr is a runtime for agents in terminals: state, waits, direct attach, and an API.」と書く。ページは、列は「カテゴリであって敵ではない」とも述べている。
+Herdrの比較ページ（2026-10-02取得）は、9つのツールを4つの列に分け、Zellijをtmuxと同じ列「tmux · zellij」に置いている。この列の「種類」は terminal multiplexer（Herdr自身は runtime + clients）。「UIを閉じても作業が残るか」の行は、この列が「yes, detach」、Herdrが「yes, the server owns the terminals」。「エージェントの状態の意味づけ」の行は、Herdrが「blocked · working · done · idle」、この列は「—」。
+
+「エージェントが自分で叩けるAPI」の行は、Herdrが「read · send · wait · split · attach」、この列は「terminal scripting」。同じページの1行の対比は「Zellij is a friendlier workspace for humans in terminals. Herdr is a runtime for agents in terminals: state, waits, direct attach, and an API.」と書く。ページは、列は「カテゴリであって敵ではない」とも述べている。
 :::
 
 Herdrが引いた線は「端末を残すかどうか」ではなかった。その行では両者とも「yes」だ。線は「どのペインがエージェントで、いま何をしているかをサーバーが知っているか」に引かれていた。
@@ -234,7 +236,9 @@ HerdrはSSHに寄せている。TUIには、手元から1つの遠隔セッシ�
 数字は、断りのないかぎり2026年10月2日（UTC）にGitHubのAPIから取得した。
 
 :::fact
-herdrdev/herdr は2026年3月27日に作成され、スターは41,854、フォークは3,240、ライセンスはApache 2.0。リリースは94件で、うち事前公開版でないものが59件、最新は2026年9月29日の v0.9.3。zellij-org/zellij は2020年9月1日に作成され、スターは35,623、フォークは1,472、ライセンスはMIT。リリースは71件で、最新は2026年8月28日の v0.45.1。Herdrの初版が出た2026年3月27日以降に限ると、Zellijの安定版リリースは5件（v0.44.1からv0.45.1まで）、Herdrは59件だった。2026年12月に見直すと、Herdr TUIの安定版の最新は10月14日の v0.9.5 で、公式ページのスターの表示は55,828に増えていた（12月22日）。新しい系統は別のリポジトリで、herdr-core が12月1日の0.1.23、デスクトップアプリが12月8日の0.1.21まで進んでいる。Zellijには11月11日に v0.46.0、続いて v0.46.1 のタグが付いている。
+herdrdev/herdr は2026年3月27日に作成され、スターは41,854、フォークは3,240、ライセンスはApache 2.0。リリースは94件で、うち事前公開版でないものが59件、最新は2026年9月29日の v0.9.3。zellij-org/zellij は2020年9月1日に作成され、スターは35,623、フォークは1,472、ライセンスはMIT。リリースは71件で、最新は2026年8月28日の v0.45.1。Herdrの初版が出た2026年3月27日以降に限ると、Zellijの安定版リリースは5件（v0.44.1からv0.45.1まで）、Herdrは59件だった。
+
+2026年12月に見直すと、Herdr TUIの安定版の最新は10月14日の v0.9.5 で、公式ページのスターの表示は55,828に増えていた（12月22日）。新しい系統は別のリポジトリで、herdr-core が12月1日の0.1.23、デスクトップアプリが12月8日の0.1.21まで進んでいる。Zellijには11月11日に v0.46.0、続いて v0.46.1 のタグが付いている。
 :::
 
 :::fact

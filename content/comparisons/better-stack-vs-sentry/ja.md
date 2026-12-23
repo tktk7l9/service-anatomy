@@ -54,7 +54,9 @@ sources:
 ## 何が重なり、何が重ならないか
 
 :::fact
-Better Stackの公式ドキュメント（2026-11-02閲覧）は、自社のエラー追跡を「AI-native error tracking built on Better Stack」と呼び、「Sentry SDK-compatible at 1/6th the price」と書く。既存のSentry SDKのまま「データをBetter Stackに送るだけ」でよく、JavaScript・Python・Go・Ruby・Java・.NET・PHPなど100以上のプラットフォームでエラーを追えるという。SentryのJavaScript SDK（sentry-javascript）のLICENSEはMITで、Better Stackのこの使い方を妨げる条件はない。Sentryのトップページは、エラー・ログ・リプレイ・スパン・プロファイル・メトリクスを同じトレースでつなぐと書き、AIのSeerとMCPサーバーを製品として並べる。Better Stackのトップページは、eBPFによるサービスマップ（トレース）、ログ、OpenTelemetryのトレース、インフラ監視、エラー追跡、インシデント管理、ステータスページ、AI SRE、稼働監視、セッションリプレイを含むリアルユーザーモニタリングを並べる。
+Better Stackの公式ドキュメント（2026-11-02閲覧）は、自社のエラー追跡を「AI-native error tracking built on Better Stack」と呼び、「Sentry SDK-compatible at 1/6th the price」と書く。既存のSentry SDKのまま「データをBetter Stackに送るだけ」でよく、JavaScript・Python・Go・Ruby・Java・.NET・PHPなど100以上のプラットフォームでエラーを追えるという。
+
+SentryのJavaScript SDK（sentry-javascript）のLICENSEはMITで、Better Stackのこの使い方を妨げる条件はない。Sentryのトップページは、エラー・ログ・リプレイ・スパン・プロファイル・メトリクスを同じトレースでつなぐと書き、AIのSeerとMCPサーバーを製品として並べる。Better Stackのトップページは、eBPFによるサービスマップ（トレース）、ログ、OpenTelemetryのトレース、インフラ監視、エラー追跡、インシデント管理、ステータスページ、AI SRE、稼働監視、セッションリプレイを含むリアルユーザーモニタリングを並べる。
 :::
 
 :::fact
@@ -122,7 +124,11 @@ Sentryは、サーバーのソースをFunctional Source License（FSL）で公�
 ## エラーのあとに何が起きるか
 
 :::fact
-Better Stackの料金ページによれば、Responder（「Incidents + Telemetry」）には当番のスケジュールが含まれ、オンコールとインシデント管理の欄に「電話の呼び出し無制限」「SMS無制限」とある。ステータスページは無料枠に1つ含まれる。エラー追跡のページは、LinearやJiraへのチケット作成、オンコール担当へのエスカレーション、SlackとMicrosoft Teamsでの確認・解決の操作を挙げ、AI SREについては「承認なしに自動で操作することはない」と書く。Sentryのトップページによれば、Seerはログ・コミット・トレース・スタックトレースから「どこで」だけでなく「なぜ」失敗したかを説明し、マージできる修正パッチを作り、プルリクエストをエラーと性能の履歴と照らして退行を出荷前に見つける。2026-11-02の料金ドキュメントでは、Seerはアクティブなコントリビューター（Seerを有効にしたリポジトリに月2件以上のプルリクエストを出した人）1人あたり月40ドルだった。2026-12-21に確認した料金ページとドキュメント（最終更新12月18日）では人数課金がなくなり、クレジットの従量課金になっている。Team・Business・Enterpriseの有料プランには請求期間ごとに5ドル分のSeerクレジットが付き、超える分は1クレジット0.01ドルで、LLMのトークン費用に5%を上乗せした額だという。PAYG予算とは別に請求される点は変わらない。
+Better Stackの料金ページによれば、Responder（「Incidents + Telemetry」）には当番のスケジュールが含まれ、オンコールとインシデント管理の欄に「電話の呼び出し無制限」「SMS無制限」とある。ステータスページは無料枠に1つ含まれる。エラー追跡のページは、LinearやJiraへのチケット作成、オンコール担当へのエスカレーション、SlackとMicrosoft Teamsでの確認・解決の操作を挙げ、AI SREについては「承認なしに自動で操作することはない」と書く。
+
+Sentryのトップページによれば、Seerはログ・コミット・トレース・スタックトレースから「どこで」だけでなく「なぜ」失敗したかを説明し、マージできる修正パッチを作り、プルリクエストをエラーと性能の履歴と照らして退行を出荷前に見つける。2026-11-02の料金ドキュメントでは、Seerはアクティブなコントリビューター（Seerを有効にしたリポジトリに月2件以上のプルリクエストを出した人）1人あたり月40ドルだった。
+
+2026-12-21に確認した料金ページとドキュメント（最終更新12月18日）では人数課金がなくなり、クレジットの従量課金になっている。Team・Business・Enterpriseの有料プランには請求期間ごとに5ドル分のSeerクレジットが付き、超える分は1クレジット0.01ドルで、LLMのトークン費用に5%を上乗せした額だという。PAYG予算とは別に請求される点は変わらない。
 :::
 
 :::guess

@@ -6,7 +6,7 @@ lead: "2023年8月、SBI証券は「ゼロ革命」と題して、オンライ�
 category: consumer-app
 tags: [fintech, securities, investing, nisa, aws, points]
 publishedAt: "2026-09-29"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.sbisec.co.jp/"
 # Affiliate link placeholder: the owner must join the SBI Securities program on
@@ -97,6 +97,18 @@ sources:
   - label: "Voix: SBI証券のFX株券担保サービスの障害と対応（2026年10月）"
     url: "https://voix.jp/money/stock-trading/34127/"
     accessedAt: "2026-12-22"
+  - label: "金融庁: インターネット取引サービスへの不正アクセス・不正取引の状況（2026-12-11、PDF）"
+    url: "https://www.fsa.go.jp/ordinary/chuui/chuui_phishing/20261211.pdf"
+    accessedAt: "2026-12-23"
+  - label: "SBI証券: 今般のフィッシング詐欺等による不正アクセス等の補償対応について"
+    url: "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=none&dir=info&file=home_info250502_compensation.html"
+    accessedAt: "2026-12-23"
+  - label: "SBI証券 FAQ: パスキー認証は必須になりますか？"
+    url: "https://faq.sbisec.co.jp/answer/6937e6e3b14749ed0cd6062a/"
+    accessedAt: "2026-12-23"
+  - label: "@IT: SBI証券が警告したGoogle・Appleアカウント経由の口座乗っ取り（2026-10-09）"
+    url: "https://atmarkit.itmedia.co.jp/ait/articles/2610/09/news034.html"
+    accessedAt: "2026-12-23"
 ---
 
 証券会社の商売は、長く「売買のたびに手数料をもらう」ことだった。ネット証券はその手数料を下げることで対面の証券会社から客を奪ってきたが、SBI証券は2023年に、国内株式の売買手数料そのものをゼロにした。それでも2年半後の決算は過去最高を更新している。手数料の代わりに何が収益を支えているのか、その答えは決算資料の円グラフと、取引システムの作り方と、ポイントの提携網に表れている。
@@ -138,6 +150,18 @@ SBI証券のUXは、「最初の1円を払わせない」ことと、「他社�
 
 :::fact
 2024年4月23日のAWSのプレスリリースによれば、SBI証券は国内株式のオンライン取引システムをAWSの東京リージョンへ移し、複数のアベイラビリティゾーンを使って、1日あたり1億に及ぶ取引サイトへのアクセスと約360万件の発注を処理している。インフラはAWS CDKでコードとして定義してCloudFormationで構築し、手作業だった障害試験はAWS Fault Injection Serviceで自動化し、トラフィックの急増はAWS Distributed Load Testingで模擬する。リリースは、2026年をめどにその他の業務システムもAWSへ順次移す予定だとしている。
+:::
+
+:::fact
+ログインの設計は、2025年に広がった証券口座の乗っ取りで大きく変わった。金融庁のまとめ（2026-12-11公表）では、2025年1月から2026年11月までに、証券会社全体で不正な取引が10,921件あり、勝手に売られた額は約4,458億円、買われた額は約3,903億円にのぼる。会社ごとの内訳は示されていない。
+
+SBI証券は2025年10月25日にパスキー認証を導入した。それまでに起きた被害は、原則として損害の50%を金銭で補償し、手数料も全額補償する。2025年10月26日以降の被害は、パスワードの管理やセキュリティ機能の使い方を1件ずつ調べて、補償するかどうかと内容を決める方針に改めている。FAQによれば、パスキーは2026年6月30日から原則必須だが、設定までの間はユーザーネームとパスワードでもログインできる。
+
+2026年10月2日には、パスキーを保存しているGoogleやAppleのアカウントのほうが乗っ取られる手口に注意を呼びかけた。同社は、他社で起きた例にもとづく注意で、自社の口座では被害を確認していないと説明している（@IT、2026-10-09）。
+:::
+
+:::guess
+つまり、利用者から見た守りの境目は、証券会社のログイン画面から、パスキーを預けているスマートフォンやクラウドのアカウントへ移っているとみられる。SBI証券の口座を守りたい人は、GoogleやAppleのアカウントの2段階認証と、復旧用の電話番号やメールアドレスも合わせて確かめておくのがよさそうだ。
 :::
 
 :::fact

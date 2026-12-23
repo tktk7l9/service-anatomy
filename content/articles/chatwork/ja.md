@@ -154,7 +154,11 @@ Chatworkの体験は「ITに詳しくない会社でも、社外の人とすぐ�
 ::techstack
 
 :::fact
-kubellのエンジニアブログ「kubell Creator's Note」によれば、Chatworkの中核は長くPHPのモノリスで、メッセージまわりはScalaで作り直されてきた。2020年12月10日の記事は、メッセージの投稿と読み出しを担うFalcon（HBase・Kafka・Akka）、外部にイベントを配るWebhook（Kafka・Amazon Aurora）、OAuthの認可サーバー（Aurora・ElastiCache・SQS・S3）、リアクションの永続化（DynamoDB）、メッセージ検索のインデックス作成（Kafka・Amazon Elasticsearch Service）、GraalVMのネイティブイメージをAWS Lambdaで動かすリンクプレビューを並べる。2020年11月18日の記事は、PHPのシステムをEC2からKubernetesに移し、EKSでテスト・ステージング・本番を1つのマルチテナントクラスターに載せ、約3カ月ごとに新しいクラスターを作って移すBlue/Greenで更新すると説明し、当時のアプリケーションはScalaが6つ、PHPが6つだったと書く。2023年12月9日の記事は、Karpenterを試したうえで採用せず、Cluster Autoscalerと低優先度のバルーン用Podでノードの余力を確保する運用を説明している。
+kubellのエンジニアブログ「kubell Creator's Note」によれば、Chatworkの中核は長くPHPのモノリスで、メッセージまわりはScalaで作り直されてきた。
+
+2020年12月10日の記事は、メッセージの投稿と読み出しを担うFalcon（HBase・Kafka・Akka）、外部にイベントを配るWebhook（Kafka・Amazon Aurora）、OAuthの認可サーバー（Aurora・ElastiCache・SQS・S3）、リアクションの永続化（DynamoDB）、メッセージ検索のインデックス作成（Kafka・Amazon Elasticsearch Service）、GraalVMのネイティブイメージをAWS Lambdaで動かすリンクプレビューを並べる。
+
+2020年11月18日の記事は、PHPのシステムをEC2からKubernetesに移し、EKSでテスト・ステージング・本番を1つのマルチテナントクラスターに載せ、約3カ月ごとに新しいクラスターを作って移すBlue/Greenで更新すると説明し、当時のアプリケーションはScalaが6つ、PHPが6つだったと書く。2023年12月9日の記事は、Karpenterを試したうえで採用せず、Cluster Autoscalerと低優先度のバルーン用Podでノードの余力を確保する運用を説明している。
 :::
 
 :::fact

@@ -218,7 +218,9 @@ Doistのプレスリリース（2026年1月21日）によれば、2025年11月19
 :::
 
 :::fact
-公式エンジニアリングブログによれば、サーバー側のデータベースはAmazon AuroraのMySQL 8.0で（「When IN(…) is Not Enough」2025年6月）、本番のコードはAWS Fargateで動き、本番の調査用コンソールも利用時間を決めたFargateタスクとして立ち上げ、Tailscale経由でつなぐ（2023年12月）。WebアプリはTypeScriptとReduxで書かれ（2022年1月）、リッチテキストの編集には、Tiptapを土台に自社で作ったTypistを使う。iOSアプリは2025年夏に、手元のデータベースをRealmからSQLiteベースのGRDBに移した（2026年1月）。2022年4月の「Choosing a Multiplatform Stack」では、AndroidとAppleのプラットフォーム、Web、Windowsでロジックを共有する手段として、JavaScript・Go・Rust・Kotlin Multiplatformを比べ、Appleのプラットフォームで性能（一部のテストではSwiftのネイティブ実装より速い）と相互運用性を試した結果、Kotlin Multiplatformを「唯一検討に値する」と結論づけた。一方で同年1月の記事は、検索式のパーサーFilteristをKotlinからJavaScriptに書き出す実験について、「本番投入にはまだ早い」とまとめている。
+公式エンジニアリングブログによれば、サーバー側のデータベースはAmazon AuroraのMySQL 8.0で（「When IN(…) is Not Enough」2025年6月）、本番のコードはAWS Fargateで動き、本番の調査用コンソールも利用時間を決めたFargateタスクとして立ち上げ、Tailscale経由でつなぐ（2023年12月）。WebアプリはTypeScriptとReduxで書かれ（2022年1月）、リッチテキストの編集には、Tiptapを土台に自社で作ったTypistを使う。iOSアプリは2025年夏に、手元のデータベースをRealmからSQLiteベースのGRDBに移した（2026年1月）。
+
+2022年4月の「Choosing a Multiplatform Stack」では、AndroidとAppleのプラットフォーム、Web、Windowsでロジックを共有する手段として、JavaScript・Go・Rust・Kotlin Multiplatformを比べ、Appleのプラットフォームで性能（一部のテストではSwiftのネイティブ実装より速い）と相互運用性を試した結果、Kotlin Multiplatformを「唯一検討に値する」と結論づけた。一方で同年1月の記事は、検索式のパーサーFilteristをKotlinからJavaScriptに書き出す実験について、「本番投入にはまだ早い」とまとめている。
 :::
 
 :::guess

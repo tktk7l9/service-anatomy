@@ -172,11 +172,17 @@ Squarespaceの体験は、デザインの出来で選ばれ、そのあと商売
 ::techstack
 
 :::fact
-Google Cloudの導入事例ページ（2026-10-07確認）は、Squarespaceが拡張性と機動性に限界のあった自社のデータセンターから、重要なワークロードをGoogle Cloudへ移していると書く。QA・本番前の環境から始め、ステージングと本番が続く段取りで、分析基盤は先にGoogle Cloudへ移しており、まもなくデータセンターを閉じるという。自動化でデータベースの用意にかかる時間は2日から25分になったとし、使う製品にBigQuery、Cloud Storage、Cloud SQL、Google Kubernetes Engineを挙げる。公式エンジニアリングブログ（2025-05-13）によれば、ACIDが必要な業務の土台にしてきたPostgreSQLは水平に拡張できず、垂直の拡張も限界に達していたため、分散データベースのCockroachDBへ多くのデータベースを移した。移行はPostgreSQLの変更を論理デコーディングとDebeziumでKafkaに流し、テーブルごとのApache BeamのパイプラインでCockroachDBに書き込む方式で、Google CloudのDataflow Runner上で動かし、問題が出ればPostgreSQLへ書き戻す逆向きの経路も用意した。多くのシステムでは切り替えの時点でデータの99.99%超が最新の状態にそろい、目立った書き込みの停止なしに移せたとする。
+Google Cloudの導入事例ページ（2026-10-07確認）は、Squarespaceが拡張性と機動性に限界のあった自社のデータセンターから、重要なワークロードをGoogle Cloudへ移していると書く。QA・本番前の環境から始め、ステージングと本番が続く段取りで、分析基盤は先にGoogle Cloudへ移しており、まもなくデータセンターを閉じるという。自動化でデータベースの用意にかかる時間は2日から25分になったとし、使う製品にBigQuery、Cloud Storage、Cloud SQL、Google Kubernetes Engineを挙げる。
+
+公式エンジニアリングブログ（2025-05-13）によれば、ACIDが必要な業務の土台にしてきたPostgreSQLは水平に拡張できず、垂直の拡張も限界に達していたため、分散データベースのCockroachDBへ多くのデータベースを移した。移行はPostgreSQLの変更を論理デコーディングとDebeziumでKafkaに流し、テーブルごとのApache BeamのパイプラインでCockroachDBに書き込む方式で、Google CloudのDataflow Runner上で動かし、問題が出ればPostgreSQLへ書き戻す逆向きの経路も用意した。多くのシステムでは切り替えの時点でデータの99.99%超が最新の状態にそろい、目立った書き込みの停止なしに移せたとする。
 :::
 
 :::fact
-同じブログの2024年3月21日の記事によれば、画像や動画を管理するアセットライブラリのサービスAlexandriaは、資産の記録をGoogle Cloud Storageのオブジェクトに保存し、使われているライブラリだけをメモリに載せる。Cloud Storageは同じオブジェクトへの書き込みが毎秒1回に制限され、書き込みの遅延にもばらつきがあったため、Cloud Spannerで書き込みを先に受けて後から書き出すライトバックキャッシュを作った。2026年3月30日の記事は、Squarespaceのエンジニアが提案した`<video>`と`<audio>`の遅延読み込み（loading="lazy"）がHTML Standardに採用され、FirefoxとWebKitの実装を寄贈し、Chromiumの開発者と協力した実装がGoogle Chromeに入ったと書く。ドメインについては公式ニュースルーム（2024-11-14）が、Google Cloud DNSなどによるプレミアムDNS、DNSSEC、Let's Encryptの無料証明書を全ドメインに付けると説明する。当サイトの実観測（2026-10-07）では、www.squarespace.com は server: Squarespace を返し、料金ページのHTMLにはNext.jsのRSCペイロードが含まれていた。画像と静的ファイルの static1.squarespace.com と images.squarespace-cdn.com は、Varnishと、Fastlyの形式のx-served-byヘッダを返した。
+同じブログの2024年3月21日の記事によれば、画像や動画を管理するアセットライブラリのサービスAlexandriaは、資産の記録をGoogle Cloud Storageのオブジェクトに保存し、使われているライブラリだけをメモリに載せる。Cloud Storageは同じオブジェクトへの書き込みが毎秒1回に制限され、書き込みの遅延にもばらつきがあったため、Cloud Spannerで書き込みを先に受けて後から書き出すライトバックキャッシュを作った。
+
+2026年3月30日の記事は、Squarespaceのエンジニアが提案した`<video>`と`<audio>`の遅延読み込み（loading="lazy"）がHTML Standardに採用され、FirefoxとWebKitの実装を寄贈し、Chromiumの開発者と協力した実装がGoogle Chromeに入ったと書く。ドメインについては公式ニュースルーム（2024-11-14）が、Google Cloud DNSなどによるプレミアムDNS、DNSSEC、Let's Encryptの無料証明書を全ドメインに付けると説明する。
+
+当サイトの実観測（2026-10-07）では、www.squarespace.com は server: Squarespace を返し、料金ページのHTMLにはNext.jsのRSCペイロードが含まれていた。画像と静的ファイルの static1.squarespace.com と images.squarespace-cdn.com は、Varnishと、Fastlyの形式のx-served-byヘッダを返した。
 :::
 
 :::fact
