@@ -89,6 +89,9 @@ sources:
   - label: "Meta技術ブログ: WhatsAppの安全を守るRust（2026-01-27）"
     url: "https://engineering.fb.com/2026/01/27/security/rust-at-scale-security-whatsapp/"
     accessedAt: "2026-12-23"
+  - label: "WhatsApp公式ブログ: バックアップの暗号化に指紋や顔を使う（2025-10-30）"
+    url: "https://blog.whatsapp.com/encrypting-your-whatsapp-chat-backup-just-got-easier?lang=ja"
+    accessedAt: "2026-12-23"
   - label: "Meta決算発表（Morningstar掲載）: 2026年第3四半期（2026-10-21）"
     url: "https://www.morningstar.com/news/pr-newswire/20261021sf75627/meta-reports-third-quarter-2026-results"
     accessedAt: "2026-12-23"
@@ -166,7 +169,7 @@ LINEが「日本の暮らしの入口」なら、WhatsAppは「国境をまた�
 
 1. **6桁の数字は、だれにも教えない**。家族や「サポートの担当者」を名乗る人に聞かれても同じだ。この数字を渡すと、アカウントを乗っ取られる。
 2. **公式サイトの外で見つけたQRコードを読み取らない**。ほかの人の端末が、自分のアカウントにつながってしまうことがある。つながっている端末は、アプリの一覧で確かめられる。
-3. **バックアップにも鍵をかける**。会話は端末の間では暗号化されるが、GoogleやiCloudへのバックアップを暗号化するかどうかは、自分で選ぶ。パスワードか64桁の鍵を設定でき、なくすと戻せない。
+3. **バックアップにも鍵をかける**。会話は端末の間では暗号化されるが、GoogleやiCloudへのバックアップを暗号化するかどうかは、自分で選ぶ。「設定」「チャット」「チャットのバックアップ」の中にある。2025年10月からは、指紋や顔、画面ロックのコードを鍵にできる。パスワードか64桁の鍵を選んだ場合は、なくすと戻せない。
 4. **アプリを最新にする**。次の欠陥は、更新していれば塞がっている。
 
 :::fact

@@ -89,6 +89,9 @@ sources:
   - label: "Engineering at Meta: Rust at scale for WhatsApp security (2026-01-27)"
     url: "https://engineering.fb.com/2026/01/27/security/rust-at-scale-security-whatsapp/"
     accessedAt: "2026-12-23"
+  - label: "WhatsApp blog: lock your backup with a fingerprint or face (2025-10-30, in Japanese)"
+    url: "https://blog.whatsapp.com/encrypting-your-whatsapp-chat-backup-just-got-easier?lang=ja"
+    accessedAt: "2026-12-23"
   - label: "Meta results for Q3 2026, via Morningstar (2026-10-21)"
     url: "https://www.morningstar.com/news/pr-newswire/20261021sf75627/meta-reports-third-quarter-2026-results"
     accessedAt: "2026-12-23"
@@ -166,7 +169,7 @@ The contents of your chats are protected. That is why attackers go after the acc
 
 1. **Never tell anyone the six digits**. This holds even if the person says they are family or support staff. With that code, they can take over your account.
 2. **Do not scan QR codes found outside the official site**. Someone else's device can end up linked to your account. The app has a list where you can check linked devices.
-3. **Lock your backup too**. Chats are encrypted between devices, but whether the backup to Google or iCloud is encrypted is your choice. You can set a password or a 64-digit key, and if you lose it the backup cannot be restored.
+3. **Lock your backup too**. Chats are encrypted between devices, but whether the backup to Google or iCloud is encrypted is your choice. It is under Settings, Chats, Chat backup. Since October 2025 your fingerprint, face or screen lock can serve as the key. If you choose a password or a 64-digit key instead and lose it, the backup cannot be restored.
 4. **Keep the app up to date**. The flaws below are closed if you have updated.
 
 :::fact
