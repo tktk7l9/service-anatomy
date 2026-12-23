@@ -6,7 +6,7 @@ lead: "Send a request to netflix.com and the via header lines up an AWS us-west-
 category: media
 tags: [streaming, video, aws, cdn, microservices]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.netflix.com/"
 vendor: "Netflix, Inc."
@@ -77,6 +77,12 @@ sources:
   - label: "Engadget: Paramount agrees to buy Warner Bros. Discovery, pays Netflix $2.8 billion for breakup (2026-02-27)"
     url: "https://www.engadget.com/entertainment/paramount-agrees-to-buy-warner-bros-discovery-pays-netflix-28-billion-for-breakup-215936514.html"
     accessedAt: "2026-12-22"
+  - label: "Netflix: 2026 World Baseball Classic most watched on Netflix Japan (2026-03-25, in Japanese)"
+    url: "https://about.netflix.com/ja/news/2026-world-baseball-classic-most-watched-netflix-japan"
+    accessedAt: "2026-12-23"
+  - label: "Fortune: Reed Hastings to depart the Netflix board (2026-04-16)"
+    url: "https://fortune.com/2026/04/16/netflix-reed-hastings-depart-board-warner-stock-results/"
+    accessedAt: "2026-12-23"
 ---
 
 ## Service overview
@@ -85,6 +91,12 @@ Netflix is a video streaming service operating in over 190 countries. It began i
 
 :::fact
 According to the 10-K and the January 2026 earnings release, fiscal 2025 revenue was $45.2 billion, up 16% year over year, with operating income of $13.3 billion (a 29.5% operating margin) and net income of $11.0 billion. Paid memberships crossed 325 million in Q4, and advertising revenue exceeded $1.5 billion — 2.5 times the prior year. Revenue guidance for 2026 started at $50.7–51.7 billion and was narrowed to $51.0–51.4 billion with the Q2 results in July 2026. Q2 revenue was $12.6 billion (up 13% year over year) at a 33.4% operating margin. Ad revenue was expected to reach about $3 billion in 2026, roughly doubling (lowered to about $2.7 billion in the Q3 shareholder letter in October).
+:::
+
+:::fact
+In Japan, the most-watched single title of 2026 was not a series but a baseball broadcast. According to an official announcement (March 25, 2026), Netflix streamed all 47 games of the 2026 World Baseball Classic exclusively in Japan, to 31.4 million viewers in total. Japan vs. Australia drew 17.9 million, more than any series, film or anime Netflix has shown in the country.
+
+The face of the company changed too. Reed Hastings, who founded it in 1997, announced that he would not stand for re-election to the board at the June 2026 shareholder meeting, ending 29 years with the company (Fortune, April 16, 2026). Co-CEOs Ted Sarandos and Greg Peters have run it since January 2023.
 :::
 
 :::pull

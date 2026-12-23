@@ -6,7 +6,7 @@ lead: "netflix.comにリクエストを送ると、viaヘッダーにAWS us-west
 category: media
 tags: [streaming, video, aws, cdn, microservices]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.netflix.com/"
 vendor: "Netflix, Inc."
@@ -77,6 +77,12 @@ sources:
   - label: "Engadget: ParamountがWarner Bros. Discoveryを買収へ、Netflixに28億ドルを支払う（2026-02-27）"
     url: "https://www.engadget.com/entertainment/paramount-agrees-to-buy-warner-bros-discovery-pays-netflix-28-billion-for-breakup-215936514.html"
     accessedAt: "2026-12-22"
+  - label: "Netflix公式: 2026 ワールド・ベースボール・クラシック、日本で最も視聴された配信に（2026-03-25）"
+    url: "https://about.netflix.com/ja/news/2026-world-baseball-classic-most-watched-netflix-japan"
+    accessedAt: "2026-12-23"
+  - label: "Fortune: Reed Hastings氏がNetflixの取締役を退任へ（2026-04-16、英語）"
+    url: "https://fortune.com/2026/04/16/netflix-reed-hastings-depart-board-warner-stock-results/"
+    accessedAt: "2026-12-23"
 ---
 
 ## サービス解説
@@ -85,6 +91,12 @@ Netflixは世界190カ国超で展開する映像ストリーミングサービ�
 
 :::fact
 年次報告書（10-K）と2026年1月の決算発表によれば、2025年度通期の売上は452億ドルで前年比16%増、営業利益は133億ドル（営業利益率29.5%）、純利益は110億ドル。第4四半期に有料メンバーシップは3億2,500万を突破し、広告収入は15億ドル超と前年の2.5倍に伸びた。2026年通期の売上ガイダンスは当初507億〜517億ドルで、2026年7月の第2四半期決算で510億〜514億ドルに絞り込まれた。第2四半期の売上は126億ドル（前年比13%増）、営業利益率は33.4%。2026年の広告収入は約30億ドルと、ほぼ倍増を見込んでいた（10月の第3四半期株主向けレターで約27億ドルに下方修正）。
+:::
+
+:::fact
+日本では2026年、作品ではなく野球の中継が、いちばん見られた1本になった。公式発表（2026-03-25）によれば、Netflixは2026年のワールド・ベースボール・クラシック全47試合を日本で独占配信し、合わせて3,140万人が見た。日本対オーストラリア戦は1,790万人で、ドラマや映画、アニメを抜いて、日本で最も見られた1つの配信になった。
+
+会社の顔も替わった。1997年に会社をつくったReed Hastings氏は、2026年6月の株主総会で取締役に立候補せず、29年続けて経営に関わった会社を離れると発表した（Fortune、2026-04-16）。経営は、2023年1月からTed Sarandos氏とGreg Peters氏の2人のCEOが担っている。
 :::
 
 :::pull
