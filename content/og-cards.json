@@ -651,6 +651,12 @@
     "siteName": "Perplexity AI",
     "fetchedAt": "2026-07-23"
   },
+  "pinterest": {
+    "url": "https://www.pinterest.com/",
+    "title": "Pinterest",
+    "fetchedAt": "2026-12-23",
+    "siteName": "Pinterest"
+  },
   "pixelpot": {
     "url": "https://pixelpot.smak.works/",
     "title": "PixelPot — 歩いて育てる、世界にひとつの植物",
