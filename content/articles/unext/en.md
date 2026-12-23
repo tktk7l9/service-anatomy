@@ -98,7 +98,7 @@ sources:
 
 U-NEXT is a Japanese service that puts films, drama, anime, sport, magazines and e-books under one contract. At the end of August 2026 it had 5.4 million paying members, the most of any video service run by a Japanese company.
 
-At ¥2,189 a month it looks expensive next to [Netflix](/en/articles/netflix) from ¥890 or Prime Video from ¥600. People still choose it for the 1,200 points that come back every month and for the breadth of its catalog. This article uses public information to look at **what you end up paying** and **which days to join and leave so that you do not lose money**.
+At ¥2,189 a month it looks expensive next to [Netflix](/en/articles/netflix) from ¥990 or Prime Video from ¥600. People still choose it for the 1,200 points that come back every month and for the breadth of its catalog. This article uses public information to look at **what you end up paying** and **which days to join and leave so that you do not lose money**.
 
 ## Service overview
 
