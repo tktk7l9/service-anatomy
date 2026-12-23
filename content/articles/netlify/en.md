@@ -186,6 +186,21 @@ sources:
   - label: "The Hacker News: Attackers run malicious code in Gemini CLI and other builds via unmerged pull requests (2026-12-21)"
     url: "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
     accessedAt: "2026-12-22"
+upcoming:
+  - date: "2027-01-07"
+    kind: "price"
+    title: "Netlify Server starts to bill existing accounts"
+    summary: "Netlify Server becomes generally available at 3 credits per hour for each GB of memory, and accounts created before December 16, 2026 are billed from this day. It stops after five idle minutes, and costs nothing while stopped."
+    advice: "Check that no trial server is left running. On the free plan, projects pause until the next month once the credits are used up."
+    sourceUrls:
+      - "https://www.netlify.com/changelog/2026-12-08-netlify-server-pricing/"
+  - date: "2027-07-01"
+    kind: "ending"
+    title: "Functions in Lambda compatibility mode can no longer be deployed"
+    summary: "The mode that runs functions written for AWS Lambda ends. From this day, a deploy that contains one is refused."
+    advice: "Rewrite them for the current API, or add the official compatibility package."
+    sourceUrls:
+      - "https://docs.netlify.com/build/functions/lambda-compatibility/"
 ---
 
 Netlify is a hosting platform for web applications that takes a connected Git repository, or simply a folder dropped onto it, through build and global delivery. It competes in the same market as [Vercel](/en/articles/vercel), dissected on this site, and its 2020 press release described it as a web development platform "based on Git workflows and the modern JAMstack web architecture it pioneered." The difference is that Vercel owns a framework, Next.js, as its front door, while Netlify has no framework of its own as a front door and has sold the promise that every framework runs the same way. It acquired Gatsby in 2023 but pledged to keep Gatsby open source, and its documentation lists setups for many frameworks, including Next.js, Astro and SvelteKit. Between 2025 and 2026, the company rebuilt its pricing, its execution layer, where source code lives, and who does the building, one after another.

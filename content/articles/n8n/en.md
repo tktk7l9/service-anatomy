@@ -141,6 +141,14 @@ incidents:
     advice: "If you used your Academy password for n8n itself or elsewhere, change it."
     sourceUrls:
       - "https://community.n8n.io/t/update-security-incident-affecting-the-n8n-academy/337282"
+upcoming:
+  - date: "2027-01-31"
+    kind: "ending"
+    title: "Support for n8n 1.x ends"
+    summary: "After this day, 1.x gets no fixes at all. 2.x keeps getting security fixes and fixes for serious bugs until at least December 1, 2027."
+    advice: "If you run 1.x on your own server, make a full backup and move to a newer version. The step to 3.0 cannot be undone."
+    sourceUrls:
+      - "https://alternativeto.net/news/2026/12/n8n-v3-has-been-released-as-the-workflow-automation-platform-s-new-stable-release/"
 ---
 
 n8n is a workflow tool for building business automations and AI agents by connecting nodes. It plays in the same market as [Make](/en/articles/make) and [Zapier](/en/articles/zapier), but differs in publishing its source code and letting you run it free on your own server. The "runs free" part gathered 200,000 GitHub stars and 1.7 million monthly active builders; the "we run it for you" part and the "features for large companies" part are the revenue.

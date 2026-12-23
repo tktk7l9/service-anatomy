@@ -109,6 +109,15 @@ sources:
   - label: "Wikipedia: モバイルSuica（沿革）"
     url: "https://ja.wikipedia.org/wiki/モバイルSuica"
     accessedAt: "2026-12-23"
+upcoming:
+  - date: "2027-03-13"
+    kind: "feature"
+    title: "Suicaのエリアが1つになり、定期券を買える区間が増える"
+    summary: "SuicaとPASMOの運賃の計算が、改札機からサーバーに移る。使い方は変わらない。JR東日本に6つあったSuicaのエリアは1つになり、32の駅が新しく対応する。"
+    advice: "使う人がする準備は案内されていない。エリアをまたいで通っている人は、定期券にまとめられるかを確かめておく。"
+    sourceUrls:
+      - "https://www.watch.impress.co.jp/docs/news/2164934.html"
+      - "https://www.traicy.com/posts/20261211395948/"
 ---
 モバイルSuicaは、JR東日本のICカード「Suica」を、スマートフォンに入れて使うサービスだ。改札にかざす、店で払う、定期券やグリーン券を買う。画面を開かなくてもかざすだけで通れるので、アプリとして意識されることは少ない。
 

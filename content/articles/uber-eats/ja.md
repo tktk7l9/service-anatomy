@@ -123,6 +123,13 @@ aiTraining:
     - "https://www.uber.com/global/ja/privacy-notice-riders-order-recipients"
     - "https://uber.com/legal/privacy/"
     - "https://www.uber.com/au/en/legal/generative-ai-features-at-uber/"
+upcoming:
+  - date: "2027-04-01"
+    kind: "price"
+    title: "持ち帰りと配達の食べ物の消費税が、8%から1%になる"
+    summary: "飲食料品の税率が、2年のあいだ1%に下がる。店の中で食べる場合は10%のまま。値札をどこまで下げるかは、店が決める。"
+    sourceUrls:
+      - "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_pamphlet.pdf"
 ---
 
 Uber Eatsは、近くの店の料理や日用品を、配達員が届けてくれるアプリだ。家で寝込んでいる日、子どもから目を離せない夜、雨の昼休み。店に行けないときに、店のほうから来てもらう。

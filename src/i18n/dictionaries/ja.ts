@@ -28,6 +28,7 @@ const ja = {
     empty: "記事を準備中です。",
     aiTrainingLink: "入力した内容がAIの学習に使われるかを、サービス別に見る",
     incidentsLink: "使っているサービスで情報の漏えいがなかったかを調べる",
+    upcomingLink: "これから変わる料金や規約、終わるサービスを日付順に見る",
   },
   article: {
     toc: "目次",
@@ -197,6 +198,29 @@ const ja = {
     boxTitle: "公表された漏えい・不正アクセス",
     boxLink: "ほかのサービスの漏えいを見る",
   },
+  upcoming: {
+    indexTitle: "これから変わること",
+    count: "{count}件（{services}サービス、{date}の時点）",
+    indexLead:
+      "記事で調べたサービスについて、すでに発表されている値上げ、規約の変更、終わる機能、新しく始まることを、近い順に並べました。日付を過ぎたものは消えます。",
+    scopeNote:
+      "載っていないサービスが変わらないという意味ではありません。日付や金額は、あとから変わることがあります。「しておくこと」には、発表にある案内と、当サイトの提案が含まれます。",
+    subscribe: "カレンダーアプリで購読する（新しい予定も届く）",
+    download: "カレンダーのファイルをダウンロードする（いまの分だけ）",
+    calendarName: "これから変わること（Service Anatomy）",
+    filterLabel: "サービス名や言葉でしぼり込む",
+    filterCount: "{count}件",
+    filterEmpty: "見つかりませんでした。載っていないことは、変わらないことの証明ではありません。",
+    kinds: {
+      price: "料金",
+      terms: "規約・条件",
+      ending: "終わるもの",
+      feature: "始まるもの",
+    },
+    advice: "しておくこと",
+    boxTitle: "これから変わること",
+    boxLink: "ほかのサービスで変わることを見る",
+  },
   about: {
     title: "このサイトについて",
     lead: "Service Anatomy は、国内外の人気サービスを「解剖」する非公式の分析マガジンです。",
@@ -268,6 +292,7 @@ const ja = {
     disclosure: "広告・アフィリエイトについて",
     aiTraining: "AIの学習への利用の一覧",
     incidents: "情報の漏えいの一覧",
+    upcoming: "これから変わることの一覧",
   },
   notFound: {
     title: "ページが見つかりません",

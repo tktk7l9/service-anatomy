@@ -12,6 +12,7 @@ import {
 } from "./query";
 import { collectTech, filterByTech, type TechIndexEntry } from "./tech";
 import { CATEGORY_IDS, type CategoryId } from "./taxonomy";
+import { listUpcoming, type ArticleChange } from "./upcoming";
 
 // Read all articles once at module load (server only).
 export const ALL_ARTICLES: Article[] = loadArticles();
@@ -52,6 +53,11 @@ export function aiTrainingGroups(): AiTrainingGroup[] {
 /** Every leak or break-in stated in the articles, newest first. */
 export function allIncidents(): ArticleIncident[] {
   return listIncidents(ALL_ARTICLES);
+}
+
+/** Every announced change still ahead on `today` ("YYYY-MM-DD"), soonest first. */
+export function allUpcoming(today: string): ArticleChange[] {
+  return listUpcoming(ALL_ARTICLES, today);
 }
 
 export function ogCardFor(slug: string): OgCard | undefined {

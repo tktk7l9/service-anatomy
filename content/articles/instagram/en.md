@@ -135,6 +135,14 @@ incidents:
     advice: "Only accounts without two-factor authentication were taken. Turn it on in the settings."
     sourceUrls:
       - "https://www.bleepingcomputer.com/news/security/meta-ai-support-data-breach-affects-20-000-instagram-accounts/"
+upcoming:
+  - date: "2027-02"
+    kind: "terms"
+    title: "In the United States, under-18s are limited to two hours a day"
+    summary: "Under the settlement with state attorneys general, a limit of two hours a day across Instagram and Facebook is due to start in February 2027. Parents can lift it. It covers the states and territories that joined; nothing has been announced for other countries."
+    sourceUrls:
+      - "https://www.igeeksblog.com/meta-teen-two-hour-limit-instagram-facebook/"
+      - "https://about.fb.com/news/2026/08/agreement-with-state-attorneys-general-supporting-teens/"
 ---
 
 Instagram is a service for sharing photos and videos. It began in 2010 as an app for editing a photo and showing it to friends, and more than 3 billion people a month now use it.

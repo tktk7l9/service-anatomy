@@ -190,6 +190,13 @@ sources:
   - label: "XServer VPS クラウドのニュース: 新規・追加のお申し込みの一時停止（2026-12-18）"
     url: "https://vpscloud.xserver.ne.jp/news/detail.php?view_id=20229"
     accessedAt: "2026-12-22"
+upcoming:
+  - date: "2026-12-25"
+    kind: "ending"
+    title: "ビジネスプランの新規受付が終わる（12時まで）"
+    summary: "後継のXServer VPS クラウドが始まったため、ビジネスプランを初めて契約する人の申し込みを12月25日の正午で締め切る。すでに契約している人の追加の申し込みは2027年3月31日の正午まで。契約中のサーバーは、そのあとも使えて更新もできる。"
+    sourceUrls:
+      - "https://vps.xserver.ne.jp/support/news_detail.php?view_id=20011"
 ---
 
 XServer VPSは、OSの選択からソフトの導入まで利用者が自分で決められる仮想専用サーバー（VPS）を、1か月から36か月までの前払いで貸す国内のサービスだ。運営するのは、当サイトが解剖した[エックスサーバー](/ja/articles/xserver)と[シン・レンタルサーバー](/ja/articles/shin-rental-server)を売るエックスサーバー株式会社で、2026年には、同じ「XServer API」の入口がVPSにも開いた。看板は、申し込みと同時に立ち上がるゲームのマルチサーバーと、Claude CodeやDifyのようなAIツールの試し場の二つだ。「圧倒的なコスパ」を掲げるこのVPSが、2026年の夏、機器の値上がりと想定を上回る申し込みに、在庫と値札の両方で向き合うことになった。当サイトはほかに[DigitalOcean](/ja/articles/digitalocean)や[ConoHa WING](/ja/articles/conoha-wing)も解剖しており、置き場所を選ぶ際の読み比べに使える。

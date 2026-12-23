@@ -205,6 +205,13 @@ aiTraining:
   sourceUrls:
     - "https://typesafe.ai/legal/privacy-policy"
     - "https://docs.typesafe.ai/models"
+upcoming:
+  - date: "2026-12-31"
+    kind: "price"
+    title: "Jev 1.16の導入価格（半額）が終わる"
+    summary: "長期サポート版のJev 1.16は、12月31日まで100万トークン0.021ドルで使える。そのあとは、ほかの版と同じ0.042ドルになる。"
+    sourceUrls:
+      - "https://docs.typesafe.ai/models"
 ---
 
 チャットAIは、人に読ませる文章を返す。プログラムがその答えを使うには、文章を読み解いて、形が合っているかを確かめる必要がある。TypeSafe AIは、この手間を「モデルの側で無くす」ことに賭けた会社だ。同社のモデルは文章を1文字も書かない。返すのは、あらかじめ決めた選択肢のどれか、点数、はい/いいえの確率だけである。

@@ -84,6 +84,14 @@ incidents:
       - "https://plaid.co.jp/notice/202611-faq/"
       - "https://www.itkisyakai.com/entry/2026/11/20/222142"
       - "https://www.techno-edge.net/article/2026/11/20/5781.html"
+upcoming:
+  - date: "2027-01"
+    kind: "feature"
+    title: "KARTE, now stopped, is expected to return in stages"
+    summary: "PLAID, which stopped KARTE after the break-in, aims to bring it back in stages from the middle of January 2027. This is a goal, not a fixed date."
+    advice: "Companies that use KARTE can use the time to review which data they send to it."
+    sourceUrls:
+      - "https://www.itkisyakai.com/entry/2026/11/20/222142"
 ---
 In November 2026, similar apologies arrived one after another from a cosmetics company, an optician, banks and an airline in Japan. The same name appears in all of them: KARTE. The people who received them had never signed up for it or installed its app. Their data was in it all the same.
 

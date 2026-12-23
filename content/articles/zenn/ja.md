@@ -103,6 +103,13 @@ sources:
   - label: "Zenn公式: AIによるコンテンツ執筆に関するZennの方針について（2026-03-10）"
     url: "https://info.zenn.dev/2026-03-10-ai-contents-guideline"
     accessedAt: "2026-12-22"
+upcoming:
+  - date: "2027-01-12"
+    kind: "terms"
+    title: "記事を機械翻訳する機能が規約に加わる"
+    summary: "翻訳されるのは、書き手が有効にした場合だけ。プライバシーポリシーには、翻訳や要約、検索に外部のAIを使うことと、AIの学習に使われないものに限ることが書かれた。"
+    sourceUrls:
+      - "https://info.zenn.dev/2026-12-08-update-terms-and-privacy-policy"
 ---
 
 日本のエンジニアが技術記事を書く場所は、長らく[Qiita](/ja/articles/qiita)がほぼ唯一の答えだった。2020年9月、そこに個人開発のサービスが現れ、数年で「とりあえずZennに書く」という新しい既定値を作ってしまう。当サイトで取り上げた[Nani翻訳](/ja/articles/nani-translation)と[しずかなインターネット](/ja/articles/sizu-me)の開発者・catnose氏の原点であり、いまも最大のプロダクトであるZennを解剖する。

@@ -125,6 +125,15 @@ aiTraining:
   sourceUrls:
     - "https://cut.pro/ja/blog/tiktok-terms-ai-training-2027"
     - "https://www.pryv.ai/guides/shurut-tiktok-aljadida-14-yanayir-2027"
+upcoming:
+  - date: "2027-01-14"
+    kind: "terms"
+    title: "The terms will let TikTok train AI on your posts"
+    summary: "The clause that licenses the use of your posts now includes training, testing and improving AI products and machine learning models. This version covers people outside the United States, the European Economic Area, the UK, Switzerland and India, which on its wording includes Japan. No setting to decline training alone is described."
+    advice: "If there are videos you do not want used for training, decide before that day whether to keep them up. Nothing says that data already collected would be withdrawn."
+    sourceUrls:
+      - "https://cut.pro/ja/blog/tiktok-terms-ai-training-2027"
+      - "https://www.pryv.ai/guides/shurut-tiktok-aljadida-14-yanayir-2027"
 ---
 
 ## Service overview

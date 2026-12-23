@@ -142,6 +142,14 @@ aiTraining:
   note: "Webは設定かAdminパネル、スマートフォンのアプリは「Data & Account Controls」でオフにできる。APIの設定は別にある。"
   sourceUrls:
     - "https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training"
+upcoming:
+  - date: "2027-04-30"
+    kind: "ending"
+    title: "APIのMedium 3.5とLarge 3が終わる"
+    summary: "2つのモデルは2026年10月31日に非推奨になっていて、この日に提供が終わる。"
+    advice: "モデルの名前を指定して呼び出しているなら、今のモデルに替えて試しておく。"
+    sourceUrls:
+      - "https://docs.mistral.ai/models/overview"
 ---
 
 ## サービス解説

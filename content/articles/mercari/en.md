@@ -103,6 +103,14 @@ incidents:
     advice: "A self-check page, opened after logging in, tells you whether you are affected."
     sourceUrls:
       - "https://about.mercari.com/press/news/articles/20261218_incidentreport/"
+upcoming:
+  - date: "2027-01-12"
+    kind: "terms"
+    title: "Fakes over ¥100,000 are not covered unless you use authentication"
+    summary: "This applies to purchases from 10:00 on January 12. For sneakers, fashion, accessories and trading cards of ¥100,000 or more that qualify for free authentication, problems over a suspected fake are no longer covered by the full refund program if you skip the authentication service. Items that do not arrive or arrive broken are handled as before."
+    advice: "When you buy such an item, use the authentication service (あんしん鑑定)."
+    sourceUrls:
+      - "https://jp-news.mercari.com/info/56258"
 ---
 
 ## Service overview

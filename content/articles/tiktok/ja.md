@@ -125,6 +125,15 @@ aiTraining:
   sourceUrls:
     - "https://cut.pro/ja/blog/tiktok-terms-ai-training-2027"
     - "https://www.pryv.ai/guides/shurut-tiktok-aljadida-14-yanayir-2027"
+upcoming:
+  - date: "2027-01-14"
+    kind: "terms"
+    title: "投稿がAIの学習に使われることが、規約に入る"
+    summary: "新しい規約では、投稿の利用を許す条項に、AI製品や機械学習モデルの学習、テスト、改善が加わる。米国、欧州経済領域、英国、スイス、インド以外に住む人が対象で、文面のうえでは日本も入る。学習だけを断る設定は書かれていない。"
+    advice: "学習に使われたくない動画があれば、適用の前に、残すかどうかを決める。すでに集められた分まで取り消せるとは書かれていない。"
+    sourceUrls:
+      - "https://cut.pro/ja/blog/tiktok-terms-ai-training-2027"
+      - "https://www.pryv.ai/guides/shurut-tiktok-aljadida-14-yanayir-2027"
 ---
 
 ## サービス解説

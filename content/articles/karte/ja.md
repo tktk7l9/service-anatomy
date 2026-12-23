@@ -84,6 +84,14 @@ incidents:
       - "https://plaid.co.jp/notice/202611-faq/"
       - "https://www.itkisyakai.com/entry/2026/11/20/222142"
       - "https://www.techno-edge.net/article/2026/11/20/5781.html"
+upcoming:
+  - date: "2027-01"
+    kind: "feature"
+    title: "止まっているKARTEが、段階を踏んで再開する見込み"
+    summary: "不正アクセスのあと止めているKARTEについて、運営するプレイドは、2027年1月中旬から順に再開することを目標にしている。決まった日ではない。"
+    advice: "KARTEを入れている会社は、再開の前に、どの情報を渡すかを見直しておく。"
+    sourceUrls:
+      - "https://www.itkisyakai.com/entry/2026/11/20/222142"
 ---
 2026年の11月、化粧品の通販、眼鏡店、銀行、航空会社から、似た文面のお詫びが次々に届いた。どの会社の知らせにも、同じ名前が出てくる。「KARTE」だ。会員になった覚えも、アプリを入れた覚えもない。それでも、その中に自分の情報が入っていた。
 

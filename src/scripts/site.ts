@@ -3,7 +3,9 @@
 import { initAnalytics } from "./analytics";
 import { initListFilters } from "./list-filter";
 import { initMobileNav } from "./mobile-nav";
+import { removePastItems } from "./past-items";
 
 initMobileNav();
+removePastItems();
 initListFilters();
 if (import.meta.env.PROD) initAnalytics();

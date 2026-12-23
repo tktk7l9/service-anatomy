@@ -72,3 +72,15 @@ export function parseSources(obj: Record<string, unknown>, context: string): Sou
     };
   });
 }
+
+/** The `sourceUrls` of a frontmatter entry: each must also be listed in the file's sources, which hold the label. */
+export function parseListedUrls(
+  obj: Record<string, unknown>,
+  sources: readonly SourceRef[],
+  context: string,
+): string[] {
+  return requireArray(obj, "sourceUrls", context).map((url) => {
+    const source = sources.find((candidate) => candidate.url === url);
+    return source?.url ?? fail(context, `sourceUrls must be listed in sources (${String(url)})`);
+  });
+}

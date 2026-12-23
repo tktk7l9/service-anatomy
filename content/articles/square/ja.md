@@ -126,6 +126,14 @@ sources:
   - label: "TechSpot: BlockがAIを理由に4,000人以上を削減（2026-02-27、英語）"
     url: "https://www.techspot.com/news/111502-jack-dorsey-ai-driving-block-massive-layoffs-4000.html"
     accessedAt: "2026-12-23"
+upcoming:
+  - date: "2027-04-01"
+    kind: "terms"
+    title: "食べ物の消費税が1%になり、レジの設定が要る"
+    summary: "Square POSレジには、1%の税率を今から登録できる。税率を作って商品に付ける作業は、店がする。店内で食べる場合は10%のまま。"
+    advice: "食べ物を売る店は、3月までに、対象の商品と持ち帰りの扱いを決めておく。"
+    sourceUrls:
+      - "https://squareup.com/jp/ja/townsquare/consumption-tax-cut-pos-register-preparation"
 ---
 
 カード決済の導入は長く、加盟店契約の審査と据え置き型の端末と月額料金がセットだった。Squareはそれを、無料のアプリとスマートフォンに挿す小さなリーダーと、決済のたびに払う手数料だけに置き換えた。日本に来て13年、リーダーは有料になり、端末は6種類に増え、手数料は下がり、決済の先に融資とAIがついた。何を無料にし、何で稼いでいるのかは、料金表と親会社の決算書にはっきり書いてある。

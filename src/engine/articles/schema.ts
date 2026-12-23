@@ -12,6 +12,7 @@ import {
 import { parseExpires, type ExpiringClaim } from "@/engine/content/expires";
 import { parseAiTraining, type AiTraining } from "./ai-training";
 import { parseIncidents, type Incident } from "./incidents";
+import { parseUpcoming, type UpcomingChange } from "./upcoming";
 import { isCategoryId, type CategoryId } from "./taxonomy";
 
 // Hand-written validator for article frontmatter. Shared primitives live in engine/content/validators.ts
@@ -86,6 +87,8 @@ export interface ArticleFrontmatter {
   aiTraining?: AiTraining;
   /** Leaks and break-ins that touched users (see incidents.ts). Set it when the body describes one. */
   incidents?: Incident[];
+  /** Announced changes users should know about (see upcoming.ts). Set it when the body announces one. */
+  upcoming?: UpcomingChange[];
 }
 
 function parseCategory(obj: Record<string, unknown>, context: string): CategoryId {
@@ -241,5 +244,6 @@ export function parseFrontmatter(data: unknown, context: string): ArticleFrontma
     expires: parseExpires(obj, context),
     aiTraining: parseAiTraining(obj, sources, context),
     incidents: parseIncidents(obj, sources, context),
+    upcoming: parseUpcoming(obj, sources, context),
   };
 }

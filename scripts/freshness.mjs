@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 // Freshness check. Lists articles, then comparisons, by lastVerified against the threshold (default 90 days), oldest first,
 // then the time-limited claims registered under `expires` in articles and comparisons (src/engine/content/expires.ts),
-// marking the ones past their last valid day.
+// marking the ones past their last valid day, and last the announced changes (`upcoming`) whose date has passed.
 // Run `npm run freshness` in the weekly review; overdue articles become candidates for re-verification or periodic re-anatomy.
-// Usage: npm run freshness [-- --days N] [-- --ci] (--ci exits 1 if any article or comparison is overdue or any claim has expired)
+// Usage: npm run freshness [-- --days N] [-- --ci] (--ci exits 1 if any article or comparison is overdue, any claim has expired or any announced change has passed)
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
@@ -61,18 +61,23 @@ for (const [kind, label] of [
   );
 }
 
+/** The dated entries under `field` in the frontmatter of every article and comparison, soonest first. */
+function datedEntries(field) {
+  return ["articles", "comparisons"]
+    .flatMap((kind) =>
+      readdirSync(path.join(CONTENT, kind), { withFileTypes: true })
+        .filter((entry) => entry.isDirectory())
+        .flatMap((entry) => {
+          const { data } = matter(readFileSync(path.join(CONTENT, kind, entry.name, "ja.md"), "utf8"));
+          const items = Array.isArray(data[field]) ? data[field] : [];
+          return items.map((item) => ({ ...item, where: `${kind}/${entry.name}`, date: String(item.date) }));
+        }),
+    )
+    .sort((a, b) => a.date.localeCompare(b.date) || a.where.localeCompare(b.where));
+}
+
 // Time-limited claims: `date` is the last day a claim is known to hold, so it expires from the next day on.
-const claims = ["articles", "comparisons"]
-  .flatMap((kind) =>
-    readdirSync(path.join(CONTENT, kind), { withFileTypes: true })
-      .filter((entry) => entry.isDirectory())
-      .flatMap((entry) => {
-        const { data } = matter(readFileSync(path.join(CONTENT, kind, entry.name, "ja.md"), "utf8"));
-        const items = Array.isArray(data.expires) ? data.expires : [];
-        return items.map((item) => ({ where: `${kind}/${entry.name}`, date: String(item.date), claim: String(item.claim) }));
-      }),
-  )
-  .sort((a, b) => a.date.localeCompare(b.date) || a.where.localeCompare(b.where));
+const claims = datedEntries("expires");
 const expired = claims.filter((row) => row.date < today);
 
 console.log(`Time-limited claims (frontmatter expires, ${claims.length} registered)\n`);
@@ -85,4 +90,18 @@ console.log(
     : `\n⚠ ${expired.length}/${claims.length} claims are past their last valid day. Re-check them, then rewrite or remove the statement and update or remove its expires entry.`,
 );
 
-if (ci && (stale > 0 || expired.length > 0)) process.exit(1);
+// Announced changes: the pages stop showing one after its date ("YYYY-MM" means the whole month), so what is left to do is the text.
+const changes = datedEntries("upcoming");
+const passed = changes.filter((row) => row.date.padEnd("YYYY-MM-DD".length, "-31") < today);
+
+console.log(`\nAnnounced changes (frontmatter upcoming, ${changes.length} registered)\n`);
+for (const row of passed) {
+  console.log(`⚠ ${row.date}  ${row.where}  ${row.title}`);
+}
+console.log(
+  passed.length === 0
+    ? "No announced change has passed its date."
+    : `\n⚠ ${passed.length}/${changes.length} changes have passed their date. Check that they took effect, write the result in the body, and remove the upcoming entry.`,
+);
+
+if (ci && (stale > 0 || expired.length > 0 || passed.length > 0)) process.exit(1);

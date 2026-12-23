@@ -135,6 +135,14 @@ incidents:
     advice: "Life Card contacts the people affected."
     sourceUrls:
       - "https://corp.freee.co.jp/news/20261029freee_announcement.html"
+upcoming:
+  - date: "2027-01-12"
+    kind: "terms"
+    title: "New terms apply to the AI features"
+    summary: "The terms for freee Agent Hub and the freee AI Assistant apply from this day."
+    advice: "If you give the AI your books, read the clause on what the input and output may be used for."
+    sourceUrls:
+      - "https://www.freee.co.jp/terms/ai/"
 ---
 
 freee grew up alongside Japan's tax-filing season. In 2026, the same company wrote "a SaaS chosen by AI" into the headings of its investor materials. From a tool where people keep their books on screen, to the "system of record" that AI agents write into on their behalf: the flagship of Japanese cloud accounting is trying to rewrite its own role.

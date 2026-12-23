@@ -135,6 +135,14 @@ incidents:
     advice: "対象の人には、ライフカードから連絡が来る。"
     sourceUrls:
       - "https://corp.freee.co.jp/news/20261029freee_announcement.html"
+upcoming:
+  - date: "2027-01-12"
+    kind: "terms"
+    title: "AIの利用特約が、新しいものに変わる"
+    summary: "「freee Agent Hub・freee AIアシスタント利用特約」が、この日から適用される。"
+    advice: "AIに帳簿の内容を渡しているなら、入出力のデータの使いみちの条項を読んでおく。"
+    sourceUrls:
+      - "https://www.freee.co.jp/terms/ai/"
 ---
 
 freeeは、確定申告の季節とともに大きくなってきた会社だ。その会社が2026年、決算資料の見出しに「AIに選ばれるSaaS」と書いた。人が画面で帳簿をつける道具から、AIエージェントが代わりに帳簿をつける先の「記録の置き場」へ。日本のクラウド会計の代表格が、自分の役割を書き換えようとしている。

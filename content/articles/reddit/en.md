@@ -131,6 +131,20 @@ aiTraining:
   note: "The license in the User Agreement includes the right to use what you post to train AI and machine learning models, and it cannot be revoked. Posts are supplied to Google and OpenAI under contract. The document we checked describes no way to refuse training alone."
   sourceUrls:
     - "https://ag.ny.gov/sites/default/files/social-media-policy-report/2026-q1q2-reddit-inc-policy-1.pdf"
+upcoming:
+  - date: "2027-01-12"
+    kind: "ending"
+    title: "Unregistered apps are cut off in stages"
+    summary: "Apps that read Reddit through its API without having registered are stopped step by step. This covers unofficial readers and home-made tools."
+    advice: "If the app you use stops loading, switch to the official app or site."
+    sourceUrls:
+      - "https://ppc.land/reddit-to-halt-public-data-api-access-in-march-2027-as-14-000-apps-register/"
+  - date: "2027-03"
+    kind: "ending"
+    title: "The public API ends"
+    summary: "The public API that anyone could apply for ends in March 2027. Apps with a written contract, and apps such as those for blind users, can go on."
+    sourceUrls:
+      - "https://ppc.land/reddit-to-halt-public-data-api-access-in-march-2027-as-14-000-apps-register/"
 ---
 
 Reddit is a collection of message boards, each devoted to a topic. For many people it is the place a search leads to: travel mishaps, honest opinions about appliances, the fix for a programming error. Someone has usually talked about it here.

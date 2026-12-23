@@ -27,6 +27,7 @@ const PAGES = {
   "/ja/articles/claude/opengraph-image.png": "image/png",
   "/opengraph-image.png": "image/png",
   "/ja/rss.xml": "application/xml",
+  "/ja/upcoming.ics": "text/calendar",
   "/api/anatomy.json": "application/json",
 };
 
@@ -131,6 +132,11 @@ describe("other files", () => {
   it("sends the feed as RSS", async () => {
     const response = await get("https://serviceanatomy.com/ja/rss.xml");
     expect(response.headers.get("Content-Type")).toBe("application/rss+xml; charset=utf-8");
+  });
+
+  it("sends the calendar with its character set", async () => {
+    const response = await get("https://serviceanatomy.com/ja/upcoming.ics");
+    expect(response.headers.get("Content-Type")).toBe("text/calendar; charset=utf-8");
   });
 
   it("lets other sites read the public JSON, and nothing else", async () => {

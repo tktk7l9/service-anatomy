@@ -164,6 +164,14 @@ aiTraining:
   note: "Opt out at any time through the form linked from the official page. Model providers are barred by contract from training on the data."
   sourceUrls:
     - "https://zapier.com/legal/automation-platform-information"
+upcoming:
+  - date: "2027-01-05"
+    kind: "price"
+    title: "Calls from outside AI clients start to cost tasks"
+    summary: "Running Zapier actions from Claude, ChatGPT and other clients over MCP is free until noon Eastern Time on January 5. After that, each successful call uses one task."
+    advice: "If an AI client calls Zapier often, look at how many calls it makes in a month and whether they fit in your plan."
+    sourceUrls:
+      - "https://zapier.com/pricing"
 ---
 
 Zapier connects apps so that "when this happens, do that" runs by itself. It shares a market with [Make](/en/articles/make) and [n8n](/en/articles/n8n), and it is the oldest player with the most apps connected. In the fourteen years since its 2012 launch the company has not raised again, and its valuation reached $5 billion. In all that time the price list has never let go of one unit: the task.

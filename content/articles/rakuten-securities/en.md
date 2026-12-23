@@ -240,6 +240,19 @@ incidents:
     summary: "Up to about 64,000 hashed branch and customer codes and up to about 1.568 million records of age group, sex, birth month and so on leaked. The company says no contact details or data that identifies a person were included."
     sourceUrls:
       - "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html"
+upcoming:
+  - date: "2027-01"
+    kind: "feature"
+    title: "NISA accounts for children start"
+    summary: "NISA, Japan's tax-free investment account, opens to people under 18 in January 2027. Rakuten Securities has taken applications since October 2026."
+    sourceUrls:
+      - "https://www.rakuten-sec.co.jp/web/nisa/"
+  - date: "2027-01"
+    kind: "terms"
+    title: "Points on fund purchases with the Black Card change"
+    summary: "From purchases in January 2027, points for monthly fund investments paid with the Rakuten Black Card come in two steps: 3.2% if you spent at least ¥4 million on shopping in the previous year, and 2.0%, as today, if not. Other cards do not change."
+    sourceUrls:
+      - "https://www.rakuten-sec.co.jp/web/info/info20260928-01.html"
 ---
 
 The commission war among Japan's online brokers reached its end point in 2023. Rakuten Securities made Japanese stock trading commissions free in October of that year. Three years on, its operating margin has risen to the 35% range and it has 14.39 million general accounts. How can it earn more after taking down the sign it used to trade under? Half of the answer is income from the balances that pile up in accounts. The other half is the route those balances travel. Monthly investing flows through Rakuten Card, the points are Rakuten's, and idle cash sits at Rakuten Bank. Read Rakuten Securities as a broker built at the exit of Rakuten's payment network, and the numbers start to connect.

@@ -221,6 +221,14 @@ incidents:
     summary: "33 shop IDs were confirmed to have leaked, and 293 may have. The company says it had not passed on shoppers' data, email addresses or passwords."
     sourceUrls:
       - "https://www.makeshop.co.jp/news/info/2026-11-30/"
+upcoming:
+  - date: "2027-01-01"
+    kind: "price"
+    title: "The food e-commerce package goes to its regular price"
+    summary: "Stores that apply by the end of December pay no setup fee and ¥5,500 a month for a year. From January 1, 2027, new applications cost ¥11,000 to set up and ¥13,750 a month (tax included)."
+    advice: "If you have already decided to open a food store, applying this year makes the first year cheaper. Plan for ¥13,750 a month after that year."
+    sourceUrls:
+      - "https://www.makeshop.jp/main/food/"
 ---
 
 makeshop is one of the veterans among Japan's e-commerce site builders. It started in earnest in November 2004 with a ¥500-a-month plan, and its annual GMV, ¥98.2 billion in 2012, grew to ¥380.4 billion in 2025. The company history says it launched a lineup that included a free monthly plan in 2005, yet every plan on the pricing page in October 2026 is a monthly-fee plan. How does a cart that takes no sales fee make money, and how is it being rebuilt?

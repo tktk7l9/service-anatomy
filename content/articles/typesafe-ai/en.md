@@ -205,6 +205,13 @@ aiTraining:
   sourceUrls:
     - "https://typesafe.ai/legal/privacy-policy"
     - "https://docs.typesafe.ai/models"
+upcoming:
+  - date: "2026-12-31"
+    kind: "price"
+    title: "The half-price introductory rate for Jev 1.16 ends"
+    summary: "Jev 1.16, the long-term support version, costs $0.021 per million tokens until December 31. After that it costs $0.042, the same as the other versions."
+    sourceUrls:
+      - "https://docs.typesafe.ai/models"
 ---
 
 A chat AI returns text meant for a person to read. For a program to use that answer, something has to parse the text and check that it has the right shape. TypeSafe AI is a bet on removing that step on the model's side. Its model does not write a single character of prose. It returns one of the options you defined in advance, a score, or the probability of a yes.

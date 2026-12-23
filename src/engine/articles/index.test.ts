@@ -5,6 +5,7 @@ import {
   allIncidents,
   allTags,
   allTech,
+  allUpcoming,
   articleBySlug,
   articlesByCategory,
   articlesByTag,
@@ -14,6 +15,7 @@ import {
   usedCategories,
 } from "./index";
 import { CATEGORY_IDS } from "./taxonomy";
+import { lastDayAhead } from "./upcoming";
 
 // ALL_ARTICLES reads the real content/articles. Only generic properties that hold
 // even with zero articles are checked here (article-specific checks live in content.test.ts).
@@ -58,6 +60,14 @@ describe("articles/index", () => {
     expect(dates).toEqual([...dates].sort().reverse());
     // The page says it covers what was announced since January 2025.
     expect(dates.at(-1)! >= "2025-01-01").toBe(true);
+  });
+
+  it("allUpcoming holds every stated change that is still ahead, soonest first", () => {
+    const stated = ALL_ARTICLES.flatMap((article) => article.ja.frontmatter.upcoming ?? []);
+    const ahead = allUpcoming("2020-01-01").map(({ date }) => lastDayAhead(date));
+    expect(ahead).toHaveLength(stated.length);
+    expect(ahead).toEqual([...ahead].sort());
+    expect(allUpcoming("9999-12-31")).toEqual([]);
   });
 
   it("articlesByTag returns an empty array for an unknown tag", () => {

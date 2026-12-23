@@ -138,6 +138,21 @@ sources:
   - label: "Okta security advisory: Improper proxy cache lookup in the Auth0 Next.js SDK (CVE-2026-40155, 2026-04-17)"
     url: "https://trust.okta.com/security-advisories/improper-proxy-cache-lookup-auth0-next-js-sdk-cve-2026-40155"
     accessedAt: "2026-12-22"
+upcoming:
+  - date: "2027-04-30"
+    kind: "ending"
+    title: "Hooks end"
+    summary: "Hooks, an older way to run your own code around sign-in, end. Actions replaces them."
+    advice: "Rewrite any remaining Hooks as Actions."
+    sourceUrls:
+      - "https://auth0.com/docs/troubleshoot/product-lifecycle/deprecations-and-migrations"
+  - date: "2028-01-31"
+    kind: "ending"
+    title: "Rules end"
+    summary: "After this day, Rules no longer run and are deleted. If a Rule decides who may sign in, that check disappears."
+    advice: "Rewrite any remaining Rules as Actions."
+    sourceUrls:
+      - "https://auth0.com/docs/troubleshoot/product-lifecycle/deprecations-and-migrations"
 ---
 
 Every app needs login, and no app wins customers because of it. The demands also grow as a product does — password storage, multi-factor authentication, social login, SSO for business customers — and getting any of it wrong is expensive. Auth0 turned this part, the one nobody wants to build and everyone has to, into something you rent by the monthly active user (MAU). It opens the door very wide and starts charging as a product approaches production. Now that it sits inside Okta, the same design is reaching all the way to AI agents.

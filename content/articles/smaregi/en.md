@@ -172,6 +172,14 @@ incidents:
     sourceUrls:
       - "https://ec.smaregi.jp/b2b/news/20261214-3/"
       - "https://ec.smaregi.jp/b2b/news/20261127-2/"
+upcoming:
+  - date: "2027-04-01"
+    kind: "terms"
+    title: "Food is taxed at 1%, and registers need a new setting"
+    summary: "The consumption tax on food falls to 1% for two years from April 1, 2027. Smaregi says a change of settings is enough."
+    advice: "Stores that sell food should sort out by March which items are covered."
+    sourceUrls:
+      - "https://boxil.jp/mag/a12819/"
 ---
 
 Smaregi is a POS register that turns iPads and iPhones into registers and gathers sales, inventory and customer records in the cloud. Where [Square](/en/articles/square), dissected on this site, built a register as a payments company, Smaregi started from register software and added payments, attendance and e-commerce later. For restaurants, retailers, clinics and event merchandise stands, it is free for a single store, and the monthly price rises as stores and features are added. Smaregi, Inc., which runs it, is listed on the Tokyo Stock Exchange's Growth market and headquartered in Osaka, and every earnings release publishes paying store counts, revenue per store, churn and transaction volume.

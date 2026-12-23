@@ -186,6 +186,21 @@ sources:
   - label: "The Hacker News: マージされていないPRがビルドで悪意のあるコードを動かす（2026-12-21）"
     url: "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
     accessedAt: "2026-12-22"
+upcoming:
+  - date: "2027-01-07"
+    kind: "price"
+    title: "Netlify Serverの課金が、前からの利用者にも始まる"
+    summary: "Netlify Serverが正式版になる。確保したメモリ1GBの1時間あたり3クレジットで、2026年12月16日より前に作ったアカウントにもこの日から課金される。5分使われなければ止まり、止まっているあいだはかからない。"
+    advice: "試しに動かしたサーバーが残っていないかを見ておく。無料プランでは、クレジットを使い切ると翌月までサイトも止まる。"
+    sourceUrls:
+      - "https://www.netlify.com/changelog/2026-12-08-netlify-server-pricing/"
+  - date: "2027-07-01"
+    kind: "ending"
+    title: "Lambda互換モードの関数を、公開できなくなる"
+    summary: "AWS Lambdaの書き方のまま動かす互換モードが終わる。この日から、その関数を含むサイトは公開（デプロイ）を断られる。"
+    advice: "新しい書き方に直すか、公式の互換パッケージを入れる。"
+    sourceUrls:
+      - "https://docs.netlify.com/build/functions/lambda-compatibility/"
 ---
 
 Netlifyは、Gitリポジトリをつなぐか、フォルダを放り込むだけで、ビルドから世界への配信までを終わらせるWebアプリのホスティングプラットフォームだ。当サイトが解剖した[Vercel](/ja/articles/vercel)と同じ市場にいて、2020年のプレスリリースでは自らを、Gitのワークフローと、自らが先駆けとなったJamstackの構成に基づく開発のプラットフォームと紹介している。違いは、VercelがNext.jsという自前のフレームワークを入口に持つのに対し、Netlifyは入口になる自前のフレームワークを持たず、どのフレームワークでも同じように動かすことを売りにしてきた点にある。2023年にはGatsbyを買収したが、Gatsbyはオープンソースのまま維持すると表明し、ドキュメントはNext.js、Astro、SvelteKitなど多くのフレームワークの設定を並べる。2025年から2026年にかけて、その会社は料金、実行基盤、ソースコードの置き場所、そして「誰が作るのか」を立て続けに作り直した。

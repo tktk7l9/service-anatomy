@@ -179,6 +179,14 @@ sources:
   - label: "Clerk Changelog: Sign in with ChatGPT (2026-12-18)"
     url: "https://clerk.com/changelog/2026-12-18-sign-in-with-chatgpt"
     accessedAt: "2026-12-21"
+upcoming:
+  - date: "2027-01-01"
+    kind: "price"
+    title: "Billing for Directory Sync starts"
+    summary: "Syncing accounts with a company directory (SCIM, Google Workspace) starts to cost money. One connection per app is included; further ones cost the same as an SSO connection."
+    advice: "If you use more than one connection, decide how many to keep."
+    sourceUrls:
+      - "https://clerk.com/pricing"
 ---
 
 Clerk is a service for dropping sign-up, sign-in and profile screens, plus the user management behind them, into web and mobile apps. Where [Supabase](/en/articles/supabase) and [Firebase](/en/articles/firebase) offer authentication as an accessory to a database, Clerk makes authentication and user management the main product and sells it starting from the UI components. [Auth0](/en/articles/auth0), the provider it is most often compared with, builds by default around a hosted login page (Universal Login) on its own authorization server that your app redirects to; Clerk's screens live inside your app. This article looks at how that works and how Clerk makes money, based on the pricing page, documentation, official blog and outage postmortems we read on November 2, 2026. We have not run Clerk in production ourselves; we are cross-reading the primary sources Clerk publishes.

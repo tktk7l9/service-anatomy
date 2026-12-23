@@ -103,6 +103,14 @@ incidents:
     advice: "ログインして開くセルフチェックのページで、対象かどうかを確かめられる。"
     sourceUrls:
       - "https://about.mercari.com/press/news/articles/20261218_incidentreport/"
+upcoming:
+  - date: "2027-01-12"
+    kind: "terms"
+    title: "10万円以上のブランド品は、鑑定なしだと偽物の補償から外れる"
+    summary: "1月12日10時からの購入が対象。鑑定の手数料が無料になる10万円以上のスニーカー、服や小物、アクセサリー、トレーディングカードで「あんしん鑑定」を使わないと、偽物の疑いをめぐる問題は全額補償の対象にならない。届かない、壊れているといった問題の扱いは変わらない。"
+    advice: "対象の品を買うときは、あんしん鑑定を使う。"
+    sourceUrls:
+      - "https://jp-news.mercari.com/info/56258"
 ---
 
 ## サービス解説
