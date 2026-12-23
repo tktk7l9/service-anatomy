@@ -98,6 +98,9 @@ tech editorial (magazine-style) design.
   checked from a script, open them in a browser only when something looks off. **Skipped** — `sec.gov` requires a
   personal contact in the User-Agent, which this project never sends, so it is never contacted.
   `-- --ci` exits 1 only on dead or other errors.
+- Paragraph length: one paragraph holds at most 480 characters in ja and 1,000 in en (`src/engine/content/paragraphs.ts`,
+  checked by the content tests); longer ones read as a wall of text on a phone. Split at a sentence where the topic
+  changes: a `:::fact` or `:::guess` block may hold several paragraphs.
 - Write ja first and sync en in the same commit (never leave a change in only one language).
 
 ## Development commands

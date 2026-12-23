@@ -136,7 +136,11 @@ aiTraining:
 CursorはAIをエディタの奥深くに統合したコードエディタだ。MIT出身の4人が創業したAnysphere, Inc.が開発し、2026年8月からはSpaceXの傘下にある。2026年11月30日には、SpaceXSIのコーディング製品とまとめられて**Grok Build**に改称された。この記事では、改称前の経緯を語る部分では旧名のCursorを使う。
 
 :::fact
-Cursor公式ドキュメントによれば、CursorはVS Codeのコードベース（オープンソース版のCode - OSS）を土台にしており、既存VS Codeの拡張機能・テーマ・設定・キーバインドを一括移行できる。公式ブログによれば、2025年6月のSeries C時点でARRは5億ドルを超え、NVIDIA・Uber・Adobeを含むFortune 500の半数以上が利用していた。5ヶ月後のSeries D（2025年11月）では年換算売上が10億ドルを超え、従業員は300名超と説明されている。そして公式ブログ（2026年8月14日）は、CursorがSpaceXに正式に買収されたと発表した。SpaceXSIの公式ブログ（2026年11月30日）によれば、CursorはGrok Buildのデスクトップアプリになり、SpaceXSIのGrok Build TUIがそのターミナル版になった。IDE・エージェントのセッション・他社モデルはそれまでどおり動くとされ、Slackなどでの呼び出しは12月7日から@Cursorではなく@Buildになった。Grok Buildのドキュメントも「Grok Build is based upon the VS Code codebase」と書いている。
+Cursor公式ドキュメントによれば、CursorはVS Codeのコードベース（オープンソース版のCode - OSS）を土台にしており、既存VS Codeの拡張機能・テーマ・設定・キーバインドを一括移行できる。
+
+公式ブログによれば、2025年6月のSeries C時点でARRは5億ドルを超え、NVIDIA・Uber・Adobeを含むFortune 500の半数以上が利用していた。5ヶ月後のSeries D（2025年11月）では年換算売上が10億ドルを超え、従業員は300名超と説明されている。そして公式ブログ（2026年8月14日）は、CursorがSpaceXに正式に買収されたと発表した。
+
+SpaceXSIの公式ブログ（2026年11月30日）によれば、CursorはGrok Buildのデスクトップアプリになり、SpaceXSIのGrok Build TUIがそのターミナル版になった。IDE・エージェントのセッション・他社モデルはそれまでどおり動くとされ、Slackなどでの呼び出しは12月7日から@Cursorではなく@Buildになった。Grok Buildのドキュメントも「Grok Build is based upon the VS Code codebase」と書いている。
 :::
 
 :::fact
@@ -163,7 +167,11 @@ CursorのUXは「馴染みと侵入」という一見矛盾する2つの体験�
 ::techstack
 
 :::fact
-Fireworks AIの公式ブログ（2024年6月）によれば、Cursorのコード編集機能「Fast Apply」はファインチューニング済みのLlama-3-70Bを投機的デコードで配信し、通常推論比で約13倍の約1,000トークン/秒を実現した。Cursor公式ブログ（2025年10月）は、初の自社コーディングモデル「Composer」を、同等の知能を持つ他モデルの4倍の速度で動くと説明している。2026年10月時点の公式ドキュメントは、Composer 2.5とGrok 4.7・4.6・4.5を「Cursor Models」という自社枠にまとめ、Anthropic・OpenAI・Googleなどの他社モデルを「Other Models」枠で提供していた。改称後の12月のドキュメントでは、Composer 2.5とGrokはSpaceXSIのモデルとして並び、他社のモデルはPremium以上のプランで使う形になっている。SpaceXのForm S-1（2026年5月提出）によれば、2026年4月19日の契約でSpaceXはGPUクラスタの計算資源をCursorに提供し、両社はGrokを含む既存モデルの改良に協力する。
+Fireworks AIの公式ブログ（2024年6月）によれば、Cursorのコード編集機能「Fast Apply」はファインチューニング済みのLlama-3-70Bを投機的デコードで配信し、通常推論比で約13倍の約1,000トークン/秒を実現した。Cursor公式ブログ（2025年10月）は、初の自社コーディングモデル「Composer」を、同等の知能を持つ他モデルの4倍の速度で動くと説明している。
+
+2026年10月時点の公式ドキュメントは、Composer 2.5とGrok 4.7・4.6・4.5を「Cursor Models」という自社枠にまとめ、Anthropic・OpenAI・Googleなどの他社モデルを「Other Models」枠で提供していた。改称後の12月のドキュメントでは、Composer 2.5とGrokはSpaceXSIのモデルとして並び、他社のモデルはPremium以上のプランで使う形になっている。
+
+SpaceXのForm S-1（2026年5月提出）によれば、2026年4月19日の契約でSpaceXはGPUクラスタの計算資源をCursorに提供し、両社はGrokを含む既存モデルの改良に協力する。
 :::
 
 :::guess

@@ -163,7 +163,11 @@ Duolingoのゲーミフィケーションは、行動科学の応用例として
 ::techstack
 
 :::fact
-Duolingo公式エンジニアリングブログによれば、同社は数百のマイクロサービスを運用しており（2026年5月）、同期Pythonで書かれたサービスコードを大量に抱えて非同期Pythonへの移行を進めている（2025年3月）。AWSパートナー事例によれば、同社は創業時からAWS上に構築している。公式エンジニアリングブログ（2017年）は、出題順序を決める中核モジュールSession GeneratorをPythonからScalaへ書き換え、平均レイテンシを750msから14msへ98%短縮したと記録している。AWS公式事例ではDynamoDBに310億アイテムを保存している。パートナー事例（Spotinst）によれば、モノリスからTerraform管理のAmazon ECS上のマイクロサービスへ移行したところコストが上昇したため、Spotinst（Elastigroup）でスポット/リザーブドインスタンスの利用を最適化し、コンピューティングコストを1四半期で60%以上、AWS全体のコストを25%削減した。音声はAmazon Pollyで合成される。当サイトの2026年9月28日の観測でも、CloudFront（x-cache）とEnvoy（x-envoy-upstream-service-time）のヘッダーが確認できた。
+Duolingo公式エンジニアリングブログによれば、同社は数百のマイクロサービスを運用しており（2026年5月）、同期Pythonで書かれたサービスコードを大量に抱えて非同期Pythonへの移行を進めている（2025年3月）。
+
+AWSパートナー事例によれば、同社は創業時からAWS上に構築している。公式エンジニアリングブログ（2017年）は、出題順序を決める中核モジュールSession GeneratorをPythonからScalaへ書き換え、平均レイテンシを750msから14msへ98%短縮したと記録している。AWS公式事例ではDynamoDBに310億アイテムを保存している。
+
+パートナー事例（Spotinst）によれば、モノリスからTerraform管理のAmazon ECS上のマイクロサービスへ移行したところコストが上昇したため、Spotinst（Elastigroup）でスポット/リザーブドインスタンスの利用を最適化し、コンピューティングコストを1四半期で60%以上、AWS全体のコストを25%削減した。音声はAmazon Pollyで合成される。当サイトの2026年9月28日の観測でも、CloudFront（x-cache）とEnvoy（x-envoy-upstream-service-time）のヘッダーが確認できた。
 :::
 
 :::guess

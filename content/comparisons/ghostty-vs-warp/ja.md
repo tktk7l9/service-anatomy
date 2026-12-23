@@ -92,13 +92,17 @@ sources:
 まず、いまの名乗り方が違う。
 
 :::fact
-Ghosttyの公式Aboutは、Ghosttyを「速く、機能が豊富で、ネイティブであることで差別化するターミナルエミュレータ」と説明している。同じページで作者のMitchell Hashimoto氏は、これは余暇に取り組む「passion project」で、関わる誰にとってもフルタイムの仕事ではないと書いている。一方、Warpのトップページのタイトル（2026年10月2日確認）は「The Open Platform for Automating Development」で、製品として「Warp Factories」「Warp Terminal」「Warp Agent CLI」の3つを並べる。2026年12月21日に見直すと、タイトルは「Open Infrastructure for Cloud Software Factories」に、見出しは「The software factory infrastructure platform」に変わり、3つの製品の並びは同じだった。公開リポジトリのREADMEは、Warpを「ターミナルから生まれたエージェント型開発環境」と呼んでいる。
+Ghosttyの公式Aboutは、Ghosttyを「速く、機能が豊富で、ネイティブであることで差別化するターミナルエミュレータ」と説明している。同じページで作者のMitchell Hashimoto氏は、これは余暇に取り組む「passion project」で、関わる誰にとってもフルタイムの仕事ではないと書いている。一方、Warpのトップページのタイトル（2026年10月2日確認）は「The Open Platform for Automating Development」で、製品として「Warp Factories」「Warp Terminal」「Warp Agent CLI」の3つを並べる。
+
+2026年12月21日に見直すと、タイトルは「Open Infrastructure for Cloud Software Factories」に、見出しは「The software factory infrastructure platform」に変わり、3つの製品の並びは同じだった。公開リポジトリのREADMEは、Warpを「ターミナルから生まれたエージェント型開発環境」と呼んでいる。
 :::
 
 作りも違う。どちらも1つのコードを複数のOSで使い回すが、画面の作り方が逆だ。
 
 :::fact
-Ghosttyの公式Aboutによれば、中核はZigで書かれたlibghosttyという、C ABI互換のライブラリで、端末エミュレーション・フォント処理・描画を受け持つ。その上に載る画面はOSごとに別で、macOSはSwift（AppKitとSwiftUI）、LinuxはZigからGTK4を使う。描画は、公式FeaturesによればmacOSがMetal、LinuxがOpenGLだ。Warpは、公式ブログ「How Warp Works」（2021年）によれば、Electronを短く試したあとRustとMetalに切り替え、安定したRust製のUIフレームワークがなかったため、Atomの共同創業者Nathan Sobo氏と組んで自前のUIフレームワークを作った。Linux版の公式ブログ（2024年）は、wgpu・winit・cosmic-textの上に作り、Mac版とコードの約98%を共有すると書いている。公開リポジトリのCargo.toml（2026年10月2日確認）では、wgpu 30.0.0がdx12・gles・metal・vulkanの機能付きで指定されている。
+Ghosttyの公式Aboutによれば、中核はZigで書かれたlibghosttyという、C ABI互換のライブラリで、端末エミュレーション・フォント処理・描画を受け持つ。その上に載る画面はOSごとに別で、macOSはSwift（AppKitとSwiftUI）、LinuxはZigからGTK4を使う。描画は、公式FeaturesによればmacOSがMetal、LinuxがOpenGLだ。
+
+Warpは、公式ブログ「How Warp Works」（2021年）によれば、Electronを短く試したあとRustとMetalに切り替え、安定したRust製のUIフレームワークがなかったため、Atomの共同創業者Nathan Sobo氏と組んで自前のUIフレームワークを作った。Linux版の公式ブログ（2024年）は、wgpu・winit・cosmic-textの上に作り、Mac版とコードの約98%を共有すると書いている。公開リポジトリのCargo.toml（2026年10月2日確認）では、wgpu 30.0.0がdx12・gles・metal・vulkanの機能付きで指定されている。
 :::
 
 当サイトの比較ページは、2つの記事の技術構成を機械的に突き合わせる。その結果、重なったのはMetalとNext.jsの2つだけだった。Next.jsは両者の公式サイトの話なので、ターミナル本体で重なるのはMetalだけになる。言語（ZigとRust）、画面の部品（OS標準と自作）、Linuxでの描画（OpenGLとwgpu）は、すべて別の側に分かれた。
@@ -162,7 +166,11 @@ Ghosttyは、2025年12月3日に米国の501(c)(3)非営利団体Hack Clubの財
 :::
 
 :::fact
-Warpは、ベンチャー資金を受けた会社だ。TechCrunch（2022年4月5日）によれば、GVが主導した600万ドルのシードと、Figmaの共同創業者Dylan Field氏が主導した1,700万ドルのシリーズAを調達した。公式ブログ（2023年6月21日）は、Sequoia Capitalが主導する5,000万ドルのシリーズBを発表している。公表された額の合計は7,300万ドルになる（合計は当サイトの計算）。収益は月額のプランとクレジットからなり、料金ページ（2026年10月2日確認）によれば、Freeは0ドル、Buildは月20ドルで1,500クレジット、Maxは月200ドルで18,000クレジット、Businessは1人あたり月50ドル、Enterpriseは個別見積もりだ。公式ドキュメントによれば、Freeプランには内蔵エージェント用のAI利用は含まれない。公開リポジトリのREADMEは、OpenAIをこのリポジトリの創設スポンサーと記している。クラウドのWarp Factoriesには、2026年11月19日から別の料金表があり、エージェントが作業した1時間あたり3.50ドルのStartと、チーム単位で月250ドルのScaleが並ぶ（UsagePricingの記録）。
+Warpは、ベンチャー資金を受けた会社だ。TechCrunch（2022年4月5日）によれば、GVが主導した600万ドルのシードと、Figmaの共同創業者Dylan Field氏が主導した1,700万ドルのシリーズAを調達した。公式ブログ（2023年6月21日）は、Sequoia Capitalが主導する5,000万ドルのシリーズBを発表している。
+
+公表された額の合計は7,300万ドルになる（合計は当サイトの計算）。収益は月額のプランとクレジットからなり、料金ページ（2026年10月2日確認）によれば、Freeは0ドル、Buildは月20ドルで1,500クレジット、Maxは月200ドルで18,000クレジット、Businessは1人あたり月50ドル、Enterpriseは個別見積もりだ。
+
+公式ドキュメントによれば、Freeプランには内蔵エージェント用のAI利用は含まれない。公開リポジトリのREADMEは、OpenAIをこのリポジトリの創設スポンサーと記している。クラウドのWarp Factoriesには、2026年11月19日から別の料金表があり、エージェントが作業した1時間あたり3.50ドルのStartと、チーム単位で月250ドルのScaleが並ぶ（UsagePricingの記録）。
 :::
 
 :::pull

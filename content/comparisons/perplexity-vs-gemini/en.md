@@ -64,7 +64,9 @@ Per the [Perplexity](/en/articles/perplexity) dissection, its Chromium-based bro
 :::
 
 :::guess
-Perplexity having to build a browser — an entry point — from scratch likely reflects being an independent company with no search engine, OS, or device to serve as distribution. Comet plausibly represents the only realistic path for a later entrant to claim the asset Google already owns: the screen a user opens first. Gemini, by contrast, as part of the "owns its own chips and distribution" structure described in the [Gemini dissection](/en/articles/gemini), reaches billions of people just by adding features to existing products, with no need to build a new app at all. Perplexity is trying to close that gap through capital raised as an independent company — a $21.2 billion valuation as of early 2026, and $35 billion in December 2026 (per TechCrunch, reporting the CEO's LinkedIn post; the amount raised was not disclosed) — while Gemini can draw on parent Alphabet's existing distribution and balance sheet. Within the same AI race, the kind of investment each side needs is fundamentally different.
+Perplexity having to build a browser — an entry point — from scratch likely reflects being an independent company with no search engine, OS, or device to serve as distribution. Comet plausibly represents the only realistic path for a later entrant to claim the asset Google already owns: the screen a user opens first. Gemini, by contrast, as part of the "owns its own chips and distribution" structure described in the [Gemini dissection](/en/articles/gemini), reaches billions of people just by adding features to existing products, with no need to build a new app at all.
+
+Perplexity is trying to close that gap through capital raised as an independent company — a $21.2 billion valuation as of early 2026, and $35 billion in December 2026 (per TechCrunch, reporting the CEO's LinkedIn post; the amount raised was not disclosed) — while Gemini can draw on parent Alphabet's existing distribution and balance sheet. Within the same AI race, the kind of investment each side needs is fundamentally different.
 :::
 
 ## Two assumptions that moved in 2026

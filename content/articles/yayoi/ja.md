@@ -176,7 +176,9 @@ MM総研が2026年3月23〜26日に、2025年分の確定申告をした個人�
 :::
 
 :::fact
-当サイトが2026-09-29に実観測したところ、やよいの青色申告 オンラインのログインリンクと同じ service_id=shinkoku を使う shinkoku.yayoi-kk.co.jp は、未ログインの要求に302で myaccount.yayoi-kk.co.jp のログイン画面へ転送し、x-aspnet-version: 4.0.30319 と、Azure Application Gatewayのセッション固定Cookieを返した。両ホストともAzure App ServiceのCookie（ARRAffinity）を返し、kaikei.yayoi-kk.co.jp も同じ x-aspnet-version を返した。どちらもDNSではAkamaiへのCNAMEだった。料金ページのFAQも、弥生が「Microsoft Azure」を採用していると書いている。Misocaは2026年9月15日にMisoca MCPの提供を始めたが、当サイトが公式サイトとプレスリリースで確かめた範囲では、やよいの青色申告 オンラインのMCPサーバーやAPIの一般提供の告知は見つからなかった。
+当サイトが2026-09-29に実観測したところ、やよいの青色申告 オンラインのログインリンクと同じ service_id=shinkoku を使う shinkoku.yayoi-kk.co.jp は、未ログインの要求に302で myaccount.yayoi-kk.co.jp のログイン画面へ転送し、x-aspnet-version: 4.0.30319 と、Azure Application Gatewayのセッション固定Cookieを返した。
+
+両ホストともAzure App ServiceのCookie（ARRAffinity）を返し、kaikei.yayoi-kk.co.jp も同じ x-aspnet-version を返した。どちらもDNSではAkamaiへのCNAMEだった。料金ページのFAQも、弥生が「Microsoft Azure」を採用していると書いている。Misocaは2026年9月15日にMisoca MCPの提供を始めたが、当サイトが公式サイトとプレスリリースで確かめた範囲では、やよいの青色申告 オンラインのMCPサーバーやAPIの一般提供の告知は見つからなかった。
 :::
 
 :::fact

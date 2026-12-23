@@ -172,7 +172,11 @@ aiTraining:
 DeepSeek（深度求索）は、中国・杭州に登記のあるAI研究所だ。大規模言語モデルを自社で開発し、その重みを公開する。同じモデルを、無料のチャットアプリと従量課金のAPIでも提供している。公式サイトのトップに並ぶ製品への導線は「DeepSeek Web」「DeepSeek Harness」「API Platform」「API Docs」「Downloads」の5つ（ほかに採用情報へのリンクがある）で、月額の料金プランを案内するページは見当たらない。
 
 :::fact
-公式サイトのフッターは、運営会社を「杭州深度求索人工智能基础技术研究有限公司」と表記している。プライバシーポリシー（日本語版）は、サービスの提供・管理者を「中国に登記住所を有するHangzhou DeepSeek Artificial Intelligence Co., Ltd.」と記す。現行モデルは2系統ある。2026年9月10日公開のDeepSeek-V4.1-Flash（API名は deepseek-flash）と、同年8月13日に正式版となったDeepSeek-V4-Pro（deepseek-v4-pro）だ。公式ドキュメントによれば、どちらも文脈長は100万トークン、最大出力は384Kトークンである。重みはHugging Faceで公開されており、モデルカードのライセンス欄はMITになっている。2026年12月14日の公式ニュースによれば、Flashは更新版のDeepSeek-V4.1-Flash-1214に切り替わった。長い手順のコンピューター操作（画面を読み、背後でPCを操作する）と並列のツール呼び出しを強化したとし、API料金は変えていない。重みはHugging FaceとModelScopeで公開されている。
+公式サイトのフッターは、運営会社を「杭州深度求索人工智能基础技术研究有限公司」と表記している。プライバシーポリシー（日本語版）は、サービスの提供・管理者を「中国に登記住所を有するHangzhou DeepSeek Artificial Intelligence Co., Ltd.」と記す。現行モデルは2系統ある。
+
+2026年9月10日公開のDeepSeek-V4.1-Flash（API名は deepseek-flash）と、同年8月13日に正式版となったDeepSeek-V4-Pro（deepseek-v4-pro）だ。公式ドキュメントによれば、どちらも文脈長は100万トークン、最大出力は384Kトークンである。重みはHugging Faceで公開されており、モデルカードのライセンス欄はMITになっている。
+
+2026年12月14日の公式ニュースによれば、Flashは更新版のDeepSeek-V4.1-Flash-1214に切り替わった。長い手順のコンピューター操作（画面を読み、背後でPCを操作する）と並列のツール呼び出しを強化したとし、API料金は変えていない。重みはHugging FaceとModelScopeで公開されている。
 :::
 
 :::fact

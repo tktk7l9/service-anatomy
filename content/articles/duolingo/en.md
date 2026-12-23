@@ -163,7 +163,9 @@ Duolingo's gamification is textbook-grade applied behavioral science.
 ::techstack
 
 :::fact
-Per Duolingo's own engineering blog, the company runs hundreds of microservices (May 2026) and has a lot of sync Python service code that it has begun migrating to async Python (March 2025). Per the AWS partner case study, Duolingo has built on AWS since its inception. The official engineering blog (2017) documents rewriting the Session Generator — the core module that decides which exercises you see — from Python to Scala, cutting average latency 98%, from 750ms to 14ms. AWS's official case study reports 31 billion items stored in DynamoDB. According to a partner case study (Spotinst), moving from a monolith to microservices on Terraform-managed Amazon ECS initially raised costs, so Duolingo used Spotinst (Elastigroup) to optimize Spot and Reserved Instance usage, cutting compute costs by over 60% in a single quarter and total AWS costs by 25%. Voices are synthesized with Amazon Polly. Our own observation on September 28, 2026 confirmed CloudFront (x-cache) and Envoy (x-envoy-upstream-service-time) headers.
+Per Duolingo's own engineering blog, the company runs hundreds of microservices (May 2026) and has a lot of sync Python service code that it has begun migrating to async Python (March 2025). Per the AWS partner case study, Duolingo has built on AWS since its inception. The official engineering blog (2017) documents rewriting the Session Generator — the core module that decides which exercises you see — from Python to Scala, cutting average latency 98%, from 750ms to 14ms. AWS's official case study reports 31 billion items stored in DynamoDB.
+
+According to a partner case study (Spotinst), moving from a monolith to microservices on Terraform-managed Amazon ECS initially raised costs, so Duolingo used Spotinst (Elastigroup) to optimize Spot and Reserved Instance usage, cutting compute costs by over 60% in a single quarter and total AWS costs by 25%. Voices are synthesized with Amazon Polly. Our own observation on September 28, 2026 confirmed CloudFront (x-cache) and Envoy (x-envoy-upstream-service-time) headers.
 :::
 
 :::guess

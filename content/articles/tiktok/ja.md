@@ -6,7 +6,7 @@ lead: "TikTokは今、世界共通の1つの会社ではない。2026年1月22�
 category: media
 tags: [short-video, social-media, algorithm, e-commerce, bytedance]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 expires:
   - date: "2027-01-13"
@@ -93,6 +93,9 @@ sources:
   - label: "FourWeekMBA: TikTokのEUと英国の新規約とAIの学習"
     url: "https://fourweekmba.com/ai-tiktoks-new-eu-and-uk-terms-let-it-train-ai-on-your-posts/"
     accessedAt: "2026-12-22"
+  - label: "WARC: TikTokの米国の広告収入は2026年に145億ドルの予測（2026-01-28、英語）"
+    url: "https://www.warc.com/en/article/tiktok-us-ad-revenue-forecast-to-hit-%2414.5bn-in-2026%2C-38%25-of-its-global-revenue-3eedc74329534e7ab53fe69734fad274"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "投稿（2027年1月14日からの規約）"
@@ -108,7 +111,9 @@ aiTraining:
 TikTokは2016年9月20日、中国のByteDanceが公開したショート動画アプリだ。ByteDanceは2012年、Zhang Yiming・Liang Rubo両氏らが設立し、公式サイトによれば現在は世界約120都市に拠点を持ち、従業員15万人超で、主要投資家としてCoatue・General Atlantic・Sequoia Capital・KKR・SoftBank Vision Fundなどが挙げられている。グローバルに展開するTikTok本体はケイマン諸島法人のTikTok Ltd.が運営し、本拠はシンガポールとロサンゼルスに置かれている（Wikipedia）。
 
 :::fact
-2025年9月14日、米国事業の枠組み合意が発表され、2026年1月22日に「TikTok USDS Joint Venture LLC」という新会社が米国事業専用の運営主体として稼働を始めた。出資比率はOracle・MGX Fund Management・Silver Lakeがそれぞれ15%、ByteDanceは19.9%に縮小し、残り35.1%をMichael Dell氏の投資会社とVastmere Strategic Investmentsが分け合うとされる（Wikipedia集約）。同社の公式サイトには、データ保護・アルゴリズムセキュリティ・信頼性と安全性・ソフトウェア保証の4領域を担うと明記されている。TikTok公式ニュースルームの発表によれば、米国の利用者データと推薦アルゴリズムはOracleの米国内のクラウド環境で保護され、この保護措置は米国のCapCutとLemon8なども対象に含む。同じ発表は、米国の利用者を2億人超、事業者を750万としている。全世界の利用者数は、2020年4月に20億ダウンロード、2021年9月に利用者10億人へ達したと報告されている（Wikipedia集約）。調査会社Sensor Towerの推計では、世界の月間利用者は2026年第1四半期に20億人を超えた（Jing Daily、2026年4月29日）。
+2025年9月14日、米国事業の枠組み合意が発表され、2026年1月22日に「TikTok USDS Joint Venture LLC」という新会社が米国事業専用の運営主体として稼働を始めた。出資比率はOracle・MGX Fund Management・Silver Lakeがそれぞれ15%、ByteDanceは19.9%に縮小し、残り35.1%をMichael Dell氏の投資会社とVastmere Strategic Investmentsが分け合うとされる（Wikipedia集約）。同社の公式サイトには、データ保護・アルゴリズムセキュリティ・信頼性と安全性・ソフトウェア保証の4領域を担うと明記されている。
+
+TikTok公式ニュースルームの発表によれば、米国の利用者データと推薦アルゴリズムはOracleの米国内のクラウド環境で保護され、この保護措置は米国のCapCutとLemon8なども対象に含む。同じ発表は、米国の利用者を2億人超、事業者を750万としている。全世界の利用者数は、2020年4月に20億ダウンロード、2021年9月に利用者10億人へ達したと報告されている（Wikipedia集約）。調査会社Sensor Towerの推計では、世界の月間利用者は2026年第1四半期に20億人を超えた（Jing Daily、2026年4月29日）。
 :::
 
 :::fact
@@ -153,7 +158,7 @@ TikTokはByteDanceの子会社TikTok Ltd.（ケイマン諸島法人、拠点は
 TikTokの収益は、広告とTikTok Shopのコマース手数料が柱だ。
 
 :::fact
-Wikipediaの集約情報によれば、広告収益は2021年に40億ドル、2023年には141.5億ドル（2022年の98.9億ドルから拡大）になると調査会社が予測していた。同資料は、米国での広告単価が視聴1時間あたり0.31ドルとFacebookのおよそ3分の1水準だったとも指摘している。TikTok Shopは英国での先行展開後、2022年10月に米国展開が発表され、動画視聴からその場での購入までをアプリ内で完結させるコマース機能として位置づけられている。調査会社Momentum Worksの推計では、TikTok Shopの2025年の流通総額は643億ドルで、前年から94%増えた。国別では米国が151億ドルで最大、東南アジアの合計は456億ドルだった（Jing Daily）。
+調査会社WARCは2026年1月、TikTokの米国での広告収入が2026年に145億ドルになり、世界全体の38%を占めると予測した。翌年の予測は167億ドルだ。Wikipediaの集約情報によれば、世界の広告収入は2021年に40億ドル、2022年に98.9億ドルだったので、数年で何倍にもなったことになる。同じ資料は、米国での広告単価が視聴1時間あたり0.31ドルとFacebookのおよそ3分の1水準だったとも指摘している。TikTok Shopは英国での先行展開後、2022年10月に米国展開が発表され、動画視聴からその場での購入までをアプリ内で完結させるコマース機能として位置づけられている。調査会社Momentum Worksの推計では、TikTok Shopの2025年の流通総額は643億ドルで、前年から94%増えた。国別では米国が151億ドルで最大、東南アジアの合計は456億ドルだった（Jing Daily）。
 :::
 
 :::fact

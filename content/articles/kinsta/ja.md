@@ -151,7 +151,9 @@ Kinstaの体験は、「サーバーのことを考えなくていい」を、�
 ::techstack
 
 :::fact
-公式ドキュメント「Data Center Locations」（2026-10-07確認）は、新しいサイトを作るときに選べる30のデータセンターを、ヨハネスブルグ（af-johannesburg-1）、大阪（ap-osaka-1）、東京（ap-tokyo-1）、アッシュバーン（us-ashburn-1）のような地域名で並べる。「Infrastructure Upgrades」は、新しい基盤がOracle Cloud Infrastructure（OCI）で動き、以前のGoogle Cloudの構成とはデータセンターの場所が違うため、サイトを最も近いOCIの地域へ移す場合があると書く。移行は各地域の深夜2〜5時の保守時間に行い、多くのサイトの停止は1分未満で、外部のIPアドレスとSFTP/SSHの接続先が変わるが、DNSの変更は要らない。移行を断ることはできず、サイトの一覧をCSVで書き出すと「Infrastructure」の列で移行済みかどうかがわかる。それ以前については、公式の更新情報（2024-08-15更新）が、KinstaはマネージドWordPressホスティングで最初にGoogle Cloud Platformだけを基盤にした会社で、GCPの最も高性能な仮想マシン（C3D）を採用したと書いている。
+公式ドキュメント「Data Center Locations」（2026-10-07確認）は、新しいサイトを作るときに選べる30のデータセンターを、ヨハネスブルグ（af-johannesburg-1）、大阪（ap-osaka-1）、東京（ap-tokyo-1）、アッシュバーン（us-ashburn-1）のような地域名で並べる。「Infrastructure Upgrades」は、新しい基盤がOracle Cloud Infrastructure（OCI）で動き、以前のGoogle Cloudの構成とはデータセンターの場所が違うため、サイトを最も近いOCIの地域へ移す場合があると書く。
+
+移行は各地域の深夜2〜5時の保守時間に行い、多くのサイトの停止は1分未満で、外部のIPアドレスとSFTP/SSHの接続先が変わるが、DNSの変更は要らない。移行を断ることはできず、サイトの一覧をCSVで書き出すと「Infrastructure」の列で移行済みかどうかがわかる。それ以前については、公式の更新情報（2024-08-15更新）が、KinstaはマネージドWordPressホスティングで最初にGoogle Cloud Platformだけを基盤にした会社で、GCPの最も高性能な仮想マシン（C3D）を採用したと書いている。
 :::
 
 :::fact
@@ -159,7 +161,9 @@ Kinstaの体験は、「サーバーのことを考えなくていい」を、�
 :::
 
 :::fact
-公式の更新情報によれば、Kinstaは2021年の前半にすべてのサイト向けの無料のCloudflare連携を発表し、同年7月にはCDNをCloudflareの網で動かす形に作り直した。CDNのドキュメントは、Cloudflareの網を300を超える都市、100を超える国に広がるものと紹介し、Edge Cachingのドキュメントはサイトのキャッシュをその網から返すと説明する。料金ページは、サイトの作成、キャッシュの削除、PHPの再起動などをREST APIで操作できるとする。アフィリエイトの管理画面は外部のサービスを使わずに自社で作り、新版ではNext.js、厳格なTypeScript、SQLのデータベース、Apollo GraphQLに移した。当サイトの実観測（2026-10-07）では、kinsta.com は server: cloudflare と x-kinsta-cache: HIT を返し、画像は /wp-content/uploads/ 以下にあり、Kinsta自身のサイトもWordPressで動いているとみられる。当サイトが解剖した[Sansan](/ja/articles/sansan)のコーポレートサイトも、x-kinsta-cache のヘッダを返した。
+公式の更新情報によれば、Kinstaは2021年の前半にすべてのサイト向けの無料のCloudflare連携を発表し、同年7月にはCDNをCloudflareの網で動かす形に作り直した。CDNのドキュメントは、Cloudflareの網を300を超える都市、100を超える国に広がるものと紹介し、Edge Cachingのドキュメントはサイトのキャッシュをその網から返すと説明する。料金ページは、サイトの作成、キャッシュの削除、PHPの再起動などをREST APIで操作できるとする。アフィリエイトの管理画面は外部のサービスを使わずに自社で作り、新版ではNext.js、厳格なTypeScript、SQLのデータベース、Apollo GraphQLに移した。
+
+当サイトの実観測（2026-10-07）では、kinsta.com は server: cloudflare と x-kinsta-cache: HIT を返し、画像は /wp-content/uploads/ 以下にあり、Kinsta自身のサイトもWordPressで動いているとみられる。当サイトが解剖した[Sansan](/ja/articles/sansan)のコーポレートサイトも、x-kinsta-cache のヘッダを返した。
 :::
 
 :::guess

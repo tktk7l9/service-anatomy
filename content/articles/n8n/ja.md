@@ -174,7 +174,11 @@ n8nの体験は、「ノードをつなぐ」ローコードと「コードを�
 ::techstack
 
 :::fact
-GitHubのn8n-io/n8n（2026-10-06時点）は、スター206,731、フォーク61,008、主言語TypeScriptで、説明文に「Fair-code workflow automation platform with native AI capabilities. 400+ integrations」とある。最新リリースは2026年10月5日のn8n@2.41.7。ルートのpackage.jsonはNode.js 24以上とpnpm 12.4.2以上を要求し、Turborepoでビルドする。packages/cli/package.jsonの依存には、Express、ワークスペース内の@n8n/typeorm、pg、sqlite3、bull、ioredis、@modelcontextprotocol/sdk、isolated-vm、prom-client、Sentry、PostHog、RudderStack、SAML（samlify）・OIDC（openid-client）・LDAP（ldapts）のライブラリ、@n8n_io/license-sdkが含まれる。pnpm-workspace.yamlのカタログはlangchain 1.2.30、@langchain/core 1.2.8、@langchain/langgraph 1.0.2、vue ^3.5.13、vite ^8.0.2、express 5.1.0を固定している。
+GitHubのn8n-io/n8n（2026-10-06時点）は、スター206,731、フォーク61,008、主言語TypeScriptで、説明文に「Fair-code workflow automation platform with native AI capabilities. 400+ integrations」とある。最新リリースは2026年10月5日のn8n@2.41.7。ルートのpackage.jsonはNode.js 24以上とpnpm 12.4.2以上を要求し、Turborepoでビルドする。
+
+packages/cli/package.jsonの依存には、Express、ワークスペース内の@n8n/typeorm、pg、sqlite3、bull、ioredis、@modelcontextprotocol/sdk、isolated-vm、prom-client、Sentry、PostHog、RudderStack、SAML（samlify）・OIDC（openid-client）・LDAP（ldapts）のライブラリ、@n8n_io/license-sdkが含まれる。
+
+pnpm-workspace.yamlのカタログはlangchain 1.2.30、@langchain/core 1.2.8、@langchain/langgraph 1.0.2、vue ^3.5.13、vite ^8.0.2、express 5.1.0を固定している。
 :::
 
 :::fact
@@ -182,15 +186,25 @@ GitHubのn8n-io/n8n（2026-10-06時点）は、スター206,731、フォーク61
 :::
 
 :::fact
-公式ドキュメント「Enable queue mode」（2026-10-06時点）によれば、キューモードではメインのn8nインスタンスがタイマーとWebhookの呼び出しを受けて実行を生成し（実行はしない）、実行IDをRedisに渡す。ワーカーはRedisからメッセージを取り、IDでデータベースからワークフローを読んで実行し、結果をデータベースに書き、Redisに完了を通知する。ワーカーはそれぞれがNode.jsのインスタンスで、ワーカーを足し引きしてスケールする。暗号鍵N8N_ENCRYPTION_KEYはメイン・ワーカー・Webhookプロセッサで共有する必要があり、SQLiteでのキューモードは推奨されず、ファイルシステムでのバイナリデータ保存はキューモードで使えないためS3の外部ストレージを使う。「Choose n8n's database」によれば、既定はSQLiteでPostgreSQLに対応し、n8n CloudはStarter・ProがSQLite、Enterprise ScalingのみPostgreSQL。Amazon Aurora PostgreSQLは実験的扱いで、AlloyDB・CockroachDB・YugabyteDBのような互換DBは非対応だ。
+公式ドキュメント「Enable queue mode」（2026-10-06時点）によれば、キューモードではメインのn8nインスタンスがタイマーとWebhookの呼び出しを受けて実行を生成し（実行はしない）、実行IDをRedisに渡す。ワーカーはRedisからメッセージを取り、IDでデータベースからワークフローを読んで実行し、結果をデータベースに書き、Redisに完了を通知する。
+
+ワーカーはそれぞれがNode.jsのインスタンスで、ワーカーを足し引きしてスケールする。暗号鍵N8N_ENCRYPTION_KEYはメイン・ワーカー・Webhookプロセッサで共有する必要があり、SQLiteでのキューモードは推奨されず、ファイルシステムでのバイナリデータ保存はキューモードで使えないためS3の外部ストレージを使う。
+
+「Choose n8n's database」によれば、既定はSQLiteでPostgreSQLに対応し、n8n CloudはStarter・ProがSQLite、Enterprise ScalingのみPostgreSQL。Amazon Aurora PostgreSQLは実験的扱いで、AlloyDB・CockroachDB・YugabyteDBのような互換DBは非対応だ。
 :::
 
 :::fact
-2025年12月8日の公式ブログ「Introducing n8n 2.0」によれば、2.0.0はBETAとして公開され、新機能ではなく「既定で安全」に倒す強化リリースだ。タスクランナーを既定で有効にしてCode nodeの実行を隔離環境で動かし、Code nodeからの環境変数アクセスを遮断し、任意のコマンドを実行できるノードを既定で無効にした。新しいSQLiteのプーリングドライバはベンチマークで最大10倍速く、以後は年に1〜2回メジャーバージョンを出すとしている。ドキュメントの破壊的変更一覧は、N8N_BLOCK_ENV_ACCESS_IN_NODEの既定がtrueになること、設定ファイルに0600のパーミッションを要求すること、外部モードのタスクランナーがn8nio/n8nイメージから外れn8nio/runnersイメージになること、Pyodide版のPython Code nodeがネイティブPythonのタスクランナーに置き換わること、$evaluateExpression()がCode nodeで使えなくなることを挙げる。「Set up task runners」は、内部モードはn8nと同じuid/gidの子プロセスで設計上安全でなく、n8n 3.0から非推奨で将来削除されると書く。
+2025年12月8日の公式ブログ「Introducing n8n 2.0」によれば、2.0.0はBETAとして公開され、新機能ではなく「既定で安全」に倒す強化リリースだ。タスクランナーを既定で有効にしてCode nodeの実行を隔離環境で動かし、Code nodeからの環境変数アクセスを遮断し、任意のコマンドを実行できるノードを既定で無効にした。新しいSQLiteのプーリングドライバはベンチマークで最大10倍速く、以後は年に1〜2回メジャーバージョンを出すとしている。
+
+ドキュメントの破壊的変更一覧は、N8N_BLOCK_ENV_ACCESS_IN_NODEの既定がtrueになること、設定ファイルに0600のパーミッションを要求すること、外部モードのタスクランナーがn8nio/n8nイメージから外れn8nio/runnersイメージになること、Pyodide版のPython Code nodeがネイティブPythonのタスクランナーに置き換わること、$evaluateExpression()がCode nodeで使えなくなることを挙げる。「Set up task runners」は、内部モードはn8nと同じuid/gidの子プロセスで設計上安全でなく、n8n 3.0から非推奨で将来削除されると書く。
 :::
 
 :::fact
-GitHubのSecurity Advisories（2026-10-06時点でAPIから取得）によれば、n8n-io/n8nが公開した勧告は210件で、公開日は2025年が14件、2026年が196件（9月30日まで）、深刻度は critical 22件・high 95件・medium 91件・low 2件だった。1日に18件が公開された日（2026年6月10日と9月2日）もある。そのうちGHSA-v4pr-fm98-w9pg（CVE-2026-21858、2026-01-07公開、CVSS 10.0）は、特定のフォームベースのワークフローを通じて認証なしのリモート攻撃者がサーバー上のファイルにアクセスできる脆弱性で、1.65.0以上1.121.0未満が影響を受け、1.121.0で修正された。公式の回避策はなく、アップグレードまで公開Webhookとフォームのエンドポイントを制限することが一時的な緩和策とされた。勧告の公開はその後も続き、公式コミュニティによれば、12月10日には8件（high 2件、medium 6件）がまとめて出て、バージョン3.5.6、2.50.9、1.123.106などで修正された。クラウド版は自動で更新され、自分で動かしている場合は更新が要る。
+GitHubのSecurity Advisories（2026-10-06時点でAPIから取得）によれば、n8n-io/n8nが公開した勧告は210件で、公開日は2025年が14件、2026年が196件（9月30日まで）、深刻度は critical 22件・high 95件・medium 91件・low 2件だった。
+
+1日に18件が公開された日（2026年6月10日と9月2日）もある。そのうちGHSA-v4pr-fm98-w9pg（CVE-2026-21858、2026-01-07公開、CVSS 10.0）は、特定のフォームベースのワークフローを通じて認証なしのリモート攻撃者がサーバー上のファイルにアクセスできる脆弱性で、1.65.0以上1.121.0未満が影響を受け、1.121.0で修正された。
+
+公式の回避策はなく、アップグレードまで公開Webhookとフォームのエンドポイントを制限することが一時的な緩和策とされた。勧告の公開はその後も続き、公式コミュニティによれば、12月10日には8件（high 2件、medium 6件）がまとめて出て、バージョン3.5.6、2.50.9、1.123.106などで修正された。クラウド版は自動で更新され、自分で動かしている場合は更新が要る。
 :::
 
 :::guess

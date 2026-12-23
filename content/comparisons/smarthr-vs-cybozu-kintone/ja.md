@@ -49,7 +49,9 @@ sources:
 [SmartHR](/ja/articles/smarthr)と[サイボウズ Kintone](/ja/articles/cybozu-kintone)は、どちらも国内発の業務SaaSとして語られることが多い。だが両記事のtechStackを機械照合すると、共有される技術トークンは1つもなかった。X vs Blueskyと並ぶゼロ共有だ。Figma vs Canvaは、個別記事のtechStackの抜けを直したところ共有が2つ（AWSとAmazon S3）見つかった。今回は両記事の記録を点検して抜けを補ったうえで、なお重なりが無い。今回は、主力である国内向けサービスのインフラの選択そのものが対極にあった。
 
 :::fact
-SmartHR公式テックブログによれば、バックエンドはRuby on Rails・フロントエンドはReact/TypeScript(Next.js導入中)に統一され、データベースはGoogle Cloud SQL、基盤はGoogle Cloudと明記されている。Google Cloud公式ブログの導入事例（2022年4月）によれば、フロントエンドはCloud Run、従業員情報の取り込みや書類の作成といった高負荷な非同期処理を担うバックエンドはApp Engine（フレキシブル環境）で動く。2025年8月には最大のRailsアプリをRuby 3.4 + YJITへ更新したとも公表された。一方サイボウズは、国内東西のデータセンターにラックを借り、数千台規模のサーバーで自社開発のKubernetes基盤「Neco」を運用し、その上で国内向けのKintoneを動かす。米国向けのkintone.comは2020年6月にAWSへの移行を完了しており、生成AI機能の推論にはAmazon Bedrockを使う。これらを両記事のtechStackに足して2026年9月28日に照合し直しても、レイヤーを問わず重なる技術トークンは1つもなかった。
+SmartHR公式テックブログによれば、バックエンドはRuby on Rails・フロントエンドはReact/TypeScript(Next.js導入中)に統一され、データベースはGoogle Cloud SQL、基盤はGoogle Cloudと明記されている。Google Cloud公式ブログの導入事例（2022年4月）によれば、フロントエンドはCloud Run、従業員情報の取り込みや書類の作成といった高負荷な非同期処理を担うバックエンドはApp Engine（フレキシブル環境）で動く。
+
+2025年8月には最大のRailsアプリをRuby 3.4 + YJITへ更新したとも公表された。一方サイボウズは、国内東西のデータセンターにラックを借り、数千台規模のサーバーで自社開発のKubernetes基盤「Neco」を運用し、その上で国内向けのKintoneを動かす。米国向けのkintone.comは2020年6月にAWSへの移行を完了しており、生成AI機能の推論にはAmazon Bedrockを使う。これらを両記事のtechStackに足して2026年9月28日に照合し直しても、レイヤーを問わず重なる技術トークンは1つもなかった。
 :::
 
 :::pull

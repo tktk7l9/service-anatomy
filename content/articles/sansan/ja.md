@@ -134,11 +134,21 @@ Sansanの体験の中心は、利用者に入力させないことにある。�
 ::techstack
 
 :::fact
-技術本部の採用サイトの「技術スタックについて」（2026/04時点）は、Sansanが各プロダクトに相応しい技術を選び、チームが自律的に意思決定できる体制をとっていると書き、バックエンドの言語としてC#、Go、Java、Kotlin、Ruby on Rails、TypeScriptなど、データベースとしてAmazon Aurora、BigQuery、Cloud Spanner、PostgreSQL、MySQLなど、インフラとしてAWS、Azure、Cloudflare、Google Cloud、Kubernetes、Terraformなどを並べる。AI開発ツールにはChatGPT、Claude、CodeRabbit、Cursor、Devin、GitHub Copilotを挙げる。製品ごとの構成は技術ブログから読める。「Sansan」は2026年9月時点でPostgreSQL 17を使うマルチテナントのアプリケーション（2026-09-09）、Bill OneはGoogle CloudのCloud Runで動くKotlinのKtorのアプリケーションで、Pub/SubとCloud Tasksで非同期処理を回す（2026-02-04）。Eightは2012年のローンチから長らくAWSを使い、Ruby on Railsのバッチと非同期ジョブを、EC2からECSとSQS、EventBridge Schedulerへ移した（2025-12-20）。データ連携のSansan Data HubはAzure SQL Database HyperscaleとAzure Cosmos DBを使う（2024-08-30）。
+技術本部の採用サイトの「技術スタックについて」（2026/04時点）は、Sansanが各プロダクトに相応しい技術を選び、チームが自律的に意思決定できる体制をとっていると書き、バックエンドの言語としてC#、Go、Java、Kotlin、Ruby on Rails、TypeScriptなど、データベースとしてAmazon Aurora、BigQuery、Cloud Spanner、PostgreSQL、MySQLなど、インフラとしてAWS、Azure、Cloudflare、Google Cloud、Kubernetes、Terraformなどを並べる。
+
+AI開発ツールにはChatGPT、Claude、CodeRabbit、Cursor、Devin、GitHub Copilotを挙げる。製品ごとの構成は技術ブログから読める。「Sansan」は2026年9月時点でPostgreSQL 17を使うマルチテナントのアプリケーション（2026-09-09）、Bill OneはGoogle CloudのCloud Runで動くKotlinのKtorのアプリケーションで、Pub/SubとCloud Tasksで非同期処理を回す（2026-02-04）。
+
+Eightは2012年のローンチから長らくAWSを使い、Ruby on Railsのバッチと非同期ジョブを、EC2からECSとSQS、EventBridge Schedulerへ移した（2025-12-20）。データ連携のSansan Data HubはAzure SQL Database HyperscaleとAzure Cosmos DBを使う（2024-08-30）。
 :::
 
 :::fact
-公式技術ブログ（2026-03-18）によれば、Sansanは名刺の画像や請求書・契約書のPDFを、AIによる自動処理と、オペレーターと呼ぶ人の検証・補正を組み合わせる「Human-in-the-loop」でデータにしている。この作業を担うDigitization部は10を超えるシステムを開発・運用し、社内のオペレーターに加えて一部の作業を外部のパートナー企業に委託している。名刺のデータ化は継続的に大量の処理が発生し、請求書は月初に集中して短い納期が求められるため、システムをまたいで人を配置し直す必要があった。そこでAWSかGoogle Cloud上の各システムから作業の開始・完了・正誤判定のイベントを集め、BigQueryに入れる基盤hydraを作った。ニアリアルタイムの経路はPub/SubのBigQuery subscriptionで数秒以内に集計でき、日次の経路はCloud StorageとCloud Workflowsでバックフィルし、外部パートナーへの支払い額の計算にも使う。決算説明資料は、会社のサービスでデータ化したアナログ情報の件数を2025年5月期で2.7億件、2030年5月期の目標を5億件としている。当サイトの実観測（2026-10-07）では、jp.sansan.com と 8card.net はCloudflareの先にCloudFrontとS3を置いた構成、bill-one.com はCloudFrontとS3を返し、コーポレートサイトの jp.corp-sansan.com はCloudflareとKinstaのキャッシュのヘッダを返した。
+公式技術ブログ（2026-03-18）によれば、Sansanは名刺の画像や請求書・契約書のPDFを、AIによる自動処理と、オペレーターと呼ぶ人の検証・補正を組み合わせる「Human-in-the-loop」でデータにしている。この作業を担うDigitization部は10を超えるシステムを開発・運用し、社内のオペレーターに加えて一部の作業を外部のパートナー企業に委託している。
+
+名刺のデータ化は継続的に大量の処理が発生し、請求書は月初に集中して短い納期が求められるため、システムをまたいで人を配置し直す必要があった。そこでAWSかGoogle Cloud上の各システムから作業の開始・完了・正誤判定のイベントを集め、BigQueryに入れる基盤hydraを作った。
+
+ニアリアルタイムの経路はPub/SubのBigQuery subscriptionで数秒以内に集計でき、日次の経路はCloud StorageとCloud Workflowsでバックフィルし、外部パートナーへの支払い額の計算にも使う。決算説明資料は、会社のサービスでデータ化したアナログ情報の件数を2025年5月期で2.7億件、2030年5月期の目標を5億件としている。
+
+当サイトの実観測（2026-10-07）では、jp.sansan.com と 8card.net はCloudflareの先にCloudFrontとS3を置いた構成、bill-one.com はCloudFrontとS3を返し、コーポレートサイトの jp.corp-sansan.com はCloudflareとKinstaのキャッシュのヘッダを返した。
 :::
 
 :::guess
@@ -160,7 +170,9 @@ Sansanの体験の中心は、利用者に入力させないことにある。�
 稼ぎ方は、法人に年単位で契約してもらうストック型の課金だ。成熟した「Sansan」で利益を出し、その利益をBill OneやContract Oneの成長に回す形を、会社自身が説明している。
 
 :::fact
-決算短信と決算説明資料（2026-07-13）によれば、2026年5月期の売上高は537億6,100万円（前期比+24.4%）、調整後営業利益は84億2,700万円（同+137.0%、利益率15.7%）、営業利益は81億8,500万円、親会社株主に帰属する当期純利益は67億7,800万円で、過去最高益だった。ARRは499億8,200万円（同+20.2%）。「Sansan」の売上高は310億8,900万円（同+16.2%）で、契約当たりの月次ストック売上高は同1.0%減ったが、中小規模の会社の獲得が進んで契約件数が伸びた。Bill Oneの売上高は136億7,900万円（同+39.7%）、ARRは147億8,200万円（同+34.9%）、有料契約件数は同31.9%増え、赤字は16億2,700万円まで縮んだ（前期から37億2,300万円改善）。Eight事業の売上高は67億2,000万円（同+33.0%）で、そのうち法人向けが62億7,400万円。広告宣伝費は67億7,000万円（同+32.6%）だった。資料が示すサービス別の調整後営業利益率は、「Sansan」38.9%、Eight 3.5%、Bill One −11.9%、Contract One −184.9%。
+決算短信と決算説明資料（2026-07-13）によれば、2026年5月期の売上高は537億6,100万円（前期比+24.4%）、調整後営業利益は84億2,700万円（同+137.0%、利益率15.7%）、営業利益は81億8,500万円、親会社株主に帰属する当期純利益は67億7,800万円で、過去最高益だった。ARRは499億8,200万円（同+20.2%）。「Sansan」の売上高は310億8,900万円（同+16.2%）で、契約当たりの月次ストック売上高は同1.0%減ったが、中小規模の会社の獲得が進んで契約件数が伸びた。
+
+Bill Oneの売上高は136億7,900万円（同+39.7%）、ARRは147億8,200万円（同+34.9%）、有料契約件数は同31.9%増え、赤字は16億2,700万円まで縮んだ（前期から37億2,300万円改善）。Eight事業の売上高は67億2,000万円（同+33.0%）で、そのうち法人向けが62億7,400万円。広告宣伝費は67億7,000万円（同+32.6%）だった。資料が示すサービス別の調整後営業利益率は、「Sansan」38.9%、Eight 3.5%、Bill One −11.9%、Contract One −184.9%。
 :::
 
 :::fact

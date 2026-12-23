@@ -117,7 +117,9 @@ Qiita for Business（2026年12月22日確認）は、月間ユニークユーザ
 :::
 
 :::fact
-Zennの公式Publicationページ（2026年12月22日確認）によれば、企業・組織向けのPublicationには3つのプランがある。Freeは無料で、メンバーの記事の紐づけ、下書きの共有、Publicationのトップページを持てる。Proは月額9,980円または年額99,800円で初回30日間無料、記事のレビュー、統計ダッシュボード、記事へのPRバナー、全員を1つのGitHubリポジトリに連携、Google Analytics連携、コメント欄の無効化が加わる。Connectは6カ月39万6,000円（月あたり6万6,000円）で、カード払いは6カ月契約、請求書払いは年間契約で、記事への質問箱、フォロワーへのニュースレター、リピート読者の分析、経営層向けレポート、優先登壇権が加わる。What's New in Zenn（2026-09-16）によれば、有料プランを複数持てるように利用規約を改め、2026年10月16日に施行した。開設されているPublicationは、12月の確認で1,990。Proを使うPublicationは、2026年7月22日時点で100を超えた。
+Zennの公式Publicationページ（2026年12月22日確認）によれば、企業・組織向けのPublicationには3つのプランがある。Freeは無料で、メンバーの記事の紐づけ、下書きの共有、Publicationのトップページを持てる。Proは月額9,980円または年額99,800円で初回30日間無料、記事のレビュー、統計ダッシュボード、記事へのPRバナー、全員を1つのGitHubリポジトリに連携、Google Analytics連携、コメント欄の無効化が加わる。
+
+Connectは6カ月39万6,000円（月あたり6万6,000円）で、カード払いは6カ月契約、請求書払いは年間契約で、記事への質問箱、フォロワーへのニュースレター、リピート読者の分析、経営層向けレポート、優先登壇権が加わる。What's New in Zenn（2026-09-16）によれば、有料プランを複数持てるように利用規約を改め、2026年10月16日に施行した。開設されているPublicationは、12月の確認で1,990。Proを使うPublicationは、2026年7月22日時点で100を超えた。
 :::
 
 :::fact
@@ -171,7 +173,9 @@ Qiita Blog（2026-01-28、4月23日更新）によれば、Qiitaは生成AIや�
 
 ## 技術構成の重なりは、Ruby on RailsとBigQueryの2件
 
-このページの下に出る技術構成の比較は、2本の記事のtechStackを機械的に突き合わせたものだ。共通と判定されたのは、Ruby on RailsとBigQueryの2件である。使い方は違う。QiitaのRailsは2011年からのモノリスで、当サイトの実観測ではRailsが返す画面に部品単位でReactが差し込まれている。ZennのRailsはAPIモードで、画面はNext.jsが描く。BigQueryは、QiitaではTreasure Dataから移したデータ基盤、Zennではログを集めてLooker Studioで見る基盤だ。違いは置き場所に大きく出ている。Qiita側にはAmazon ECS on Fargate、CloudFront、OpenSearch、Datadogが並び、AWSの上でコストとレスポンスタイムを削ってきた記録がある。Zenn側にはCloud Run、Cloud SQL、Cloud Tasks、Cloud Load Balancing、Cloudflareが並び、Google Cloudのサーバーレスの上でスパイクに耐える構成がある。同じRailsでも、15年動き続けるモノリスと、2020年に作られたAPIでは、載せる場所の選び方が違う。
+このページの下に出る技術構成の比較は、2本の記事のtechStackを機械的に突き合わせたものだ。共通と判定されたのは、Ruby on RailsとBigQueryの2件である。使い方は違う。QiitaのRailsは2011年からのモノリスで、当サイトの実観測ではRailsが返す画面に部品単位でReactが差し込まれている。ZennのRailsはAPIモードで、画面はNext.jsが描く。BigQueryは、QiitaではTreasure Dataから移したデータ基盤、Zennではログを集めてLooker Studioで見る基盤だ。
+
+違いは置き場所に大きく出ている。Qiita側にはAmazon ECS on Fargate、CloudFront、OpenSearch、Datadogが並び、AWSの上でコストとレスポンスタイムを削ってきた記録がある。Zenn側にはCloud Run、Cloud SQL、Cloud Tasks、Cloud Load Balancing、Cloudflareが並び、Google Cloudのサーバーレスの上でスパイクに耐える構成がある。同じRailsでも、15年動き続けるモノリスと、2020年に作られたAPIでは、載せる場所の選び方が違う。
 
 書き手として選ぶなら、問いはひとつだ。書いたものから直接お金を受け取りたいならZennに本とバッジの仕組みがあり、Qiitaにはない。企業として選ぶなら、問いは2つになる。自社を知らないエンジニアに名前を出したいなら、読者の数が多いQiitaの広告・協賛と、技術を使ってもらうZennのコンテストやハッカソンが比べる相手になる。自社のテックブログの運営を楽にしたいなら、ZennのPublicationの有料プランがその道具で、Qiitaの無料のOrganizationにも記事レビューのベータ版が加わった。読み手にとってはどちらも無料だが、その無料を支える仕組みは違う。Qiitaは企業の広告・協賛とQiita Teamの利用料が、Zennは企業の支払いに加えて、書き手から本を買いバッジを贈る読者が支えている。
 

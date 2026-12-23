@@ -85,7 +85,9 @@ sources:
 数える単位が違う。Zapierは「成功したアクション」、n8nは「実行」だ。
 
 :::fact
-Zapierの料金ページ（2026年12月22日確認・米ドル・年払い表示）によれば、Freeは月100タスクで2ステップのZap、Professionalは月19.99ドルから（750タスクの帯）、Teamは月69ドルから、Enterpriseは個別見積もり。有料の帯は750から200万タスクまで17段階で、年払いは「33%お得」。同ページのFAQは、トリガー・ポーリング・失敗したアクションはタスクに数えず、Tables、Forms、Filter、Formatter、Paths、Delay、Looping、Sub-Zapなどの組み込みツールは0タスクと説明する。「Task usage rates」ページによれば、アプリのアクションは1ステップ1タスク、AI by Zapierは標準モデル1・高度3・最上位5タスク（ツール呼び出しも同じ数）、MCPのツール呼び出しは2027年1月5日まで無料で以後1タスク（10月の時点では2タスク）、Code by Zapierは1実行1タスク。ヘルプセンターによれば、上限を超えると従量課金に切り替わり、プランの上限の3倍で止まる。
+Zapierの料金ページ（2026年12月22日確認・米ドル・年払い表示）によれば、Freeは月100タスクで2ステップのZap、Professionalは月19.99ドルから（750タスクの帯）、Teamは月69ドルから、Enterpriseは個別見積もり。有料の帯は750から200万タスクまで17段階で、年払いは「33%お得」。同ページのFAQは、トリガー・ポーリング・失敗したアクションはタスクに数えず、Tables、Forms、Filter、Formatter、Paths、Delay、Looping、Sub-Zapなどの組み込みツールは0タスクと説明する。
+
+「Task usage rates」ページによれば、アプリのアクションは1ステップ1タスク、AI by Zapierは標準モデル1・高度3・最上位5タスク（ツール呼び出しも同じ数）、MCPのツール呼び出しは2027年1月5日まで無料で以後1タスク（10月の時点では2タスク）、Code by Zapierは1実行1タスク。ヘルプセンターによれば、上限を超えると従量課金に切り替わり、プランの上限の3倍で止まる。
 :::
 
 :::fact
@@ -133,7 +135,9 @@ Zapierの無料は「小さく使い続ける」ための枠で、n8nの無料�
 ## AIとMCPは、どちらも看板
 
 :::fact
-Zapierの公式MCPページ（2026年12月22日確認）によれば、Zapier MCPはすべてのプランに含まれ、AIクライアントは1万以上のアプリと9万以上のトリガーとアクションから選ぶ。ツール呼び出しは2027年1月5日正午（米東部時間）まで無料で、以後は成功した呼び出し1回につき1タスクを使う（10月の時点では1回2タスク）。「Task usage rates」ページによれば、AI by Zapierのステップはモデルの階層で1・3・5タスクで、自分のモデル提供者の口座をつなげば1タスク。ヘルプセンターによれば、新しいAIステップの既定は高度なモデル（3倍）だ。別枠の「アクティビティ」で課金してきたZapier Agentsは、AI by Zapierへの移行が案内されていて、止める日は未定とされている（ヘルプセンター、2026-10-01更新）。n8nの料金ページ（同日確認）は、AI Agentノード、MCP Server Trigger、MCPクライアント、ツール呼び出しへの人間の承認、ホスト型チャット、APIキーなしで使えるAIモデル（Gatewayクレジット）、ワークフローを作るAssistant（Starterで月1,600クレジット、Proで最大9,600）を機能表に並べる。
+Zapierの公式MCPページ（2026年12月22日確認）によれば、Zapier MCPはすべてのプランに含まれ、AIクライアントは1万以上のアプリと9万以上のトリガーとアクションから選ぶ。ツール呼び出しは2027年1月5日正午（米東部時間）まで無料で、以後は成功した呼び出し1回につき1タスクを使う（10月の時点では1回2タスク）。「Task usage rates」ページによれば、AI by Zapierのステップはモデルの階層で1・3・5タスクで、自分のモデル提供者の口座をつなげば1タスク。
+
+ヘルプセンターによれば、新しいAIステップの既定は高度なモデル（3倍）だ。別枠の「アクティビティ」で課金してきたZapier Agentsは、AI by Zapierへの移行が案内されていて、止める日は未定とされている（ヘルプセンター、2026-10-01更新）。n8nの料金ページ（同日確認）は、AI Agentノード、MCP Server Trigger、MCPクライアント、ツール呼び出しへの人間の承認、ホスト型チャット、APIキーなしで使えるAIモデル（Gatewayクレジット）、ワークフローを作るAssistant（Starterで月1,600クレジット、Proで最大9,600）を機能表に並べる。
 :::
 
 | 項目 | Zapier | n8n |
@@ -150,7 +154,11 @@ Zapierの公式MCPページ（2026年12月22日確認）によれば、Zapier MC
 ## どこで動き、誰のソースか
 
 :::fact
-Zapierの公式Security & Complianceページ（2026年12月22日確認）によれば、ホスティングは「米国のAWS」で、SOC 2 Type IIとSOC 3の年次監査、TLS 1.2以上とAES-256、SAML SSO、2要素認証、SCIMが挙げられる。公式ブログ（2025-10-09）は「ZapierはHIPAAに準拠していない」と明記する。Zapierのワークフローエンジンのソースコードは公開されておらず、GitHubのzapier組織にあるのは連携を作るためのzapier-platform（JavaScript）やMCP・SDKの周辺ツールだ。n8nのリポジトリのLICENSE.md（同日確認）によれば、ファイル名に.ee.を含むか、ディレクトリ名が.eeのソースはSustainable Use Licenseの対象外でn8n Enterprise Licenseが要り、それ以外はSustainable Use License 1.0で、自社の内部業務・非商用・個人利用に限って使用・改変でき、他者への提供は非商用かつ無償の場合だけ許される。公式ドキュメント「Choose n8n's database」によれば、セルフホストの既定はSQLiteでPostgreSQLにも対応し、n8n CloudはStarter・ProがSQLite、Enterprise ScalingのみPostgreSQLを使う。GitHubのSecurity Advisoriesには、2026年10月6日時点で210件の勧告が公開され、2025年が14件、2026年が196件（9月30日まで）で、critical 22件を含む。10月27日の時点では225件に増えていた。
+Zapierの公式Security & Complianceページ（2026年12月22日確認）によれば、ホスティングは「米国のAWS」で、SOC 2 Type IIとSOC 3の年次監査、TLS 1.2以上とAES-256、SAML SSO、2要素認証、SCIMが挙げられる。公式ブログ（2025-10-09）は「ZapierはHIPAAに準拠していない」と明記する。Zapierのワークフローエンジンのソースコードは公開されておらず、GitHubのzapier組織にあるのは連携を作るためのzapier-platform（JavaScript）やMCP・SDKの周辺ツールだ。
+
+n8nのリポジトリのLICENSE.md（同日確認）によれば、ファイル名に.ee.を含むか、ディレクトリ名が.eeのソースはSustainable Use Licenseの対象外でn8n Enterprise Licenseが要り、それ以外はSustainable Use License 1.0で、自社の内部業務・非商用・個人利用に限って使用・改変でき、他者への提供は非商用かつ無償の場合だけ許される。
+
+公式ドキュメント「Choose n8n's database」によれば、セルフホストの既定はSQLiteでPostgreSQLにも対応し、n8n CloudはStarter・ProがSQLite、Enterprise ScalingのみPostgreSQLを使う。GitHubのSecurity Advisoriesには、2026年10月6日時点で210件の勧告が公開され、2025年が14件、2026年が196件（9月30日まで）で、critical 22件を含む。10月27日の時点では225件に増えていた。
 :::
 
 | 項目 | Zapier | n8n |
@@ -186,7 +194,11 @@ Zapierの公式プレスページ（2026年12月22日確認、数字は11月時�
 ## アフィリエイトの条件
 
 :::fact
-Zapierは2025年1月8日に公式コミュニティでスタッフが「Zapierには現在アフィリエイトプログラムはない」と回答し、2026年10月に当サイトが確認した時点でも、紹介報酬はコンサルタント向けのSolution Partner Programと招待制のプログラムに限られていた。2026年11月6日付のAmbassador & Affiliate Program規約で、18歳以上なら誰でもPartnerStackから応募でき、Zapierが可否を決める形に変わった。報酬は、紹介リンクのクリックから90日以内にアカウントを作って有料になった新規顧客1件につき一度きりの定額で、PartnerStackの募集ページ（12月22日確認）は100ドルと書く。更新やアドオンは対象外で、35日の保留期間のあと翌月末までに支払われる。n8nの公式アフィリエイトページ（同日確認）によれば、n8n Cloudの紹介に対して12カ月間、純収入の30%で、対象はStarterとPro。支払いはPayPalで月1回、残高100ユーロ以上のとき。有料広告キャンペーンは一切禁止で、違反すればプログラムから外される。
+Zapierは2025年1月8日に公式コミュニティでスタッフが「Zapierには現在アフィリエイトプログラムはない」と回答し、2026年10月に当サイトが確認した時点でも、紹介報酬はコンサルタント向けのSolution Partner Programと招待制のプログラムに限られていた。
+
+2026年11月6日付のAmbassador & Affiliate Program規約で、18歳以上なら誰でもPartnerStackから応募でき、Zapierが可否を決める形に変わった。報酬は、紹介リンクのクリックから90日以内にアカウントを作って有料になった新規顧客1件につき一度きりの定額で、PartnerStackの募集ページ（12月22日確認）は100ドルと書く。更新やアドオンは対象外で、35日の保留期間のあと翌月末までに支払われる。
+
+n8nの公式アフィリエイトページ（同日確認）によれば、n8n Cloudの紹介に対して12カ月間、純収入の30%で、対象はStarterとPro。支払いはPayPalで月1回、残高100ユーロ以上のとき。有料広告キャンペーンは一切禁止で、違反すればプログラムから外される。
 :::
 
 | 項目 | Zapier | n8n |
@@ -198,6 +210,8 @@ Zapierは2025年1月8日に公式コミュニティでスタッフが「Zapier�
 
 ## 技術構成の重なりは、PostgreSQLとSQLiteの2件
 
-このページの下に出る技術構成の比較は、2本の記事のtechStackを機械的に突き合わせたものだ。共通と判定されたのは、PostgreSQLとSQLiteの2件である。ただし使い方は違う。ZapierのPostgreSQLはDjangoのアプリの裏のデータベースで、SQLiteはKafkaが止まっても受け付けを続けるためのローカルのアウトボックスだ。n8nのSQLiteはセルフホストとクラウドのStarter・Proの既定のデータベースで、PostgreSQLはEnterpriseと大規模なセルフホストの選択肢だ。違うのは、Zapier側にPython、Django、Celery、RabbitMQ、Kafka、Go、Next.js、Vercel、Contentfulといった「公式ブログと観測から見える部品」が並ぶのに対し、n8n側にTypeScript、Express、TypeORM、Redis、Bull、タスクランナー、LangChain.js、Vue.js、Sustainable Use Licenseといった「リポジトリで読める中身」が並ぶことだ。片方はソースが非公開なので、会社が書いた記事と外から観測できる境界までが見え、もう片方は公開されているので依存関係まで見える。この差分の表は、技術の違いであると同時に、何が公開されているかの違いでもある。
+このページの下に出る技術構成の比較は、2本の記事のtechStackを機械的に突き合わせたものだ。共通と判定されたのは、PostgreSQLとSQLiteの2件である。ただし使い方は違う。ZapierのPostgreSQLはDjangoのアプリの裏のデータベースで、SQLiteはKafkaが止まっても受け付けを続けるためのローカルのアウトボックスだ。n8nのSQLiteはセルフホストとクラウドのStarter・Proの既定のデータベースで、PostgreSQLはEnterpriseと大規模なセルフホストの選択肢だ。
+
+違うのは、Zapier側にPython、Django、Celery、RabbitMQ、Kafka、Go、Next.js、Vercel、Contentfulといった「公式ブログと観測から見える部品」が並ぶのに対し、n8n側にTypeScript、Express、TypeORM、Redis、Bull、タスクランナー、LangChain.js、Vue.js、Sustainable Use Licenseといった「リポジトリで読める中身」が並ぶことだ。片方はソースが非公開なので、会社が書いた記事と外から観測できる境界までが見え、もう片方は公開されているので依存関係まで見える。この差分の表は、技術の違いであると同時に、何が公開されているかの違いでもある。
 
 数え方の違いは、使い方で決まる。アプリのアクションが多く回数が少ないならn8nの単位が、アクションが少なく回数が多いならZapierの単位が遠くまで届く。AIを重く使うほど、Zapierの1タスクは3や5に膨らみ、n8nの1回は1回のままだ。置き場所の違いは、組織で決まる。自分のサーバーを持ち、更新を自分で引き受けられるならn8nの配布が選択肢になり、そうでなければどちらもクラウドで、Zapierは置き場所を選ばせない代わりに、1万のアプリと14年分の監査をまとめて出す。料金表の最初の行を比べる前に、自分のワークフローのアクション数と、AIのステップがいくつあるかと、自分の組織がサーバーを持てるかを数えるほうが先だ。

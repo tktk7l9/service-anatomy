@@ -6,7 +6,7 @@ lead: "TikTok is no longer one company worldwide. On January 22, 2026, a new com
 category: media
 tags: [short-video, social-media, algorithm, e-commerce, bytedance]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 expires:
   - date: "2027-01-13"
@@ -93,6 +93,9 @@ sources:
   - label: "FourWeekMBA: TikTok's New EU and UK Terms Let It Train AI on Your Posts"
     url: "https://fourweekmba.com/ai-tiktoks-new-eu-and-uk-terms-let-it-train-ai-on-your-posts/"
     accessedAt: "2026-12-22"
+  - label: "WARC: TikTok US ad revenue forecast to hit $14.5bn in 2026 (2026-01-28)"
+    url: "https://www.warc.com/en/article/tiktok-us-ad-revenue-forecast-to-hit-%2414.5bn-in-2026%2C-38%25-of-its-global-revenue-3eedc74329534e7ab53fe69734fad274"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Posts (terms from January 14, 2027)"
@@ -108,7 +111,9 @@ aiTraining:
 TikTok is the short-video app China's ByteDance launched on September 20, 2016. ByteDance was founded in 2012 by Zhang Yiming and Liang Rubo, among others; per its official site, it now operates in roughly 120 cities worldwide with over 150,000 employees, and lists Coatue, General Atlantic, Sequoia Capital, KKR, and SoftBank Vision Fund among its major investors. Globally, TikTok itself is run by TikTok Ltd., incorporated in the Cayman Islands and based in Singapore and Los Angeles (per Wikipedia).
 
 :::fact
-On September 14, 2025, a framework agreement for the US business was announced, and on January 22, 2026, a new company, "TikTok USDS Joint Venture LLC," began operating as the entity dedicated to the US business. Per aggregated Wikipedia reporting, ownership stakes are split with Oracle, MGX Fund Management, and Silver Lake each holding 15%, ByteDance reduced to 19.9%, and the remaining 35.1% split between Michael Dell's investment entity and Vastmere Strategic Investments. The entity's own official site states it covers four areas: data protection, algorithm security, trust and safety, and software assurance. Per TikTok's official newsroom announcement, US user data and the recommendation algorithm are protected in Oracle's US cloud environment, and the safeguards also cover CapCut and Lemon8 in the US. The same announcement puts the US user base at more than 200 million people and 7.5 million businesses. Worldwide, the app is reported to have reached 2 billion downloads by April 2020 and 1 billion users by September 2021 (per Wikipedia). Sensor Tower estimates that global monthly users passed 2 billion in Q1 2026 (Jing Daily, April 29, 2026).
+On September 14, 2025, a framework agreement for the US business was announced, and on January 22, 2026, a new company, "TikTok USDS Joint Venture LLC," began operating as the entity dedicated to the US business. Per aggregated Wikipedia reporting, ownership stakes are split with Oracle, MGX Fund Management, and Silver Lake each holding 15%, ByteDance reduced to 19.9%, and the remaining 35.1% split between Michael Dell's investment entity and Vastmere Strategic Investments. The entity's own official site states it covers four areas: data protection, algorithm security, trust and safety, and software assurance.
+
+Per TikTok's official newsroom announcement, US user data and the recommendation algorithm are protected in Oracle's US cloud environment, and the safeguards also cover CapCut and Lemon8 in the US. The same announcement puts the US user base at more than 200 million people and 7.5 million businesses. Worldwide, the app is reported to have reached 2 billion downloads by April 2020 and 1 billion users by September 2021 (per Wikipedia). Sensor Tower estimates that global monthly users passed 2 billion in Q1 2026 (Jing Daily, April 29, 2026).
 :::
 
 :::fact
@@ -153,7 +158,7 @@ On December 15, 2026, the US House Select Committee on China questioned Will Far
 TikTok's revenue rests on two pillars: advertising and commerce fees from TikTok Shop.
 
 :::fact
-Per aggregated Wikipedia reporting, advertising revenue reached $4 billion in 2021 and a research firm projected $14.15 billion for 2023 (up from $9.89 billion in 2022). The same source notes US ad monetization at roughly $0.31 per hour of viewing, about a third of Facebook's rate. TikTok Shop launched first in the UK, with a US rollout announced in October 2022, positioned as a commerce feature that lets users go from watching a video to buying on the spot inside the same app. Research firm Momentum Works estimates TikTok Shop's 2025 gross merchandise volume at $64.3 billion, up 94% from a year earlier, with the US the largest single country at $15.1 billion and Southeast Asia totaling $45.6 billion (Jing Daily).
+In January 2026 the research firm WARC forecast that TikTok's US advertising revenue would reach $14.5 billion in 2026, 38% of its global total, and $16.7 billion the year after. Per aggregated Wikipedia reporting, worldwide advertising revenue was $4 billion in 2021 and $9.89 billion in 2022, so it has multiplied within a few years. The same source notes US ad monetization at roughly $0.31 per hour of viewing, about a third of Facebook's rate. TikTok Shop launched first in the UK, with a US rollout announced in October 2022, positioned as a commerce feature that lets users go from watching a video to buying on the spot inside the same app. Research firm Momentum Works estimates TikTok Shop's 2025 gross merchandise volume at $64.3 billion, up 94% from a year earlier, with the US the largest single country at $15.1 billion and Southeast Asia totaling $45.6 billion (Jing Daily).
 :::
 
 :::fact

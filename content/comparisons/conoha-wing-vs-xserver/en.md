@@ -198,7 +198,11 @@ Since each company states that its own speed ranks first, these displays alone c
 ## Free domains, backups and WordPress tools
 
 :::fact
-Both companies offer up to two free custom domains with no renewal fee while the contract lasts. The conditions differ. At ConoHa WING only WING Pack customers qualify; regular pricing does not include it. The first domain is chosen from 20 types such as ".com" and ".net," and the second from eight: .online / .space / .website / .tech / .site / .fun / .tokyo / .shop. According to the FAQ, the domain cannot be changed to a different one once set, and if you cancel WING Pack or switch to regular pricing, renewal fees are charged from the following year. At Xserver, for new contracts, Standard gets one domain on a 12-month contract and two on 24 months or longer, while Premium and Business get two on any contract. Standard contracts shorter than 12 months are not eligible. Standard can choose from 11 types — .com / .net / .org / .info / .biz / .xyz / .link / .click / .blog / .online / .site — and the second domain from .blog / .site / .online. The campaign page also says that using this perk on Standard requires enabling the "auto-renewal setting."
+Both companies offer up to two free custom domains with no renewal fee while the contract lasts. The conditions differ. At ConoHa WING only WING Pack customers qualify; regular pricing does not include it. The first domain is chosen from 20 types such as ".com" and ".net," and the second from eight: .online / .space / .website / .tech / .site / .fun / .tokyo / .shop.
+
+According to the FAQ, the domain cannot be changed to a different one once set, and if you cancel WING Pack or switch to regular pricing, renewal fees are charged from the following year. At Xserver, for new contracts, Standard gets one domain on a 12-month contract and two on 24 months or longer, while Premium and Business get two on any contract.
+
+Standard contracts shorter than 12 months are not eligible. Standard can choose from 11 types — .com / .net / .org / .info / .biz / .xyz / .link / .click / .blog / .online / .site — and the second domain from .blog / .site / .online. The campaign page also says that using this perk on Standard requires enabling the "auto-renewal setting."
 :::
 
 :::fact

@@ -172,7 +172,11 @@ According to the SEC filing, of 2025 revenue of $1.99 billion, Creative Subscrip
 :::
 
 :::fact
-According to the second-quarter results release and shareholder update of August 4, 2026, revenue for April–June 2026 was $563.1 million (up 15% year over year) and total ARR at quarter end $1.963 billion (up 15%), with Creative Subscriptions at $398.4 million (up 15%), Business Solutions at $164.7 million (up 14%) and Partners revenue at $213.8 million (up 17%). According to the earnings slides, Base44 reached $100 million in ARR in early March 2026 and $150 million in early May. In late June it launched "Base 1," its own LLM built on an open-source foundation and trained on Base44 data, and Wix expects Base44's non-GAAP gross margin, near zero at the start of the year, to reach about 60% in the second half. Paid advertising for Base44 pushed non-GAAP sales and marketing expenses up 67% year over year, and the GAAP net loss was $76.4 million. After an organizational realignment in early June, headcount fell by 906 from the previous quarter to 4,371, and registered users stood at nearly 317 million. Wix revised its full-year outlook in June, now expecting revenue to grow at a low- to mid-teens percentage and bookings at a low-teens percentage, citing softness in Partners.
+According to the second-quarter results release and shareholder update of August 4, 2026, revenue for April–June 2026 was $563.1 million (up 15% year over year) and total ARR at quarter end $1.963 billion (up 15%), with Creative Subscriptions at $398.4 million (up 15%), Business Solutions at $164.7 million (up 14%) and Partners revenue at $213.8 million (up 17%).
+
+According to the earnings slides, Base44 reached $100 million in ARR in early March 2026 and $150 million in early May. In late June it launched "Base 1," its own LLM built on an open-source foundation and trained on Base44 data, and Wix expects Base44's non-GAAP gross margin, near zero at the start of the year, to reach about 60% in the second half.
+
+Paid advertising for Base44 pushed non-GAAP sales and marketing expenses up 67% year over year, and the GAAP net loss was $76.4 million. After an organizational realignment in early June, headcount fell by 906 from the previous quarter to 4,371, and registered users stood at nearly 317 million. Wix revised its full-year outlook in June, now expecting revenue to grow at a low- to mid-teens percentage and bookings at a low-teens percentage, citing softness in Partners.
 :::
 
 :::fact

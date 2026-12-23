@@ -216,7 +216,9 @@ aiTraining:
 ::techstack
 
 :::fact
-公式ブログ「1Password 8: The Story So Far」（2021年8月12日）によれば、1Passwordはそれまでプラットフォームごとに別々だった実装を捨て、共有のバックエンドライブラリをRustで書き直した。このコアはmacOS・iOS・Windows・Android・Linux・ブラウザ拡張・Webアプリで共有され、サーバーとの通信・データベース・権限の強制・暗号処理を、UIの手前まですべて引き受ける。UIはプラットフォームごとに選び、Windows・Linux・macOSはElectron、iOSはSwiftUI、AndroidはAndroid Viewを使う。公式のセキュリティ白書は、アカウントパスワードをPBKDF2-HMAC-SHA256で65万回ハッシュした値と、Secret KeyからHKDFで作った値をXORして鍵を導く「2SKD（2つの秘密による鍵導出）」を説明する。より新しいハッシュ方式を選ばなかった理由として、全クライアントで効率よく動く実装があること、特にWebブラウザのJavaScriptで遅すぎないことを挙げている。認証はパスワードをサーバーに送らないSRP方式で、データはAES256-GCMで暗号化される。
+公式ブログ「1Password 8: The Story So Far」（2021年8月12日）によれば、1Passwordはそれまでプラットフォームごとに別々だった実装を捨て、共有のバックエンドライブラリをRustで書き直した。このコアはmacOS・iOS・Windows・Android・Linux・ブラウザ拡張・Webアプリで共有され、サーバーとの通信・データベース・権限の強制・暗号処理を、UIの手前まですべて引き受ける。UIはプラットフォームごとに選び、Windows・Linux・macOSはElectron、iOSはSwiftUI、AndroidはAndroid Viewを使う。
+
+公式のセキュリティ白書は、アカウントパスワードをPBKDF2-HMAC-SHA256で65万回ハッシュした値と、Secret KeyからHKDFで作った値をXORして鍵を導く「2SKD（2つの秘密による鍵導出）」を説明する。より新しいハッシュ方式を選ばなかった理由として、全クライアントで効率よく動く実装があること、特にWebブラウザのJavaScriptで遅すぎないことを挙げている。認証はパスワードをサーバーに送らないSRP方式で、データはAES256-GCMで暗号化される。
 :::
 
 :::fact
@@ -236,7 +238,11 @@ aiTraining:
 1Passwordの収益は、個人・家族向けのサブスクリプションと、席数に応じた法人向けのサブスクリプションでできている。収益の4分の3超は法人から来る。
 
 :::fact
-公式の料金ページによれば、個人向けのIndividualは月3.99ドル、最大5人のFamiliesは月5.99ドルで、いずれも年払い。新規の顧客が1Password.comで直接年払いにすると、最初の1年はそれぞれ2.99ドル、4.49ドルになる。法人向けは、10人までのTeams Starter Packが月24.95ドル、Businessが1人あたり月8.99ドルで、SSO連携とWatchtower（漏えいや弱いパスワードの警告）を含む。Businessでは、利用者全員に個人用のFamiliesプランを無料で付ける。Enterpriseは個別見積もり。個人・家族向けとTeams Starter Pack・Businessには14日間の無料トライアルがあり、法人向けの料金ページは「20万社の企業」に使われていると掲げる。比較として、オープンソースの[Bitwarden](/ja/articles/bitwarden)は、無料プランで台数無制限に同期でき、PremiumはBitwardenの料金ページで年19.80ドル、法人向けのTeamsは1人あたり月4ドル。Bitwardenの公式ブログ（2026-01-21）によれば、Premiumの料金はこの年19.80ドルに改められ、既存の契約者には次の年の更新に限り25%の割引が付いた（改定前の価格は公式ブログに書かれていない）。
+公式の料金ページによれば、個人向けのIndividualは月3.99ドル、最大5人のFamiliesは月5.99ドルで、いずれも年払い。新規の顧客が1Password.comで直接年払いにすると、最初の1年はそれぞれ2.99ドル、4.49ドルになる。法人向けは、10人までのTeams Starter Packが月24.95ドル、Businessが1人あたり月8.99ドルで、SSO連携とWatchtower（漏えいや弱いパスワードの警告）を含む。
+
+Businessでは、利用者全員に個人用のFamiliesプランを無料で付ける。Enterpriseは個別見積もり。個人・家族向けとTeams Starter Pack・Businessには14日間の無料トライアルがあり、法人向けの料金ページは「20万社の企業」に使われていると掲げる。比較として、オープンソースの[Bitwarden](/ja/articles/bitwarden)は、無料プランで台数無制限に同期でき、PremiumはBitwardenの料金ページで年19.80ドル、法人向けのTeamsは1人あたり月4ドル。
+
+Bitwardenの公式ブログ（2026-01-21）によれば、Premiumの料金はこの年19.80ドルに改められ、既存の契約者には次の年の更新に限り25%の割引が付いた（改定前の価格は公式ブログに書かれていない）。
 :::
 
 :::fact

@@ -204,7 +204,9 @@ According to the official incident report, monitoring detected API health-check 
 :::
 
 :::fact
-In October 2026 the problem was a breach, not an outage. According to the official preliminary report, the response began with an abnormal-latency page at 13:58 UTC on October 20; the attacker attempted privilege escalation in the build infrastructure, obtained CI credentials, and decrypted artifacts that held additional API access. Some of the customer environment variables Railway stores encrypted were decrypted; at most 1.85% of all workspaces (about 100,000) may have been affected. The attacker was shut out at 09:25 UTC on October 21; builds and deployments were halted in the meantime, but running services stayed online. According to CSO Online, stolen AI provider keys were used to run up at least about $740,000 in tokens, and on November 12 Railway said it would cover the spend that providers do not refund. Its remediation includes shutting down the compromised internal tooling and rolling every key, bringing forward single-tenant build environments, and adding a way to revoke app permissions in bulk.
+In October 2026 the problem was a breach, not an outage. According to the official preliminary report, the response began with an abnormal-latency page at 13:58 UTC on October 20; the attacker attempted privilege escalation in the build infrastructure, obtained CI credentials, and decrypted artifacts that held additional API access. Some of the customer environment variables Railway stores encrypted were decrypted; at most 1.85% of all workspaces (about 100,000) may have been affected. The attacker was shut out at 09:25 UTC on October 21; builds and deployments were halted in the meantime, but running services stayed online.
+
+According to CSO Online, stolen AI provider keys were used to run up at least about $740,000 in tokens, and on November 12 Railway said it would cover the spend that providers do not refund. Its remediation includes shutting down the compromised internal tooling and rolling every key, bringing forward single-tenant build environments, and adding a way to revoke app permissions in bulk.
 :::
 
 :::guess
@@ -216,7 +218,11 @@ The outage appears to show that the middle of a move off the cloud is the most f
 Railway earns revenue two ways: a monthly minimum fee and per-second usage billing for the compute actually consumed.
 
 :::fact
-According to the pricing page, there is a Free plan (a 30-day trial with higher limits and $5 of credit, then $5 of usage credit every month; idle services sleep and wake on request), Hobby ($5 per month including $5 of usage), Pro ($20 per month including $20 of usage), and custom-priced Enterprise (checked December 21, 2026; when we checked on September 28, the Free plan included $1 of usage per month). Usage rates are $0.00000772 per vCPU-second (about $20 per vCPU over a 30-day month), $0.00000386 per GB-second of memory (about $10 per GB over 30 days), $0.00000006 per GB-second for volumes (about $0.15 per GB over 30 days), $0.05 per GB of egress, and $0.015 per GB-month for object storage (with free egress). Static sites are free on every plan and are served from Railway's own CDN. According to the official blog, Railway announced this free static hosting, "Railway Websites," on December 10, 2026, and "Sandboxes," Linux VMs for AI agent workloads, the next day. Databases are billed by usage like apps, and automatic backups and restoring to a chosen moment up to about four weeks back require the Pro plan (official guide, checked December 23).
+According to the pricing page, there is a Free plan (a 30-day trial with higher limits and $5 of credit, then $5 of usage credit every month; idle services sleep and wake on request), Hobby ($5 per month including $5 of usage), Pro ($20 per month including $20 of usage), and custom-priced Enterprise (checked December 21, 2026; when we checked on September 28, the Free plan included $1 of usage per month).
+
+Usage rates are $0.00000772 per vCPU-second (about $20 per vCPU over a 30-day month), $0.00000386 per GB-second of memory (about $10 per GB over 30 days), $0.00000006 per GB-second for volumes (about $0.15 per GB over 30 days), $0.05 per GB of egress, and $0.015 per GB-month for object storage (with free egress). Static sites are free on every plan and are served from Railway's own CDN.
+
+According to the official blog, Railway announced this free static hosting, "Railway Websites," on December 10, 2026, and "Sandboxes," Linux VMs for AI agent workloads, the next day. Databases are billed by usage like apps, and automatic backups and restoring to a chosen moment up to about four weeks back require the Pro plan (official guide, checked December 23).
 :::
 
 :::fact
