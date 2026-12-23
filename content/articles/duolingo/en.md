@@ -118,6 +118,9 @@ sources:
   - label: "Fortune: The CEO on the \"AI-first\" memo (2025-08-18)"
     url: "https://fortune.com/2025/08/18/duolingo-ceo-admits-controversial-ai-memo-did-not-give-enough-context-insists-company-never-laid-off-full-time-employees/"
     accessedAt: "2026-12-23"
+  - label: "RecurDash: how to cancel Super Duolingo, quoting its help center"
+    url: "https://recurdash.com/guides/how-to-cancel-duolingo-plus"
+    accessedAt: "2026-12-23"
 aiTraining:
   plans:
     - name: "Audio"
@@ -127,6 +130,13 @@ aiTraining:
   note: "Audio sharing for product improvement can be turned off in the app settings. No setting was found for text. Child users' audio is excluded. Based on a third-party summary; we could not fetch the policy directly."
   sourceUrls:
     - "https://isittrainingonme.com/app/duolingo/"
+cancellation:
+  plan: "Super"
+  ends: period-end
+  refund: none
+  note: "It works to the end of the period you paid for, and your streak and progress stay. If you joined on the web, cancel on the web; if you joined in the iPhone or Android app, use that store's screen. There is no refund for unused time."
+  sourceUrls:
+    - "https://recurdash.com/guides/how-to-cancel-duolingo-plus"
 ---
 
 There are countless language apps, but only Duolingo gets people to the point where *not* opening the app feels wrong. Winning on the design of continuation rather than the quality of teaching materials — that product philosophy has drawn both praise and criticism while bringing more than 60 million people back every single day.
