@@ -6,7 +6,7 @@ lead: "What began as lightweight voice chat for gaming had, by 2022, quietly bec
 category: consumer-app
 tags: [chat, community, elixir, rust, realtime]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://discord.com/"
 vendor: "Discord"
@@ -87,6 +87,12 @@ sources:
   - label: "Discord: Nitro"
     url: "https://discord.com/nitro"
     accessedAt: "2026-12-22"
+  - label: "Discord Support: File Attachments FAQ (updated 2026-12-21)"
+    url: "https://support.discord.com/hc/en-us/articles/25444343291031"
+    accessedAt: "2026-12-23"
+  - label: "Discord blog: Every voice and video call on Discord is now end-to-end encrypted (2026-05-18)"
+    url: "https://discord.com/blog/every-voice-and-video-call-on-discord-is-now-end-to-end-encrypted"
+    accessedAt: "2026-12-23"
   - label: "FOX 7 Austin: Texas forces Discord to implement UK-style age verification and safety rules (2026-07-27)"
     url: "https://www.fox7austin.com/news/texas-forces-discord-implement-uk-style-age-verification-safety-rules"
     accessedAt: "2026-12-22"
@@ -119,7 +125,7 @@ Born in 2015 as lightweight voice chat for gaming sessions, Discord somehow beca
 Discord is text, voice, and video communication organized into servers (communities). Gaming was the starting point, but today it serves as general-purpose standing community infrastructure.
 
 :::fact
-According to the official Nitro page (checked December 22, 2026, US display), Nitro Basic costs $2.99 a month and Nitro $9.99. Basic includes custom emoji usable on any server and uploads of up to 50 MB. Nitro adds uploads of up to 1 GB, HD video streaming and the Starter Edition of Xbox Game Pass, among other things.
+According to the official Nitro page (checked December 22, 2026, US display), Nitro Basic costs $2.99 a month and Nitro $9.99. Without paying, a file can be up to 20 MB: the limit, cut from 25 MB to 10 MB in September 2024, was raised in August 2026. Basic includes custom emoji usable on any server and uploads of up to 50 MB. Nitro adds uploads of up to 1 GB, HD video streaming and the Starter Edition of Xbox Game Pass, among other things.
 :::
 
 :::fact
@@ -138,6 +144,7 @@ Discord's UX stays faithful to its metaphor: a standing place.
 
 - **Server = building, channel = room.** Unlike social feeds where conversation washes away in a stream, Discord's conversations belong to places. The spatial metaphor gives communities the feeling of somewhere to come back to.
 - **Voice channels mean "enter the room and you're together."** You don't place a call; you walk in. This design between asynchronous and synchronous is why a gaming tool extended naturally to hangouts, cowork calls, and events.
+- **Not even the operator can hear a call.** According to the official blog (2026-05-18), since March 2026 all voice and video calls except stage channels have been end-to-end encrypted by default. They use DAVE, an openly published protocol, and it is the same on computers, phones, browsers, game consoles and bots. Text conversations are not covered, and because many features are built on being able to read text, Discord says it has no current plans to extend it to them.
 - **The bot API created a culture.** Role assignment, music, moderation, minigames — the bot ecosystem lets server owners extend their own spaces, effectively outsourcing feature development to the community.
 - **The weakness is newcomer cognitive load.** Every server has its own structure, rules, and culture, and the notification model is intricate. "Home once you settle in, a maze until you do" — that structural unfriendliness keeps capping growth.
 

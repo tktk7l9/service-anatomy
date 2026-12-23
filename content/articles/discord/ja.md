@@ -6,7 +6,7 @@ lead: "ゲーム中の音声チャットから始まった溜まり場は、2022
 category: consumer-app
 tags: [chat, community, elixir, rust, realtime]
 publishedAt: "2026-07-17"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://discord.com/"
 vendor: "Discord"
@@ -87,6 +87,12 @@ sources:
   - label: "Discord公式: Nitro"
     url: "https://discord.com/nitro"
     accessedAt: "2026-12-22"
+  - label: "Discordヘルプ: File Attachments FAQ（2026-12-21更新）"
+    url: "https://support.discord.com/hc/en-us/articles/25444343291031"
+    accessedAt: "2026-12-23"
+  - label: "Discord公式ブログ: すべての音声・ビデオ通話がエンドツーエンド暗号化に（2026-05-18）"
+    url: "https://discord.com/blog/every-voice-and-video-call-on-discord-is-now-end-to-end-encrypted"
+    accessedAt: "2026-12-23"
   - label: "FOX 7 Austin: テキサス州でDiscordが英国並みの安全設定に合意（2026-07-27）"
     url: "https://www.fox7austin.com/news/texas-forces-discord-implement-uk-style-age-verification-safety-rules"
     accessedAt: "2026-12-22"
@@ -134,6 +140,7 @@ DiscordのUXは「常設の場所」という比喩に忠実に作られてい�
 
 - **サーバー=建物、チャンネル=部屋**。会話がスレッドの奔流に流されるSNSと違い、Discordの会話は場所に属する。この空間メタファーが、コミュニティに「帰ってくる場所」の感覚を与える。
 - **音声チャンネルは「入室すれば会える」**。通話を「発信する」のではなく、部屋に入る。この非同期と同期の中間にある設計が、ゲーム由来でありながら雑談・作業通話・イベントまで自然に拡張できた理由だ。
+- **通話の中身は、運営にも聞こえない**。公式ブログ（2026-05-18）によれば、2026年3月から、ステージチャンネルを除くすべての音声とビデオの通話が、初めからエンドツーエンドで暗号化されている。使っているのは公開された手順のDAVEで、パソコン、スマートフォン、ブラウザー、ゲーム機、ボットのどれでも同じだ。文字の会話は対象外で、多くの機能が文字を読める前提で作られているため、広げる計画は今はないとしている。
 - **ボットAPIが文化を作った**。役職付与、音楽再生、モデレーション、ミニゲーム——サーバー主が自分の場を拡張できるボット生態系は、プラットフォームの機能開発をコミュニティに外注する仕組みとして機能している。
 - **弱点は新規参加者の認知負荷**。サーバーごとに構造・ルール・文化が違い、通知設計も複雑だ。「住めば都、入るまで迷宮」という構造的な入りにくさは、成長の上限を規定し続けている。
 
@@ -175,7 +182,7 @@ BleepingComputer（2026年10月28日）によれば、Discordはメンバー1,00
 Discordの収益設計は、SNSの標準である広告モデルからの意図的な逸脱として読むのが正しい。
 
 :::fact
-公式のNitroのページ（2026年12月22日確認、米国向けの表示）によれば、Nitro Basicは月2.99ドル、Nitroは月9.99ドルだ。Basicでは、どのサーバーでも使えるカスタム絵文字と50MBまでのファイルの送信、Nitroではそれに加えて1GBまでの送信、高画質の動画配信、Xbox Game PassのStarter Editionなどが付く。
+公式のNitroのページ（2026年12月22日確認、米国向けの表示）によれば、Nitro Basicは月2.99ドル、Nitroは月9.99ドルだ。無料のまま送れるファイルは20MBまでで、2024年9月に25MBから10MBへ下げた上限を、2026年8月に引き上げた。Basicでは、どのサーバーでも使えるカスタム絵文字と50MBまでのファイルの送信、Nitroではそれに加えて1GBまでの送信、高画質の動画配信、Xbox Game PassのStarter Editionなどが付く。
 :::
 
 :::fact
