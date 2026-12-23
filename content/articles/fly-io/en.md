@@ -6,7 +6,7 @@ lead: "In a July 2026 blog post, Fly.io's founder wrote that being named by a st
 category: dev-tool
 tags: [paas, hosting, firecracker, rust, elixir, ai-agent, edge, bare-metal]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://fly.io/"
 # Affiliate link placeholder: Fly.io has no public affiliate or referral program (checked
@@ -71,7 +71,10 @@ sources:
     accessedAt: "2026-10-06"
   - label: "Fly.io docs: About Pricing (free tier, region multipliers, reservation discounts)"
     url: "https://docs.fly.io/about/pricing"
-    accessedAt: "2026-10-06"
+    accessedAt: "2026-12-23"
+  - label: "Fly.io docs: Cost Management (spend alerts, and billing after going over Free)"
+    url: "https://docs.fly.io/about/cost-management"
+    accessedAt: "2026-12-23"
   - label: "Fly.io docs: Free Trial"
     url: "https://docs.fly.io/about/free-trial"
     accessedAt: "2026-10-06"
@@ -170,7 +173,7 @@ According to the official pricing page and docs (as of 2026-10-06), Fly.io had n
 :::
 
 :::fact
-That changed at the end of the year. According to srvrlss, Fly.io brought back a Free plan on November 23, 2026: up to $5 of usage a month at no charge, with up to three Machines, three Sprites, 5 GB of volumes and one member, and a credit card required. According to the company's community announcement of December 16, Pay As You Go was renamed Developer (no monthly fee, with rates and existing accounts unchanged, up to 100 Machines and 100 Sprites), and a new Team plan costs $250 a month with $150 of monthly credits, limits of 2,500 Machines and 2,500 Sprites, and Standard support. Going over the $5 on Free does not stop anything: the organization moves to Developer and the excess is billed.
+That changed at the end of the year. According to srvrlss, Fly.io brought back a Free plan on November 23, 2026: up to $5 of usage a month at no charge, with up to three Machines, three Sprites, 5 GB of volumes and one member, and a credit card required. According to the company's community announcement of December 16, Pay As You Go was renamed Developer (no monthly fee, with rates and existing accounts unchanged, up to 100 Machines and 100 Sprites), and a new Team plan costs $250 a month with $150 of monthly credits, limits of 2,500 Machines and 2,500 Sprites, and Standard support. Going over the $5 on Free does not stop anything: the organization moves to Developer automatically, and the documentation (checked December 23) says the whole month is billed at the standard rates. You can be emailed as you approach an amount you set, but there is no limit that stops usage. A $4-a-month development plan for Postgres, usable on Free, was added as well.
 :::
 
 :::pull

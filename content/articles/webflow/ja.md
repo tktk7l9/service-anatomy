@@ -6,7 +6,7 @@ lead: "2024年10月、Webflowはアニメーションライブラリの定番GSA
 category: saas
 tags: [website-builder, no-code, design-tool, cloudflare, hosting]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://webflow.com/"
 # Affiliate link placeholder: the owner must apply to the Webflow Affiliate Program
@@ -90,6 +90,9 @@ sources:
   - label: "Webflow公式: Plans & pricing"
     url: "https://webflow.com/pricing"
     accessedAt: "2026-12-21"
+  - label: "Webflow公式ヘルプ: How do I export my Webflow site code?"
+    url: "https://help.webflow.com/hc/en-us/articles/33961386739347"
+    accessedAt: "2026-12-23"
   - label: "Webflow公式ブログ（エンジニアリング）: Codemodsと大規模リファクタリング"
     url: "https://webflow.com/blog/codemods-and-large-scale-refactors-at-webflow"
     accessedAt: "2026-09-28"
@@ -165,6 +168,7 @@ WebflowのUXは「CSSを知っている人の手を速くする」ことに最�
 - **パネルの言葉がCSSそのもの**。ボックスモデル、flexbox、gridを画面上で組む体験は、コードを書かないだけでCSSを書いているのとほぼ同じだ。要素を好きな位置に置いていくタイプのビルダーに慣れた人には、最初の数時間が重いだろう。そのかわり、出てくるHTMLとCSSが素直で、レスポンシブの崩れ方も予測できる。
 - **アニメーションの天井が高い**。料金ページによれば、最新のInteractionsエディタはGSAPの上に作られ、横向きのタイムラインで再利用できるアニメーションを組める。GSAPを無料にしたことで、エディタで作った動きと、開発者が手で書いたGSAPのコードが同じ土俵に並ぶ。
 - **「足りなくなったらコード」の出口が複数ある**。公式ブログによれば、Reactで書いたコードコンポーネントをキャンバスに置け、DevLinkでWebflowのデザインをReactコンポーネントとして書き出せ、Webflow CloudでNext.jsやAstroのアプリを同じドメインの下に置ける。ノーコードで行き止まりになりにくい設計だ。
+- **書き出せるのは見た目と文章まで**。公式ヘルプによれば、有料のワークスペースのプランで、全ページのHTML・CSS・JavaScript・画像を書き出せる。ただし、CMSの一覧は空になり、フォームの受け付けとサイト内検索は動かず、言語は主なもの1つだけで、パスワードをかけたページは誰でも見られる状態になる。
 - **無料で試せる範囲は狭い**。料金ページによれば、無料のStarterはwebflow.ioのサブドメインで静的ページ2枚・帯域1GB・フォーム送信50件まで。独自ドメインで公開するには、サイトごとに有料のSite planが要る。料金がワークスペース（作業場所）とサイトの二系統に分かれている点も、初めての人には分かりにくい。
 
 ## 技術構成

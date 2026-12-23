@@ -6,7 +6,7 @@ lead: "In October 2024, Webflow bought GSAP, the go-to JavaScript animation libr
 category: saas
 tags: [website-builder, no-code, design-tool, cloudflare, hosting]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://webflow.com/"
 # Affiliate link placeholder: the owner must apply to the Webflow Affiliate Program
@@ -90,6 +90,9 @@ sources:
   - label: "Webflow official: Plans & pricing"
     url: "https://webflow.com/pricing"
     accessedAt: "2026-12-21"
+  - label: "Webflow Help: How do I export my Webflow site code?"
+    url: "https://help.webflow.com/hc/en-us/articles/33961386739347"
+    accessedAt: "2026-12-23"
   - label: "Webflow official engineering blog: Codemods and large-scale refactors at Webflow"
     url: "https://webflow.com/blog/codemods-and-large-scale-refactors-at-webflow"
     accessedAt: "2026-09-28"
@@ -165,6 +168,7 @@ Webflow's UX is optimized to make people who already know CSS faster. It is not 
 - **The panels speak CSS.** Building the box model, flexbox and grid on screen is nearly the same as writing CSS, minus the typing. People used to builders where you drop elements anywhere will likely find the first few hours heavy. In return, the HTML and CSS that come out are clean, and responsive behavior is predictable.
 - **A high ceiling for animation.** According to the pricing page, the latest Interactions editor is built on GSAP and lets you compose reusable animations on a horizontal timeline. With GSAP now free, motion built in the editor and GSAP code written by hand sit on the same foundation.
 - **Several exits to code when no-code runs out.** According to the official blog, you can place code components written in React on the canvas, export Webflow designs as React components with DevLink, and host Next.js or Astro apps under the same domain with Webflow Cloud. The design makes it hard to hit a no-code dead end.
+- **What you can export is the look and the text.** According to the official help page, paid workspace plans can export the HTML, CSS, JavaScript and images of every page. CMS lists come out empty, forms and site search stop working, only the main language is included, and password-protected pages become open to anyone.
 - **The free tier is narrow.** Per the pricing page, the free Starter plan allows a webflow.io subdomain, two static pages, 1 GB of bandwidth and 50 form submissions. Publishing on a custom domain requires a paid Site plan per site. Billing split between Workspace plans and Site plans can also confuse newcomers.
 
 ## Tech Stack

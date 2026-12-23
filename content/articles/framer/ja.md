@@ -6,7 +6,7 @@ lead: "Framerの共同創業者Jorn van Dijkは、2026年のSXSWでこう振り�
 category: saas
 tags: [website-builder, no-code, design-tool, react, ai, aws]
 publishedAt: "2026-09-29"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.framer.com/"
 # Affiliate link placeholder: the owner must join the Framer Creator Program
@@ -75,7 +75,10 @@ sources:
     accessedAt: "2026-09-29"
   - label: "Framer公式: 料金ページ"
     url: "https://www.framer.com/pricing"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-23"
+  - label: "Framer公式ヘルプ: Can I export my website to HTML and self-host it?"
+    url: "https://www.framer.com/help/articles/can-i-export-my-website-to-html-and-self-host-it/"
+    accessedAt: "2026-12-23"
   - label: "Framer公式ブログ: Traffic-aware Pre-Rendering（2025-10-22）"
     url: "https://www.framer.com/blog/dynamic-optimization/"
     accessedAt: "2026-09-29"
@@ -170,6 +173,7 @@ FramerのUXは、「デザインツールの操作感のまま、公開までの
 - **サイトの規模で料金を分ける**。年払いの表示で、Basicは月10ドルで30ページ・帯域50GB、Proは月30ドルで150ページ・帯域100GB・ステージング環境とブランチのプレビュー付き。Proは毎月のAIクレジットを3,000から100,000まで段階で選べる。編集者の追加は1人月20ドルで、閲覧は無料だ。文章だけを直す編集者向けの月10ドルの席は、2026年11月に料金ページから消えた。帯域の追加は、12月に100GBあたり50ドルから10GBあたり4ドルになり、少ない量から買えるようになった。多言語化は1言語あたり月20ドル、A/BテストのConvertは50万イベントあたり50ドルの追加料金になる。
 - **公開の待ち時間をなくす**。公式エンジニアリングブログによれば、以前は公開のたびに全ページを事前に生成し、大きなサイトでは最適化に最大1分かかった。2025年10月からは、各ページを最初に訪問されたときに最適化してキャッシュする方式に変え、この待ち時間は1秒以下になった。
 - **AIに任せても、キャンバスで直せる**。AIデザインエージェントは、コードではなくキャンバスの要素を直接作り変える。公式ブログによれば、エージェントはレイアウトの位置関係やアクセシビリティ・コントラスト・文字組みのチェック結果を受け取りながら作業し、変更はすべてキャンバスで編集できる状態のまま残る。
+- **出口は用意していない**。公式ヘルプによれば、自分のサーバーに置くためのHTMLの書き出しは提供していない。表示の速さや公開の仕組みがFramerのサーバーで動く部分に頼っているためで、別のサービスへ移るときは作り直しになる。記事などを管理するCMSの件数にも段階があり、Basicは2種類・1,000件、Proは10種類・2,500件まで。10,000件ごとに月20ドルで40,000件まで足せる。
 - **テンプレートから始めさせる**。公式のマーケットプレイスでは、コミュニティの作者がテンプレート・プラグイン・コンポーネント・ベクター素材を配り、有料テンプレートの売上は作者が100%受け取る。
 
 :::fact

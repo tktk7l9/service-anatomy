@@ -6,7 +6,7 @@ lead: "Metaは対話AI「Meta AI」を無料で配り、30Bパラメータのモ
 category: ai-tool
 tags: [ai-assistant, ai-agent, llm, open-source, advertising]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://ai.meta.com/"
 vendor: "Meta Platforms, Inc."
@@ -171,6 +171,12 @@ sources:
   - label: "Bloomberg Law: Museのアプリへのアクセスをめぐる訴訟（2026-12-21）"
     url: "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app"
     accessedAt: "2026-12-22"
+  - label: "Al Jazeera: Instagram・Facebook・WhatsAppの大規模障害と復旧（2026-12-14）"
+    url: "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users"
+    accessedAt: "2026-12-23"
+  - label: "Glitchwire: Metaの約6時間の障害（2026-12-14）"
+    url: "https://glitchwire.com/news/metas-six-hour-outage-knocked-facebook-instagram-and/"
+    accessedAt: "2026-12-23"
   - label: "Is It Training on Me?: Meta AI（2026-12-20確認）"
     url: "https://isittrainingonme.com/app/metaai/"
     accessedAt: "2026-12-22"
@@ -253,6 +259,10 @@ ai.meta.com は、MetaがAIの製品・モデル・研究をまとめて見せ�
 
 :::fact
 Metaは「個別の事例」だとし、Museがほかのアプリに触れるのは、利用者がはっきり与えた許可を通じてだけで、混線とみられた例の多くは、すでに直した作り話だったと説明した。その後、12月14日にはフロリダ州の司法長官がMetaに召喚状を出したと発表し、18日にはカリフォルニア州の連邦地裁に集団訴訟が起こされた。健康の記録や金融の口座、Signalのメッセージに許可なく触れたという原告の主張で、裁判所の判断はまだない。
+:::
+
+:::fact
+12月14日の昼すぎ（日本時間）からは、Museが、Instagram、Facebook、WhatsApp、Threadsとともに世界の各地で使えなくなった。Glitchwireによれば、復旧は5〜6時間かけて段階的に進んだ。Metaの広報は「社内のシステムの技術的な問題」が原因で、サイバー攻撃ではないと説明した（Al Jazeera）。
 :::
 
 :::guess

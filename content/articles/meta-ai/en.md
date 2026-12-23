@@ -6,7 +6,7 @@ lead: "Meta gives away its conversational assistant, Meta AI, and has published 
 category: ai-tool
 tags: [ai-assistant, ai-agent, llm, open-source, advertising]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://ai.meta.com/"
 vendor: "Meta Platforms, Inc."
@@ -171,6 +171,12 @@ sources:
   - label: "Bloomberg Law: lawsuit over what Muse accessed (2026-12-21)"
     url: "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app"
     accessedAt: "2026-12-22"
+  - label: "Al Jazeera: Instagram, Facebook and WhatsApp restored after a widespread outage (2026-12-14)"
+    url: "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users"
+    accessedAt: "2026-12-23"
+  - label: "Glitchwire: Meta's six-hour outage (2026-12-14)"
+    url: "https://glitchwire.com/news/metas-six-hour-outage-knocked-facebook-instagram-and/"
+    accessedAt: "2026-12-23"
   - label: "Is It Training on Me?: Meta AI (checked 2026-12-20)"
     url: "https://isittrainingonme.com/app/metaai/"
     accessedAt: "2026-12-22"
@@ -253,6 +259,10 @@ On November 18, 2026, Reuters reported that more than two dozen internal posts a
 
 :::fact
 Meta called these "isolated incidents." It said that Muse reaches other apps only through permissions users explicitly grant, and that many of the suspected mix-ups were invented output that it had already fixed. On December 14, Florida's attorney general announced a subpoena to Meta, and on December 18 a proposed class action was filed in a federal court in California. The plaintiff alleges that Muse accessed health records, financial accounts and Signal messages without permission. No court has ruled on the claims.
+:::
+
+:::fact
+Starting late on December 13 (US Eastern time), Muse went down in many parts of the world together with Instagram, Facebook, WhatsApp and Threads. According to Glitchwire, service came back in stages over five to six hours. Meta's communications chief blamed "a technical issue in an internal system" and said it was not a cyberattack (Al Jazeera).
 :::
 
 :::guess
