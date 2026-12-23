@@ -184,10 +184,15 @@ sources:
   - label: "GitHub Changelog: Copilot code review: Max, Adaptive, security scans, and holiday discount（2026-12-15）"
     url: "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
     accessedAt: "2026-12-22"
+  - label: "GitHub Changelog: Copilotのコードレビューの請求先が組織になる（2026-11-25）"
+    url: "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/"
+    accessedAt: "2026-12-23"
   - label: "GitHub公式ブログ: GitHubの社内リポジトリへの不正アクセスの調査（2026-05-20公開、05-26更新）"
     url: "https://blog.github.com/security/investigating-unauthorized-access-to-githubs-internal-repositories/"
     accessedAt: "2026-12-22"
 expires:
+  - date: "2026-12-30"
+    claim: "コードレビューの請求先の既定が、12月30日に組織へ変わる予定。変わったあとの記述に直す"
   - date: "2026-12-31"
     claim: "有料プランのCopilot Fusionのモデル費用30%割引（11月30日までから12月31日までに延長、2026-12-15確認）。終了後の扱いを確認する"
   - date: "2027-01-13"
@@ -209,6 +214,13 @@ aiTraining:
     - "https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies"
     - "https://github.com/orgs/community/discussions/188488"
 upcoming:
+  - date: "2026-12-30"
+    kind: "price"
+    title: "コードレビューの請求先が組織に変わる"
+    summary: "BusinessとEnterpriseで請求先を選んでいない組織では、有料の席を持つメンバーのコードレビューの費用が、本人の枠ではなく組織への請求になる。"
+    advice: "いまのままにしたい組織は、その日より前にCopilotのポリシー設定で「Member」を選んで保存する。"
+    sourceUrls:
+      - "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/"
   - date: "2027-01-14"
     kind: "terms"
     title: "コードレビューの既定がAdaptiveに変わる"
@@ -340,6 +352,8 @@ Copilotの料金の歴史は、「何を1単位として数えるか」を変え
 | 2026年6月17日 | 受付再開 | Student・Pro・Pro+・Maxの新規受付を数週間かけて段階的に再開 |
 
 GitHubは4月20日のブログで「エージェント型のワークフローはCopilotの計算需要を根本から変えた」と述べ、「少数のリクエストでプランの価格を超える費用が発生することが今では普通になった」と書いた。4月27日のブログは「手軽なチャットの質問と数時間の自律コーディングセッションが、利用者には同じ金額になり得る」として、プレミアムリクエストのモデルは持続できないと説明している。6月からは、入力・出力・キャッシュのトークンをモデルの公開API価格で計算し、低コストモデルへのフォールバックは廃止された。Copilotのコードレビューは、これに加えてActionsの分数も消費する。
+
+コードレビューの費用を誰が払うかも、2026年12月30日に変わる。GitHubの11月25日の告知によれば、BusinessとEnterpriseで請求先をまだ選んでいない組織では、有料の席を持つメンバーのレビューの費用が、本人の枠からではなく、リポジトリを持つ組織への請求になる。いまのままにしたい組織は、その日より前にポリシーの設定で「Member」を選んでおく必要がある。
 :::
 
 :::fact

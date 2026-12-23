@@ -74,6 +74,12 @@ sources:
   - label: "OpenAI Help Center: custom GPT retirement and migration FAQ"
     url: "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
     accessedAt: "2026-12-22"
+  - label: "AI Toolbox: how to rebuild a custom GPT after the retirement (updated 2026-12-14)"
+    url: "https://www.ai-toolbox.co/chatgpt-management-and-productivity/how-to-create-custom-gpts-walkthrough-2026"
+    accessedAt: "2026-12-23"
+  - label: "izzedo.chat: what stopped with custom GPTs and what stays (updated 2026-12-22)"
+    url: "https://www.izzedo.chat/blog/custom-gpts-retired"
+    accessedAt: "2026-12-23"
   - label: "OpenAI Help Center: Atlas shutdown and move into ChatGPT"
     url: "https://help-lb.openai.com/en/articles/20001371-evolving-atlas-into-chatgpt-for-browser-based-agentic-work"
     accessedAt: "2026-12-22"
@@ -162,7 +168,13 @@ OpenAI's own recap of DevDay 2026 (September 29, 2026) puts ChatGPT at 1.2 billi
 In 2026 ChatGPT reduced the number of its products while widening its role.
 
 :::fact
-First, what went away. The dedicated browser, ChatGPT Atlas, was shut down on August 9, 2026, less than a year after its release, and its features moved to the desktop app and a Chrome extension. According to the official FAQ, custom GPTs that users build themselves were scheduled to retire in affected Enterprise workspaces on December 11, replaced by "plugins." Instructions can be converted, but Actions, which connect to outside services, have to be rebuilt. From December 14, "Chat" for conversation and "Work" for delegated tasks began to merge into a single conversation (release notes as summarized by Digital Boom).
+First, what went away. The dedicated browser, ChatGPT Atlas, was shut down on August 9, 2026, less than a year after its release, and its features moved to the desktop app and a Chrome extension. From December 14, "Chat" for conversation and "Work" for delegated tasks began to merge into a single conversation (release notes as summarized by Digital Boom).
+:::
+
+:::fact
+Custom GPTs, the assistants users built themselves, stopped too, at 10 a.m. Pacific time on December 11, 2026, on every plan including personal ones. According to izzedo.chat (updated December 22), they are gone from the sidebar, shared links no longer open, and upgrading to a paid plan does not bring them back. Only some organizations with an approved deferral can keep using theirs, until February 28, 2027.
+
+Past conversations with a custom GPT stay in the chat history and can still be read. The simplest replacement is to paste the instructions into a "project." According to AI Toolbox (updated December 14), projects work on the free plan too, with up to five files per project, and Go and higher plans can also build a "plugin." The official FAQ says Actions, which connect to outside services, do not carry over and have to be rebuilt.
 :::
 
 :::fact
@@ -185,7 +197,7 @@ A conversational AI used by a million people in its first five days became a pro
 - **The price gap became a gap in how much you can delegate.** Free users can chat in text without a cap. What people pay for is stronger models, deeper research, and the amount of work they can hand to a dot.
 - **Free users can choose to have no ads.** According to the official explanation, ads appear for logged-in adults on Free and Go, and Free users can turn them off in exchange for fewer daily messages. No such option is described for Go.
 - **Riding a rival's standard.** The Apps SDK, which extends ChatGPT with apps, is based on the Model Context Protocol (MCP), an open standard published by Anthropic. When custom GPT Actions have to be rebuilt, the official FAQ also points to a supported connector or a custom MCP server.
-- **The pace of change is also a burden.** Within a year the browser ended, custom GPTs began to end, and model names moved from 6 to 6.3. The more closely people built their work around ChatGPT's features, the more often they have to rebuild it.
+- **The pace of change is also a burden.** Within a year the browser ended, custom GPTs ended, and model names moved from 6 to 6.3. The more closely people built their work around ChatGPT's features, the more often they have to rebuild it.
 
 :::guess
 Folding the entrances back into one looks like groundwork for bringing "delegate it" features such as dots to ordinary users. As long as conversation, tasks and the browser were separate products, it was hard to see what could be handed over. At the same time, the more people delegate, the more access to their email and payments gathers in one company. Whether the automatic reviews and activity records remain readable to users will probably decide how far this design is trusted.
