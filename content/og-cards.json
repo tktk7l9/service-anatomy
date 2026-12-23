@@ -1051,6 +1051,12 @@
     "siteName": "Udemy",
     "fetchedAt": "2026-09-28"
   },
+  "unext": {
+    "url": "https://video.unext.jp/",
+    "title": "U-NEXT",
+    "fetchedAt": "2026-12-23",
+    "siteName": "U-NEXT"
+  },
   "value-domain": {
     "url": "https://www.value-domain.com/",
     "title": "ドメイン取得ならバリュードメイン - ドメインと変える、サイトの価値。",
