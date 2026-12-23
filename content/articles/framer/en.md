@@ -6,7 +6,7 @@ lead: "At SXSW in 2026, Framer co-founder Jorn van Dijk looked back on a hard st
 category: saas
 tags: [website-builder, no-code, design-tool, react, ai, aws]
 publishedAt: "2026-09-29"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.framer.com/"
 # Affiliate link placeholder: the owner must join the Framer Creator Program
@@ -75,7 +75,10 @@ sources:
     accessedAt: "2026-09-29"
   - label: "Framer: Pricing"
     url: "https://www.framer.com/pricing"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-23"
+  - label: "Framer Help: Can I export my website to HTML and self-host it?"
+    url: "https://www.framer.com/help/articles/can-i-export-my-website-to-html-and-self-host-it/"
+    accessedAt: "2026-12-23"
   - label: "Framer official blog: Traffic-aware Pre-Rendering (2025-10-22)"
     url: "https://www.framer.com/blog/dynamic-optimization/"
     accessedAt: "2026-09-29"
@@ -170,6 +173,7 @@ Framer's UX concentrates on one thing: removing every step between design and pu
 - **Price by the size of the site**. With yearly billing shown, Basic is $10 a month for 30 pages and 50GB of bandwidth, and Pro is $30 a month for 150 pages and 100GB, with a staging environment and branch previews. Pro lets you choose monthly AI credits in tiers from 3,000 to 100,000. Each additional editor costs $20 a month, and viewers are free. The $10 seat for people who only edit text disappeared from the pricing page in November 2026. Extra bandwidth went from $50 per 100GB to $4 per 10GB in December, so it can now be bought in smaller amounts. Localization costs $20 a month per locale, and Convert, the A/B testing add-on, costs $50 per 500,000 events.
 - **Remove the wait to publish**. According to the official engineering blog, Framer used to pre-generate every page on each publish, and optimization could take up to a minute on large sites. Since October 2025 it optimizes each page on its first visit and caches it, cutting that wait to a second or less.
 - **Let AI do the work, but keep it editable on the canvas**. The AI design agent rewrites canvas elements directly rather than code. According to the official blog, the agent works while receiving layout positions and checks for accessibility, contrast and typography, and every change stays editable on the canvas.
+- **No way out is provided**. According to the official help page, Framer does not offer HTML export for self-hosting, because a site's speed and publishing depend on services running on its own platform. Moving elsewhere means rebuilding. The CMS is tiered too: 2 collections and 1,000 items on Basic, 10 collections and 2,500 items on Pro, with another 10,000 items for $20 a month up to 40,000.
 - **Start from a template**. In the official marketplace, community creators offer templates, plugins, components and vector sets, and creators keep 100% of the revenue from paid templates.
 
 :::fact

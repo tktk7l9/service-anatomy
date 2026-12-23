@@ -6,7 +6,7 @@ lead: "Fly.ioの創業者は2026年7月のブログで、ある配信者に「20
 category: dev-tool
 tags: [paas, hosting, firecracker, rust, elixir, ai-agent, edge, bare-metal]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://fly.io/"
 # Affiliate link placeholder: Fly.io has no public affiliate or referral program (checked
@@ -71,7 +71,10 @@ sources:
     accessedAt: "2026-10-06"
   - label: "Fly.io公式ドキュメント: About Pricing（無料枠の有無・リージョン係数・予約割引）"
     url: "https://docs.fly.io/about/pricing"
-    accessedAt: "2026-10-06"
+    accessedAt: "2026-12-23"
+  - label: "Fly.io公式ドキュメント: Cost Management（利用額の通知と、Freeを超えたときの請求）"
+    url: "https://docs.fly.io/about/cost-management"
+    accessedAt: "2026-12-23"
   - label: "Fly.io公式ドキュメント: Free Trial"
     url: "https://docs.fly.io/about/free-trial"
     accessedAt: "2026-10-06"
@@ -170,7 +173,7 @@ Fly.ioは、Dockerイメージを渡すと世界のどこかのサーバーで�
 :::
 
 :::fact
-この形は年末に変わった。srvrlssの記事によれば、Fly.ioは2026年11月23日に無料のFreeプランを戻した。月5ドル分までの利用が無料で、Machineは3台、Spritesは3つ、ボリュームは5GBまで、メンバーは1人、クレジットカードの登録が要る。公式コミュニティの告知（12月16日）によれば、Pay As You Goは「Developer」に改名され（月額なし、料金と既存の契約はそのまま、Machine 100台とSprites 100個まで）、新しい「Team」は月250ドルで、毎月150ドル分のクレジット、Machine 2,500台とSprites 2,500個までの上限、Standardのサポートが付く。Freeの5ドルを超えると止まらずにDeveloperへ移り、超えた分が請求される。
+この形は年末に変わった。srvrlssの記事によれば、Fly.ioは2026年11月23日に無料のFreeプランを戻した。月5ドル分までの利用が無料で、Machineは3台、Spritesは3つ、ボリュームは5GBまで、メンバーは1人、クレジットカードの登録が要る。公式コミュニティの告知（12月16日）によれば、Pay As You Goは「Developer」に改名され（月額なし、料金と既存の契約はそのまま、Machine 100台とSprites 100個まで）、新しい「Team」は月250ドルで、毎月150ドル分のクレジット、Machine 2,500台とSprites 2,500個までの上限、Standardのサポートが付く。Freeの5ドルを超えても止まらず、自動でDeveloperへ移る。公式ドキュメント（12月23日確認）は、その月の利用全体を通常の単価で請求すると書く。決めた額に近づくとメールで知らせる設定はあるが、利用額の上限で止める仕組みはない。Postgresには、Freeでも使える月4ドルの開発用プランが加わった。
 :::
 
 :::pull

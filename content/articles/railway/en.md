@@ -6,7 +6,7 @@ lead: "\"Google isn't the place for reliable cloud compute\" — in December 202
 category: dev-tool
 tags: [paas, hosting, bare-metal, rust, indie-dev]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://railway.com/"
 # Affiliate link placeholder: the owner must join the Railway affiliate program
@@ -107,6 +107,15 @@ sources:
   - label: "Railway official: Pricing"
     url: "https://railway.com/pricing"
     accessedAt: "2026-12-21"
+  - label: "Railway docs: Cost Control (usage limits)"
+    url: "https://docs.railway.com/pricing/cost-control"
+    accessedAt: "2026-12-23"
+  - label: "Railway guide: cutting idle costs with Serverless"
+    url: "https://railway.com/guides/cut-idle-costs-serverless.md"
+    accessedAt: "2026-12-23"
+  - label: "Railway guide: Production Postgres on Railway in 2026"
+    url: "https://railway.com/guides/guide-production-postgres-on-railway.md"
+    accessedAt: "2026-12-23"
   - label: "Railway docs: Regions"
     url: "https://docs.railway.com/deployments/regions.md"
     accessedAt: "2026-09-28"
@@ -169,6 +178,7 @@ Railway's UX goes all-in on two ideas: never make you write configuration files,
 - **It figures out the build from your language.** According to the official docs, builds are handled by Railpack, which detects Node, Python, Go, PHP, Java, Ruby, Deno, Rust, Elixir, and more, and sets up everything from dependency installation to start commands with zero configuration. Whether you can't write a Dockerfile or just don't want to, handing over the repository is enough.
 - **The architecture diagram is the control panel.** According to the official docs, a project's default view is the canvas, where you manage services and environments and select a service to open its configuration. You can grasp an app made of several services without drawing a separate diagram.
 - **Changing regions is one setting.** According to the official docs, a service can run in one of four regions — US West, US East, Europe, and Southeast Asia — and can be moved at any time without touching domains or private networking (a service with an attached volume is down while the volume migrates).
+- **It stops at an amount you set.** According to the official docs, you can set a maximum for each billing cycle. Emails go out at 75%, 90% and 100%, and at 100% everything you are running goes offline. Idle services can also be put to sleep, but only after ten minutes with no outbound traffic, so an app that keeps a database connection open never sleeps.
 - **It welcomes AI agents as customers alongside humans.** With the official MCP server, an AI assistant can create projects, deploy templates, pull environment variables, redeploy, and investigate failed deployments. Even the Series B announcement addresses "you, or your agents."
 
 The convenience comes with dependence, though. In the May 2026 outage, the dashboard and API returned 503s and login was unavailable, so users were locked out of the very screen they would use to check on their services. A UX that concentrates everything in one screen is inseparable from how few escape routes remain when that screen goes down.
@@ -206,7 +216,7 @@ The outage appears to show that the middle of a move off the cloud is the most f
 Railway earns revenue two ways: a monthly minimum fee and per-second usage billing for the compute actually consumed.
 
 :::fact
-According to the pricing page, there is a Free plan (a 30-day trial with higher limits and $5 of credit, then $5 of usage credit every month; idle services sleep and wake on request), Hobby ($5 per month including $5 of usage), Pro ($20 per month including $20 of usage), and custom-priced Enterprise (checked December 21, 2026; when we checked on September 28, the Free plan included $1 of usage per month). Usage rates are $0.00000772 per vCPU-second (about $20 per vCPU over a 30-day month), $0.00000386 per GB-second of memory (about $10 per GB over 30 days), $0.00000006 per GB-second for volumes (about $0.15 per GB over 30 days), $0.05 per GB of egress, and $0.015 per GB-month for object storage (with free egress). Static sites are free on every plan and are served from Railway's own CDN. According to the official blog, Railway announced this free static hosting, "Railway Websites," on December 10, 2026, and "Sandboxes," Linux VMs for AI agent workloads, the next day.
+According to the pricing page, there is a Free plan (a 30-day trial with higher limits and $5 of credit, then $5 of usage credit every month; idle services sleep and wake on request), Hobby ($5 per month including $5 of usage), Pro ($20 per month including $20 of usage), and custom-priced Enterprise (checked December 21, 2026; when we checked on September 28, the Free plan included $1 of usage per month). Usage rates are $0.00000772 per vCPU-second (about $20 per vCPU over a 30-day month), $0.00000386 per GB-second of memory (about $10 per GB over 30 days), $0.00000006 per GB-second for volumes (about $0.15 per GB over 30 days), $0.05 per GB of egress, and $0.015 per GB-month for object storage (with free egress). Static sites are free on every plan and are served from Railway's own CDN. According to the official blog, Railway announced this free static hosting, "Railway Websites," on December 10, 2026, and "Sandboxes," Linux VMs for AI agent workloads, the next day. Databases are billed by usage like apps, and automatic backups and restoring to a chosen moment up to about four weeks back require the Pro plan (official guide, checked December 23).
 :::
 
 :::fact
