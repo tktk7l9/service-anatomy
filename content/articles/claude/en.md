@@ -129,6 +129,16 @@ aiTraining:
   sourceUrls:
     - "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings"
     - "https://isittrainingonme.com/app/anthropic/"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Pro", monthly: 20 }
+    - { name: "Max", monthly: 100 }
+    - { name: "Ultra", monthly: 200 }
+  note: "Pro works out at $17 a month when you pay for a year. Max gives you 5 times the usage of Pro, and Ultra 10 times."
+  sourceUrls:
+    - "https://claude.com/pricing"
 cancellation:
   plan: "Pro, Max"
   ends: period-end

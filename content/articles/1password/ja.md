@@ -174,6 +174,16 @@ incidents:
     sourceUrls:
       - "https://1password.com/blog/update-on-nov-2026-security-incident"
       - "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+pricing:
+  currency: USD
+  free: false
+  plans:
+    - { name: "Individual", yearly: 47.88 }
+    - { name: "Families", yearly: 71.88, people: 5 }
+  note: "2026年3月に1ドルずつ上がった。初めての人は、最初の1年が月あたり2.99ドルと4.49ドルになる。"
+  sourceUrls:
+    - "https://1password.com/pricing/password-manager"
+    - "https://www.macrumors.com/2026/02/24/1password-march-price-increase/"
 cancellation:
   plan: "個人・家族のプラン"
   ends: period-end

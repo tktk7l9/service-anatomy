@@ -6,7 +6,7 @@ lead: "AIの議事録ツールの多くは、会議に『もう1人の参加者�
 category: productivity
 tags: [ai, note-taking, productivity, subscription, privacy, mcp, aws]
 publishedAt: "2026-12-22"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 expires:
   - date: "2027-03-31"
@@ -52,6 +52,14 @@ techStack:
     confidence: likely
     evidence: "出資者の求人一覧に載った過去の募集（受付は終了）が、Windows版とmacOS版のElectronアプリの開発と、React、Node.js、TypeScriptを挙げている。いまの版の構成は確かめていない"
     evidenceUrl: "https://jobs.firstminute.capital/companies/granola/jobs/49915456-electron-engineer-windows"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Business", monthly: 14 }
+  note: "1人分の料金。無料では、30日より前のメモを見られない。"
+  sourceUrls:
+    - "https://www.granola.ai/pricing"
 sources:
   - label: "Granola公式: 料金"
     url: "https://www.granola.ai/pricing"

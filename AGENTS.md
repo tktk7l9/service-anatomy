@@ -95,6 +95,15 @@ tech editorial (magazine-style) design.
   kept or lost. Take it from the service's help pages where they can be read, and leave the field out when `ends` cannot be
   confirmed. `/[locale]/cancel`, the box on article and comparison pages and `/api/anatomy.json` are built from it, so the
   body does not have to repeat it.
+- Prices: for a service that people pay for themselves, state what it costs one person or family in the frontmatter of both
+  files, as `pricing: { currency, free, plans: [{ name, monthly, yearly, inApp, people }], note, sourceUrls }`
+  (`src/engine/articles/pricing.ts`). `currency` is `JPY`, `USD` or `EUR`; use yen when a price for Japan can be confirmed.
+  Amounts are plain numbers as charged: `monthly` when paying by the month, `yearly` for the whole year (not the monthly
+  equivalent the site advertises); at least one is needed. `inApp: { monthly, yearly }` is the price inside the phone app when it
+  differs, and `people` how many one payment covers. List the plans a person would choose from, cheapest first, and leave
+  business plans, first-year discounts and prices that could not be confirmed to the note or out. `/[locale]/prices` (with its table
+  of plans that cost more inside the app), the box on article and comparison pages and `/api/anatomy.json` are built from it. When a
+  price in the body changes, change this field too.
 - Leaks and break-ins: when the body describes one that was announced in 2025 or later and touched users, state it in the
   frontmatter of both files too, as `incidents: [{ date, kind, via, summary, advice, sourceUrls }]`
   (`src/engine/articles/incidents.ts`). `date` is the day the operator announced it. `kind` is `leaked` (the operator or a

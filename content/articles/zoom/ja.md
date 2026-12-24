@@ -52,6 +52,15 @@ techStack:
     confidence: likely
     evidence: "技術解説（2020-05-14）が、自社の設備で足りない分の多くをAWSが引き受けたと説明"
     evidenceUrl: "https://highscalability.com/a-short-on-how-zoom-works/"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "プロ", yearly: 21672 }
+  note: "無料では、1回の会議が40分で切れる。毎月払いのプロは、ドルで月15.99ドルと表示されていた。"
+  sourceUrls:
+    - "https://atsoho.com/apps/p/zoom-workplace"
+    - "https://www.zoom.com/ja/products/collaboration-tools/zoom-workplace-pro/"
 sources:
   - label: "Wikipedia: Zoom Communications（沿革・社名の変更・2020年の安全性の問題）"
     url: "https://en.wikipedia.org/wiki/Zoom_Communications"

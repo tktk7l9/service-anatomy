@@ -168,6 +168,15 @@ incidents:
     summary: "システムが利用者に付けた識別子62,394件などが漏えいした。家計簿の本番の環境への侵入はなく、パスワード、カード、金融機関の口座の情報は渡していなかったという。"
     sourceUrls:
       - "https://corp.moneyforward.com/news/info/corp/20261120-mf-press-1/"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "スタンダードコース", monthly: 540, yearly: 5940, inApp: { monthly: 590, yearly: 6490 } }
+    - { name: "資産形成アドバンスコース", monthly: 980, yearly: 10700 }
+  note: "無料では、つなげる銀行やカードは4件まで。1年より前の記録も見られない。"
+  sourceUrls:
+    - "https://support.me.moneyforward.com/hc/ja/articles/4409828451993"
 cancellation:
   plan: "プレミアム"
   ends: period-end

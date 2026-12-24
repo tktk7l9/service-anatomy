@@ -53,6 +53,17 @@ techStack:
     name: "Vercel + Next.js"
     confidence: likely
     evidence: "Our HTTP header observation (server: Vercel / x-vercel-id / x-nextjs-prerender, re-observed 2026-10-02); no official documentation found"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Plus", monthly: 8 }
+    - { name: "Premium", monthly: 30 }
+    - { name: "Super", monthly: 100 }
+    - { name: "Ultra", monthly: 200 }
+  note: "The paid plans of X, Grok and Cursor are one contract, The X Subscription. Compared with Plus, Premium lets agents do 4 times as much, Super 15 times and Ultra 50 times."
+  sourceUrls:
+    - "https://grok.com/pricing"
 sources:
   - label: "Cursor official blog: Cursor is now a part of SpaceX (2026-08-14 — acquisition by SpaceX completed)"
     url: "https://cursor.com/blog/joining-spacex"

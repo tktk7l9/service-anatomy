@@ -41,6 +41,15 @@ techStack:
     confidence: likely
     evidence: "An official page names them as possible providers that input may be shared with; which are used in Japan is not confirmed"
     evidenceUrl: "https://www.uber.com/au/en/legal/generative-ai-features-at-uber/"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "Uber One", monthly: 698, yearly: 5598 }
+  note: "Students pay ¥298 a month. The price rose from ¥498 to ¥698 on July 28, 2026. You can also order without it and pay the fees each time."
+  sourceUrls:
+    - "https://www.uber.com/jp/ja/u/uber-one/"
+    - "https://www.watch.impress.co.jp/docs/news/2128620.html"
 sources:
   - label: "Wikipedia: Uber Eats (history, events of 2025 and 2026)"
     url: "https://en.wikipedia.org/wiki/Uber_Eats"

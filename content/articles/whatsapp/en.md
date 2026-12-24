@@ -37,6 +37,15 @@ techStack:
     confidence: likely
     evidence: "Coverage of the November 2026 flaws describes a check that the server runs on trusted hardware"
     evidenceUrl: "https://cybersecuritynews.com/whatsapp-android-flaws/"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "WhatsApp Plus", monthly: 239 }
+    - { name: "Meta One Core", monthly: 949 }
+  note: "Messages and calls are free. Meta One Core also includes the paid features of Instagram and Facebook."
+  sourceUrls:
+    - "https://gigazine.net/news/20260916-meta-one"
 sources:
   - label: "Wikipedia: WhatsApp (history, bans by country, events of 2025 and 2026)"
     url: "https://en.wikipedia.org/wiki/WhatsApp"

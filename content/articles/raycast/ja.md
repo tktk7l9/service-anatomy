@@ -6,7 +6,7 @@ lead: "ランチャーは、呼び出してから閉じるまでが数秒の道�
 category: dev-tool
 tags: [ai, ai-agent, developer-tools, productivity, subscription]
 publishedAt: "2026-12-22"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 expires:
   - date: "2027-03-31"
@@ -52,6 +52,16 @@ techStack:
     confidence: confirmed
     evidence: "公式の技術記事に、iOS版とも共有するデータ層、サーバーと共有する同期の定義、ファイルの索引作りをRustで書いているとある"
     evidenceUrl: "https://www.raycast.com/blog/a-technical-deep-dive-into-the-new-raycast.md"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Pro", monthly: 10, yearly: 96 }
+    - { name: "Pro+", monthly: 20 }
+    - { name: "Max", monthly: 50 }
+  note: "クリップボードの履歴、定型文、窓の整列は、無料のまま使える。お金がかかるのは、AIと同期。"
+  sourceUrls:
+    - "https://manual.raycast.com/billing.md"
 sources:
   - label: "Raycast公式: A Technical Deep Dive Into the New Raycast（2026-05-14）"
     url: "https://www.raycast.com/blog/a-technical-deep-dive-into-the-new-raycast.md"

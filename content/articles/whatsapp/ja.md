@@ -37,6 +37,15 @@ techStack:
     confidence: likely
     evidence: "2026年11月の欠陥の解説が、信頼できる専用の機器で動いているかを確かめる仕組みだと説明"
     evidenceUrl: "https://cybersecuritynews.com/whatsapp-android-flaws/"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "WhatsApp Plus", monthly: 239 }
+    - { name: "Meta One Core", monthly: 949 }
+  note: "メッセージと通話は無料。Meta One Coreには、InstagramとFacebookの有料の機能も入る。"
+  sourceUrls:
+    - "https://gigazine.net/news/20260916-meta-one"
 sources:
   - label: "Wikipedia: WhatsApp（沿革・国ごとの制限・2025〜2026年の出来事）"
     url: "https://en.wikipedia.org/wiki/WhatsApp"

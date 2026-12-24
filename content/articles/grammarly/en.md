@@ -159,6 +159,14 @@ aiTraining:
   note: "Turn off \"Data Training.\" In multi-user accounts only an admin can change it. Data other than content, such as writing statistics, may be used even when it is off."
   sourceUrls:
     - "https://support.grammarly.com/hc/en-us/articles/25555503115277-Product-Improvement-and-Training-Control"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Pro", monthly: 30, yearly: 144 }
+  note: "Paying by the month costs far more than paying by the year. Three months at once is $60."
+  sourceUrls:
+    - "https://www.grammarly.com/plans"
 cancellation:
   plan: "Paid plans"
   ends: period-end

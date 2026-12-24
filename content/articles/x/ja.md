@@ -43,6 +43,18 @@ techStack:
     name: "Cloudflare + Envoy"
     confidence: likely
     evidence: "当サイトのHTTPヘッダー実観測（server: cloudflare envoy、2026-10-02）。公式ドキュメントでの明言は見当たらない"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Plus", monthly: 8 }
+    - { name: "Premium", monthly: 30 }
+    - { name: "Super", monthly: 100 }
+    - { name: "Ultra", monthly: 200 }
+  note: "X、Grok、Cursorの有料プランは、1つの契約「The X Subscription」にまとまっている。月4ドルで広告の少ない「Premium Basic」は、新しい契約では選べない。"
+  sourceUrls:
+    - "https://grok.com/pricing"
+    - "https://forest.watch.impress.co.jp/docs/news/2147453.html"
 sources:
   - label: "SEC: SpaceX Form S-1（2026-05-20提出。xAI・Xの取得、MAU、有料会員数、売上内訳、Xの借入）"
     url: "https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm"

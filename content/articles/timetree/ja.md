@@ -74,6 +74,14 @@ techStack:
     confidence: confirmed
     evidence: "公式が公開した技術スタック（2020-04-21）にクラウドとしてAWS、データベースとしてMySQL（Aurora）を明記。2024年の登壇資料はAuroraの物理上限をSpanner移行の動機として挙げている"
     evidenceUrl: "https://timetreeapp.com/intl/ja/newsroom/2020-04-21/technology-stack"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "TimeTreeプレミアム", monthly: 300, yearly: 3000 }
+  note: "広告が消え、予定にファイルを付けられる。予定の共有は無料のままでできる。"
+  sourceUrls:
+    - "https://timetreeapp.com/intl/ja/premium"
 sources:
   - label: "TimeTree公式ニュースルーム: UI/UXリニューアルと新機能「みつける」（2026-01-13・登録7,000万人）"
     url: "https://timetreeapp.com/intl/ja/newsroom/2026-01-13/timetree-renewal"

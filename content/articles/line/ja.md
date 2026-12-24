@@ -153,6 +153,15 @@ incidents:
     summary: "「LINEゲーム」のアプリの1つから、利用者を見分ける番号などが、承認も通知もないまま外部の会社へ約4年間送られていた。件数は約803万件。総務省が行政指導をした。"
     sourceUrls:
       - "https://www.soumu.go.jp/menu_news/s-news/01kiban18_01000286.html"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "LYPプレミアム スタンダード", monthly: 508, inApp: { monthly: 650 } }
+    - { name: "LYPプレミアム with Netflix", monthly: 890 }
+  note: "LINEのトークと通話は無料。月290円のライトもあるが、メッセージの編集や予約は使えない。"
+  sourceUrls:
+    - "https://k-tai.watch.impress.co.jp/docs/news/2163507.html"
 cancellation:
   plan: "LYPプレミアム"
   ends: varies

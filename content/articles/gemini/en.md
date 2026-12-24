@@ -150,6 +150,17 @@ upcoming:
     advice: "If you use the API, revisit your spending limit on the assumption that the bill for these models doubles from January."
     sourceUrls:
       - "https://thenextweb.com/news/gemini-api-prices-double-carbon-argon-flash"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "Plus", monthly: 725 }
+    - { name: "Pro", monthly: 2900 }
+    - { name: "Ultra (lower tier)", monthly: 14500 }
+  note: "Ultra also has a tier at ¥32,000. The storage for Gmail and Google Photos grows with the plan."
+  sourceUrls:
+    - "https://www.businessinsider.jp/article/2612-how-much-did-major-generative-ai-service-fees/"
+    - "https://one.google.com/about/google-ai-plans/"
 cancellation:
   plan: "Google One, including the Google AI plans"
   ends: period-end

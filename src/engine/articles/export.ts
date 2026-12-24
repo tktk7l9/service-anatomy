@@ -3,6 +3,7 @@ import type { AiTrainingUse } from "./ai-training";
 import type { CancellationEnds, CancellationRefund } from "./cancellation";
 import type { IncidentKind } from "./incidents";
 import type { Article } from "./load";
+import type { Currency, PriceTerms } from "./pricing";
 import type { Confidence, Scores } from "./schema";
 import type { CategoryId } from "./taxonomy";
 import type { ChangeKind } from "./upcoming";
@@ -37,6 +38,15 @@ export interface AnatomyCancellation {
   plan: Localized<string>;
   ends: CancellationEnds;
   refund: CancellationRefund;
+  note: Localized<string>;
+  sourceUrls: string[];
+}
+
+/** What it costs one person or family. The fields are described in pricing.ts. */
+export interface AnatomyPricing {
+  currency: Currency;
+  free: boolean;
+  plans: (PriceTerms & { name: Localized<string>; inApp?: PriceTerms; people?: number })[];
   note: Localized<string>;
   sourceUrls: string[];
 }
@@ -80,6 +90,7 @@ export interface AnatomyArticle {
   sources: AnatomySource[];
   aiTraining?: AnatomyAiTraining;
   cancellation?: AnatomyCancellation;
+  pricing?: AnatomyPricing;
   incidents?: AnatomyIncident[];
   /** All of the article's entries; those with a past date have taken effect. */
   upcoming?: AnatomyChange[];
@@ -127,6 +138,21 @@ function exportCancellation(article: Article): AnatomyCancellation | undefined {
   };
 }
 
+function exportPricing(article: Article): AnatomyPricing | undefined {
+  const ja = article.ja.frontmatter.pricing;
+  const en = article.en.frontmatter.pricing;
+  if (!ja || !en) {
+    return undefined;
+  }
+  return {
+    currency: ja.currency,
+    free: ja.free,
+    plans: ja.plans.map((plan, i) => ({ ...plan, name: { ja: plan.name, en: en.plans[i].name } })),
+    note: { ja: ja.note, en: en.note },
+    sourceUrls: ja.sourceUrls,
+  };
+}
+
 function exportIncidents(article: Article): AnatomyIncident[] | undefined {
   const ja = article.ja.frontmatter.incidents;
   const en = article.en.frontmatter.incidents;
@@ -164,6 +190,7 @@ function exportArticle(article: Article, baseUrl: string): AnatomyArticle {
   const ja = article.ja.frontmatter;
   const aiTraining = exportAiTraining(article);
   const cancellation = exportCancellation(article);
+  const pricing = exportPricing(article);
   const incidents = exportIncidents(article);
   const upcoming = exportUpcoming(article);
   return {
@@ -197,6 +224,7 @@ function exportArticle(article: Article, baseUrl: string): AnatomyArticle {
     })),
     ...(aiTraining && { aiTraining }),
     ...(cancellation && { cancellation }),
+    ...(pricing && { pricing }),
     ...(incidents && { incidents }),
     ...(upcoming && { upcoming }),
   };

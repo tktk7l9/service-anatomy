@@ -77,7 +77,7 @@ sources:
     accessedAt: "2026-10-19"
   - label: "Notion公式: 料金プラン（プラン構成・AIの提供範囲・カスタムエージェントの従量課金）"
     url: "https://www.notion.com/pricing"
-    accessedAt: "2026-12-22"
+    accessedAt: "2026-12-23"
   - label: "CNBC: Notion rides AI boom to $500 million in annual revenue（2025-09・2021年10月のシリーズCで評価額100億ドル）"
     url: "https://www.cnbc.com/2025/09/18/notion-launches-ai-agent-as-it-crosses-500-million-in-annual-revenue.html"
     accessedAt: "2026-10-19"
@@ -127,6 +127,15 @@ incidents:
     sourceUrls:
       - "https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor"
       - "https://www.bleepingcomputer.com/news/security/notion-says-fireworks-breach-exposed-customer-ai-chat-transcripts/"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Plus", yearly: 120 }
+    - { name: "Business", yearly: 240 }
+  note: "1人分の料金。毎月払いにすると、最大で2割ほど高くなる。AIを制限なく使えるのはBusinessから。"
+  sourceUrls:
+    - "https://www.notion.com/pricing"
 cancellation:
   plan: "有料プラン"
   ends: period-end

@@ -81,6 +81,11 @@ export function HomeView({
             <span aria-hidden="true"> →</span>
           </a>
           <br />
+          <a href={`/${locale}/prices`}>
+            {dict.home.pricesLink}
+            <span aria-hidden="true"> →</span>
+          </a>
+          <br />
           <a href={`/${locale}/cancel`}>
             {dict.home.cancellationLink}
             <span aria-hidden="true"> →</span>

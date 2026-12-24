@@ -49,6 +49,15 @@ techStack:
     confidence: confirmed
     evidence: "同じ記事に、チャットはIRCで動き、1日に数千億件を処理するとある"
     evidenceUrl: "https://blog.twitch.tv/en/2023/09/28/twitch-state-of-engineering-2023"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "サブスク ティア1（1つのチャンネル）", monthly: 700, inApp: { monthly: 900 } }
+  note: "配信者のチャンネルごとの料金で、払うとその配信の広告が消える。Amazonプライムの会員は、毎月1つのチャンネルを追加料金なしで登録できる。"
+  sourceUrls:
+    - "https://bloomeria.jp/blog/what-is-twitch-subscription"
+    - "https://apps.apple.com/JP/app/id460177396"
 sources:
   - label: "Streams Charts: 2026年7〜9月の生配信の市場（英語）"
     url: "https://streamscharts.com/news/q3-2026-global-livestreaming-landscape"

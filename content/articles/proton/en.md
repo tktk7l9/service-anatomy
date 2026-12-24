@@ -73,6 +73,16 @@ techStack:
     name: "Astro (islands)"
     confidence: likely
     evidence: "In our observation (2026-09-28), the HTML of proton.me contained many <astro-island> elements. The response returned no server header and was served from an address in the same AS62371 as the product itself"
+pricing:
+  currency: EUR
+  free: true
+  plans:
+    - { name: "Mail Plus", monthly: 4.99, yearly: 47.88 }
+    - { name: "Unlimited (everything)", monthly: 12.99, yearly: 119.88 }
+    - { name: "Family (everything)", monthly: 29.99, yearly: 299.88, people: 6 }
+  note: "Unlimited bundles mail, VPN, drive and the password manager. Duo, for two people, is €19.99 a month."
+  sourceUrls:
+    - "https://proton.me/support/proton-plans"
 sources:
   - label: "Wikipedia: Proton AG (founding, product launch years, acquisitions, data centers, headcount)"
     url: "https://en.wikipedia.org/wiki/Proton_AG"
@@ -94,7 +104,7 @@ sources:
     accessedAt: "2026-12-21"
   - label: "Proton support: Proton plans and pricing"
     url: "https://proton.me/support/proton-plans"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-23"
   - label: "Proton VPN: Pricing"
     url: "https://protonvpn.com/pricing"
     accessedAt: "2026-09-28"

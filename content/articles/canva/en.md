@@ -115,6 +115,14 @@ incidents:
     sourceUrls:
       - "https://www.cyberdaily.au/security/14317-exclusive-aussie-software-giant-canva-confirms-third-party-data-incident"
       - "https://innovatopia.jp/cyber-security/cyber-security-news/118944/"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "Canva Pro", monthly: 1180 }
+  note: "Paying for a year is 16% cheaper."
+  sourceUrls:
+    - "https://www.canva.com/ja_jp/pricing/"
 cancellation:
   plan: "Pro"
   ends: period-end

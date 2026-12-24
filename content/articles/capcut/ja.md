@@ -6,7 +6,7 @@ lead: "CapCutで作った動画は、TikTokに投稿されるとは限らない�
 category: consumer-app
 tags: [video-editing, mobile-app, ai-tools, bytedance, creator-tools]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.capcut.com/"
 vendor: "ByteDance Ltd."
@@ -42,6 +42,16 @@ techStack:
     name: "Oracle Cloud"
     confidence: likely
     evidence: "合弁会社の公式サイトは、同社のすべてのアプリケーションがOracleの安全な環境内で動くと説明しており、公式発表は保護措置の対象にCapCutを含めている。ただしCapCutを名指ししてOracleのクラウドで動くと書いた一次情報は確認できなかったためlikely扱い"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "Standard", monthly: 1080 }
+    - { name: "Pro", monthly: 2180 }
+  note: "iPhoneのアプリの中での値段（2026年11月5日時点）。公式の料金ページの参考価格は、Proが月19.99ドル。"
+  sourceUrls:
+    - "https://our-time.jp/posts/capcut_pro"
+    - "https://www.capcut.com/help/new-capcut-subscription-pricing"
 sources:
   - label: "ByteDance公式: 会社概要（CapCutを含むプロダクト一覧）"
     url: "https://www.bytedance.com/en/"

@@ -3,6 +3,7 @@ import { aiTrainingParityIssues } from "./ai-training";
 import { cancellationParityIssues } from "./cancellation";
 import { incidentParityIssues } from "./incidents";
 import type { Article } from "./load";
+import { pricingParityIssues } from "./pricing";
 import { upcomingParityIssues } from "./upcoming";
 
 // Detects mismatches between ja/en frontmatter in fields that should be language-neutral.
@@ -75,6 +76,7 @@ export function localeParityIssues(article: Article): string[] {
   issues.push(...expiresParityIssues(ja.expires, en.expires));
   issues.push(...aiTrainingParityIssues(ja.aiTraining, en.aiTraining));
   issues.push(...cancellationParityIssues(ja.cancellation, en.cancellation));
+  issues.push(...pricingParityIssues(ja.pricing, en.pricing));
   issues.push(...incidentParityIssues(ja.incidents, en.incidents));
   issues.push(...upcomingParityIssues(ja.upcoming, en.upcoming));
   if (ja.affiliate?.url !== en.affiliate?.url) {

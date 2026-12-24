@@ -114,6 +114,15 @@ aiTraining:
   note: "アカウント設定のPreferencesにある「AI data retention」でオフにできる。すでに集められた学習用のデータは消せない。"
   sourceUrls:
     - "https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Pro", monthly: 20 }
+    - { name: "Max", monthly: 200 }
+  note: "Maxは1年分をまとめて払うと月あたり167ドル。"
+  sourceUrls:
+    - "https://www.businessinsider.jp/article/2612-how-much-did-major-generative-ai-service-fees/"
 cancellation:
   plan: "Pro"
   ends: period-end

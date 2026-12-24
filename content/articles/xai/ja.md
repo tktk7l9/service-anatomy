@@ -6,7 +6,7 @@ lead: "Grokを作ってきたxAIは、2025年3月に同じ創業者のXを取り
 category: ai-tool
 tags: [ai-assistant, llm, api, data-center, coding-agent]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://x.ai"
 vendor: "Space Exploration Technologies Corp. (SpaceXSI, formerly SpaceXAI / xAI)"
@@ -66,6 +66,18 @@ techStack:
     name: "Cloudflare"
     confidence: likely
     evidence: "当サイトの実観測（2026-10-01）。x.ai・grok.com・docs.x.ai・api.x.aiの応答ヘッダーがいずれもserver: cloudflare。x.aiはブラウザ以外からの取得に403（チャレンジ）を返す。公式の明言は見当たらない"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Plus", monthly: 8 }
+    - { name: "Premium", monthly: 30 }
+    - { name: "Super", monthly: 100 }
+    - { name: "Ultra", monthly: 200 }
+  note: "X、Grok、Cursorの有料プランは、1つの契約「The X Subscription」にまとまっている。Premiumは、旧SuperGrokとCursor Pro、X Premium+の特典を合わせたもの。"
+  sourceUrls:
+    - "https://grok.com/pricing"
+    - "https://forest.watch.impress.co.jp/docs/news/2147453.html"
 sources:
   - label: "Grok公式: Pricing（X Subscriptionのプランと価格。フッターの社名はSpaceX Super Intelligence LLC）"
     url: "https://grok.com/pricing"

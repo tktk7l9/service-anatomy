@@ -158,6 +158,17 @@ aiTraining:
   note: "Turn off \"Improve the model for everyone\" under Data controls and later conversations are not used. What you send with the rating buttons still may be."
   sourceUrls:
     - "https://isittrainingonme.com/app/openai/"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Go", monthly: 8 }
+    - { name: "Plus", monthly: 20 }
+    - { name: "Pro (lowest tier)", monthly: 100 }
+  note: "Pro also comes in $200 and $500 tiers. Free and Go show ads."
+  sourceUrls:
+    - "https://help.openai.com/articles/9793128-about-chatgpt-pro-tiers"
+    - "https://geotoolbox.ai/blog/chatgpt-pricing"
 cancellation:
   plan: "Plus and other paid plans"
   ends: period-end

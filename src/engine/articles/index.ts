@@ -3,6 +3,7 @@ import { groupByCancellation, type CancellationGroup } from "./cancellation";
 import { listIncidents, type ArticleIncident } from "./incidents";
 import { loadArticles, type Article, type ArticleFile } from "./load";
 import { loadOgCards, type OgCard } from "./og-cards";
+import { groupByPricing, listAppMarkups, type AppMarkup, type PricingGroup } from "./pricing";
 import {
   collectCategories,
   collectTags,
@@ -53,6 +54,15 @@ export function aiTrainingGroups(): AiTrainingGroup[] {
 
 export function cancellationGroups(): CancellationGroup[] {
   return groupByCancellation(ALL_ARTICLES);
+}
+
+export function pricingGroups(): PricingGroup[] {
+  return groupByPricing(ALL_ARTICLES);
+}
+
+/** The plans that cost more when bought inside the phone app, largest yearly difference first. */
+export function appMarkups(): AppMarkup[] {
+  return listAppMarkups(ALL_ARTICLES);
 }
 
 /** Every leak or break-in stated in the articles, newest first. */

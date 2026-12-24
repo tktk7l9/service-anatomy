@@ -44,6 +44,14 @@ techStack:
     confidence: likely
     evidence: "Described as running on Cocoon, a network that computes without exposing the content"
     evidenceUrl: "https://www.adgully.com/post/24714/pavel-durov-unveils-telegram-news-feed-for-premium-users-at-blockchain-life-2026"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "Telegram Premium", monthly: 650 }
+  note: "This is the price inside the iPhone app."
+  sourceUrls:
+    - "https://apps.apple.com/JP/app/id686449807"
 sources:
   - label: "Telegram: FAQ"
     url: "https://telegram.org/faq"

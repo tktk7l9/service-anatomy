@@ -174,6 +174,16 @@ incidents:
     sourceUrls:
       - "https://1password.com/blog/update-on-nov-2026-security-incident"
       - "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+pricing:
+  currency: USD
+  free: false
+  plans:
+    - { name: "Individual", yearly: 47.88 }
+    - { name: "Families", yearly: 71.88, people: 5 }
+  note: "Both rose by $1 a month in March 2026. New customers pay the equivalent of $2.99 and $4.49 a month for the first year."
+  sourceUrls:
+    - "https://1password.com/pricing/password-manager"
+    - "https://www.macrumors.com/2026/02/24/1password-march-price-increase/"
 cancellation:
   plan: "Individual and family plans"
   ends: period-end

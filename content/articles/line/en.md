@@ -153,6 +153,15 @@ incidents:
     summary: "One of the LINE games sent user identifiers and other data to an outside company for about four years without approval or notice. About 8.03 million records were involved, and the communications ministry issued administrative guidance."
     sourceUrls:
       - "https://www.soumu.go.jp/menu_news/s-news/01kiban18_01000286.html"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "LYP Premium Standard", monthly: 508, inApp: { monthly: 650 } }
+    - { name: "LYP Premium with Netflix", monthly: 890 }
+  note: "Chats and calls on LINE are free. There is also Light at ¥290 a month, without editing or scheduling messages."
+  sourceUrls:
+    - "https://k-tai.watch.impress.co.jp/docs/news/2163507.html"
 cancellation:
   plan: "LYP Premium"
   ends: varies

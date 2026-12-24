@@ -44,6 +44,14 @@ techStack:
     confidence: confirmed
     evidence: "Our own HTTP header observation (server: cloudflare, cf-cache-status, cf-ray; observed 2026-07-21 and unchanged on re-observation 2026-09-28)"
     evidenceUrl: "https://signal.org/"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Paid backups", monthly: 1.99 }
+  note: "Messages and calls are free. You pay only to back up photos and videos, up to 100 GB."
+  sourceUrls:
+    - "https://techcrunch.com/2025/09/08/signal-introduces-free-and-paid-backup-plans-for-your-chats"
 sources:
   - label: "Signal official blog: Signal is expensive (cost breakdown, ~$50M/year, 2023-11-16)"
     url: "https://signal.org/blog/signal-is-expensive/"

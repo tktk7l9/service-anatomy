@@ -65,6 +65,15 @@ techStack:
     name: "Azure Storage (vault.bitwarden.com / vault.bitwarden.eu)"
     confidence: likely
     evidence: "当サイトの実観測（2026-10-10）で、vault.bitwarden.com と vault.bitwarden.eu は x-ms-request-id と x-ms-version: 2018-03-28 のヘッダーと 0x8DF... 形式のETagを返し、Azure Storageから静的に配信されているとみられる。api.bitwarden.com は x-rate-limit-limit: 1m などのレート制限のヘッダーを返した"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Premium", yearly: 19.8 }
+    - { name: "Families", yearly: 47.88, people: 6 }
+  note: "無料でも、パスワードの数と端末の数に制限がない。"
+  sourceUrls:
+    - "https://bitwarden.com/pricing/"
 sources:
   - label: "Bitwarden: About（会社概要・経営陣・利用者数）"
     url: "https://bitwarden.com/about/"

@@ -39,6 +39,15 @@ techStack:
     confidence: confirmed
     evidence: "Suno's official blog states a partnership with content-identification technology provider Audible Magic was announced October 18, 2024"
     evidenceUrl: "https://suno.com/blog"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Pro", yearly: 96 }
+    - { name: "Premier", yearly: 288 }
+  note: "Only the paid plans let you use your songs commercially."
+  sourceUrls:
+    - "https://suno.com/pricing"
 sources:
   - label: "Suno official: Pricing (Free/Pro/Premier fee structure)"
     url: "https://suno.com/pricing"

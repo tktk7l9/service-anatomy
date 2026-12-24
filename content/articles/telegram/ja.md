@@ -44,6 +44,14 @@ techStack:
     confidence: likely
     evidence: "Cocoonという、外から中身を見られない形で計算する仕組みの上で動くと紹介されている"
     evidenceUrl: "https://www.adgully.com/post/24714/pavel-durov-unveils-telegram-news-feed-for-premium-users-at-blockchain-life-2026"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "Telegram Premium", monthly: 650 }
+  note: "iPhoneのアプリの中での値段。"
+  sourceUrls:
+    - "https://apps.apple.com/JP/app/id686449807"
 sources:
   - label: "Telegram公式: よくある質問（英語）"
     url: "https://telegram.org/faq"

@@ -77,7 +77,7 @@ sources:
     accessedAt: "2026-10-19"
   - label: "Notion official: Pricing (plan lineup, AI availability, Custom Agents usage pricing)"
     url: "https://www.notion.com/pricing"
-    accessedAt: "2026-12-22"
+    accessedAt: "2026-12-23"
   - label: "CNBC: Notion rides AI boom to $500 million in annual revenue (2025-09 — the October 2021 Series C at a $10B valuation)"
     url: "https://www.cnbc.com/2025/09/18/notion-launches-ai-agent-as-it-crosses-500-million-in-annual-revenue.html"
     accessedAt: "2026-10-19"
@@ -127,6 +127,15 @@ incidents:
     sourceUrls:
       - "https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor"
       - "https://www.bleepingcomputer.com/news/security/notion-says-fireworks-breach-exposed-customer-ai-chat-transcripts/"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Plus", yearly: 120 }
+    - { name: "Business", yearly: 240 }
+  note: "Per person. Paying by the month costs up to about 20% more. Full use of the AI starts with Business."
+  sourceUrls:
+    - "https://www.notion.com/pricing"
 cancellation:
   plan: "Paid plans"
   ends: period-end

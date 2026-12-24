@@ -237,6 +237,16 @@ upcoming:
     summary: "Per million tokens, MAI Code 2 goes from $0.50 in and $2.50 out to $1.00 and $5.00. MAI Code 2 Flash doubles as well."
     sourceUrls:
       - "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Pro", monthly: 10 }
+    - { name: "Pro+", monthly: 39 }
+    - { name: "Max", monthly: 100 }
+  note: "Once you use up the allowance, you set a budget for more, move up a plan or wait for the next month. Students pay nothing."
+  sourceUrls:
+    - "https://docs.github.com/en/copilot/get-started/plans"
 cancellation:
   plan: "Paid plans for individuals"
   ends: period-end

@@ -6,7 +6,7 @@ lead: "A launcher is a tool you call up and dismiss within seconds, so being lig
 category: dev-tool
 tags: [ai, ai-agent, developer-tools, productivity, subscription]
 publishedAt: "2026-12-22"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 expires:
   - date: "2027-03-31"
@@ -52,6 +52,16 @@ techStack:
     confidence: confirmed
     evidence: "The official technical post says the data layer shared with the iOS app, the sync schema shared with the server, and the file indexer are written in Rust"
     evidenceUrl: "https://www.raycast.com/blog/a-technical-deep-dive-into-the-new-raycast.md"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Pro", monthly: 10, yearly: 96 }
+    - { name: "Pro+", monthly: 20 }
+    - { name: "Max", monthly: 50 }
+  note: "Clipboard history, snippets and window management stay free. You pay for the AI and for syncing."
+  sourceUrls:
+    - "https://manual.raycast.com/billing.md"
 sources:
   - label: "Raycast: A Technical Deep Dive Into the New Raycast (2026-05-14)"
     url: "https://www.raycast.com/blog/a-technical-deep-dive-into-the-new-raycast.md"

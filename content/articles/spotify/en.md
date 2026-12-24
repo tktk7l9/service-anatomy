@@ -83,6 +83,16 @@ sources:
   - label: "Spotify Support: how to cancel Premium plans"
     url: "https://support.spotify.com/au/article/cancel-premium/"
     accessedAt: "2026-12-23"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "Standard (individual)", monthly: 1080 }
+    - { name: "Duo", monthly: 1480, people: 2 }
+    - { name: "Family", monthly: 1880, people: 6 }
+  note: "Students pay ¥580 a month. In August 2025 the individual plan rose by ¥100 and Family by ¥300."
+  sourceUrls:
+    - "https://neage-nenpyo.com/spotify/"
 cancellation:
   plan: "Premium"
   ends: period-end

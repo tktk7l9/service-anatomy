@@ -6,7 +6,7 @@ lead: "Your children's photos, shared only with invited family, free and unlimit
 category: consumer-app
 tags: [family, photo-sharing, rails, aws, subscription]
 publishedAt: "2026-07-16"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://mitene.us/"
 vendor: "MIXI, Inc."
@@ -63,6 +63,16 @@ techStack:
     name: "FFmpeg / TensorFlow etc."
     confidence: likely
     evidence: "Engineering job postings list image/video processing (FFmpeg, etc.) and an ML platform among technologies used (as of viewing)"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "Premium One", monthly: 300 }
+    - { name: "Premium Family", monthly: 540, yearly: 5400, inApp: { monthly: 590, yearly: 5900 } }
+    - { name: "Premium Family Pro", monthly: 990, yearly: 9900, inApp: { monthly: 1090, yearly: 10900 } }
+  note: "Premium One can be bought only inside the app. For Family and Family Pro, one member of the family signs up."
+  sourceUrls:
+    - "https://help.family-album.com/hc/ja/articles/360038264494"
 sources:
   - label: "MIXI news release: 30 million users worldwide (2026-05-07)"
     url: "https://mixi.co.jp/news/2026/0507/51754/"

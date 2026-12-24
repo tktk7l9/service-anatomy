@@ -159,6 +159,14 @@ aiTraining:
   note: "「Data Training」の設定でオフにできる。複数人の契約で変えられるのは管理者だけ。文章の統計のような内容以外のデータは、オフでも使われることがある。"
   sourceUrls:
     - "https://support.grammarly.com/hc/en-us/articles/25555503115277-Product-Improvement-and-Training-Control"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Pro", monthly: 30, yearly: 144 }
+  note: "毎月払いと1年払いの差が大きい。3か月分をまとめて払うと60ドル。"
+  sourceUrls:
+    - "https://www.grammarly.com/plans"
 cancellation:
   plan: "有料プラン"
   ends: period-end

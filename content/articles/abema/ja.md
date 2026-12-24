@@ -90,6 +90,15 @@ sources:
   - label: "atmarkIT: ワールドカップ2022を支えたABEMAのシステム（2023年6月）"
     url: "https://atmarkit.itmedia.co.jp/ait/articles/2306/02/news004.html"
     accessedAt: "2026-12-23"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "広告つきABEMAプレミアム", monthly: 680 }
+    - { name: "ABEMAプレミアム", monthly: 1180 }
+  note: "2026年4月1日にどちらも100円上がった。無料体験はない。格闘技など1本ずつ買う催しは、どちらにも入らない。"
+  sourceUrls:
+    - "https://www.showcase-tv.com/entertainment/vod-abema-premium/"
 cancellation:
   plan: "ABEMAプレミアム（2つのプラン）"
   ends: period-end

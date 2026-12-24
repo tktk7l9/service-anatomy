@@ -1496,6 +1496,84 @@ main:focus {
   overflow-wrap: anywhere;
 }
 
+/* What a service costs (/[locale]/prices and the price box) */
+.price-free {
+  margin: 0;
+}
+
+.price-free-yes {
+  color: var(--fact);
+}
+
+.price-free-no {
+  border-style: dashed;
+  color: var(--ink-soft);
+}
+
+.price-table {
+  width: 100%;
+  margin: 0.6rem 0 0;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.price-table th,
+.price-table td {
+  padding: 0.5rem 0.8rem 0.5rem 0;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+
+.price-table tr > :last-child {
+  padding-right: 0;
+}
+
+.price-table thead th {
+  border-bottom: 2px solid var(--rule-strong);
+  color: var(--ink-soft);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.price-table tbody th {
+  font-weight: 600;
+}
+
+.price-table td {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.price-table td small {
+  white-space: normal;
+}
+
+.price-table small {
+  display: block;
+  color: var(--ink-soft);
+  font-size: 0.76rem;
+  font-weight: 400;
+}
+
+.price-none {
+  color: var(--ink-faint);
+}
+
+/* Four columns on /[locale]/prices: keep the amounts on one line on the narrowest phones */
+@media (max-width: 24rem) {
+  .price-table {
+    font-size: 0.8rem;
+  }
+
+  .price-table th,
+  .price-table td {
+    padding-right: 0.45rem;
+    overflow-wrap: anywhere;
+  }
+}
+
 .training-sides {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
