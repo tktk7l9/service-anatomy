@@ -169,6 +169,12 @@ describe("components smoke", () => {
     expect(screen.getByText("Next.js")).toHaveAttribute("href", "/ja/tech/next-js");
     expect(screen.getByText("CloudFront")).toHaveAttribute("href", "/ja/tech/cloudfront");
     expect(screen.getByText(/App Router/)).toBeInTheDocument();
+    // The styles lay the rows out as blocks on a phone, so the roles are written out.
+    const table = screen.getByRole("table");
+    expect(table).toHaveAttribute("role", "table");
+    for (const cell of table.querySelectorAll("tr, th, td")) {
+      expect(cell).toHaveAttribute("role");
+    }
   });
 
   it("SourcesList shows the host name and access date", () => {

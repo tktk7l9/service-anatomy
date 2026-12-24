@@ -26,6 +26,12 @@
     "fetchedAt": "2026-12-23",
     "siteName": "Airbnb"
   },
+  "amazon": {
+    "url": "https://www.amazon.co.jp/",
+    "title": "Amazon",
+    "fetchedAt": "2026-12-24",
+    "siteName": "Amazon"
+  },
   "auth0": {
     "url": "https://auth0.com/",
     "title": "Secure AI Agent & User Authentication | Auth0",
