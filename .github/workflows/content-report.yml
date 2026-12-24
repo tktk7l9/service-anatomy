@@ -1,0 +1,67 @@
+name: Content report
+
+# Once a month, checks what goes stale without a commit: external links that died, articles and comparisons
+# not verified for 90 days, time-limited claims past their date and announced changes that have taken effect.
+# Whatever needs work is written to one Issue; a month with nothing to do stays quiet.
+on:
+  schedule:
+    # 20:00 UTC on the 1st of every month = 05:00 JST on the 2nd
+    - cron: "0 20 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci
+      - name: Check links and freshness
+        id: check
+        run: |
+          npm run --silent check-links > links.txt
+          npm run --silent freshness > freshness.txt
+          {
+            echo "# Content report ($(date -u +%F))"
+            echo
+            echo "## Links"
+            echo
+            grep '^Summary' links.txt
+            echo
+            echo '```'
+            # Dead links and other errors come first; the rest (rate limits, bot protection, skipped hosts) needs no action.
+            sed -e '/^⚠ \(Rate limited\|Blocked\|Skipped\)/,$d' -e '/^Checking\|^Skipping\|^Summary/d' links.txt
+            echo '```'
+            echo
+            echo "## Freshness"
+            echo
+            echo '```'
+            grep '^⚠' freshness.txt || echo "Nothing is overdue."
+            echo '```'
+          } > report.md
+          # An Issue body holds 65,536 characters. The full output stays in the run summary.
+          head -c 60000 report.md | iconv -c -f utf-8 -t utf-8 > issue.md
+          { cat report.md; echo; echo '<details><summary>Full link check</summary>'; echo; echo '```'; cat links.txt; echo '```'; echo '</details>'; } >> "$GITHUB_STEP_SUMMARY"
+          if grep -q '^⚠ Dead' links.txt || grep -q '^⚠' freshness.txt; then
+            echo "found=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Create or update the Issue
+        if: steps.check.outputs.found == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TITLE="Content report: links and dates to check"
+          EXISTING=$(gh issue list --search "in:title \"$TITLE\"" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --body-file issue.md
+          else
+            gh issue create --title "$TITLE" --body-file issue.md
+          fi
