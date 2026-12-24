@@ -6,7 +6,7 @@ lead: "Most AI notetakers join your meeting as one more participant. Granola dro
 category: productivity
 tags: [ai, note-taking, productivity, subscription, privacy, mcp, aws]
 publishedAt: "2026-12-22"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 expires:
   - date: "2027-03-31"
@@ -52,6 +52,14 @@ techStack:
     confidence: likely
     evidence: "A past posting on an investor's job board (now closed) describes work on the Electron app for Windows and macOS and names React, Node.js and TypeScript. We have not verified what the current version uses"
     evidenceUrl: "https://jobs.firstminute.capital/companies/granola/jobs/49915456-electron-engineer-windows"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Business", monthly: 14 }
+  note: "Per person. On the free plan you cannot open notes older than 30 days."
+  sourceUrls:
+    - "https://www.granola.ai/pricing"
 sources:
   - label: "Granola: Pricing"
     url: "https://www.granola.ai/pricing"

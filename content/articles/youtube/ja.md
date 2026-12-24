@@ -123,6 +123,16 @@ upcoming:
     summary: "ソフトバンクの携帯電話の利用者が受けられるYouTube Premiumの割引が、最大25%から10%になる。"
     sourceUrls:
       - "https://www.softbank.jp/mobile/info/personal/news/price_plan/20261111a/"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "Premium Lite", monthly: 780 }
+    - { name: "Premium（1人）", monthly: 1280, yearly: 12800, inApp: { monthly: 1680 } }
+    - { name: "ファミリー", monthly: 2280, people: 6 }
+  note: "学生はPremiumが月780円。Premium Liteでは、ショートなどに広告が残る。"
+  sourceUrls:
+    - "https://www.pricey.jp/web/articles/4636"
 cancellation:
   plan: "YouTube Premium"
   ends: period-end

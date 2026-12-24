@@ -5,6 +5,7 @@ import { ComparisonAffiliates } from "@/components/comparison-affiliates";
 import { ComparisonScorecard } from "@/components/comparison-scorecard";
 import { ComparisonTechStack } from "@/components/comparison-techstack";
 import { JsonLd } from "@/components/json-ld";
+import { PricingBox } from "@/components/pricing";
 import { SourcesList } from "@/components/sources-list";
 import { affiliateSlots } from "@/engine/articles/disclosure";
 import type { ComparisonItem, ResolvedComparison } from "@/engine/comparisons";
@@ -47,6 +48,8 @@ export function ComparisonView({
   const serviceB = articleB[locale].frontmatter.service;
   const trainingA = articleA[locale].frontmatter.aiTraining;
   const trainingB = articleB[locale].frontmatter.aiTraining;
+  const pricingA = articleA[locale].frontmatter.pricing;
+  const pricingB = articleB[locale].frontmatter.pricing;
   const cancellationA = articleA[locale].frontmatter.cancellation;
   const cancellationB = articleB[locale].frontmatter.cancellation;
   const diff = techOverlap(articleA[locale].frontmatter.techStack, articleB[locale].frontmatter.techStack);
@@ -110,6 +113,17 @@ export function ComparisonView({
       <ComparisonTechStack diff={diff} serviceA={serviceA} serviceB={serviceB} locale={locale} dict={dict} />
 
       <div className="prose" dangerouslySetInnerHTML={{ __html: html }} />
+
+      {pricingA && pricingB && (
+        <PricingBox
+          sides={[
+            { service: serviceA, pricing: pricingA },
+            { service: serviceB, pricing: pricingB },
+          ]}
+          locale={locale}
+          dict={dict}
+        />
+      )}
 
       {cancellationA && cancellationB && (
         <CancellationBox

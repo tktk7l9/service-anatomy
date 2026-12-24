@@ -52,6 +52,15 @@ techStack:
     confidence: likely
     evidence: "A technical article (2020-05-14) says AWS took on much of the traffic that Zoom's own data centres could not"
     evidenceUrl: "https://highscalability.com/a-short-on-how-zoom-works/"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "Pro", yearly: 21672 }
+  note: "On the free plan a meeting ends after 40 minutes. Pro billed monthly was shown in dollars, at $15.99."
+  sourceUrls:
+    - "https://atsoho.com/apps/p/zoom-workplace"
+    - "https://www.zoom.com/ja/products/collaboration-tools/zoom-workplace-pro/"
 sources:
   - label: "Wikipedia: Zoom Communications (history, renaming, the 2020 security issues)"
     url: "https://en.wikipedia.org/wiki/Zoom_Communications"

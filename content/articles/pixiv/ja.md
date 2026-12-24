@@ -57,6 +57,15 @@ techStack:
     confidence: confirmed
     evidence: "ピクシブ百科事典の構成として、登壇資料に書かれている"
     evidenceUrl: "https://speakerdeck.com/ahuglajbclajep/the-modern-tech-stack-powering-pixiv-encyclopedia-in-its-16th-year"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "pixivプレミアム", monthly: 590, yearly: 5880, inApp: { monthly: 600 } }
+  note: "1年分は、電子マネーやコンビニで先に払う12か月のチケットの値段。人気順の検索は、このプランだけで使える。"
+  sourceUrls:
+    - "https://www.pixiv.help/hc/ja/articles/235583728"
+    - "https://apps.apple.com/JP/app/id337248563"
 sources:
   - label: "ピクシブ公式: pixivの19周年（登録者1億2,800万人、2026-09-10）"
     url: "https://www.newswire.com/news/pixiv-celebrates-its-19th-anniversary-over-128-million-registered-22858525"

@@ -135,6 +135,16 @@ upcoming:
     advice: "If you want to keep your chat history, ask Dropbox support for it before February 12. Files stored in Dropbox are not affected."
     sourceUrls:
       - "https://help.dropbox.com/installs/dash-deprecation"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "Plus", yearly: 14400, inApp: { monthly: 1600, yearly: 15400 } }
+    - { name: "Professional", yearly: 24000 }
+  note: "The free plan has 2 GB and up to three devices. Inside the app you can also choose Simple, 500 GB at ¥900 a month."
+  sourceUrls:
+    - "https://www.luft.co.jp/media/dropbox-pricing-plans/"
+    - "https://apps.apple.com/JP/app/id327630330"
 cancellation:
   plan: "Paid plans for individuals"
   ends: period-end

@@ -44,6 +44,14 @@ techStack:
     confidence: confirmed
     evidence: "当サイトのHTTPヘッダー実観測（server: cloudflare・cf-cache-status・cf-ray、2026-07-21に観測し2026-09-28に再観測して変化なし）"
     evidenceUrl: "https://signal.org/"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "有料のバックアップ", monthly: 1.99 }
+  note: "メッセージと通話は無料。お金がかかるのは、100GBまでの写真や動画を残すバックアップだけ。"
+  sourceUrls:
+    - "https://techcrunch.com/2025/09/08/signal-introduces-free-and-paid-backup-plans-for-your-chats"
 sources:
   - label: "Signal公式ブログ: Signal is expensive（運営コスト内訳・年約5,000万ドル・2023-11-16）"
     url: "https://signal.org/blog/signal-is-expensive/"

@@ -102,6 +102,16 @@ aiTraining:
   sourceUrls:
     - "https://docs.midjourney.com/hc/en-us/articles/42829949256205-AB2013-Documentation"
     - "https://isittrainingonme.com/app/midjourney/"
+pricing:
+  currency: USD
+  free: false
+  plans:
+    - { name: "Basic", monthly: 10, yearly: 96 }
+    - { name: "Standard", monthly: 30, yearly: 288 }
+    - { name: "Pro", monthly: 60, yearly: 576 }
+  note: "その上に月120ドルのMegaがある。1年払いは、毎月払いの20%引きの額。"
+  sourceUrls:
+    - "https://lumeta.ai/news/midjourney-v9-text-thinking-4k-upscale"
 cancellation:
   plan: "有料プラン"
   ends: period-end

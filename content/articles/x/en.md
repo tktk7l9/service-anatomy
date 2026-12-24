@@ -43,6 +43,18 @@ techStack:
     name: "Cloudflare + Envoy"
     confidence: likely
     evidence: "Our HTTP header observation (server: cloudflare envoy, 2026-10-02); no official documentation found"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Plus", monthly: 8 }
+    - { name: "Premium", monthly: 30 }
+    - { name: "Super", monthly: 100 }
+    - { name: "Ultra", monthly: 200 }
+  note: "The paid plans of X, Grok and Cursor are one contract, The X Subscription. Premium Basic, which was $4 a month, is no longer sold to new subscribers."
+  sourceUrls:
+    - "https://grok.com/pricing"
+    - "https://forest.watch.impress.co.jp/docs/news/2147453.html"
 sources:
   - label: "SEC: SpaceX Form S-1 (filed 2026-05-20; acquisition of xAI and X, MAU, paid subscribers, revenue breakdown, X's borrowings)"
     url: "https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm"

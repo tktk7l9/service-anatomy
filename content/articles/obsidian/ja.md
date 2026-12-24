@@ -44,6 +44,15 @@ techStack:
     confidence: confirmed
     evidence: "当サイトによるHTTPヘッダー観測（cf-ray と x-served-by: cache-nrt…/via: varnish が併存、2026-07-16。2026-09-28の再観測でも同じ）"
     evidenceUrl: "https://obsidian.md/"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Sync（端末の間の同期）", yearly: 48 }
+    - { name: "Publish（1つのサイト）", yearly: 96 }
+  note: "アプリそのものは、仕事で使っても無料。お金がかかるのは、同期と公開だけ。"
+  sourceUrls:
+    - "https://obsidian.md/pricing"
 sources:
   - label: "Obsidian 公式サイト"
     url: "https://obsidian.md/"

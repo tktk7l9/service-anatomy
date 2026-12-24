@@ -73,6 +73,16 @@ techStack:
     name: "Astro (islands)"
     confidence: likely
     evidence: "当サイトの観測（2026-09-28）で、proton.me のHTMLに <astro-island> 要素が多数含まれていた。レスポンスはserverヘッダーを返さず、配信元は製品本体と同じAS62371のアドレスだった"
+pricing:
+  currency: EUR
+  free: true
+  plans:
+    - { name: "Mail Plus", monthly: 4.99, yearly: 47.88 }
+    - { name: "Unlimited（全部入り）", monthly: 12.99, yearly: 119.88 }
+    - { name: "Family（全部入り）", monthly: 29.99, yearly: 299.88, people: 6 }
+  note: "Unlimitedは、メール、VPN、ドライブ、パスワード管理をまとめたもの。2人用のDuoは月19.99ユーロ。"
+  sourceUrls:
+    - "https://proton.me/support/proton-plans"
 sources:
   - label: "Wikipedia: Proton AG（創業・製品の公開年・買収・データセンター・従業員数）"
     url: "https://en.wikipedia.org/wiki/Proton_AG"
@@ -94,7 +104,7 @@ sources:
     accessedAt: "2026-12-21"
   - label: "Proton公式サポート: Protonのプランと料金"
     url: "https://proton.me/support/proton-plans"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-23"
   - label: "Proton VPN公式: 料金ページ"
     url: "https://protonvpn.com/pricing"
     accessedAt: "2026-09-28"

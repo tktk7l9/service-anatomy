@@ -133,6 +133,14 @@ incidents:
     sourceUrls:
       - "https://scan.netsecurity.ne.jp/article/2026/12/15/57048.html"
       - "https://scan.netsecurity.ne.jp/article/2026/12/22/57122.html"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "Tabelog Premium", monthly: 400 }
+  note: "This is the price inside the app. Finding and booking restaurants is free."
+  sourceUrls:
+    - "https://apps.apple.com/jp/app/%E9%A3%9F%E3%81%B9%E3%83%AD%E3%82%B0-%E3%81%8A%E3%81%84%E3%81%97%E3%81%84%E3%81%8A%E5%BA%97-%E3%81%8C%E8%A6%8B%E3%81%A4%E3%81%8B%E3%82%8B%E3%82%B0%E3%83%AB%E3%83%A1%E3%82%A2%E3%83%97%E3%83%AA/id763377066?l=en"
 cancellation:
   plan: "Tabelog Premium (paid by card)"
   ends: period-end

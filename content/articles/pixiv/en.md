@@ -57,6 +57,15 @@ techStack:
     confidence: confirmed
     evidence: "The talk gives this as the stack of the pixiv Encyclopedia"
     evidenceUrl: "https://speakerdeck.com/ahuglajbclajep/the-modern-tech-stack-powering-pixiv-encyclopedia-in-its-16th-year"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "pixiv Premium", monthly: 590, yearly: 5880, inApp: { monthly: 600 } }
+  note: "The yearly price is a 12-month ticket paid in advance with e-money or at a convenience store. Sorting by popularity works only with this plan."
+  sourceUrls:
+    - "https://www.pixiv.help/hc/ja/articles/235583728"
+    - "https://apps.apple.com/JP/app/id337248563"
 sources:
   - label: "pixiv: 19th anniversary (128 million registered users, 2026-09-10)"
     url: "https://www.newswire.com/news/pixiv-celebrates-its-19th-anniversary-over-128-million-registered-22858525"

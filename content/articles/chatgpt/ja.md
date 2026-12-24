@@ -158,6 +158,17 @@ aiTraining:
   note: "設定の「データ コントロール」にある「すべての人のためにモデルを改善する」をオフにすると、その後の会話は使われない。評価ボタンで送った内容は使われることがある。"
   sourceUrls:
     - "https://isittrainingonme.com/app/openai/"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Go", monthly: 8 }
+    - { name: "Plus", monthly: 20 }
+    - { name: "Pro（いちばん下の段）", monthly: 100 }
+  note: "Proには月200ドルと500ドルの段もある。無料とGoには広告が出る。"
+  sourceUrls:
+    - "https://help.openai.com/articles/9793128-about-chatgpt-pro-tiers"
+    - "https://geotoolbox.ai/blog/chatgpt-pricing"
 cancellation:
   plan: "Plusなどの有料プラン"
   ends: period-end

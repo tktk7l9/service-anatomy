@@ -65,6 +65,15 @@ techStack:
     name: "Azure Storage (vault.bitwarden.com / vault.bitwarden.eu)"
     confidence: likely
     evidence: "This site's own observation (2026-10-10) found vault.bitwarden.com and vault.bitwarden.eu returning x-ms-request-id and x-ms-version: 2018-03-28 headers and ETags in the 0x8DF... format, suggesting static delivery from Azure Storage. api.bitwarden.com returned rate-limit headers such as x-rate-limit-limit: 1m"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Premium", yearly: 19.8 }
+    - { name: "Families", yearly: 47.88, people: 6 }
+  note: "The free plan has no limit on passwords or devices."
+  sourceUrls:
+    - "https://bitwarden.com/pricing/"
 sources:
   - label: "Bitwarden: About (company profile, leadership, user counts)"
     url: "https://bitwarden.com/about/"

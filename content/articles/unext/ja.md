@@ -106,6 +106,14 @@ sources:
   - label: "Japan Dev: U-NEXTの技術スタック（会社の確認を経ていない第三者の整理）"
     url: "https://japan-dev.com/companies/unext"
     accessedAt: "2026-12-23"
+pricing:
+  currency: JPY
+  free: false
+  plans:
+    - { name: "月額プラン", monthly: 2189, inApp: { monthly: 2400 }, people: 4 }
+  note: "毎月1,200円分のポイントが付き、新しい映画や本に使える。使い切る人にとっては、見放題の分は989円になる。"
+  sourceUrls:
+    - "https://help.unext.jp/guide/detail/types-of-service-plan"
 cancellation:
   plan: "月額プラン（ウェブで申し込んだ人）"
   ends: at-once

@@ -150,6 +150,17 @@ upcoming:
     advice: "APIを使っているなら、1月からの請求が2倍になる前提で上限の額を見直す。"
     sourceUrls:
       - "https://thenextweb.com/news/gemini-api-prices-double-carbon-argon-flash"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "Plus", monthly: 725 }
+    - { name: "Pro", monthly: 2900 }
+    - { name: "Ultra（下の段）", monthly: 14500 }
+  note: "Ultraには月3万2,000円の段もある。GmailやGoogle フォトの容量も一緒に増える。"
+  sourceUrls:
+    - "https://www.businessinsider.jp/article/2612-how-much-did-major-generative-ai-service-fees/"
+    - "https://one.google.com/about/google-ai-plans/"
 cancellation:
   plan: "Google One（Google AIのプランを含む）"
   ends: period-end

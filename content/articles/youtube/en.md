@@ -123,6 +123,16 @@ upcoming:
     summary: "The discount on YouTube Premium for SoftBank mobile customers in Japan goes from up to 25% to 10%."
     sourceUrls:
       - "https://www.softbank.jp/mobile/info/personal/news/price_plan/20261111a/"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "Premium Lite", monthly: 780 }
+    - { name: "Premium (individual)", monthly: 1280, yearly: 12800, inApp: { monthly: 1680 } }
+    - { name: "Family", monthly: 2280, people: 6 }
+  note: "Students pay ¥780 a month for Premium. With Premium Lite, ads stay on Shorts and some other videos."
+  sourceUrls:
+    - "https://www.pricey.jp/web/articles/4636"
 cancellation:
   plan: "YouTube Premium"
   ends: period-end

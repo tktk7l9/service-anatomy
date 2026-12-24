@@ -6,7 +6,7 @@ lead: "A video made in CapCut doesn't necessarily end up on TikTok. The same vid
 category: consumer-app
 tags: [video-editing, mobile-app, ai-tools, bytedance, creator-tools]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.capcut.com/"
 vendor: "ByteDance Ltd."
@@ -42,6 +42,16 @@ techStack:
     name: "Oracle Cloud"
     confidence: likely
     evidence: "The joint venture's official site says all of its applications operate within Oracle's secure environment, and the official announcement includes CapCut among the apps its safeguards cover. We found no primary source naming CapCut specifically as running in Oracle's cloud, hence \"likely\""
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "Standard", monthly: 1080 }
+    - { name: "Pro", monthly: 2180 }
+  note: "These are the prices inside the iPhone app as of November 5, 2026. The official price page gives $19.99 a month for Pro as a guide."
+  sourceUrls:
+    - "https://our-time.jp/posts/capcut_pro"
+    - "https://www.capcut.com/help/new-capcut-subscription-pricing"
 sources:
   - label: "ByteDance official: company overview (product lineup including CapCut)"
     url: "https://www.bytedance.com/en/"

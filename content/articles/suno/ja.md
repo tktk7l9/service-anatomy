@@ -39,6 +39,15 @@ techStack:
     confidence: confirmed
     evidence: "Suno公式ブログに、2024年10月18日にコンテンツ識別技術のAudible Magicとの提携を発表したと明記"
     evidenceUrl: "https://suno.com/blog"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Pro", yearly: 96 }
+    - { name: "Premier", yearly: 288 }
+  note: "作った曲を商売に使えるのは、有料プランだけ。"
+  sourceUrls:
+    - "https://suno.com/pricing"
 sources:
   - label: "Suno公式: Pricing（Free/Pro/Premierの料金体系）"
     url: "https://suno.com/pricing"

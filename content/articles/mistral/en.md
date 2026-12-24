@@ -6,7 +6,7 @@ lead: "Mistral AI's pricing page answers one question plainly: yes, you can self
 category: ai-tool
 tags: [ai-assistant, llm, api, open-source, sovereign-ai, coding-agent]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://mistral.ai/"
 vendor: "Mistral AI SAS"
@@ -45,6 +45,14 @@ techStack:
     name: "Kong"
     confidence: likely
     evidence: "Responses from api.mistral.ai and console.mistral.ai carry x-kong-request-id and x-kong-response-latency (verified). Details of the setup are not public"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Pro", monthly: 14.99 }
+  note: "The price is before tax."
+  sourceUrls:
+    - "https://mistral.ai/pricing/"
 sources:
   - label: "Mistral official: Models (model list and license labels)"
     url: "https://mistral.ai/models/"

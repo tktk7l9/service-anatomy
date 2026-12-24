@@ -6,7 +6,7 @@ lead: "xAI, the company that built Grok, took in its founder's other company X i
 category: ai-tool
 tags: [ai-assistant, llm, api, data-center, coding-agent]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://x.ai"
 vendor: "Space Exploration Technologies Corp. (SpaceXSI, formerly SpaceXAI / xAI)"
@@ -66,6 +66,18 @@ techStack:
     name: "Cloudflare"
     confidence: likely
     evidence: "Our own observation (2026-10-01). The response headers of x.ai, grok.com, docs.x.ai and api.x.ai all show server: cloudflare. x.ai returns a 403 (challenge) to non-browser requests. We found no official statement"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Plus", monthly: 8 }
+    - { name: "Premium", monthly: 30 }
+    - { name: "Super", monthly: 100 }
+    - { name: "Ultra", monthly: 200 }
+  note: "The paid plans of X, Grok and Cursor are one contract, The X Subscription. Premium combines what SuperGrok, Cursor Pro and X Premium+ used to offer."
+  sourceUrls:
+    - "https://grok.com/pricing"
+    - "https://forest.watch.impress.co.jp/docs/news/2147453.html"
 sources:
   - label: "Grok official: Pricing (X Subscription plans and prices; the footer names SpaceX Super Intelligence LLC)"
     url: "https://grok.com/pricing"

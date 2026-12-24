@@ -129,6 +129,16 @@ aiTraining:
   sourceUrls:
     - "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings"
     - "https://isittrainingonme.com/app/anthropic/"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Pro", monthly: 20 }
+    - { name: "Max", monthly: 100 }
+    - { name: "Ultra", monthly: 200 }
+  note: "Proは1年分をまとめて払うと月あたり17ドル。使える量は、MaxがProの5倍、Ultraが10倍。"
+  sourceUrls:
+    - "https://claude.com/pricing"
 cancellation:
   plan: "Pro、Max"
   ends: period-end

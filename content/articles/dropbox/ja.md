@@ -135,6 +135,16 @@ upcoming:
     advice: "会話の履歴を残したい人は、2月12日までにDropboxのサポートへ頼む。Dropboxに置いたファイルは、そのまま残る。"
     sourceUrls:
       - "https://help.dropbox.com/installs/dash-deprecation"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "Plus", yearly: 14400, inApp: { monthly: 1600, yearly: 15400 } }
+    - { name: "Professional", yearly: 24000 }
+  note: "無料は2GBで、つなげる機器は3台まで。アプリの中では、500GBで月900円のSimpleも選べる。"
+  sourceUrls:
+    - "https://www.luft.co.jp/media/dropbox-pricing-plans/"
+    - "https://apps.apple.com/JP/app/id327630330"
 cancellation:
   plan: "個人の有料プラン"
   ends: period-end

@@ -71,6 +71,16 @@ techStack:
     name: "Payload CMS"
     confidence: likely
     evidence: "Our observation (2026-09-28) found the official site's images under eleven-public-cdn.elevenlabs.io/payloadcms/ and payload.elevenlabs.io allowed in the frame-ancestors directive of its Content-Security-Policy. No official statement was found"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Starter", monthly: 6 }
+    - { name: "Creator", monthly: 22 }
+    - { name: "Pro", monthly: 99 }
+  note: "Creator is $11 for the first month. Commercial use of the voices starts with Starter."
+  sourceUrls:
+    - "https://elevenlabs.io/pricing"
 sources:
   - label: "ElevenLabs official blog: $300M employee tender offer at a $22B valuation (2026-09-30)"
     url: "https://elevenlabs.io/blog/tender-22bn"

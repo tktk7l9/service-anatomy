@@ -41,6 +41,15 @@ techStack:
     confidence: likely
     evidence: "公式のページが、入力を渡すことがある提供元の例として挙げている。日本版での組み合わせは確認できていない"
     evidenceUrl: "https://www.uber.com/au/en/legal/generative-ai-features-at-uber/"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "Uber One", monthly: 698, yearly: 5598 }
+  note: "学生は月298円。2026年7月28日に498円から698円へ上がった。入らなくても、注文のたびに手数料を払えば使える。"
+  sourceUrls:
+    - "https://www.uber.com/jp/ja/u/uber-one/"
+    - "https://www.watch.impress.co.jp/docs/news/2128620.html"
 sources:
   - label: "Wikipedia: Uber Eats（沿革、2025〜2026年の出来事）"
     url: "https://en.wikipedia.org/wiki/Uber_Eats"

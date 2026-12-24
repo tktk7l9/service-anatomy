@@ -71,6 +71,16 @@ techStack:
     name: "Payload CMS"
     confidence: likely
     evidence: "当サイトの観測（2026-09-28）で、公式サイトの画像URLが eleven-public-cdn.elevenlabs.io/payloadcms/ 配下にあり、Content-Security-Policy の frame-ancestors に payload.elevenlabs.io が許可されている。公式の明言は見当たらない"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Starter", monthly: 6 }
+    - { name: "Creator", monthly: 22 }
+    - { name: "Pro", monthly: 99 }
+  note: "Creatorは最初の月だけ11ドル。作った声を商売に使えるのは、Starterから上。"
+  sourceUrls:
+    - "https://elevenlabs.io/pricing"
 sources:
   - label: "ElevenLabs公式ブログ: 3億ドルの従業員テンダーオファー、評価額220億ドル（2026-09-30）"
     url: "https://elevenlabs.io/blog/tender-22bn"

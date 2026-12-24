@@ -4,6 +4,7 @@ import { ArticleBody } from "@/components/article-body";
 import { ArticleCard } from "@/components/article-card";
 import { HeroArt } from "@/components/hero-art";
 import { IncidentsBox } from "@/components/incidents";
+import { PricingBox } from "@/components/pricing";
 import { UpcomingBox } from "@/components/upcoming";
 import { JsonLd } from "@/components/json-ld";
 import { AffiliateCard } from "@/components/affiliate-card";
@@ -146,6 +147,14 @@ export function ArticleView({
           <ArticleBody html={html} frontmatter={frontmatter} locale={locale} dict={dict} />
 
           <UpcomingBox changes={frontmatter.upcoming} today={today} locale={locale} dict={dict} />
+
+          {frontmatter.pricing && (
+            <PricingBox
+              sides={[{ service: frontmatter.service, pricing: frontmatter.pricing }]}
+              locale={locale}
+              dict={dict}
+            />
+          )}
 
           {frontmatter.cancellation && (
             <CancellationBox

@@ -11,7 +11,9 @@ import {
   articlesByTag,
   articlesByTech,
   cancellationGroups,
+  appMarkups,
   ogCardFor,
+  pricingGroups,
   relatedTo,
   usedCategories,
 } from "./index";
@@ -58,6 +60,18 @@ describe("articles/index", () => {
     const stated = ALL_ARTICLES.filter((article) => article.ja.frontmatter.cancellation);
     expect(new Set(grouped)).toEqual(new Set(stated));
     expect(grouped).toHaveLength(stated.length);
+  });
+
+  it("pricingGroups holds every article that states pricing exactly once", () => {
+    const grouped = pricingGroups().flatMap((group) => group.articles);
+    const stated = ALL_ARTICLES.filter((article) => article.ja.frontmatter.pricing);
+    expect(new Set(grouped)).toEqual(new Set(stated));
+    expect(grouped).toHaveLength(stated.length);
+  });
+
+  it("appMarkups holds only plans that cost more inside the app", () => {
+    expect(appMarkups().length).toBeGreaterThan(0);
+    expect(appMarkups().every((markup) => markup.perYear > 0)).toBe(true);
   });
 
   it("allIncidents holds every stated incident, newest first and none before 2025", () => {

@@ -101,6 +101,18 @@ sources:
   - label: "セレクトラ: LYPプレミアム with Netflixの料金と注意点（2026-12-07更新）"
     url: "https://selectra.jp/streaming/netflix/lyp-premium"
     accessedAt: "2026-12-23"
+pricing:
+  currency: JPY
+  free: false
+  plans:
+    - { name: "広告つきスタンダード", monthly: 990 }
+    - { name: "スタンダード", monthly: 1790 }
+    - { name: "プレミアム", monthly: 2590 }
+  note: "2026年11月14日に100円から300円上がった。一緒に住んでいない人を足すと、1人あたり月590円かかる。広告つきは、LINEヤフーの「LYPプレミアム with Netflix」なら月890円だった（2026年12月7日時点）。"
+  sourceUrls:
+    - "https://mediadogs.jp/2026/11/15/netflix-price-increase-2026/"
+    - "https://help.netflix.com/ja/node/24926"
+    - "https://selectra.jp/streaming/netflix/lyp-premium"
 cancellation:
   plan: "3つのプランすべて"
   ends: period-end

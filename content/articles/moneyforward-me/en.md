@@ -168,6 +168,15 @@ incidents:
     summary: "62,394 identifiers the system had given to users leaked, among other data. The live environment of the household app was not entered, and passwords, card details and bank account details had not been passed on, the company says."
     sourceUrls:
       - "https://corp.moneyforward.com/news/info/corp/20261120-mf-press-1/"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "Standard course", monthly: 540, yearly: 5940, inApp: { monthly: 590, yearly: 6490 } }
+    - { name: "Asset-building Advance course", monthly: 980, yearly: 10700 }
+  note: "On the free plan you can connect up to four banks or cards and cannot see records older than a year."
+  sourceUrls:
+    - "https://support.me.moneyforward.com/hc/ja/articles/4409828451993"
 cancellation:
   plan: "Premium"
   ends: period-end

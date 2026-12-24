@@ -6,7 +6,7 @@ lead: "子どもの写真を、招待した家族だけに、無料で無制限�
 category: consumer-app
 tags: [family, photo-sharing, rails, aws, subscription]
 publishedAt: "2026-07-16"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://mitene.us/"
 vendor: "株式会社MIXI"
@@ -63,6 +63,16 @@ techStack:
     name: "FFmpeg / TensorFlow etc."
     confidence: likely
     evidence: "エンジニア採用情報の使用技術欄に画像・動画処理（FFmpeg等）と機械学習基盤の記載（閲覧時点）"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "プレミアムOne", monthly: 300 }
+    - { name: "プレミアムFamily", monthly: 540, yearly: 5400, inApp: { monthly: 590, yearly: 5900 } }
+    - { name: "プレミアムFamily Pro", monthly: 990, yearly: 9900, inApp: { monthly: 1090, yearly: 10900 } }
+  note: "プレミアムOneは、アプリの中でだけ申し込める。FamilyとFamily Proは、家族の誰か1人が契約すればよい。"
+  sourceUrls:
+    - "https://help.family-album.com/hc/ja/articles/360038264494"
 sources:
   - label: "MIXI ニュースリリース: 世界累計利用者数3,000万人突破（2026-05-07）"
     url: "https://mixi.co.jp/news/2026/0507/51754/"

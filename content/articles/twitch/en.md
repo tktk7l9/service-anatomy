@@ -49,6 +49,15 @@ techStack:
     confidence: confirmed
     evidence: "The same post says chat runs on IRC and handles hundreds of billions of messages a day"
     evidenceUrl: "https://blog.twitch.tv/en/2023/09/28/twitch-state-of-engineering-2023"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "Tier 1 subscription (one channel)", monthly: 700, inApp: { monthly: 900 } }
+  note: "You pay for each streamer's channel, and the ads on that channel go away. Amazon Prime members can subscribe to one channel a month at no extra cost."
+  sourceUrls:
+    - "https://bloomeria.jp/blog/what-is-twitch-subscription"
+    - "https://apps.apple.com/JP/app/id460177396"
 sources:
   - label: "Streams Charts: the live streaming market in Q3 2026"
     url: "https://streamscharts.com/news/q3-2026-global-livestreaming-landscape"

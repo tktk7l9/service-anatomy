@@ -101,6 +101,18 @@ sources:
   - label: "Selectra: LYP Premium with Netflix, prices and cautions (updated 2026-12-07, in Japanese)"
     url: "https://selectra.jp/streaming/netflix/lyp-premium"
     accessedAt: "2026-12-23"
+pricing:
+  currency: JPY
+  free: false
+  plans:
+    - { name: "Standard with ads", monthly: 990 }
+    - { name: "Standard", monthly: 1790 }
+    - { name: "Premium", monthly: 2590 }
+  note: "Prices rose by ¥100 to ¥300 on November 14, 2026. Adding someone who does not live with you costs ¥590 a month each. The plan with ads was ¥890 through \"LYP Premium with Netflix\" from LY Corporation (as of December 7, 2026)."
+  sourceUrls:
+    - "https://mediadogs.jp/2026/11/15/netflix-price-increase-2026/"
+    - "https://help.netflix.com/ja/node/24926"
+    - "https://selectra.jp/streaming/netflix/lyp-premium"
 cancellation:
   plan: "All three plans"
   ends: period-end

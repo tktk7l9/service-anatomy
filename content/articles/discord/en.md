@@ -143,6 +143,15 @@ incidents:
     advice: "Review the bots in your servers and the permissions they hold."
     sourceUrls:
       - "https://www.digitalcitizen.life/double-counter-discord-bot-breach-275000-emails/"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Nitro Basic", monthly: 2.99 }
+    - { name: "Nitro", monthly: 9.99 }
+  note: "These are the prices shown for the United States. Other countries see their own at checkout."
+  sourceUrls:
+    - "https://discord.com/nitro"
 cancellation:
   plan: "Nitro"
   ends: period-end

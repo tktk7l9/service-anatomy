@@ -74,6 +74,14 @@ techStack:
     confidence: confirmed
     evidence: "The officially published tech stack (2020-04-21) lists AWS as the cloud and MySQL (Aurora) as the database; the 2024 conference deck cites Aurora's physical limits as the motive for moving to Spanner"
     evidenceUrl: "https://timetreeapp.com/intl/ja/newsroom/2020-04-21/technology-stack"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "TimeTree Premium", monthly: 300, yearly: 3000 }
+  note: "Removes the ads and lets you attach files. Sharing a calendar stays free."
+  sourceUrls:
+    - "https://timetreeapp.com/intl/ja/premium"
 sources:
   - label: "TimeTree newsroom: UI/UX renewal and the new Discover feature (2026-01-13; 70M registered users)"
     url: "https://timetreeapp.com/intl/ja/newsroom/2026-01-13/timetree-renewal"

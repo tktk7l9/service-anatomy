@@ -44,6 +44,15 @@ techStack:
     confidence: confirmed
     evidence: "Our own HTTP header observation (cf-ray coexisting with x-served-by: cache-nrt… / via: varnish; 2026-07-16, unchanged when re-observed on 2026-09-28)"
     evidenceUrl: "https://obsidian.md/"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Sync (between devices)", yearly: 48 }
+    - { name: "Publish (one site)", yearly: 96 }
+  note: "The app itself is free, even for work. You pay only for syncing and publishing."
+  sourceUrls:
+    - "https://obsidian.md/pricing"
 sources:
   - label: "Obsidian official site"
     url: "https://obsidian.md/"

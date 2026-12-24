@@ -99,7 +99,7 @@ sources:
     accessedAt: "2026-09-28"
   - label: "Todoist公式: 料金ページ"
     url: "https://www.todoist.com/pricing"
-    accessedAt: "2026-12-21"
+    accessedAt: "2026-12-23"
   - label: "Todoist Help: Quick Addの使い方（#・%・p1〜p3・自然文の日付）"
     url: "https://www.todoist.com/help/articles/use-task-quick-add-in-todoist-va4Lhpzz"
     accessedAt: "2026-09-28"
@@ -180,6 +180,14 @@ incidents:
     advice: "タスクに書いていた鍵やパスワードは、消すだけでなく作り直す。同じパスワードをほかで使っていたら替える。"
     sourceUrls:
       - "https://www.todoist.com/help/todoist/get-started/security-incident-in-november-2026-cG0EIACNU"
+pricing:
+  currency: JPY
+  free: true
+  plans:
+    - { name: "Pro", monthly: 894, yearly: 8064 }
+  note: "円の料金は2026年9月28日に確かめたもの。無料でも、個人のプロジェクト5つまでなら使い続けられる。"
+  sourceUrls:
+    - "https://www.todoist.com/pricing"
 cancellation:
   plan: "Pro"
   ends: period-end

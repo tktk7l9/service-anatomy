@@ -106,6 +106,14 @@ sources:
   - label: "Japan Dev: U-NEXT's tech stack (third-party summary, not verified by the company)"
     url: "https://japan-dev.com/companies/unext"
     accessedAt: "2026-12-23"
+pricing:
+  currency: JPY
+  free: false
+  plans:
+    - { name: "Monthly plan", monthly: 2189, inApp: { monthly: 2400 }, people: 4 }
+  note: "Comes with ¥1,200 worth of points every month for new films and books. If you use them all, the streaming part costs you ¥989."
+  sourceUrls:
+    - "https://help.unext.jp/guide/detail/types-of-service-plan"
 cancellation:
   plan: "Monthly plan (signed up on the web)"
   ends: at-once

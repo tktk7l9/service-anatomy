@@ -6,7 +6,7 @@ lead: "Mistral AIの料金ページには、質問への答えとして「モデ
 category: ai-tool
 tags: [ai-assistant, llm, api, open-source, sovereign-ai, coding-agent]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 lastVerified: "2026-12-22"
 serviceUrl: "https://mistral.ai/"
 vendor: "Mistral AI SAS"
@@ -45,6 +45,14 @@ techStack:
     name: "Kong"
     confidence: likely
     evidence: "api.mistral.ai と console.mistral.ai の応答ヘッダーに x-kong-request-id と x-kong-response-latency がある（実確認）。構成の詳細は公開されていない"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Pro", monthly: 14.99 }
+  note: "税別の料金。"
+  sourceUrls:
+    - "https://mistral.ai/pricing/"
 sources:
   - label: "Mistral公式: Models（モデル一覧とライセンス表示）"
     url: "https://mistral.ai/models/"

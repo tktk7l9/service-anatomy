@@ -237,6 +237,16 @@ upcoming:
     summary: "100万トークンあたり、MAI Code 2は入力0.50ドル、出力2.50ドルから、1.00ドルと5.00ドルになる。MAI Code 2 Flashも2倍になる。"
     sourceUrls:
       - "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"
+pricing:
+  currency: USD
+  free: true
+  plans:
+    - { name: "Pro", monthly: 10 }
+    - { name: "Pro+", monthly: 39 }
+    - { name: "Max", monthly: 100 }
+  note: "含まれる枠を使い切ったら、追加の予算を決めるか、上のプランに変えるか、翌月を待つ。学生は無料。"
+  sourceUrls:
+    - "https://docs.github.com/en/copilot/get-started/plans"
 cancellation:
   plan: "個人の有料プラン"
   ends: period-end
