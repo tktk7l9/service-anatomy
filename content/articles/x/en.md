@@ -6,7 +6,7 @@ lead: "Publish your entire recommendation algorithm on GitHub — no other socia
 category: media
 tags: [social-media, ai, open-source, moderation, x-corp]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-22"
 serviceUrl: "https://x.com/"
 vendor: "X Corp. (Space Exploration Technologies Corp.)"
@@ -119,6 +119,9 @@ sources:
   - label: "TechSpot: X Money now open to all US users (December 2026)"
     url: "https://techspot.com/news/115018-elon-musk-x-money-now-open-all-us.html"
     accessedAt: "2026-12-23"
+  - label: "TechCrunch: estimates of daily users (Similarweb, 2026-08-11)"
+    url: "https://techcrunch.com/2026/08/11/blueskys-active-user-base-is-shrinking-as-its-focus-expands-beyond-the-app/"
+    accessedAt: "2026-12-24"
   - label: "Ministry of Internal Affairs and Communications: FY2025 survey of media use (published 2026-06-26, PDF, in Japanese)"
     url: "https://www.soumu.go.jp/main_content/001079136.pdf"
     accessedAt: "2026-12-23"
@@ -142,6 +145,8 @@ X is the microblogging social network formerly known as Twitter, renamed in 2023
 Per Musk's own X post (March 28, 2025), xAI acquired X in an all-stock transaction valuing xAI at $80 billion and X at $33 billion (a $45 billion enterprise value less $12 billion in debt). SpaceX's Form S-1 (filed May 20, 2026) states that SpaceX acquired X.AI Holdings Corp. effective February 2, 2026, and describes X Corp. as an indirect subsidiary. SpaceX completed its initial public offering in June 2026 and listed on Nasdaq as "SPCX" (Form 10-Q). According to the S-1, Grok and X combined had approximately 550 million monthly active users as of March 31, 2026, and X Premium and Premium+ had approximately 4.4 million paid subscribers. As of October 2, 2026, the App Store listed in-app purchases of $4/month for Premium Basic, $11/month for Premium and $50/month for Premium Plus in the US, and ¥450, ¥1,270 and ¥8,000 in Japan. Ten days later a new set of plans replaced that price list.
 
 For Japan, a government survey gives a measure. In December 2025 the Ministry of Internal Affairs and Communications asked 1,800 people aged 13 to 79, and 44.7% used X. Use was highest in their 20s (73.4%), followed by the 30s (67.7%), the 40s (57.0%) and teenagers (56.4%).
+
+Worldwide, Meta's [Threads](/en/articles/threads) has overtaken it in people who use it on a phone every day. Similarweb estimates 123.7 million a day for X and 147 million for Threads in July 2026 (TechCrunch, web use not included).
 :::
 
 :::fact

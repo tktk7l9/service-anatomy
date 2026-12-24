@@ -1032,6 +1032,12 @@
     "url": "https://www.temu.com/",
     "fetchedAt": "2026-08-06"
   },
+  "threads": {
+    "url": "https://www.threads.com/",
+    "title": "Threads",
+    "fetchedAt": "2026-12-24",
+    "siteName": "Threads"
+  },
   "tiktok": {
     "url": "https://www.tiktok.com/",
     "fetchedAt": "2026-08-06"
