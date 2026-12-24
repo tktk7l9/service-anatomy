@@ -1205,6 +1205,65 @@ main:focus {
   color: var(--ink-soft);
 }
 
+/* On a phone four columns do not fit: each row is a block (tech-stack-table.tsx). */
+@media (max-width: 39.99rem) {
+  .techstack-table,
+  .techstack-table tbody {
+    display: block;
+  }
+
+  .techstack-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .techstack-table tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "layer confidence"
+      "name name"
+      "evidence evidence";
+    gap: 0.25rem 1rem;
+    border-bottom: 1px solid var(--rule);
+    padding: 0.8rem 0;
+  }
+
+  .techstack-table tr:first-child {
+    border-top: 2px solid var(--rule-strong);
+  }
+
+  .techstack-table tr:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .techstack-table td {
+    border-bottom: none;
+    padding: 0;
+  }
+
+  .techstack-table .techstack-layer {
+    grid-area: layer;
+    white-space: normal;
+  }
+
+  .techstack-table .techstack-name {
+    grid-area: name;
+  }
+
+  .techstack-table .techstack-confidence {
+    grid-area: confidence;
+  }
+
+  .techstack-table .techstack-evidence {
+    grid-area: evidence;
+  }
+}
+
 /* the services that use one technology (/tech/<slug>) */
 .tech-evidence {
   list-style: none;

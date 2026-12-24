@@ -7,6 +7,9 @@ import type { Dictionary } from "@/i18n/dictionaries";
 // Renders the frontmatter techStack (inserted at the ::techstack position in the article body).
 // confidence is a 3-level badge. confirmed must link to its evidenceUrl (primary source).
 // Tech names link to the cross-cutting /tech/<slug> page (list of services using the same tech).
+// On a phone each row becomes a block, with the evidence under the name (globals.css): as a fourth
+// column it sat outside the screen, and only its height showed. The roles keep it a table for
+// screen readers, some of which drop the table when `display` changes.
 
 /** Replaces only the tech-token parts of name with links to the cross-cutting pages. */
 function linkifyTechName(name: string, locale: Locale): ReactNode[] {
@@ -64,24 +67,24 @@ export function TechStackTable({
       <p className="anatomy-block-title">{dict.article.techStackTitle}</p>
       <p className="anatomy-block-note">{dict.article.techStackNote}</p>
       <div className="table-scroll">
-        <table className="techstack-table">
-          <thead>
-            <tr>
-              <th scope="col">{headers.layer}</th>
-              <th scope="col">{headers.name}</th>
-              <th scope="col">{headers.confidence}</th>
-              <th scope="col">{headers.evidence}</th>
+        <table className="techstack-table" role="table">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th role="columnheader" scope="col">{headers.layer}</th>
+              <th role="columnheader" scope="col">{headers.name}</th>
+              <th role="columnheader" scope="col">{headers.confidence}</th>
+              <th role="columnheader" scope="col">{headers.evidence}</th>
             </tr>
           </thead>
-          <tbody>
+          <tbody role="rowgroup">
             {entries.map((entry, i) => (
-              <tr key={i}>
-                <td className="techstack-layer">{entry.layer}</td>
-                <td className="techstack-name">{linkifyTechName(entry.name, locale)}</td>
-                <td>
+              <tr key={i} role="row">
+                <td className="techstack-layer" role="cell">{entry.layer}</td>
+                <td className="techstack-name" role="cell">{linkifyTechName(entry.name, locale)}</td>
+                <td className="techstack-confidence" role="cell">
                   <ConfidenceBadge entry={entry} dict={dict} />
                 </td>
-                <td className="techstack-evidence">
+                <td className="techstack-evidence" role="cell">
                   <Evidence entry={entry} />
                 </td>
               </tr>
