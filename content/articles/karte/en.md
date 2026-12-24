@@ -6,7 +6,7 @@ lead: "Your data leaks from a service you never joined. In November 2026 this ha
 category: saas
 tags: [marketing-automation, analytics, security, google-cloud, kubernetes]
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-23"
 expires:
   - date: "2027-01-20"
@@ -22,13 +22,13 @@ techStack:
   - layer: "Frontend"
     name: "Vue.js / React"
     confidence: confirmed
-    evidence: "Listed in the job listing"
-    evidenceUrl: "https://herp.careers/v1/plaid2011/019abe15-5edc-711c-aa9d-68313c9d5e02"
+    evidence: "Listed among the technology in use in slides by PLAID (2025-10-25)"
+    evidenceUrl: "https://speakerdeck.com/plaidtech/plaid-unique-tech-and-internship-life"
   - layer: "Languages"
     name: "Node.js / TypeScript / Java / Go"
     confidence: confirmed
-    evidence: "Listed in the job listing"
-    evidenceUrl: "https://herp.careers/v1/plaid2011/019abe15-5edc-711c-aa9d-68313c9d5e02"
+    evidence: "Listed among the technology in use in slides by PLAID (2025-10-25)"
+    evidenceUrl: "https://speakerdeck.com/plaidtech/plaid-unique-tech-and-internship-life"
   - layer: "Visitor data"
     name: "Cloud Bigtable"
     confidence: confirmed
@@ -37,13 +37,13 @@ techStack:
   - layer: "Other databases"
     name: "BigQuery / Spanner / MongoDB / Redis"
     confidence: confirmed
-    evidence: "Listed in the job listing"
-    evidenceUrl: "https://herp.careers/v1/plaid2011/019abe15-5edc-711c-aa9d-68313c9d5e02"
+    evidence: "Listed among the technology in use in slides by PLAID (2025-10-25)"
+    evidenceUrl: "https://speakerdeck.com/plaidtech/plaid-unique-tech-and-internship-life"
   - layer: "Hosting"
     name: "Google Cloud / AWS / Kubernetes"
     confidence: confirmed
-    evidence: "The job listing names GCP, AWS, Docker and k8s"
-    evidenceUrl: "https://herp.careers/v1/plaid2011/019abe15-5edc-711c-aa9d-68313c9d5e02"
+    evidence: "The same slides list GCP, AWS and Kubernetes"
+    evidenceUrl: "https://speakerdeck.com/plaidtech/plaid-unique-tech-and-internship-life"
 sources:
   - label: "PLAID: frequently asked questions on the intrusion (in Japanese)"
     url: "https://plaid.co.jp/notice/202611-faq/"
@@ -69,9 +69,9 @@ sources:
   - label: "Storm Corporate Research: report on PLAID (2026-10-01, PDF, in Japanese)"
     url: "https://pdf.irpocket.com/C4165/xoA3/IjHJ/NFue/B2eM.pdf"
     accessedAt: "2026-12-23"
-  - label: "PLAID job listing: platform engineer (technology and scale, in Japanese)"
-    url: "https://herp.careers/v1/plaid2011/019abe15-5edc-711c-aa9d-68313c9d5e02"
-    accessedAt: "2026-12-23"
+  - label: "PLAID slides: technology in use and scale (2025-10-25, in Japanese)"
+    url: "https://speakerdeck.com/plaidtech/plaid-unique-tech-and-internship-life"
+    accessedAt: "2026-12-24"
   - label: "DevelopersIO: how KARTE uses Bigtable (2022-04-28, in Japanese)"
     url: "https://dev.classmethod.jp/articles/google-cloud-day-2022-karte/"
     accessedAt: "2026-12-23"
@@ -219,7 +219,7 @@ Through this incident, visitors learned for the first time the name of a company
 ::techstack
 
 :::fact
-KARTE receives 130,000 events a second and answers at once (PLAID job listing). According to a 2022 talk, visitor data was kept in Bigtable on Google Cloud: 14.5 billion users in total, and 450 terabytes. Each time an event arrives, the data is read, brought up to date and used to decide what to show (DevelopersIO).
+At its busiest, KARTE has received more than 134,000 events in a second, and it answers in under a second (the record up to March 2023, slides by PLAID). According to a 2022 talk, visitor data was kept in Bigtable on Google Cloud: 14.5 billion users in total, and 450 terabytes. Each time an event arrives, the data is read, brought up to date and used to decide what to show (DevelopersIO).
 :::
 
 For speed, the data is gathered in one place. That is its strength, and it became its weakness here.

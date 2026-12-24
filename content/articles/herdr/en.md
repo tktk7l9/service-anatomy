@@ -6,7 +6,7 @@ lead: "You close the laptop and the agent that had been running for six hours is
 category: dev-tool
 tags: [ai, terminal, rust, open-source, developer-tools]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-22"
 serviceUrl: "https://herdr.dev/"
 vendor: "Herdr, Inc."
@@ -33,17 +33,17 @@ techStack:
     name: "JSON-RPC 2.0 / OpenRPC"
     confidence: confirmed
     evidence: "schema/README.md in the repository says a connection starts as JSON-RPC 2.0 with one message per line and that the whole API is published as one OpenRPC document. Its status is \"preview\""
-    evidenceUrl: "https://github.com/herdrdev/herdr-core/blob/main/schema/README.md"
+    evidenceUrl: "https://github.com/herdrdev/herdr-core/blob/master/schema/README.md"
   - layer: "Desktop app UI"
     name: "GPUI"
     confidence: confirmed
     evidence: "The Cargo.toml of the public repository herdrdev/herdr-app (v0.1.21) lists gpui (gpui-pre 0.3.14) as a dependency"
-    evidenceUrl: "https://github.com/herdrdev/herdr-app/blob/main/Cargo.toml"
+    evidenceUrl: "https://github.com/herdrdev/herdr-app/blob/master/Cargo.toml"
   - layer: "Desktop app extensions"
     name: "QuickJS (JavaScript mods)"
     confidence: confirmed
     evidence: "The Cargo.toml of the in-repo crate herdr-shell describes it as a scriptable mod runtime for GPUI and notes that QuickJS is the only script engine implemented"
-    evidenceUrl: "https://github.com/herdrdev/herdr-app/blob/main/crates/herdr-shell/Cargo.toml"
+    evidenceUrl: "https://github.com/herdrdev/herdr-app/blob/master/crates/herdr-shell/Cargo.toml"
   - layer: "TUI rendering"
     name: "ratatui / crossterm"
     confidence: confirmed
@@ -107,14 +107,14 @@ sources:
     url: "https://github.com/herdrdev/herdr-app"
     accessedAt: "2026-12-22"
   - label: "GitHub: docs/security.md in herdrdev/herdr-app (telemetry, updates, what mods can do)"
-    url: "https://github.com/herdrdev/herdr-app/blob/main/docs/security.md"
-    accessedAt: "2026-12-22"
+    url: "https://github.com/herdrdev/herdr-app/blob/master/docs/security.md"
+    accessedAt: "2026-12-24"
   - label: "GitHub: herdrdev/herdr-core (README, changelog, Cargo.toml)"
     url: "https://github.com/herdrdev/herdr-core"
     accessedAt: "2026-12-22"
   - label: "GitHub: docs/security.md in herdrdev/herdr-core (trust boundary)"
-    url: "https://github.com/herdrdev/herdr-core/blob/main/docs/security.md"
-    accessedAt: "2026-12-22"
+    url: "https://github.com/herdrdev/herdr-core/blob/master/docs/security.md"
+    accessedAt: "2026-12-24"
   - label: "DevelopersIO: trying the Herdr desktop app and herdr-core (third-party hands-on, 2026-11-04)"
     url: "https://dev.classmethod.jp/en/articles/reona-herdr-app-herdr-core/"
     accessedAt: "2026-12-22"
@@ -340,7 +340,7 @@ What had looked likely to become the paid product was "Herdr Cloud". On October 
 :::
 
 :::fact
-The development version of herdr-core contains a change that offers a clue. On December 22, the Cargo.toml on the main branch lists new dependencies on iroh, a library for connecting devices directly even when they sit behind NAT; iroh-relay, its relay component; and qrcode, which generates QR codes. They are not in the released 0.1.23 and are not yet described in the changelog.
+The development version of herdr-core contains a change that offers a clue. On December 22, the Cargo.toml on the master branch lists new dependencies on iroh, a library for connecting devices directly even when they sit behind NAT; iroh-relay, its relay component; and qrcode, which generates QR codes. They are not in the released 0.1.23 and are not yet described in the changelog.
 :::
 
 :::fact

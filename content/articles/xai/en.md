@@ -6,7 +6,7 @@ lead: "xAI, the company that built Grok, took in its founder's other company X i
 category: ai-tool
 tags: [ai-assistant, llm, api, data-center, coding-agent]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-22"
 serviceUrl: "https://x.ai"
 vendor: "Space Exploration Technologies Corp. (SpaceXSI, formerly SpaceXAI / xAI)"
@@ -46,18 +46,13 @@ techStack:
   - layer: "Backend language"
     name: "Rust"
     confidence: confirmed
-    evidence: "An official job posting (Backend Engineer - API) states that \"most of our backend infrastructure is written in Rust\". The same posting asks for expert knowledge of gRPC (checked 2026-12-22)"
-    evidenceUrl: "https://job-boards.greenhouse.io/xai/jobs/5120536007"
-  - layer: "Training framework"
-    name: "JAX / Python / Rust / C++"
-    confidence: likely
-    evidence: "An official job posting (Member of Technical Staff - RL Training Framework) lists proficiency in Python, Jax, Rust and/or C++ as a qualification. It is a hiring requirement, not a statement of the actual stack, so this is marked likely"
-    evidenceUrl: "https://job-boards.greenhouse.io/xai/jobs/5186992007"
-  - layer: "Cluster operations"
-    name: "Kubernetes"
-    confidence: likely
-    evidence: "An official job posting (Member Of Technical Staff - Cloud Infrastructure, US Government team) asks for experience running training and inference clusters across bare metal and cloud with Kubernetes. It is a posting for the government team and does not describe the company-wide setup, so this is marked likely"
-    evidenceUrl: "https://job-boards.greenhouse.io/xai/jobs/5133071007"
+    evidence: "The official announcement of the first Grok (2023-11-03) explains the choice of Rust for reliable infrastructure. An official job posting we checked on 2026-12-22 (Backend Engineer - API, since taken down) also said that \"most of our backend infrastructure is written in Rust\""
+    evidenceUrl: "https://spacexsi.com/news/grok"
+  - layer: "Training and inference stack"
+    name: "Custom stack on Kubernetes / Rust / JAX"
+    confidence: confirmed
+    evidence: "The official announcement of the first Grok (2023-11-03) states that its training and inference stack was custom-built on Kubernetes, Rust and JAX. The company has not described its later setup, but official job postings we checked on 2026-12-22 still asked for JAX, Rust and Kubernetes"
+    evidenceUrl: "https://spacexsi.com/news/grok"
   - layer: "Web frontend"
     name: "Next.js"
     confidence: likely
@@ -136,12 +131,9 @@ sources:
   - label: "Apple App Store (US): Grok (seller X Corp., in-app purchase prices)"
     url: "https://apps.apple.com/us/app/grok/id6670324846"
     accessedAt: "2026-12-22"
-  - label: "SpaceXSI official job posting: Backend Engineer - API (most of the backend is Rust)"
-    url: "https://job-boards.greenhouse.io/xai/jobs/5120536007"
-    accessedAt: "2026-12-22"
-  - label: "SpaceXSI official job posting: Member of Technical Staff - RL Training Framework (Python, Jax, Rust, C++)"
-    url: "https://job-boards.greenhouse.io/xai/jobs/5186992007"
-    accessedAt: "2026-12-22"
+  - label: "SpaceXSI official (then xAI): Announcing Grok (2023-11-03, the training and inference stack)"
+    url: "https://spacexsi.com/news/grok"
+    accessedAt: "2026-12-24"
   - label: "Yahoo Finance: Anthropic to rent all AI capacity at SpaceX's Colossus data center (2026-05-06)"
     url: "https://finance.yahoo.com/news/anthropic-to-rent-all-ai-capacity-at-spacexs-colossus-data-center-180327774.html"
     accessedAt: "2026-10-01"
@@ -207,7 +199,7 @@ The name changed twice. The Verge (2026-05-06) reported that the company first c
 
 According to Business Insider (2026-07-06), the handle of the xAI account on X changed to SpaceXAI and a new logo was unveiled. The same article reports that SpaceX went public in June 2026, raising $75 billion at a valuation of around $1.77 trillion. Then Fox Business (2026-10-04) reported that Musk said SpaceXAI would become "SpaceXSI", after a US executive order said "Super Intelligence" reflects the technology's capabilities better than "AI".
 
-In what we could check on 2026-12-22, the official docs write the company name as "SpaceXSI", and the footer of grok.com's pricing page reads "SpaceX Super Intelligence LLC". The docs and API domains have moved from x.ai to grok.com. The xAI name remains in the App Store copyright line (xAI Inc.) and in the address of the job board.
+In what we could check on 2026-12-22, the official docs write the company name as "SpaceXSI", and the footer of grok.com's pricing page reads "SpaceX Super Intelligence LLC". The docs and API domains have moved from x.ai to grok.com, and on 2026-12-24 the addresses of articles on x.ai redirected to spacexsi.com. The xAI name remains in the App Store copyright line (xAI Inc.) and in the address of the job board.
 :::
 
 :::fact
@@ -262,7 +254,7 @@ Benchmarks need to be read with the publisher in mind. The company's announcemen
 :::
 
 :::guess
-The job postings suggest a backend leaning on Rust, JAX in the training stack, and Kubernetes across bare metal and cloud for government work. Postings describe the experience being sought, however, and are not documentation of the company-wide architecture. The only firm point is that the API posting states outright that most of the backend is Rust. Making the API callable from the OpenAI SDK as-is appears to be a latecomer's choice to minimise switching effort. Serving every docs page as Markdown when .md is appended, and publishing llms.txt and an MCP server, is presumably a design aimed at being read by coding agents before human developers.
+The training and inference stack of the first Grok was custom-built on Kubernetes, Rust and JAX (official announcement, November 2023). Job postings we checked in December 2026 named the same three, and the API posting said that most of the backend is Rust. The foundations appear to have changed little in three years. Postings describe the experience being sought, however, and are not documentation of the current company-wide architecture. Making the API callable from the OpenAI SDK as-is appears to be a latecomer's choice to minimise switching effort. Serving every docs page as Markdown when .md is appended, and publishing llms.txt and an MCP server, is presumably a design aimed at being read by coding agents before human developers.
 :::
 
 ## Investigations and lawsuits over image generation

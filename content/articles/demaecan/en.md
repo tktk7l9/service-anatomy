@@ -6,7 +6,7 @@ lead: "In March 2026 Demae-can dropped its delivery fee and matched the prices o
 category: consumer-app
 tags: [marketplace, e-commerce, payments, kafka, flutter]
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-23"
 expires:
   - date: "2027-01-31"
@@ -50,10 +50,10 @@ techStack:
     evidence: "The same post names GitHub Actions and Argo CD for releases and New Relic for monitoring"
     evidenceUrl: "https://techblog.demae-can.co.jp/entry/20250723/1753264507"
   - layer: "Data stores"
-    name: "MySQL / Oracle / Redis"
+    name: "Oracle Database (Exadata)"
     confidence: confirmed
-    evidence: "Listed as technology in use in a job posting for engineers"
-    evidenceUrl: "https://hrmos.co/pages/demaecan/jobs/2027594865947185199"
+    evidence: "A case study by CTC, which did the installation (2023-04-05), says writes go to the company's own equipment and reads to Oracle's cloud, both on Exadata"
+    evidenceUrl: "https://www.ctc-g.co.jp/report/case-study/demae-can/"
 sources:
   - label: "Demae-can: the new pricing of items, service fee and delivery (2026-02-27, in Japanese)"
     url: "https://corporate.demae-can.co.jp/pr/info/20260227.html"
@@ -100,9 +100,12 @@ sources:
   - label: "LY Corporation engineering blog: rebuilding the Demae-can website (2023-04-25, in Japanese)"
     url: "https://engineering.linecorp.com/ja/blog/web-replace-demaecan"
     accessedAt: "2026-12-23"
-  - label: "A Demae-can job posting for engineers (number of shops and technology used, in Japanese)"
-    url: "https://hrmos.co/pages/demaecan/jobs/2027594865947185199"
-    accessedAt: "2026-12-23"
+  - label: "Demae-can announcement: more than 100,000 shops (2021-12-24, in Japanese)"
+    url: "https://corporate.demae-can.co.jp/pr/news/demaecan/cm2_100000.html"
+    accessedAt: "2026-12-24"
+  - label: "CTC case study: the Demae-can database (updated 2023-04-05, in Japanese)"
+    url: "https://www.ctc-g.co.jp/report/case-study/demae-can/"
+    accessedAt: "2026-12-24"
   - label: "Biz Journal: results for the year to August 2026 and eight years of net losses (2026-10-20, in Japanese)"
     url: "https://biz-journal.jp/company/post_396329.html"
     accessedAt: "2026-12-23"
@@ -144,7 +147,7 @@ There are two kinds of shop on Demae-can. Knowing the difference tells you both 
 | Without the mark | The shop's own staff | Set by the shop | Phone the shop first |
 
 :::fact
-The company was founded in September 1999 as Yume no Machi Souzou Iinkai and opened its site in October 2000. It took its present name in November 2019. It passed 20,000 shops in September 2019 and 60,000 in March 2021 (Wikipedia). A job posting for engineers gives more than 100,000. LY Corporation holds 35.86% of the shares (kabutec, a stock information site, December 2025).
+The company was founded in September 1999 as Yume no Machi Souzou Iinkai and opened its site in October 2000. It took its present name in November 2019. It passed 20,000 shops in September 2019 and 60,000 in March 2021 (Wikipedia), and announced in December of that year that it had more than 100,000. LY Corporation holds 35.86% of the shares (kabutec, a stock information site, December 2025).
 :::
 
 :::pull

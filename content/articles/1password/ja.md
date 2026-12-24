@@ -6,7 +6,7 @@ lead: "1Passwordのセキュリティ白書には、悪意のあるデータベ�
 category: saas
 tags: [password-manager, security, developer-tools, rust, end-to-end-encryption]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-21"
 serviceUrl: "https://1password.com/"
 # Affiliate link placeholder: the owner must join the 1Password affiliate program before enabling
@@ -55,8 +55,7 @@ techStack:
   - layer: "バックエンド"
     name: "Go"
     confidence: likely
-    evidence: "公式の採用ページ（Developer, Rust・2026年掲載）が歓迎条件に「Goでのバックエンドサービス構築の豊富な経験」と「クラウド基盤（AWS）の実務経験」を挙げる。他の職種もバックエンド言語の例の先頭にGoを置く。サーバー本体の言語を明言した公式ページは見当たらない"
-    evidenceUrl: "https://jobs.ashbyhq.com/1password/c247ea98-bf31-45f0-a38b-1fe255909538"
+    evidence: "2026-09-28に確認した公式の採用ページ（Developer, Rust。いまは掲載終了）が、歓迎条件に「Goでのバックエンドサービス構築の豊富な経験」と「クラウド基盤（AWS）の実務経験」を挙げる。他の職種もバックエンド言語の例の先頭にGoを置く。サーバー本体の言語を明言した公式ページは見当たらない"
   - layer: "クラウド・リージョン"
     name: "AWS (us-east-1 / ca-central-1 / eu-central-1)"
     confidence: likely
@@ -125,9 +124,6 @@ sources:
     accessedAt: "2026-12-22"
   - label: "1Password公式ブログ: Oktaのサポートシステム侵害と1Password（2023年）"
     url: "https://1password.com/blog/okta-incident"
-    accessedAt: "2026-09-28"
-  - label: "1Password公式: 採用ページ（Developer, Rust）"
-    url: "https://jobs.ashbyhq.com/1password/c247ea98-bf31-45f0-a38b-1fe255909538"
     accessedAt: "2026-09-28"
   - label: "Bitwarden公式: 料金ページ（比較用）"
     url: "https://bitwarden.com/pricing/"
@@ -265,7 +261,7 @@ cancellation:
 :::
 
 :::guess
-一方、サーバー側の言語を明言した公式の文書は見当たらない。公式の採用ページがRustの開発職の歓迎条件に「Goでのバックエンドサービス構築」と「AWS」を並べていることから、クライアントの共通コアはRust、サーバーはGoとAWSという分担になっているとみられる。サーバーは暗号文を保管して受け渡すだけで、復号の鍵を持たない設計なので、重い処理と守るべき秘密はクライアントのRustに寄せ、サーバーはスケールしやすい言語で素直に作る、という役割分担と推測される。
+一方、サーバー側の言語を明言した公式の文書は見当たらない。2026年9月に確認した公式の採用ページが、Rustの開発職の歓迎条件に「Goでのバックエンドサービス構築」と「AWS」を並べていることから、クライアントの共通コアはRust、サーバーはGoとAWSという分担になっているとみられる。サーバーは暗号文を保管して受け渡すだけで、復号の鍵を持たない設計なので、重い処理と守るべき秘密はクライアントのRustに寄せ、サーバーはスケールしやすい言語で素直に作る、という役割分担と推測される。
 :::
 
 ## ビジネスモデル

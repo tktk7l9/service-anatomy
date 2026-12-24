@@ -6,7 +6,7 @@ lead: "Shipping and the pay-later fee are ¥330 each, however little you buy. On
 category: consumer-app
 tags: [e-commerce, marketplace, payments, aws, advertising]
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-23"
 expires:
   - date: "2027-02-28"
@@ -30,25 +30,25 @@ techStack:
     evidence: "The talk says the payment part of the cart was rewritten in Java and Spring Boot"
     evidenceUrl: "https://speakerdeck.com/zozotech/zozotown-cart-replace-modular-monolith-strategy"
   - layer: "Hosting"
-    name: "AWS (EKS / Lambda / S3)"
+    name: "AWS (EKS / Kinesis / S3)"
     confidence: confirmed
-    evidence: "The job listing names EKS, Lambda and S3"
-    evidenceUrl: "https://hrmos.co/pages/zozo/jobs/1809846973241688369"
+    evidence: "The official tech blog (2024-02-01) says the new cart runs on EKS and receives stock changes through Kinesis"
+    evidenceUrl: "https://techblog.zozo.com/entry/zozotown-cart-and-payment-system-replacement-phase2"
   - layer: "Cloud database"
-    name: "Amazon RDS for SQL Server"
+    name: "Amazon DynamoDB / Aurora MySQL"
     confidence: confirmed
-    evidence: "Listed in the job listing"
-    evidenceUrl: "https://hrmos.co/pages/zozo/jobs/1809846973241688369"
+    evidence: "The same post says cart stock moved to DynamoDB and the record of operations is kept in Aurora MySQL"
+    evidenceUrl: "https://techblog.zozo.com/entry/zozotown-cart-and-payment-system-replacement-phase2"
   - layer: "CI/CD"
     name: "GitHub Actions"
     confidence: confirmed
-    evidence: "Listed in the job listing"
-    evidenceUrl: "https://hrmos.co/pages/zozo/jobs/1809846973241688369"
+    evidence: "The official tech blog (2020-06-16) says GitHub Actions releases both the apps and the infrastructure"
+    evidenceUrl: "https://techblog.zozo.com/entry/zozotown-cicd-strategy"
   - layer: "Monitoring"
     name: "Datadog / Sentry / PagerDuty"
     confidence: confirmed
-    evidence: "Listed in the job listing"
-    evidenceUrl: "https://hrmos.co/pages/zozo/jobs/1809846973241688369"
+    evidence: "The official tech blog (2019-09-18) describes adding all three for monitoring"
+    evidenceUrl: "https://techblog.zozo.com/entry/zozotown-backend-monitoring"
 sources:
   - label: "ZOZOTOWN: guide for new customers (in Japanese)"
     url: "https://zozo.jp/welcome/"
@@ -95,9 +95,9 @@ sources:
   - label: "EC no Mikata: commission for shops (updated 2025-03-26, in Japanese)"
     url: "https://ecnomikata.com/ecnews/36523/"
     accessedAt: "2026-12-23"
-  - label: "pricey.jp: payment methods and the cash-on-delivery fee (June 2026, in Japanese)"
-    url: "https://www.pricey.jp/web/articles/5642"
-    accessedAt: "2026-12-23"
+  - label: "Puchisuta: payment methods and the cash-on-delivery fee (updated 2026-12-23, in Japanese)"
+    url: "https://puchisuta.jp/zozotown-paymentmethods/"
+    accessedAt: "2026-12-24"
   - label: "Business Insider Japan: ZOZOTOWN and the margins of its brands (2025-06-12, in Japanese)"
     url: "https://www.businessinsider.jp/article/what-makes-zozotown-remarkable/?page=2"
     accessedAt: "2026-12-23"
@@ -116,9 +116,9 @@ sources:
   - label: "ZOZO talk: splitting and moving the core business system (2025-11-20, in Japanese)"
     url: "https://speakerdeck.com/zozotech/from-monolith-to-hybrid-architecture"
     accessedAt: "2026-12-23"
-  - label: "ZOZO job listing: technology used to rebuild ZOZOTOWN (in Japanese)"
-    url: "https://hrmos.co/pages/zozo/jobs/1809846973241688369"
-    accessedAt: "2026-12-23"
+  - label: "ZOZO TECH BLOG: rebuilding the cart and moving its stock to the cloud (2024-02-01, in Japanese)"
+    url: "https://techblog.zozo.com/entry/zozotown-cart-and-payment-system-replacement-phase2"
+    accessedAt: "2026-12-24"
 aiTraining:
   plans:
     - name: "ZOZOTOWN (members)"
@@ -162,7 +162,7 @@ There is no monthly fee and there are no paid membership tiers. You pay the pric
 | Cash-on-delivery fee | ¥330 | When you pay at the door |
 
 :::fact
-Shipping rose from ¥250 to ¥330 on April 1, 2024 (Netshop Tantosha Forum). Same-day dispatch reached 41 prefectures when Okinawa was added on October 30, 2025 (same source). The tsuke-barai fee is from ZOZOTOWN's own page, and the cash-on-delivery fee from pricey.jp (as of June 2026).
+Shipping rose from ¥250 to ¥330 on April 1, 2024 (Netshop Tantosha Forum). Same-day dispatch reached 41 prefectures when Okinawa was added on October 30, 2025 (same source). The tsuke-barai fee is from ZOZOTOWN's own page, and the cash-on-delivery fee from Puchisuta (updated December 23, 2026).
 :::
 
 ::scorecard

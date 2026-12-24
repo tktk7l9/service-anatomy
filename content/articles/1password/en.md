@@ -6,7 +6,7 @@ lead: "1Password's security white paper spells out a worst case: a malicious dat
 category: saas
 tags: [password-manager, security, developer-tools, rust, end-to-end-encryption]
 publishedAt: "2026-09-28"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-21"
 serviceUrl: "https://1password.com/"
 # Affiliate link placeholder: the owner must join the 1Password affiliate program before enabling
@@ -55,8 +55,7 @@ techStack:
   - layer: "Backend"
     name: "Go"
     confidence: likely
-    evidence: "An official careers posting (Developer, Rust, listed in 2026) names \"strong experience building backend services in Go\" and \"hands-on experience with cloud infrastructure (AWS)\" as bonus points, and other roles list Go first among example backend languages. No official page states the server's language outright"
-    evidenceUrl: "https://jobs.ashbyhq.com/1password/c247ea98-bf31-45f0-a38b-1fe255909538"
+    evidence: "An official careers posting we checked on 2026-09-28 (Developer, Rust; since taken down) named \"strong experience building backend services in Go\" and \"hands-on experience with cloud infrastructure (AWS)\" as bonus points, and other roles list Go first among example backend languages. No official page states the server's language outright"
   - layer: "Cloud and regions"
     name: "AWS (us-east-1 / ca-central-1 / eu-central-1)"
     confidence: likely
@@ -125,9 +124,6 @@ sources:
     accessedAt: "2026-12-22"
   - label: "1Password official blog: Okta Support System incident and 1Password (2023)"
     url: "https://1password.com/blog/okta-incident"
-    accessedAt: "2026-09-28"
-  - label: "1Password official: Careers (Developer, Rust)"
-    url: "https://jobs.ashbyhq.com/1password/c247ea98-bf31-45f0-a38b-1fe255909538"
     accessedAt: "2026-09-28"
   - label: "Bitwarden official: Pricing (for comparison)"
     url: "https://bitwarden.com/pricing/"
@@ -267,7 +263,7 @@ In our observation (2026-09-28), my.1password.com, my.1password.ca, and my.1pass
 :::
 
 :::guess
-No official document states the server-side language, however. Since an official careers posting for a Rust developer lists "building backend services in Go" and "AWS" as bonus points, the split appears to be Rust for the shared client core and Go on AWS for the server. Because the server only stores and relays ciphertext and never holds the keys to decrypt it, the heavy lifting and the secrets worth guarding sit in the client's Rust code, while the server is built plainly in a language that scales easily — or so we infer.
+No official document states the server-side language, however. Since an official careers posting for a Rust developer that we checked in September 2026 listed "building backend services in Go" and "AWS" as bonus points, the split appears to be Rust for the shared client core and Go on AWS for the server. Because the server only stores and relays ciphertext and never holds the keys to decrypt it, the heavy lifting and the secrets worth guarding sit in the client's Rust code, while the server is built plainly in a language that scales easily — or so we infer.
 :::
 
 ## Business Model

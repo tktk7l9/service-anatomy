@@ -61,9 +61,9 @@ sources:
   - label: "TVer announcement: 100 million app downloads (2026-12-01, in Japanese)"
     url: "https://digitalpr.jp/r/149567"
     accessedAt: "2026-12-23"
-  - label: "TVer Fact Book (April 2026, PDF, in Japanese)"
-    url: "https://tver.co.jp/news/files/TVerFactbook_202604.pdf"
-    accessedAt: "2026-12-23"
+  - label: "TVer Fact Books (April 2026 edition, in Japanese)"
+    url: "https://tver.co.jp/company/fact-book"
+    accessedAt: "2026-12-24"
   - label: "Toyo Keizai Online: TVer's president on its growth (2026-09-12, in Japanese)"
     url: "https://toyokeizai.net/articles/-/957351?display=b"
     accessedAt: "2026-12-23"
@@ -91,9 +91,9 @@ sources:
   - label: "TVer Privacy Center: what data is collected (in Japanese)"
     url: "https://privacy.tver.jp/what-data/"
     accessedAt: "2026-12-23"
-  - label: "TVer: apology for an app bug and improper handling of data (2023-10-26, in Japanese)"
-    url: "https://tver.co.jp/news/20231026.html"
-    accessedAt: "2026-12-23"
+  - label: "Oricon News: TVer apologizes for an app bug and improper handling of data (2023-10-26, in Japanese)"
+    url: "https://www.oricon.co.jp/news/2300381/full/"
+    accessedAt: "2026-12-24"
   - label: "TVer Tech Blog: where the infrastructure stands (2025-12-11, in Japanese)"
     url: "https://techblog.tver.co.jp/entry/nishio/tver-infra-architecture"
     accessedAt: "2026-12-23"
@@ -230,7 +230,7 @@ The official help says answers to the questionnaire are used to improve the serv
 To stop your data from being used for ads, turn off the advertising ID on the device itself. You will see just as many ads, but they will not be matched to your viewing or profile (TVer's privacy center).
 
 :::fact
-In October 2023 TVer found that a bug in its iPhone app had been undoing this kind of opt-out. On about 450,000 devices, information such as programs watched, birth year and month, postal code and gender had gone to outside companies. Names and email addresses were not included (TVer's notice).
+In October 2023 TVer found that a bug in its iPhone app had been undoing this kind of opt-out. On about 450,000 devices, information such as programs watched, birth year and month, postal code and gender had gone to outside companies. Names and email addresses were not included (TVer's announcement, Oricon News).
 :::
 
 You are not asked for your name or phone number. Even so, birth year and month, gender and postal code together are quite enough to be useful to advertisers. What is collected and where to stop it are both published, so it is worth knowing before you use it.

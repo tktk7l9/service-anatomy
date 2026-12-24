@@ -6,7 +6,7 @@ lead: "Several people travel together and rent one house. Airbnb made that an or
 category: consumer-app
 tags: [travel, marketplace, payments, ai, privacy]
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-23"
 expires:
   - date: "2027-03-09"
@@ -22,8 +22,8 @@ techStack:
   - layer: "Data access layer"
     name: "Viaduct (GraphQL)"
     confidence: confirmed
-    evidence: "An official job posting describes it as the GraphQL layer that unifies online data and carries more than 70% of API traffic"
-    evidenceUrl: "https://careers.airbnb.com/positions/7823003/"
+    evidence: "The official tech blog (2025-09-17) describes it as the GraphQL layer that unifies online data. Airbnb has also released it as open source"
+    evidenceUrl: "https://airbnb.tech/data/viaduct-five-years-on-modernizing-the-data-oriented-service-mesh/"
   - layer: "Long-running workflows"
     name: "Skipper (Java / Kotlin)"
     confidence: confirmed
@@ -97,9 +97,9 @@ sources:
   - label: "Airbnb Tech Blog: extending the sequence recommender with Chronon (2026-09-23)"
     url: "https://airbnb.tech/ai-ml/the-guest-journey-updated-in-real-time-extending-airbnbs-sequence-recommender-with-chronon/"
     accessedAt: "2026-12-23"
-  - label: "Airbnb Careers: Senior Software Engineer, Viaduct Backend GraphQL"
-    url: "https://careers.airbnb.com/positions/7823003/"
-    accessedAt: "2026-12-23"
+  - label: "Airbnb Tech Blog: Viaduct, five years on (2025-09-17)"
+    url: "https://airbnb.tech/data/viaduct-five-years-on-modernizing-the-data-oriented-service-mesh/"
+    accessedAt: "2026-12-24"
   - label: "Travel Voice: the CEO on bookings that come through AI (2026-03-06, in Japanese)"
     url: "https://www.travelvoice.jp/20260306-159269"
     accessedAt: "2026-12-23"
@@ -247,7 +247,7 @@ Keep the conversation in the app's messages. If you settle things by phone only,
 Rooms, bookings, prices, reviews, identity checks: one screen needs a lot of data. Airbnb gathered access to it into one place.
 
 :::fact
-Viaduct lets teams fetch most of the company's online data through a single GraphQL interface. More than 70% of its API traffic passes through it. It has run for over six years, and a major rewrite is under way (official job posting).
+Viaduct lets teams fetch most of the company's online data through a single GraphQL interface. Its traffic grew eightfold in the five years from 2020, and over 75% of the requests come from systems inside the company. Airbnb has also released it as open source (its official tech blog, September 2025).
 :::
 
 :::fact

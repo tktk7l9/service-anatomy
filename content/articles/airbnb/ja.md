@@ -6,7 +6,7 @@ lead: "数人の旅行で、1軒の家を借りる。Airbnbは、その選択肢
 category: consumer-app
 tags: [travel, marketplace, payments, ai, privacy]
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-23"
 expires:
   - date: "2027-03-09"
@@ -22,8 +22,8 @@ techStack:
   - layer: "データの窓口"
     name: "Viaduct (GraphQL)"
     confidence: confirmed
-    evidence: "公式の求人が、APIの通信の70%超が通る、社内のデータをまとめるGraphQLの基盤だと説明"
-    evidenceUrl: "https://careers.airbnb.com/positions/7823003/"
+    evidence: "公式の技術ブログ（2025-09-17）が、社内のデータを1つにまとめるGraphQLの基盤だと説明。オープンソースでも公開した"
+    evidenceUrl: "https://airbnb.tech/data/viaduct-five-years-on-modernizing-the-data-oriented-service-mesh/"
   - layer: "長く続く手続きの実行"
     name: "Skipper (Java / Kotlin)"
     confidence: confirmed
@@ -97,9 +97,9 @@ sources:
   - label: "Airbnb技術ブログ: Chrononによる、その場で変わるおすすめ（2026-09-23）"
     url: "https://airbnb.tech/ai-ml/the-guest-journey-updated-in-real-time-extending-airbnbs-sequence-recommender-with-chronon/"
     accessedAt: "2026-12-23"
-  - label: "Airbnb採用ページ: Viaductの開発者の募集"
-    url: "https://careers.airbnb.com/positions/7823003/"
-    accessedAt: "2026-12-23"
+  - label: "Airbnb公式技術ブログ: Viaductの5年とオープンソース化（2025-09-17）"
+    url: "https://airbnb.tech/data/viaduct-five-years-on-modernizing-the-data-oriented-service-mesh/"
+    accessedAt: "2026-12-24"
   - label: "トラベルボイス: AI経由の予約についてのCEOの発言（2026-03-06）"
     url: "https://www.travelvoice.jp/20260306-159269"
     accessedAt: "2026-12-23"
@@ -247,7 +247,7 @@ Airbnbでいちばん後悔しやすいのは、値段ではなく期限だ。�
 部屋、予約、料金、口コミ、本人確認。画面を1つ出すのに、たくさんのデータがいる。Airbnbは、その窓口を1つにまとめた。
 
 :::fact
-「Viaduct」は、社内のほとんどのデータを1つのGraphQLの窓口から取り出せるようにする仕組みだ。APIの通信の70%超が、ここを通る。6年以上使われていて、大きな作り直しが進んでいる（公式の求人）。
+「Viaduct」は、社内のほとんどのデータを1つのGraphQLの窓口から取り出せるようにする仕組みだ。2020年からの5年で、通る通信は8倍に増えた。問い合わせの75%超は、社内の仕組みどうしのものだ。いまはオープンソースとしても公開している（公式の技術ブログ、2025年9月）。
 :::
 
 :::fact

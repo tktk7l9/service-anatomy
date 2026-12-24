@@ -6,7 +6,7 @@ lead: "Make's pricing page says \"Core plan, $9 a month for 10,000 credits\" (th
 category: saas
 tags: [no-code, automation, ai, mcp, aws, small-business]
 publishedAt: "2026-09-30"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.make.com/en"
 # Affiliate link placeholder: Make runs its own public affiliate program
@@ -34,9 +34,9 @@ techStack:
     evidence: "The developer docs state that requests go to {zone_url}/api/v2/... with an Authorization: Token {token} header, where zone_url is for example https://eu1.make.com. Rate limits are Core 60, Pro 120, Teams 240 and Enterprise 1,000 requests per minute; exceeding them returns 429 with \"Requests limit for organization exceeded, please try again later.\" Most endpoints are reserved for paid plans and may not be accessible on the free tier"
     evidenceUrl: "https://developers.make.com/api-documentation/getting-started/rate-limiting"
   - layer: "AI agent integration (MCP)"
-    name: "Hosted Make MCP server (mcp.make.com, OAuth) + legacy open-source make-mcp-server (TypeScript, MIT)"
+    name: "Hosted Make MCP server (mcp.make.com, OAuth)"
     confidence: confirmed
-    evidence: "The developer docs state that the Make MCP server lets AI systems such as LLMs run scenarios, view and modify scenarios with their connections and webhooks, and manage teams and organizations, connecting via https://mcp.make.com (OAuth), https://<MAKE_ZONE>/mcp/u/<MCP_TOKEN>, or https://<MAKE_ZONE>/mcp with the token in the Authorization header. GitHub's integromat/make-mcp-server is TypeScript under the MIT license, takes MAKE_API_KEY, MAKE_ZONE and MAKE_TEAM as environment variables, and exposes on-demand scenarios as tools. Its README recommends the newer cloud-based version for most use cases"
+    evidence: "The developer docs state that the Make MCP server lets AI systems such as LLMs run scenarios, view and modify scenarios with their connections and webhooks, and manage teams and organizations, connecting via https://mcp.make.com (OAuth), https://<MAKE_ZONE>/mcp/u/<MCP_TOKEN>, or https://<MAKE_ZONE>/mcp with the token in the Authorization header."
     evidenceUrl: "https://developers.make.com/mcp-server"
   - layer: "Models behind Make's own AI provider"
     name: "OpenAI GPT-6 Luna (Small / Medium) + GPT-6.1 Terra (Large)"
@@ -139,9 +139,6 @@ sources:
   - label: "Make Developers: Make MCP server"
     url: "https://developers.make.com/mcp-server"
     accessedAt: "2026-10-01"
-  - label: "GitHub: integromat/make-mcp-server"
-    url: "https://github.com/integromat/make-mcp-server"
-    accessedAt: "2026-10-01"
   - label: "GitHub: integromat (organization)"
     url: "https://github.com/integromat"
     accessedAt: "2026-10-01"
@@ -216,7 +213,7 @@ According to the official Security page, Make's infrastructure resides within Am
 :::fact
 According to the developer docs, the Make API lives under {zone_url}/api/v2/, where zone_url is the zone the organization is hosted in (for example https://eu1.make.com), and authentication is an Authorization header carrying the word "Token" and the token. Rate limits are per organization plan: Core 60, Pro 120, Teams 240 and Enterprise 1,000 requests per minute, with a 429 and "Requests limit for organization exceeded, please try again later." beyond that. Most endpoints are reserved for paid plans.
 
-The MCP server connects at https://mcp.make.com with OAuth or at https://<MAKE_ZONE>/mcp/u/<MCP_TOKEN> with a token, and can run scenarios, view and modify scenarios, connections and webhooks, and manage teams and organizations. GitHub's integromat/make-mcp-server is the older TypeScript, MIT-licensed version: it takes MAKE_API_KEY, MAKE_ZONE (for example eu2.make.com) and MAKE_TEAM as environment variables and exposes on-demand scenarios as tools with parsed parameter descriptions for AI assistants. Its README recommends the cloud-based version for most use cases.
+The MCP server connects at https://mcp.make.com with OAuth or at https://<MAKE_ZONE>/mcp/u/<MCP_TOKEN> with a token, and can run scenarios, view and modify scenarios, connections and webhooks, and manage teams and organizations. An older version that ran on your own machine (make-mcp-server) had been public on GitHub since March 2025. Its README recommended the cloud version, and as of December 24, 2026 the repository is no longer public, so a new setup only needs the cloud version.
 :::
 
 :::fact

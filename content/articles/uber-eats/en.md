@@ -6,7 +6,7 @@ lead: "Delivery is expensive. In 2026 Uber Eats set out to break that belief its
 category: consumer-app
 tags: [marketplace, subscription, ai, payments, search]
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-23"
 expires:
   - date: "2026-12-31"
@@ -72,9 +72,9 @@ sources:
   - label: "aumo: how Uber Eats fees work (updated 2026-12-01, in Japanese)"
     url: "https://aumo.jp/articles/646619"
     accessedAt: "2026-12-23"
-  - label: "aumo: what shops pay (as of January 2026, in Japanese)"
-    url: "https://aumo.jp/articles/967047"
-    accessedAt: "2026-12-23"
+  - label: "aumo: the commission shops pay (in Japanese)"
+    url: "https://business.aumo.jp/column/ubereats-commission-store"
+    accessedAt: "2026-12-24"
   - label: "Uber: same price as the shop, scope and conditions (in Japanese)"
     url: "https://www.uber.com/jp/ja/blog/ue-isp-2026"
     accessedAt: "2026-12-23"
@@ -269,7 +269,7 @@ It searches billions of items. Cutting the candidates compared in one place from
 Money comes in from three directions: shops, people who order, and monthly fees from members.
 
 :::fact
-Shops are reported to pay 35% of sales on delivery orders and 12% on pickup orders (aumo, as of January 2026). Worldwide, members order about 2.5 times as often as others and account for more than half of sales (Impress Watch).
+Shops are reported to pay 35% of sales on delivery orders, 15% when they deliver the food themselves and 12% on pickup orders (aumo, checked in December 2026). Worldwide, members order about 2.5 times as often as others and account for more than half of sales (Impress Watch).
 :::
 
 :::guess

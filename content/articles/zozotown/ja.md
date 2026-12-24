@@ -6,7 +6,7 @@ lead: "送料もツケ払いの手数料も、買う金額に関係なく330円�
 category: consumer-app
 tags: [e-commerce, marketplace, payments, aws, advertising]
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-23"
 expires:
   - date: "2027-02-28"
@@ -30,25 +30,25 @@ techStack:
     evidence: "カートの決済まわりをJavaとSpring Bootで書き直したと登壇資料にある"
     evidenceUrl: "https://speakerdeck.com/zozotech/zozotown-cart-replace-modular-monolith-strategy"
   - layer: "動かす場所"
-    name: "AWS (EKS / Lambda / S3)"
+    name: "AWS (EKS / Kinesis / S3)"
     confidence: confirmed
-    evidence: "求人の利用技術の一覧に、EKS、Lambda、S3が挙がっている"
-    evidenceUrl: "https://hrmos.co/pages/zozo/jobs/1809846973241688369"
+    evidence: "公式の技術ブログ（2024-02-01）に、カートの新しい仕組みをEKSで動かし、在庫の変化をKinesisで受け取るとある"
+    evidenceUrl: "https://techblog.zozo.com/entry/zozotown-cart-and-payment-system-replacement-phase2"
   - layer: "クラウドのデータベース"
-    name: "Amazon RDS for SQL Server"
+    name: "Amazon DynamoDB / Aurora MySQL"
     confidence: confirmed
-    evidence: "求人の利用技術の一覧にある"
-    evidenceUrl: "https://hrmos.co/pages/zozo/jobs/1809846973241688369"
+    evidence: "同じ記事に、カートの在庫をDynamoDBへ移し、操作の記録をAurora MySQLに残すとある"
+    evidenceUrl: "https://techblog.zozo.com/entry/zozotown-cart-and-payment-system-replacement-phase2"
   - layer: "自動テストと公開"
     name: "GitHub Actions"
     confidence: confirmed
-    evidence: "求人の利用技術の一覧にある"
-    evidenceUrl: "https://hrmos.co/pages/zozo/jobs/1809846973241688369"
+    evidence: "公式の技術ブログ（2020-06-16）に、アプリと土台の両方の公開にGitHub Actionsを使うとある"
+    evidenceUrl: "https://techblog.zozo.com/entry/zozotown-cicd-strategy"
   - layer: "監視"
     name: "Datadog / Sentry / PagerDuty"
     confidence: confirmed
-    evidence: "求人の利用技術の一覧にある"
-    evidenceUrl: "https://hrmos.co/pages/zozo/jobs/1809846973241688369"
+    evidence: "公式の技術ブログ（2019-09-18）に、3つを見張りに入れたとある"
+    evidenceUrl: "https://techblog.zozo.com/entry/zozotown-backend-monitoring"
 sources:
   - label: "ZOZOTOWN公式: はじめての方へ（返品、即日配送、ツケ払い）"
     url: "https://zozo.jp/welcome/"
@@ -95,9 +95,9 @@ sources:
   - label: "ECのミカタ: 出店の手数料（2025-03-26更新）"
     url: "https://ecnomikata.com/ecnews/36523/"
     accessedAt: "2026-12-23"
-  - label: "pricey.jp: 支払い方法と代金引換の手数料（2026年6月時点）"
-    url: "https://www.pricey.jp/web/articles/5642"
-    accessedAt: "2026-12-23"
+  - label: "プチスタ: 支払い方法と代金引換の手数料（2026-12-23更新）"
+    url: "https://puchisuta.jp/zozotown-paymentmethods/"
+    accessedAt: "2026-12-24"
   - label: "Business Insider Japan: ZOZOTOWNと出店ブランドの採算（2025-06-12）"
     url: "https://www.businessinsider.jp/article/what-makes-zozotown-remarkable/?page=2"
     accessedAt: "2026-12-23"
@@ -116,9 +116,9 @@ sources:
   - label: "ZOZOの登壇資料: 基幹システムを分けて移す（2025-11-20）"
     url: "https://speakerdeck.com/zozotech/from-monolith-to-hybrid-architecture"
     accessedAt: "2026-12-23"
-  - label: "ZOZOの求人: ZOZOTOWNの作り直しに使う技術"
-    url: "https://hrmos.co/pages/zozo/jobs/1809846973241688369"
-    accessedAt: "2026-12-23"
+  - label: "ZOZO TECH BLOG: カートの作り直しと、在庫のクラウドへの移行（2024-02-01）"
+    url: "https://techblog.zozo.com/entry/zozotown-cart-and-payment-system-replacement-phase2"
+    accessedAt: "2026-12-24"
 aiTraining:
   plans:
     - name: "ZOZOTOWN（会員）"
@@ -162,7 +162,7 @@ ZOZOTOWNは、8,500以上のブランドの服や靴をまとめて買える通�
 | 代金引換の手数料 | 330円 | 受け取るときに払うとき |
 
 :::fact
-送料は2024年4月1日に250円から330円へ上がった（ネットショップ担当者フォーラム）。即日配送の対象は、2025年10月30日に沖縄県が加わって41都道府県になった（同）。ツケ払いの手数料はZOZOTOWN公式、代金引換の手数料はpricey.jp（2026年6月時点）による。
+送料は2024年4月1日に250円から330円へ上がった（ネットショップ担当者フォーラム）。即日配送の対象は、2025年10月30日に沖縄県が加わって41都道府県になった（同）。ツケ払いの手数料はZOZOTOWN公式、代金引換の手数料はプチスタ（2026年12月23日更新）による。
 :::
 
 ::scorecard

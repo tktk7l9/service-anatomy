@@ -6,7 +6,7 @@ lead: "ブラウザはゲームエンジンを動かす場所ではない、と�
 category: productivity
 tags: [design-tool, webassembly, collaboration, rust, ipo]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.figma.com/"
 vendor: "Figma, Inc."
@@ -89,9 +89,9 @@ sources:
   - label: "Figma公式: 料金"
     url: "https://www.figma.com/ja-jp/pricing/"
     accessedAt: "2026-12-23"
-  - label: "Figmaヘルプセンター: 料金とシートの変更（2025年3月11日から、英語）"
-    url: "https://help.figma.com/hc/en-us/articles/27468498501527"
-    accessedAt: "2026-12-23"
+  - label: "Figma公式ブログ: 料金とシートの変更（2025年3月11日から、英語）"
+    url: "https://www.figma.com/blog/billing-experience-update-2025/"
+    accessedAt: "2026-12-24"
 aiTraining:
   plans:
     - name: "Starter・Professional"

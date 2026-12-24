@@ -6,7 +6,7 @@ lead: "出前は高い。その常識を、Uber Eatsは2026年に自分で壊し
 category: consumer-app
 tags: [marketplace, subscription, ai, payments, search]
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-23"
 expires:
   - date: "2026-12-31"
@@ -72,9 +72,9 @@ sources:
   - label: "aumo: Uber Eatsの手数料の仕組み（2026-12-01更新）"
     url: "https://aumo.jp/articles/646619"
     accessedAt: "2026-12-23"
-  - label: "aumo: 加盟店の費用（2026年1月時点）"
-    url: "https://aumo.jp/articles/967047"
-    accessedAt: "2026-12-23"
+  - label: "aumo: 店が払う手数料"
+    url: "https://business.aumo.jp/column/ubereats-commission-store"
+    accessedAt: "2026-12-24"
   - label: "Uber公式: 「お店と同価格」の対象と注意"
     url: "https://www.uber.com/jp/ja/blog/ue-isp-2026"
     accessedAt: "2026-12-23"
@@ -269,7 +269,7 @@ Woltは3月4日に日本でのサービスを終えた。KDDIの子会社が運�
 お金は、3つの方向から入る。店、注文する人、そして会員の月額だ。
 
 :::fact
-店が払う手数料は、配達の注文で売上の35%、持ち帰りの注文で12%と紹介されている（aumo、2026年1月時点）。会員は世界で、会員でない人の約2.5倍注文し、売上の半分を超える（Impress Watch）。
+店が払う手数料は、配達の注文で売上の35%、店が自分で届ける注文で15%、持ち帰りの注文で12%と紹介されている（aumo、2026年12月確認）。会員は世界で、会員でない人の約2.5倍注文し、売上の半分を超える（Impress Watch）。
 :::
 
 :::guess

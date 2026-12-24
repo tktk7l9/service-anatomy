@@ -6,7 +6,7 @@ lead: "The conventional wisdom was that browsers weren't built to run game engin
 category: productivity
 tags: [design-tool, webassembly, collaboration, rust, ipo]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.figma.com/"
 vendor: "Figma, Inc."
@@ -89,9 +89,9 @@ sources:
   - label: "Figma: pricing (Japanese page)"
     url: "https://www.figma.com/ja-jp/pricing/"
     accessedAt: "2026-12-23"
-  - label: "Figma Help Center: updates to pricing, seats and billing (from March 11, 2025)"
-    url: "https://help.figma.com/hc/en-us/articles/27468498501527"
-    accessedAt: "2026-12-23"
+  - label: "Figma blog: updates to pricing, seats and billing (from March 11, 2025)"
+    url: "https://www.figma.com/blog/billing-experience-update-2025/"
+    accessedAt: "2026-12-24"
 aiTraining:
   plans:
     - name: "Starter, Professional"

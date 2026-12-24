@@ -6,7 +6,7 @@ lead: "The score is not the average of the reviews, and the first search results
 category: consumer-app
 tags: [restaurant, search, marketplace, advertising, mobile-app]
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-23"
 expires:
   - date: "2026-12-28"
@@ -22,28 +22,28 @@ techStack:
   - layer: "Web framework"
     name: "Ruby on Rails"
     confidence: confirmed
-    evidence: "A job listing says the site was rebuilt on Ruby on Rails in 2007 and has used it ever since"
-    evidenceUrl: "https://hrmos.co/pages/kakakucom/jobs/1011010"
+    evidence: "The official tech blog (2025-12-24) says it moved from ASP and SQL Server to Rails and MySQL in October 2007"
+    evidenceUrl: "https://tech-blog.tabelog.com/entry/advent-calendar-20251224"
   - layer: "Database and messaging"
     name: "MySQL / Apache Kafka / Debezium"
     confidence: confirmed
-    evidence: "The job listing names MySQL, Kafka and Debezium for change data capture"
-    evidenceUrl: "https://hrmos.co/pages/kakakucom/jobs/1011010"
+    evidence: "The official tech blog (2022-10-31) says Debezium picks up changes in MySQL and Kafka carries them to search and other systems"
+    evidenceUrl: "https://tech-blog.tabelog.com/entry/debezium-usecases-in-tabelog"
   - layer: "API"
-    name: "GraphQL (Apollo)"
+    name: "GraphQL"
     confidence: confirmed
-    evidence: "The job listing includes GraphQL (Apollo)"
-    evidenceUrl: "https://hrmos.co/pages/kakakucom/jobs/1011010"
+    evidence: "The official tech blog (2025-06-25) says Tabelog Note, a tool for restaurants, uses GraphQL"
+    evidenceUrl: "https://tech-blog.tabelog.com/entry/graphql-schema-as-shared-language"
   - layer: "Hosting"
-    name: "Kubernetes / on-premises / GCP / AWS"
+    name: "Kubernetes / on-premises / Google Cloud"
     confidence: confirmed
-    evidence: "The job listing names its own data centres, GCP, AWS and Kubernetes"
-    evidenceUrl: "https://hrmos.co/pages/kakakucom/jobs/1011010"
+    evidence: "The official tech blog (2024-11-26) describes a move to Kubernetes inside its data centre, with logs collected in Google Cloud"
+    evidenceUrl: "https://tech-blog.tabelog.com/entry/tabelog-kubernetes-migration"
   - layer: "Monitoring"
-    name: "OpenTelemetry / New Relic / Prometheus / Sentry"
+    name: "New Relic / Prometheus"
     confidence: confirmed
-    evidence: "Listed in the job listing"
-    evidenceUrl: "https://hrmos.co/pages/kakakucom/jobs/1011010"
+    evidence: "The official tech blog (2023-10-19) says metrics gathered with Prometheus are kept and watched in New Relic"
+    evidenceUrl: "https://tech-blog.tabelog.com/entry/monitoring-on-premise-kubernetes"
 sources:
   - label: "Tabelog: how scores and rankings work (in Japanese)"
     url: "https://tabelog.com/help/score/"
@@ -84,9 +84,15 @@ sources:
   - label: "Timeline of the Hanryumura v. Kakaku.com case (in Japanese)"
     url: "https://scrapbox.io/jcomp/%E9%9F%93%E6%B5%81%E6%9D%91%E5%AF%BE%E3%82%AB%E3%82%AB%E3%82%AF%E3%82%B3%E3%83%A0%E9%A3%9F%E3%81%B9%E3%83%AD%E3%82%B0"
     accessedAt: "2026-12-23"
-  - label: "Kakaku.com job listing: technology behind Tabelog (in Japanese)"
-    url: "https://hrmos.co/pages/kakakucom/jobs/1011010"
-    accessedAt: "2026-12-23"
+  - label: "Tabelog Tech Blog: the early rebuild, and AI (2025-12-24, in Japanese)"
+    url: "https://tech-blog.tabelog.com/entry/advent-calendar-20251224"
+    accessedAt: "2026-12-24"
+  - label: "Tabelog Tech Blog: the move to Kubernetes (2024-11-26, in Japanese)"
+    url: "https://tech-blog.tabelog.com/entry/tabelog-kubernetes-migration"
+    accessedAt: "2026-12-24"
+  - label: "Tabelog Tech Blog: how it uses Debezium (2022-10-31, in Japanese)"
+    url: "https://tech-blog.tabelog.com/entry/debezium-usecases-in-tabelog"
+    accessedAt: "2026-12-24"
   - label: "The Shashi: history and results of Tabelog (in Japanese)"
     url: "https://the-shashi.com/tse/2371/decisions/tabelog-2005/"
     accessedAt: "2026-12-23"
@@ -273,7 +279,7 @@ These are two separate incidents. The reports we read do not mention leaked pass
 ::techstack
 
 :::fact
-Tabelog was rebuilt on Ruby on Rails in 2007 and has been grown from there. Today it combines its own data centres with GCP and AWS, and connects its systems through Kafka. Developers also use Claude Code and Devin (Kakaku.com job listing).
+The present foundation dates from October 2007, when the site was rebuilt on Ruby on Rails. The switch failed three times and succeeded on the fourth. Tabelog has grown it ever since and still runs it in its own data centre. When a restaurant's details change, Kafka carries the change to search and other systems. Developers also use Cursor, Devin and Claude Code (Tabelog Tech Blog).
 :::
 
 The way in for the December incident was not this live system.
