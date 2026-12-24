@@ -351,6 +351,12 @@
     "siteName": "GitHub",
     "fetchedAt": "2026-11-02"
   },
+  "google-maps": {
+    "url": "https://www.google.com/maps",
+    "title": "Google マップ",
+    "fetchedAt": "2026-12-24",
+    "siteName": "Google マップ"
+  },
   "google-workspace": {
     "url": "https://workspace.google.com/intl/ja/",
     "title": "ビジネスアプリとコラボレーションツール | Google Workspace",
