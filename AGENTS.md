@@ -130,6 +130,9 @@ tech editorial (magazine-style) design.
   checked from a script, open them in a browser only when something looks off. **Skipped** — `sec.gov` requires a
   personal contact in the User-Agent, which this project never sends, so it is never contacted.
   `-- --ci` exits 1 only on dead or other errors.
+- `.github/workflows/content-report.yml` runs both checks on the 2nd of every month (and by hand, with "Run workflow") and
+  writes dead links, overdue articles and passed dates to one Issue. No Issue means there was nothing to do; the full output is
+  in the run's summary.
 - Paragraph length: one paragraph holds at most 480 characters in ja and 1,000 in en (`src/engine/content/paragraphs.ts`,
   checked by the content tests); longer ones read as a wall of text on a phone. Split at a sentence where the topic
   changes: a `:::fact` or `:::guess` block may hold several paragraphs.
