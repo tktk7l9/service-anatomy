@@ -5,7 +5,7 @@ lead: "Both let you pay with nothing but your phone. They are good at different 
 slugA: "paypay"
 slugB: "mobile-suica"
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-23"
 expires:
   - date: "2027-03-12"
@@ -43,9 +43,9 @@ sources:
   - label: "Dot Money Magazine: Suica travel points and what is excluded (2026-08-09, in Japanese)"
     url: "https://magazine.d-money.jp/creditcard/emoney/suica-travel-points/"
     accessedAt: "2026-12-23"
-  - label: "JR East: Suica refunds and the fee (updated 2025-06-27, in Japanese)"
-    url: "https://media.jreast.co.jp/articles/475"
-    accessedAt: "2026-12-23"
+  - label: "Mobile Suica help: how to get a refund, and the fee (in Japanese)"
+    url: "https://msfaq.mobilesuica.com/faq/show/117?site_domain=default"
+    accessedAt: "2026-12-24"
   - label: "ITmedia Mobile: does Suica open the gate on a phone with a dead battery? (2024-04-27, in Japanese)"
     url: "https://www.itmedia.co.jp/mobile/spv/2404/27/news031.html"
     accessedAt: "2026-12-23"
@@ -178,7 +178,7 @@ What they share is that **money already loaded could be used**. Keep a few thous
 | --- | --- | --- |
 | You lost your phone | Call the 24-hour line to stop the account. Log in on a new phone with the same number to get your balance back | Reissue it on the member site. The balance is usable the next day |
 | Someone used it | Compensation is available, with conditions such as applying within 60 days | You may be charged for what is used before the suspension takes effect |
-| Turning the balance into cash | Money added after the identity check can go to a bank: ¥100 for most banks, free to PayPay Bank | Close the account and get a refund, for a ¥220 fee |
+| Turning the balance into cash | Money added after the identity check can go to a bank: ¥100 for most banks, free to PayPay Bank | Close the account and get a refund, for a ¥220 fee; no fee once the balance is used up |
 
 :::fact
 A PayPay balance does not expire, except for limited-time points. Points and "PayPay Money Lite" cannot be sent to a bank, though. Transfers to Sumitomo Mitsui Banking Corporation are free up to five times a month.

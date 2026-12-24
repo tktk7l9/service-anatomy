@@ -6,7 +6,7 @@ lead: "毎朝、何も考えずにかざしている。そのモバイルSuica�
 category: consumer-app
 tags: [payments, mobile-app, points, travel, family]
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-23"
 expires:
   - date: "2027-03-12"
@@ -106,6 +106,9 @@ sources:
   - label: "JR東日本公式: Suicaのデータの使い方と除外の申し込み"
     url: "https://www.jreast.co.jp/suica/corporate/suicadata/"
     accessedAt: "2026-12-23"
+  - label: "モバイルSuica公式: 払いもどしの手順と手数料"
+    url: "https://msfaq.mobilesuica.com/faq/show/117?site_domain=default"
+    accessedAt: "2026-12-24"
   - label: "Wikipedia: モバイルSuica（沿革）"
     url: "https://ja.wikipedia.org/wiki/モバイルSuica"
     accessedAt: "2026-12-23"
@@ -181,6 +184,18 @@ Suicaのマークがある店で、teppayが使えるとは限らない。逆も
 :::
 
 壊れてから登録しようとしても間に合わない。iPhoneのウォレットだけで使っている人は、動いているうちに会員登録をしておくと、選べる手が増える。
+
+## やめるときは、teppayから使い切る
+
+Suicaの残高は、払い戻しができる。teppayの残高は、できない。やめると決めたら、順番が大事になる。
+
+1. teppayの残高を使い切る。すべてのSuicaを払い戻すと退会になり、teppayの登録も消えて、残った分は返ってこない。
+2. Suicaの残高も、できれば使い切る。残っていれば220円の手数料がかかるが、使い切ってからなら無料だ。
+3. アプリか会員メニューサイトで、Suicaを1枚ずつ払い戻す。受け付けは午前5時から午後11時45分まで。
+
+:::fact
+お金は、2週間から1か月ほどで、指定した国内の口座に振り込まれる。代わりに手続きをしてもらうことはできない。スマートフォンのアプリを消したり、残高をサーバーに預けたりしただけでは、返金されない（モバイルSuica公式）。
+:::
 
 ## 2026年の夏、何が止まり、何が動いたか
 

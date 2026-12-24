@@ -5,7 +5,7 @@ lead: "In March 2026 Demae-can dropped its delivery fee and Uber Eats matched it
 slugA: "demaecan"
 slugB: "uber-eats"
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-23"
 expires:
   - date: "2027-01-31"
@@ -114,7 +114,7 @@ Look at how to leave before you join. Both renew by themselves. Uber One can be 
 ## Which shops, and how fast
 
 :::fact
-About 140,000 shops took an order on Uber Eats in the most recent month (October 2026). Demae-can says in a job posting that it has more than 100,000. They count differently, so the numbers cannot be compared directly. One guide puts the usual delivery distance at 5 to 6 km for Uber Eats and about 3 km for Demae-can (Oishii Delivery).
+About 140,000 shops took an order on Uber Eats in the most recent month (October 2026). Demae-can announced in December 2021 that it had more than 100,000. They count differently, so the numbers cannot be compared directly. One guide puts the usual delivery distance at 5 to 6 km for Uber Eats and about 3 km for Demae-can (Oishii Delivery).
 :::
 
 Guides say that small shops and cafés in town are more common on Uber Eats, and chains and restaurants that have always delivered by themselves on Demae-can. Because some shops deliver on their own, Demae-can can be the one that works in the suburbs.

@@ -6,7 +6,7 @@ lead: "note's front page has no ranking. The company has explained again and aga
 category: media
 tags: [creator-economy, publishing, subscription, nextjs, ruby-on-rails, llm, aws, ai]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-21"
 serviceUrl: "https://note.com/"
 # Affiliate link placeholder: no public affiliate or referral program for note pro or note
@@ -55,14 +55,14 @@ techStack:
     name: "Claude (all employees) / Claude Code"
     confidence: confirmed
     evidence: "The earnings presentation for the third quarter of the fiscal year ending November 2026 (2026-10-06) states that Claude was distributed to all employees as a shared AI tool, that executives and managers took hands-on Claude Code training, and that development now runs requirements, design and coding together with AI agents"
-    evidenceUrl: "https://www.release.tdnet.info/inbs/140120261006546608.pdf"
+    evidenceUrl: "https://contents.xj-storage.jp/xcontents/AS05592/6d2bc4c8/66e2/450e/b2ce/44e13568428f/140120261006546608.pdf"
 sources:
   - label: "note inc.: Earnings presentation, Q3 of FY ending November 2026 (2026-10-06)"
-    url: "https://www.release.tdnet.info/inbs/140120261006546608.pdf"
-    accessedAt: "2026-10-06"
+    url: "https://contents.xj-storage.jp/xcontents/AS05592/6d2bc4c8/66e2/450e/b2ce/44e13568428f/140120261006546608.pdf"
+    accessedAt: "2026-12-24"
   - label: "note inc.: Summary of financial results, Q3 of FY ending November 2026 (2026-10-06)"
-    url: "https://www.release.tdnet.info/inbs/140120261006546607.pdf"
-    accessedAt: "2026-10-06"
+    url: "https://contents.xj-storage.jp/xcontents/AS05592/34f863aa/8afb/47d6/95ca/3e370be0675a/140120261006546607.pdf"
+    accessedAt: "2026-12-24"
   - label: "note pro (official, pricing)"
     url: "https://pro.lp-note.com/"
     accessedAt: "2026-10-06"

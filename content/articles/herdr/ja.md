@@ -6,7 +6,7 @@ lead: "ノートPCを閉じたら、6時間走らせていたエージェント�
 category: dev-tool
 tags: [ai, terminal, rust, open-source, developer-tools]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-22"
 serviceUrl: "https://herdr.dev/"
 vendor: "Herdr, Inc."
@@ -33,17 +33,17 @@ techStack:
     name: "JSON-RPC 2.0 / OpenRPC"
     confidence: confirmed
     evidence: "リポジトリの schema/README.md に、接続は1行1メッセージのJSON-RPC 2.0で始まり、API全体を1つのOpenRPC文書として公開しているとある。段階は「preview」"
-    evidenceUrl: "https://github.com/herdrdev/herdr-core/blob/main/schema/README.md"
+    evidenceUrl: "https://github.com/herdrdev/herdr-core/blob/master/schema/README.md"
   - layer: "デスクトップアプリの画面"
     name: "GPUI"
     confidence: confirmed
     evidence: "公開リポジトリ herdrdev/herdr-app のCargo.toml（v0.1.21）の依存に gpui（gpui-pre 0.3.14）がある"
-    evidenceUrl: "https://github.com/herdrdev/herdr-app/blob/main/Cargo.toml"
+    evidenceUrl: "https://github.com/herdrdev/herdr-app/blob/master/Cargo.toml"
   - layer: "デスクトップアプリの拡張"
     name: "QuickJS (JavaScript mods)"
     confidence: confirmed
     evidence: "リポジトリ内のクレート herdr-shell のCargo.tomlが、GPUI用のスクリプト可能な拡張の実行環境と名乗り、スクリプトエンジンの実装はQuickJSだけだと注記している"
-    evidenceUrl: "https://github.com/herdrdev/herdr-app/blob/main/crates/herdr-shell/Cargo.toml"
+    evidenceUrl: "https://github.com/herdrdev/herdr-app/blob/master/crates/herdr-shell/Cargo.toml"
   - layer: "TUIの描画"
     name: "ratatui / crossterm"
     confidence: confirmed
@@ -107,14 +107,14 @@ sources:
     url: "https://github.com/herdrdev/herdr-app"
     accessedAt: "2026-12-22"
   - label: "GitHub: herdrdev/herdr-app の docs/security.md（計測・更新・拡張の権限）"
-    url: "https://github.com/herdrdev/herdr-app/blob/main/docs/security.md"
-    accessedAt: "2026-12-22"
+    url: "https://github.com/herdrdev/herdr-app/blob/master/docs/security.md"
+    accessedAt: "2026-12-24"
   - label: "GitHub: herdrdev/herdr-core（README・変更履歴・Cargo.toml）"
     url: "https://github.com/herdrdev/herdr-core"
     accessedAt: "2026-12-22"
   - label: "GitHub: herdrdev/herdr-core の docs/security.md（信頼の境界）"
-    url: "https://github.com/herdrdev/herdr-core/blob/main/docs/security.md"
-    accessedAt: "2026-12-22"
+    url: "https://github.com/herdrdev/herdr-core/blob/master/docs/security.md"
+    accessedAt: "2026-12-24"
   - label: "DevelopersIO: herdrのデスクトップアプリとherdr-coreを試す（第三者の試用記事、2026-11-04）"
     url: "https://dev.classmethod.jp/en/articles/reona-herdr-app-herdr-core/"
     accessedAt: "2026-12-22"
@@ -340,7 +340,7 @@ herdr-core は、その負荷を手放す選択と読める。[Ghostty](/ja/arti
 :::
 
 :::fact
-herdr-core の開発中の版には、手がかりになる変更がある。12月22日の main ブランチのCargo.tomlには、NATの内側にある機器どうしを直接つなぐためのライブラリ iroh と、その中継用の iroh-relay、QRコードを作る qrcode への依存が加わっている。公開済みの0.1.23にはなく、変更履歴にもまだ書かれていない。
+herdr-core の開発中の版には、手がかりになる変更がある。12月22日の master ブランチのCargo.tomlには、NATの内側にある機器どうしを直接つなぐためのライブラリ iroh と、その中継用の iroh-relay、QRコードを作る qrcode への依存が加わっている。公開済みの0.1.23にはなく、変更履歴にもまだ書かれていない。
 :::
 
 :::fact

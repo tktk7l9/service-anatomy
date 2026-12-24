@@ -6,7 +6,7 @@ lead: "Substackの約束は、長いあいだ一行で済んだ。書き手が�
 category: media
 tags: [creator-economy, newsletter, publishing, subscription, advertising, aws]
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-23"
 serviceUrl: "https://substack.com/"
 # Affiliate link placeholder: no public affiliate program that pays for referring new writers
@@ -19,23 +19,22 @@ techStack:
   - layer: "アプリケーション"
     name: "TypeScript / Node.js (Express)"
     confidence: confirmed
-    evidence: "YCの求人（Systems Engineer）がNode/Expressを、2026年4月まで掲載されていたBuilt Inの求人がTypeScript（Node/Express + React）を、技術構成として挙げている"
-    evidenceUrl: "https://www.ycombinator.com/companies/substack/jobs/gD334As-systems-engineer"
+    evidence: "Built Inに掲載されていた求人（2026年4月まで）が、TypeScript（Node/Express + React）を技術構成として挙げている"
+    evidenceUrl: "https://builtin.com/job/full-stack-product-engineer-creator-activation/8678820"
   - layer: "画面"
     name: "React"
     confidence: confirmed
     evidence: "Built Inに掲載されていた求人（2026年4月まで）が、TypeScript（Node/Express + React）とPostgresを挙げている"
     evidenceUrl: "https://builtin.com/job/full-stack-product-engineer-creator-activation/8678820"
   - layer: "データの保存"
-    name: "PostgreSQL + Redis"
+    name: "PostgreSQL"
     confidence: confirmed
-    evidence: "YCの求人（Systems Engineer）が、PostgresとRedisを挙げている"
-    evidenceUrl: "https://www.ycombinator.com/companies/substack/jobs/gD334As-systems-engineer"
-  - layer: "基盤"
-    name: "AWS"
-    confidence: confirmed
-    evidence: "同じ求人が、AWSの上で動いていると書く"
-    evidenceUrl: "https://www.ycombinator.com/companies/substack/jobs/gD334As-systems-engineer"
+    evidence: "同じ求人が、Postgresを挙げている"
+    evidenceUrl: "https://builtin.com/job/full-stack-product-engineer-creator-activation/8678820"
+  - layer: "基盤と一時データ"
+    name: "AWS / Redis"
+    confidence: likely
+    evidence: "2026-12-23に確認したY Combinatorの求人（Systems Engineer。いまは掲載終了）が、AWSの上で動き、Redisを使うと書いていた"
   - layer: "決済"
     name: "Stripe"
     confidence: confirmed
@@ -106,9 +105,6 @@ sources:
     accessedAt: "2026-12-23"
   - label: "404 Media: AIの判定機能への書き手の反発（2026-07-28）"
     url: "https://404media.co/substackers-say-new-ai-detection-tool-is-a-witch-hunt"
-    accessedAt: "2026-12-23"
-  - label: "Y Combinator: Substackの求人（Systems Engineer）"
-    url: "https://www.ycombinator.com/companies/substack/jobs/gD334As-systems-engineer"
     accessedAt: "2026-12-23"
   - label: "Built In: Substackの求人（Full Stack Product Engineer）"
     url: "https://builtin.com/job/full-stack-product-engineer-creator-activation/8678820"

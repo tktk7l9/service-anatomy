@@ -6,7 +6,7 @@ lead: "会員になった覚えのないサービスから、自分の情報が�
 category: saas
 tags: [marketing-automation, analytics, security, google-cloud, kubernetes]
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-23"
 expires:
   - date: "2027-01-20"
@@ -22,13 +22,13 @@ techStack:
   - layer: "画面"
     name: "Vue.js / React"
     confidence: confirmed
-    evidence: "求人の開発環境の一覧にある"
-    evidenceUrl: "https://herp.careers/v1/plaid2011/019abe15-5edc-711c-aa9d-68313c9d5e02"
+    evidence: "プレイドの資料（2025-10-25）の、使っている技術の一覧にある"
+    evidenceUrl: "https://speakerdeck.com/plaidtech/plaid-unique-tech-and-internship-life"
   - layer: "言語"
     name: "Node.js / TypeScript / Java / Go"
     confidence: confirmed
-    evidence: "求人の開発環境の一覧にある"
-    evidenceUrl: "https://herp.careers/v1/plaid2011/019abe15-5edc-711c-aa9d-68313c9d5e02"
+    evidence: "プレイドの資料（2025-10-25）の、使っている技術の一覧にある"
+    evidenceUrl: "https://speakerdeck.com/plaidtech/plaid-unique-tech-and-internship-life"
   - layer: "来た人のデータの置き場所"
     name: "Cloud Bigtable"
     confidence: confirmed
@@ -37,13 +37,13 @@ techStack:
   - layer: "そのほかのデータベース"
     name: "BigQuery / Spanner / MongoDB / Redis"
     confidence: confirmed
-    evidence: "求人の開発環境の一覧にある"
-    evidenceUrl: "https://herp.careers/v1/plaid2011/019abe15-5edc-711c-aa9d-68313c9d5e02"
+    evidence: "プレイドの資料（2025-10-25）の、使っている技術の一覧にある"
+    evidenceUrl: "https://speakerdeck.com/plaidtech/plaid-unique-tech-and-internship-life"
   - layer: "動かす場所"
     name: "Google Cloud / AWS / Kubernetes"
     confidence: confirmed
-    evidence: "求人の開発環境の一覧に、GCP、AWS、Dockerとk8sがある"
-    evidenceUrl: "https://herp.careers/v1/plaid2011/019abe15-5edc-711c-aa9d-68313c9d5e02"
+    evidence: "同じ資料の一覧に、GCP、AWS、Kubernetesがある"
+    evidenceUrl: "https://speakerdeck.com/plaidtech/plaid-unique-tech-and-internship-life"
 sources:
   - label: "プレイド公式: 不正アクセスについてのよくある質問（利用者向け）"
     url: "https://plaid.co.jp/notice/202611-faq/"
@@ -69,9 +69,9 @@ sources:
   - label: "Storm Corporate Research: プレイドの調査レポート（2026-10-01、PDF）"
     url: "https://pdf.irpocket.com/C4165/xoA3/IjHJ/NFue/B2eM.pdf"
     accessedAt: "2026-12-23"
-  - label: "プレイドの求人: 基盤のエンジニア（開発環境と規模）"
-    url: "https://herp.careers/v1/plaid2011/019abe15-5edc-711c-aa9d-68313c9d5e02"
-    accessedAt: "2026-12-23"
+  - label: "プレイドの資料: 使っている技術と規模（2025-10-25）"
+    url: "https://speakerdeck.com/plaidtech/plaid-unique-tech-and-internship-life"
+    accessedAt: "2026-12-24"
   - label: "DevelopersIO: KARTEのBigtableの使い方（2022-04-28）"
     url: "https://dev.classmethod.jp/articles/google-cloud-day-2022-karte/"
     accessedAt: "2026-12-23"
@@ -219,7 +219,7 @@ KARTEの規約は、契約が終わったら、個人情報を90日以内に消�
 ::techstack
 
 :::fact
-KARTEは、1秒に13万件の動きを受け取り、すぐに答えを返す（プレイドの求人）。2022年の発表では、来た人のデータをGoogle CloudのBigtableに置き、累計145億人分、450テラバイトあった。新しい動きが届くたびに読み出し、最新の状態にして、何を出すかを決める（DevelopersIO）。
+KARTEは、多いときには1秒に13万4,000件を超える動きを受け取り、1秒もかけずに答えを返す（2023年3月までの最大値、プレイドの資料）。2022年の発表では、来た人のデータをGoogle CloudのBigtableに置き、累計145億人分、450テラバイトあった。新しい動きが届くたびに読み出し、最新の状態にして、何を出すかを決める（DevelopersIO）。
 :::
 
 速さのために、データは1か所に集めてある。それが強みで、今回の弱みにもなった。

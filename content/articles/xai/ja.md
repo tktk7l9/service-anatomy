@@ -6,7 +6,7 @@ lead: "Grokを作ってきたxAIは、2025年3月に同じ創業者のXを取り
 category: ai-tool
 tags: [ai-assistant, llm, api, data-center, coding-agent]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-22"
 serviceUrl: "https://x.ai"
 vendor: "Space Exploration Technologies Corp. (SpaceXSI, formerly SpaceXAI / xAI)"
@@ -46,18 +46,13 @@ techStack:
   - layer: "バックエンド言語"
     name: "Rust"
     confidence: confirmed
-    evidence: "公式の求人（Backend Engineer - API）に「バックエンドのインフラの大半はRustで書かれている」と明記。同じ求人はgRPCの深い知識も求めている（2026-12-22確認）"
-    evidenceUrl: "https://job-boards.greenhouse.io/xai/jobs/5120536007"
-  - layer: "学習フレームワーク"
-    name: "JAX / Python / Rust / C++"
-    confidence: likely
-    evidence: "公式の求人（Member of Technical Staff - RL Training Framework）が、応募条件としてPython・Jax・Rust・C++のいずれかの熟達を挙げている。応募条件であり、実際の構成を明言したものではないためlikely扱い"
-    evidenceUrl: "https://job-boards.greenhouse.io/xai/jobs/5186992007"
-  - layer: "クラスタ運用"
-    name: "Kubernetes"
-    confidence: likely
-    evidence: "公式の求人（Member Of Technical Staff - Cloud Infrastructure、米国政府向けチーム）が、ベアメタルとクラウドにまたがる学習・推論クラスタをKubernetesで運用する経験を求めている。政府向けチームの求人であり、全社の構成を示すものではないためlikely扱い"
-    evidenceUrl: "https://job-boards.greenhouse.io/xai/jobs/5133071007"
+    evidence: "最初のGrokの公式発表（2023-11-03）が、信頼できるインフラを作る言語としてRustを選んだと説明。2026-12-22に確認した公式の求人（Backend Engineer - API、いまは掲載終了）も「バックエンドのインフラの大半はRustで書かれている」と書いていた"
+    evidenceUrl: "https://spacexsi.com/news/grok"
+  - layer: "学習と推論の基盤"
+    name: "Custom stack on Kubernetes / Rust / JAX"
+    confidence: confirmed
+    evidence: "最初のGrokの公式発表（2023-11-03）に、学習と推論の仕組みをKubernetes、Rust、JAXで自作したと明記。その後の構成は公表していないが、2026-12-22に確認した公式の求人も、JAX・Rust・Kubernetesの経験を求めていた"
+    evidenceUrl: "https://spacexsi.com/news/grok"
   - layer: "Webフロントエンド"
     name: "Next.js"
     confidence: likely
@@ -136,12 +131,9 @@ sources:
   - label: "Apple App Store（米国）: Grok（販売元X Corp.、アプリ内課金の価格）"
     url: "https://apps.apple.com/us/app/grok/id6670324846"
     accessedAt: "2026-12-22"
-  - label: "SpaceXSI公式求人: Backend Engineer - API（バックエンドの大半はRust）"
-    url: "https://job-boards.greenhouse.io/xai/jobs/5120536007"
-    accessedAt: "2026-12-22"
-  - label: "SpaceXSI公式求人: Member of Technical Staff - RL Training Framework（Python・Jax・Rust・C++）"
-    url: "https://job-boards.greenhouse.io/xai/jobs/5186992007"
-    accessedAt: "2026-12-22"
+  - label: "SpaceXSI公式（当時xAI）: Announcing Grok（2023-11-03、学習と推論の仕組み）"
+    url: "https://spacexsi.com/news/grok"
+    accessedAt: "2026-12-24"
   - label: "Yahoo Finance: Anthropic to rent all AI capacity at SpaceX's Colossus data center（2026-05-06）"
     url: "https://finance.yahoo.com/news/anthropic-to-rent-all-ai-capacity-at-spacexs-colossus-data-center-180327774.html"
     accessedAt: "2026-10-01"
@@ -207,7 +199,7 @@ SpaceXがSECに提出したForm S-1（2026-05-20）によれば、xAIは2023年�
 
 Business Insider（2026-07-06）によれば、X上のxAIのアカウント名がSpaceXAIに変わり、新しいロゴも公開された。同記事は、SpaceXが2026年6月に上場し、750億ドルを調達、評価額は約1兆7,700億ドルだったとも伝えている。続いてFox Business（2026-10-04）は、「AI」より「Super Intelligence」のほうが技術の能力をよく表すとした米国の大統領令を受けて、MuskがSpaceXAIを「SpaceXSI」に改めると述べたと報じた。
 
-当サイトが2026-12-22に確認した範囲では、公式ドキュメントは社名を「SpaceXSI」と書き、grok.comの料金ページのフッターは「SpaceX Super Intelligence LLC」になっている。ドキュメントとAPIのドメインも、x.aiからgrok.comに移った。一方、App Storeの著作権表記（xAI Inc.）や求人ページのURLにはxAIの名前が残る。
+当サイトが2026-12-22に確認した範囲では、公式ドキュメントは社名を「SpaceXSI」と書き、grok.comの料金ページのフッターは「SpaceX Super Intelligence LLC」になっている。ドキュメントとAPIのドメインも、x.aiからgrok.comに移った。2026-12-24には、x.aiの記事のアドレスが spacexsi.com へ転送されていた。一方、App Storeの著作権表記（xAI Inc.）や求人ページのURLにはxAIの名前が残る。
 :::
 
 :::fact
@@ -264,7 +256,7 @@ Grok Buildで他社のモデルを使った分は別に請求される。一方�
 :::
 
 :::guess
-求人の書き方からは、バックエンドをRustに寄せ、学習の基盤にJAXを使い、政府向けにはKubernetesでベアメタルとクラウドをまたぐ構成が読み取れる。ただし求人は「求める経験」を書いたものであり、全社の構成を示す資料ではない。確かなのは、APIの求人が「バックエンドの大半はRust」と明言している点だけだ。APIがOpenAIのSDKからそのまま呼べる形になっているのは、後発として乗り換えの手間を最小にするための選択とみられる。ドキュメントのすべてのページに.mdを付けるとMarkdownで読めること、llms.txtやMCPサーバーを公開していることも、人間の開発者より先にコーディングエージェントに読ませることを意識した設計だと推測される。
+最初のGrokの学習と推論の仕組みは、Kubernetes、Rust、JAXで自作したものだった（公式発表、2023年11月）。2026年12月に確認した求人にも同じ3つの名前があり、APIの求人は「バックエンドの大半はRust」と書いていた。土台の選び方は、3年のあいだ大きく変わっていないとみられる。ただし求人は「求める経験」を書いたもので、いまの全社の構成を示す資料ではない。APIがOpenAIのSDKからそのまま呼べる形になっているのは、後発として乗り換えの手間を最小にするための選択とみられる。ドキュメントのすべてのページに.mdを付けるとMarkdownで読めること、llms.txtやMCPサーバーを公開していることも、人間の開発者より先にコーディングエージェントに読ませることを意識した設計だと推測される。
 :::
 
 ## 画像生成をめぐる調査と訴訟

@@ -39,10 +39,16 @@ export function requireIsoDate(obj: Record<string, unknown>, key: string, contex
   return value;
 }
 
+/** TDnet deletes every filing after about a month. The company's own investor pages keep the same PDF. */
+const SHORT_LIVED_URL = /^https:\/\/www\.release\.tdnet\.info\//;
+
 export function requireHttpsUrl(obj: Record<string, unknown>, key: string, context: string): string {
   const value = requireString(obj, key, context);
   if (!value.startsWith("https://")) {
     fail(context, `${key} must be a URL starting with https://`);
+  }
+  if (SHORT_LIVED_URL.test(value)) {
+    fail(context, `${key} points to TDnet, which deletes filings after about a month: link the company's own copy`);
   }
   return value;
 }

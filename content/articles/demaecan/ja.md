@@ -6,7 +6,7 @@ lead: "2026年3月、出前館は送料をなくし、料理の値段を店と�
 category: consumer-app
 tags: [marketplace, e-commerce, payments, kafka, flutter]
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-23"
 expires:
   - date: "2027-01-31"
@@ -50,10 +50,10 @@ techStack:
     evidence: "同じ記事に、公開の自動化にGitHub ActionsとArgo CD、監視にNew Relicを使うとある"
     evidenceUrl: "https://techblog.demae-can.co.jp/entry/20250723/1753264507"
   - layer: "データの置き場所"
-    name: "MySQL / Oracle / Redis"
+    name: "Oracle Database (Exadata)"
     confidence: confirmed
-    evidence: "エンジニアの求人に、使っている技術として挙げられている"
-    evidenceUrl: "https://hrmos.co/pages/demaecan/jobs/2027594865947185199"
+    evidence: "導入を担当したCTCの事例（2023-04-05）に、注文を書き込む側は自社の設備、読む側はOracleのクラウドで、どちらもExadataを使うとある"
+    evidenceUrl: "https://www.ctc-g.co.jp/report/case-study/demae-can/"
 sources:
   - label: "出前館: 商品代金、サービス料、送料に分ける料金の変更（2026-02-27）"
     url: "https://corporate.demae-can.co.jp/pr/info/20260227.html"
@@ -100,9 +100,12 @@ sources:
   - label: "LINEヤフーの技術ブログ: 出前館のサイトの作り直し（2023-04-25）"
     url: "https://engineering.linecorp.com/ja/blog/web-replace-demaecan"
     accessedAt: "2026-12-23"
-  - label: "出前館のエンジニアの求人（加盟店の数と、使っている技術）"
-    url: "https://hrmos.co/pages/demaecan/jobs/2027594865947185199"
-    accessedAt: "2026-12-23"
+  - label: "出前館の発表: 加盟店が10万店を突破（2021-12-24）"
+    url: "https://corporate.demae-can.co.jp/pr/news/demaecan/cm2_100000.html"
+    accessedAt: "2026-12-24"
+  - label: "CTCの導入事例: 出前館のデータベース（2023-04-05更新）"
+    url: "https://www.ctc-g.co.jp/report/case-study/demae-can/"
+    accessedAt: "2026-12-24"
   - label: "Biz Journal: 2026年8月期の決算と、8期続く最終赤字（2026-10-20）"
     url: "https://biz-journal.jp/company/post_396329.html"
     accessedAt: "2026-12-23"
@@ -144,7 +147,7 @@ incidents:
 | 印がない店 | 店の人 | 店が決める | まず店に電話 |
 
 :::fact
-会社は1999年9月に「夢の街創造委員会」として設立され、2000年10月にサイトを始めた。いまの社名になったのは2019年11月だ。加盟店は2019年9月に2万店、2021年3月に6万店を超えた（Wikipedia）。エンジニアの求人には、10万を超える加盟店があると書かれている。LINEヤフーは株の35.86%を持つ（株価情報サイトのkabutec、2025年12月）。
+会社は1999年9月に「夢の街創造委員会」として設立され、2000年10月にサイトを始めた。いまの社名になったのは2019年11月だ。加盟店は2019年9月に2万店、2021年3月に6万店を超え（Wikipedia）、同じ年の12月に10万店を超えたと発表した。LINEヤフーは株の35.86%を持つ（株価情報サイトのkabutec、2025年12月）。
 :::
 
 :::pull

@@ -285,7 +285,6 @@
     "url": "https://fly.io/",
     "title": "Fly.io | Deploy apps and agents on fast, hardware-isolated VMs",
     "description": "Deploy apps, agents, and databases on fast, hardware-isolated VMs. Pay only for the seconds they run. Sign up free.",
-    "image": "https://fly.io/phx/images/og/home-afaefc54c2631fc9c08c8342d49c041f.jpg?vsn=d",
     "siteName": "Fly.io",
     "fetchedAt": "2026-10-20"
   },
@@ -849,7 +848,6 @@
     "url": "https://sentry.io/",
     "title": "Application Performance Monitoring & Error Tracking Software",
     "description": "Application performance monitoring for developers & software teams to see errors clearer, solve issues faster & continue learning continuously. Get started at sentry.io.",
-    "image": "https://sentry.io/_astro/home-hero-meta.DJDejDMD.webp",
     "siteName": "Sentry",
     "fetchedAt": "2026-11-02"
   },
@@ -1002,7 +1000,6 @@
     "url": "https://surfshark.com/",
     "title": "Surfshark: identity & scam protection, antivirus, VPN",
     "description": "Protect your devices, identity, & data ● Scam & phishing protection ● Identity theft protection ● Device security ● Secure connection ● Fast VPN",
-    "image": "https://surfshark.com/website/_next/public/home/images/og/og-en.png",
     "siteName": "Surfshark",
     "fetchedAt": "2026-10-13"
   },

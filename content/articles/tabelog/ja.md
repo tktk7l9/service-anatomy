@@ -6,7 +6,7 @@ lead: "点数は口コミの平均ではなく、検索の最初の並びはお�
 category: consumer-app
 tags: [restaurant, search, marketplace, advertising, mobile-app]
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-23"
 expires:
   - date: "2026-12-28"
@@ -22,28 +22,28 @@ techStack:
   - layer: "Webフレームワーク"
     name: "Ruby on Rails"
     confidence: confirmed
-    evidence: "求人に、2007年にRuby on Railsへ作り直し、以来使い続けていると書かれている"
-    evidenceUrl: "https://hrmos.co/pages/kakakucom/jobs/1011010"
+    evidence: "公式の技術ブログ（2025-12-24）に、2007年10月にASPとSQL ServerからRailsとMySQLへ移したとある"
+    evidenceUrl: "https://tech-blog.tabelog.com/entry/advent-calendar-20251224"
   - layer: "データベースと連携"
     name: "MySQL / Apache Kafka / Debezium"
     confidence: confirmed
-    evidence: "求人の開発環境の一覧に、MySQL、Kafka、変更を取り出すDebeziumが挙がっている"
-    evidenceUrl: "https://hrmos.co/pages/kakakucom/jobs/1011010"
+    evidence: "公式の技術ブログ（2022-10-31）に、MySQLの変更をDebeziumで取り出し、Kafkaで検索などへ届けるとある"
+    evidenceUrl: "https://tech-blog.tabelog.com/entry/debezium-usecases-in-tabelog"
   - layer: "API"
-    name: "GraphQL (Apollo)"
+    name: "GraphQL"
     confidence: confirmed
-    evidence: "求人の開発環境の一覧にGraphQL（Apollo）がある"
-    evidenceUrl: "https://hrmos.co/pages/kakakucom/jobs/1011010"
+    evidence: "公式の技術ブログ（2025-06-25）に、飲食店向けの「食べログノート」でGraphQLを使うとある"
+    evidenceUrl: "https://tech-blog.tabelog.com/entry/graphql-schema-as-shared-language"
   - layer: "動かす場所"
-    name: "Kubernetes / on-premises / GCP / AWS"
+    name: "Kubernetes / on-premises / Google Cloud"
     confidence: confirmed
-    evidence: "求人に、自社のデータセンター、GCP、AWS、Kubernetesが挙がっている"
-    evidenceUrl: "https://hrmos.co/pages/kakakucom/jobs/1011010"
+    evidence: "公式の技術ブログ（2024-11-26）に、データセンターの中でKubernetesへの移行を進め、記録はGoogle Cloudに集めるとある"
+    evidenceUrl: "https://tech-blog.tabelog.com/entry/tabelog-kubernetes-migration"
   - layer: "監視"
-    name: "OpenTelemetry / New Relic / Prometheus / Sentry"
+    name: "New Relic / Prometheus"
     confidence: confirmed
-    evidence: "求人の開発環境の一覧にある"
-    evidenceUrl: "https://hrmos.co/pages/kakakucom/jobs/1011010"
+    evidence: "公式の技術ブログ（2023-10-19）に、Prometheusで集めた値をNew Relicに置いて見張るとある"
+    evidenceUrl: "https://tech-blog.tabelog.com/entry/monitoring-on-premise-kubernetes"
 sources:
   - label: "食べログ公式: 点数・ランキングについて"
     url: "https://tabelog.com/help/score/"
@@ -84,9 +84,15 @@ sources:
   - label: "韓流村対カカクコム（食べログ）訴訟の経過"
     url: "https://scrapbox.io/jcomp/%E9%9F%93%E6%B5%81%E6%9D%91%E5%AF%BE%E3%82%AB%E3%82%AB%E3%82%AF%E3%82%B3%E3%83%A0%E9%A3%9F%E3%81%B9%E3%83%AD%E3%82%B0"
     accessedAt: "2026-12-23"
-  - label: "カカクコムの求人: 食べログの開発に使う技術"
-    url: "https://hrmos.co/pages/kakakucom/jobs/1011010"
-    accessedAt: "2026-12-23"
+  - label: "Tabelog Tech Blog: 黎明期の作り直しとAI（2025-12-24）"
+    url: "https://tech-blog.tabelog.com/entry/advent-calendar-20251224"
+    accessedAt: "2026-12-24"
+  - label: "Tabelog Tech Blog: Kubernetesへの移行（2024-11-26）"
+    url: "https://tech-blog.tabelog.com/entry/tabelog-kubernetes-migration"
+    accessedAt: "2026-12-24"
+  - label: "Tabelog Tech Blog: Debeziumの使いみち（2022-10-31）"
+    url: "https://tech-blog.tabelog.com/entry/debezium-usecases-in-tabelog"
+    accessedAt: "2026-12-24"
   - label: "The社史: 食べログの歩みと業績"
     url: "https://the-shashi.com/tse/2371/decisions/tabelog-2005/"
     accessedAt: "2026-12-23"
@@ -273,7 +279,7 @@ cancellation:
 ::techstack
 
 :::fact
-2007年にRuby on Railsで作り直し、それを育て続けてきた。いまは、自社のデータセンターにGCPとAWSを組み合わせ、Kafkaで仕組みどうしをつないでいる。開発にはClaude CodeやDevinも使う（カカクコムの求人）。
+いまの土台は、2007年10月にRuby on Railsで作り直したものだ。切り替えは3度失敗し、4度目で成功した。それを育て続け、いまも自社のデータセンターで動かしている。店の情報が変わると、その変更をKafkaで検索などへ届ける。開発にはCursor、Devin、Claude Codeも使う（Tabelog Tech Blog）。
 :::
 
 12月の事件の入口は、この本番の仕組みではなかった。

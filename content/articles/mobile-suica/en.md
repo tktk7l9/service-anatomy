@@ -6,7 +6,7 @@ lead: "Every morning people tap it without a thought. In October 2026, Mobile Su
 category: consumer-app
 tags: [payments, mobile-app, points, travel, family]
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-23"
 expires:
   - date: "2027-03-12"
@@ -106,6 +106,9 @@ sources:
   - label: "JR East: how Suica data is used and how to be excluded (in Japanese)"
     url: "https://www.jreast.co.jp/suica/corporate/suicadata/"
     accessedAt: "2026-12-23"
+  - label: "Mobile Suica help: how to get a refund, and the fee (in Japanese)"
+    url: "https://msfaq.mobilesuica.com/faq/show/117?site_domain=default"
+    accessedAt: "2026-12-24"
   - label: "Wikipedia: Mobile Suica (history, in Japanese)"
     url: "https://ja.wikipedia.org/wiki/モバイルSuica"
     accessedAt: "2026-12-23"
@@ -181,6 +184,18 @@ After a loss, a reissued commuter pass works on the day of the procedure, but th
 :::
 
 It is too late to register once the phone is broken. If you use Suica only through Wallet on an iPhone, registering while it still works leaves you more ways out.
+
+## Leaving: use up teppay first
+
+The Suica balance can be refunded. The teppay balance cannot. Once you decide to stop, the order matters.
+
+1. Use up the teppay balance. Refunding every Suica closes the account, which also ends teppay, and whatever is left there does not come back.
+2. If you can, use up the Suica balance too. A refund costs ¥220 when money is left, and nothing once it is spent.
+3. Refund each Suica, one at a time, in the app or on the member site. Requests are taken from 5:00 to 23:45.
+
+:::fact
+The money reaches a bank account in Japan that you name in about two weeks to a month. Nobody can do the procedure for you. Deleting the app, or handing the card to the server, does not lead to a refund (Mobile Suica help).
+:::
 
 ## Summer 2026: what stopped, and what kept working
 

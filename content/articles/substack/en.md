@@ -6,7 +6,7 @@ lead: "For a long time Substack's promise fitted in a line. If a writer earns, w
 category: media
 tags: [creator-economy, newsletter, publishing, subscription, advertising, aws]
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-23"
 serviceUrl: "https://substack.com/"
 # Affiliate link placeholder: no public affiliate program that pays for referring new writers
@@ -19,23 +19,22 @@ techStack:
   - layer: "Application"
     name: "TypeScript / Node.js (Express)"
     confidence: confirmed
-    evidence: "The Y Combinator job posting (Systems Engineer) lists Node/Express, and a Built In posting that ran until April 2026 lists TypeScript (Node/Express + React)"
-    evidenceUrl: "https://www.ycombinator.com/companies/substack/jobs/gD334As-systems-engineer"
+    evidence: "A job posting on Built In that ran until April 2026 lists TypeScript (Node/Express + React)"
+    evidenceUrl: "https://builtin.com/job/full-stack-product-engineer-creator-activation/8678820"
   - layer: "Front end"
     name: "React"
     confidence: confirmed
     evidence: "A job posting on Built In (removed April 2026) lists TypeScript (Node/Express + React) and Postgres"
     evidenceUrl: "https://builtin.com/job/full-stack-product-engineer-creator-activation/8678820"
   - layer: "Data storage"
-    name: "PostgreSQL + Redis"
+    name: "PostgreSQL"
     confidence: confirmed
-    evidence: "The Y Combinator job posting (Systems Engineer) lists Postgres and Redis"
-    evidenceUrl: "https://www.ycombinator.com/companies/substack/jobs/gD334As-systems-engineer"
-  - layer: "Infrastructure"
-    name: "AWS"
-    confidence: confirmed
-    evidence: "The same posting says it runs on AWS"
-    evidenceUrl: "https://www.ycombinator.com/companies/substack/jobs/gD334As-systems-engineer"
+    evidence: "The same posting lists Postgres"
+    evidenceUrl: "https://builtin.com/job/full-stack-product-engineer-creator-activation/8678820"
+  - layer: "Infrastructure and temporary data"
+    name: "AWS / Redis"
+    confidence: likely
+    evidence: "A Y Combinator job posting we checked on 2026-12-23 (Systems Engineer; since taken down) said that it runs on AWS and uses Redis"
   - layer: "Payments"
     name: "Stripe"
     confidence: confirmed
@@ -106,9 +105,6 @@ sources:
     accessedAt: "2026-12-23"
   - label: "404 Media: writers push back on the AI detection tool (2026-07-28)"
     url: "https://404media.co/substackers-say-new-ai-detection-tool-is-a-witch-hunt"
-    accessedAt: "2026-12-23"
-  - label: "Y Combinator: Substack job posting (Systems Engineer)"
-    url: "https://www.ycombinator.com/companies/substack/jobs/gD334As-systems-engineer"
     accessedAt: "2026-12-23"
   - label: "Built In: Substack job posting (Full Stack Product Engineer)"
     url: "https://builtin.com/job/full-stack-product-engineer-creator-activation/8678820"

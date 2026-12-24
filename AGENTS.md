@@ -130,6 +130,10 @@ tech editorial (magazine-style) design.
   checked from a script, open them in a browser only when something looks off. **Skipped** — `sec.gov` requires a
   personal contact in the User-Agent, which this project never sends, so it is never contacted.
   `-- --ci` exits 1 only on dead or other errors.
+- Sources that vanish: job postings, TDnet filings (deleted after about a month; the schema rejects them, so link the
+  company's own investor page), and share images with a hash in the file name (leave `image` out of
+  `content/og-cards.json` for those). For a tech stack, prefer the company's engineering blog or talk slides to a job posting.
+  A fact that only a closed posting supported stays as `likely`, without `evidenceUrl`, with the date it was checked.
 - `.github/workflows/content-report.yml` runs both checks on the 2nd of every month (and by hand, with "Run workflow") and
   writes dead links, overdue articles and passed dates to one Issue. No Issue means there was nothing to do; the full output is
   in the run's summary.

@@ -61,9 +61,9 @@ sources:
   - label: "TVerの発表: アプリが1億ダウンロードを突破（2026-12-01）"
     url: "https://digitalpr.jp/r/149567"
     accessedAt: "2026-12-23"
-  - label: "TVerファクトブック（2026年4月、PDF）"
-    url: "https://tver.co.jp/news/files/TVerFactbook_202604.pdf"
-    accessedAt: "2026-12-23"
+  - label: "TVerファクトブックの一覧（2026年4月版）"
+    url: "https://tver.co.jp/company/fact-book"
+    accessedAt: "2026-12-24"
   - label: "東洋経済オンライン: TVerのトップが語る成長の裏側（2026-09-12）"
     url: "https://toyokeizai.net/articles/-/957351?display=b"
     accessedAt: "2026-12-23"
@@ -91,9 +91,9 @@ sources:
   - label: "TVerプライバシーセンター: どんなデータを取得するの？"
     url: "https://privacy.tver.jp/what-data/"
     accessedAt: "2026-12-23"
-  - label: "TVer: アプリの不具合とデータの不適切な取り扱いのお詫び（2023-10-26）"
-    url: "https://tver.co.jp/news/20231026.html"
-    accessedAt: "2026-12-23"
+  - label: "オリコンニュース: TVerのお詫び。アプリの不具合とデータの不適切な取り扱い（2023-10-26）"
+    url: "https://www.oricon.co.jp/news/2300381/full/"
+    accessedAt: "2026-12-24"
   - label: "TVer Tech Blog: インフラの現在地（2025-12-11）"
     url: "https://techblog.tver.co.jp/entry/nishio/tver-infra-architecture"
     accessedAt: "2026-12-23"
@@ -230,7 +230,7 @@ TVerが自分で売る「TVer広告」の2025年度の売上は、前の年度�
 広告に使われるのを止めたいときは、端末の側で広告用のIDを切る。広告の数は減らないが、見たものや属性には合わせなくなる（TVerのプライバシーセンター）。
 
 :::fact
-2023年10月には、この「止める」設定が、iPhoneのアプリの不具合で勝手に戻っていたことが分かった。約45万台で、見た番組や、生まれた年と月、郵便番号、性別などが外の会社に渡っていた。名前やメールアドレスは含まれていない（TVerのお知らせ）。
+2023年10月には、この「止める」設定が、iPhoneのアプリの不具合で勝手に戻っていたことが分かった。約45万台で、見た番組や、生まれた年と月、郵便番号、性別などが外の会社に渡っていた。名前やメールアドレスは含まれていない（TVerの発表、オリコンニュース）。
 :::
 
 名前や電話番号は聞かれない。それでも、生まれた年と月、性別、郵便番号がそろえば、広告を出す側には十分に役立つ。何を集め、どこで止められるかは公開されているので、知ったうえで使いたい。

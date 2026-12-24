@@ -202,6 +202,12 @@ describe("parseFrontmatter", () => {
       /sources\[0\]: url must be a URL starting with https:\/\//,
     ],
     [
+      "sources.url is a TDnet filing",
+      (r: Record<string, unknown>) =>
+        ((r.sources as Record<string, unknown>[])[0].url = "https://www.release.tdnet.info/inbs/140120261006546608.pdf"),
+      /sources\[0\]: url points to TDnet, which deletes filings after about a month/,
+    ],
+    [
       "sources lists the same url twice",
       (r: Record<string, unknown>) => (r.sources as unknown[]).push((r.sources as unknown[])[0]),
       /sources\[1\]: url is already listed \(https:\/\/example\.com\)/,

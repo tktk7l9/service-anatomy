@@ -6,7 +6,7 @@ lead: "noteのトップページには、ランキングがない。PVを稼げ�
 category: media
 tags: [creator-economy, publishing, subscription, nextjs, ruby-on-rails, llm, aws, ai]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-21"
 serviceUrl: "https://note.com/"
 # Affiliate link placeholder: no public affiliate or referral program for note pro or note
@@ -55,14 +55,14 @@ techStack:
     name: "Claude (all employees) / Claude Code"
     confidence: confirmed
     evidence: "2026年11月期第3四半期の決算説明資料（2026-10-06）に「全社員共通のAIツールとしてClaudeを配布」「経営陣・マネージャーが自ら手を動かすClaude Code研修を実施」「要件定義・設計・コーディングまでAIエージェントと進める開発フロー」と明記"
-    evidenceUrl: "https://www.release.tdnet.info/inbs/140120261006546608.pdf"
+    evidenceUrl: "https://contents.xj-storage.jp/xcontents/AS05592/6d2bc4c8/66e2/450e/b2ce/44e13568428f/140120261006546608.pdf"
 sources:
   - label: "note株式会社: 2026年11月期第3四半期 決算説明資料（2026-10-06）"
-    url: "https://www.release.tdnet.info/inbs/140120261006546608.pdf"
-    accessedAt: "2026-10-06"
+    url: "https://contents.xj-storage.jp/xcontents/AS05592/6d2bc4c8/66e2/450e/b2ce/44e13568428f/140120261006546608.pdf"
+    accessedAt: "2026-12-24"
   - label: "note株式会社: 2026年11月期第3四半期 決算短信（2026-10-06）"
-    url: "https://www.release.tdnet.info/inbs/140120261006546607.pdf"
-    accessedAt: "2026-10-06"
+    url: "https://contents.xj-storage.jp/xcontents/AS05592/34f863aa/8afb/47d6/95ca/3e370be0675a/140120261006546607.pdf"
+    accessedAt: "2026-12-24"
   - label: "note pro（公式・料金）"
     url: "https://pro.lp-note.com/"
     accessedAt: "2026-10-06"

@@ -6,7 +6,7 @@ lead: "Makeの料金ページには「Coreプラン 月9ドル（1万クレジ�
 category: saas
 tags: [no-code, automation, ai, mcp, aws, small-business]
 publishedAt: "2026-09-30"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.make.com/en"
 # Affiliate link placeholder: Make runs its own public affiliate program
@@ -34,9 +34,9 @@ techStack:
     evidence: "開発者ドキュメントに、リクエストは {zone_url}/api/v2/... に対して Authorization: Token {token} ヘッダーで送り、zone_urlは例えば https://eu1.make.com だと明記。レート制限はCore 60・Pro 120・Teams 240・Enterprise 1,000（毎分）で、超えると429と「Requests limit for organization exceeded, please try again later.」を返す。多くのエンドポイントは有料プラン向けで無料プランからは使えない場合があるとも書く"
     evidenceUrl: "https://developers.make.com/api-documentation/getting-started/rate-limiting"
   - layer: "AIエージェント連携（MCP）"
-    name: "Hosted Make MCP server (mcp.make.com, OAuth) + legacy open-source make-mcp-server (TypeScript, MIT)"
+    name: "Hosted Make MCP server (mcp.make.com, OAuth)"
     confidence: confirmed
-    evidence: "開発者ドキュメントに、Make MCPサーバーはLLMなどのAIシステムからシナリオの実行、シナリオと接続・Webhookの閲覧と変更、チームと組織の管理を行うためのもので、接続先は https://mcp.make.com（OAuth）か https://<MAKE_ZONE>/mcp/u/<MCP_TOKEN>、またはAuthorizationヘッダーにトークンを載せた https://<MAKE_ZONE>/mcp と明記。GitHubのintegromat/make-mcp-serverはTypeScript製・MITライセンスで、MAKE_API_KEY・MAKE_ZONE・MAKE_TEAMを環境変数に取り、オンデマンドのシナリオをツールとして公開する。READMEは、クラウド版が出たので多くの用途ではそちらを勧めると書く"
+    evidence: "開発者ドキュメントに、Make MCPサーバーはLLMなどのAIシステムからシナリオの実行、シナリオと接続・Webhookの閲覧と変更、チームと組織の管理を行うためのもので、接続先は https://mcp.make.com（OAuth）か https://<MAKE_ZONE>/mcp/u/<MCP_TOKEN>、またはAuthorizationヘッダーにトークンを載せた https://<MAKE_ZONE>/mcp と明記。"
     evidenceUrl: "https://developers.make.com/mcp-server"
   - layer: "Make自前のAIプロバイダーのモデル"
     name: "OpenAI GPT-6 Luna (Small / Medium) + GPT-6.1 Terra (Large)"
@@ -139,9 +139,6 @@ sources:
   - label: "Make Developers: Make MCP server"
     url: "https://developers.make.com/mcp-server"
     accessedAt: "2026-10-01"
-  - label: "GitHub: integromat/make-mcp-server"
-    url: "https://github.com/integromat/make-mcp-server"
-    accessedAt: "2026-10-01"
   - label: "GitHub: integromat（組織）"
     url: "https://github.com/integromat"
     accessedAt: "2026-10-01"
@@ -218,7 +215,7 @@ Makeの体験は、「何が起きたかを全部見せる」方向に寄せて�
 
 多くのエンドポイントは有料プラン向けで、無料プランからは使えない場合がある。MCPサーバーは https://mcp.make.com にOAuthで、または https://<MAKE_ZONE>/mcp/u/<MCP_TOKEN> にトークンで接続し、シナリオの実行、シナリオ・接続・Webhookの閲覧と変更、チームと組織の管理ができる。
 
-GitHubのintegromat/make-mcp-serverはTypeScript製・MITライセンスの旧版で、MAKE_API_KEY・MAKE_ZONE（例: eu2.make.com）・MAKE_TEAMを環境変数に取り、オンデマンドで動くシナリオを、その入力パラメータの説明付きでAIアシスタントのツールとして公開する。READMEは、クラウド版が出たので多くの用途ではそちらを勧めると書く。
+2025年3月には、手元で動かす旧版（make-mcp-server）もGitHubで公開していた。そのREADMEはクラウド版を勧めており、2026年12月24日の時点では、リポジトリは公開されていない。新しくつなぐなら、クラウド版だけを見ればよい。
 :::
 
 :::fact

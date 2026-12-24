@@ -5,7 +5,7 @@ lead: "どちらも、スマートフォンだけで払える。違うのは得�
 slugA: "paypay"
 slugB: "mobile-suica"
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-23"
 expires:
   - date: "2027-03-12"
@@ -43,9 +43,9 @@ sources:
   - label: "ドットマネーマガジン: Suicaの乗車ポイントの率と対象外（2026-08-09）"
     url: "https://magazine.d-money.jp/creditcard/emoney/suica-travel-points/"
     accessedAt: "2026-12-23"
-  - label: "JR東日本: Suicaの払い戻しと手数料（2025-06-27更新）"
-    url: "https://media.jreast.co.jp/articles/475"
-    accessedAt: "2026-12-23"
+  - label: "モバイルSuica公式: 払いもどしの手順と手数料"
+    url: "https://msfaq.mobilesuica.com/faq/show/117?site_domain=default"
+    accessedAt: "2026-12-24"
   - label: "ITmedia Mobile: 電池が切れたスマートフォンのSuicaで改札を通れるか（2024-04-27）"
     url: "https://www.itmedia.co.jp/mobile/spv/2404/27/news031.html"
     accessedAt: "2026-12-23"
@@ -178,7 +178,7 @@ PayPayは、電波がないときでも、コードを見せて払える。条�
 | --- | --- | --- |
 | スマートフォンをなくした | 24時間の窓口に連絡して止める。新しい端末に同じ番号でログインすれば、残高を引き継げる | 会員メニューサイトで再発行。残高が使えるのは翌日 |
 | 勝手に使われた | 補償がある。被害の日から60日以内の申請などが条件 | 利用停止が終わるまでの分は、請求されるおそれがある |
-| 残高を現金に戻す | 本人確認のあとに入れた残高は、銀行へ出せる。多くの銀行で100円、PayPay銀行は無料 | 退会して払い戻す。手数料は220円 |
+| 残高を現金に戻す | 本人確認のあとに入れた残高は、銀行へ出せる。多くの銀行で100円、PayPay銀行は無料 | 退会して払い戻す。手数料は220円で、使い切ってからなら無料 |
 
 :::fact
 PayPayの残高に期限はない（期間限定のポイントを除く）。ただし、ポイントと「PayPayマネーライト」は銀行へ出せない。三井住友銀行への払い出しは、月5回まで無料だ。
