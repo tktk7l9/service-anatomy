@@ -115,7 +115,7 @@ incidents:
       - "https://www.travelvoice.jp/20261026-160742"
 ---
 
-Book the hotel for a family trip on Rakuten Travel, and your points on that month's Rakuten Ichiba shopping go up by one multiplier. Stay often enough, and certain hotels get cheaper still. From the traveler's side, the perks stack up layer on layer. So whose wallet pays for those points and discounts, for the top spots in search results, and for the rewards on referral links pasted into travel blogs? Read the official terms and past reporting closely and a large part of the answer appears to sit with the hotels.
+Book the hotel for a family trip on Rakuten Travel, and your points on that month's [Rakuten Ichiba](/en/articles/rakuten-ichiba) shopping go up by one multiplier. Stay often enough, and certain hotels get cheaper still. From the traveler's side, the perks stack up layer on layer. So whose wallet pays for those points and discounts, for the top spots in search results, and for the rewards on referral links pasted into travel blogs? Read the official terms and past reporting closely and a large part of the answer appears to sit with the hotels.
 
 ## Service overview
 
