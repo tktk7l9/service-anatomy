@@ -616,6 +616,12 @@
     "image": "https://www.netlify.com/images/og-image-default.png",
     "fetchedAt": "2026-10-10"
   },
+  "nhk-one": {
+    "url": "https://www.web.nhk/",
+    "title": "NHK ONE",
+    "fetchedAt": "2026-12-24",
+    "siteName": "NHK ONE"
+  },
   "nordvpn": {
     "url": "https://nordvpn.com/",
     "fetchedAt": "2026-11-02"

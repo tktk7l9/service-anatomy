@@ -6,7 +6,7 @@ lead: "In October 2026 TVer was used on a record 53.06 million devices and brows
 category: media
 tags: [streaming, video, advertising, aws, kubernetes]
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-23"
 expires:
   - date: "2027-01-31"
@@ -151,7 +151,7 @@ A free program carries an expiry date where the price tag would be.
 - **No account, but a questionnaire.** The first time, it asks for your birth year and month, gender and postal code. Playback does not start until you answer.
 - **Shelves rather than search.** Programs from rival stations sit on the same screen, and the home screen gives a large space to suggestions based on what you have watched.
 - **You can speed up the program but not skip the ads.** Ads before and during a program play to the end.
-- **The TV does less.** The TV app has neither real-time streaming nor start-over viewing, and casting from a phone does not allow real-time streaming either. Mirroring the screen by cable or AirPlay is not a recommended setup.
+- **The TV does less.** The TV app has neither real-time streaming nor start-over viewing, and casting from a phone does not allow real-time streaming either. Mirroring the screen by cable or AirPlay is not a recommended setup. NHK's [NHK ONE](/en/articles/nhk-one) does play live channels in its TV app ([the two compared](/en/compare/nhk-one-vs-tver)).
 - **It uses a lot of data.** The guide is about 450 MB per 30 minutes on a phone and about 700 MB on a TV or a computer in high quality. An hour of drama every day away from Wi-Fi comes to about 27 GB a month.
 
 :::fact
