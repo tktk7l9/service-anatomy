@@ -167,6 +167,12 @@
     "siteName": "ConoHa",
     "fetchedAt": "2026-09-30"
   },
+  "cookpad": {
+    "url": "https://cookpad.com/jp",
+    "title": "Cookpad",
+    "fetchedAt": "2026-12-24",
+    "siteName": "Cookpad"
+  },
   "coreserver": {
     "url": "https://www.coreserver.jp/",
     "title": "WordPressが超高速の最新レンタルサーバー｜コアサーバー",
