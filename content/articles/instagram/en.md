@@ -6,7 +6,7 @@ lead: "In 2026 Instagram rewrote several of its promises. The option that hid DM
 category: media
 tags: [social-network, short-video, creator-economy, advertising, privacy, child-safety]
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-23"
 expires:
   - date: "2027-01-31"
@@ -302,4 +302,4 @@ Public posts and comments are used from the start. To refuse, you do not flip a 
 
 If you only watch, the free version is enough. Paying makes sense for people who use Stories almost every day. Before that, turn on two-factor authentication, check the sharing and reuse section if your account is public, and keep secrets out of DMs. All three take a few minutes. Families might use the start of the two-hour rule in the US this February as a reason to talk about whether a 60-minute notice is enough or a real limit is needed.
 
-If you care less about people and just want to collect images of haircuts or rooms you like, [Pinterest](/en/articles/pinterest) gets you there faster.
+If you care less about people and just want to collect images of haircuts or rooms you like, [Pinterest](/en/articles/pinterest) gets you there faster. If you would rather talk in text than in photos, [Threads](/en/articles/threads) starts from the same account, but public or private is set separately, so check it on the day you begin.

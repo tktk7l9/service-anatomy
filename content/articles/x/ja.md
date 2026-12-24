@@ -6,7 +6,7 @@ lead: "自社の推薦アルゴリズムを丸ごとGitHubに公開する——S
 category: media
 tags: [social-media, ai, open-source, moderation, x-corp]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-22"
 serviceUrl: "https://x.com/"
 vendor: "X Corp. (Space Exploration Technologies Corp.)"
@@ -119,6 +119,9 @@ sources:
   - label: "TechSpot: X Moneyが米国の全利用者に（2026-12、英語）"
     url: "https://techspot.com/news/115018-elon-musk-x-money-now-open-all-us.html"
     accessedAt: "2026-12-23"
+  - label: "TechCrunch: 1日の利用者数の推計（Similarweb、2026-08-11）"
+    url: "https://techcrunch.com/2026/08/11/blueskys-active-user-base-is-shrinking-as-its-focus-expands-beyond-the-app/"
+    accessedAt: "2026-12-24"
   - label: "総務省: 令和7年度 情報通信メディアの利用時間と情報行動に関する調査報告書（2026-06-26公表、PDF）"
     url: "https://www.soumu.go.jp/main_content/001079136.pdf"
     accessedAt: "2026-12-23"
@@ -144,6 +147,8 @@ Musk氏自身のX投稿（2025年3月28日）によれば、xAIがXを全株式�
 SpaceXは2026年6月に新規株式公開を完了し、Nasdaqに「SPCX」で上場した（Form 10-Q）。同S-1によれば、GrokとXを合わせた月間アクティブユーザーは2026年3月末時点で約5.5億、X PremiumとPremium+の有料会員は約440万だ。
 
 日本での広がりは、総務省の調査が目安になる。2025年12月に13〜79歳の1,800人に聞いたところ、Xを使う人は44.7%だった。20代が73.4%で最も高く、30代は67.7%、40代は57.0%、10代は56.4%と続く。
+
+世界では、スマートフォンで毎日使う人の数で、Metaの[Threads](/ja/articles/threads)に抜かれた。Similarwebの推計では、2026年7月の1日あたりの利用者はXが1億2,370万人、Threadsが1億4,700万人だ（TechCrunch、Webの利用は含まない）。
 
 2026年10月2日時点のApp Storeのアプリ内課金は、米国でPremium Basic 月4ドル・Premium 月11ドル・Premium Plus 月50ドル、日本で月450円・1,270円・8,000円と表示されていた。この料金体系は、10日後に始まった新しいプランで置き換えられた。
 :::

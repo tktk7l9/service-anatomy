@@ -6,7 +6,7 @@ lead: "2026年、Instagramでは、いくつもの約束が書き換わった。
 category: media
 tags: [social-network, short-video, creator-economy, advertising, privacy, child-safety]
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 lastVerified: "2026-12-23"
 expires:
   - date: "2027-01-31"
@@ -302,4 +302,4 @@ Metaが2012年に10億ドルでInstagramを買ったことは、裁判にもな�
 
 見るだけなら無料のままで困らない。319円を払う意味があるのは、ストーリーズを毎日のように使う人だ。それより先に、2段階の認証を入れ、公開アカウントなら「共有と再利用」を確かめ、DMに秘密を書かないこと。この3つは今日のうちに、数分でできる。子どもがいる家庭では、60分の知らせで足りるのか、上限まで付けるのかを、米国の2時間の決まりが始まる2月を機に話し合ってみるのもよい。
 
-人とのつながりより、髪型や部屋の「こんな感じ」を画像で集めたいだけなら、[Pinterest](/ja/articles/pinterest)のほうが早い。
+人とのつながりより、髪型や部屋の「こんな感じ」を画像で集めたいだけなら、[Pinterest](/ja/articles/pinterest)のほうが早い。写真より文章で話したい人には、同じアカウントで始められる[Threads](/ja/articles/threads)がある。ただし、公開か非公開かは別々に決まるので、始めた日に確かめておきたい。
