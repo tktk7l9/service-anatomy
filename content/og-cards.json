@@ -725,6 +725,12 @@
     "siteName": "Railway",
     "fetchedAt": "2026-09-28"
   },
+  "rakuten-ichiba": {
+    "url": "https://www.rakuten.co.jp/",
+    "title": "楽天市場",
+    "fetchedAt": "2026-12-24",
+    "siteName": "楽天市場"
+  },
   "rakuten-mobile": {
     "url": "https://network.mobile.rakuten.co.jp/",
     "title": "楽天モバイル",

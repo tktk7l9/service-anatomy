@@ -123,7 +123,7 @@ incidents:
       - "https://www.security-next.com/173662"
 ---
 
-Rakuten Mobile is the fourth mobile carrier in Japan, launched by Rakuten Group in 2019. Its pricing is close to a single pay-for-what-you-use plan, and even unlimited data stays in the ¥3,000 range per month. Judging the company by its price list alone, though, misses half the picture. The earnings materials count the uplift in group sales that subscribers generate on Rakuten Ichiba and other services in the mobile business's revenue per line (ARPU).
+Rakuten Mobile is the fourth mobile carrier in Japan, launched by Rakuten Group in 2019. Its pricing is close to a single pay-for-what-you-use plan, and even unlimited data stays in the ¥3,000 range per month. Judging the company by its price list alone, though, misses half the picture. The earnings materials count the uplift in group sales that subscribers generate on [Rakuten Ichiba](/en/articles/rakuten-ichiba) and other services in the mobile business's revenue per line (ARPU).
 
 ## Service overview
 
