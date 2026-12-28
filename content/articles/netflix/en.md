@@ -170,7 +170,7 @@ Family living elsewhere do not count as your household. Adding one as an "extra 
 - **If you use LINE, compare the entrances.** As of December 7, 2026, "LYP Premium with Netflix" still starts at ¥890 a month, the price before the increase (Selectra). No end date has been given.
 - **Cancel whenever you like.** You can watch until the end of the period you paid for. If you pay by card, you can also pause a month at a time, up to three months.
 
-How the top two services in Japan differ is covered in [Netflix vs U-NEXT](/en/compare/netflix-vs-unext).
+How the top two services in Japan differ is covered in [Netflix vs U-NEXT](/en/compare/netflix-vs-unext). If Disney or Pixar titles are what you want, see how to join [Disney+](/en/articles/disney-plus).
 
 ## Tech stack
 
