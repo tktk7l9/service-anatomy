@@ -98,6 +98,9 @@ sources:
   - label: "The Walt Disney Company (Japan): the deal with THE SEVEN (2026-04-21, in Japanese)"
     url: "https://www.disney.co.jp/corporate/news/2026/20260421"
     accessedAt: "2026-12-28"
+  - label: "charagoo: the price of Hulu and the rise of October 2026 (2026-12-11, in Japanese)"
+    url: "https://charagoo.jp/hulu-price/"
+    accessedAt: "2026-12-28"
 cancellation:
   plan: "Subscribed on the official site"
   ends: period-end
@@ -162,8 +165,10 @@ A year costs the same as ten monthly payments. Nothing is returned for the remai
 | Set with Hulu | ¥1,890 | ¥2,150 |
 
 :::fact
-Compared with paying for the two separately, on Standard the set with DMM TV saves ¥310 and the set with Hulu ¥386 (Oricon). There is also a set with ABEMA, from ¥1,640 a month. Docomo gives discounts or points to people on certain mobile plans. It is no longer possible to sign up through the App Store or Google Play (charagoo, 2026-12-18).
+Compared with paying for the two separately, on Standard the set with DMM TV saves ¥310 (Oricon) and the set with Hulu ¥680, because the price of Hulu alone rose to ¥1,320 in October 2026 while the set stayed the same (charagoo, 2026-12-11). There is also a set with ABEMA, from ¥1,640 a month. Docomo gives discounts or points to people on certain mobile plans. It is no longer possible to sign up through the App Store or Google Play (charagoo, 2026-12-18).
 :::
+
+Correction (December 28, 2026). When first published, this article said the set with Hulu saves ¥386. That was calculated from the price of Hulu before it went up.
 
 The set with DMM TV works out at ¥240 more than the official price for a second service. For a home that watches a lot of anime it is likely to be the best value.
 
