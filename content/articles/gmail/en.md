@@ -237,7 +237,7 @@ Articles from the summer and autumn saying that "you will no longer be able to s
 
 You can check whether you are affected in Gmail on a computer. Open "Accounts and Import" in the settings, and if addresses are listed under "Check mail from other accounts", you are. There are three replacements.
 
-1. **Forward it.** Turn on automatic forwarding to Gmail in the settings of the other mail company. This is closest to what you have now.
+1. **Forward it.** Turn on automatic forwarding to Gmail in the settings of the other mail company. This is closest to what you have now. Some attach conditions to it, such as [Yahoo! Mail in Japan](/en/articles/yahoo-mail).
 2. **Add it to the Gmail app on your phone.** The original account is added as it is. The inboxes are separate, but you read them in one app.
 3. **Read it on the original site or in a mail program.** Stop collecting it in Gmail.
 

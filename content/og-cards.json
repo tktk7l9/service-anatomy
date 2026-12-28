@@ -1212,6 +1212,12 @@
     "siteName": "XServer VPS",
     "fetchedAt": "2026-10-13"
   },
+  "yahoo-mail": {
+    "url": "https://mail.yahoo.co.jp/",
+    "title": "Yahoo!メール",
+    "fetchedAt": "2026-12-28",
+    "siteName": "Yahoo!メール"
+  },
   "yayoi": {
     "url": "https://www.yayoi-kk.co.jp/shinkoku/aoiroshinkoku/",
     "title": "クラウド青色申告ソフト「やよいの青色申告 オンライン」 - 【シェアNo.1】弥生の確定申告ソフトなら無料から使えておすすめ - 弥生株式会社【公式】",

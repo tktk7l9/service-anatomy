@@ -287,7 +287,7 @@ On July 31, 2026, the ministry issued written guidance to LY Corporation. In one
 :::
 
 :::fact
-On December 4, the company disclosed data sent out by apps on its "Yahoo! JAPAN" side. According to Impress Watch, opening mail from the widget of Yahoo! Mail for iPhone and iPad sent subjects and senders to an outside service that measures the effect of ads, and in nine apps, arriving from certain links sent login information to it. The longest case ran about seven years from October 2019. It was found in an internal check and stopped. The company said it was a misconfiguration and not unauthorized access, and did not give the number of people affected. The LINE app is not among the nine.
+On December 4, the company disclosed data sent out by apps on its "Yahoo! JAPAN" side. According to Impress Watch, opening mail from the widget of [Yahoo! Mail](/en/articles/yahoo-mail) for iPhone and iPad sent subjects and senders to an outside service that measures the effect of ads, and in nine apps, arriving from certain links sent login information to it. The longest case ran about seven years from October 2019. It was found in an internal check and stopped. The company said it was a misconfiguration and not unauthorized access, and did not give the number of people affected. The LINE app is not among the nine.
 :::
 
 :::guess
