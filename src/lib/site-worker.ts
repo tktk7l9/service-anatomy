@@ -25,7 +25,7 @@ const SECURITY_HEADERS = {
   "Cross-Origin-Opener-Policy": "same-origin",
   "X-DNS-Prefetch-Control": "on",
   "Permissions-Policy":
-    "geolocation=(), camera=(), microphone=(), payment=(), usb=(), interest-cohort=()",
+    "geolocation=(), camera=(), microphone=(), payment=(), usb=()",
 };
 
 const LOCALE_PREFIX = /^\/(?:ja|en)(?=\/)/;
