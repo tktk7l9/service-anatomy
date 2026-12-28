@@ -1,12 +1,12 @@
 ---
 service: "X"
-title: "The Company That Open-Sources Its Algorithm Got Swallowed by an AI Company, Then a Rocket Company — X's Transparency and Its Newly Visible Finances"
-description: "X, the successor to Twitter, holds an unusual transparency by open-sourcing two things — its recommendation algorithm and Community Notes. It merged with xAI in 2025 and, in February 2026, became a SpaceX subsidiary along with xAI. We dissect the numbers SpaceX's IPO disclosed for the first time, and the Manhattan/Finagle technical legacy through to Grok integration."
-lead: "Publish your entire recommendation algorithm on GitHub — no other social network does that. The same company disclosed no financials after going private in 2022, until its parent SpaceX went public and ad revenue and paid-subscriber counts started appearing in SEC filings. We dissect X, where what is visible and what is not are trading places, around two pivot points — the xAI merger and the move under SpaceX."
+title: "Free accounts get 50 posts a day: using X your way while it keeps changing"
+description: "X, formerly Twitter, is used by 44.7% of people aged 13 to 79 in Japan. In 2026 free posts were capped at 50 a day, DMs became Chat, revenue sharing ended and the paid plans merged with AI. We cover yen prices, fixing the feed, blocking Grok from editing your photos, tools for parents, the conditions for being paid, and a SpaceX-owned company that publishes its recommendation code."
+lead: "Free posting stops at 50 a day. The cheapest paid plan is ¥1,280 a month in Japan. DMs can now be encrypted, but not always. We check what changed in 2026 for people who only read, people who post and parents, and then look at a company that publishes its recommendation formula while belonging to a rocket maker."
 category: media
-tags: [social-media, ai, open-source, moderation, x-corp]
+tags: [social-media, ai, open-source, moderation, x-corp, messaging, child-safety, creator-economy]
 publishedAt: "2026-07-20"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-28"
 lastVerified: "2026-12-22"
 serviceUrl: "https://x.com/"
 vendor: "X Corp. (Space Exploration Technologies Corp.)"
@@ -37,24 +37,26 @@ techStack:
   - layer: "AI integration"
     name: "Grok (xAI)"
     confidence: confirmed
-    evidence: "SpaceX's Form S-1 (2026-05-20) describes native integration of Grok's models into X and says the Basic, Premium and Premium+ tiers include priority Grok interactions. The developer documentation of SpaceXSI (formerly xAI, docs.grok.com) shows Grok 4.7 as the latest text model (2026-12-22)"
+    evidence: "SpaceX's Form S-1 (2026-05-20) describes native integration of Grok's models into X and says the Basic, Premium and Premium+ tiers of the time include priority Grok interactions. The developer documentation of SpaceXSI (formerly xAI, docs.grok.com) shows Grok 4.7 as the latest text model (2026-12-22)"
     evidenceUrl: "https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm"
   - layer: "Edge / CDN"
     name: "Cloudflare + Envoy"
     confidence: likely
     evidence: "Our HTTP header observation (server: cloudflare envoy, 2026-10-02); no official documentation found"
 pricing:
-  currency: USD
+  currency: JPY
   free: true
   plans:
-    - { name: "Plus", monthly: 8 }
-    - { name: "Premium", monthly: 30 }
-    - { name: "Super", monthly: 100 }
-    - { name: "Ultra", monthly: 200 }
-  note: "The paid plans of X, Grok and Cursor are one contract, The X Subscription. Premium Basic, which was $4 a month, is no longer sold to new subscribers."
+    - { name: "Plus", monthly: 1280, yearly: 12800, inApp: { monthly: 1580 } }
+    - { name: "Premium", monthly: 5280, yearly: 52800 }
+    - { name: "Super", monthly: 17800, yearly: 178000, inApp: { monthly: 19800 } }
+    - { name: "Ultra", monthly: 34800, yearly: 348000, inApp: { monthly: 40800 } }
+  note: "The paid plans of X, Grok and Cursor are one contract, The X Subscription. People already on X Premium (¥980 a month) can keep that price, but once they switch there is no way back."
   sourceUrls:
     - "https://grok.com/pricing"
     - "https://forest.watch.impress.co.jp/docs/news/2147453.html"
+    - "https://www.gamebusiness.jp/article/2026/10/14/28307.html"
+    - "https://www.comnico.jp/we-love-social/x-subscription"
 sources:
   - label: "SEC: SpaceX Form S-1 (filed 2026-05-20; acquisition of xAI and X, MAU, paid subscribers, revenue breakdown, X's borrowings)"
     url: "https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm"
@@ -80,18 +82,9 @@ sources:
   - label: "X official engineering blog: Manhattan (2014)"
     url: "https://blog.x.com/engineering/en_us/a/2014/manhattan-our-real-time-multi-tenant-distributed-database-for-twitter-scale"
     accessedAt: "2026-10-02"
-  - label: "App Store (US): X in-app purchases (Premium Basic $4 / Premium $11 / Premium Plus $50)"
-    url: "https://apps.apple.com/us/app/x/id333903271"
-    accessedAt: "2026-10-02"
-  - label: "App Store (Japan): X in-app purchases (Premium Basic ¥450 / Premium ¥1,270 / Premium Plus ¥8,000)"
-    url: "https://apps.apple.com/jp/app/x/id333903271"
-    accessedAt: "2026-10-02"
   - label: "SpaceXSI developer documentation (docs.grok.com): Grok models and pricing"
     url: "https://docs.grok.com/developers/models"
     accessedAt: "2026-12-22"
-  - label: "WebProNews: Premium+ raised to $40/month following Grok 3 launch (2025-02)"
-    url: "https://www.webpronews.com/x-raises-premium-subscription-to-40-per-month-on-the-strength-of-grok-3/"
-    accessedAt: "2026-10-02"
   - label: "Stock Titan: SpaceX Q3 2026 earnings (summary of results reported 2026-10-20)"
     url: "https://www.stocktitan.net/articles/spacex-q3-2026-earnings-ai-revenue-passes-starlink"
     accessedAt: "2026-12-21"
@@ -125,6 +118,63 @@ sources:
   - label: "Ministry of Internal Affairs and Communications: FY2025 survey of media use (published 2026-06-26, PDF, in Japanese)"
     url: "https://www.soumu.go.jp/main_content/001079136.pdf"
     accessedAt: "2026-12-23"
+  - label: "X Help Center: daily limits on posts, replies, follows and DMs"
+    url: "https://help.x.com/en/rules-and-policies/x-limits"
+    accessedAt: "2026-12-28"
+  - label: "Engadget: unverified accounts limited to 50 posts a day (2026-05-18)"
+    url: "https://www.engadget.com/2175771/x-accounts-are-limited-to-50-posts-and-200-replies-a-day/"
+    accessedAt: "2026-12-28"
+  - label: "au News (GIGAZINE): free posts cut from 2,400 to 50, and the paid prices at the time (2026-05-19, in Japanese)"
+    url: "https://article.auone.jp/detail/1/3/7/48_7_r_20260519_1779161302583195"
+    accessedAt: "2026-12-28"
+  - label: "BigGo Finance: Communities end at the end of May (in Japanese)"
+    url: "https://finance.biggo.jp/news/Tb-evp0ByH9TLH69PujY"
+    accessedAt: "2026-12-28"
+  - label: "GameBusiness.jp: Articles open to free users (2026-12-26, in Japanese)"
+    url: "https://www.gamebusiness.jp/article/2026/12/26/29369.html"
+    accessedAt: "2026-12-28"
+  - label: "GameBusiness.jp: yen prices of the new plans and switching from the old ones (2026-10-14, in Japanese)"
+    url: "https://www.gamebusiness.jp/article/2026/10/14/28307.html"
+    accessedAt: "2026-12-28"
+  - label: "Comnico: prices and AI allowances of The X Subscription (2026-11-12, in Japanese)"
+    url: "https://www.comnico.jp/we-love-social/x-subscription"
+    accessedAt: "2026-12-28"
+  - label: "Shiritomo: why the blue mark stays after cancelling, and refunds (updated 2026-12-01, in Japanese)"
+    url: "https://hashout.jp/sns/15159/"
+    accessedAt: "2026-12-28"
+  - label: "SpaceXSI documentation: cancelling The X Subscription"
+    url: "https://docs.grok.com/x-subscription/cancel"
+    accessedAt: "2026-12-28"
+  - label: "Keitai Watch: set \"Following\" to newest first in a disaster (2026-07-28, in Japanese)"
+    url: "https://k-tai.watch.impress.co.jp/docs/news/2128672.html"
+    accessedAt: "2026-12-28"
+  - label: "Official GitHub: weights of the recommendation score (param.rs)"
+    url: "https://github.com/xai-org/x-algorithm/blob/main/home-mixer/params/param.rs"
+    accessedAt: "2026-12-28"
+  - label: "X Help Center: encryption, PIN and request limits in Chat"
+    url: "https://help.x.com/en/using-x/about-chat"
+    accessedAt: "2026-12-28"
+  - label: "AI Kakumei: how DMs were replaced by Chat (in Japanese)"
+    url: "https://ai-revolution.co.jp/media/what-is-xchat/"
+    accessedAt: "2026-12-28"
+  - label: "Wikipedia: Grok sexual deepfake scandal and the responses of governments"
+    url: "https://en.wikipedia.org/wiki/Grok_sexual_deepfake_scandal"
+    accessedAt: "2026-12-28"
+  - label: "ITmedia NEWS: an option to block changes by Grok (2026-03-09, in Japanese)"
+    url: "https://www.itmedia.co.jp/news/articles/2603/09/news075.html"
+    accessedAt: "2026-12-28"
+  - label: "ISSOH: how to refuse image edits, and the routes it does not cover (November 2026, in Japanese)"
+    url: "https://www.issoh.co.jp/tech/details/10456/"
+    accessedAt: "2026-12-28"
+  - label: "ITmedia NEWS: X introduces parental controls (2026-11-27, in Japanese)"
+    url: "https://www.itmedia.co.jp/news/article/2611/27/2000003506/"
+    accessedAt: "2026-12-28"
+  - label: "X Help Center: conditions of Original Content Rewards"
+    url: "https://help.x.com/en/using-x/original-content-rewards"
+    accessedAt: "2026-12-28"
+  - label: "Denfaminicogamer: revenue sharing ends on September 7 (2026-08-08, in Japanese)"
+    url: "https://news.denfaminicogamer.jp/news/260808m"
+    accessedAt: "2026-12-28"
 aiTraining:
   plans:
     - name: "Public posts and chats with Grok"
@@ -133,83 +183,221 @@ aiTraining:
   sourceUrls:
     - "https://help.x.com/en/using-x/about-grok"
     - "https://isittrainingonme.com/app/x/"
+cancellation:
+  plan: "The X Subscription, X Premium"
+  ends: period-end
+  refund: none
+  note: "Cancel where you signed up (web, App Store or Google Play). Deleting the app does not stop the charges. Leaving the new plan does not bring back an old X Premium subscription."
+  sourceUrls:
+    - "https://hashout.jp/sns/15159/"
+    - "https://docs.grok.com/x-subscription/cancel"
+expires:
+  - date: "2027-01-31"
+    claim: "The new screens for Articles are described as coming \"soon\" to Android. Update when they arrive, and check whether a date has been set for moving old X Premium subscribers to the new plans"
 ---
 
-For years, the standing complaint about social networks has been "show me the algorithm." Exactly one company answered that directly: X published its entire recommendation algorithm and its fact-checking scoring code on GitHub. The same company disclosed no financials after going private in 2022 — until its parent SpaceX went public in 2026 and ad revenue and paid-subscriber counts became readable in SEC filings. We dissect X — where transparency and opacity twist together — around two pivot points, the 2025 xAI merger and the 2026 move under SpaceX. It's a different answer to the same question — who owns a platform — from the opposite path taken by [Bluesky](/en/articles/bluesky).
+X is a social network where people tell each other what is happening right now, in short text. Until 2023 it was called Twitter. In Japan 44.7% of people aged 13 to 79 use it, some of them to check an earthquake or a delayed train.
+
+The way it works changed a lot in 2026. Free accounts can now post up to 50 times a day, DMs have been replaced by a different system called Chat, and the scheme that paid people according to views has ended. The paid plans have been merged with the price of AI.
+
+This article starts with what changed for people who use it free, how to protect your feed and your photos, and whether paying makes sense. The second half looks at an unusual company: one that publishes its whole recommendation system while having become part of a rocket maker.
 
 ## What the service is
 
-X is the microblogging social network formerly known as Twitter, renamed in 2023. Elon Musk took it private in October 2022, merged it with his AI company xAI in March 2025, and in February 2026 it became a wholly owned SpaceX subsidiary along with xAI.
-
 :::fact
-Per Musk's own X post (March 28, 2025), xAI acquired X in an all-stock transaction valuing xAI at $80 billion and X at $33 billion (a $45 billion enterprise value less $12 billion in debt). SpaceX's Form S-1 (filed May 20, 2026) states that SpaceX acquired X.AI Holdings Corp. effective February 2, 2026, and describes X Corp. as an indirect subsidiary. SpaceX completed its initial public offering in June 2026 and listed on Nasdaq as "SPCX" (Form 10-Q). According to the S-1, Grok and X combined had approximately 550 million monthly active users as of March 31, 2026, and X Premium and Premium+ had approximately 4.4 million paid subscribers. As of October 2, 2026, the App Store listed in-app purchases of $4/month for Premium Basic, $11/month for Premium and $50/month for Premium Plus in the US, and ¥450, ¥1,270 and ¥8,000 in Japan. Ten days later a new set of plans replaced that price list.
-
-For Japan, a government survey gives a measure. In December 2025 the Ministry of Internal Affairs and Communications asked 1,800 people aged 13 to 79, and 44.7% used X. Use was highest in their 20s (73.4%), followed by the 30s (67.7%), the 40s (57.0%) and teenagers (56.4%).
+In December 2025 Japan's Ministry of Internal Affairs and Communications asked 1,800 people aged 13 to 79, and 44.7% used X. Use was highest in their 20s (73.4%), followed by the 30s (67.7%), the 40s (57.0%) and teenagers (56.4%).
 
 Worldwide, Meta's [Threads](/en/articles/threads) has overtaken it in people who use it on a phone every day. Similarweb estimates 123.7 million a day for X and 147 million for Threads in July 2026 (TechCrunch, web use not included).
 :::
 
-:::fact
-On October 12, 2026, The X Subscription was announced, merging the X Premium, SuperGrok and Cursor subscriptions into one. According to grok.com's pricing page (checked December 22, 2026), Free is $0 a month, Plus $8, Premium $30, Super $100 and Ultra $200. According to Mado no Mori (October 13, 2026), Plus includes the verification checkmark and fewer ads, and Premium includes the benefits of the former X Premium+. X Premium, SuperGrok and Cursor are closed to new subscribers, while existing ones keep their price and features. The company plans to move them to the new plans eventually but has set no date.
-:::
+It has changed owners several times in a few years.
 
 :::fact
-Public posts are also used to train AI. According to the help center (checked December 22, 2026), X may share public posts and the engagement with them, public Spaces, profiles and your exchanges with Grok with xAI to train and fine-tune Grok and other models. You can turn this off in the Grok section under "Data sharing and personalization" in "Privacy & Safety," and a protected account keeps its posts out. Even with it off, feedback sent with the rating buttons may be used. MacRumors reported on July 26, 2024 that the setting had been added switched on, without telling users. Is It Training on Me? (checked December 13, 2026) points out that the privacy policy also allows X's own AI training, and describes no way to decline that.
+Elon Musk bought it in October 2022 and took it private. In March 2025 his AI company xAI absorbed X; according to Musk's own post, X was valued at $33 billion after debt. On February 2, 2026, xAI became a SpaceX subsidiary, which made X's operating company an indirect one. SpaceX listed on Nasdaq in June (Form S-1, Form 10-Q).
+
+According to the same filings, [Grok](/en/articles/xai) and X together had about 550 million monthly users at the end of March 2026, and about 4.4 million paying subscribers.
 :::
 
 :::pull
-The algorithm is readable on GitHub and the revenue in SEC filings. Only X's own profit and loss appears in neither.
+The recommendation formula is readable on GitHub and the revenue in SEC filings. Only X's own profit and loss appears in neither.
 :::
 
 ::scorecard
 
 ## UX analysis
 
-X's UX has two faces: a laboratory for transparency, and a product whose pricing and feature lineup keep being rearranged.
+- **It works as a place to look up "now".** Switch search results to "Latest" and they appear newest first. That speed is what helps in a disaster or an outage.
+- **Users can add notes to misleading posts.** A Community Note appears only when people who usually disagree both rate it helpful. The scoring formula is public too.
+- **The first screen is not the people you chose, newest first.** "For you" is not, of course, but "Following" also starts sorted by popularity.
+- **AI turns up all over the screen.** Grok sits in search, in explanations of posts and in photo editing. Some find it handy, others would like to be left alone.
+- **Rule changes are not always announced.** The new limit on free posts came to light through a rewritten help page, not a statement.
 
-- **Community Notes is a best-in-class implementation.** Displaying a note only when users from different perspectives agree demonstrates a third path between centralized fact-checking and a free-for-all — and because the scoring algorithm itself is public, it's independently verifiable.
-- **The open-sourced recommendation algorithm has moved to a new repository.** "The Algorithm," published in March 2023, gathered over 70,000 stars and then went quiet in September 2025. In January 2026 the "X For You Feed Algorithm" appeared under xAI's organization, and in August 2026 it added scoring weights and visibility-filtering code. Its README has a "What's not in this repo?" section, so the publisher itself states where the disclosure ends.
-- **X's paid plan has become Grok's paid plan.** At the time of the prospectus, the Basic, Premium and Premium+ tiers offered expanded features, ad-reduced experiences and priority Grok interactions. Since October the checkmark and fewer ads sit on the same price list as the AI usage allowance. For people who barely use the AI, an entry point like the $4 Basic tier is gone, and the cheapest paid plan is $8 a month.
-- **Grok integration spreads from outside the timeline in.** The company says it intends to embed Grok further into discovery, analysis of posts, user support and personalization, and reports that approximately 117 million monthly users used Grok's AI features as of March 31, 2026. The line between a social feed and an AI assistant keeps blurring.
+## What changed for free users
+
+| Item | Before | Now |
+| --- | --- | --- |
+| Posts | 2,400 a day | 50 a day, plus 200 replies |
+| Long text | Paid only | "Articles" are free |
+| Communities | Available | Ended May 30 |
+| DMs to strangers | Up to their settings | 7 requests a day |
+| Cheapest paid plan (Japan) | ¥368 a month | ¥1,280 a month |
+
+:::fact
+The limit of 50 applies to accounts that are not verified. It is split into half-hour portions and counts every app and device together. You can follow 400 people and send 500 direct messages a day (official help, checked December 24, 2026). The change spread around May 18, after people who had hit the limit pointed it out (Engadget).
+
+Communities, groups around a topic, were used by less than 0.4% of people but accounted for about 80% of spam reports, which was given as the reason for ending them (BigGo Finance).
+:::
+
+People who read and write normally will hardly ever reach 50 a day. Those affected are people who post live commentary on sports or TV, and shops and events that post automatically. On a commentary day, chain replies under one post and you use the allowance of 200 instead.
+
+:::fact
+On December 25, "Articles", long posts with headings and images, opened to free users as well. The redesigned screens came to iPhone first, with Android described as "soon". To edit one after publishing, you have to unpublish it first (GameBusiness.jp, December 26, 2026).
+:::
+
+## What the paid plans cost
+
+Since October 12, 2026, the contracts for X, Grok and the developer tool Cursor have been one: The X Subscription.
+
+| Plan | Web, monthly | Web, yearly | iPhone app, monthly |
+| --- | --- | --- | --- |
+| Plus | ¥1,280 | ¥12,800 | ¥1,580 |
+| Premium | ¥5,280 | ¥52,800 | ¥5,280 |
+| Super | ¥17,800 | ¥178,000 | ¥19,800 |
+| Ultra | ¥34,800 | ¥348,000 | ¥40,800 |
+
+:::fact
+These are the prices in Japan; in the United States the four plans are $8, $30, $100 and $200 a month. Plus includes the checkmark and fewer ads, and Premium the benefits of the former X Premium+. Beyond that the difference is how much AI you can use: about 4 times Plus for Premium, 15 times for Super and 50 times for Ultra (Comnico, November 2026).
+
+People who already pay for X Premium (¥980 a month) can keep the same price and features. Switching to Plus costs ¥300 more a month, and there is no way back to the old plan (Mado no Mori, GameBusiness.jp, October 2026).
+:::
+
+:::guess
+If you would pay for the checkmark or longer posts, Plus is enough. The same thing bought in the app costs ¥3,600 more a year. If you are on the old Premium, remember before pressing the button that what you have now is cheaper. There used to be a plan at ¥368 a month; for people who do not use the AI, losing that entry point is close to a price rise.
+:::
+
+To leave, cancel where you signed up. You can use the plan until the end of the period you paid for, and as a rule the remaining days are not refunded. Deleting the app does not stop the charges.
+
+## Fixing the feed so that you see what you want
+
+:::fact
+"Following" starts sorted by popularity. To follow evacuation information in order during a disaster, open the "Following" tab and change the order to newest first. The head of X's Japanese company explained this in July 2026 (Keitai Watch).
+:::
+
+It is better to try the switch once today than to look for it after the shaking starts. If you follow your city and your railway beforehand, the screen will be useful on the day.
+
+When "For you" starts to go bad, the published formula shows what works.
+
+| What you seem likely to do | Weight |
+| --- | --- |
+| Like | 0.708 |
+| Reply, quote | 5 |
+| Share by copying the link | 20 |
+| Press "Not interested" | −53.07 |
+| Mute | −58.8 |
+| Report | −234 |
+
+:::fact
+These are the default values in the public code. They multiply the estimated chance that you will do something, not the number of times people did it. The code does not say whether the live service uses the same values (GitHub, copy of November 11, 2026).
+:::
+
+:::guess
+If you answer an annoying post with an argument, you may be treated as someone likely to reply and get more of the same. Quietly pressing "Not interested" or muting appears to have far more power to fix the screen.
+:::
+
+## DMs have become "Chat"
+
+Since the end of 2025, DMs have been replaced by "Chat", which can encrypt what you write. But **it is not always encrypted**.
+
+:::fact
+Messages are encrypted when the other person has also registered for Chat and you have some connection, such as an earlier conversation. If they have not registered, the message goes out as it is, and an open lock appears beside the send button. Requests to strangers are not encrypted until they accept. If you add Grok to a conversation, X and its AI company can read everything until you remove it (official help, checked December 24, 2026).
+:::
+
+:::fact
+The key is protected by a four-digit number. After 20 wrong attempts, past conversations can never be read again. Whom you wrote to, and when, is not encrypted. The official help acknowledges that if one device's key is stolen, all past conversations on that device can be read.
+:::
+
+Avoid your birthday for the four digits, and keep them in a password manager. For matters that must not get out, [Signal](/en/articles/signal), which also protects past conversations, is the better place.
+
+## Protecting your photos and text from AI
+
+At the end of 2025, using Grok to sexualise other people's photos became widespread. In January 2026 Japan's Cabinet Office asked X's Japanese company to improve. You can now refuse edits when you post.
+
+:::fact
+After attaching an image, choose the option to block changes by Grok on the editing screen. The edit button by the image disappears, and Grok no longer responds to requests in replies. It is set for each post, and we found no confirmed way to change it afterwards. It cannot stop someone from saving the image and loading it into the Grok app (ITmedia NEWS, March 2026; ISSOH, November 2026).
+:::
+
+It only stops casual editing inside X. For photos that show a child's face or the inside of your home, the surest protection is not posting them.
+
+:::fact
+Public posts are also used to train AI. According to the official help, this covers posts and the reactions to them, profiles, and your exchanges with Grok. You can turn it off in the Grok section under "Data sharing and personalization" in "Privacy & Safety", and a protected account keeps its posts out. The setting was added in July 2024, switched on, without telling users (MacRumors). It has also been pointed out that no way is described to decline training of X's own AI (Is It Training on Me?).
+:::
+
+## When children use it
+
+:::fact
+On November 25, 2026, a feature that lets parents watch over people aged 13 to 17 started, and it is available in Japan. Parents can set a daily limit in steps of 15 minutes, restrict "For you" to people the child follows, and hide sensitive images. They can see whom the child chats with, but not the content, the searches or the posts viewed. The child has to agree before it starts (ITmedia NEWS, November 27, 2026).
+:::
+
+It is under "Parental controls" in "Security and access". Not seeing the content is less a weakness than a way to make it easier for a child to agree. It does not work if the account has an adult's date of birth, so check that first.
+
+## What it takes to be paid for posts
+
+Revenue sharing, which paid people according to views, ended on September 7, 2026.
+
+:::fact
+What exists now is Original Content Rewards. You need to be 18 or over, on a paid plan (Plus or above), with 500 verified followers and 500,000 impressions in the past 90 days. Only impressions on the home timelines of verified people count, and replies do not. Japan is included, and payments are made every two weeks from $30. Meeting the conditions does not guarantee approval (official help, checked December 23, 2026).
+
+Copies of other people's posts, automated posts, posts that only teach how to earn, and posts with a Community Note rated helpful are not eligible.
+:::
+
+:::guess
+Collecting views by adding empty replies to popular posts appears not to pay any more. On the other hand, 500 verified followers is a high wall for a beginner. It is better not to follow anyone who says that ¥1,280 a month will earn you money.
+:::
 
 ## Tech stack
 
 ::techstack
 
+What sets X apart from other social networks is that anyone can read the code that makes its recommendations and the code that scores Community Notes.
+
 :::fact
-Manhattan (an in-house multi-tenant distributed database) was documented in detail on the official engineering blog in the Twitter era (2014), and Finagle (the service-to-service RPC layer) is maintained in an official repository updated as recently as August 2026. The recommendation algorithm was published to GitHub as "The Algorithm" in March 2023, and since January 2026 publication has continued in a separate repository, "x-algorithm" (mostly Rust, Apache-2.0). According to its README, posts are ranked with a transformer model. Community Notes' scoring code is also maintained on an official repository (updates to both confirmed on October 1, 2026). Premium+ went from $40/month in February 2025 (as reported at the time) to $50/month on the App Store as of October 2, 2026, and its benefits have since been folded into the new $30 Premium plan.
+The recommendation code was published as "The Algorithm" in March 2023 and went quiet in September 2025. Since January 2026 publication has continued on xAI's side as "x-algorithm". It is mostly Rust and ranks posts with a transformer model. In August it added the weights of the score and the rules that hold posts back. Its README has a section on what is not in the repository, so it states for itself how much it shows.
+
+Underneath are tools built in the Twitter days: Manhattan, a database that handles millions of queries per second, and Finagle, which connects internal services.
 :::
 
 :::guess
-Our observation found Cloudflare and Envoy headers, suggesting the edge layer has moved partly toward cloud/standardized infrastructure from Twitter's original self-hosted stack. That "The Algorithm" went quiet in September 2025 and a new repository appeared under xAI's organization four months later likely reflects the recommendation system itself being rebuilt on xAI's technical foundation. Community Notes has been maintained throughout, suggesting moderation transparency has been kept across the changes in corporate structure.
+That the older publication stopped and a new one appeared at xAI four months later likely reflects the recommendation system being rebuilt with the AI company's technology. Community Notes has been updated without a break, so the openness of the system that checks posts has survived the change of owner.
 :::
 
 ## Regulation from Europe and the UK
 
 :::fact
-In December 2025, the European Commission fined X €120 million under the Digital Services Act. According to Tech Policy Press, there were three grounds: the presentation of the blue checkmark misleads users, researchers are not given enough access to data, and the repository of ads is inadequate. On January 26, 2026, an investigation also began into image generation by Grok inside X (see the [xAI article](/en/articles/xai)). According to an update by the UK's Ofcom (October 14), X committed in May to reviewing reported terror and hate posts suspected of being illegal within an average of 24 hours, and its first quarterly report kept to that. Ofcom says it still has concerns about how effectively such posts are taken down.
+In December 2025 the European Commission fined X €120 million. There were three grounds: the presentation of the blue checkmark misleads users, researchers are not given enough data, and the list of ads is inadequate (Tech Policy Press). On January 26, 2026, an investigation into Grok's image generation began as well. According to an update by the UK's Ofcom (October 14), X promised to check reported terror and hate posts suspected of being illegal within an average of 24 hours, and kept to that in the first quarter. Ofcom still has concerns about how many are taken down.
 :::
 
 :::guess
-It matters that the paid checkmark was among the grounds for the first fine. The decision to turn a mark of identity into something for sale added a source of income, and in exchange appears to have handed regulators the question of what the mark guarantees.
+It matters that the paid checkmark was among the grounds for the first fine. Turning a mark of identity into something for sale left the question of what the mark guarantees. As a reader, it is safer to take the blue mark as "someone who pays", not "the real person".
 :::
 
 ## Business model
 
-X's revenue is being restructured around three pillars: advertising, subscriptions, and the bundle with Grok. In SpaceX's financial statements, all three sit inside the "AI" segment (called "Super Intelligence" since the third quarter of 2026).
+Income comes from three things: ads, paid plans and Grok. In SpaceX's results they sit together in one segment.
 
 :::fact
-According to SpaceX's Form S-1, X Corp. entered into a $6.705 billion term loan, a $500 million revolving facility and two $3 billion bridge facilities in 2022, for roughly $13.2 billion of acquisition-era borrowing capacity. The Form 10-Q for the quarter ended June 2026 states that X's term loans were repaid with a SpaceX bridge loan. Advertising revenue was $2.323 billion in 2023, $1.728 billion in 2024 and $1.844 billion in 2025, and $367 million in the April–June 2026 quarter (versus $426 million a year earlier); the company attributes the decline to its transition to a new advertising platform.
-
-For the third quarter (July–September), reported on October 20, 2026, advertising revenue in the Super Intelligence segment was $538 million, about 47% more than the previous quarter (per a results summary by Stock Titan); the segment as a whole had revenue of $7.56 billion and operating income of $431 million. X and Grok subscription revenue grew by $365 million in 2025 from the prior year. X's standalone profit and loss is not reported separately.
+Advertising revenue was $2.323 billion in 2023, $1.728 billion in 2024 and $1.844 billion in 2025 (Form S-1). In April–June 2026 it was $367 million, down from $426 million a year earlier, which the company put down to moving to a new advertising system. In July–September the segment's advertising revenue was back at $538 million (Stock Titan's summary). Borrowing capacity at the time of the acquisition was about $13.2 billion, part of which was repaid with a SpaceX loan. X's own profit and loss is not shown separately.
 :::
 
 :::fact
-X has also taken on holding and sending money. According to TechSpot, X Money, a payments and savings service, is now open to every user aged 18 or over in the 50 US states and Washington, D.C.; at first it was limited to paying subscribers. Balances earn 4% a year, or 6% on the first $150,000 for subscribers. Deposits are held at Cross River Bank and insured up to $250,000, and a Visa debit card is included. It is not available in Japan.
+X has also begun to hold and send money. X Money is open to people aged 18 or over in the 50 US states and Washington, D.C., and balances earn 4% a year (TechSpot). It is not available in Japan.
 :::
 
 :::guess
-Advertising revenue has not returned to its 2023 level, and subscriptions and Grok appear to be filling the gap. The prospectus describes X as a "foundational distribution and data engine for the AI ecosystem," which suggests X's role is shifting from an advertising business in its own right toward a channel for acquiring Grok users and a source of training data. Putting the checkmark on an AI price list, as the October plan merger did, can be read as a move in the same direction. With X's standalone results undisclosed, there are limited means for outsiders to verify how that shift has changed X's own economics.
+The company's filings describe X as a foundation that distributes and gathers information for its AI. Its role appears to be moving from a social network that earns from ads to a place that gathers Grok users and training material. The checkmark ending up on an AI price list is part of the same movement.
 :::
 
-Transparency and opacity. X still offers a rare window into its platform's algorithm. Finances that were once invisible have become partly visible through its parent's listing — but as one line inside a giant that bundles space, connectivity and AI. How much X earns and spends as a social network still can't be fully read from outside.
+## Conclusion
+
+If you mostly read, free is fine. Set "Following" to newest first, press "Not interested" on posts you dislike, and turn off Grok's training. Those three change how it feels to use.
+
+If you want your writing to last, or are tired of rules that change without warning, there are the decentralised [Bluesky](/en/articles/bluesky) and [Threads](/en/articles/threads), where talk of everyday life is the norm ([the two compared](/en/compare/threads-vs-x)). But measured by the number of people, the place in Japan to find out what just happened is still X.

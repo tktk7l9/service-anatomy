@@ -6,7 +6,7 @@ lead: "xAI, the company that built Grok, took in its founder's other company X i
 category: ai-tool
 tags: [ai-assistant, llm, api, data-center, coding-agent]
 publishedAt: "2026-10-01"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-28"
 lastVerified: "2026-12-22"
 serviceUrl: "https://x.ai"
 vendor: "Space Exploration Technologies Corp. (SpaceXSI, formerly SpaceXAI / xAI)"
@@ -62,21 +62,25 @@ techStack:
     confidence: likely
     evidence: "Our own observation (2026-10-01). The response headers of x.ai, grok.com, docs.x.ai and api.x.ai all show server: cloudflare. x.ai returns a 403 (challenge) to non-browser requests. We found no official statement"
 pricing:
-  currency: USD
+  currency: JPY
   free: true
   plans:
-    - { name: "Plus", monthly: 8 }
-    - { name: "Premium", monthly: 30 }
-    - { name: "Super", monthly: 100 }
-    - { name: "Ultra", monthly: 200 }
+    - { name: "Plus", monthly: 1280, yearly: 12800, inApp: { monthly: 1580 } }
+    - { name: "Premium", monthly: 5280, yearly: 52800 }
+    - { name: "Super", monthly: 17800, yearly: 178000, inApp: { monthly: 19800 } }
+    - { name: "Ultra", monthly: 34800, yearly: 348000, inApp: { monthly: 40800 } }
   note: "The paid plans of X, Grok and Cursor are one contract, The X Subscription. Premium combines what SuperGrok, Cursor Pro and X Premium+ used to offer."
   sourceUrls:
     - "https://grok.com/pricing"
     - "https://forest.watch.impress.co.jp/docs/news/2147453.html"
+    - "https://www.gamebusiness.jp/article/2026/10/14/28307.html"
 sources:
   - label: "Grok official: Pricing (X Subscription plans and prices; the footer names SpaceX Super Intelligence LLC)"
     url: "https://grok.com/pricing"
     accessedAt: "2026-12-22"
+  - label: "GameBusiness.jp: yen prices of the new plans and switching from the old ones (2026-10-14, in Japanese)"
+    url: "https://www.gamebusiness.jp/article/2026/10/14/28307.html"
+    accessedAt: "2026-12-28"
   - label: "SpaceXSI official: Cursor is now Grok Build (2026-11-30)"
     url: "https://grok.com/news/cursor-is-now-grok-build"
     accessedAt: "2026-12-22"
