@@ -5,13 +5,13 @@ lead: "ConoHa VPS's price list shows Matome-Toku monthly prices for terms from o
 slugA: "conoha-vps"
 slugB: "xserver-vps"
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-28"
 lastVerified: "2026-10-13"
 expires:
   - date: "2027-01-15"
     claim: "The stop on new ConoHa VPS sign-ups (since November 14, 2026, and for existing customers since December 9; end date undecided)"
-  - date: "2026-12-27"
-    claim: "The resumption of new orders for XServer VPS's 4 GB to 64 GB plans (the pricing page says between December 23 and 27). Check whether they resumed and rewrite"
+  - date: "2027-03-01"
+    claim: "The resumption of new and additional orders for every XServer VPS plan (due on March 1, 2027). Check whether they resumed and rewrite"
 sources:
   - label: "ConoHa VPS official: Pricing and specifications (hourly billing, Matome-Toku)"
     url: "https://vps.conoha.jp/pricing/"
@@ -109,6 +109,12 @@ sources:
   - label: "XServer VPS Cloud news: new and additional orders suspended (2026-12-18, Japanese)"
     url: "https://vpscloud.xserver.ne.jp/news/detail.php?view_id=20229"
     accessedAt: "2026-12-22"
+  - label: "XServer VPS news: pause on new and additional orders from December 28 (2026-12-24, in Japanese)"
+    url: "https://vps.xserver.ne.jp/support/news_detail.php?view_id=20287"
+    accessedAt: "2026-12-28"
+  - label: "ITmedia NEWS: XServer VPS to pause orders for every plan (2026-12-24, in Japanese)"
+    url: "https://www.itmedia.co.jp/news/article/2612/24/2000004390/"
+    accessedAt: "2026-12-28"
 ---
 
 [ConoHa VPS](/en/articles/conoha-vps) and [XServer VPS](/en/articles/xserver-vps) are two Japanese VPS services for individuals and small businesses that want a virtual private server with root access. Laying the two dissections on top of each other, the difference shows less in the server performance figures than in whether prices are set by the hour as well or by the term only, how sign-ups were handled in 2026, and how far AI agents are allowed to act.
@@ -168,17 +174,17 @@ The September 18 post announced that new sign-ups had been paused from September
 :::
 
 :::fact
-After this comparison was written, according to XServer VPS's notice of November 25, 2026, it suspended new orders for the 4 GB to 64 GB plans from that day, citing higher equipment procurement costs and tight inventory (the 2 GB plan can still be ordered, and people newly needing 4 GB or more were pointed to XServer VPS Cloud). On December 21, the pricing and specifications page said orders for the 4 GB and larger plans are scheduled to resume between Wednesday, December 23 and Sunday, December 27, 2026. XServer VPS Cloud, the service it had pointed people to, also stopped new and additional orders on every plan at 17:00 on December 18, citing tight stock after more orders than expected, and plans to resume in the same December 23–27 window.
+After this comparison was written, according to XServer VPS's notice of November 25, 2026, it suspended new orders for the 4 GB to 64 GB plans from that day, citing higher equipment procurement costs and tight inventory (the 2 GB plan can still be ordered, and people newly needing 4 GB or more were pointed to XServer VPS Cloud). A notice of December 24 said that, because of tight stock, new and additional orders for every plan, the 2 GB plan included, would stop at 14:00 on December 28 and are due to resume on March 1, 2027. XServer VPS Cloud, the service it points people to, had been stopped since December 18 but reopened on December 24 (ITmedia NEWS).
 :::
 
 :::fact
 ConoHa VPS stopped for a reason other than stock. According to ConoHa's news posts, it stopped new sign-ups on October 24, 2026, citing emergency maintenance, reopened on November 13 after checks prompted by unauthorized access to another service run by the same company, and stopped them again at 16:55 the next day. From 16:00 on December 9 the stop also covers existing customers: no new server can be created, including from images, backups, or the API. The end date is "undecided."
 :::
 
-As of December 22, 2026, the only standard Linux plan you can newly rent from the two is XServer VPS's 2 GB plan.
+Since 14:00 on December 28, 2026, neither VPS lets you newly rent a standard Linux plan.
 
 :::guess
-XServer VPS reads as having passed the constraints of equipment procurement and stock on to its price tags and sign-ups, narrowing sign-ups from the cheap entry plans and then raising prices and pausing sign-ups. In the same October, ConoHa VPS lowered first-contract prices for a time with its Matome-Toku campaign (until October 29); even amid rising equipment costs, the circumstances of stock and pricing appear to differ from company to company. Since November, though, it is ConoHa that has closed every entrance, for security checks.
+XServer VPS reads as having passed the constraints of equipment procurement and stock on to its price tags and sign-ups, narrowing sign-ups from the cheap entry plans and then raising prices and pausing sign-ups. In the same October, ConoHa VPS lowered first-contract prices for a time with its Matome-Toku campaign (until October 29); even amid rising equipment costs, the circumstances of stock and pricing appear to differ from company to company. Since November ConoHa has closed every entrance for security checks, and at the end of the year XServer VPS reached the same state for lack of stock.
 :::
 
 ## Entry points for AI agents: where each draws the line on billable operations
@@ -229,4 +235,6 @@ ConoHa VPS's GPU server page (checked 2026-10-13) lists configurations with one 
 
 ConoHa uses hourly billing for its GPU servers too, while XServer VPS, which sells its standard plans on prepaid terms, rents its GPU server by the hour. Both appear to apply hourly billing to uses whose running time is hard to predict.
 
-If you are renting a standard Linux plan now, XServer VPS's 2 GB plan is the only one open. Once ConoHa VPS reopens, the question for those choosing comes down to how long they will use a server and from which entry point. For someone who wants to try a server for a few days or weeks, add and remove servers through the API or Terraform, or rent for a long time to match a Matome-Toku campaign, ConoHa VPS, with its choice of hourly or prepaid billing, is a candidate. For someone who prefers the same price at first contract and at renewal, or wants confirmation steps in the ordering procedure through a local MCP server or the CLI, XServer VPS is a candidate. What separates the same product, a VPS, appears to be less the server parts than the design of whether prices are cut by the hour as well or by the term only, and where the brake on billable operations is placed.
+As of December 28, 2026, neither can be newly rented. If you are in a hurry, check whether another company, such as [Sakura VPS](/en/articles/sakura-vps), is taking orders, or look at XServer VPS Cloud, whose prices and specifications differ.
+
+Once they reopen, the question for those choosing comes down to how long they will use a server and from which entry point. For someone who wants to try a server for a few days or weeks, add and remove servers through the API or Terraform, or rent for a long time to match a Matome-Toku campaign, ConoHa VPS, with its choice of hourly or prepaid billing, is a candidate. For someone who prefers the same price at first contract and at renewal, or wants confirmation steps in the ordering procedure through a local MCP server or the CLI, XServer VPS is a candidate. What separates the same product, a VPS, appears to be less the server parts than the design of whether prices are cut by the hour as well or by the term only, and where the brake on billable operations is placed.

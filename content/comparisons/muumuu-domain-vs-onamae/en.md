@@ -5,11 +5,11 @@ lead: "Open Muumuu Domain's terms of service, and Article 2 says the service use
 slugA: "muumuu-domain"
 slugB: "onamae"
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-28"
 lastVerified: "2026-10-13"
 expires:
   - date: "2026-12-31"
-    claim: "December's service maintenance adjustment fees (26.50% at Muumuu Domain; Onamae.com still at the 25.50% set in October) and the .com renewals including them (2,185 yen and 1,767 yen)"
+    claim: "December's service maintenance adjustment fees (26.50% at Muumuu Domain; 27.25% at Onamae.com from 12:00 on January 4, 2027) and the .com renewals including them. Check Muumuu Domain's rate for January"
   - date: "2027-01-31"
     claim: "The absence of a launch notice for Onamae.com's REST API for Rental Server Basic (planned for around October 2026)"
 sources:
@@ -127,6 +127,9 @@ sources:
   - label: "Onamae.com official: rental server (notice of suspended sign-ups, pricing and domain perks, Japanese)"
     url: "https://www.onamae.com/server/"
     accessedAt: "2026-12-22"
+  - label: "Onamae.com notice: service maintenance adjustment fee to be 27.25% from January 4 (2026-12-28, Japanese)"
+    url: "https://www.onamae.com/news/article/11750"
+    accessedAt: "2026-12-28"
 ---
 
 [Muumuu Domain](/en/articles/muumuu-domain) and [Onamae.com](/en/articles/onamae) are both Japanese domain services that come up as candidates when an individual or a small business registers a custom domain. Laying the two dissections on top of each other, the two are competitors and, at the same time, stand upstream and downstream of each other, since Muumuu Domain uses Onamae.com as a registrar. The differences show less in the number of TLDs they handle than in how each sets its first-year discount, where it sets renewal fees, when it switches the adjustment fee, and what it must be contracted with for domains to become free.
@@ -187,11 +190,11 @@ According to Muumuu Domain's December 26, 2022 news post, the company introduced
 
 Onamae.com's September 4, 2026 news post says that, "in view of rising prices of various kinds," it temporarily charges a fixed percentage on the applicable fees from February 1, 2023. For 2026, Muumuu Domain's news posts set the rate at 27.00% for August, 26.25% for September, 25.50% for October, 26.25% for November and 26.50% for December, each switching at 00:00 on the 1st of the month and applied to the tax-excluded domain price.
 
-Onamae.com's news posts set the rate for domains (including options) at 27.00% from 12:00 on August 3, 26.25% from 12:00 on September 1 and 25.50% from 12:00 on October 1, each citing changes in exchange rates as the main factor, and say that bills incurred between 00:00 and 12:00 on the day of a change are calculated at the previous rate. This site found no later revision of the rate in Onamae.com's news list up to December 15.
+Onamae.com's news posts set the rate for domains (including options) at 27.00% from 12:00 on August 3, 26.25% from 12:00 on September 1 and 25.50% from 12:00 on October 1, each citing changes in exchange rates as the main factor, and say that bills incurred between 00:00 and 12:00 on the day of a change are calculated at the previous rate. It then left the rate unchanged through December, and on December 28, 2026 announced 27.25% from 12:00 on January 4, 2027.
 
 In other words, from 00:00 to 12:00 on October 1, the rate was 25.50% at Muumuu Domain and 26.25% at Onamae.com. In this site's own observation (2026-10-13), both services' price tables load with the checkbox for including the fee (Muumuu Domain's "include the service maintenance adjustment fee," Onamae.com's "service maintenance adjustment fee included") unchecked, and show amounts without the fee.
 
-At October's rate, a one-year .com renewal including the fee was 2,168 yen according to the data embedded in Muumuu Domain's price list page, and 1,767 yen at Onamae.com by this site's calculation of adding 25.50% to the 1,408 yen for holders of four or fewer. Muumuu Domain's rose to 2,181 yen at November's 26.25% (checked 2026-11-02) and to 2,185 yen at December's 26.50% (checked 2026-12-15). Onamae.com appears to have stayed at 25.50% in December, so its figure remains 1,767 yen.
+At October's rate, a one-year .com renewal including the fee was 2,168 yen according to the data embedded in Muumuu Domain's price list page, and 1,767 yen at Onamae.com by this site's calculation of adding 25.50% to the 1,408 yen for holders of four or fewer. Muumuu Domain's rose to 2,181 yen at November's 26.25% (checked 2026-11-02) and to 2,185 yen at December's 26.50% (checked 2026-12-15). Onamae.com stayed at 25.50% in December, so its figure remained 1,767 yen; at the 27.25% from January 4 it becomes 1,792 yen.
 :::
 
 | Service maintenance adjustment fee | Muumuu Domain | Onamae.com |
@@ -201,7 +204,7 @@ At October's rate, a one-year .com renewal including the fee was 2,168 yen accor
 | September 2026 | 26.25% (from 00:00 on September 1) | 26.25% (from 12:00 on September 1) |
 | October 2026 | 25.50% (from 00:00 on October 1) | 25.50% (from 12:00 on October 1) |
 | November 2026 | 26.25% (from 00:00 on November 1) | No revision announced |
-| December 2026 | 26.50% (from 00:00 on December 1) | No revision announced (checked 2026-12-15) |
+| December 2026 | 26.50% (from 00:00 on December 1) | Still 25.50% (27.25% from 12:00 on January 4, 2027) |
 | Reason given in news posts | Changes in exchange rates, etc. (at introduction: electricity prices, weak yen, higher wholesale prices) | Main factor: changes in exchange rates (introduction: "rising prices of various kinds") |
 | Price list default view | Fee not included | Fee not included |
 | .com renewal (with October's fee) | 2,168 yen | 1,767 yen (this site's calculation) |

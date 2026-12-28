@@ -5,11 +5,11 @@ lead: "About one restaurant in two has 4.0 on Google Maps. Only one in 30 reache
 slugA: "google-maps"
 slugB: "tabelog"
 publishedAt: "2026-12-24"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-28"
 lastVerified: "2026-12-24"
 expires:
-  - date: "2026-12-28"
-    claim: "Gives December 28 as the deadline of the tender offer for Kakaku.com. Check whether it succeeded or was extended, and update the table under \"The companies\""
+  - date: "2027-01-15"
+    claim: "Says there are two competing offers for Kakaku.com. Check whether either succeeded, and update the table under \"The companies\""
 sources:
   - label: "Tabelog: about scores and rankings (official, in Japanese)"
     url: "https://tabelog.com/help/score/"
@@ -143,7 +143,7 @@ With Google Maps, what stands out is less leaks than **how much it records day t
 | --- | --- | --- |
 | Income | Ads, and fees from companies that use the map | Monthly fees from restaurants (¥10,000 to ¥100,000), booking fees, ads |
 | Revenue | Not published | ¥22.18 billion in half a year |
-| What is happening now | Spreading its AI, Ask Maps | An investment firm is buying up the shares (deadline December 28) |
+| What is happening now | Spreading its AI, Ask Maps | An investment firm and LY Corporation's side are competing to buy it |
 
 Tabelog grows on monthly fees and bookings from restaurants. Google Maps carries on without a monthly fee from them. For a restaurant, it is a choice of where to put its effort: Google, where a listing is free, or Tabelog, where bookings come in.
 
