@@ -6,7 +6,7 @@ lead: "ChatGPTもClaudeも、モデルを動かす計算資源を他社から買
 category: ai-tool
 tags: [ai-assistant, llm, multimodal, tpu, google]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-28"
 lastVerified: "2026-12-22"
 expires:
   - date: "2026-12-31"
@@ -201,7 +201,7 @@ Alphabetの発表によれば、Geminiアプリの月間利用者は2025年第3�
 GeminiのUXは、単体アプリとしての磨き込みより、Google製品群全体への浸透を優先する設計になっている。
 
 - **Bard・Duet AIからの統合でブランドが複雑化した経緯**。2023年3月のBard公開から2024年2月のGemini統合まで、短期間でブランドと機能が再編された。2026年秋にはモデルの名前も元素名に変わり、利用者が覚え直すものがもう一つ増えた。
-- **単体アプリではなく「どこにでもいる」設計**。Search・Workspace（Gmail/Docs/Sheets）・Android・Chrome・Google Photos・Messagesと、既存のGoogle製品の隅々に組み込まれており、ユーザーは新しいアプリを開かなくてもGeminiに触れる。
+- **単体アプリではなく「どこにでもいる」設計**。Search・Workspace（[Gmail](/ja/articles/gmail)/Docs/Sheets）・Android・Chrome・Google Photos・Messagesと、既存のGoogle製品の隅々に組み込まれており、ユーザーは新しいアプリを開かなくてもGeminiに触れる。
 - **料金プランはストレージと一体化**。Google AI Plus/Pro/UltraはGoogle Oneのストレージ容量（400GB〜20TB以上）とセットで提供され、AI機能単体でなく「Googleサービス全体の契約」として設計されている。
 - **Android標準搭載という配信上の優位**。PixelやGalaxyといった主要Androidデバイスで標準アシスタントとして採用されており、ユーザーが能動的にアプリを探してインストールする必要がない。
 - **iPhoneの中にも、名前を出さずに入る**。2026年9月に始まったAppleのSiri AIは、Geminiのモデルをもとに作られている（詳しくは[ビジネスモデル](#ビジネスモデル)の節）。使う人から見えるのはSiriで、Geminiの名前は前に出ない。

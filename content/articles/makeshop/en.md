@@ -6,7 +6,7 @@ lead: "makeshop's pricing page says the \"sales fee is ¥0.\" However much sales
 category: saas
 tags: [e-commerce, b2b, payments, php, go, graphql, aws, mcp]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-28"
 lastVerified: "2026-10-13"
 expires:
   - date: "2026-12-31"
@@ -21,6 +21,8 @@ expires:
     claim: "The shutdown date of the legacy (REST) API (postponed by the November 2, 2026 notice and \"undecided\"): whether a new date has been announced, and the statements that the move to the next-generation API is still under way"
   - date: "2027-02-28"
     claim: "The Food EC Package's best-before date management and subscription-box settings (scheduled for February 2027)"
+  - date: "2027-03-31"
+    claim: "The end of Basic mode for shop design (15:00 on March 31, 2027) is described as still to come. Rewrite it once it has passed"
   - date: "2027-06-30"
     claim: "The Food EC Package's automation of noshi gift wrapping and multiple delivery addresses (planned for June 2027)"
 serviceUrl: "https://www.makeshop.jp/"
@@ -207,6 +209,9 @@ sources:
   - label: "makeshop Magazine: when MakeRepeater, the large-marketplace integration (Item Post) and web ad delivery (Ipo Click) will resume (2026-10-28, updated December 2, Japanese)"
     url: "https://www.magazine.makeshop.jp/release20261028-2/"
     accessedAt: "2026-12-22"
+  - label: "makeshop: the December 25, 2026 release (revised terms, end date of Basic mode; in Japanese)"
+    url: "https://www.magazine.makeshop.jp/release20261225/"
+    accessedAt: "2026-12-28"
 incidents:
   - date: "2026-11-05"
     kind: "leaked"
@@ -229,6 +234,13 @@ upcoming:
     advice: "If you have already decided to open a food store, applying this year makes the first year cheaper. Plan for ¥13,750 a month after that year."
     sourceUrls:
       - "https://www.makeshop.jp/main/food/"
+  - date: "2027-03-31"
+    kind: "ending"
+    title: "The \"Basic mode\" for shop design ends (makeshop)"
+    summary: "At 15:00 on March 31, 2027, Basic mode, one of the ways to design a shop, is discontinued. After that a shop can no longer be edited or run in it."
+    advice: "If your shop was made in Basic mode, switch to \"No-code design\" or \"Creator mode\" before then."
+    sourceUrls:
+      - "https://www.magazine.makeshop.jp/release20261225/"
 ---
 
 makeshop is one of the veterans among Japan's e-commerce site builders. It started in earnest in November 2004 with a ¥500-a-month plan, and its annual GMV, ¥98.2 billion in 2012, grew to ¥380.4 billion in 2025. The company history says it launched a lineup that included a free monthly plan in 2005, yet every plan on the pricing page in October 2026 is a monthly-fee plan. How does a cart that takes no sales fee make money, and how is it being rebuilt?
@@ -270,6 +282,7 @@ makeshop's experience leans toward welcoming businesses that already sell, rathe
 - **It points small starters to other carts.** The comparison page lines up [Shopify](/en/articles/shopify), futureshop, [ColorMe Shop](/en/articles/colorme-shop), [BASE](/en/articles/base) and [STORES](/en/articles/stores) as the major carts, and when its FAQ asks about the downsides of adopting makeshop, it answers that "because the monthly fee is fixed, small shops just after launch may find it a burden as a fixed cost." It recommends makeshop as a guide to those aiming for ¥1 million or more in monthly sales or carrying many products, and advises individuals who want to try small first to start with a "free ASP" (BASE, STORES and the like) and move to makeshop once sales grow.
 - **The lowest rate comes with conditions.** The top page and the payment page give the card fee as from 3.14% and call it among the lowest in the industry. 3.14% is the Enterprise plan's rate; on Premium, after the ¥1,650 monthly fee for makeshop Payment, the rate starts at 3.19%. The pricing page's footnote sets the condition for 3.19% as payments reaching "¥500,000 a month in each" of the listed card categories, and lists two: Visa/Mastercard and JCB/American Express/Diners. The Premium plan page's footnote does not split the categories; it says the rate applies "when payments by Visa/Mastercard/JCB/American Express/Diners reach ¥500,000, and below that the rate is 3.39%." The FAQ on the pricing page gives the Premium plan's card fee as "3.14%?" (the "?" is in the original). The payment page says "all prices include tax," while noting that consumption tax is added separately to the taxable portion of card and PayPay fees. The comparison page's simulation by monthly sales states its assumptions: card sales are 60% of monthly sales, and Visa/Mastercard make up 70% of card sales. By this site's calculation, all four makeshop rows (¥500,000, ¥1 million, ¥5 million and ¥10 million in monthly sales) match the ¥12,500 monthly fee, makeshop Payment's ¥1,500 monthly fee and ¥1,200 in other running costs (all before tax, from the same page's cost table), plus 3.19% of card sales, with 10% consumption tax added to the total. In the ¥500,000 row (¥27,247 including tax), card sales come to ¥300,000, short of ¥500,000 under either footnote; at 3.39% the row would be ¥27,907, or ¥660 a month more (this site's calculation). In the ¥1 million row (¥37,774 including tax), card sales come to ¥600,000, which meets the Premium plan page's condition for 3.19%, but under the pricing page's per-category footnote the Visa/Mastercard category comes to ¥420,000 and the other category to ¥180,000 at most, so neither reaches ¥500,000; at 3.39% the row would be ¥39,094, or ¥1,320 a month more (this site's calculation). It can also be read as a guide table that simply uses the most favorable rate.
 - **An entrance built for shops that switch over.** The FAQ on the pricing page says moving from another service "cannot be called easy across the board" and points to the paid "Rakuraku moving service." The free trial can start from templates already set up for each industry (one-click shop setup), and the comparison page says fine-grained design customization needs HTML and CSS knowledge, while no-code design features are also free to use. The Enterprise plan's FAQ answers that it handles data migration for products, members, orders, shipping and designs, but that the admin console itself cannot be customized.
+- **Old ways of building are closed with a deadline.** The December 25, 2026 release says that "Basic mode", one of the ways to edit a shop's design, ends at 15:00 on March 31, 2027, and asks shops to switch early to "No-code design" or "Creator mode". After that a shop can no longer be edited or run in it. The terms changed on the same day: the service can be stopped without notice during events such as cyberattacks, and changes with a serious effect are to be announced a reasonable time in advance.
 - **AI comes in from outside the admin console.** "MCP Server for Backoffice" (named "makeshop byGMO MCP" in the app store), released on May 11, 2026, is an MCP server that connects AI agents to a shop's order, member and product data. It started with search only; the AI features page (checked 2026-10-13) now covers updating product names, prices, images, descriptions and SEO settings, plus searching reviews from U-KOMI, and says it has been tested with Claude, Codex and GMO天秤AI Biz. The app is free (the connected AI service's fees are separate); write tools such as product updates can be allowed or blocked by the shop, and items that could identify a person are masked before sending. A notice of August 6, 2026 says the company is considering support for the "Universal Commerce Protocol (UCP)," which Google and e-commerce companies are developing together, and sorts the work as follows: real-time product, inventory and price feeds are supported, payment integration with GMO Payment Gateway is planned, and creating orders through AI agents is under consideration.
 - **Know-how handed out as instructions.** On August 5, 2026, GMO MAKESHOP published four official agent skills — shop analytics, product analysis and improvement, Creator Mode design, and shop opening — on GitHub as open source under the MIT License. The press release calls this a first among Japan's major e-commerce SaaS builders (as of July 2026, per the company's own research). The README explains installation with the GitHub CLI's `gh skill install` and says pull requests are not accepted. CONTRIBUTING.md asks for bug reports and feedback on features through Issues. The Creator Mode design skill generates, from chat instructions, a .cdar file that can be imported into Creator Mode as is.
 - **The food package's features arrive later.** According to the press release of September 8, 2026, the "Food EC Package" for food businesses could be tried free from August 24 to October 20, with full service starting on October 20 and the early sign-up price applying from October 21. Sign-ups by the end of December 2026 get an early sign-up price of no setup fee and ¥5,500 a month (tax included) for one year from sign-up; sign-ups from January 1, 2027, and those whose discount period has ended, pay the regular price (¥11,000 setup fee and ¥13,750 a month). The package page (checked 2026-10-20), under the heading "10/20 NEW RELEASE," lists "display condition customization," in which AI interprets natural-language instructions to help set display conditions on the checkout screen, as "available from October"; in-store pickup as "scheduled for December"; temperature-zone shipping settings for January 2027; best-before date management and annual subscription-box scheduling for February 2027; and automation of noshi gift wrapping and multiple delivery addresses for June 2027.

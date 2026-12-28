@@ -350,6 +350,12 @@
     "siteName": "GitHub",
     "fetchedAt": "2026-11-02"
   },
+  "gmail": {
+    "url": "https://workspace.google.com/intl/ja/gmail/",
+    "title": "Gmail",
+    "fetchedAt": "2026-12-28",
+    "siteName": "Gmail"
+  },
   "google-maps": {
     "url": "https://www.google.com/maps",
     "title": "Google マップ",
