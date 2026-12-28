@@ -6,7 +6,7 @@ lead: "Your Instagram may be locked while your Threads is still public, and the 
 category: media
 tags: [social-network, advertising, privacy, child-safety, activitypub, django]
 publishedAt: "2026-12-24"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-28"
 lastVerified: "2026-12-24"
 expires:
   - date: "2026-12-31"
@@ -377,4 +377,4 @@ If you only want some distance, deactivating is enough. Save any posts you want 
 
 If you start, spend the first five minutes on three things: whether Threads is public, the badge on Instagram, and suggestions on other apps. That avoids most cases of "people I know found me before I noticed".
 
-For the speed of news, and for the number of people in the fields you like, X still has the edge in Japan. Threads suits people who are tired of sharp arguments and want to talk about ordinary days in text. If you only want to talk with people close to you, neither fits: a [LINE](/en/articles/line) group, or the encrypted [Signal](/en/articles/signal), is the better choice.
+For the speed of news, and for the number of people in the fields you like, X still has the edge in Japan. Threads suits people who are tired of sharp arguments and want to talk about ordinary days in text. The differences by situation are in [our comparison with X](/en/compare/threads-vs-x). If you only want to talk with people close to you, neither fits: a [LINE](/en/articles/line) group, or the encrypted [Signal](/en/articles/signal), is the better choice.

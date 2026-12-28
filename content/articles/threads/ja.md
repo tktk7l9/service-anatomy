@@ -6,7 +6,7 @@ lead: "Instagramに鍵をかけていても、Threadsは公開のままかもし
 category: media
 tags: [social-network, advertising, privacy, child-safety, activitypub, django]
 publishedAt: "2026-12-24"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-28"
 lastVerified: "2026-12-24"
 expires:
   - date: "2026-12-31"
@@ -377,4 +377,4 @@ Threadsだけをやめても、Instagramは残る。
 
 始めるなら、最初の5分で、Threadsの公開の範囲、Instagramのバッジ、「他のアプリで投稿をおすすめする」の3つを確かめる。これで「知らないうちに知り合いに見つかった」の多くは避けられる。
 
-ニュースの速さや、好きな分野の人の多さでは、日本ではまだXに分がある。とがった言い合いに疲れて、日常のことを文章で話したい人には、Threadsが合う。身内だけで話したいなら、どちらでもなく、[LINE](/ja/articles/line)のグループや、暗号化された[Signal](/ja/articles/signal)のほうが向いている。
+ニュースの速さや、好きな分野の人の多さでは、日本ではまだXに分がある。とがった言い合いに疲れて、日常のことを文章で話したい人には、Threadsが合う。場面ごとの違いは[Xとの比較](/ja/compare/threads-vs-x)にまとめた。身内だけで話したいなら、どちらでもなく、[LINE](/ja/articles/line)のグループや、暗号化された[Signal](/ja/articles/signal)のほうが向いている。
