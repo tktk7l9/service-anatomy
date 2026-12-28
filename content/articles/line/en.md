@@ -6,9 +6,11 @@ lead: "When people discuss how safe LINE is, the attention always goes to the co
 category: consumer-app
 tags: [messaging, encryption, privacy, mobile-app, advertising, subscription, kafka, ai-agent]
 publishedAt: "2026-12-22"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-28"
 lastVerified: "2026-12-22"
 expires:
+  - date: "2027-01-15"
+    claim: "The takeover battle for Kakaku.com is written as not settled as of December 28. Check the result or the new deadline and rewrite"
   - date: "2027-02-28"
     claim: "LY Corporation's results and LYP Premium member counts are from the second quarter of fiscal 2026 (announced November 5); replace with the third quarter"
   - date: "2027-02-28"
@@ -135,6 +137,15 @@ sources:
   - label: "Appllio: cancelling LYP Premium, and what you lose (in Japanese)"
     url: "https://appllio.com/lyp-premium-cancellation"
     accessedAt: "2026-12-23"
+  - label: "The Shashi: the takeover battle for Kakaku.com (2026, in Japanese)"
+    url: "https://the-shashi.com/tse/2371/decisions/buyout-battle-2026/"
+    accessedAt: "2026-12-28"
+  - label: "coki: LY Corporation's side offers ¥3,850 a share for Kakaku.com (2026-12-25, in Japanese)"
+    url: "https://coki.jp/article/column/104358/"
+    accessedAt: "2026-12-28"
+  - label: "Shojihomu CODE: the course of the tender offer for Kakaku.com (December 2026, in Japanese)"
+    url: "https://code.shojihomu.jp/document/01a273e1ba7b1ff364ac5a2a"
+    accessedAt: "2026-12-28"
 aiTraining:
   plans:
     - name: "History of chats with friends"
@@ -297,6 +308,18 @@ According to the same article, LYP Premium has 10.9 million direct members. That
 
 :::guess
 Official accounts are a business that sells shops a path to their customers. It has a price because 100 million people use the app. Once AI answers there, the company will presumably be able to charge not only by the number of messages delivered but by the number of answers. On the other hand, conversations with shops are outside the encryption between devices; being able to read them is what makes answers by AI possible. It gathers trust with sealed chats and earns with open ones. Helping people tell the two apart inside one app appears to be the explaining it has ahead of it.
+:::
+
+### Bidding for the company behind Tabelog
+
+In 2026 LY Corporation has also been trying to buy the place where people decide which restaurant to go to. The target is Kakaku.com, which runs [Tabelog](/en/articles/tabelog) and the price comparison site Kakaku.com.
+
+:::fact
+In May the investment firm EQT began a tender offer for Kakaku.com at ¥3,000 a share. LY Corporation teamed up with Bain Capital and countered with higher prices, reaching ¥3,700 on October 26 (The Shashi). On December 11, however, the board of Kakaku.com recommended that shareholders accept EQT's offer, by then ¥3,750, and ended its review of LY Corporation's plan. On December 23 LY Corporation's side proposed ¥3,850 (coki). The next day Oasis, a shareholder with 19.52%, signed an agreement to sell to that side at ¥3,850 or more (CODE by Shojihomu). As of December 28 the contest is not settled.
+:::
+
+:::guess
+LINE already has the chats that shops send to customers, and payments through PayPay. What it lacks is a place to find a restaurant you have never been to. With Tabelog, finding, booking, paying and being invited back would presumably connect inside one company. That would be convenient, and it would also gather the record of which restaurants you went to in the same company.
 :::
 
 For many people in Japan, choosing to stop using LINE is not realistic. That is exactly why encryption is not the only thing to look at. Which chats are sealed and which are open? What is handed over when you call the AI? Where does the backup stay, and in what form? All of it is written in official documents, but it is hard to say it meets the eye naturally on the app's screens. What a foundation for 100 million people needs next is probably less a new lock than a floor plan.

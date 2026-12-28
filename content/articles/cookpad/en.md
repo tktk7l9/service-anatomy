@@ -6,7 +6,7 @@ lead: "The same premium plan costs ¥302 or ¥400 a month depending on where you
 category: consumer-app
 tags: [community, subscription, creator-economy, generative-ai, ruby-on-rails]
 publishedAt: "2026-12-24"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-28"
 lastVerified: "2026-12-24"
 expires:
   - date: "2027-02-28"
@@ -114,6 +114,9 @@ sources:
   - label: "Cookpad developer blog: replacing search (2024-12-11, in Japanese)"
     url: "https://techlife.cookpad.com/entry/2024/12/11/111200"
     accessedAt: "2026-12-24"
+  - label: "Logmi Finance: Kurashiru's results for July to September 2026 (in Japanese)"
+    url: "https://finance.logmi.jp/articles/386055"
+    accessedAt: "2026-12-28"
 pricing:
   currency: JPY
   free: true
@@ -287,10 +290,10 @@ What counts is not how often a recipe is seen but how often it is cooked, which 
 The two events look like two sides of one problem. Recipes now overflow outside Cookpad. Importing them makes the app handier but angers the people who write them. Paying authors improves what is inside but costs money. Cookpad is doing both at once while its members decline.
 :::
 
-Kurashiru, in the same field, took another road.
+[Kurashiru](/en/articles/kurashiru), in the same field, took another road.
 
 :::fact
-Kurashiru's revenue for the year to March 2026 rose by about 30%. The growth came not from recipes but from "Receipt Challenge", which gives points for shopping and has 3.16 million monthly users (Media Innovation, June 8).
+Kurashiru's revenue for the year to March 2026 rose by about 30%. The growth came not from recipes but from Recichalle, an app that gives points for receipts. It had 3.16 million monthly users in March 2026 (Media Innovation, June 8) and 3.65 million on average in July to September (results briefing).
 :::
 
 For both companies, showing recipes is no longer enough to grow.
