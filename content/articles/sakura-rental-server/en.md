@@ -6,7 +6,7 @@ lead: "Sakura Rental Server's price list shows four shared plans starting with L
 category: dev-tool
 tags: [hosting, wordpress, small-business, php, security, data-center, nvidia, ai]
 publishedAt: "2026-10-07"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-28"
 lastVerified: "2026-12-21"
 serviceUrl: "https://rs.sakura.ad.jp/"
 # Affiliate link placeholder: Sakura Internet runs an official affiliate program on A8.net
@@ -129,6 +129,24 @@ sources:
   - label: "Sakura support site: response to the PHP vulnerabilities (2026-10-22, updated 11-09, in Japanese)"
     url: "https://help.sakura.ad.jp/notification/n-2700"
     accessedAt: "2026-12-22"
+  - label: "ITmedia Enterprise: JPRS certificates sold as \"Sakura no SSL\" to be revoked from the 19th (2026-12-16, in Japanese)"
+    url: "https://www.itmedia.co.jp/enterprise/articles/2612/16/news039.html"
+    accessedAt: "2026-12-28"
+  - label: "piyolog: A timeline of the revocation of Secom Trust Systems' server certificates (published 2026-12-15, updated since, in Japanese)"
+    url: "https://piyolog.hatenadiary.jp/entry/2026/12/15/074637"
+    accessedAt: "2026-12-28"
+  - label: "Sakura support site: reissuing JPRS certificates, with questions and answers (posted 2026-12-15, updated 12-18, in Japanese)"
+    url: "https://help.sakura.ad.jp/notification/n-2716/"
+    accessedAt: "2026-12-28"
+  - label: "Sakura Internet: Sakura no SSL, shorter certificate validity, 200 to 100 days (2026-12-16, in Japanese)"
+    url: "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/16/1968226518/"
+    accessedAt: "2026-12-28"
+  - label: "Sakura support site: the old version of webmail is ending (2026-12-23, in Japanese)"
+    url: "https://help.sakura.ad.jp/notification/n-2713/"
+    accessedAt: "2026-12-28"
+  - label: "Sakura support site: the end of Sakura Web, Virtual Domain and Sakura Post (2026-12-15, in Japanese)"
+    url: "https://help.sakura.ad.jp/notification/n-2717/"
+    accessedAt: "2026-12-28"
 incidents:
   - date: "2026-08-17"
     kind: "possible"
@@ -137,6 +155,26 @@ incidents:
     sourceUrls:
       - "https://www.sakura.ad.jp/corporate/information/newsreleases/2026/08/17/1968225614/"
       - "https://www.sakura.ad.jp/corporate/wp-content/uploads/2026/09/260910-ir_1.pdf"
+expires:
+  - date: "2027-03-15"
+    claim: "The shorter validity of Sakura no SSL certificates (100 days) and browsers ending trust in P-256 certificate authorities are described as still to come. Rewrite, and check whether new prices were announced"
+  - date: "2027-03-31"
+    claim: "The end of the old webmail and of Sakura Web and two other services is described as still to come. Rewrite it once the date has passed"
+upcoming:
+  - date: "2027-03-15"
+    kind: "terms"
+    title: "Certificates last 100 days at most (Sakura no SSL)"
+    summary: "Certificates issued from this day are valid for up to 100 days instead of 200. Those already issued keep their period. Changes to the service, prices included, will be announced once decided."
+    advice: "If you replace certificates by hand, check whether you can switch to one that renews automatically."
+    sourceUrls:
+      - "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/16/1968226518/"
+  - date: "2027-03-31"
+    kind: "ending"
+    title: "The old version of webmail ends (Sakura Rental Server)"
+    summary: "The old screen stops working, and from April 1 visitors are taken to the new one. Mail data, address books and sending and receiving with a mail app are not affected."
+    advice: "Log in to the new webmail once before then and check that your mail and address book appear."
+    sourceUrls:
+      - "https://help.sakura.ad.jp/notification/n-2713/"
 ---
 
 Sakura Rental Server is shared hosting: many customers split one server. It holds anything from a WordPress blog to a company website and email, starting at a few hundred yen a month. It is one of Japan's standard choices alongside [Xserver](/en/articles/xserver), [ConoHa WING](/en/articles/conoha-wing) and [Lolipop](/en/articles/lolipop), all dissected on this site. While those three opened entry points for AI agents one after another in 2026, Sakura Rental Server added, in February, a feature that blocks access from AI crawlers and assistants. Then in August, it disclosed unauthorized access to its own servers.
@@ -215,6 +253,30 @@ In autumn, new sign-ups stopped for a different reason. According to Sakura's su
 
 :::fact
 On October 21, critical flaws in PHP (CVE-2026-109618 and CVE-2026-109619, nicknamed PHP2Shell) were made public too. According to Sakura's support site (posted October 22, 2026, updated November 9), it patched every version that can be chosen in the control panel, from PHP 5.2 to 8.3. Versions 8.1 and older have no fixed release from the developers, so only the fix was brought in and the version number shown does not change. Work on related functions ended with the staging feature on November 9. People who installed PHP themselves have to fix it themselves. For the next PHP fixes, released on the night of December 17, it suspended operations such as the control panel, the file manager, webmail and SSL certificate applications from 10 p.m. and finished everything at 2:26 p.m. on December 21. Customers' sites and email kept working.
+:::
+
+## Replacing site certificates at the end of the year
+
+:::fact
+December also brought a forced replacement of the certificates that show a site is genuine. Among those Sakura sells as "Sakura no SSL," the ones from Japan Registry Services (JPRS) are issued by a system that Secom Trust Systems runs. In autumn it emerged that the numbers given to these certificates could be guessed from the time the system was started, which did not meet the industry's rules. As a result, every one issued before 23:00 on November 5, 2026 that was still valid had to be revoked.
+:::
+
+:::fact
+Sakura Internet asked customers to replace them on December 14, with a deadline of December 18, which left five days. JPRS extended the deadline for some to December 22 and said that day that the revocations were complete. The company swaps certificates with automatic renewal; for the others, customers install the new certificate on the server themselves. The problem was not Sakura's alone: according to piyolog's timeline, the mass revocation covered 155,258 certificates across everything Secom Trust Systems had issued.
+:::
+
+You can check in a browser whether your own site is done. According to Sakura's guidance, open the certificate details, and **if the validity period starts at 23:00 on November 5 or later, there is nothing to do**.
+
+:::fact
+Certificates will only take more work from here. A notice of December 16 says that for every "Sakura no SSL" certificate the maximum validity shrinks from 200 to 100 days on March 15, 2027, and is due to become 47 days on March 15, 2029. Changes to the service, prices included, will be announced once decided. On the same March 15, Chrome and other browsers stop trusting certificate authorities that sign with an older kind of key (P-256), which our [Cloudflare article](/en/articles/cloudflare) covers in detail.
+:::
+
+:::fact
+Some old things also end on March 31, 2027. The rental server's webmail loses its old version, and from April 1 visitors are taken to the new one. Mail data and address books stay, and sending and receiving with a mail app does not change. Sakura Web, Sakura Post and Virtual Domain, which stopped taking new customers long ago, close on the same day.
+:::
+
+:::guess
+Renewing a certificate used to be a yearly task. It becomes a job for every three months, and later for every month and a half. Selling certificates that customers install by hand will be hard to keep up, and the review of prices is presumably meant to move the service toward automatic renewal. For people who run a site, who replaces the certificate automatically will come to matter more than whose name is on it.
 :::
 
 ## Business model

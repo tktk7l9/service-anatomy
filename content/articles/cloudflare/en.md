@@ -1,12 +1,12 @@
 ---
 service: "Cloudflare"
-title: "The Internet's Bedrock — What Cloudflare Is, the Name That Appears in About 40% of the Services We've Dissected"
-description: "Cloudflare started as a CDN, replaced NGINX with a home-built Rust proxy, and stacked V8-isolate serverless on top. A dissection of the 'invisible infrastructure' that appears in the techStack of 60 of our 144 dissected services (as of December 23, 2026, its own article included) and that now serves this site too, using official engineering blogs and earnings releases."
-lead: "Across the 144 services this site has dissected, the same name appears in 60 techStacks (as of December 23, 2026, its own article included) — Cloudflare. It was also the single shared technology in our Notion vs. Obsidian comparison. This company spreads beneath individual services like a geological layer. What is it made of, and how does it make money? This time, we dig into the bedrock itself."
+title: "The Internet's Bedrock — What Cloudflare Is, the Name That Appears in About a Third of the Services We've Dissected"
+description: "Cloudflare started as a CDN, replaced NGINX with a home-built Rust proxy, and stacked V8-isolate serverless on top. A dissection of the 'invisible infrastructure' that appears in the techStack of 61 of our 177 dissected services (as of December 28, 2026, its own article included) and that now serves this site too, using official engineering blogs and earnings releases."
+lead: "Across the 177 services this site has dissected, the same name appears in 61 techStacks (as of December 28, 2026, its own article included) — Cloudflare. It was also the single shared technology in our Notion vs. Obsidian comparison. This company spreads beneath individual services like a geological layer. What is it made of, and how does it make money? This time, we dig into the bedrock itself."
 category: dev-tool
 tags: [cdn, edge-computing, rust, serverless, security]
 publishedAt: "2026-07-21"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-28"
 lastVerified: "2026-12-21"
 serviceUrl: "https://www.cloudflare.com/"
 vendor: "Cloudflare, Inc."
@@ -106,13 +106,48 @@ sources:
   - label: "Cloudflare: network and CDN plans"
     url: "https://www.cloudflare.com/plans/network-cdn.md"
     accessedAt: "2026-12-23"
+  - label: "Cloudflare official blog: Ahead of the deadline, how Cloudflare is upgrading your domain's cryptography (2026-12-11)"
+    url: "https://blog.cloudflare.com/pq-your-domain/"
+    accessedAt: "2026-12-28"
+  - label: "Google official blog: Keeping HTTPS connections safe in Chrome (2026-12-03, updated 12-11)"
+    url: "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+    accessedAt: "2026-12-28"
+  - label: "PPC Land: Cloudflare swaps the locks on more than 100 million web certificates (2026-12)"
+    url: "https://ppc.land/cloudflare-swaps-the-locks-on-more-than-100-million-web-certificates/"
+    accessedAt: "2026-12-28"
+  - label: "Anthropic: Joint statement with OpenAI on recent advances in cryptography (2026-12-05)"
+    url: "https://www.anthropic.com/news/joint-statement-cryptography"
+    accessedAt: "2026-12-28"
+expires:
+  - date: "2027-01-15"
+    claim: "The replacement of managed certificates is described as planned by January 15. Rewrite it once its completion is announced"
+  - date: "2027-02-23"
+    claim: "Windows ending trust in P-256 root certificates is described as still to come. Rewrite it once the date has passed"
+  - date: "2027-03-15"
+    claim: "Chrome, Edge and Apple's products ending trust in P-256 certificate authorities is described as still to come. Rewrite it once the date has passed"
+upcoming:
+  - date: "2027-02-23"
+    kind: "ending"
+    title: "Windows stops trusting P-256 root certificates"
+    summary: "Certificates managed by Cloudflare are due to be replaced automatically by January 15. Sites that uploaded a certificate of their own are not switched automatically."
+    advice: "If you use your own certificate, check before this day whether its certificate authority uses a P-256 key, and have it reissued if so."
+    sourceUrls:
+      - "https://blog.cloudflare.com/pq-your-domain/"
+  - date: "2027-03-15"
+    kind: "ending"
+    title: "Chrome, Edge and Apple's products stop trusting P-256 certificate authorities"
+    summary: "Opening a site that still uses an old certificate shows a full-page warning in Chrome. This also applies to sites that do not use Cloudflare."
+    advice: "If you run a website, ask your hosting company or the company that sold you the certificate whether yours is affected."
+    sourceUrls:
+      - "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+      - "https://blog.cloudflare.com/pq-your-domain/"
 ---
 
 ## Service overview
 
 Cloudflare is the network service that stands in front of websites and APIs. Founded in 2009 and listed on the NYSE in 2019 (ticker: NET), it began with CDN, DDoS protection, and DNS, and has grown into an edge platform spanning serverless compute (Workers) and object storage (R2).
 
-Cloudflare holds a special place for this site, too. It appears in the techStack of 60 of the 144 services we've dissected (as of December 23, 2026, its own article included; 22 of 54 on September 28, 2026, and 12 of 25 when this article first ran in July 2026), and it was the single technology shared by both sides of our Notion vs. Obsidian comparison. This site itself moved from Vercel to Cloudflare Workers on September 12, 2026, and is now served from this layer. Dig into individual services and this layer keeps showing up — this article's subject is the layer itself.
+Cloudflare holds a special place for this site, too. It appears in the techStack of 61 of the 177 services we've dissected (as of December 28, 2026, its own article included; 22 of 54 on September 28, 2026, and 12 of 25 when this article first ran in July 2026), and it was the single technology shared by both sides of our Notion vs. Obsidian comparison. This site itself moved from Vercel to Cloudflare Workers on September 12, 2026, and is now served from this layer. Dig into individual services and this layer keeps showing up — this article's subject is the layer itself.
 
 :::fact
 Per the official earnings release (February 10, 2026), fiscal year 2025 revenue was $2,167.9 million, up 30% year over year. The full-year GAAP operating loss was $207.2 million (9.6% of revenue), while non-GAAP operating income was $303.9 million (14.0%). For Q4 alone, revenue was $614.5 million, the GAAP operating loss was $49.2 million (8% of revenue), and non-GAAP operating income was $89.6 million (14.6%). Q4 included the largest contract in company history, averaging $42.5 million per year, and remaining performance obligations grew 48% year over year as the shift to large contracts continues.
@@ -123,7 +158,7 @@ Per the Q2 2026 earnings release (August 6, 2026), quarterly revenue was $696.1 
 Correction (September 28, 2026). The first version presented the Q4-only operating figures (a GAAP operating loss of $49.2 million and non-GAAP operating income of $89.6 million) as fiscal year 2025 figures, which was wrong. They have been replaced with the full-year figures, and the Q4 figures are now given as quarterly figures.
 
 :::pull
-A name that appears in 60 of 144 dissections is no longer "a service" — it is closer to the ground the other services stand on.
+A name that appears in 61 of 177 dissections is no longer "a service" — it is closer to the ground the other services stand on.
 :::
 
 ::scorecard
@@ -160,7 +195,7 @@ On May 1, 2026, the official blog reported that the company-wide plan that follo
 :::
 
 :::guess
-The speed at which a setting reaches the whole world in seconds is a strength against attacks, and it spreads mistakes just as fast. When a company named in the tech stack of 60 of this site's 144 anatomies has an outage, many services stop at once. That the impact on November 26 stayed within the dashboard and API can be read as a sign that designing for smaller failures has begun to work, but since no cause has been published, this cannot be stated with certainty.
+The speed at which a setting reaches the whole world in seconds is a strength against attacks, and it spreads mistakes just as fast. When a company named in the tech stack of 61 of this site's 177 anatomies has an outage, many services stop at once. That the impact on November 26 stayed within the dashboard and API can be read as a sign that designing for smaller failures has begun to work, but since no cause has been published, this cannot be stated with certainty.
 :::
 
 ## Letting AI's robots in, or keeping them out
@@ -179,6 +214,26 @@ Getting paid is still an experiment. Press Gazette reported in August that Pay P
 
 :::guess
 The power to make blocking the default comes not from law or a court but from sitting on the path the traffic takes. That is reassuring for people who run sites, and it is also an arrangement in which one company decides which robots count as good. The shift from blocking Google without exception to letting it in on conditions was probably made because customers could not be asked to risk vanishing from search. And robots.txt is a request, not an enforcement mechanism. Whether anyone can verify that content was kept out of training remains to be seen.
+:::
+
+## Replacing 100 million certificates before the deadline
+
+:::fact
+Cloudflare also issues and renews the certificates that show a site is genuine. On its official blog on December 11, 2026, it said it would replace more than 100 million certificates it manages by January 15, 2027, without waiting for their renewal dates. The keys used to sign them change from a type called P-256 to the longer P-384. Customers do not have to do anything.
+:::
+
+:::fact
+The hurry comes from deadlines set by the browsers. On December 3, Google announced that from March 15, 2027, Chrome will stop trusting certificate authorities that issue with P-256 keys. A site still on an old certificate after that will show a full-page warning. Edge and Apple's products follow on the same day, and Windows stops trusting P-256 root certificates earlier, on February 23. In the same week, on December 5, OpenAI and Anthropic acknowledged that while testing unreleased AI they had found weaknesses in some of the cryptography that protects the internet. They have not said which.
+:::
+
+The sites that need care are **those that uploaded a certificate of their own to Cloudflare**. These are not replaced automatically.
+
+:::fact
+The blog asks these customers to check, before February 23, whether there is a P-256 certificate authority anywhere in the chain and, if so, to have the certificate reissued or switch to one managed by Cloudflare. The announcement covers certificates between visitors and Cloudflare; the connection from Cloudflare to the origin server has to be considered separately. More than 70% of the browser traffic reaching Cloudflare is, it says, already protected by new encryption believed to hold even against quantum computers.
+:::
+
+:::guess
+Being able to replace 100 million certificates in about a month appears to come from having moved them out of each owner's hands and into a system that distributes them automatically. The speed that delivers a setting to the whole world at once is also a weakness, as the section on outages showed, but it is a strength in a replacement with a deadline. The ones likely to be left behind are probably not small sites on free certificates but companies that bring their own for a reason.
 :::
 
 ## Business model
@@ -205,4 +260,4 @@ Behind the growth there was pain inside the company and a dispute with sharehold
 Continuing to invest through GAAP losses looks like a bet on the nature of infrastructure: once you become the bedrock, you cannot be swapped out. Maximize the base with a free plan, strengthen threat detection with the observed traffic, and use that credibility to win enterprise security and network budgets — to keep a loop where scale itself becomes product quality, expanding the surface beats near-term operating profit. The 48% growth in remaining performance obligations suggests the strategy is crystallizing into large contracts — and also, one suspects, that a head-on collision with the major clouds is drawing closer.
 :::
 
-A name that surfaced 60 times across 144 dissections is becoming less of a structure on the internet and more of its ground. Abandon NGINX and build your own; abandon containers and choose isolates — the obsession with staying light enough to remain the ground is the consistent theme of this company's engineering. Next time a dissection turns up a cf-ray header, this is the layer spreading underneath.
+A name that surfaced 61 times across 177 dissections is becoming less of a structure on the internet and more of its ground. Abandon NGINX and build your own; abandon containers and choose isolates — the obsession with staying light enough to remain the ground is the consistent theme of this company's engineering. Next time a dissection turns up a cf-ray header, this is the layer spreading underneath.
