@@ -411,6 +411,12 @@
     "siteName": "Hostinger",
     "fetchedAt": "2026-09-30"
   },
+  "hulu-japan": {
+    "url": "https://www.hulu.jp/",
+    "title": "Hulu（日本）",
+    "fetchedAt": "2026-12-28",
+    "siteName": "Hulu（日本）"
+  },
   "instagram": {
     "url": "https://www.instagram.com/",
     "title": "Instagram",

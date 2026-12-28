@@ -174,7 +174,7 @@ The set with DMM TV works out at ¥240 more than the official price for a second
 
 If you join through a set or Docomo, however, you cannot pay yearly, add an "extra member" (see below) or pause. The set with DMM TV cannot be cancelled for the first 20 days. Read the next two sections before deciding on price alone.
 
-Hulu in Japan is run by a subsidiary of Nippon Television and is a different company from Hulu in the United States. Since December 2026 Americans can use Disney+ and Hulu combined in one app, but that has nothing to do with a Hulu subscription in Japan.
+[Hulu in Japan](/en/articles/hulu-japan) is run by a subsidiary of Nippon Television and is a different company from Hulu in the United States. Since December 2026 Americans can use Disney+ and Hulu combined in one app, but that has nothing to do with a Hulu subscription in Japan.
 
 ## Sharing at home, and adding someone who lives elsewhere
 

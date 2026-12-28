@@ -5,7 +5,7 @@ lead: "Netflixが値上げして、U-NEXTとの差は縮まった。広告なし
 slugA: "netflix"
 slugB: "unext"
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-28"
 lastVerified: "2026-12-23"
 expires:
   - date: "2027-01-31"
@@ -129,7 +129,7 @@ Netflixは、同じ世帯に住んでいない人とアカウントを分ける�
 - **U-NEXT**: 見放題が39万本、ポイントなどで見るものが5万本。日本のドラマ、アニメ、劇場から来たばかりの映画に強い。英語の海外ドラマに、英語の字幕は付かない。
 
 :::fact
-U-NEXTは2026年9月30日に「HBO Max」の作品の扱いを終えた。いまは、Huluと、Prime Videoの追加の契約で見られる（U-NEXTのお知らせ、Branc）。
+U-NEXTは2026年9月30日に「HBO Max」の作品の扱いを終えた。いまは、[Hulu](/ja/articles/hulu-japan)と、Prime Videoの追加の契約で見られる（U-NEXTのお知らせ、Branc）。
 :::
 
 サッカーのプレミアリーグを見るなら、U-NEXTしかない。ただし、パックが別に月2,600円かかる。1,200ポイントを充てれば、合わせて3,589円だ。

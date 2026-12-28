@@ -5,7 +5,7 @@ lead: "Netflix raised its prices, and the gap with U-NEXT narrowed: ¥1,790 agai
 slugA: "netflix"
 slugB: "unext"
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-28"
 lastVerified: "2026-12-23"
 expires:
   - date: "2027-01-31"
@@ -129,7 +129,7 @@ For four people in one home, U-NEXT at ¥2,189 is cheaper than Netflix Premium. 
 - **U-NEXT**: 390,000 videos in the plan and 50,000 paid for with points or money. It is strong in Japanese drama, anime and films fresh from theaters. English-language drama has no English subtitles.
 
 :::fact
-U-NEXT stopped offering "HBO Max" titles on September 30, 2026. They are now on Hulu, and on Prime Video as an add-on (U-NEXT notice, Branc).
+U-NEXT stopped offering "HBO Max" titles on September 30, 2026. They are now on [Hulu](/en/articles/hulu-japan), and on Prime Video as an add-on (U-NEXT notice, Branc).
 :::
 
 For Premier League soccer, U-NEXT is the only choice. The pack costs another ¥2,600 a month; with 1,200 points put toward it, the total is ¥3,589.

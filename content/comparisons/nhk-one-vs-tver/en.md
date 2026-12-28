@@ -5,7 +5,7 @@ lead: "Both keep programmes for a week and work without an account. What differs
 slugA: "nhk-one"
 slugB: "tver"
 publishedAt: "2026-12-24"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-28"
 lastVerified: "2026-12-24"
 expires:
   - date: "2027-03-31"
@@ -100,7 +100,7 @@ Both arrive later than the broadcast. NHK ONE was described as about 50 seconds 
 - **BS (satellite) programmes** are not on NHK ONE, even with a satellite contract.
 - **Sport and foreign shows** can be missing from both because of rights. NHK ONE streamed only the 34 matches of the 2026 World Cup that General TV showed.
 - **NHK programmes on TVer** are no longer available. Some used to be there, but that reportedly ended on September 30, 2025.
-- **Anything older than a week** is on the paid NHK On Demand (¥990 a month for the full library) for NHK. For the commercial stations it is split among [U-NEXT](/en/articles/unext), Hulu, FOD and others, depending on the station.
+- **Anything older than a week** is on the paid NHK On Demand (¥990 a month for the full library) for NHK. For the commercial stations it is split among [U-NEXT](/en/articles/unext), [Hulu](/en/articles/hulu-japan), FOD and others, depending on the station.
 
 :::guess
 TVer lives on ads, and NHK cannot carry them. In October 2025 streaming became one of NHK's required duties, on a par with broadcasting, which probably made it more natural to gather everything in its own service. We could not find an official explanation from NHK.
