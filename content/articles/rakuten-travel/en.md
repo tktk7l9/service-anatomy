@@ -6,7 +6,7 @@ lead: "Rakuten Travel is Rakuten Group's travel booking service, covering hotels
 category: consumer-app
 tags: [travel, marketplace, e-commerce, family, ai]
 publishedAt: "2026-09-29"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-28"
 lastVerified: "2026-12-21"
 serviceUrl: "https://travel.rakuten.co.jp/"
 # Affiliate link placeholder: the owner must join Rakuten Affiliate (https://affiliate.rakuten.co.jp/)
@@ -106,6 +106,9 @@ sources:
   - label: "Travel Voice: Unauthorized access at Rakuten Travel, up to 2.6 million records on overseas hotel booking and 860,000 on the multilingual site (2026-10-26, in Japanese)"
     url: "https://www.travelvoice.jp/20261026-160742"
     accessedAt: "2026-12-22"
+  - label: "Travel Connect: fees of booking sites (October 2026 edition, in Japanese)"
+    url: "https://travel-connect.jp/ota-commission-guide/"
+    accessedAt: "2026-12-28"
 incidents:
   - date: "2026-10-26"
     kind: "possible"
@@ -177,8 +180,16 @@ The two sites are entrances for international use, added around the core service
 Rakuten Travel is a marketplace that collects fees from properties. Its page for new partner properties promotes more than "100 million" Rakuten members in Japan, free promotional tools such as a photo gallery and a customizable page, and support from an assigned consultant, but describes the commission only as "reasonable" and gives no concrete rate.
 
 :::fact
-The Kanko Keizai Shimbun (2013-09-28) reported the changed terms Rakuten Travel had notified its contracted properties of at the time. According to the article, base commission rates were 7% for an A contract, 8% for B and 9% for C, and under every contract the property also bore 1% to fund Rakuten Super Points. From January 2014, properties would additionally bear a 1% performance-based advertising fee plus a 0.3% system fee — 1.3% in total — on bookings via Rakuten Affiliate, and the article estimated a total of 9.3% on such bookings for an A-contract property. Until then, Rakuten Travel itself had borne the performance-based advertising fee, and bookings via affiliates averaged about 20%. This is a report from 13 years ago; we could not find an official primary source showing the current rates.
+The Kanko Keizai Shimbun (2013-09-28) reported the changed terms Rakuten Travel had notified its contracted properties of at the time. According to the article, base commission rates were 7% for an A contract, 8% for B and 9% for C, and under every contract the property also bore 1% to fund Rakuten Super Points. From January 2014, properties would additionally bear a 1% performance-based advertising fee plus a 0.3% system fee — 1.3% in total — on bookings via Rakuten Affiliate, and the article estimated a total of 9.3% on such bookings for an A-contract property. Until then, Rakuten Travel itself had borne the performance-based advertising fee, and bookings via affiliates averaged about 20%. This is a report from 13 years ago.
 :::
+
+:::fact
+The current rates come from Travel Connect, a guide for the travel trade (updated 2026-10-05), which cites Rakuten Travel's basic terms as checked in September 2026. A booking for one person costs the property 7% of the price, and one for two or more 8.25%, both plus consumption tax. The foreign-language sites charge 10%. The property also bears points worth 1% of the price before tax.
+
+In its example of ¥30,000 with tax, two people, paid by card in advance, the property pays about ¥3,655 and keeps about ¥26,345. The card cost in that figure (2% plus tax) is what the guide saw in actual settlements, not a condition Rakuten has published.
+:::
+
+Correction (December 28, 2026). An earlier version said that we had found no source for the current rates. We have added the above and rewritten the guess below.
 
 :::fact
 On October 25, 2019, the Japan Fair Trade Commission approved a commitment plan submitted by Rakuten. According to the announcement, Rakuten's contracts with properties listing on Rakuten Travel set a minimum number of rooms to list and required room rates and room inventory to be "equal to or more favorable than other sales channels," which was suspected of violating Article 19 of the Antimonopoly Act (trading on restrictive terms). In the plan, Rakuten committed to stop this conduct, adopt a board resolution, notify properties, employees and consumers, and not engage in similar conduct for the next three years, among other measures. The JFTC noted that the approval is not a finding that the law was violated.
@@ -191,9 +202,11 @@ What referrers earn is public. According to Rakuten Travel's official guide, Rak
 :::guess
 Laid side by side, Rakuten Travel's "value" appears to come in layers: the funding for the Rakuten points travelers earn, the additional fee a property pays to join the bonus program and be shown higher, and the reward paid to referring sites.
 
-As of the 2013 report, at least the point funding and the affiliate reward were borne by properties. Current rates are not public, but if the fee structure for properties has continued in a similar shape, much of the discount and points travelers receive is presumably built on fees paid by hotels. For Rakuten Group, the advantage of this design appears to be that tying travel bookings into Rakuten Ichiba's SPU links lodging — something people buy a few times a year — to the multiplier on everyday monthly shopping, making it an entry point that supports group-wide cross-use (77.0% of users use two or more services).
+Both the 2013 report and the 2026 guide say that properties fund the basic points. Much of the discount and points travelers receive is presumably built on fees paid by hotels. For Rakuten Group, the advantage of this design appears to be that tying travel bookings into Rakuten Ichiba's SPU links lodging — something people buy a few times a year — to the multiplier on everyday monthly shopping, making it an entry point that supports group-wide cross-use (77.0% of users use two or more services).
 
 On the other hand, once the 2019 commitment ended the terms requiring hotels to make rates and room inventory "equal to or more favorable than" other channels, Rakuten Travel's means of staying ahead on price itself became limited, and one reading is that its weight shifted to "differences other than price": points, member ranks and top placement. The bonus program's switch from point rewards to discounts at booking may be an adjustment to compete with other channels on how the price looks on the booking screen, but the company has not explained the reason.
 :::
+
+[Jalan.net](/en/articles/jalan), which sells the same kind of stays in Japan, differs in where its points can be used and in how a booking is adjusted when someone drops out. Our [comparison of the two](/en/compare/jalan-vs-rakuten-travel) covers this together with recorded prices for the same hotels.
 
 Rakuten Travel is a place to find a hotel, and at the same time a device that adds one more reason each month to stay a Rakuten member. Behind some of the discounts travelers receive is an additional fee hotels pay, and a disclosure that writes this into a note about search ranking. When you decide where to book the next family trip, reading that note changes what the order of the list means.
