@@ -49,7 +49,8 @@ describe.each(["ja", "en"] as const)("incident index (%s)", (locale) => {
     expect(screen.getByRole("heading", { level: 2, name: "Todoist" })).toBeVisible();
     expect(screen.queryByRole("heading", { level: 2, name: "Railway" })).toBeNull();
 
-    fireEvent.input(filter, { target: { value: "no such service" } });
+    // Every word may match anywhere in an entry, so ordinary words would find something sooner or later.
+    fireEvent.input(filter, { target: { value: "qzxqzx" } });
     expect(screen.getByRole("status")).toHaveTextContent(dict.incidents.filterEmpty);
   });
 
