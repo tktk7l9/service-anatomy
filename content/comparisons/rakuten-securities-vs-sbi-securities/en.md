@@ -5,7 +5,7 @@ lead: "Rakuten Securities and SBI Securities are the first two names people put 
 slugA: "rakuten-securities"
 slugB: "sbi-securities"
 publishedAt: "2026-11-02"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-28"
 lastVerified: "2026-11-02"
 sources:
   - label: "Rakuten Securities: Q3 FY12/2026 results notice (2026-10-29)"
@@ -110,6 +110,12 @@ sources:
   - label: "SBI Securities FAQ: Are passkeys mandatory?"
     url: "https://faq.sbisec.co.jp/answer/6937e6e3b14749ed0cd6062a/"
     accessedAt: "2026-11-02"
+  - label: "Ministry of Health, Labour and Welfare: schedule for counting investment income in the medical care system for people 75 and over (council document, 2026-10-16, in Japanese)"
+    url: "https://www.mhlw.go.jp/content/12401000/001759824.pdf"
+    accessedAt: "2026-12-28"
+  - label: "Ministry of Health, Labour and Welfare: counting investment income fairly in the medical care system for people 75 and over (in Japanese)"
+    url: "https://www.mhlw.go.jp/content/12400000/001671152.pdf"
+    accessedAt: "2026-12-28"
 expires:
   - date: "2026-12-31"
     claim: "Re-check the Rakuten Black Card rate change for card investing (up to 3.2% from January 2027 purchases)."
@@ -238,6 +244,12 @@ From here on, this is our reading of the conditions above. It is not a judgment 
 - People who repeat small same-day margin trades may feel the row difference between Rakuten's 0.00% on Ichinichi margin and SBI's 1.80% a year on orders under ¥1 million.
 - People who want paper documents fall outside SBI's free condition. People who want to avoid agreeing to the execution route fall outside Rakuten's Zero Course. The fee conditions divide here.
 - It is possible to hold general accounts at both. However, Rakuten Securities' NISA page says only one financial institution per person can hold a NISA account opened in the same year, so NISA alone means choosing one.
+:::
+
+One more point is the same whichever company you choose: which account the gains come from.
+
+:::fact
+A law passed in May 2026 will count dividends and gains in ordinary taxable accounts when setting the medical insurance premium, and the share paid at the clinic, for people aged 75 and over. Today they count only if the person files a tax return, so the same income can lead to different charges. In the health ministry's example, a couple with a pension of ¥2.3 million, ¥500,000 of dividends and a spouse's basic pension of ¥830,000 pays ¥118,928 or ¥169,978 a year. Under the plan shown to the ministry's council in October, counting starts in August 2029 from the reports that brokers send to the bodies running the system. Tax-free NISA accounts are not included.
 :::
 
 ## Why the numbers ended up so similar
