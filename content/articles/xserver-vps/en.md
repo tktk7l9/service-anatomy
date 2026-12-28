@@ -6,15 +6,13 @@ lead: "\"Equipment procurement costs have risen sharply, and it has become diffi
 category: dev-tool
 tags: [hosting, vps, small-business, api, mcp, ai-agent, multiplayer]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-28"
 lastVerified: "2026-10-13"
 expires:
-  - date: "2026-12-25"
-    claim: "The end of new orders for the business plans (12:00 on December 25, 2026). Rewrite it as past once it has passed"
-  - date: "2026-12-27"
-    claim: "The resumption of new orders for the 4 GB to 64 GB plans and XServer VPS Cloud (the pricing page says between December 23 and 27). Check whether they resumed and rewrite"
   - date: "2027-01-27"
     claim: "The home page's XServer VPS Cloud pop-up (\"until 1/27 | contract term + 3 months free\"; no year is shown)"
+  - date: "2027-03-01"
+    claim: "The resumption of new and additional orders for every plan (due on March 1, 2027). Check whether they resumed and rewrite the body and the upcoming entry"
   - date: "2027-03-31"
     claim: "The end of additional orders for the business plans (12:00 on March 31, 2027) and the double referral bonus campaign (until March 31, 2027)"
 serviceUrl: "https://vps.xserver.ne.jp/"
@@ -190,11 +188,24 @@ sources:
   - label: "XServer VPS Cloud news: new and additional orders suspended (2026-12-18, Japanese)"
     url: "https://vpscloud.xserver.ne.jp/news/detail.php?view_id=20229"
     accessedAt: "2026-12-22"
+  - label: "XServer VPS news: pause on new and additional orders from December 28 (2026-12-24, in Japanese)"
+    url: "https://vps.xserver.ne.jp/support/news_detail.php?view_id=20287"
+    accessedAt: "2026-12-28"
+  - label: "ITmedia NEWS: XServer VPS to pause orders for every plan (2026-12-24, in Japanese)"
+    url: "https://www.itmedia.co.jp/news/article/2612/24/2000004390/"
+    accessedAt: "2026-12-28"
 upcoming:
-  - date: "2026-12-25"
+  - date: "2027-03-01"
+    kind: "feature"
+    title: "New and additional orders due to resume"
+    summary: "Because stock is tight, new and additional orders for every plan have been stopped since 14:00 (Japan time) on December 28, 2026. They are due to resume on March 1. The free VPS is not included. Servers under contract can be used in the meantime."
+    advice: "If you need a new server before then, look for another service that is taking orders. The company points to XServer VPS Cloud, whose prices and specifications differ."
+    sourceUrls:
+      - "https://vps.xserver.ne.jp/support/news_detail.php?view_id=20287"
+  - date: "2027-03-31"
     kind: "ending"
-    title: "Sign-ups for the business plans end (at noon)"
-    summary: "Because the successor, XServer VPS Cloud, has launched, new customers can sign up for the business plans only until noon (Japan time) on December 25. Existing customers can order more until noon on March 31, 2027. Servers under contract keep running and can be renewed."
+    title: "Additional orders for the business plans end (at noon)"
+    summary: "Because the successor, XServer VPS Cloud, has launched. Sign-ups for new customers ended on December 25, 2026. Servers under contract keep running and can be renewed."
     sourceUrls:
       - "https://vps.xserver.ne.jp/support/news_detail.php?view_id=20011"
 ---
@@ -308,9 +319,11 @@ The amounts in the table come from the August 3 notice. Of the 36 combinations o
 :::fact
 The same course continued into the autumn. According to a notice of November 25, 2026 (checked December 15, as are the following), citing the sharp rise in equipment procurement costs and the tight inventory left by more orders than expected, new orders for the 4 GB to 64 GB plans were suspended from that day (the 2 GB plan can still be ordered, and existing customers can still add plans of 4 GB or more), and people newly needing 4 GB of memory or more were pointed to XServer VPS Cloud. It says it will announce when orders resume once that is decided.
 
-On December 21, the pricing and specifications page said orders for the 4 GB and larger plans are scheduled to resume between Wednesday, December 23 and Sunday, December 27, 2026. But XServer VPS Cloud, the service it had pointed people to, also stopped new and additional orders on every plan at 17:00 on December 18, citing tight stock after more orders than expected, and plans to resume in the same window.
+The pricing page had said that the 4 GB and larger plans would reopen between December 23 and 27, but the pause widened instead. A notice of December 24 said that, with stock tight after more orders than expected, new orders for every plan, the 2 GB plan included, and additional orders from current customers would stop at 14:00 on December 28. Orders are due to resume on March 1, 2027, and the free VPS is not included. Servers under contract can be used as before.
 
-The game VPS also stopped new and additional orders on every plan on December 14, again because of tight stock after more orders than expected, with no date set for resuming. Another notice of November 25 said that, with XServer VPS Cloud launched, orders for the business plans would end in stages: new orders from people without a business plan contract are accepted until 12:00 on December 25, 2026, and additional orders from current customers until 12:00 on March 31, 2027. Servers under contract can still be used after that, including renewals and changes between capacity plans.
+XServer VPS Cloud, the service it points people to, had also stopped at 17:00 on December 18, but it reopened on December 24 (ITmedia NEWS). Its prices and specifications differ from those of the regular XServer VPS.
+
+The game VPS also stopped new and additional orders on every plan on December 14, again because of tight stock after more orders than expected, with no date set for resuming. Another notice of November 25 said that, with XServer VPS Cloud launched, orders for the business plans would end in stages: new orders from people without a business plan contract closed at 12:00 on December 25, 2026, and additional orders from current customers are accepted until 12:00 on March 31, 2027. Servers under contract can still be used after that, including renewals and changes between capacity plans.
 
 From November 30, a migration campaign lets customers put the remaining term of an XServer VPS contract toward the first payment for XServer VPS Cloud (the free plans, business plans, Windows Server and GPU servers are excluded). The "double referral bonus campaign" from 11:00 on December 2 to March 31, 2027, which raises the rate of the friend referral program and the existing-customer discount from the usual 10% to 20%, covers XServer VPS Cloud, XServer VPS for Windows Server, XServer Fixed IP Access and XServer Cloud PC, and does not include the regular XServer VPS.
 :::

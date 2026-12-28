@@ -6,11 +6,11 @@ lead: "The score is not the average of the reviews, and the first search results
 category: consumer-app
 tags: [restaurant, search, marketplace, advertising, mobile-app]
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-28"
 lastVerified: "2026-12-23"
 expires:
-  - date: "2026-12-28"
-    claim: "The tender offer for Kakaku.com is written as \"extended to December 28\". Check whether it succeeded or was extended again, and rewrite the takeover section and the lead"
+  - date: "2027-01-15"
+    claim: "EQT's tender offer for Kakaku.com is written as open until December 28, 2026, and LY Corporation's side as newly proposing ¥3,850 a share. Check whether either succeeded or was extended, and rewrite the takeover section and the lead"
   - date: "2027-03-31"
     claim: "Check that the restaurant plans and per-guest fees, the Premium price (¥400 a month in the app) and the ¥440 fee for foreign guests have not changed"
 serviceUrl: "https://tabelog.com/"
@@ -117,6 +117,9 @@ sources:
   - label: "Tabelog Help: cancelling a card payment (in Japanese)"
     url: "https://help.tabelog.com/%E3%82%AF%E3%83%AC%E3%82%B8%E3%83%83%E3%83%88%E3%82%AB%E3%83%BC%E3%83%89%E6%B1%BA%E6%B8%88%E3%81%AE%E5%A0%B4%E5%90%88%EF%BC%88%E8%A7%A3%E7%B4%84%EF%BC%89-664d9a9d52bdca001d1d37fa"
     accessedAt: "2026-12-23"
+  - label: "coki: LY Corporation's side offers ¥3,850 a share for Kakaku.com (2026-12-25, in Japanese)"
+    url: "https://coki.jp/article/column/104358/"
+    accessedAt: "2026-12-28"
 aiTraining:
   plans:
     - name: "Tabelog (members)"
@@ -315,7 +318,7 @@ In the Japanese version, diners do not pay. If you live in Japan and are going o
 ## Where the takeover battle stands
 
 :::fact
-On May 13, 2026, the investment firm EQT began a tender offer for Kakaku.com at ¥3,000 a share. LY Corporation, which runs [LINE](/en/articles/line), and Bain Capital countered with higher prices, and EQT raised its own step by step (The Shashi). After it reached ¥3,750 on December 9, the board on December 11 went back to recommending that shareholders accept, and ended its review of the rival plan (Business+IT). The offer has been extended to December 28 (summary of the offer).
+On May 13, 2026, the investment firm EQT began a tender offer for Kakaku.com at ¥3,000 a share. LY Corporation, which runs [LINE](/en/articles/line), and Bain Capital countered with higher prices, and EQT raised its own step by step (The Shashi). After it reached ¥3,750 on December 9, the board on December 11 went back to recommending that shareholders accept, and ended its review of the rival plan (Business+IT). The offer was extended to December 28 (summary of the offer). Just before that, on December 23, LY Corporation's side proposed ¥3,850 a share, and Kakaku.com says it is considering the proposal, so the contest may run into the new year (coki).
 :::
 
 If the offer succeeds, Kakaku.com leaves the stock market. The screens people use will not change overnight.

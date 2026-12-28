@@ -11,7 +11,8 @@ import { TechView, techMeta } from "./tech";
 
 // The technology, tag and category pages are most of the site. They used to share the site's own
 // description, so search results could not tell them apart.
-describe("descriptions of the listing pages", () => {
+// Building about 1,500 of them takes some seconds, more than the default limit on a busy machine.
+describe("descriptions of the listing pages", { timeout: 30_000 }, () => {
   it.each(locales)("%s: every page has its own, with nothing left to fill in", async (locale) => {
     const dict = await getDictionary(locale);
     const metas: PageMeta[] = [
