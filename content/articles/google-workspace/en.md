@@ -6,7 +6,7 @@ lead: "Open Google Workspace's pricing page and the switch labeled \"年間プ�
 category: saas
 tags: [productivity, groupware, email, ai, google, small-business, security, subscription]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-28"
 lastVerified: "2026-12-21"
 expires:
   - date: "2026-12-31"
@@ -201,7 +201,11 @@ aiTraining:
     - "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub"
 ---
 
-Google Workspace is Google LLC's bundle of apps for work. It packs Gmail on your own domain, Calendar, Drive, Meet, Docs, Sheets and Slides, together with Gemini's assistant, Gemini Notebook, Vids for video and Studio for automation, into one contract sold per user per month. This site has dissected the AI side built into Workspace in [Gemini](/en/articles/gemini), and another tool for working documents in [Notion](/en/articles/notion). Workspace takes Gmail and Drive, which Google also offers to the general public for free, adds a custom domain, administration, storage and AI usage limits, and puts a price on each seat. Getting a custom domain was covered in this site's dissections of [Onamae.com](/en/articles/onamae) and [Muumuu Domain](/en/articles/muumuu-domain). This article dissects, from public information alone, how the price list is built, the AI folded into the seat, the doors opened to referrers and resellers, and the revenue placed inside Google Cloud's numbers.
+Google Workspace is Google LLC's bundle of apps for work. It packs Gmail on your own domain, Calendar, Drive, Meet, Docs, Sheets and Slides, together with Gemini's assistant, Gemini Notebook, Vids for video and Studio for automation, into one contract sold per user per month.
+
+This site has dissected the AI side built into Workspace in [Gemini](/en/articles/gemini), and another tool for working documents in [Notion](/en/articles/notion). Workspace takes [Gmail](/en/articles/gmail) and Drive, which Google also offers to the general public for free, adds a custom domain, administration, storage and AI usage limits, and puts a price on each seat.
+
+Getting a custom domain was covered in this site's dissections of [Onamae.com](/en/articles/onamae) and [Muumuu Domain](/en/articles/muumuu-domain). This article dissects, from public information alone, how the price list is built, the AI folded into the seat, the doors opened to referrers and resellers, and the revenue placed inside Google Cloud's numbers.
 
 ## Service overview
 

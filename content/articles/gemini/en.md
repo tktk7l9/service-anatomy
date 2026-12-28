@@ -6,7 +6,7 @@ lead: "Both ChatGPT and Claude run on compute bought from other companies. Gemin
 category: ai-tool
 tags: [ai-assistant, llm, multimodal, tpu, google]
 publishedAt: "2026-07-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-28"
 lastVerified: "2026-12-22"
 expires:
   - date: "2026-12-31"
@@ -201,7 +201,7 @@ It owns the chips and it owns the distribution. In October 2026, Google still be
 Gemini's UX prioritizes penetration across the entire Google product family over polish as a standalone app.
 
 - **A brand made complicated by consolidation.** From Bard's March 2023 launch to the February 2024 unification under Gemini, the brand and feature set were reorganized in a short span. In autumn 2026 the model names switched to chemical elements, which gave users one more thing to relearn.
-- **Designed to be "everywhere" rather than a single app.** It's embedded throughout Search, Workspace (Gmail/Docs/Sheets), Android, Chrome, Google Photos, and Messages — users encounter Gemini without opening a new app.
+- **Designed to be "everywhere" rather than a single app.** It's embedded throughout Search, Workspace ([Gmail](/en/articles/gmail)/Docs/Sheets), Android, Chrome, Google Photos, and Messages — users encounter Gemini without opening a new app.
 - **Pricing is bundled with storage.** Google AI Plus/Pro/Ultra ship bundled with Google One storage capacity (400GB to 20TB+), designed less as a standalone AI subscription and more as a contract for the whole Google service bundle.
 - **Default placement on Android is a distribution advantage.** As the default assistant on flagship Android devices like Pixel and Galaxy, it doesn't require users to actively find and install an app.
 - **It is inside the iPhone too, without its name on the door.** Apple's Siri AI, which launched in September 2026, is built on Gemini models (see [Business model](#business-model)). What people see is Siri; the Gemini name stays in the background.

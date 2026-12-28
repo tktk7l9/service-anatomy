@@ -6,7 +6,7 @@ lead: "Look up .com in Value Domain's price list and three rows come up. A .com 
 category: dev-tool
 tags: [domains, hosting, small-business, api, mcp, security, php, cloudflare]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-28"
 lastVerified: "2026-10-13"
 expires:
   - date: "2026-12-31"
@@ -17,6 +17,8 @@ expires:
     claim: "The 1,485-yen new .jp registration campaign (until January 29, 2027)"
   - date: "2027-01-31"
     claim: "The support status on the One MCP page, still last updated October 8, 2026 (operations excluded when connecting from claude.ai's connector list, and AI site generation (beta) publishing only on subdomains)"
+  - date: "2027-03-31"
+    claim: "The end of the conventional control panel is described as \"around the end of March 2027\". Check the exact day and whether it happened, and update"
 serviceUrl: "https://www.value-domain.com/"
 # Affiliate link placeholder: Value Domain runs its affiliate program through the ASP A8.net
 # (https://www.value-domain.com/affiliate/, checked 2026-10-13): register with A8.net for free, then
@@ -199,6 +201,17 @@ sources:
   - label: "Value Domain news: status of the security update for the PHP vulnerabilities (2026-10-22, Japanese)"
     url: "https://www.value-domain.com/information/detail/?no=20261022-1"
     accessedAt: "2026-12-22"
+  - label: "Value Domain news: plan to close the conventional control panel (2026-12-02, in Japanese)"
+    url: "https://www.value-domain.com/information/detail/?no=20261202-1"
+    accessedAt: "2026-12-28"
+upcoming:
+  - date: "2027-03"
+    kind: "ending"
+    title: "The conventional control panel closes (Value Domain)"
+    summary: "Around the end of March 2027 the conventional control panel closes and everything moves to Value Domain One. The exact day is not decided. The current user name and password work in One."
+    advice: "Sign in to One beforehand and find where to renew domains and change DNS settings."
+    sourceUrls:
+      - "https://www.value-domain.com/information/detail/?no=20261202-1"
 ---
 
 Value Domain is a domain registration service run by GMO DigiRock, Inc., a GMO Internet Group company. The same company also runs the rental servers CORESERVER, Value Server and XREA, and the home page says a single account can manage both domains and rental servers. In the price list, the same TLD appears on a separate row for each registrar, the amounts are shown with the service maintenance adjustment fee (サービス維持調整費) included, and the fee rate is announced in news posts and price sheets (PDF) issued month by month. In 2026 the service merged its login into the new "Value Domain One", and as of October 2026 it also offers an MCP server for AI agents. This site has also dissected [Onamae.com](/en/articles/onamae) and [Muumuu Domain](/en/articles/muumuu-domain) as domain registration services.
@@ -246,7 +259,8 @@ Value Domain's experience starts with a search box and AI-generated domain name 
 - **The table includes the surcharge and opens on the rows on sale.** In this site's own observation (2026-10-13), the price list table had 517 rows, and the "セール中" (on sale) tab was already selected in the HTML. 126 rows carried a campaign price, and in every one of them the first-year registration was cheaper than the renewal (all row counts are this site's count). Besides the domain name, the columns are "新規取得（初年度）" (new registration, first year), "更新/年" (renewal per year), "移管" (transfer), "新規取得（定価）" (new registration, list price) and "WHOIS代行" (WHOIS privacy), so each row shows both the first-year price and the list price. The amounts in the table include the service maintenance adjustment fee rate, and the price sheets call them "お支払い額" (payment amounts).
 - **Renewals stall if they straddle the monthly price revision.** A September 28, 2026 news post warns that renewing across the price revision at the start of a month creates a difference from the actual renewal fee, and the domain renewal is then not processed. For bank or postal transfers and convenience store payments, it asks customers to make sure the payment is reflected (normally by the second bank business day) before the month turns, and if a difference arises, the difference must be paid in. It also recommends payment methods that settle immediately, such as automatic credit card payment.
 - **Auto-renewal runs six times starting 30 days out, with no advance notice.** According to the explanation of auto-renewal settings, domains and servers set to "自動更新する" (auto-renew) are renewed in six attempts in total starting 30 days before the expiry date, with no advance notice by email or other means. For a renewal to go through, the prepaid "購入可能金額" (purchasable balance) must cover the renewal fee or automatic credit card payment must be enabled. According to the notice under the Payment Services Act, the purchasable balance is valid for three years from purchase and Value Domain points for six months from issue.
-- **Login now goes through One, and you choose between two control panels.** According to a September 24, 2026 news post, from September 25 the Value Domain login screen was merged into the Value Domain One login screen, and after logging in, users choose between "従来のコントロールパネルを使う" (use the conventional control panel) and "Value Domain One パネルを使う" (use the Value Domain One panel). The support contact moved to One as well. Sign-up also has two entrances: the home page adds "外部サービスでの登録が一部未対応（Google等）" (sign-up through some external services, such as Google, not yet supported) to the conventional user registration, and lists Google, Yahoo!, GMO ID and Amazon for creating a One account.
+- **Login now goes through One, and for now you choose between two control panels.** According to a September 24, 2026 news post, from September 25 the Value Domain login screen was merged into the Value Domain One login screen, and after logging in, users choose between "従来のコントロールパネルを使う" (use the conventional control panel) and "Value Domain One パネルを使う" (use the Value Domain One panel). The support contact moved to One as well. Sign-up also has two entrances: the home page adds "外部サービスでの登録が一部未対応（Google等）" (sign-up through some external services, such as Google, not yet supported) to the conventional user registration, and lists Google, Yahoo!, GMO ID and Amazon for creating a One account.
+- **The conventional panel ends around the end of March 2027.** A December 2, 2026 news post says that the conventional control panel will close around the end of March 2027 and be brought together in Value Domain One, with the exact day to be announced once it is decided. The current user name and password work in One, so no new account is needed. Turning on two-step verification by SMS, an authenticator app or a passkey shuts you out of the conventional panel from that moment.
 - **WHOIS privacy works differently by registrar.** In the price list's "WHOIS代行" column, 476 of 517 rows were marked ○ and 41 were marked ✕ (this site's count). According to the manual for setting up WHOIS privacy, the service publishes Value Domain's information in place of the registrant information shown in WHOIS, and checks whether the registered user information is accurate when it is enabled. Domains with eNom switch immediately, while for domains with KeySystems two emails asking to approve a change of registrant name arrive, and the setup completes once both are approved. The manual also says the domain will be suspended if spam or terms violations occur while privacy is on, and that the information will be forcibly changed back to the user's own in cases such as domain disputes.
 - **Fees for registered domains are not refunded, and cancelled transfers are refunded in points.** The notice under the Specified Commercial Transactions Act accepts cancellations of credit card and bank transfer orders only within 10 days of the order, but says that in either case fees for domains already registered cannot be cancelled or refunded. The API page likewise says fees for purchases and renewals made through the API cannot be cancelled or refunded. According to the transfer page, refunds for cancelled transfers are returned in full as Value Domain points, and a transfer costs one year's renewal fee and extends the expiry date by one year on completion.
 
