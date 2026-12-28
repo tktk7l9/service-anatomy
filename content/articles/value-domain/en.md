@@ -7,14 +7,14 @@ category: dev-tool
 tags: [domains, hosting, small-business, api, mcp, security, php, cloudflare]
 publishedAt: "2026-10-13"
 updatedAt: "2026-12-28"
-lastVerified: "2026-10-13"
+lastVerified: "2026-12-28"
 expires:
   - date: "2026-12-31"
     claim: "Prices in the home page's price box marked \"（2026.12.31まで）\" (until 2026.12.31), such as the 790-yen first year of a .com"
-  - date: "2026-12-31"
-    claim: "The 24.5% service maintenance adjustment fee rate in December's price sheet and the prices that include it (a .com renewal at 2,283 yen, and 2,154 yen and 1,810 yen for 100 or more under the repeat customer discount)"
   - date: "2027-01-29"
     claim: "The 1,485-yen new .jp registration campaign (until January 29, 2027)"
+  - date: "2027-01-31"
+    claim: "The 24.5% service maintenance adjustment fee rate in January's price sheet and the prices that include it (a .com renewal at 2,283 yen, and 2,154 yen and 1,810 yen for 100 or more under the repeat customer discount)"
   - date: "2027-01-31"
     claim: "The support status on the One MCP page, still last updated October 8, 2026 (operations excluded when connecting from claude.ai's connector list, and AI site generation (beta) publishing only on subdomains)"
   - date: "2027-03-31"
@@ -204,6 +204,12 @@ sources:
   - label: "Value Domain news: plan to close the conventional control panel (2026-12-02, in Japanese)"
     url: "https://www.value-domain.com/information/detail/?no=20261202-1"
     accessedAt: "2026-12-28"
+  - label: "Value Domain news: domain prices for January 2027 (2026-12-24, in Japanese)"
+    url: "https://www.value-domain.com/information/detail/?no=20261224-1"
+    accessedAt: "2026-12-28"
+  - label: "Value Domain: price sheet from January 1, 2027 (PDF, in Japanese)"
+    url: "https://www.value-domain.com/assets/pdf/information/2026/1224/domain_price.pdf"
+    accessedAt: "2026-12-28"
 upcoming:
   - date: "2027-03"
     kind: "ending"
@@ -225,7 +231,7 @@ According to GMO DigiRock's company information (checked 2026-10-13), the compan
 
 In January 2002 it started "DOMAIN.XREA.COM", which provided other companies' domains on XREA servers; in March it began a domain registration agency service as an agent of eNom, Inc.; and in August it renamed DOMAIN.XREA.COM to "VALUE-DOMAIN". It signed a designated registrar agreement for general-use JP domains in September 2003, contracted with the German registrar KeySystems in January 2004, and became a stock company in April of that year.
 
-In July 2011 it formed a capital and business alliance with GMO Internet Group, Inc.; in May 2013 it changed to its current name; and in February 2026 it officially launched Value Domain One and One Rental Server. Its business is providing internet services and developing software; it had 23 employees (as of October 1, 2026) and capital of 10 million yen, and its head office is in Grand Front Osaka in Kita-ku, Osaka.
+In July 2011 it formed a capital and business alliance with GMO Internet Group, Inc.; in May 2013 it changed to its current name; and in February 2026 it officially launched Value Domain One and One Rental Server. Its business is providing internet services and developing software; it had 23 employees (as of December 1, 2026) and capital of 10 million yen, and its head office is in Grand Front Osaka in Kita-ku, Osaka.
 
 The Value Domain home page claims more than 7 million cumulative domain registrations, more than 650,000 registered users, more than 20 years of operation and more than 570 kinds of domains. The "バリュードメイン サービス利用規約" (Value Domain service terms) in the terms of use define the service as providing registration of second-level domain names and the name servers to run them, and limit users to people who live in Japan and understand Japanese.
 
@@ -233,7 +239,7 @@ In separate sections ("上位レジストラお名前.comドメイン登録規�
 :::
 
 :::fact
-The price list (checked 2026-10-13, tax included) carries a note below the table: "上記表示金額は、サービス維持調整費率を含みます。" (the amounts shown above include the service maintenance adjustment fee rate). A .com with GMO as the registrar costs 790 yen for a first-year registration and 2,283 yen to renew or transfer, and the home page puts a second or later .com at 1,390 yen. A .net costs 2,090 yen in year one and 2,485 yen to renew, a .jp costs 1,485 yen in year one and 3,889 yen to renew or transfer, and a .co.jp costs 5,177 yen to register, renew or transfer.
+The price list (checked 2026-12-28, tax included) carries a note below the table: "上記表示金額は、サービス維持調整費率を含みます。" (the amounts shown above include the service maintenance adjustment fee rate). A .com with GMO as the registrar costs 790 yen for a first-year registration and 2,283 yen to renew or transfer, and the home page puts a second or later .com at 1,390 yen. A .net costs 2,120 yen in year one and 2,485 yen to renew, a .jp costs 1,485 yen in year one and 3,889 yen to renew or transfer, and a .co.jp costs 5,177 yen to register, renew or transfer.
 
 The 1,485 yen for .jp is, according to a November 2, 2026 news post, a campaign price until January 29, 2027 (regularly 2,035 yen), and the campaign that brought a new .co.jp to 2,000 yen until October 31 (a September 1, 2026 news post) has left the price list. The price box on the home page was marked "（2026.11.30まで）" (until 2026.11.30); on December 15, 2026 it showed the same amounts marked "（2026.12.31まで）".
 
@@ -281,7 +287,7 @@ Livewire's official documentation (Quickstart, checked 2026-10-13) lists Laravel
 :::fact
 According to the Value Domain API page (checked 2026-10-13), the API is free for every registered user and automates purchases, renewals and setting changes for domains and servers that are otherwise done in the control panel. Issuing an API key requires SMS verification, and the domain API also supports general-use JP, organizational JP (.co.jp and .or.jp) and prefecture-type JP domains, but not domains whose managing registrar is Enom or Key-Systems.
 
-Registrations and renewals through the API are charged at the "お得意様割引サービス（バルクレジスター）" (repeat customer discount, bulk register) price; at the prices on the discount page (checked 2026-11-02), that brings a .com from 2,283 yen to 2,154 yen. The API documentation for domains is written in OpenAPI 3.0.0 and published with ReDoc 2.0.0-rc.24.
+Registrations and renewals through the API are charged at the "お得意様割引サービス（バルクレジスター）" (repeat customer discount, bulk register) price; at the prices on the discount page (checked 2026-12-28), that brings a .com from 2,283 yen to 2,154 yen. The API documentation for domains is written in OpenAPI 3.0.0 and published with ReDoc 2.0.0-rc.24.
 
 The endpoint is https://api.value-domain.com/v1/, and authentication uses Bearer tokens. It lists 51 operations across 32 paths (this site's count), from domain registration, transfer requests, expiry extension, auto-renewal, transfer lock, Whois, name servers, DNS, dynamic DNS, DNSSEC, private name servers and moving domains between users to free name servers, availability search and API logs, and the registrar field of a new registration says "'GMO'のみ対応しています" (only 'GMO' is supported).
 
@@ -305,7 +311,7 @@ One MCP's scopes carve out contracts (domain:contract and server:contract) and t
 :::fact
 In this site's own observation (2026-10-13), the 517 rows of the price list break down by registrar label into 393 GMO rows, 97 KeySystems rows, 19 eNom rows and 8 JPRS rows, and 24 TLDs, including .com, .net, .org, .info and .biz, were split across rows for two or three registrars. For these five gTLDs, the GMO row is the cheapest to renew and the eNom row the most expensive (both this site's count).
 
-The service status page lists "GMO(お名前.com)", "JPRS", "eNom" and "KeySystems" under domains, and on the transfer page customers choose GMO, KeySystems or eNom as the registrar when applying, with transfers of .bz, .mn, .sc, .vc, .co, .com.tw and others accepted only through KeySystems. October's price sheet (from 10/1) gives the rate as 24.5%, and its before and after amounts were identical on every row (this site's count). November's sheet (from 11/1), issued on October 28, keeps the rate at 24.5%, and so does December's sheet (from 12/1), issued on November 26, whose before and after amounts are identical on every row (this site's count).
+The service status page lists "GMO(お名前.com)", "JPRS", "eNom" and "KeySystems" under domains, and on the transfer page customers choose GMO, KeySystems or eNom as the registrar when applying, with transfers of .bz, .mn, .sc, .vc, .co, .com.tw and others accepted only through KeySystems. October's price sheet (from 10/1) gives the rate as 24.5%, and its before and after amounts were identical on every row (this site's count). November's sheet (from 11/1), issued on October 28, keeps the rate at 24.5%, and so does December's sheet (from 12/1), issued on November 26, whose before and after amounts are identical on every row (this site's count). January's sheet (from 1/1), issued on December 24, is the same: while Onamae.com goes up to 27.25% on January 4, Value Domain stays at 24.5%.
 
 A note beside its JPRS heading, however, says that Japanese-language JP domains registered on or before September 25, 2010 change from 691 yen to 817 yen (tax included) for both renewal and transfer. Meanwhile, a September 15, 2026 news post announced that from 0:00 on November 1 the prices of some domains would be revised, mainly because of "卸元レジストラによる提供価格の大幅変更" (major changes in the prices offered by wholesale registrars), with no change to other prices.
 
@@ -319,14 +325,14 @@ A .fm through KeySystems went from 15,593 yen to 26,510 yen. The November 2, 202
 | .com | GMO | 790 yen | 2,283 yen | 2,283 yen | 1,986 yen |
 | .com | KeySystems | 2,566 yen | 2,566 yen | 2,566 yen | 2,231 yen |
 | .com | eNom | 3,039 yen | 3,039 yen | 3,039 yen | 2,643 yen |
-| .net | GMO | 2,090 yen | 2,485 yen | 2,485 yen | 2,301 yen |
-| .org | GMO | 1,370 yen | 2,553 yen | 2,553 yen | 2,301 yen |
+| .net | GMO | 2,120 yen | 2,485 yen | 2,485 yen | 2,301 yen |
+| .org | GMO | 1,390 yen | 2,553 yen | 2,553 yen | 2,301 yen |
 | .biz | GMO | 420 yen | 3,633 yen | 3,633 yen | 3,395 yen |
-| .info | GMO | 590 yen | 3,949 yen | 3,949 yen | 3,949 yen |
+| .info | GMO | 600 yen | 3,949 yen | 3,949 yen | 3,949 yen |
 | .jp | JPRS | 1,485 yen | 3,889 yen | 3,889 yen | 3,889 yen |
 | .co.jp | JPRS | 5,177 yen | 5,177 yen | 5,177 yen | 5,177 yen |
 
-First-year, renewal and transfer prices are the price list's values (checked 2026-11-02, tax included, including the service maintenance adjustment fee rate). The rightmost column is the renewal amount in the October 13, 2026 price list, and the KeySystems rows are labeled "CentralNicReceller（旧 KeySystems）" in the price sheets. The 1,485 yen for .jp is a campaign price until January 29, 2027, and the home page marked its price box, including the 790 yen for .com, with "（2026.11.30まで）" (until 2026.11.30), and with "（2026.12.31まで）" on December 15.
+First-year, renewal and transfer prices are the price list's values (checked 2026-12-28, tax included, including the service maintenance adjustment fee rate). The rightmost column is the renewal amount in the October 13, 2026 price list, and the KeySystems rows are labeled "CentralNicReceller（旧 KeySystems）" in the price sheets. The 1,485 yen for .jp is a campaign price until January 29, 2027, and the home page marked its price box, including the 790 yen for .com, with "（2026.11.30まで）" (until 2026.11.30), and with "（2026.12.31まで）" on December 15.
 
 :::guess
 With the GMO row the cheapest for the five main gTLDs and new registrations through the API supporting only GMO, the main route today appears to be GMO (Onamae.com), while the eNom and KeySystems rows appear to remain from a history of starting domain registration as an eNom agent in March 2002 and adding a KeySystems contract in 2004, and to carry over the domains managed through each.

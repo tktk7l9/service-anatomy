@@ -6,8 +6,8 @@ lead: "\"We are in a situation where inventory of the 'Ishikari region 32GB Linu
 category: dev-tool
 tags: [hosting, vps, small-business, api, security, data-center, ai]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-23"
-lastVerified: "2026-10-13"
+updatedAt: "2026-12-28"
+lastVerified: "2026-12-28"
 expires:
   - date: "2027-01-31"
     claim: "The stop on new orders for standard-capacity Linux plans in the Osaka region (no reopening date)"

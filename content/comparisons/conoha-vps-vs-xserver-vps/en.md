@@ -6,7 +6,7 @@ slugA: "conoha-vps"
 slugB: "xserver-vps"
 publishedAt: "2026-10-13"
 updatedAt: "2026-12-28"
-lastVerified: "2026-10-13"
+lastVerified: "2026-12-28"
 expires:
   - date: "2027-01-15"
     claim: "The stop on new ConoHa VPS sign-ups (since November 14, 2026, and for existing customers since December 9; end date undecided)"

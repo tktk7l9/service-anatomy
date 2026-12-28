@@ -7,7 +7,7 @@ category: saas
 tags: [e-commerce, b2b, payments, php, go, graphql, aws, mcp]
 publishedAt: "2026-10-13"
 updatedAt: "2026-12-28"
-lastVerified: "2026-10-13"
+lastVerified: "2026-12-28"
 expires:
   - date: "2026-12-31"
     claim: "食品ECパッケージの早期申込価格（2026年12月末までの申し込みで月額5,500円・初期費用0円、申し込みから1年間）"

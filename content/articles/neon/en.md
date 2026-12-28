@@ -6,7 +6,7 @@ lead: "Neon's company page shows two numbers in large type: \"15,000,000 Postgre
 category: dev-tool
 tags: [database, postgres, serverless, rust, ai-agent, open-source, baas, databricks]
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-28"
 lastVerified: "2026-11-03"
 serviceUrl: "https://neon.com/"
 # Affiliate link placeholder: Neon has no public affiliate program (checked 2026-10-06 on
@@ -139,6 +139,9 @@ sources:
   - label: "Neon blog: We're lowering egress prices (2026-12-01)"
     url: "https://neon.com/blog/were-lowering-egress-prices"
     accessedAt: "2026-12-22"
+  - label: "Neon docs: Changelog (2026-11-20, 12-04 and 12-18)"
+    url: "https://neon.com/docs/changelog.md"
+    accessedAt: "2026-12-28"
 ---
 
 Neon is a serverless Postgres that separates storage from compute, shrinks to zero when idle, and clones databases the way Git clones branches. Where [Supabase](/en/articles/supabase) bundled auth and storage around Postgres into a complete backend, Neon was the company that rebuilt Postgres itself. Since Databricks acquired it in May 2025, the rebuilt Postgres has been called "Lakebase Postgres," and auth, functions, storage and an AI gateway have been added around it, so that Neon now claims the same "complete backend" as Supabase.
@@ -179,6 +182,7 @@ Neon's UX has been reworked around the work of agents rather than people. The sh
 
 - **The free plan is not one big project but a hundred small ones**. The official blog (2026-10-02) says "The Neon Free plan assumes the agent workflow: lots of projects, lots of experiments, most of them idle most of the time," explaining why each of the 100 projects gets its own 100 CU-hours and 1 GB. It also notes the scale: "we're creating new projects at a rate of more than one per second!" Added up, though, the hundred projects still share a 20 GB storage cap per account. The pricing FAQ gives the example of 100 tenant databases on Launch, each running at 0.25 CU for about an hour a day and storing 150 MB, using about 750 CU-hours and 15 GB of storage: roughly $85 a month in total, or about $0.85 per tenant.
 - **No minimum**. The official blog (2025-08-14) moved pricing to "usage-based, no minimum," and a December addendum says "We are no longer enforcing the $5 minimum in our paid plans - if you consume $3, that's what you'll be charged." The post of November 3, 2025 cut Launch from $0.14 to $0.106 per CU-hour and Scale from $0.26 to $0.222, "up to 25% cheaper across plans," citing the move onto Databricks' infrastructure.
+- **Spending limits now stop things.** According to the changelog (2026-12-18), once an organization's invoice reaches its spending limit, Postgres compute, Functions and access to Object Storage are suspended until the limit is raised or turned off, or the month resets. Limits are available on Launch and Scale, and new ones suspend by default; notifications that were already set up keep sending email only, until an admin switches them. It prevents a runaway bill, but it also stops production, so the changelog recommends the email-only setting for production organizations.
 - **Branches become the unit of undo**. According to the docs, "A branch is a copy-on-write clone of your data. You can create a branch from a current or past state." The official blog (2025-05-21) describes Replit's App History, where every checkpoint the Replit Agent creates gets a Neon branch at that exact timestamp so code and database can be rolled back together.
 - **Stopping is the default; not stopping costs money**. According to the docs, compute suspends after 5 minutes of inactivity and reactivates "within a few hundred milliseconds." On the Free plan this cannot be changed; paid plans can disable scale-to-zero for an always-active compute. Restore "performs a complete overwrite of the database timeline, not a merge," and the pre-restore state is kept in a backup branch.
 - **MCP control, with warnings alongside**. The MCP Server docs explain how to let an AI assistant create projects and run queries, and in the same breath say "Always review and authorize actions requested by the LLM before execution" and "Never connect MCP agents to production databases."
@@ -191,7 +195,7 @@ The flip side of agent-first design is fewer handholds for people. A hundred fre
 ::techstack
 
 :::fact
-According to the official architecture overview (as of 2026-10-06, titled "The lakebase architecture"), Lakebase Postgres "splits the system into two independent layers: compute and storage" connected by a stream of WAL records, and "Each Lakebase Postgres compute node is a standard Postgres instance... nothing about Postgres itself is rewritten or replaced."
+According to the official architecture overview (as of 2026-10-06, titled "The lakebase architecture"), Lakebase Postgres "splits the system into two independent layers: compute and storage" connected by a stream of WAL records, and "Each Lakebase Postgres compute node is a standard Postgres instance... nothing about Postgres itself is rewritten or replaced." Since November 19, 2026, new projects can also pick Postgres 19.
 
 On the storage side, the Pageserver materializes page versions from base pages and WAL, the Safekeepers are "responsible for one thing: durable replication of WAL," and "A transaction is considered committed once a quorum of safekeepers has acknowledged the WAL record via the Paxos protocol." Object storage is "where Lakebase Postgres keeps the durable history of the database." The same page says "Neon and Databricks run the same database, Lakebase Postgres, on the same infrastructure.
 

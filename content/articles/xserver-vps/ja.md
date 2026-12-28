@@ -7,7 +7,7 @@ category: dev-tool
 tags: [hosting, vps, small-business, api, mcp, ai-agent, multiplayer]
 publishedAt: "2026-10-13"
 updatedAt: "2026-12-28"
-lastVerified: "2026-10-13"
+lastVerified: "2026-12-28"
 expires:
   - date: "2027-01-27"
     claim: "トップページのXServer VPS クラウドの告知（「1/27まで｜契約期間＋3ヶ月無料」。年の表記はない）"

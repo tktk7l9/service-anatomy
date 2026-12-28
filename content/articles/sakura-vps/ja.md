@@ -6,8 +6,8 @@ lead: "「『石狩リージョン 32GB Linuxプラン』の在庫が切迫し�
 category: dev-tool
 tags: [hosting, vps, small-business, api, security, data-center, ai]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-23"
-lastVerified: "2026-10-13"
+updatedAt: "2026-12-28"
+lastVerified: "2026-12-28"
 expires:
   - date: "2027-01-31"
     claim: "大阪リージョンのLinux通常容量プランの新規申し込みの停止（再開日は未定）"
