@@ -411,6 +411,12 @@
     "fetchedAt": "2026-12-23",
     "siteName": "Instagram"
   },
+  "jalan": {
+    "url": "https://www.jalan.net/",
+    "title": "じゃらんnet",
+    "fetchedAt": "2026-12-28",
+    "siteName": "じゃらんnet"
+  },
   "jira": {
     "url": "https://www.atlassian.com/software/jira",
     "title": "Jira: Project Management for the AI Era",

@@ -298,6 +298,6 @@ A name or address in a Japanese message is probably more likely to slip through 
 
 ## Summary
 
-Airbnb is worth a look for trips with several people, stays where you want a kitchen, and places with few hotels. For one person and one night, finding a hotel on a site such as [Rakuten Travel](/en/articles/rakuten-travel) is often less work.
+Airbnb is worth a look for trips with several people, stays where you want a kitchen, and places with few hotels. For one person and one night, finding a hotel on a site such as [Rakuten Travel](/en/articles/rakuten-travel) or [Jalan.net](/en/articles/jalan) is often less work.
 
 Three things are enough to check before booking: the final total, the last day for a full refund, and the registration number on the listing. If you choose to pay later, write the charge date in your calendar as well.
