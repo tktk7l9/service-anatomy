@@ -6,7 +6,7 @@ lead: "U-NEXT had 5.4 million members at the end of August 2026. At ¥2,189 a mo
 category: media
 tags: [streaming, video, subscription, points]
 publishedAt: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-28"
 lastVerified: "2026-12-23"
 expires:
   - date: "2027-01-31"
@@ -147,7 +147,7 @@ There are 440,000 videos, of which 390,000 are included in the plan and 50,000 a
 Its foreign titles changed a great deal in autumn 2026. "HBO Max", which it had long carried exclusively in Japan, ended there on September 30. In its place, it had signed a partnership with NBCUniversal of the United States in August.
 
 :::fact
-U-NEXT stopped offering titles under the HBO Max brand on September 30, 2026. The last day can differ by title and is shown on each title's page. It says Warner Bros. films and others continue (U-NEXT notice, September 2, 2026). Since October 1 they can be watched on Hulu at no extra charge, or on Prime Video with an add-on from ¥1,000 a month (Branc, September 7, 2026).
+U-NEXT stopped offering titles under the HBO Max brand on September 30, 2026. The last day can differ by title and is shown on each title's page. It says Warner Bros. films and others continue (U-NEXT notice, September 2, 2026). Since October 1 they can be watched on [Hulu](/en/articles/hulu-japan) at no extra charge, or on Prime Video with an add-on from ¥1,000 a month (Branc, September 7, 2026).
 :::
 
 **If HBO drama is what you want, U-NEXT is no longer the place**. Some older guides still call it the exclusive home.
