@@ -6,8 +6,8 @@ lead: "\"Using the plugin will not change your ConoHa VPS byGMO charges\" — th
 category: dev-tool
 tags: [hosting, vps, small-business, api, mcp, ai-agent, security]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-22"
-lastVerified: "2026-10-13"
+updatedAt: "2026-12-28"
+lastVerified: "2026-12-28"
 expires:
   - date: "2027-01-15"
     claim: "The stop on new ConoHa VPS sign-ups (since November 14, 2026; additional servers for existing customers also stopped since December 9; end date undecided)"

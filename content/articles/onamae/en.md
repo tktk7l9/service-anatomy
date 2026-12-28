@@ -1,13 +1,13 @@
 ---
 service: "Onamae.com"
 title: "One Yen in Year One, and a Surcharge That Moves With the Exchange Rate Every Month — Dissecting Onamae.com, Which Claims 49 Million Registrations, Tiers Renewal Prices by How Many Domains You Hold, and Added Passkeys to Its Login"
-description: "Onamae.com is a domain registration service run by GMO Internet, Inc. It traces its roots to a business that started in September 1999 as \"Discount Domain Dotcom,\" handles more than 630 kinds of domains as an ICANN-accredited registrar, and claims more than 49 million cumulative registrations. It sells the first year of 24 items, including .com and .jp, for one yen, limited to \"one per person,\" while a one-year .com renewal costs 1,408 yen (tax included) for customers holding four domains or fewer (the base price, without the discount for holding five or more), and the \"service maintenance adjustment fee\" added since February 1, 2023 is revised every month with exchange rate fluctuations as the main factor, lowered to 25.50% from 12:00 on October 1, 2026. Using the price list, renewal prices, Whois privacy, Domain Protection, the DNS management service, the Navi guide, news posts, the Specified Commercial Transactions Act notice, GMO Internet's company profile, history, earnings presentations and data sheet, and this site's own observations, the article dissects a three-tier pricing of year one, year two and the surcharge, renewal prices that fall with the number of domains held, login and Whois lookup pages placed behind Cloudflare, and a business built with domains as the entry point."
-lead: "On Onamae.com's home page, a large \"1 yen\" sits next to .com and .jp. Read the notes and one yen turns out to be limited to one domain per person, a second .com costs 750 yen, renewal prices change with the number of domains you hold, and a \"service maintenance adjustment fee\" is added on top of the displayed prices. Its rate is rewritten in a news post almost every month, and from October 1, 2026 it is 25.50%. This article dissects, from public information alone, the pricing and mechanics behind one of Japan's largest domain registration services, which traces its roots to a business chosen as an ICANN registrar in 1999 and claims more than 49 million registrations."
+description: "Onamae.com is a domain registration service run by GMO Internet, Inc. It traces its roots to a business that started in September 1999 as \"Discount Domain Dotcom,\" handles more than 630 kinds of domains as an ICANN-accredited registrar, and claims more than 55 million cumulative registrations. It sells the first year of 24 items, including .com and .jp, for one yen, limited to \"one per person,\" while a one-year .com renewal costs 1,408 yen (tax included) for customers holding four domains or fewer (the base price, without the discount for holding five or more), and the \"service maintenance adjustment fee\" added since February 1, 2023 is revised every month with exchange rate fluctuations as the main factor, going from 25.50%, in effect since October 1, 2026, to 27.25% at 12:00 on January 4, 2027. Using the price list, renewal prices, Whois privacy, Domain Protection, the DNS management service, the Navi guide, news posts, the Specified Commercial Transactions Act notice, GMO Internet's company profile, history, earnings presentations and data sheet, and this site's own observations, the article dissects a three-tier pricing of year one, year two and the surcharge, renewal prices that fall with the number of domains held, login and Whois lookup pages placed behind Cloudflare, and a business built with domains as the entry point."
+lead: "On Onamae.com's home page, a large \"1 yen\" sits next to .com and .jp. Read the notes and one yen turns out to be limited to one domain per person, a second .com costs 750 yen, renewal prices change with the number of domains you hold, and a \"service maintenance adjustment fee\" is added on top of the displayed prices. Its rate is rewritten in one news post after another: the 25.50% in effect since October 1, 2026 rises to 27.25% on January 4, 2027. This article dissects, from public information alone, the pricing and mechanics behind one of Japan's largest domain registration services, which traces its roots to a business chosen as an ICANN registrar in 1999 and claims more than 55 million registrations."
 category: dev-tool
 tags: [domains, hosting, small-business, security, subscription]
 publishedAt: "2026-10-11"
 updatedAt: "2026-12-28"
-lastVerified: "2026-10-11"
+lastVerified: "2026-12-28"
 expires:
   - date: "2027-01-31"
     claim: "The 27.25% service maintenance adjustment fee (from 12:00 on January 4, 2027) and the renewal price table that includes it. Check the rate for February"
@@ -79,7 +79,7 @@ sources:
   - label: "Onamae.com official: Home page (one-yen conditions, domestic share note, RDAP lookup)"
     url: "https://www.onamae.com/"
     accessedAt: "2026-10-11"
-  - label: "Onamae.com official: What is Onamae.com (ICANN-accredited registrar, 630+ domain types, 49 million registrations)"
+  - label: "Onamae.com official: What is Onamae.com (ICANN-accredited registrar, 630+ domain types, 55 million registrations)"
     url: "https://www.onamae.com/clever/about/"
     accessedAt: "2026-10-11"
   - label: "Onamae.com official: Domain price list (registration, renewal, transfer, Whois privacy, surcharge toggle)"
@@ -103,7 +103,7 @@ sources:
   - label: "Onamae.com official: One-yen domain with a rental server (free-renewal conditions, RS plan stack)"
     url: "https://www.onamae.com/server/rs/campaign/simulregist/"
     accessedAt: "2026-10-11"
-  - label: "Onamae.com official: Domain transfer 100% cashback campaign (2026-09-30 to 10-30)"
+  - label: "Onamae.com official: Domain transfer 100% cashback campaign (2026-11-30 to 12-28)"
     url: "https://www.onamae.com/campaign/transferincp/"
     accessedAt: "2026-11-02"
   - label: "Onamae.com official: Reseller program (API integration)"
@@ -205,6 +205,9 @@ sources:
   - label: "Onamae.com notice: service maintenance adjustment fee to be 27.25% from January 4 (2026-12-28, Japanese)"
     url: "https://www.onamae.com/news/article/11750"
     accessedAt: "2026-12-28"
+  - label: "Uchi no Homepage: renewal prices of five companies (checked 2026-11-15; prices for domains registered in 2009 or earlier, in Japanese)"
+    url: "https://www.uchinohp.net/domain/renewal-fee"
+    accessedAt: "2026-12-28"
 incidents:
   - date: "2026-10-21"
     kind: "leaked"
@@ -247,13 +250,13 @@ According to the notice under the Specified Commercial Transactions Act (as of 2
 
 In June 2024 an absorption-type split agreement was signed as part of reorganizing this business, and according to the history page, on January 1, 2025 GMO Ad Partners, Inc. took over the internet infrastructure business that GMO Internet Group, Inc. had been running and changed its name to GMO Internet, Inc. The company profile gives the founding date as September 8, 1999, and according to the history of the former companies this legal entity was originally founded with an email advertising delivery service as its business purpose and later became GMO Ad Partners.
 
-According to the company profile, its securities code is 4784 (TSE Prime), its capital is 10,691.6 million yen, it had 2,405 consolidated employees at the end of June 2026 (1,915 regular and 490 temporary), its major shareholders include GMO Internet Group, Inc., and ICANN is among its memberships. The "What is Onamae.com" page presents it as an ICANN-accredited registrar, "one of only 19 registrars accredited in Japan," with more than 630 kinds of domains and more than 49 million cumulative registrations.
+According to the company profile, its securities code is 4784 (TSE Prime), its capital is 10,691.6 million yen, it had 2,372 consolidated employees at the end of September 2026 (1,903 regular and 469 temporary), its major shareholders include GMO Internet Group, Inc., and ICANN is among its memberships. The "What is Onamae.com" page presents it as an ICANN-accredited registrar, "one of only 19 registrars accredited in Japan," with more than 630 kinds of domains and more than 55 million cumulative registrations.
 
-The note behind "No.1 domestic share" on the home page says it is a May 2026 survey that, based on figures published by ICANN, covers gTLDs and counts the share of the registrar "GMO Internet, Inc. d/b/a Onamae.com" among the companies listed with "Japan" in the list of accredited registrars provided by InterNIC.
+The note behind "No.1 domestic share" on the home page says it is an August 2026 survey that, based on figures published by ICANN, covers gTLDs and counts the share of the registrar "GMO Internet, Inc. d/b/a Onamae.com" among the companies listed with "Japan" in the list of accredited registrars provided by InterNIC.
 :::
 
 :::fact
-According to the price list and the home page (checked 2026-10-11, tax included), registering .com or .net costs one yen, limited to "one per person," and 750 yen applies to the second and later ones and to anyone who has bought one for one yen before. The same one-yen terms cover 24 items, including .jp in roman letters (1,860 yen from the second), .jp in Japanese (1,160 yen), .org (860 yen), .shop (280 yen), .xyz (220 yen), .online (60 yen) and .tokyo (80 yen).
+According to the price list and the home page (checked 2026-12-28, tax included), registering .com or .net costs one yen, limited to "one per person," and 750 yen applies to the second and later ones and to anyone who has bought one for one yen before. The same one-yen terms cover .jp in roman letters (960 yen from the second), .jp in Japanese (750 yen), .org (860 yen), .shop (280 yen), .xyz (220 yen), .online (60 yen), .tokyo (80 yen) and others (24 items when counted in October). The price of a second .jp has come down from 1,860 yen in October.
 
 According to the renewal price page, a one-year renewal costs 1,408 yen for .com, 1,628 yen for .net, 3,124 yen for .jp and 7,678 yen for .co.jp (all for customers holding four domains or fewer, that is, the base price on the renewal price page without the discounts labeled "5個以上保有の方" (holders of five or more) and so on), and according to the price list a .com transfer costs 1,012 yen.
 
@@ -274,7 +277,7 @@ A domain's price is not settled by the one yen of year one. It is the product of
 
 Onamae.com's experience puts a domain search box in the home page's main visual, while the full picture of what you will pay is split across notes and separate pages.
 
-- **The entrance is one yen; the conditions are in the notes.** According to the notes on the home page and the price list, all 24 one-yen items are limited to one per person, and for .com and .net anyone who has bought one for one yen before pays the same 750 yen as for a second domain. The home page says renewal prices "vary with the number of domains each member holds," and the price list asks customers to check the exact amount in Onamae.com Navi because renewal prices also differ by when a domain was registered. Renewal prices for domains obtained in past campaigns are likewise checked per domain in Navi.
+- **The entrance is one yen; the conditions are in the notes.** According to the notes on the home page and the price list, all 24 one-yen items are limited to one per person, and for .com and .net anyone who has bought one for one yen before pays the same 750 yen as for a second domain. The home page says renewal prices "vary with the number of domains each member holds," and the price list asks customers to check the exact amount in Onamae.com Navi because renewal prices also differ by when a domain was registered. Domains registered in 2009 or earlier have separate prices, given as 4,389 yen for .com and 7,568 yen for .jp (Uchi no Homepage, checked November 15, 2026). Renewal prices for domains obtained in past campaigns are likewise checked per domain in Navi.
 - **The table's default view excludes the surcharge.** The price list table has a checkbox labeled "サービス維持調整費含む" (include the service maintenance adjustment fee), and this site's own observation (2026-10-11) found it unchecked by default, so prices before the surcharge are shown. Checking it switches the .com renewal from 1,287 yen and up to 1,615 yen and up, and the transfer from 1,012 yen to 1,270 yen. Looking only at the table's numbers leaves a gap of about a quarter against the amount actually paid.
 - **A path that keeps renewals from being forgotten.** According to the page explaining domain renewal, enabling auto-renewal renews a domain automatically 15 days before its renewal deadline, for that domain's minimum renewal period. The Navi guide notes that a screen asking "更新手続きをお忘れではございませんか？" (haven't you forgotten to renew?) may appear when going to the name server settings or My Page, and tells users to click "更新画面から移動する" (leave the renewal screen) when it does.
 - **News and renewal reminders can be stopped, but the pre-expiry notices ICANN requires cannot.** According to the Navi guide page on stopping news delivery, mail announcing new domain launches and campaigns can be set to "no delivery," and SMS delivery and renewal reminder mail can also be turned off in the settings. A note adds, however, that the automatic notices before expiry that ICANN requires to be sent cannot be stopped.
@@ -310,9 +313,9 @@ www.onamae.com sits behind Cloudflare, and among the pages this site requested, 
 :::fact
 According to the renewal price page (checked 2026-10-11, tax included), one-year renewal prices fall in four tiers by the number of domains held: .com costs 1,408 yen for four or fewer, 1,375 yen for five or more, 1,342 yen for 11 or more and 1,287 yen for 31 or more. .net and .org go from 1,628 yen down to 1,507 yen, .jp from 3,124 yen to 3,091 yen, and .co.jp from 7,678 yen to 4,125 yen. .xyz (2,013 yen), .shop (6,688 yen) and .online (5,040 yen) have no tiers.
 
-The transfer campaign page (checked 2026-11-02) says that from 12:00 on October 30 to 12:00 on November 30, 2026, transferring .com, .net or general-use and prefecture-type .jp domains from a domestic provider earns a 100% cashback of the transfer fee and a two-year extension of the expiry date (one year on completion and one more the following month; for .jp, only the extension granted the following month; paid by credit card, up to 10 domains per person during the period; the previous run until October 30 offered three years), and it told "those holding 31 or more domains" that renewal costs get cheaper as the count grows.
+The transfer campaign keeps running almost without a break, changing a little each time. From 12:00 on November 30 to 12:00 on December 28, 2026, moving .com, .net or general-use and prefecture-type .jp domains from a domestic provider earned a 100% cashback of the transfer fee and extended the expiry date by three years in total (credit card only, up to 10 domains per person). In the run from October 30 to November 30 the extension was two years.
 
-Until 16:00 on November 13 within that period, as described below, transfers to Onamae.com were not being accepted at all. On the service maintenance adjustment fee added to these prices, the September 4, 2026 news post says that "in view of the surge in various prices," it has been charged temporarily since February 1, 2023.
+From October 30 until 16:00 on November 13, as described below, transfers to Onamae.com were not being accepted at all. On the service maintenance adjustment fee added to these prices, the September 4, 2026 news post says that "in view of the surge in various prices," it has been charged temporarily since February 1, 2023.
 
 The home page notes that the rate "differs every month," and the news posts set it at 27.00% from 12:00 on August 3, 2026, 26.25% from 12:00 on September 1, 25.50% from 12:00 on October 1 and 27.25% from 12:00 on January 4, 2027, the revisions of 2026 all naming "fluctuations in exchange rates" as the main factor and stating that charges incurred between 0:00 and 12:00 on the day of a change are calculated at the previous rate.
 :::
@@ -321,7 +324,7 @@ The home page notes that the rate "differs every month," and the news posts set 
 | --- | --- | --- | --- | --- | --- |
 | .com | 1 yen | 750 yen | 1,408 yen | 1,012 yen | 1,792 yen |
 | .net | 1 yen | 750 yen | 1,628 yen | 1,012 yen | 2,072 yen |
-| .jp (roman letters) | 1 yen | 1,860 yen | 3,124 yen | 3,124 yen | 3,975 yen |
+| .jp (roman letters) | 1 yen | 960 yen | 3,124 yen | 3,124 yen | 3,975 yen |
 | .xyz | 1 yen | 220 yen | 2,013 yen | 2,013 yen | 2,562 yen |
 | .shop | 1 yen | 280 yen | 6,688 yen | 6,688 yen | 8,510 yen |
 | .online | 1 yen | 60 yen | 5,040 yen | not listed in the table | 6,413 yen |
@@ -390,7 +393,7 @@ According to the February 25, 2026 news post, Onamae.com started a service tie-u
 :::guess
 True to the phrase "with domains as the entry point" in GMO Internet's description, Onamae.com appears to serve as an entrance that hands out domains cheaply and sends customers on to rental servers, Whois privacy, Domain Protection, DNS options and an AI marketing tool. The perk that makes domain renewals free when a server is ordered at the same time reads as a way to replace a standalone domain renewal fee with a server's monthly fee and keep the contract tied in.
 
-The surge in bulk contracts in the second half of 2025, and the decline expected afterwards, suggest a structure in which contract counts can swing widely with bulk demand while the effect on sales stays limited. Renewal prices that fall with the number of domains held, and the reseller program's deferred payment and API, are presumably also tools for bringing in such bulk users and production firms. That official materials give different registration counts, 37 million, 42 million and 49 million, presumably reflects differences in update timing and counting method, so they cannot simply be compared.
+The surge in bulk contracts in the second half of 2025, and the decline expected afterwards, suggest a structure in which contract counts can swing widely with bulk demand while the effect on sales stays limited. Renewal prices that fall with the number of domains held, and the reseller program's deferred payment and API, are presumably also tools for bringing in such bulk users and production firms. That official materials give different registration counts, 37 million, 42 million and 55 million, presumably reflects differences in update timing and counting method, so they cannot simply be compared.
 :::
 
-Onamae.com, which began in 1999 as Discount Domain Dotcom, has carried on while the name and shape of its operating company changed, and today it widens its entrance with one-yen domains. Its price list is built in three tiers: one yen in year one, a year two that changes with the number of domains held, and a surcharge that changes with exchange rates every month. While it lines up protections as the party holding domains in trust, such as passkeys and Domain Protection, reaching the amount actually paid still requires reading the notes and separate pages together. The question for one of Japan's largest registrars is whether it can turn an entrance of 49 million registrations into a reason to be chosen again at every renewal.
+Onamae.com, which began in 1999 as Discount Domain Dotcom, has carried on while the name and shape of its operating company changed, and today it widens its entrance with one-yen domains. Its price list is built in three tiers: one yen in year one, a year two that changes with the number of domains held, and a surcharge that changes with exchange rates every month. While it lines up protections as the party holding domains in trust, such as passkeys and Domain Protection, reaching the amount actually paid still requires reading the notes and separate pages together. The question for one of Japan's largest registrars is whether it can turn an entrance of 55 million registrations into a reason to be chosen again at every renewal.

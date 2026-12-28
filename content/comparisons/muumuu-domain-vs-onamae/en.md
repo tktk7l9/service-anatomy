@@ -1,12 +1,12 @@
 ---
 title: "Muumuu Domain vs Onamae.com — Two Domain Services, One of Which Uses the Other as Its Registrar, Split on First-Year Pricing, Renewal Fees, When the Adjustment Fee Switches, What Makes Domains Free and How They Open Up to AI"
-description: "A comparison of two domain services in the GMO Internet Group, GMO Pepabo's Muumuu Domain and GMO Internet's Onamae.com, using their official price lists, renewal pricing, terms of service, news posts, perk and option pages, MCP and API pages, affiliate pages, both companies' overviews and histories, a press release and this site's own observation as of October 13, 2026. Muumuu Domain's terms of service state that it uses Onamae.com and eNom of the United States as registrars. For the first year, Onamae.com sells .com and .jp for 1 yen, one per person, while Muumuu Domain sells .com for 750 yen and .jp for 990 yen. One-year renewals of .com, .net and .jp are 220 to 320 yen cheaper at Onamae.com (for holders of four or fewer domains), while .co.jp is 3,300 yen cheaper at Muumuu Domain. From August to October 2026 the \"service maintenance adjustment fee\" moved through the same rates at both, 27.00%, 26.25% and 25.50%, but Muumuu Domain switched at 00:00 on the 1st each time and Onamae.com at 12:00 (on the 3rd in August). Both make renewals free when a domain is contracted together with a server; Muumuu Domain also accepts a Google Workspace contract (Standard plan or higher), and its Whois proxy is free. For AI agents, Muumuu Domain opened a remote MCP server for domains in March 2026, while Onamae.com announced in May that a REST API and an MCP server are planned for its rental servers. Company, price, adjustment fee, conditions for free domains and protective options, entry points for AI agents, referral programs and tech stack overlap are laid out side by side."
+description: "A comparison of two domain services in the GMO Internet Group, GMO Pepabo's Muumuu Domain and GMO Internet's Onamae.com, using their official price lists, renewal pricing, terms of service, news posts, perk and option pages, MCP and API pages, affiliate pages, both companies' overviews and histories, a press release and this site's own observation as of December 28, 2026. Muumuu Domain's terms of service state that it uses Onamae.com and eNom of the United States as registrars. For the first year, Onamae.com sells .com and .jp for 1 yen, one per person, while Muumuu Domain sells .com for 750 yen and .jp for 770 yen. One-year renewals of .com, .net and .jp are 220 to 320 yen cheaper at Onamae.com (for holders of four or fewer domains), while .co.jp is 3,300 yen cheaper at Muumuu Domain. From August to October 2026 the \"service maintenance adjustment fee\" moved through the same rates at both, 27.00%, 26.25% and 25.50%, but Muumuu Domain switched at 00:00 on the 1st each time and Onamae.com at 12:00 (on the 3rd in August). Both make renewals free when a domain is contracted together with a server; Muumuu Domain also accepts a Google Workspace contract (Standard plan or higher), and its Whois proxy is free. For AI agents, Muumuu Domain opened a remote MCP server for domains in March 2026, while Onamae.com announced in May that a REST API and an MCP server are planned for its rental servers. Company, price, adjustment fee, conditions for free domains and protective options, entry points for AI agents, referral programs and tech stack overlap are laid out side by side."
 lead: "Open Muumuu Domain's terms of service, and Article 2 says the service uses Onamae.com (GMO Internet, Inc.) and eNom of the United States as registrars. GMO Pepabo, which runs Muumuu Domain, and GMO Internet, which runs Onamae.com, are both listed companies whose major shareholder is GMO Internet Group, Inc. The two services, one of which uses the other as its registrar, post the same adjustment-fee rates in the same months, yet each decides its own first-year pricing, renewal fees, conditions for free domains and approach to AI agents. Reading both services' official pages on the same day, this article lays out what is the same and what differs."
 slugA: "muumuu-domain"
 slugB: "onamae"
 publishedAt: "2026-10-13"
 updatedAt: "2026-12-28"
-lastVerified: "2026-10-13"
+lastVerified: "2026-12-28"
 expires:
   - date: "2026-12-31"
     claim: "December's service maintenance adjustment fees (26.50% at Muumuu Domain; 27.25% at Onamae.com from 12:00 on January 4, 2027) and the .com renewals including them. Check Muumuu Domain's rate for January"
@@ -61,7 +61,7 @@ sources:
   - label: "GMO Pepabo, Inc.: Company overview"
     url: "https://pepabo.com/company/overview/"
     accessedAt: "2026-10-13"
-  - label: "Onamae.com official: About Onamae.com (ICANN-accredited registrar, 630+ TLDs, 49 million registrations)"
+  - label: "Onamae.com official: About Onamae.com (ICANN-accredited registrar, 630+ TLDs, 55 million registrations)"
     url: "https://www.onamae.com/clever/about/"
     accessedAt: "2026-10-13"
   - label: "Onamae.com official: Domain price list (1-yen conditions, registration, transfer, adjustment-fee checkbox)"
@@ -139,7 +139,7 @@ This article was put together by rereading both services' official pages on Octo
 ## Company: an ICANN-accredited registrar, and a registration agent that uses it
 
 :::fact
-According to the history of GMO Internet's former company (as of 2026-10-13), Onamae.com started in September 1999 as "Discount Domain Dotcom." It is now run by GMO Internet, Inc. (TSE Prime, securities code 4784), and the "About Onamae.com" page describes it as an ICANN-accredited registrar, "one of only 19 registrars accredited in Japan," with more than 630 TLDs and more than 49 million cumulative registrations.
+According to the history of GMO Internet's former company (as of 2026-10-13), Onamae.com started in September 1999 as "Discount Domain Dotcom." It is now run by GMO Internet, Inc. (TSE Prime, securities code 4784), and the "About Onamae.com" page describes it as an ICANN-accredited registrar, "one of only 19 registrars accredited in Japan," with more than 630 TLDs and more than 55 million cumulative registrations.
 
 According to GMO Pepabo's history, Muumuu Domain was launched in January 2004 by the company (then paperboy&co. Ltd., a limited company) as a domain registration agency service. It is now run by GMO Pepabo, Inc. (Standard Market of the Tokyo Stock Exchange, securities code 3633). Its terms of service define the service as the "Muumuu Domain domain registration agency service," state that it uses Onamae.com (GMO Internet, Inc.) and eNom, Inc. of the United States as registrars, and add that other registrars may be used for some domains. Muumuu Domain's home page claims 5.6 million total registrations and more than 620 TLDs. Both companies' overviews list their major shareholder as "GMO Internet Group, Inc. and others."
 :::
@@ -149,7 +149,7 @@ According to GMO Pepabo's history, Muumuu Domain was launched in January 2004 by
 | Started | January 2004 | September 1999 (as "Discount Domain Dotcom") |
 | Operator | GMO Pepabo, Inc. (TSE Standard) | GMO Internet, Inc. (TSE Prime) |
 | Role | Domain registration agent (registrars: Onamae.com, eNom of the U.S. and others) | ICANN-accredited registrar |
-| Headline figures | 620+ TLDs, 5.6 million total registrations | 630+ TLDs, more than 49 million cumulative registrations |
+| Headline figures | 620+ TLDs, 5.6 million total registrations | 630+ TLDs, more than 55 million cumulative registrations |
 
 :::pull
 One of them uses the other as its registrar. Even so, the first-year price tags, renewal fees and conditions for free domains are decided separately.
@@ -158,11 +158,11 @@ One of them uses the other as its registrar. Even so, the first-year price tags,
 ## Price: a 1-yen entrance, and 750 yen with no end date
 
 :::fact
-According to Onamae.com's price list (checked 2026-10-13), .com and .net registrations cost 1 yen, "one per person," and 750 yen from the second one; romanized .jp costs 1 yen (1,860 yen from the second), and 24 items are offered for 1 yen on the same terms. Registering .co.jp costs 930 yen.
+According to Onamae.com's price list (checked 2026-12-28), .com and .net registrations cost 1 yen, "one per person," and 750 yen from the second one; romanized .jp costs 1 yen (960 yen from the second), and 24 items were offered for 1 yen on the same terms when counted in October. Registering .co.jp costs 930 yen.
 
 According to the renewal pricing page, a one-year renewal for holders of four or fewer domains costs 1,408 yen for .com, 1,628 yen for .net, 3,124 yen for .jp and 7,678 yen for .co.jp, falling in three steps for holders of five or more, 11 or more and 31 or more; at 31 or more, .com costs 1,287 yen and .co.jp 4,125 yen. According to the price list, transfers cost 1,012 yen for .com and .net, 3,124 yen for .jp and 1,320 yen for .co.jp.
 
-According to Muumuu Domain's price list (checked the same day), .com costs 750 yen to register and 1,728 yen to renew or transfer; .net costs 1,848 yen for all three; .jp costs 990 yen to register and 3,344 yen to renew or transfer; and .co.jp costs 900 yen to register and 4,378 yen to renew (no transfer price in the table). The price list shows no end date for registration prices, and the September 8, 2026 news post that sets .co.jp at 900 yen says the price applies only to new one-year registrations and may end without notice.
+According to Muumuu Domain's price list (checked the same day), .com costs 750 yen to register and 1,728 yen to renew or transfer; .net costs 1,848 yen for all three; .jp costs 770 yen to register and 3,344 yen to renew or transfer; and .co.jp costs 4,378 yen both to register and to renew (it cannot be transferred in). Registration prices change without notice: .co.jp, set at 900 yen in a September 8, 2026 news post, was back to its undiscounted price on December 28.
 
 Onamae.com's price list and renewal pricing page also note that the prices shown above "may stop being offered without notice." Muumuu Domain's price list shows no renewal tiers by number of domains held. In this site's own observation (2026-10-13), the data embedded in Muumuu Domain's price list page (not shown on screen) has a registrar field for each domain, labeling .com and .net "onamae" and .jp and .co.jp "jprs"; of 521 records, 397 are "onamae" and 97 "jprs," and none points to eNom (this site's count).
 :::
@@ -173,8 +173,8 @@ Onamae.com's price list and renewal pricing page also note that the prices shown
 | .com renewal | 1,728 yen | 1,408 yen (four or fewer held; 1,287 yen at 31 or more) |
 | .com transfer | 1,728 yen | 1,012 yen |
 | .net first year / renewal | 1,848 yen / 1,848 yen | 1 yen (750 yen from the second) / 1,628 yen |
-| .jp first year / renewal | 990 yen / 3,344 yen | 1 yen (1,860 yen from the second) / 3,124 yen |
-| .co.jp first year / renewal | 900 yen / 4,378 yen | 930 yen / 7,678 yen (4,125 yen at 31 or more) |
+| .jp first year / renewal | 770 yen / 3,344 yen | 1 yen (960 yen from the second) / 3,124 yen |
+| .co.jp first year / renewal | 4,378 yen / 4,378 yen | 930 yen / 7,678 yen (4,125 yen at 31 or more) |
 | Renewal discounts by number held | Not shown in the price list | Three steps: 5 or more, 11 or more, 31 or more |
 
 Both services note that the prices shown may end without notice (Muumuu Domain in the news post on the 900-yen .co.jp price, Onamae.com on its price list and renewal pricing page).

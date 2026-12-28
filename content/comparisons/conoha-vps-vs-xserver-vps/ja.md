@@ -6,7 +6,7 @@ slugA: "conoha-vps"
 slugB: "xserver-vps"
 publishedAt: "2026-10-13"
 updatedAt: "2026-12-28"
-lastVerified: "2026-10-13"
+lastVerified: "2026-12-28"
 expires:
   - date: "2027-01-15"
     claim: "ConoHa VPSの新規申し込みの停止（2026年11月14日から、12月9日からは契約中の利用者も。終了日時は未定）"

@@ -7,7 +7,7 @@ category: saas
 tags: [e-commerce, b2b, payments, php, go, graphql, aws, mcp]
 publishedAt: "2026-10-13"
 updatedAt: "2026-12-28"
-lastVerified: "2026-10-13"
+lastVerified: "2026-12-28"
 expires:
   - date: "2026-12-31"
     claim: "The Food EC Package's early sign-up price (¥5,500 a month with no setup fee for one year, for sign-ups by the end of December 2026)"

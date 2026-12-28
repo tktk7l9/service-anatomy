@@ -7,7 +7,7 @@ category: dev-tool
 tags: [hosting, vps, small-business, api, mcp, ai-agent, multiplayer]
 publishedAt: "2026-10-13"
 updatedAt: "2026-12-28"
-lastVerified: "2026-10-13"
+lastVerified: "2026-12-28"
 expires:
   - date: "2027-01-27"
     claim: "The home page's XServer VPS Cloud pop-up (\"until 1/27 | contract term + 3 months free\"; no year is shown)"

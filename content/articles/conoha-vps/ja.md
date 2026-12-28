@@ -6,8 +6,8 @@ lead: "「プラグインのご利用によって『ConoHa VPS byGMO』の料金
 category: dev-tool
 tags: [hosting, vps, small-business, api, mcp, ai-agent, security]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-22"
-lastVerified: "2026-10-13"
+updatedAt: "2026-12-28"
+lastVerified: "2026-12-28"
 expires:
   - date: "2027-01-15"
     claim: "ConoHa VPSの新規申し込みの停止（2026年11月14日から。12月9日からは契約中の利用者のサーバー追加も停止。終了日時は未定）"

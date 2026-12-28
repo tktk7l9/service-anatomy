@@ -6,8 +6,8 @@ lead: "Muumuu Domain's price list has a checkbox labeled \"サービス維持調
 category: dev-tool
 tags: [domains, hosting, small-business, api, mcp, security, subscription]
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-22"
-lastVerified: "2026-10-13"
+updatedAt: "2026-12-28"
+lastVerified: "2026-12-28"
 expires:
   - date: "2026-12-31"
     claim: "The 25% first-year Google Workspace discount (the page's headline says \"実質半年間50%OFF\" until \"12月31日まで\" (December 31))"
@@ -222,7 +222,7 @@ The Q2 earnings presentation for the fiscal year ending December 2026 (August 13
 :::
 
 :::fact
-According to the price list (checked 2026-10-13, tax included, per year), a .com costs 750 yen to register, 1,728 yen to renew and 1,728 yen to transfer; .net costs 1,848 yen for all three; .jp costs 990 yen to register and 3,344 yen to renew or transfer; and .co.jp costs 900 yen to register and 4,378 yen to renew. The price list shows no end date for the registration prices, and a September 8, 2026 news post offering .co.jp at 900 yen says the price applies only to a one-year term for new registrations and may end without notice. Above the table sits a checkbox labeled "サービス維持調整費を含む" (include the service maintenance adjustment fee).
+According to the price list (checked 2026-12-28, tax included, per year), a .com costs 750 yen to register, 1,728 yen to renew and 1,728 yen to transfer; .net costs 1,848 yen for all three; .jp costs 770 yen to register and 3,344 yen to renew or transfer; and .co.jp costs 4,378 yen both to register and to renew. Registration prices change without notice: .jp came down to 770 yen from 990 yen in October, while .co.jp, set at 900 yen in a September 8 news post, is back to its undiscounted price. Above the table sits a checkbox labeled "サービス維持調整費を含む" (include the service maintenance adjustment fee).
 
 According to a November 30, 2026 news post, the fee from 0:00 on December 1 is 26.50%, multiplied against the domain price before tax and charged on new registrations, renewals and transfers. According to the options table in the price list, Domain Lock costs 1,320 yen a year, Muumuu Mail 2,350 yen a year, Muumuu Server 1,430 yen a month after the first two months free, and AI Homepage 2,200 yen a month.
 
@@ -314,22 +314,22 @@ In 2026, a July 31 news post set August at 27.00%, an August 31 post set Septemb
 | --- | --- | --- | --- | --- | --- |
 | .com | 750 yen | 1,728 yen | 2,185 yen | 1,728 yen | Eligible |
 | .net | 1,848 yen | 1,848 yen | 2,337 yen | 1,848 yen | Eligible |
-| .jp | 990 yen | 3,344 yen | 4,229 yen | 3,344 yen | Eligible |
-| .co.jp | 900 yen | 4,378 yen | 5,537 yen | not listed in the table | Eligible |
-| .tokyo | 126 yen | 2,560 yen | 3,238 yen | 2,560 yen | Eligible |
-| .shop | 335 yen | 6,690 yen | 8,462 yen | 6,690 yen | Eligible |
-| .online | 125 yen | 5,962 yen | 7,541 yen | 5,962 yen | Not in the list |
+| .jp | 770 yen | 3,344 yen | 4,229 yen | 3,344 yen | Eligible |
+| .co.jp | 4,378 yen | 4,378 yen | 5,537 yen | not listed in the table | Eligible |
+| .tokyo | 125 yen | 2,560 yen | 3,238 yen | 2,560 yen | Eligible |
+| .shop | 330 yen | 6,690 yen | 8,462 yen | 6,690 yen | Eligible |
+| .online | 53 yen | 5,962 yen | 7,541 yen | 5,962 yen | Not in the list |
 
-Year-one, renewal and transfer prices are the price list's default view (tax included, without the fee), and the renewal with the fee is the value in the data embedded in the page (year-one, renewal and transfer checked 2026-11-02; the renewal with the fee checked 2026-12-15, when the base renewal prices were the same as on November 2). The rightmost column follows the list of eligible domains on the "ドメインずっと無料" (domains free forever) page. The perk requires signing up together with Muumuu Server or Google Workspace (Standard plan or higher), a one-year term paid by credit card, and other conditions.
+Year-one, renewal and transfer prices are the price list's default view (tax included, without the fee), and the renewal with the fee is the value in the data embedded in the page (year-one, renewal and transfer checked 2026-12-28; the renewal with the fee checked 2026-12-15, with the same base renewal prices). The rightmost column follows the list of eligible domains on the "ドメインずっと無料" (domains free forever) page. The perk requires signing up together with Muumuu Server or Google Workspace (Standard plan or higher), a one-year term paid by credit card, and other conditions.
 
 :::fact
 According to Muumuu Domain's notice (2026-12-18), renewal and transfer prices for some domains will be revised from 0:00 on January 19, 2027. .xyz goes from 2,013 yen to 2,510 yen for both renewal and transfer, renewing .studio from 5,500 yen to 6,578 yen, and renewing .salon from 6,798 yen to 7,678 yen.
 :::
 
 :::guess
-Holding the year-one price in the campaign_price fields while showing no end date appears to be a design that uses a cheap first year as a permanent entrance and recovers the cost through renewals from year two onward. A .online costs 125 yen in year one but 5,962 yen to renew, or 7,541 yen with the fee. For eligible domains, the domains-free-forever perk shows that this kind of gap can be wiped out entirely with a bundled contract, and it reads as a way to replace a standalone domain renewal fee with a server's or Google Workspace's monthly fee and keep the contract tied in.
+Holding the year-one price in the campaign_price fields while showing no end date appears to be a design that uses a cheap first year as a permanent entrance and recovers the cost through renewals from year two onward. A .online costs 53 yen in year one but 5,962 yen to renew, or 7,541 yen with the fee. For eligible domains, the domains-free-forever perk shows that this kind of gap can be wiped out entirely with a bundled contract, and it reads as a way to replace a standalone domain renewal fee with a server's or Google Workspace's monthly fee and keep the contract tied in.
 
-Among domains that are cheap in year one, .space (53 yen), .site (97 yen), .online (125 yen) and others are not eligible, and eligibility is limited to some, such as .click, .tokyo and .shop (by this site's count, 10 of the 40 domains under 500 yen in year one). This presumably reflects a choice about which domains to give away. From August to October 2026 the fee rate moved in lockstep with Onamae.com's.
+Among domains that are cheap in year one, .online (53 yen), .site (96 yen), .space (105 yen) and others are not eligible, and eligibility is limited to some, such as .tokyo and .shop (by this site's count in October, 10 of the 40 domains under 500 yen in year one). This presumably reflects a choice about which domains to give away. From August to October 2026 the fee rate moved in lockstep with Onamae.com's.
 
 Taken together with the terms of use naming Onamae.com as a registrar, this appears to pass the rate set by the upstream provider, and in turn exchange rate movements, straight through to customers' prices. The switching times differ, though: Muumuu Domain switched at 0:00 on the first each time, while Onamae.com switched at 12:00 on the first in September and October and at 12:00 on the third in August, and the two companies' rates diverge in between.
 :::
