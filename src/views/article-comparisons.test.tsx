@@ -14,7 +14,10 @@ async function renderArticle(locale: "ja" | "en", slug: string) {
 }
 
 const section = (container: HTMLElement) => container.querySelector("section.article-comparisons");
-const withoutComparisons = ALL_ARTICLES.find((a) => comparisonsFor(a.slug).length === 0);
+// Its text may still point at a comparison of two other services, which is not what is tested here.
+const withoutComparisons = ALL_ARTICLES.find(
+  (a) => comparisonsFor(a.slug).length === 0 && !a.ja.body.includes("/compare/") && !a.en.body.includes("/compare/"),
+);
 const plainComparison = ALL_COMPARISONS.find(
   (c) => !comparisonHasAdvertising(comparisonsFor(c.ja.frontmatter.slugA).find((r) => r.comparison === c)!, "ja"),
 );
